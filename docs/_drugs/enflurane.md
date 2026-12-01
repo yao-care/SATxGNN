@@ -161,7 +161,7 @@ predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome",
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-06 | حُذف: «وترخيصه في السعودية ملغى» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
-| 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL1257 (enflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257) |
+| 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL1257 (enflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257) |
 | 2026-12-01 | «الترخيص الوحيد (الشركة المصنّعة: Abbott Laboratories) حالته **ساري**، والدواء مسوَّق.» ← «الشركة المصنّعة للترخيص المدرج: Abbott Laboratories؛ الأعداد الحالية للتراخيص وحالاتها في …» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 
 <!-- review:end log -->

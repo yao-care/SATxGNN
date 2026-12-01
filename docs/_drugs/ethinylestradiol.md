@@ -59,7 +59,7 @@ predicted_indications: ["zinc, elevated plasma"]
 
 ## لماذا قد يكون هذا التنبؤ معقولًا؟
 
-وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ norgestimate and ethinyl estradiol (مستحضر مركب يحتوي على Ethinylestradiol) (ترجمة غير رسمية): «في حين أن تركيبة الإيثينيل إستراديول والنورجستيمات تزيد من الغلوبولين الرابط للهرمونات الجنسية (SHBG) وتخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب في الوجه لدى النساء الأصحاء في غير ذلك المصابات بهذه الحالة الجلدية لم تثبت بعد.» النص الأصلي بالإنجليزية: "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923)، إصدار 2026-10-12؛ تاريخ الاطلاع 2026-12-01). استنادًا إلى المعلومات المعروفة، فإن إيثينيل إستراديول إستروجين صناعي ثبتت فعاليته في استطبابات هرمونية مثل منع الحمل وأعراض نقص الإستروجين.
+وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Ethinylestradiol هي (ترجمة غير رسمية): «ناهض لمستقبل الإستروجين ألفا». النص الأصلي بالإنجليزية: "Estrogen receptor alpha agonist" ([ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01). استنادًا إلى المعلومات المعروفة، فإن إيثينيل إستراديول إستروجين صناعي ثبتت فعاليته في استطبابات هرمونية مثل منع الحمل وأعراض نقص الإستروجين.
 
 لا توجد صلة آلية مثبتة بين الدواء وارتفاع الزنك في البلازما. الفرضية المحتملة، وهي غير محقَّقة، أن الإستروجين قد يغيّر مستويات الزنك المتداول عبر تأثيره في الكبد على الألبومين وبروتينات النقل الأخرى. كما أن ارتفاع الزنك في البلازما نتيجة مخبرية وليس مرضًا مستهدفًا علاجيًا بالمعنى المعتاد، لذا فالمبرر البيولوجي والسريري للعلاج ضعيف. الدعم الوحيد هو درجة التنبؤ المرتفعة، وهي ناتج حسابي وليست دليلًا سريريًا أو تجريبيًا.
 
@@ -143,7 +143,7 @@ predicted_indications: ["zinc, elevated plasma"]
 |------|------|------|------|
 | 2026-11-24 | «تقييم الجدوى التنظيمية والتجارية في ضوء إلغاء جميع التراخيص الحالية.» ← «تقييم الجدوى التنظيمية والتجارية.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «يوجد 14 ترخيصًا ساريًا.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
-| 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
+| 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-12-01؛ النسخة السابقة محفوظة في السجل) | [ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691) |
 
 <!-- review:end log -->
 

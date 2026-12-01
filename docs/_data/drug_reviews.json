@@ -37403,7 +37403,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Azathioprine هي (ترجمة غير رسمية): «مثبّط لإنزيم أميدوفوسفوريبوزيل ترانسفيراز؛ مثبّط للـ DNA». النص الأصلي بالإنجليزية: \"Amidophosphoribosyltransferase inhibitor; DNA inhibitor\" ([ChEMBL CHEMBL1542 (azathioprine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1542)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -37877,7 +37877,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل كلوربروثيكسين.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Chlorprothixene هي (ترجمة غير رسمية): «مناهض لمستقبلات الدوبامين D2؛ مناهض لمستقبلات الدوبامين D3؛ مناهض لمستقبلات السيروتونين 2a (5-HT2a)؛ مناهض لمستقبلات السيروتونين 2c (5-HT2c)». النص الأصلي بالإنجليزية: \"Dopamine D2 receptor antagonist; Dopamine D3 receptor antagonist; Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist\" ([ChEMBL CHEMBL908 (chlorprothixene): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL908)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -38011,7 +38011,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Clioquinol هي (ترجمة غير رسمية): «عامل مخلِّب للزنك؛ عامل مخلِّب للنحاس؛ عامل مخلِّب للحديد». النص الأصلي بالإنجليزية: \"Zinc chelating agent; Copper chelating agent; Iron chelating agent\" ([ChEMBL CHEMBL497 (clioquinol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL497)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -38315,7 +38315,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل ديستيغمين في البيانات المجمّعة.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Distigmine هي (ترجمة غير رسمية): «مثبط إنزيم الأسيتيل كولين إستراز». النص الأصلي بالإنجليزية: \"Acetylcholinesterase inhibitor\" ([ChEMBL CHEMBL1199307 (distigmine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1199307)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -38449,7 +38449,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Ebastine هي (ترجمة غير رسمية): «ناهض عكسي لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: \"Histamine H1 receptor inverse agonist\" ([ChEMBL CHEMBL305660 (ebastine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL305660)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -38481,7 +38481,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Eftrenonacog Alfa هي (ترجمة غير رسمية): «بروتين خارجي المنشأ لعامل التخثر التاسع». النص الأصلي بالإنجليزية: \"Coagulation factor IX exogenous protein\" ([ChEMBL CHEMBL4594598 (eftrenonacog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594598)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -39159,7 +39159,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية عمل الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Imipenem هي (ترجمة غير رسمية): «مثبط البروتين البكتيري الرابط للبنسلين». النص الأصلي بالإنجليزية: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL43708 (imipenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL43708)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -39259,7 +39259,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية عمل الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Isoflurane هي (ترجمة غير رسمية): «معدِّل إيجابي لمستقبل الغلايسين (ألفا-1/بيتا)؛ مستقبل GABA-A؛ معدِّل تفارغي إيجابي للقناة الأنيونية؛ فاتح لعضو القناة البوتاسيومية من الفصيلة الفرعية K رقم 10؛ فاتح لعضو القناة البوتاسيومية من الفصيلة الفرعية K رقم 18». النص الأصلي بالإنجليزية: \"Glycine receptor (alpha-1/beta) positive modulator; GABA-A receptor; anion channel positive allosteric modulator; Potassium channel subfamily K member 10 opener; Potassium channel subfamily K member 18 opener\" ([ChEMBL CHEMBL1256 (isoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -39325,7 +39325,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية عمل الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Lactic Acid هي (ترجمة غير رسمية): «عامل خافض لدرجة الحموضة (pH)». النص الأصلي بالإنجليزية: \"pH lowering agent\" ([ChEMBL CHEMBL1200559 (lactic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200559)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -39493,7 +39493,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء في البيانات المجمعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Loxoprofen هي (ترجمة غير رسمية): «مثبط إنزيم الأكسدة الحلقية (Cyclooxygenase)». النص الأصلي بالإنجليزية: \"Cyclooxygenase inhibitor\" ([ChEMBL CHEMBL19299 (loxoprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL19299)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -39729,7 +39729,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر في البيانات المجمّعة لهذا التقرير تفاصيل عن آلية عمل ناتاميسين.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Natamycin هي (ترجمة غير رسمية): «عامل محتجِز للإرغوستيرول». النص الأصلي بالإنجليزية: \"Ergosterol sequestering agent\" ([ChEMBL CHEMBL1200656 (natamycin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200656)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -39761,7 +39761,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Niclosamide هي (ترجمة غير رسمية): «مثبط للحمض النووي DNA». النص الأصلي بالإنجليزية: \"DNA inhibitor\" ([ChEMBL CHEMBL1448 (niclosamide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1448)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -39827,7 +39827,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Oxytetracycline هي (ترجمة غير رسمية): «مثبط الريبوسوم البكتيري 70S». النص الأصلي بالإنجليزية: \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL1517 (oxytetracycline): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1517)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -40267,7 +40267,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء ضمن المعلومات المجمّعة.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Pyrazinamide هي (ترجمة غير رسمية): «مثبط إنزيم تخليق الأحماض الدهنية؛ مثبط الريبوسوم 70S». النص الأصلي بالإنجليزية: \"Fatty acid synthase inhibitor; 70S ribosome inhibitor\" ([ChEMBL CHEMBL614 (pyrazinamide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL614)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -40367,7 +40367,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Rimexolone هي (ترجمة غير رسمية): «ناهض لمستقبلات القشرانيات السكرية». النص الأصلي بالإنجليزية: \"Glucocorticoid receptor agonist\" ([ChEMBL CHEMBL1200617 (rimexolone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200617)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -40637,7 +40637,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل سيفوفلوران في البيانات المجمعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Sevoflurane هي (ترجمة غير رسمية): «معدِّل إيجابي لمستقبل الغلايسين (ألفا-1/بيتا)؛ مستقبل GABA-A؛ معدِّل تفارغي إيجابي للقناة الأنيونية؛ فاتح لعضو القناة البوتاسيومية من الفصيلة الفرعية K رقم 10؛ فاتح لعضو القناة البوتاسيومية من الفصيلة الفرعية K رقم 18». النص الأصلي بالإنجليزية: \"Glycine receptor (alpha-1/beta) positive modulator; GABA-A receptor; anion channel positive allosteric modulator; Potassium channel subfamily K member 10 opener; Potassium channel subfamily K member 18 opener\" ([ChEMBL CHEMBL1200694 (sevoflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200694)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -40737,7 +40737,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء ضمن البيانات المجمعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Strontium Ranelate هي (ترجمة غير رسمية): «غير معروف». النص الأصلي بالإنجليزية: \"Unknown\" ([ChEMBL CHEMBL3707306 (strontium ranelate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3707306)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41041,7 +41041,7 @@
    "action": "mechanism",
    "claim": "تفاصيل آلية العمل الأصلية غير متاحة حالياً في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Cefpodoxime هي (ترجمة غير رسمية): «مثبط البروتين البكتيري الرابط للبنسلين». النص الأصلي بالإنجليزية: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1672 (cefpodoxime): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1672)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41066,7 +41066,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متوفرة حالياً في البيانات المجمعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Dacarbazine هي (ترجمة غير رسمية): «مثبط للحمض النووي DNA». النص الأصلي بالإنجليزية: \"DNA inhibitor\" ([ChEMBL CHEMBL476 (dacarbazine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL476)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41091,7 +41091,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Dexketoprofen هي (ترجمة غير رسمية): «مثبط إنزيم الأكسدة الحلقية (Cyclooxygenase)». النص الأصلي بالإنجليزية: \"Cyclooxygenase inhibitor\" ([ChEMBL CHEMBL75435 (dexketoprofen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL75435)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41116,7 +41116,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Dienogest هي (ترجمة غير رسمية): «غير معروف». النص الأصلي بالإنجليزية: \"Unknown\" ([ChEMBL CHEMBL1201864 (dienogest): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201864)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41141,7 +41141,7 @@
    "action": "mechanism",
    "claim": "حاليًا لا تتوفر بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Diosmin هي (ترجمة غير رسمية): «غير معروف». النص الأصلي بالإنجليزية: \"Unknown\" ([ChEMBL CHEMBL231884 (diosmin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL231884)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41166,7 +41166,7 @@
    "action": "mechanism",
    "claim": "تفاصيل آلية العمل غير متوفرة حالياً في البيانات المجمعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Doripenem هي (ترجمة غير رسمية): «مثبط البروتين البكتيري الرابط للبنسلين». النص الأصلي بالإنجليزية: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL491571 (doripenem): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL491571)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41191,7 +41191,7 @@
    "action": "mechanism",
    "claim": "تفاصيل آلية العمل غير متوفرة حاليًا في البيانات المجمعة.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Idoxuridine هي (ترجمة غير رسمية): «مثبط للحمض النووي DNA». النص الأصلي بالإنجليزية: \"DNA inhibitor\" ([ChEMBL CHEMBL788 (idoxuridine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL788)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41216,7 +41216,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Methoxsalen هي (ترجمة غير رسمية): «مثبط للحمض النووي DNA». النص الأصلي بالإنجليزية: \"DNA inhibitor\" ([ChEMBL CHEMBL416 (methoxsalen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL416)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41241,7 +41241,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متوفرة حاليًا.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Sulindac هي (ترجمة غير رسمية): «مثبط إنزيم الأكسدة الحلقية (Cyclooxygenase)». النص الأصلي بالإنجليزية: \"Cyclooxygenase inhibitor\" ([ChEMBL CHEMBL15770 (sulindac): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL15770)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41266,7 +41266,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل الأصلية غير متوفرة حاليًا.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Telithromycin هي (ترجمة غير رسمية): «مثبط الريبوسوم البكتيري 70S». النص الأصلي بالإنجليزية: \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL1136 (telithromycin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1136)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41291,7 +41291,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Tetracycline هي (ترجمة غير رسمية): «مثبط الريبوسوم البكتيري 70S». النص الأصلي بالإنجليزية: \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL1440 (tetracycline): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1440)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41316,7 +41316,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متوفرة حاليًا في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Trioxsalen هي (ترجمة غير رسمية): «مثبط للحمض النووي DNA». النص الأصلي بالإنجليزية: \"DNA inhibitor\" ([ChEMBL CHEMBL1475 (trioxsalen): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1475)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41341,7 +41341,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل المعتمدة لهذا الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Verteporfin هي (ترجمة غير رسمية): «مثبط للحمض النووي DNA». النص الأصلي بالإنجليزية: \"DNA inhibitor\" ([ChEMBL CHEMBL5314346 (verteporfin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314346)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -41663,7 +41663,7 @@
    "action": "mechanism",
    "claim": "تتوفر حالياً بيانات تفصيلية عن آلية العمل غير متاحة.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Alfacalcidol هي (ترجمة غير رسمية): «ناهض لمستقبل فيتامين D». النص الأصلي بالإنجليزية: \"Vitamin D receptor agonist\" ([ChEMBL CHEMBL1601669 (alfacalcidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1601669)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -42201,7 +42201,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل الأصلية.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Ataluren هي (ترجمة غير رسمية): «مُعدِّل الريبوسوم 80S». النص الأصلي بالإنجليزية: \"80S Ribosome modulator\" ([ChEMBL CHEMBL256997 (ataluren): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL256997)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -42280,7 +42280,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل في قاعدة البيانات.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Atosiban هي (ترجمة غير رسمية): «مضاد لمستقبلات الأوكسيتوسين». النص الأصلي بالإنجليزية: \"Oxytocin receptor antagonist\" ([ChEMBL CHEMBL382301 (atosiban): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL382301)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -42305,7 +42305,7 @@
    "action": "mechanism",
    "claim": "وبيانات آلية العمل التفصيلية غير متوفرة حالياً في البيانات المجمّعة، لذا فإن هذا الوصف مبني على المعرفة العامة بفئة الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Avatrombopag هي (ترجمة غير رسمية): «ناهض مستقبل الثرومبوبويتين». النص الأصلي بالإنجليزية: \"Thrombopoietin receptor agonist\" ([ChEMBL CHEMBL2103883 (avatrombopag): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2103883)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -42411,7 +42411,7 @@
    "action": "mechanism",
    "claim": "حاليًا لا تتوفر بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Bacitracin هي (ترجمة غير رسمية): «مثبط بيروفوسفات C55-إيزوبرينيل». النص الأصلي بالإنجليزية: \"C55-isoprenyl pyrophosphate inhibitor\" ([ChEMBL CHEMBL1200558 (bacitracin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200558)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -42652,7 +42652,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Bictegravir هي (ترجمة غير رسمية): «مثبط إنزيم الإنتغراز لفيروس العوز المناعي البشري من النمط 1». النص الأصلي بالإنجليزية: \"Human immunodeficiency virus type 1 integrase inhibitor\" ([ChEMBL CHEMBL3989866 (bictegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989866)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -42839,7 +42839,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل الأصلية غير متوفرة حاليًا.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Bromazepam هي (ترجمة غير رسمية): «مُعدِّل تفارغي إيجابي للوحيدة الفرعية ألفا-2 لمستقبل GABA». النص الأصلي بالإنجليزية: \"GABA receptor alpha-2 subunit positive allosteric modulator\" ([ChEMBL CHEMBL277062 (bromazepam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL277062)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -43242,7 +43242,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Carbetocin هي (ترجمة غير رسمية): «ناهض لمستقبلات الأوكسيتوسين». النص الأصلي بالإنجليزية: \"Oxytocin receptor agonist\" ([ChEMBL CHEMBL3301668 (carbetocin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3301668)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -43267,7 +43267,7 @@
    "action": "mechanism",
    "claim": "لم تتوفر بيانات تفصيلية عن آلية العمل ضمن البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Carbimazole هي (ترجمة غير رسمية): «مثبط بيروكسيداز الغدة الدرقية». النص الأصلي بالإنجليزية: \"Thyroid peroxidase inhibitor\" ([ChEMBL CHEMBL508102 (carbimazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL508102)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -43346,7 +43346,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متاحة حاليًا.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Catridecacog هي (ترجمة غير رسمية): «بروتين خارجي المنشأ لعامل التخثر XIII». النص الأصلي بالإنجليزية: \"Coagulation factor XIII exogenous protein\" ([ChEMBL CHEMBL2108282 (catridecacog): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108282)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -43722,7 +43722,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية لهذا المركب غير متوفرة حالياً.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Chlorphenoxamine هي (ترجمة غير رسمية): «مضاد لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL2110774 (chlorphenoxamine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2110774)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -43774,7 +43774,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Cholecalciferol هي (ترجمة غير رسمية): «ناهض لمستقبل فيتامين D». النص الأصلي بالإنجليزية: \"Vitamin D receptor agonist\" ([ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -43826,7 +43826,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Cilastatin هي (ترجمة غير رسمية): «مثبط ثنائي الببتيداز الكلوي». النص الأصلي بالإنجليزية: \"Renal dipeptidase inhibitor\" ([ChEMBL CHEMBL766 (cilastatin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL766)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -43851,7 +43851,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Cilazapril هي (ترجمة غير رسمية): «مثبط الإنزيم المحوِّل للأنجيوتنسين». النص الأصلي بالإنجليزية: \"Angiotensin-converting enzyme inhibitor\" ([ChEMBL CHEMBL515606 (cilazapril): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL515606)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -43903,7 +43903,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Ciprofibrate هي (ترجمة غير رسمية): «ناهض لمستقبل ألفا المنشَّط بمُكاثِر البيروكسيسوم». النص الأصلي بالإنجليزية: \"Peroxisome proliferator-activated receptor alpha agonist\" ([ChEMBL CHEMBL557555 (ciprofibrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL557555)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -44333,7 +44333,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متوفرة حاليًا.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Corifollitropin Alfa هي (ترجمة غير رسمية): «ناهض لمستقبل الهرمون المنبه للجريب». النص الأصلي بالإنجليزية: \"Follicle stimulating hormone receptor agonist\" ([ChEMBL CHEMBL2108185 (corifollitropin alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108185)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -44790,7 +44790,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Desogestrel هي (ترجمة غير رسمية): «ناهض لمستقبلات البروجستيرون». النص الأصلي بالإنجليزية: \"Progesterone receptor agonist\" ([ChEMBL CHEMBL1533 (desogestrel): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1533)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -45139,7 +45139,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل (MOA) غير متوفرة حالياً.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Docusate هي (ترجمة غير رسمية): «ملين خافض للتوتر السطحي». النص الأصلي بالإنجليزية: \"Surfactant laxative\" ([ChEMBL CHEMBL1477036 (docusate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1477036)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -45272,7 +45272,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمّعة.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Droperidol هي (ترجمة غير رسمية): «مضاد لمستقبل السيروتونين 2a (5-HT2a)؛ مضاد لمستقبلات الدوبامين الشبيهة بـ D2». النص الأصلي بالإنجليزية: \"Serotonin 2a (5-HT2a) receptor antagonist; D2-like dopamine receptor antagonist\" ([ChEMBL CHEMBL1108 (droperidol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1108)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -45432,7 +45432,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متوفرة حالياً.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Efmoroctocog Alfa هي (ترجمة غير رسمية): «بروتين خارجي المنشأ لعامل التخثر الثامن». النص الأصلي بالإنجليزية: \"Coagulation factor VIII exogenous protein\" ([ChEMBL CHEMBL4297945 (efmoroctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297945)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -45592,7 +45592,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Enflurane هي (ترجمة غير رسمية): «معدِّل إيجابي لمستقبل الغليسين (ألفا-1/بيتا)؛ مستقبل GABA-A؛ معدِّل إيجابي لقناة الأنيونات؛ فاتح لقناة البوتاسيوم من الفصيلة الفرعية K العضو 10؛ فاتح لقناة البوتاسيوم من الفصيلة الفرعية K العضو 18». النص الأصلي بالإنجليزية: \"Glycine receptor (alpha-1/beta) positive modulator; GABA-A receptor; anion channel positive modulator; Potassium channel subfamily K member 10 opener; Potassium channel subfamily K member 18 opener\" ([ChEMBL CHEMBL1257 (enflurane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -46076,7 +46076,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Etoricoxib هي (ترجمة غير رسمية): «مثبط إنزيم الأكسدة الحلقية-2». النص الأصلي بالإنجليزية: \"Cyclooxygenase-2 inhibitor\" ([ChEMBL CHEMBL416146 (etoricoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL416146)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -46290,7 +46290,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Fenoterol هي (ترجمة غير رسمية): «ناهض لمستقبل بيتا-2 الأدرينالي». النص الأصلي بالإنجليزية: \"Beta-2 adrenergic receptor agonist\" ([ChEMBL CHEMBL32800 (fenoterol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL32800)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -46639,7 +46639,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Flutamide هي (ترجمة غير رسمية): «مضاد لمستقبِل الأندروجين». النص الأصلي بالإنجليزية: \"Androgen Receptor antagonist\" ([ChEMBL CHEMBL806 (flutamide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL806)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -46826,7 +46826,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية مسجّلة عن آلية العمل في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Fusidic Acid هي (ترجمة غير رسمية): «مثبط عامل الاستطالة G». النص الأصلي بالإنجليزية: \"Elongation factor G inhibitor\" ([ChEMBL CHEMBL374975 (fusidic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL374975)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -46851,7 +46851,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل الدوائية غير متوفرة حاليًا.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Gadodiamide هي (ترجمة غير رسمية): «عامل تشخيصي». النص الأصلي بالإنجليزية: \"Diagnostic agent\" ([ChEMBL CHEMBL1200346 (gadodiamide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200346)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -47011,7 +47011,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Glecaprevir هي (ترجمة غير رسمية): «مثبّط إنزيم السيرين بروتياز NS3/NS4A لفيروس التهاب الكبد C». النص الأصلي بالإنجليزية: \"Hepatitis C virus serine protease, NS3/NS4A inhibitor\" ([ChEMBL CHEMBL3545363 (glecaprevir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545363)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -47495,7 +47495,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متوفرة حالياً.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Imidapril هي (ترجمة غير رسمية): «مثبط الإنزيم المحوِّل للأنجيوتنسين». النص الأصلي بالإنجليزية: \"Angiotensin-converting enzyme inhibitor\" ([ChEMBL CHEMBL317094 (imidapril): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL317094)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -48870,7 +48870,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات مفصلة عن آلية العمل في البيانات المجمّعة.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Lindane هي (ترجمة غير رسمية): «مُعدِّل تفارغي سلبي لمستقبلات GABA-A». النص الأصلي بالإنجليزية: \"GABA-A receptor negative allosteric modulator\" ([ChEMBL CHEMBL15891 (lindane): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL15891)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -48949,7 +48949,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل الأصلية.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Lonoctocog Alfa هي (ترجمة غير رسمية): «بروتين خارجي المنشأ لعامل التخثر الثامن». النص الأصلي بالإنجليزية: \"Coagulation factor VIII exogenous protein\" ([ChEMBL CHEMBL4594603 (lonoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594603)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -49001,7 +49001,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متوفرة حالياً.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Lopinavir هي (ترجمة غير رسمية): «مثبط بروتياز فيروس العوز المناعي البشري من النوع 1». النص الأصلي بالإنجليزية: \"Human immunodeficiency virus type 1 protease inhibitor\" ([ChEMBL CHEMBL729 (lopinavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL729)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -49809,7 +49809,7 @@
    "action": "mechanism",
    "claim": "تفصيلات آلية العمل غير متوفرة حالياً في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Minoxidil هي (ترجمة غير رسمية): «مستقبل السلفونيل يوريا 2، فاتح لـ Kir6.2». النص الأصلي بالإنجليزية: \"Sulfonylurea receptor 2, Kir6.2 opener\" ([ChEMBL CHEMBL802 (minoxidil): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL802)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -49861,7 +49861,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Moclobemide هي (ترجمة غير رسمية): «مثبط أكسيداز أحادي الأمين A». النص الأصلي بالإنجليزية: \"Monoamine oxidase A inhibitor\" ([ChEMBL CHEMBL86304 (moclobemide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL86304)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -49994,7 +49994,7 @@
    "action": "mechanism",
    "claim": "أما بيانات آلية العمل التفصيلية فغير متوفرة حالياً.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Moxonidine هي (ترجمة غير رسمية): «ناهض Nischarin». النص الأصلي بالإنجليزية: \"Nischarin agonist\" ([ChEMBL CHEMBL19236 (moxonidine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL19236)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -50370,7 +50370,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Norfloxacin هي (ترجمة غير رسمية): «مثبط التوبوإيزوميراز IV؛ مثبط جيراز DNA البكتيري». النص الأصلي بالإنجليزية: \"Topoisomerase IV inhibitor; Bacterial DNA gyrase inhibitor\" ([ChEMBL CHEMBL9 (norfloxacin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL9)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -50476,7 +50476,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل ضمن البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Obeticholic Acid هي (ترجمة غير رسمية): «ناهض لمستقبل الأحماض الصفراوية FXR». النص الأصلي بالإنجليزية: \"Bile acid receptor FXR agonist\" ([ChEMBL CHEMBL566315 (obeticholic acid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL566315)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -50609,7 +50609,7 @@
    "action": "mechanism",
    "claim": "أما بيانات آلية العمل الأصلية في الحقل المخصص فهي غير متوفرة حالياً.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Olaratumab هي (ترجمة غير رسمية): «مضاد مستقبل ألفا لعامل النمو المشتق من الصفائح الدموية». النص الأصلي بالإنجليزية: \"Platelet-derived growth factor receptor alpha antagonist\" ([ChEMBL CHEMBL1743049 (olaratumab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1743049)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -50904,7 +50904,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متوفرة حاليًا في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Palivizumab هي (ترجمة غير رسمية): «مثبط البروتين السكري الاندماجي F0». النص الأصلي بالإنجليزية: \"Fusion glycoprotein F0 inhibitor\" ([ChEMBL CHEMBL1201586 (palivizumab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201586)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -50983,7 +50983,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية (MOA) غير متوفرة حاليًا في البيانات المجمّعة.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Parecoxib هي (ترجمة غير رسمية): «مثبط إنزيم الأكسدة الحلقية-2». النص الأصلي بالإنجليزية: \"Cyclooxygenase-2 inhibitor\" ([ChEMBL CHEMBL1206690 (parecoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1206690)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -51251,7 +51251,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Pibrentasvir هي (ترجمة غير رسمية): «مثبط البروتين غير البنيوي 5A». النص الأصلي بالإنجليزية: \"Nonstructural protein 5A inhibitor\" ([ChEMBL CHEMBL3545123 (pibrentasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545123)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -51708,7 +51708,7 @@
    "action": "mechanism",
    "claim": "تتوفر حالياً بيانات تفصيلية عن آلية العمل غير متاحة.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Prothrombin هي (ترجمة غير رسمية): «الثرومبين بروتين خارجي المنشأ». النص الأصلي بالإنجليزية: \"Thrombin exogenous protein\" ([ChEMBL CHEMBL6068492 (prothrombin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6068492)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -52030,7 +52030,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمّعة.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Reboxetine هي (ترجمة غير رسمية): «مثبط ناقل النورإبينفرين». النص الأصلي بالإنجليزية: \"Norepinephrine transporter inhibitor\" ([ChEMBL CHEMBL14370 (reboxetine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL14370)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -52082,7 +52082,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل مسجّلة لهذا الدواء.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Relebactam هي (ترجمة غير رسمية): «مثبط بيتا-لاكتاماز SHV-1؛ مثبط بيتا-لاكتاماز TEM البكتيري؛ مثبط بيتا-لاكتاماز؛ مثبط بيتا-لاكتاماز KPC الحالّ للكاربابينيم». النص الأصلي بالإنجليزية: \"Beta-lactamase SHV-1 inhibitor; Bacterial beta-lactamase TEM inhibitor; Beta-lactamase inhibitor; Carbapenem-hydrolyzing beta-lactamase KPC inhibitor\" ([ChEMBL CHEMBL3301605 (relebactam): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3301605)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -52485,7 +52485,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل ضمن البيانات المجمّعة.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Roxadustat هي (ترجمة غير رسمية): «مثبّط إنزيم البرولين هيدروكسيلاز للعامل المُحرَّض بنقص الأكسجين». النص الأصلي بالإنجليزية: \"Hypoxia-inducible factor prolyl hydroxylase inhibitor\" ([ChEMBL CHEMBL2338329 (roxadustat): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2338329)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -52618,7 +52618,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Sebelipase Alfa هي (ترجمة غير رسمية): «إنزيم حالّ لإسترات الكوليسترول؛ إنزيم حالّ للدهون الثلاثية». النص الأصلي بالإنجليزية: \"Cholesterol ester hydrolytic enzyme; Triglyceride hydrolytic enzyme\" ([ChEMBL CHEMBL3039537 (sebelipase alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3039537)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -52805,7 +52805,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل في قاعدة البيانات المجمّعة لهذا التقرير، لكن هذه الآلية معروفة لهذه الفئة الدوائية.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Stavudine هي (ترجمة غير رسمية): «مثبط للمنتسخة العكسية لفيروس العوز المناعي البشري من النوع 1». النص الأصلي بالإنجليزية: \"Human immunodeficiency virus type 1 reverse transcriptase inhibitor\" ([ChEMBL CHEMBL991 (stavudine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL991)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -52830,7 +52830,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Streptokinase هي (ترجمة غير رسمية): «مُنشِّط البلازمينوجين». النص الأصلي بالإنجليزية: \"Plasminogen activator\" ([ChEMBL CHEMBL2108147 (streptokinase): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108147)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -52936,7 +52936,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمّعة لهذا التقرير.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Sulfamethoxazole هي (ترجمة غير رسمية): «مثبط لإنزيم ثنائي هيدروبتيروات سينثاز البكتيري». النص الأصلي بالإنجليزية: \"Bacterial dihydropteroate synthase inhibitor\" ([ChEMBL CHEMBL443 (sulfamethoxazole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL443)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -52961,7 +52961,7 @@
    "action": "mechanism",
    "claim": "كما أن بيانات آلية العمل التفصيلية غير متوفرة حاليًا في المصدر الرئيسي.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Sulpiride هي (ترجمة غير رسمية): «مضاد لمستقبلات الدوبامين D2». النص الأصلي بالإنجليزية: \"Dopamine D2 receptor antagonist\" ([ChEMBL CHEMBL26 (sulpiride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL26)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -53148,7 +53148,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Telaprevir هي (ترجمة غير رسمية): «مثبّط إنزيم السيرين بروتياز NS3/NS4A لفيروس التهاب الكبد C». النص الأصلي بالإنجليزية: \"Hepatitis C virus serine protease, NS3/NS4A inhibitor\" ([ChEMBL CHEMBL231813 (telaprevir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL231813)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -53960,7 +53960,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Triamterene هي (ترجمة غير رسمية): «حاصر لقناة الصوديوم الحساسة للأميلوريد، ENaC». النص الأصلي بالإنجليزية: \"Amiloride-sensitive sodium channel, ENaC blocker\" ([ChEMBL CHEMBL585 (triamterene): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL585)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -54066,7 +54066,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Turoctocog Alfa هي (ترجمة غير رسمية): «بروتين خارجي المنشأ لعامل التخثر الثامن». النص الأصلي بالإنجليزية: \"Coagulation factor VIII exogenous protein\" ([ChEMBL CHEMBL2108286 (turoctocog alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108286)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -54091,7 +54091,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Turoctocog Alfa Pegol هي (ترجمة غير رسمية): «بروتين خارجي المنشأ لعامل التخثر الثامن». النص الأصلي بالإنجليزية: \"Coagulation factor VIII exogenous protein\" ([ChEMBL CHEMBL5315071 (turoctocog alfa pegol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5315071)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -54143,7 +54143,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متوفرة حالياً.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Urofollitropin هي (ترجمة غير رسمية): «ناهض لمستقبل الهرمون المنبه للجريب». النص الأصلي بالإنجليزية: \"Follicle stimulating hormone receptor agonist\" ([ChEMBL CHEMBL1201520 (urofollitropin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201520)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -54303,7 +54303,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Velpatasvir هي (ترجمة غير رسمية): «مثبط البروتين غير البنيوي 5A». النص الأصلي بالإنجليزية: \"Nonstructural protein 5A inhibitor\" ([ChEMBL CHEMBL3545062 (velpatasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545062)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -54382,7 +54382,7 @@
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متوفرة حالياً.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Vidarabine هي (ترجمة غير رسمية): «مثبط بوليميراز الحمض النووي (DNA) لفيروس الهربس البشري 1». النص الأصلي بالإنجليزية: \"Human herpesvirus 1 DNA polymerase inhibitor\" ([ChEMBL CHEMBL1090 (vidarabine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1090)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -54434,7 +54434,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في قاعدة DrugBank.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Vildagliptin هي (ترجمة غير رسمية): «مثبّط ثنائي الببتيديل ببتيداز IV». النص الأصلي بالإنجليزية: \"Dipeptidyl peptidase IV inhibitor\" ([ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -54594,7 +54594,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمّعة.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Voxilaprevir هي (ترجمة غير رسمية): «مثبّط إنزيم السيرين بروتياز NS3/NS4A لفيروس التهاب الكبد C». النص الأصلي بالإنجليزية: \"Hepatitis C virus serine protease, NS3/NS4A inhibitor\" ([ChEMBL CHEMBL3707372 (voxilaprevir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3707372)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -68122,26 +68122,55 @@
    "file": "ethinylestradiol.md",
    "action": "mechanism",
    "claim": "آلية العمل التفصيلية لهذا الدواء غير متوفرة حاليًا في البيانات المجمّعة لهذا التقرير.",
-   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ norgestimate and ethinyl estradiol (مستحضر مركب يحتوي على Ethinylestradiol) (ترجمة غير رسمية): «في حين أن تركيبة الإيثينيل إستراديول والنورجستيمات تزيد من الغلوبولين الرابط للهرمونات الجنسية (SHBG) وتخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب في الوجه لدى النساء الأصحاء في غير ذلك المصابات بهذه الحالة الجلدية لم تثبت بعد.» النص الأصلي بالإنجليزية: \"While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.\" ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923)، إصدار 2026-10-12؛ تاريخ الاطلاع 2026-12-01).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Ethinylestradiol هي (ترجمة غير رسمية): «ناهض لمستقبل الإستروجين ألفا». النص الأصلي بالإنجليزية: \"Estrogen receptor alpha agonist\" ([ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，美國 FDA 仿單只有複方（norgestimate／ethinyl estradiol），其 12.1 只講複方與痤瘡的關係、不是本藥作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923",
+     "title": "ChEMBL CHEMBL691 (ethinyl estradiol): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL691",
      "accessed": "2026-12-01",
-     "excerpt": "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.",
-     "label_version": "2026-10-12",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "1f8b9aad-f31f-4cda-861d-c08a977fc923",
-     "translation": "في حين أن تركيبة الإيثينيل إستراديول والنورجستيمات تزيد من الغلوبولين الرابط للهرمونات الجنسية (SHBG) وتخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب في الوجه لدى النساء الأصحاء في غير ذلك المصابات بهذه الحالة الجلدية لم تثبت بعد.",
+     "excerpt": "Estrogen receptor alpha agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL691",
+     "translation": "ناهض لمستقبل الإستروجين ألفا",
      "translation_lang": "ar",
      "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
    "checked": "2026-12-01",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "sa-moa-20261201-ethinylestradiol-1",
+     "drug": "ethinylestradiol",
+     "file": "ethinylestradiol.md",
+     "action": "mechanism",
+     "claim": "آلية العمل التفصيلية لهذا الدواء غير متوفرة حاليًا في البيانات المجمّعة لهذا التقرير.",
+     "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ norgestimate and ethinyl estradiol (مستحضر مركب يحتوي على Ethinylestradiol) (ترجمة غير رسمية): «في حين أن تركيبة الإيثينيل إستراديول والنورجستيمات تزيد من الغلوبولين الرابط للهرمونات الجنسية (SHBG) وتخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب في الوجه لدى النساء الأصحاء في غير ذلك المصابات بهذه الحالة الجلدية لم تثبت بعد.» النص الأصلي بالإنجليزية: \"While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.\" ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923)، إصدار 2026-10-12؛ تاريخ الاطلاع 2026-12-01).",
+     "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923",
+       "accessed": "2026-12-01",
+       "excerpt": "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.",
+       "label_version": "2026-10-12",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "1f8b9aad-f31f-4cda-861d-c08a977fc923",
+       "translation": "في حين أن تركيبة الإيثينيل إستراديول والنورجستيمات تزيد من الغلوبولين الرابط للهرمونات الجنسية (SHBG) وتخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب في الوجه لدى النساء الأصحاء في غير ذلك المصابات بهذه الحالة الجلدية لم تثبت بعد.",
+       "translation_lang": "ar",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-12-01",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "美國只有複方仿單，節錄的 12.1 句子講的是複方與痤瘡改善的關係、不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不留待決事項）"
+    }
+   ]
   },
   {
    "id": "sa-moa-20261201-magnesium_sulfate-1",
@@ -68258,7 +68287,7 @@
    "action": "mechanism",
    "claim": "ولا تتوفر حاليًا بيانات تفصيلية رسمية عن آلية العمل من مصدر مرجعي، والمعلومات هنا مستمدة من البيانات الدوائية والتحليل الآلي.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Tropisetron هي (ترجمة غير رسمية): «مضاد مستقبلات السيروتونين 3 (5-HT3)». النص الأصلي بالإنجليزية: \"Serotonin 3 (5-HT3) receptor antagonist\" ([ChEMBL CHEMBL56564 (tropisetron): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL56564)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
@@ -68283,7 +68312,7 @@
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل.",
    "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Zalcitabine هي (ترجمة غير رسمية): «مثبط المنتسخة العكسية لفيروس العوز المناعي البشري من النوع 1». النص الأصلي بالإنجليزية: \"Human immunodeficiency virus type 1 reverse transcriptase inhibitor\" ([ChEMBL CHEMBL853 (zalcitabine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL853)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
    "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {

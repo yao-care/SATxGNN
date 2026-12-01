@@ -143,7 +143,7 @@ predicted_indications: ["migraine disorder", "migraine with brainstem aura", "at
 |------|------|------|------|
 | 2026-11-06 | حُذف: «نظرًا لإلغاء جميع التراخيص الحالية» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-12-01 | «- يُسوَّق الدواء في السعودية، ولديه ترخيصان ساريان من أصل ترخيصين، ونص» ← «- نص» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
-| 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL56564 (tropisetron): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL56564) |
+| 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL56564 (tropisetron): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL56564) |
 
 <!-- review:end log -->
 
