@@ -98,7 +98,13 @@ predicted_indications: ["hepatitis B virus infection", "HIV infectious disease",
 
 <!-- licenses:end -->
 
-الترخيص الوحيد (للشركة المصنعة Abbott Laboratories Fournier (Laboratories) Ireland Ltd) في حالة **ساري**.
+الشركة المصنعة للترخيص المدرج: Abbott Laboratories Fournier (Laboratories) Ireland Ltd؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.
+
+<!-- review:begin sa-lic-20261201s-pibrentasvir-1 -->
+
+> **تصحيح بعد المراجعة (2026-12-01)**: كان النص الأصلي: «الترخيص الوحيد (للشركة المصنعة Abbott Laboratories Fournier (Laboratories) Ireland Ltd) في حالة **ساري**.» حُذفت الأعداد والحالات الثابتة للتراخيص (مراجعة 2026-12-01) لأنها تتغير مع التحديث الأسبوعي لبيانات الهيئة العامة للغذاء والدواء؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق. المصدر: [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data).
+
+<!-- review:end sa-lic-20261201s-pibrentasvir-1 -->
 
 ---
 
@@ -148,6 +154,7 @@ predicted_indications: ["hepatitis B virus infection", "HIV infectious disease",
 | 2026-11-06 | حُذف: «ليس للمنتج ترخيص ساري في السعودية حالياً» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-06 | حُذف: «(إلغاء الترخيص) وأسبابه» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL3545123 (pibrentasvir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545123) |
+| 2026-12-01 | «الترخيص الوحيد (للشركة المصنعة Abbott Laboratories Fournier (Laboratories) Ireland Ltd) في…» ← «الشركة المصنعة للترخيص المدرج: Abbott Laboratories Fournier (Laboratories) Ireland Ltd؛ ال…» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 
 <!-- review:end log -->
 

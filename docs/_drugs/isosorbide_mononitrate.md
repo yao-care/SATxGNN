@@ -11,6 +11,12 @@ monitor_inn: "ISOSORBIDE MONONITRATE"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "alopecia", "isolated genetic hair shaft abnormality", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "pulmonary arterial hypertension"]
 ---
 
+<!-- review:begin sa-lic-20261201s-isosorbide_mononitrate-1 -->
+
+> **تصحيح بعد المراجعة (2026-12-01)**: كان النص الأصلي: «، إذ يوجد ترخيص واحد ساري من أصل ترخيص واحد والدواء مسوّق.» حُذفت الأعداد والحالات الثابتة للتراخيص (مراجعة 2026-12-01) لأنها تتغير مع التحديث الأسبوعي لبيانات الهيئة العامة للغذاء والدواء؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق. المصدر: [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data).
+
+<!-- review:end sa-lic-20261201s-isosorbide_mononitrate-1 -->
+
 # Isosorbide Mononitrate
 {: .fs-9 }
 
@@ -129,7 +135,7 @@ predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis 
 **للمضي قدمًا يلزم:**
 - استكمال بيانات آلية العمل (MOA) من DrugBank.
 - الحصول على نشرة الدواء المعتمدة من SFDA وتحليل التحذيرات وموانع الاستعمال (فجوة حاسمة تمنع الانتقال إلى مرحلة تقييم السلامة).
-- توضيح الوضع التنظيمي الحالي للدواء في السعودية والاستطبابات الأصلية، إذ يوجد ترخيص واحد ساري من أصل ترخيص واحد والدواء مسوّق.
+- توضيح الوضع التنظيمي الحالي للدواء في السعودية والاستطبابات الأصلية.
 - إجراء مراجعة منهجية للأدبيات حول النترات العضوية في ارتفاع ضغط الدم الرئوي، وتقييم الجدوى (التحمّل، هبوط الضغط، التداخل مع مثبطات PDE5).
 - التحقق من توافق طرق الإعطاء والأشكال الدوائية مع أي استطباب جديد مقترح.
 
@@ -143,6 +149,7 @@ predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis 
 |------|------|------|------|
 | 2026-11-06 | حُذف: «والترخيص المحلي الوحيد ملغى» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: isosorbide mononitrate prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=86be0e85-5337-bee4-e053-2a91aa0a8158) |
+| 2026-12-01 | «، إذ يوجد ترخيص واحد ساري من أصل ترخيص واحد والدواء مسوّق.» ← «.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 
 <!-- review:end log -->
 

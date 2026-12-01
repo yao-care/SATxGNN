@@ -11,6 +11,12 @@ monitor_inn: "NICERGOLINE"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "benign prostatic hyperplasia (disease)", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder"]
 ---
 
+<!-- review:begin sa-lic-20261201s-nicergoline-1 -->
+
+> **تصحيح بعد المراجعة (2026-12-01)**: كان النص الأصلي: «، كما أن الدواء لا يحمل حاليًا ترخيصًا ساريًا في السعودية.» حُذفت الأعداد والحالات الثابتة للتراخيص (مراجعة 2026-12-01) لأنها تتغير مع التحديث الأسبوعي لبيانات الهيئة العامة للغذاء والدواء؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق. المصدر: [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data).
+
+<!-- review:end sa-lic-20261201s-nicergoline-1 -->
+
 # Nicergoline
 {: .fs-9 }
 
@@ -126,7 +132,7 @@ predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis 
 **القرار: Hold (إيقاف مؤقت)** للتنبؤ الأول (فرط الشعر).
 
 **المبررات:**
-- التنبؤ قائم على النموذج الحاسوبي فقط (L5) دون أي تجارب أو منشورات أو رابط آلية معقول، كما أن الدواء لا يحمل حاليًا ترخيصًا ساريًا في السعودية.
+- التنبؤ قائم على النموذج الحاسوبي فقط (L5) دون أي تجارب أو منشورات أو رابط آلية معقول.
 - الشقيقة (L4، توصية: سؤال بحثي) هي الاتجاه الأقوى نسبيًا، لكن أدلتها قديمة وغير مباشرة وتحتاج إلى تجارب مضبوطة حديثة.
 
 **للمضي قدمًا يلزم ما يلي:**
@@ -152,6 +158,7 @@ predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis 
 |------|------|------|------|
 | 2026-11-06 | حُذف: «كلا الترخيصين ملغى، ولا يوجد حاليًا أي ترخيص ساري» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-06 | حُذف: «تقييم الجدوى التنظيمية في ضوء إلغاء التراخيص الحالية» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
+| 2026-12-01 | «، كما أن الدواء لا يحمل حاليًا ترخيصًا ساريًا في السعودية.» ← «.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 
 <!-- review:end log -->
 

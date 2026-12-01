@@ -11,6 +11,12 @@ monitor_inn: "Raltegravir"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 ---
 
+<!-- review:begin sa-lic-20261201s-raltegravir-1 -->
+
+> **تصحيح بعد المراجعة (2026-12-01)**: كان النص الأصلي: «، كما أن الدواء لا يحمل ترخيصاً ساري المفعول في السعودية.» حُذفت الأعداد والحالات الثابتة للتراخيص (مراجعة 2026-12-01) لأنها تتغير مع التحديث الأسبوعي لبيانات الهيئة العامة للغذاء والدواء؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق. المصدر: [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data).
+
+<!-- review:end sa-lic-20261201s-raltegravir-1 -->
+
 # Raltegravir
 {: .fs-9 }
 
@@ -119,7 +125,7 @@ predicted_indications: ["simian immunodeficiency virus infection", "feline acqui
 **القرار: Hold (التوقف / الانتظار)**
 
 **المبررات:**
-- مؤشر SIV مرض في نموذج حيواني وليس مؤشراً بشرياً، والأدلة المتوفرة ما قبل سريرية فقط (مستوى L4) دون أي تجربة سريرية، كما أن الدواء لا يحمل ترخيصاً ساري المفعول في السعودية.
+- مؤشر SIV مرض في نموذج حيواني وليس مؤشراً بشرياً، والأدلة المتوفرة ما قبل سريرية فقط (مستوى L4) دون أي تجربة سريرية.
 - المؤشران الآخران المتوقعان يدعمان قرار الانتظار: متلازمة نقص المناعة المكتسب لدى القطط (مؤشر بيطري، درجة 0.9978، مستوى L5، دون أدلة)، واضطراب عصبي نمائي نادر (درجة 0.9977، مستوى L5، دون رابط آلي واضح، ويُرجَّح أنه نتيجة زائفة من الرسم المعرفي).
 
 **للمضي قدماً يلزم ما يلي:**
@@ -145,6 +151,7 @@ predicted_indications: ["simian immunodeficiency virus infection", "feline acqui
 |------|------|------|------|
 | 2026-11-06 | حُذف: «الملغى» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Isentress (raltegravir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e659505-c902-4906-9461-1cc83e2236d2) |
+| 2026-12-01 | «، كما أن الدواء لا يحمل ترخيصاً ساري المفعول في السعودية.» ← «.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 
 <!-- review:end log -->
 
