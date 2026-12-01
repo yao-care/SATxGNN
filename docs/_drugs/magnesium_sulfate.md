@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 8
 monitor_inn: "MAGNESIUM SULFATE"
 predicted_indications: ["thrombotic disease", "pharyngitis", "nasal cavity disease", "psychotic disorder", "acute laryngopharyngitis", "headache disorder", "trigeminal autonomic cephalalgia", "treatment-refractory schizophrenia"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Magnesium Sulfate: الاستطباب الجديد المتوقع مرض الجلطات (thrombotic disease) (مستوى الدليل L3). المنتجات المسجلة لدى SFDA: 4 (السارية: 4)"
 ---
 
@@ -54,7 +54,7 @@ description: "Magnesium Sulfate: الاستطباب الجديد المتوقع 
 
 ## لماذا يبدو هذا التنبؤ معقولاً؟
 
-لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء. المعروف أن المغنيسيوم أيون يعمل مضادّاً للكالسيوم ويؤثر في إفراز الكاتيكولامينات. ويدعم ذلك أن الدراسات الحيوانية أظهرت أن حقن كبريتات المغنيسيوم قلّل ترسّب الصفائح الدموية وتكوّن الخثرة بعد إصابة الشريان.
+وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Magnesium Sulfate (ترجمة غير رسمية): «يمنع المغنيسيوم النوبات الاختلاجية لدى المريضات المصابات بمقدمات الارتعاج ويسيطر على النوبات الاختلاجية لدى المريضات المصابات بالارتعاج عن طريق حجب النقل العصبي العضلي وتقليل كمية الأسيتيل كولين المتحررة عند الصفيحة الانتهائية بفعل النبضة العصبية الحركية. وللمغنيسيوم تأثير مثبط على الجهاز العصبي المركزي.» النص الأصلي بالإنجليزية: "Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system." ([DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a)، إصدار 2026-09-30؛ تاريخ الاطلاع 2026-12-01). المعروف أن المغنيسيوم أيون يعمل مضادّاً للكالسيوم ويؤثر في إفراز الكاتيكولامينات. ويدعم ذلك أن الدراسات الحيوانية أظهرت أن حقن كبريتات المغنيسيوم قلّل ترسّب الصفائح الدموية وتكوّن الخثرة بعد إصابة الشريان.
 
 لذلك فالارتباط الآلي بتخثر الدم مقبول من الناحية النظرية. غير أن التجربة السريرية الوحيدة تتناول فرفرية نقص الصفيحات الخثارية في العناية المركزة، وهي نوع ضيق من أمراض التخثر. أما الدراسات الأخرى فمعظمها حيواني أو تجريبي صغير، ولذلك لا يمكم تعميم النتائج على مرض الجلطات عامةً.
 
@@ -136,11 +136,12 @@ description: "Magnesium Sulfate: الاستطباب الجديد المتوقع 
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-12-01 | «الدواء مسوَّق، وتتوفر له أربعة تراخيص سارية لمنتجات أحادية المكوّن:» ← «التراخيص المدرجة لهذا الدواء لمنتجات أحادية المكوّن؛ الأعداد الحالية للتراخيص وحالاتها في …» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a) |
 
 <!-- review:end log -->
 

@@ -68061,6 +68061,245 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "sa-moa-20261201-arginine-1",
+   "drug": "arginine",
+   "file": "arginine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل (MOA) في المصدر المعتمد.",
+   "replacement": "وفقًا لقسم «Clinical Pharmacology» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Arginine (ترجمة غير رسمية): «يُحدث التسريب الوريدي لـ R-Gene ® 10 في كثير من الأحيان ارتفاعًا ملحوظًا في مستوى هرمون النمو البشري (HGH) في البلازما لدى الأشخاص ذوي الوظيفة النخامية السليمة. وعادةً ما يكون هذا الارتفاع منخفضًا أو غائبًا لدى المرضى الذين يعانون من اختلال في هذه الوظيفة.» النص الأصلي بالإنجليزية: \"Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function.\" ([DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12)، إصدار 2024-04-02؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: R-Gene (arginine hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6accf33f-9841-4327-8923-93c42020ef12",
+     "accessed": "2026-12-01",
+     "excerpt": "Intravenous infusion of R-Gene ® 10 often induces a pronounced rise in the plasma level of human growth hormone (HGH) in subjects with intact pituitary function. This rise is usually diminished or absent in patients with impairment of this function.",
+     "label_version": "2024-04-02",
+     "section": "Clinical Pharmacology",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "6accf33f-9841-4327-8923-93c42020ef12",
+     "translation": "يُحدث التسريب الوريدي لـ R-Gene ® 10 في كثير من الأحيان ارتفاعًا ملحوظًا في مستوى هرمون النمو البشري (HGH) في البلازما لدى الأشخاص ذوي الوظيفة النخامية السليمة. وعادةً ما يكون هذا الارتفاع منخفضًا أو غائبًا لدى المرضى الذين يعانون من اختلال في هذه الوظيفة.",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-calcipotriol-1",
+   "drug": "calcipotriol",
+   "file": "calcipotriol.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمّعة.",
+   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Calcipotriol (ترجمة غير رسمية): «الكالسيبوتريين هو نظير اصطناعي لفيتامين D3 يتمتع بألفة ارتباط بالمستقبلات مماثلة لتلك الخاصة بفيتامين D3 الطبيعي. ومع ذلك، فإن آلية التأثير الدقيقة التي تسهم في الفعالية السريرية في علاج الصدفية غير معروفة.» النص الأصلي بالإنجليزية: \"Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown.\" ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe)، إصدار 2024-05-09؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe",
+     "accessed": "2026-12-01",
+     "excerpt": "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown.",
+     "label_version": "2024-05-09",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe",
+     "translation": "الكالسيبوتريين هو نظير اصطناعي لفيتامين D3 يتمتع بألفة ارتباط بالمستقبلات مماثلة لتلك الخاصة بفيتامين D3 الطبيعي. ومع ذلك، فإن آلية التأثير الدقيقة التي تسهم في الفعالية السريرية في علاج الصدفية غير معروفة.",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-ethinylestradiol-1",
+   "drug": "ethinylestradiol",
+   "file": "ethinylestradiol.md",
+   "action": "mechanism",
+   "claim": "آلية العمل التفصيلية لهذا الدواء غير متوفرة حاليًا في البيانات المجمّعة لهذا التقرير.",
+   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ norgestimate and ethinyl estradiol (مستحضر مركب يحتوي على Ethinylestradiol) (ترجمة غير رسمية): «في حين أن تركيبة الإيثينيل إستراديول والنورجستيمات تزيد من الغلوبولين الرابط للهرمونات الجنسية (SHBG) وتخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب في الوجه لدى النساء الأصحاء في غير ذلك المصابات بهذه الحالة الجلدية لم تثبت بعد.» النص الأصلي بالإنجليزية: \"While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.\" ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923)، إصدار 2026-10-12؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923",
+     "accessed": "2026-12-01",
+     "excerpt": "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.",
+     "label_version": "2026-10-12",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "1f8b9aad-f31f-4cda-861d-c08a977fc923",
+     "translation": "في حين أن تركيبة الإيثينيل إستراديول والنورجستيمات تزيد من الغلوبولين الرابط للهرمونات الجنسية (SHBG) وتخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب في الوجه لدى النساء الأصحاء في غير ذلك المصابات بهذه الحالة الجلدية لم تثبت بعد.",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-magnesium_sulfate-1",
+   "drug": "magnesium_sulfate",
+   "file": "magnesium_sulfate.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء.",
+   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Magnesium Sulfate (ترجمة غير رسمية): «يمنع المغنيسيوم النوبات الاختلاجية لدى المريضات المصابات بمقدمات الارتعاج ويسيطر على النوبات الاختلاجية لدى المريضات المصابات بالارتعاج عن طريق حجب النقل العصبي العضلي وتقليل كمية الأسيتيل كولين المتحررة عند الصفيحة الانتهائية بفعل النبضة العصبية الحركية. وللمغنيسيوم تأثير مثبط على الجهاز العصبي المركزي.» النص الأصلي بالإنجليزية: \"Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system.\" ([DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a)، إصدار 2026-09-30؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Magnesium Sulfate In Dextrose (magnesium sulfate) prescribing information, WG Critical Care, LLC",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fc5d7e38-c05c-4219-a4b2-2488a7da044a",
+     "accessed": "2026-12-01",
+     "excerpt": "Magnesium prevents seizures in patients with preeclampsia and controls seizures in patients with eclampsia by blocking neuromuscular transmission and decreasing the amount of acetylcholine liberated at the end plate by the motor nerve impulse. Magnesium has a depressant effect on the central nervous system.",
+     "label_version": "2026-09-30",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "fc5d7e38-c05c-4219-a4b2-2488a7da044a",
+     "translation": "يمنع المغنيسيوم النوبات الاختلاجية لدى المريضات المصابات بمقدمات الارتعاج ويسيطر على النوبات الاختلاجية لدى المريضات المصابات بالارتعاج عن طريق حجب النقل العصبي العضلي وتقليل كمية الأسيتيل كولين المتحررة عند الصفيحة الانتهائية بفعل النبضة العصبية الحركية. وللمغنيسيوم تأثير مثبط على الجهاز العصبي المركزي.",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-perindopril-1",
+   "drug": "perindopril",
+   "file": "perindopril.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
+   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Perindopril (ترجمة غير رسمية): «بيريندوبريل إربومين هو دواء أولي للبيريندوبريلات، الذي يثبط ACE لدى البشر والحيوانات. ويُعتقد أن الآلية التي يخفض من خلالها البيريندوبريلات ضغط الدم هي في المقام الأول تثبيط نشاط ACE.» النص الأصلي بالإنجليزية: \"Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity.\" ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef)، إصدار 2024-03-13؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef",
+     "accessed": "2026-12-01",
+     "excerpt": "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity.",
+     "label_version": "2024-03-13",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "87768fbf-7c63-47da-8925-0316f343d6ef",
+     "translation": "بيريندوبريل إربومين هو دواء أولي للبيريندوبريلات، الذي يثبط ACE لدى البشر والحيوانات. ويُعتقد أن الآلية التي يخفض من خلالها البيريندوبريلات ضغط الدم هي في المقام الأول تثبيط نشاط ACE.",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-potassium_chloride-1",
+   "drug": "potassium_chloride",
+   "file": "potassium_chloride.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
+   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Potassium Chloride (ترجمة غير رسمية): «أيون البوتاسيوم (K + ) هو الكاتيون الرئيسي داخل الخلايا في معظم أنسجة الجسم. وتشارك أيونات البوتاسيوم في عدد من العمليات الفيزيولوجية الأساسية بما في ذلك الحفاظ على التوتر داخل الخلايا؛ ونقل النبضات العصبية؛ وانقباض العضلة القلبية والهيكلية والملساء؛ والحفاظ على الوظيفة الكلوية الطبيعية.» النص الأصلي بالإنجليزية: \"The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function.\" ([DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514)، إصدار 2026-11-03؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Potassium Chloride Extended-Release (potassium chloride) prescribing information, Bryant Ranch Prepack",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bae6f0f-58ca-490f-a725-8ec4bc6ba514",
+     "accessed": "2026-12-01",
+     "excerpt": "The potassium ion (K + ) is the principal intracellular cation of most body tissues. Potassium ions participate in a number of essential physiological processes including the maintenance of intracellular tonicity; the transmission of nerve impulse; the contraction of cardiac, skeletal and smooth muscle; and the maintenance of normal renal function.",
+     "label_version": "2026-11-03",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "8bae6f0f-58ca-490f-a725-8ec4bc6ba514",
+     "translation": "أيون البوتاسيوم (K + ) هو الكاتيون الرئيسي داخل الخلايا في معظم أنسجة الجسم. وتشارك أيونات البوتاسيوم في عدد من العمليات الفيزيولوجية الأساسية بما في ذلك الحفاظ على التوتر داخل الخلايا؛ ونقل النبضات العصبية؛ وانقباض العضلة القلبية والهيكلية والملساء؛ والحفاظ على الوظيفة الكلوية الطبيعية.",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-sodium_sulfate-1",
+   "drug": "sodium_sulfate",
+   "file": "sodium_sulfate.md",
+   "action": "mechanism",
+   "claim": "تتوفر حالياً بيانات تفصيلية عن آلية العمل غير متاحة.",
+   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate (مستحضر مركب يحتوي على Sodium Sulfate) (ترجمة غير رسمية): «يتمثل نمط التأثير الأساسي في التأثير الأسموزي للبولي إيثيلين غليكول 3350 وكبريتات الصوديوم وكلوريد الصوديوم وكلوريد البوتاسيوم وأسكوربات الصوديوم وحمض الأسكوربيك، والتي تُحدث تأثيرًا مُليّنًا.» النص الأصلي بالإنجليزية: \"The primary mode of action is osmotic action of polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, sodium ascorbate, and ascorbic acid, which induce a laxative effect.\" ([DailyMed: Moviprep (polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate) prescribing information, Salix Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ff46193-2a3b-4de0-9572-775dda8cd8b2)، إصدار 2025-10-31؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Moviprep (polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate) prescribing information, Salix Pharmaceuticals, Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ff46193-2a3b-4de0-9572-775dda8cd8b2",
+     "accessed": "2026-12-01",
+     "excerpt": "The primary mode of action is osmotic action of polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, sodium ascorbate, and ascorbic acid, which induce a laxative effect.",
+     "label_version": "2025-10-31",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "8ff46193-2a3b-4de0-9572-775dda8cd8b2",
+     "translation": "يتمثل نمط التأثير الأساسي في التأثير الأسموزي للبولي إيثيلين غليكول 3350 وكبريتات الصوديوم وكلوريد الصوديوم وكلوريد البوتاسيوم وأسكوربات الصوديوم وحمض الأسكوربيك، والتي تُحدث تأثيرًا مُليّنًا.",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-tropisetron-1",
+   "drug": "tropisetron",
+   "file": "tropisetron.md",
+   "action": "mechanism",
+   "claim": "ولا تتوفر حاليًا بيانات تفصيلية رسمية عن آلية العمل من مصدر مرجعي، والمعلومات هنا مستمدة من البيانات الدوائية والتحليل الآلي.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Tropisetron هي (ترجمة غير رسمية): «مضاد مستقبلات السيروتونين 3 (5-HT3)». النص الأصلي بالإنجليزية: \"Serotonin 3 (5-HT3) receptor antagonist\" ([ChEMBL CHEMBL56564 (tropisetron): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL56564)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL56564 (tropisetron): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL56564",
+     "accessed": "2026-12-01",
+     "excerpt": "Serotonin 3 (5-HT3) receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL56564",
+     "translation": "مضاد مستقبلات السيروتونين 3 (5-HT3)",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-zalcitabine-1",
+   "drug": "zalcitabine",
+   "file": "zalcitabine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Zalcitabine هي (ترجمة غير رسمية): «مثبط المنتسخة العكسية لفيروس العوز المناعي البشري من النوع 1». النص الأصلي بالإنجليزية: \"Human immunodeficiency virus type 1 reverse transcriptase inhibitor\" ([ChEMBL CHEMBL853 (zalcitabine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL853)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL853 (zalcitabine): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL853",
+     "accessed": "2026-12-01",
+     "excerpt": "Human immunodeficiency virus type 1 reverse transcriptase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL853",
+     "translation": "مثبط المنتسخة العكسية لفيروس العوز المناعي البشري من النوع 1",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

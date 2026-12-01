@@ -5,7 +5,7 @@ parent: تنبؤ نموذجي فقط (L5)
 nav_order: 765
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Sodium Sulfate: الاستطباب الجديد المتوقع عسر الهضم (Dyspepsia) (مستوى الدليل L5). الاستطباب الأصلي: غير متوفر في بيانات التراخيص (المنتجان المرخّصان من نوع ملينات/تحضير…"
 monitor_inn: "sodium sulfate"
 predicted_indications: ["dyspepsia"]
@@ -58,7 +58,7 @@ predicted_indications: ["dyspepsia"]
 
 ## لماذا يُعد هذا التنبؤ معقولاً؟
 
-تتوفر حالياً بيانات تفصيلية عن آلية العمل غير متاحة. كبريتات الصوديوم ملين ملحي أسموزي يسحب الماء إلى لمعة الأمعاء، وهذا يربطها بالأعراض الهضمية بصورة غير مباشرة فقط.
+وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate (مستحضر مركب يحتوي على Sodium Sulfate) (ترجمة غير رسمية): «يتمثل نمط التأثير الأساسي في التأثير الأسموزي للبولي إيثيلين غليكول 3350 وكبريتات الصوديوم وكلوريد الصوديوم وكلوريد البوتاسيوم وأسكوربات الصوديوم وحمض الأسكوربيك، والتي تُحدث تأثيرًا مُليّنًا.» النص الأصلي بالإنجليزية: "The primary mode of action is osmotic action of polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, sodium ascorbate, and ascorbic acid, which induce a laxative effect." ([DailyMed: Moviprep (polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate) prescribing information, Salix Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ff46193-2a3b-4de0-9572-775dda8cd8b2)، إصدار 2025-10-31؛ تاريخ الاطلاع 2026-12-01). كبريتات الصوديوم ملين ملحي أسموزي يسحب الماء إلى لمعة الأمعاء، وهذا يربطها بالأعراض الهضمية بصورة غير مباشرة فقط.
 
 الدرجة العالية (0.9909) صادرة عن نموذج TxGNN (التعلم العميق)، وقد تعكس أوجه تشابه تعلمها النموذج بين أمراض ذات صلة، ولا تمثل دليلاً بيولوجياً. كما أن الأدلة المسترجعة لا تعزز هذا التنبؤ، إذ تتناول الأبحاث الثلاثة **كبريتات الديكستران الصوديوم (DSS)**، وهي مادة تُستخدم لإحداث التهاب القولون في النماذج الحيوانية، وهي مركب مختلف عن كبريتات الصوديوم وليست عاملاً علاجياً. لذلك لا يمكن اعتبارها دليلاً على فعالية كبريتات الصوديوم في عسر الهضم.
 
@@ -134,12 +134,13 @@ predicted_indications: ["dyspepsia"]
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-06 | حُذف: «في ظل إلغاء التراخيص» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-12-01 | «- يوجد ترخيصان ساريان من أصل ترخيصين في السعودية، والدواء مسوّق، ونشرة» ← «- نشرة» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Moviprep (polyethylene glycol 3350, sodium sulfate, sodium chloride, potassium chloride, ascorbic acid, sodium ascorbate) prescribing information, Salix Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8ff46193-2a3b-4de0-9572-775dda8cd8b2) |
 
 <!-- review:end log -->
 

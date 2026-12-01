@@ -5,7 +5,7 @@ parent: تنبؤ نموذجي فقط (L5)
 nav_order: 646
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "perindopril"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism", "Braddock syndrome"]
 description: "Perindopril: الاستطباب الجديد المتوقع Malignant hypertensive renal disease (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 20 على الأقل"
@@ -59,7 +59,7 @@ description: "Perindopril: الاستطباب الجديد المتوقع Malign
 
 ## لماذا يُعدّ هذا التنبؤ معقولاً؟
 
-لا تتوفر حالياً بيانات تفصيلية عن آلية العمل. بناءً على المعلومات المعروفة، بيريندوبريل مثبّط للإنزيم المحوّل للأنجيوتنسين، وقد ثبتت فعاليته في ارتفاع ضغط الدم، ومن الناحية الآلية قد يكون مناسباً لاعتلال الكلى الناتج عن ارتفاع ضغط الدم الخبيث.
+وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Perindopril (ترجمة غير رسمية): «بيريندوبريل إربومين هو دواء أولي للبيريندوبريلات، الذي يثبط ACE لدى البشر والحيوانات. ويُعتقد أن الآلية التي يخفض من خلالها البيريندوبريلات ضغط الدم هي في المقام الأول تثبيط نشاط ACE.» النص الأصلي بالإنجليزية: "Perindopril erbumine is a pro-drug for perindoprilat, which inhibits ACE in human subjects and animals. The mechanism through which perindoprilat lowers blood pressure is believed to be primarily inhibition of ACE activity." ([DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef)، إصدار 2024-03-13؛ تاريخ الاطلاع 2026-12-01). بناءً على المعلومات المعروفة، بيريندوبريل مثبّط للإنزيم المحوّل للأنجيوتنسين، وقد ثبتت فعاليته في ارتفاع ضغط الدم، ومن الناحية الآلية قد يكون مناسباً لاعتلال الكلى الناتج عن ارتفاع ضغط الدم الخبيث.
 
 يرتبط ارتفاع ضغط الدم الخبيث المصحوب بإصابة كلوية بتنشيط واضح لمنظومة الرينين–أنجيوتنسين–الألدوستيرون (RAAS)، ولذلك فإن تثبيط ACE منطقي من الناحية الدوائية ويتسق مع الاستطباب الأصلي. غير أن هذا التنبؤ أقرب إلى امتداد للاستطباب القائم منه إلى إعادة توظيف حقيقية.
 
@@ -136,11 +136,12 @@ description: "Perindopril: الاستطباب الجديد المتوقع Malign
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-24 | «توضيح الوضع التنظيمي في المملكة (أسباب إلغاء التراخيص وإمكانية إعادة التسجيل).» ← «توضيح الوضع التنظيمي في المملكة.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: perindopril erbumine prescribing information, Aurobindo Pharma Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87768fbf-7c63-47da-8925-0316f343d6ef) |
 
 <!-- review:end log -->
 

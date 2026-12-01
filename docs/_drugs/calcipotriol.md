@@ -5,7 +5,7 @@ parent: أدلة متوسطة (L3-L4)
 nav_order: 134
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Calcipotriol: الاستطباب الجديد المتوقع التقرن الدهني (seborrheic keratosis) (مستوى الدليل L3). الاستطباب الأصلي: غير متوفر في بيانات التراخيص (نصوص المؤشرات فارغة)"
 monitor_inn: "calcipotriol"
 predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular keratosis", "vulvovaginitis", "vulvitis", "vulvar neoplasm", "ulceration of vulva", "vulvar squamous neoplasm", "postmenopausal atrophic vaginitis", "bone Paget disease", "breast fibrocystic disease"]
@@ -58,7 +58,7 @@ predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular kera
 
 ## لماذا يُعدّ هذا التنبؤ معقولاً؟
 
-لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمّعة. استناداً إلى المعرفة المتاحة، كالسيبوترايول نظير لفيتامين D3 ينشّط مستقبل فيتامين D في الخلايا الكيراتينية، فيثبّط فرط تكاثرها ويعزز تمايزها وموتها المبرمج (apoptosis).
+وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Calcipotriol (ترجمة غير رسمية): «الكالسيبوتريين هو نظير اصطناعي لفيتامين D3 يتمتع بألفة ارتباط بالمستقبلات مماثلة لتلك الخاصة بفيتامين D3 الطبيعي. ومع ذلك، فإن آلية التأثير الدقيقة التي تسهم في الفعالية السريرية في علاج الصدفية غير معروفة.» النص الأصلي بالإنجليزية: "Calcipotriene is a synthetic vitamin D3 analog that has a similar receptor binding affinity as natural vitamin D3. However, the exact mechanism of action contributing to the clinical efficacy in the treatment of psoriasis is unknown." ([DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe)، إصدار 2024-05-09؛ تاريخ الاطلاع 2026-12-01). استناداً إلى المعرفة المتاحة، كالسيبوترايول نظير لفيتامين D3 ينشّط مستقبل فيتامين D في الخلايا الكيراتينية، فيثبّط فرط تكاثرها ويعزز تمايزها وموتها المبرمج (apoptosis).
 
 الصدفية والتقرن الدهني كلاهما اضطراب في تكاثر الخلايا الكيراتينية في البشرة، وإن كان الأول التهابياً مناعياً والثاني ورماً حميداً شائعاً لدى كبار السن. ولذلك قد تنطبق الآلية نفسها، أي كبح التكاثر وتحفيز التمايز، على التقرن الدهني. وتقترح إحدى الدراسات اليابانية أن الفعالية ربما ترتبط بتحفيز الموت المبرمج.
 
@@ -152,13 +152,14 @@ predicted_indications: ["seborrheic keratosis", "vulvar inverted follicular kera
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-06 | حُذف: «توضيح أسباب إلغاء التراخيص المحلية وإمكانية توفر شكل موضعي مناسب» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-12-01 | «التراخيص الأربعة جميعها **سارية** (4 من 4)، والدواء مسوَّق في هذا البلد.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- التراخيص المحلية الأربعة جميعها سارية (4 من 4)، وبيانات» ← «- بيانات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Sorilux (calcipotriene) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=51f208d0-7b3f-44cc-8bed-92fa3d2e7bbe) |
 
 <!-- review:end log -->
 
