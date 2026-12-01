@@ -36892,31 +36892,59 @@
    "file": "abacavir.md",
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء ضمن البيانات المجمّعة لهذا التقرير.",
-   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ abacavir and lamivudine (مستحضر مركب يحتوي على Abacavir) (ترجمة غير رسمية): «أباكافير ولاميفودين عامل مضاد للفيروسات القهقرية ذو فعالية ضد HIV-1.» النص الأصلي بالإنجليزية: \"Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.\" ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c)، إصدار 2026-09-18؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Abacavir هي (ترجمة غير رسمية): «مثبط المنتسخة العكسية لفيروس العوز المناعي البشري من النوع 1». النص الأصلي بالإنجليزية: \"Human immunodeficiency virus type 1 reverse transcriptase inhibitor\" ([ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c",
-     "accessed": "2026-11-19",
-     "excerpt": "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.",
-     "label_version": "2026-09-18",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "d12e80eb-906c-4932-bb03-b4060ba1d31c",
-     "translation": "أباكافير ولاميفودين عامل مضاد للفيروسات القهقرية ذو فعالية ضد HIV-1.",
+     "title": "ChEMBL CHEMBL4303288 (abacavir sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4303288",
+     "accessed": "2026-12-01",
+     "excerpt": "Human immunodeficiency virus type 1 reverse transcriptase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL4303288",
+     "note": "ChEMBL records this mechanism under the salt form (abacavir sulfate) of the same active substance",
+     "translation": "مثبط المنتسخة العكسية لفيروس العوز المناعي البشري من النوع 1",
      "translation_lang": "ar",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
    "history": [
     {
      "retired": "2026-11-20",
      "reason": "「وفقًا لـ」改成規範寫法「وفقًا ل」",
      "replacement": "وفقًا لـقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ abacavir and lamivudine (مستحضر مركب يحتوي على Abacavir) (ترجمة غير رسمية): «أباكافير ولاميفودين عامل مضاد للفيروسات القهقرية ذو فعالية ضد HIV-1.» النص الأصلي بالإنجليزية: \"Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.\" ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c)، إصدار 2026-09-18؛ تاريخ الاطلاع 2026-11-19)."
+    },
+    {
+     "id": "sa-moa-20261119-abacavir-1",
+     "drug": "abacavir",
+     "file": "abacavir.md",
+     "action": "mechanism",
+     "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء ضمن البيانات المجمّعة لهذا التقرير.",
+     "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ abacavir and lamivudine (مستحضر مركب يحتوي على Abacavir) (ترجمة غير رسمية): «أباكافير ولاميفودين عامل مضاد للفيروسات القهقرية ذو فعالية ضد HIV-1.» النص الأصلي بالإنجليزية: \"Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.\" ([DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c)، إصدار 2026-09-18؛ تاريخ الاطلاع 2026-11-19).",
+     "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: abacavir and lamivudine prescribing information, Laurus Labs Limited",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d12e80eb-906c-4932-bb03-b4060ba1d31c",
+       "accessed": "2026-11-19",
+       "excerpt": "Abacavir and lamivudine is an antiretroviral agent with activity against HIV-1.",
+       "label_version": "2026-09-18",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "d12e80eb-906c-4932-bb03-b4060ba1d31c",
+       "translation": "أباكافير ولاميفودين عامل مضاد للفيروسات القهقرية ذو فعالية ضد HIV-1.",
+       "translation_lang": "ar",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
     }
    ]
   },
@@ -38414,31 +38442,59 @@
    "file": "doxylamine.md",
    "action": "mechanism",
    "claim": "لم تتوفر بيانات تفصيلية عن آلية عمل الدوكسيلامين ضمن البيانات المجمعة.",
-   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg (مستحضر مركب يحتوي على Doxylamine) (ترجمة غير رسمية): «آلية عمل سكسينات الدوكسيلامين وهيدروكلوريد البيريدوكسين غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of doxylamine succinate and pyridoxine hydrochloride is unknown.\" ([DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b)، إصدار 2026-08-24؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Doxylamine هي (ترجمة غير رسمية): «مضاد لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of doxylamine succinate and pyridoxine hydrochloride is unknown.",
-     "label_version": "2026-08-24",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "de265fd1-bc22-4da1-aab5-b5fedd649c8b",
-     "translation": "آلية عمل سكسينات الدوكسيلامين وهيدروكلوريد البيريدوكسين غير معروفة.",
+     "title": "ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200392",
+     "note": "ChEMBL records this mechanism under the salt form (doxylamine succinate) of the same active substance",
+     "translation": "مضاد لمستقبلات الهيستامين H1",
      "translation_lang": "ar",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
    "history": [
     {
      "retired": "2026-11-20",
      "reason": "「وفقًا لـ」改成規範寫法「وفقًا ل」",
      "replacement": "وفقًا لـقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg (مستحضر مركب يحتوي على Doxylamine) (ترجمة غير رسمية): «آلية عمل سكسينات الدوكسيلامين وهيدروكلوريد البيريدوكسين غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of doxylamine succinate and pyridoxine hydrochloride is unknown.\" ([DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b)، إصدار 2026-08-24؛ تاريخ الاطلاع 2026-11-19)."
+    },
+    {
+     "id": "sa-moa-20261119-doxylamine-1",
+     "drug": "doxylamine",
+     "file": "doxylamine.md",
+     "action": "mechanism",
+     "claim": "لم تتوفر بيانات تفصيلية عن آلية عمل الدوكسيلامين ضمن البيانات المجمعة.",
+     "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg (مستحضر مركب يحتوي على Doxylamine) (ترجمة غير رسمية): «آلية عمل سكسينات الدوكسيلامين وهيدروكلوريد البيريدوكسين غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of doxylamine succinate and pyridoxine hydrochloride is unknown.\" ([DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b)، إصدار 2026-08-24؛ تاريخ الاطلاع 2026-11-19).",
+     "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of doxylamine succinate and pyridoxine hydrochloride is unknown.",
+       "label_version": "2026-08-24",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "de265fd1-bc22-4da1-aab5-b5fedd649c8b",
+       "translation": "آلية عمل سكسينات الدوكسيلامين وهيدروكلوريد البيريدوكسين غير معروفة.",
+       "translation_lang": "ar",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
     }
    ]
   },
@@ -39424,31 +39480,58 @@
    "file": "lithium_carbonate.md",
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية عمل الدواء.",
-   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Lithium Carbonate (ترجمة غير رسمية): «آلية عمل الليثيوم كعامل مثبت للمزاج غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544)، إصدار 2022-11-03؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Lithium Carbonate هي (ترجمة غير رسمية): «مثبط لأحادي فوسفاتاز الإينوزيتول-1 (أو 4) رقم 1؛ مثبط لكيناز سينثاز الغليكوجين 3». النص الأصلي بالإنجليزية: \"Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor\" ([ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
-     "label_version": "2022-11-03",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "4ca2b977-b94c-4232-9b7e-835db97c9544",
-     "translation": "آلية عمل الليثيوم كعامل مثبت للمزاج غير معروفة.",
+     "title": "ChEMBL CHEMBL1200826 (lithium carbonate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200826",
+     "accessed": "2026-12-01",
+     "excerpt": "Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200826",
+     "translation": "مثبط لأحادي فوسفاتاز الإينوزيتول-1 (أو 4) رقم 1؛ مثبط لكيناز سينثاز الغليكوجين 3",
      "translation_lang": "ar",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
    "history": [
     {
      "retired": "2026-11-20",
      "reason": "「وفقًا لـ」改成規範寫法「وفقًا ل」",
      "replacement": "وفقًا لـقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Lithium Carbonate (ترجمة غير رسمية): «آلية عمل الليثيوم كعامل مثبت للمزاج غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544)، إصدار 2022-11-03؛ تاريخ الاطلاع 2026-11-19)."
+    },
+    {
+     "id": "sa-moa-20261119-lithium_carbonate-1",
+     "drug": "lithium_carbonate",
+     "file": "lithium_carbonate.md",
+     "action": "mechanism",
+     "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية عمل الدواء.",
+     "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Lithium Carbonate (ترجمة غير رسمية): «آلية عمل الليثيوم كعامل مثبت للمزاج غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544)، إصدار 2022-11-03؛ تاريخ الاطلاع 2026-11-19).",
+     "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Lithium Carbonate Lithium Carbonate (lithium carbonate) prescribing information, Alembic Pharmaceuticals Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4ca2b977-b94c-4232-9b7e-835db97c9544",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
+       "label_version": "2022-11-03",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "4ca2b977-b94c-4232-9b7e-835db97c9544",
+       "translation": "آلية عمل الليثيوم كعامل مثبت للمزاج غير معروفة.",
+       "translation_lang": "ar",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
     }
    ]
   },
@@ -39458,31 +39541,58 @@
    "file": "lithium_citrate.md",
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء ضمن البيانات المجمّعة لهذا التقرير.",
-   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Lithium Citrate (ترجمة غير رسمية): «آلية عمل الليثيوم كعامل مثبت للمزاج غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: lithium prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5)، إصدار 2026-10-23؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Lithium Citrate هي (ترجمة غير رسمية): «مثبط لأحادي فوسفاتاز الإينوزيتول-1 (أو 4) رقم 1؛ مثبط لكيناز سينثاز الغليكوجين 3». النص الأصلي بالإنجليزية: \"Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor\" ([ChEMBL CHEMBL2103738 (lithium citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2103738)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: lithium prescribing information, REMEDYREPACK INC.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
-     "label_version": "2026-10-23",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "be1346df-4a39-45e8-874b-e2a496847fd5",
-     "translation": "آلية عمل الليثيوم كعامل مثبت للمزاج غير معروفة.",
+     "title": "ChEMBL CHEMBL2103738 (lithium citrate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2103738",
+     "accessed": "2026-12-01",
+     "excerpt": "Inositol-1(or 4)-monophosphatase 1 inhibitor; Glycogen synthase kinase-3 inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2103738",
+     "translation": "مثبط لأحادي فوسفاتاز الإينوزيتول-1 (أو 4) رقم 1؛ مثبط لكيناز سينثاز الغليكوجين 3",
      "translation_lang": "ar",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
    "history": [
     {
      "retired": "2026-11-20",
      "reason": "「وفقًا لـ」改成規範寫法「وفقًا ل」",
      "replacement": "وفقًا لـقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Lithium Citrate (ترجمة غير رسمية): «آلية عمل الليثيوم كعامل مثبت للمزاج غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: lithium prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5)، إصدار 2026-10-23؛ تاريخ الاطلاع 2026-11-19)."
+    },
+    {
+     "id": "sa-moa-20261119-lithium_citrate-1",
+     "drug": "lithium_citrate",
+     "file": "lithium_citrate.md",
+     "action": "mechanism",
+     "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء ضمن البيانات المجمّعة لهذا التقرير.",
+     "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Lithium Citrate (ترجمة غير رسمية): «آلية عمل الليثيوم كعامل مثبت للمزاج غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of lithium as a mood stabilizing agent is unknown.\" ([DailyMed: lithium prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5)، إصدار 2026-10-23؛ تاريخ الاطلاع 2026-11-19).",
+     "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: lithium prescribing information, REMEDYREPACK INC.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=be1346df-4a39-45e8-874b-e2a496847fd5",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of lithium as a mood stabilizing agent is unknown.",
+       "label_version": "2026-10-23",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "be1346df-4a39-45e8-874b-e2a496847fd5",
+       "translation": "آلية عمل الليثيوم كعامل مثبت للمزاج غير معروفة.",
+       "translation_lang": "ar",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
     }
    ]
   },
@@ -41006,31 +41116,58 @@
    "file": "zinc_oxide.md",
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل أكسيد الزنك في البيانات المجمعة لهذا التقرير.",
-   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ miconazole nitrate, zinc oxide, white petrolatum (مستحضر مركب يحتوي على Zinc Oxide) (ترجمة غير رسمية): «آلية عمل الفازلين الأبيض وأكسيد الزنك في العلاج المساعد لالتهاب الجلد الناجم عن الحفاضات غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.\" ([DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c)، إصدار 2018-08-15؛ تاريخ الاطلاع 2026-11-19).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Zinc Oxide هي (ترجمة غير رسمية): «واقٍ من الشمس/واقٍ للجلد». النص الأصلي بالإنجليزية: \"Sunscreen/skin protectant\" ([ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c",
-     "accessed": "2026-11-19",
-     "excerpt": "The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.",
-     "label_version": "2018-08-15",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "b44b452d-3630-4cb5-8ed1-1f8edac4690c",
-     "translation": "آلية عمل الفازلين الأبيض وأكسيد الزنك في العلاج المساعد لالتهاب الجلد الناجم عن الحفاضات غير معروفة.",
+     "title": "ChEMBL CHEMBL3988900 (zinc oxide): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3988900",
+     "accessed": "2026-12-01",
+     "excerpt": "Sunscreen/skin protectant",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3988900",
+     "translation": "واقٍ من الشمس/واقٍ للجلد",
      "translation_lang": "ar",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-19",
+   "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
    "history": [
     {
      "retired": "2026-11-20",
      "reason": "「وفقًا لـ」改成規範寫法「وفقًا ل」",
      "replacement": "وفقًا لـقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ miconazole nitrate, zinc oxide, white petrolatum (مستحضر مركب يحتوي على Zinc Oxide) (ترجمة غير رسمية): «آلية عمل الفازلين الأبيض وأكسيد الزنك في العلاج المساعد لالتهاب الجلد الناجم عن الحفاضات غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.\" ([DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c)، إصدار 2018-08-15؛ تاريخ الاطلاع 2026-11-19)."
+    },
+    {
+     "id": "sa-moa-20261119-zinc_oxide-1",
+     "drug": "zinc_oxide",
+     "file": "zinc_oxide.md",
+     "action": "mechanism",
+     "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل أكسيد الزنك في البيانات المجمعة لهذا التقرير.",
+     "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ miconazole nitrate, zinc oxide, white petrolatum (مستحضر مركب يحتوي على Zinc Oxide) (ترجمة غير رسمية): «آلية عمل الفازلين الأبيض وأكسيد الزنك في العلاج المساعد لالتهاب الجلد الناجم عن الحفاضات غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.\" ([DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c)، إصدار 2018-08-15؛ تاريخ الاطلاع 2026-11-19).",
+     "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Vusion (miconazole nitrate, zinc oxide, white petrolatum) prescribing information, Mylan Pharmaceuticals Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b44b452d-3630-4cb5-8ed1-1f8edac4690c",
+       "accessed": "2026-11-19",
+       "excerpt": "The mechanism of action of white petrolatum and zinc oxide for the adjunctive treatment of diaper dermatitis is unknown.",
+       "label_version": "2018-08-15",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "b44b452d-3630-4cb5-8ed1-1f8edac4690c",
+       "translation": "آلية عمل الفازلين الأبيض وأكسيد الزنك في العلاج المساعد لالتهاب الجلد الناجم عن الحفاضات غير معروفة.",
+       "translation_lang": "ar",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-19",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
     }
    ]
   },
@@ -41500,26 +41637,55 @@
    "file": "acitretin.md",
    "action": "mechanism",
    "claim": "بيانات آلية العمل التفصيلية غير متوفرة حاليًا.",
-   "replacement": "وفقًا لقسم «Clinical Pharmacology» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Acitretin (ترجمة غير رسمية): «آلية عمل الأسيتريتين غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of acitretin is unknown.\" ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910)، إصدار 2026-10-20؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Acitretin هي (ترجمة غير رسمية): «ناهض لمستقبلات الريتينويد». النص الأصلي بالإنجليزية: \"Retinoid receptor agonist\" ([ChEMBL CHEMBL1131 (acitretin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: acitretin prescribing information, AvKARE",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910",
-     "accessed": "2026-11-20",
-     "excerpt": "The mechanism of action of acitretin is unknown.",
-     "label_version": "2026-10-20",
-     "section": "Clinical Pharmacology",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "6af396c2-af3e-436d-ba9a-583637495910",
-     "translation": "آلية عمل الأسيتريتين غير معروفة.",
+     "title": "ChEMBL CHEMBL1131 (acitretin): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1131",
+     "accessed": "2026-12-01",
+     "excerpt": "Retinoid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1131",
+     "translation": "ناهض لمستقبلات الريتينويد",
      "translation_lang": "ar",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-20",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "sa-moa-20261120-acitretin-1",
+     "drug": "acitretin",
+     "file": "acitretin.md",
+     "action": "mechanism",
+     "claim": "بيانات آلية العمل التفصيلية غير متوفرة حاليًا.",
+     "replacement": "وفقًا لقسم «Clinical Pharmacology» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Acitretin (ترجمة غير رسمية): «آلية عمل الأسيتريتين غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of acitretin is unknown.\" ([DailyMed: acitretin prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910)، إصدار 2026-10-20؛ تاريخ الاطلاع 2026-11-20).",
+     "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 Clinical Pharmacology 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: acitretin prescribing information, AvKARE",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6af396c2-af3e-436d-ba9a-583637495910",
+       "accessed": "2026-11-20",
+       "excerpt": "The mechanism of action of acitretin is unknown.",
+       "label_version": "2026-10-20",
+       "section": "Clinical Pharmacology",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "6af396c2-af3e-436d-ba9a-583637495910",
+       "translation": "آلية عمل الأسيتريتين غير معروفة.",
+       "translation_lang": "ar",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-20",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "sa-moa-20261120-acyclovir-1",
@@ -45483,26 +45649,55 @@
    "file": "elvitegravir.md",
    "action": "mechanism",
    "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في قاعدة البيانات المجمّعة.",
-   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate (مستحضر مركب يحتوي على Elvitegravir) (ترجمة غير رسمية): «STRIBILD هو تركيبة ثابتة الجرعة من الأدوية المضادة للفيروسات القهقرية إلفيتغرافير (المعزَّز بمثبّط CYP3A كوبيسيستات)، وإمتريسيتابين، وTDF.» النص الأصلي بالإنجليزية: \"STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.\" ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee)، إصدار 2025-02-04؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Elvitegravir هي (ترجمة غير رسمية): «مثبط إنزيم الإنتغراز لفيروس العوز المناعي البشري من النمط 1». النص الأصلي بالإنجليزية: \"Human immunodeficiency virus type 1 integrase inhibitor\" ([ChEMBL CHEMBL204656 (elvitegravir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee",
-     "accessed": "2026-11-20",
-     "excerpt": "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.",
-     "label_version": "2025-02-04",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "74ae2a93-b267-444c-8f0f-a2a6522260ee",
-     "translation": "STRIBILD هو تركيبة ثابتة الجرعة من الأدوية المضادة للفيروسات القهقرية إلفيتغرافير (المعزَّز بمثبّط CYP3A كوبيسيستات)، وإمتريسيتابين، وTDF.",
+     "title": "ChEMBL CHEMBL204656 (elvitegravir): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL204656",
+     "accessed": "2026-12-01",
+     "excerpt": "Human immunodeficiency virus type 1 integrase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL204656",
+     "translation": "مثبط إنزيم الإنتغراز لفيروس العوز المناعي البشري من النمط 1",
      "translation_lang": "ar",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-20",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "sa-moa-20261120-elvitegravir-1",
+     "drug": "elvitegravir",
+     "file": "elvitegravir.md",
+     "action": "mechanism",
+     "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في قاعدة البيانات المجمّعة.",
+     "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate (مستحضر مركب يحتوي على Elvitegravir) (ترجمة غير رسمية): «STRIBILD هو تركيبة ثابتة الجرعة من الأدوية المضادة للفيروسات القهقرية إلفيتغرافير (المعزَّز بمثبّط CYP3A كوبيسيستات)، وإمتريسيتابين، وTDF.» النص الأصلي بالإنجليزية: \"STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.\" ([DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee)، إصدار 2025-02-04؛ تاريخ الاطلاع 2026-11-20).",
+     "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Stribild (elvitegravir, cobicistat, emtricitabine, and tenofovir disoproxil fumarate) prescribing information, Gilead Sciences, Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74ae2a93-b267-444c-8f0f-a2a6522260ee",
+       "accessed": "2026-11-20",
+       "excerpt": "STRIBILD is a fixed-dose combination of antiretroviral drugs elvitegravir (boosted by the CYP3A inhibitor cobicistat), emtricitabine, and TDF.",
+       "label_version": "2025-02-04",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "74ae2a93-b267-444c-8f0f-a2a6522260ee",
+       "translation": "STRIBILD هو تركيبة ثابتة الجرعة من الأدوية المضادة للفيروسات القهقرية إلفيتغرافير (المعزَّز بمثبّط CYP3A كوبيسيستات)، وإمتريسيتابين، وTDF.",
+       "translation_lang": "ar",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-20",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "sa-moa-20261120-emicizumab-1",
@@ -47546,26 +47741,55 @@
    "file": "imiquimod.md",
    "action": "mechanism",
    "claim": "(بيانات آلية العمل التفصيلية غير متوفرة في قاعدة البيانات المجمّعة؛ والوصف هنا مستند إلى التحليل المرفق بالتنبؤ.)",
-   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Imiquimod (ترجمة غير رسمية): «آلية عمل ZYCLARA في علاج AK وEGW غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.\" ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d)، إصدار 2025-05-23؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Imiquimod هي (ترجمة غير رسمية): «ناهض للمستقبل الشبيه بـ Toll رقم 7». النص الأصلي بالإنجليزية: \"Toll-like receptor 7 agonist\" ([ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
-     "accessed": "2026-11-20",
-     "excerpt": "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.",
-     "label_version": "2025-05-23",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
-     "translation": "آلية عمل ZYCLARA في علاج AK وEGW غير معروفة.",
+     "title": "ChEMBL CHEMBL1282 (imiquimod): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282",
+     "accessed": "2026-12-01",
+     "excerpt": "Toll-like receptor 7 agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1282",
+     "translation": "ناهض للمستقبل الشبيه بـ Toll رقم 7",
      "translation_lang": "ar",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-20",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "sa-moa-20261120-imiquimod-1",
+     "drug": "imiquimod",
+     "file": "imiquimod.md",
+     "action": "mechanism",
+     "claim": "(بيانات آلية العمل التفصيلية غير متوفرة في قاعدة البيانات المجمّعة؛ والوصف هنا مستند إلى التحليل المرفق بالتنبؤ.)",
+     "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Imiquimod (ترجمة غير رسمية): «آلية عمل ZYCLARA في علاج AK وEGW غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.\" ([DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d)، إصدار 2025-05-23؛ تاريخ الاطلاع 2026-11-20).",
+     "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Zyclara (imiquimod) prescribing information, Bausch Health US, LLC",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
+       "accessed": "2026-11-20",
+       "excerpt": "The mechanism of action of ZYCLARA in the treatment of AK and EGW is unknown.",
+       "label_version": "2025-05-23",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "28cd9b5b-680b-480f-b33d-9c5b52bbf03d",
+       "translation": "آلية عمل ZYCLARA في علاج AK وEGW غير معروفة.",
+       "translation_lang": "ar",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-20",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "sa-moa-20261120-inclisiran-1",
@@ -49781,26 +50005,56 @@
    "file": "minocycline.md",
    "action": "mechanism",
    "claim": "بيانات آلية العمل الأصلية للدواء غير متوفرة حالياً.",
-   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Minocycline (ترجمة غير رسمية): «آلية عمل ARESTIN كعلاج مساعد لإجراءات التقليح وتسوية الجذور بهدف تقليل عمق الجيوب لدى المرضى المصابين بالتهاب دواعم السن لدى البالغين غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.\" ([DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb)، إصدار 2024-05-31؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Minocycline هي (ترجمة غير رسمية): «مثبط الريبوسوم البكتيري 70S». النص الأصلي بالإنجليزية: \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb",
-     "accessed": "2026-11-20",
-     "excerpt": "The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.",
-     "label_version": "2024-05-31",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "8515df41-1936-4f3b-86ba-d2bb2a8441fb",
-     "translation": "آلية عمل ARESTIN كعلاج مساعد لإجراءات التقليح وتسوية الجذور بهدف تقليل عمق الجيوب لدى المرضى المصابين بالتهاب دواعم السن لدى البالغين غير معروفة.",
+     "title": "ChEMBL CHEMBL1200881 (minocycline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200881",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200881",
+     "note": "ChEMBL records this mechanism under the salt form (minocycline hydrochloride) of the same active substance",
+     "translation": "مثبط الريبوسوم البكتيري 70S",
      "translation_lang": "ar",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-20",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "sa-moa-20261120-minocycline-1",
+     "drug": "minocycline",
+     "file": "minocycline.md",
+     "action": "mechanism",
+     "claim": "بيانات آلية العمل الأصلية للدواء غير متوفرة حالياً.",
+     "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Minocycline (ترجمة غير رسمية): «آلية عمل ARESTIN كعلاج مساعد لإجراءات التقليح وتسوية الجذور بهدف تقليل عمق الجيوب لدى المرضى المصابين بالتهاب دواعم السن لدى البالغين غير معروفة.» النص الأصلي بالإنجليزية: \"The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.\" ([DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb)، إصدار 2024-05-31؛ تاريخ الاطلاع 2026-11-20).",
+     "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Arestin (minocycline hydrochloride) prescribing information, OraPharma, Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8515df41-1936-4f3b-86ba-d2bb2a8441fb",
+       "accessed": "2026-11-20",
+       "excerpt": "The mechanism of action of ARESTIN as an adjunct to scaling and root planing procedures for reduction of pocket depth in patients with adult periodontitis is unknown.",
+       "label_version": "2024-05-31",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "8515df41-1936-4f3b-86ba-d2bb2a8441fb",
+       "translation": "آلية عمل ARESTIN كعلاج مساعد لإجراءات التقليح وتسوية الجذور بهدف تقليل عمق الجيوب لدى المرضى المصابين بالتهاب دواعم السن لدى البالغين غير معروفة.",
+       "translation_lang": "ar",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-20",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄只寫該品牌或該適應症的作用機轉不明，沒有本藥的機轉內容，而 ChEMBL 有具體的作用機轉紀錄；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "sa-moa-20261120-minoxidil-1",
@@ -50394,26 +50648,55 @@
    "file": "norgestimate.md",
    "action": "mechanism",
    "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل.",
-   "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ norgestimate and ethinyl estradiol (مستحضر مركب يحتوي على Norgestimate) (ترجمة غير رسمية): «على الرغم من أن الجمع بين الإيثينيل إستراديول والنورجستيمات يزيد الغلوبولين الرابط للهرمونات الجنسية (SHBG) ويخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب الوجهي لدى النساء السليمات فيما عدا ذلك المصابات بهذه الحالة الجلدية لم تُثبت.» النص الأصلي بالإنجليزية: \"While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.\" ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923)، إصدار 2026-10-12؛ تاريخ الاطلاع 2026-11-20).",
-   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
-   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Norgestimate هي (ترجمة غير رسمية): «ناهض لمستقبلات البروجستيرون». النص الأصلي بالإنجليزية: \"Progesterone receptor agonist\" ([ChEMBL CHEMBL1200934 (norgestimate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200934)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實。節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉，改依 ChEMBL drug mechanism 表原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
    "sources": [
     {
-     "title": "DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.",
-     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923",
-     "accessed": "2026-11-20",
-     "excerpt": "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.",
-     "label_version": "2026-10-12",
-     "section": "12.1 Mechanism of Action",
-     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
-     "set_id": "1f8b9aad-f31f-4cda-861d-c08a977fc923",
-     "translation": "على الرغم من أن الجمع بين الإيثينيل إستراديول والنورجستيمات يزيد الغلوبولين الرابط للهرمونات الجنسية (SHBG) ويخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب الوجهي لدى النساء السليمات فيما عدا ذلك المصابات بهذه الحالة الجلدية لم تُثبت.",
+     "title": "ChEMBL CHEMBL1200934 (norgestimate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200934",
+     "accessed": "2026-12-01",
+     "excerpt": "Progesterone receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200934",
+     "translation": "ناهض لمستقبلات البروجستيرون",
      "translation_lang": "ar",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
     }
    ],
-   "checked": "2026-11-20",
-   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+   "history": [
+    {
+     "id": "sa-moa-20261120-norgestimate-1",
+     "drug": "norgestimate",
+     "file": "norgestimate.md",
+     "action": "mechanism",
+     "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل.",
+     "replacement": "وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ norgestimate and ethinyl estradiol (مستحضر مركب يحتوي على Norgestimate) (ترجمة غير رسمية): «على الرغم من أن الجمع بين الإيثينيل إستراديول والنورجستيمات يزيد الغلوبولين الرابط للهرمونات الجنسية (SHBG) ويخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب الوجهي لدى النساء السليمات فيما عدا ذلك المصابات بهذه الحالة الجلدية لم تُثبت.» النص الأصلي بالإنجليزية: \"While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.\" ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923)، إصدار 2026-10-12؛ تاريخ الاطلاع 2026-11-20).",
+     "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية",
+     "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+     "sources": [
+      {
+       "title": "DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.",
+       "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923",
+       "accessed": "2026-11-20",
+       "excerpt": "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.",
+       "label_version": "2026-10-12",
+       "section": "12.1 Mechanism of Action",
+       "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+       "set_id": "1f8b9aad-f31f-4cda-861d-c08a977fc923",
+       "translation": "على الرغم من أن الجمع بين الإيثينيل إستراديول والنورجستيمات يزيد الغلوبولين الرابط للهرمونات الجنسية (SHBG) ويخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب الوجهي لدى النساء السليمات فيما عدا ذلك المصابات بهذه الحالة الجلدية لم تُثبت.",
+       "translation_lang": "ar",
+       "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+      }
+     ],
+     "checked": "2026-11-20",
+     "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）",
+     "retired": "2026-12-01",
+     "reason": "節錄取自美國複方仿單，內容講的是複方（主詞或療效）而不是本藥的作用機轉；改用 ChEMBL drug mechanism（2026-12-01 用戶要求不再重複發生：build_mechanism_reviews.py 加 weak_excerpt 判定）"
+    }
+   ]
   },
   {
    "id": "sa-moa-20261120-nortriptyline-1",

@@ -54,7 +54,7 @@ description: "Doxylamine: الاستطباب الجديد المتوقع أمر�
 
 ## لماذا يُعدّ هذا التنبؤ معقولاً؟
 
-وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg (مستحضر مركب يحتوي على Doxylamine) (ترجمة غير رسمية): «آلية عمل سكسينات الدوكسيلامين وهيدروكلوريد البيريدوكسين غير معروفة.» النص الأصلي بالإنجليزية: "The mechanism of action of doxylamine succinate and pyridoxine hydrochloride is unknown." ([DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b)، إصدار 2026-08-24؛ تاريخ الاطلاع 2026-11-19). لكن المعروف عن هذه الفئة من الأدوية أنها تحجب مستقبلات الهيستامين H1 وتملك تأثيراً مضاداً للكولين، مما يخفف سيلان الأنف والعطاس واحتقان الأنف.
+وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Doxylamine هي (ترجمة غير رسمية): «مضاد لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01). لكن المعروف عن هذه الفئة من الأدوية أنها تحجب مستقبلات الهيستامين H1 وتملك تأثيراً مضاداً للكولين، مما يخفف سيلان الأنف والعطاس واحتقان الأنف.
 
 "أمراض التجويف الأنفي" فئة واسعة تشمل حالات أنفية مثل التهاب الأنف والزكام، وهي مجالات يرتبط بها الدواء أصلاً. ولذلك فالدرجة المرتفعة (0.9936) تعكس على الأرجح قرب هذه الفئة من الاستخدامات القائمة في التصنيف المرضي، وليس فرصة علاجية جديدة حقيقية.
 
@@ -111,12 +111,12 @@ description: "Doxylamine: الاستطباب الجديد المتوقع أمر�
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية المذكورة (مع ترجمة غير رسمية).
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-12-01 | حُذف: «الترخيص المسجل واحد (ملغى حسب سجل الترخيص)» | صُحّح (عُدّل في 2026-12-01؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
-| 2026-11-19 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-11-20؛ النسخة السابقة محفوظة في السجل) | [DailyMed: Doxylamine Succinate And Pyridoxine Hydrochloride (doxylamine succinate and pyridoxine hydrochloride, delayed release tablets 10 mg/10 mg) prescribing information, Par Health USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de265fd1-bc22-4da1-aab5-b5fedd649c8b) |
+| 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-12-01؛ النسخة السابقة محفوظة في السجل) | [ChEMBL CHEMBL1200392 (doxylamine succinate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200392) |
 
 <!-- review:end log -->
 

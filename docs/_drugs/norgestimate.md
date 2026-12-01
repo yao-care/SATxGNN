@@ -59,7 +59,7 @@ predicted_indications: ["zinc, elevated plasma"]
 
 ## لماذا يُعد هذا التنبؤ معقولًا (أو غير معقول)؟
 
-وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ norgestimate and ethinyl estradiol (مستحضر مركب يحتوي على Norgestimate) (ترجمة غير رسمية): «على الرغم من أن الجمع بين الإيثينيل إستراديول والنورجستيمات يزيد الغلوبولين الرابط للهرمونات الجنسية (SHBG) ويخفض التستوستيرون الحر، فإن العلاقة بين هذه التغيرات وانخفاض شدة حب الشباب الوجهي لدى النساء السليمات فيما عدا ذلك المصابات بهذه الحالة الجلدية لم تُثبت.» النص الأصلي بالإنجليزية: "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923)، إصدار 2026-10-12؛ تاريخ الاطلاع 2026-11-20). المعروف أن نورجيستيمات بروجستين يُستقلب إلى ليفونورجستريل ونورألجيسترومين، ويُستخدم عادةً مع الإيثينيل إستراديول.
+وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Norgestimate هي (ترجمة غير رسمية): «ناهض لمستقبلات البروجستيرون». النص الأصلي بالإنجليزية: "Progesterone receptor agonist" ([ChEMBL CHEMBL1200934 (norgestimate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200934)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01). المعروف أن نورجيستيمات بروجستين يُستقلب إلى ليفونورجستريل ونورألجيسترومين، ويُستخدم عادةً مع الإيثينيل إستراديول.
 
 هناك تقارير بأن الإستروجينات في موانع الحمل الفموية قد تغيّر مستويات الزنك والنحاس في الدم، لكنه تأثير هرموني عام وليس خاصًا بنورجيستيمات.
 
@@ -129,11 +129,11 @@ predicted_indications: ["zinc, elevated plasma"]
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية المذكورة (مع ترجمة غير رسمية).
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
-| 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
+| 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-12-01؛ النسخة السابقة محفوظة في السجل) | [ChEMBL CHEMBL1200934 (norgestimate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200934) |
 | 2026-12-01 | «- الدواء مسوّق، ولديه ترخيص واحد ساري من أصل ترخيص واحد في السعودية، وبيانات» ← «- بيانات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 
 <!-- review:end log -->
