@@ -67941,6 +67941,126 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "sa-lic-20261201p-salmeterol-1",
+   "drug": "salmeterol",
+   "file": "salmeterol.md",
+   "action": "correct",
+   "claim": "توجد 13 رخصة سارية، وقد تكون القائمة جزئية.",
+   "replacement": "تظهر للدواء تراخيص في البيانات، وقد تكون القائمة جزئية؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.",
+   "summary": "«توجد 13 رخصة سارية…» ← «تظهر للدواء تراخيص في البيانات، وقد تكون القائمة جزئية؛ الأعداد الحالية في جدول النظرة السريعة وجدول التراخيص»",
+   "note": "حُذفت الأعداد والحالات الثابتة للتراخيص (مراجعة 2026-12-01) لأنها تتغير مع التحديث الأسبوعي لبيانات الهيئة العامة للغذاء والدواء؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق.",
+   "finding": "fixed count of valid licences (13) stated as fact; the \"partial\" hedge covers the list, not the number; one status change makes it false",
+   "sources": [
+    {
+     "title": "SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)",
+     "url": "https://www.sfda.gov.sa/en/open-data",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "sa-lic-20261201p-acetic_acid-1",
+   "drug": "acetic_acid",
+   "file": "acetic_acid.md",
+   "action": "correct",
+   "claim": "توجد 19 رخصة سارية في السعودية، وهناك",
+   "replacement": "توجد للدواء تراخيص في السعودية (الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق)، وهناك",
+   "summary": "«توجد 19 رخصة سارية في السعودية…» ← «توجد للدواء تراخيص في السعودية (الأعداد الحالية في جدول النظرة السريعة وجدول التراخيص)…»",
+   "note": "حُذفت الأعداد والحالات الثابتة للتراخيص (مراجعة 2026-12-01) لأنها تتغير مع التحديث الأسبوعي لبيانات الهيئة العامة للغذاء والدواء؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق.",
+   "finding": "decision rationale bullet: fixed count of valid licences (19) on a partial page; count removed, rest of the bullet (safety data gap) and decision kept",
+   "sources": [
+    {
+     "title": "SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)",
+     "url": "https://www.sfda.gov.sa/en/open-data",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "sa-lic-20261201p-clarithromycin-1",
+   "drug": "clarithromycin",
+   "file": "clarithromycin.md",
+   "action": "correct",
+   "claim": "- التحقق من وضع التسجيل في السعودية وإمكانية إعادة الترخيص قبل أي خطوة تطويرية.",
+   "replacement": "- التحقق من وضع التسجيل في السعودية قبل أي خطوة تطويرية.",
+   "summary": "«…وإمكانية إعادة الترخيص…» ← «التحقق من وضع التسجيل في السعودية قبل أي خطوة تطويرية»",
+   "note": "حُذفت الأعداد والحالات الثابتة للتراخيص (مراجعة 2026-12-01) لأنها تتغير مع التحديث الأسبوعي لبيانات الهيئة العامة للغذاء والدواء؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق.",
+   "finding": "to-do bullet: \"re-licensing\" premise implies the licences lapsed; false today (all stored licences valid); premise removed, recommendation kept (same wording as round-2 records, e.g. sa-lic-20261124b-quetiapine-1)",
+   "sources": [
+    {
+     "title": "SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)",
+     "url": "https://www.sfda.gov.sa/en/open-data",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "sa-lic-20261201p-oxaliplatin-1",
+   "drug": "oxaliplatin",
+   "file": "oxaliplatin.md",
+   "action": "correct",
+   "claim": "- توضيح وضع التسجيل في السعودية وإمكانية إعادة الترخيص.",
+   "replacement": "- توضيح وضع التسجيل في السعودية.",
+   "summary": "«توضيح وضع التسجيل… وإمكانية إعادة الترخيص» ← «توضيح وضع التسجيل في السعودية»",
+   "note": "حُذفت الأعداد والحالات الثابتة للتراخيص (مراجعة 2026-12-01) لأنها تتغير مع التحديث الأسبوعي لبيانات الهيئة العامة للغذاء والدواء؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق.",
+   "finding": "to-do bullet: \"re-licensing\" premise implies the licences lapsed; false today (all stored licences valid); premise removed",
+   "sources": [
+    {
+     "title": "SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)",
+     "url": "https://www.sfda.gov.sa/en/open-data",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "sa-lic-20261201p-omeprazole-1",
+   "drug": "omeprazole",
+   "file": "omeprazole.md",
+   "action": "correct",
+   "claim": "- توضيح وضع الترخيص في السعودية (إعادة تسجيل أو منتج بديل) وملاءمة طرق الإعطاء.",
+   "replacement": "- توضيح وضع الترخيص في السعودية وملاءمة طرق الإعطاء.",
+   "summary": "«…(إعادة تسجيل أو منتج بديل)…» ← «توضيح وضع الترخيص في السعودية وملاءمة طرق الإعطاء»",
+   "note": "حُذفت الأعداد والحالات الثابتة للتراخيص (مراجعة 2026-12-01) لأنها تتغير مع التحديث الأسبوعي لبيانات الهيئة العامة للغذاء والدواء؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق.",
+   "finding": "to-do bullet: \"(re-registration or alternative product)\" premise implies no valid licence; false today; premise removed, recommendation kept",
+   "sources": [
+    {
+     "title": "SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)",
+     "url": "https://www.sfda.gov.sa/en/open-data",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "sa-lic-20261201p-metformin-1",
+   "drug": "metformin",
+   "file": "metformin.md",
+   "action": "correct",
+   "claim": "- التحقق مما إذا كان ينبغي إعادة تسجيل المنتج أو اختيار مستحضر مرخّص بديل.",
+   "replacement": "- التحقق من وضع تسجيل المنتج في السعودية، أو اختيار مستحضر مرخّص بديل عند الحاجة.",
+   "summary": "«التحقق مما إذا كان ينبغي إعادة تسجيل المنتج…» ← «التحقق من وضع تسجيل المنتج في السعودية، أو اختيار مستحضر بديل عند الحاجة»",
+   "note": "حُذفت الأعداد والحالات الثابتة للتراخيص (مراجعة 2026-12-01) لأنها تتغير مع التحديث الأسبوعي لبيانات الهيئة العامة للغذاء والدواء؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق.",
+   "finding": "to-do bullet: \"re-register the product\" premise implies the licence lapsed; false today (stored metformin licences valid); premise removed, recommendation kept",
+   "sources": [
+    {
+     "title": "SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)",
+     "url": "https://www.sfda.gov.sa/en/open-data",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }
