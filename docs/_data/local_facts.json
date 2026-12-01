@@ -21,14 +21,14 @@
   "items_current": 3504
  },
  "reviews": {
-  "records": 2012,
-  "pages": 824,
-  "public_pages_with_records": 824,
+  "records": 2049,
+  "pages": 836,
+  "public_pages_with_records": 836,
   "by_action": {
    "correct": 1352,
    "description_level": 2,
    "header_level": 2,
-   "mechanism": 644,
+   "mechanism": 681,
    "rereview": 6,
    "rereview_result": 6
   }
@@ -98,7 +98,7 @@
    "l": "L3",
    "lt": 19,
    "lv": 19,
-   "r": 3,
+   "r": 4,
    "i": "أمراض التجويف الأنفي"
   },
   {
@@ -120,7 +120,7 @@
    "l": "L4",
    "lt": 6,
    "lv": 6,
-   "r": 8,
+   "r": 9,
    "i": "اضطراب ثنائي القطب الهوسي"
   },
   {
@@ -129,7 +129,7 @@
    "l": "L5",
    "lt": 3,
    "lv": 3,
-   "r": 6,
+   "r": 7,
    "i": "التهاب الدماغ تحت الحاد لراسموسن"
   },
   {

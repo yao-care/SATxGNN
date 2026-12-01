@@ -68612,6 +68612,968 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-alfentanil-1",
+   "drug": "alfentanil",
+   "file": "alfentanil.md",
+   "action": "mechanism",
+   "claim": "الألفنتانيل ناهض لمستقبلات الأفيون من النوع مو (mu)، ولا تتوفر حالياً بيانات تفصيلية عن آلية عمله ضمن البيانات المجمّعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Alfentanil هي (ترجمة غير رسمية): «ناهض لمستقبل الأفيون مو». النص الأصلي بالإنجليزية: \"Mu opioid receptor agonist\" ([ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200531 (alfentanil hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200531",
+     "accessed": "2026-12-01",
+     "excerpt": "Mu opioid receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200531",
+     "note": "ChEMBL records this mechanism under the salt form (alfentanil hydrochloride) of the same active substance",
+     "translation": "ناهض لمستقبل الأفيون مو",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-amodiaquine-1",
+   "drug": "amodiaquine",
+   "file": "amodiaquine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Amodiaquine هي (ترجمة غير رسمية): «مثبط للفيريبروتوبورفيرين IX». النص الأصلي بالإنجليزية: \"Ferriprotoporphyrin IX inhibitor\" ([ChEMBL CHEMBL1357648 (amodiaquine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1357648)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1357648 (amodiaquine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1357648",
+     "accessed": "2026-12-01",
+     "excerpt": "Ferriprotoporphyrin IX inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1357648",
+     "note": "ChEMBL records this mechanism under the salt form (amodiaquine hydrochloride) of the same active substance",
+     "translation": "مثبط للفيريبروتوبورفيرين IX",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-antazoline-1",
+   "drug": "antazoline",
+   "file": "antazoline.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Antazoline هي (ترجمة غير رسمية): «مضاد لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1200550 (antazoline phosphate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200550)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200550 (antazoline phosphate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200550",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200550",
+     "note": "ChEMBL records this mechanism under the salt form (antazoline phosphate) of the same active substance",
+     "translation": "مضاد لمستقبلات الهيستامين H1",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-articaine-1",
+   "drug": "articaine",
+   "file": "articaine.md",
+   "action": "mechanism",
+   "claim": "لا توجد حالياً بيانات تفصيلية عن آلية العمل المسجلة للدواء.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Articaine هي (ترجمة غير رسمية): «حاصر للوحيدة ألفا لقناة الصوديوم». النص الأصلي بالإنجليزية: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200819",
+     "note": "ChEMBL records this mechanism under the salt form (articaine hydrochloride) of the same active substance",
+     "translation": "حاصر للوحيدة ألفا لقناة الصوديوم",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-avibactam-1",
+   "drug": "avibactam",
+   "file": "avibactam.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل أفيباكتام ضمن البيانات المجمّعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Avibactam هي (ترجمة غير رسمية): «مثبط لإنزيم بيتا لاكتاماز TEM البكتيري». النص الأصلي بالإنجليزية: \"Bacterial beta-lactamase TEM inhibitor\" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial beta-lactamase TEM inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2107817",
+     "note": "ChEMBL records this mechanism under the salt form (avibactam sodium) of the same active substance",
+     "translation": "مثبط لإنزيم بيتا لاكتاماز TEM البكتيري",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-bacampicillin-1",
+   "drug": "bacampicillin",
+   "file": "bacampicillin.md",
+   "action": "mechanism",
+   "claim": "تفاصيل آلية العمل الدقيقة غير متوفرة حالياً.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Bacampicillin هي (ترجمة غير رسمية): «مثبط البروتين البكتيري الرابط للبنسلين». النص الأصلي بالإنجليزية: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1200965 (bacampicillin hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200965)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200965 (bacampicillin hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200965",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200965",
+     "note": "ChEMBL records this mechanism under the salt form (bacampicillin hydrochloride) of the same active substance",
+     "translation": "مثبط البروتين البكتيري الرابط للبنسلين",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-biperiden-1",
+   "drug": "biperiden",
+   "file": "biperiden.md",
+   "action": "mechanism",
+   "claim": "بيانات آلية العمل التفصيلية للدواء غير متوفرة حالياً في البيانات المجمعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Biperiden هي (ترجمة غير رسمية): «مناهض لمستقبل الأسيتيل كولين المسكاريني M1». النص الأصلي بالإنجليزية: \"Muscarinic acetylcholine receptor M1 antagonist\" ([ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201035 (biperiden hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201035",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M1 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201035",
+     "note": "ChEMBL records this mechanism under the salt form (biperiden hydrochloride) of the same active substance",
+     "translation": "مناهض لمستقبل الأسيتيل كولين المسكاريني M1",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-butenafine-1",
+   "drug": "butenafine",
+   "file": "butenafine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء في البيانات المجمعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Butenafine هي (ترجمة غير رسمية): «مثبط لإنزيم سكوالين أحادي الأكسجيناز». النص الأصلي بالإنجليزية: \"Squalene monooxygenase inhibitor\" ([ChEMBL CHEMBL1200397 (butenafine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200397)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200397 (butenafine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200397",
+     "accessed": "2026-12-01",
+     "excerpt": "Squalene monooxygenase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200397",
+     "note": "ChEMBL records this mechanism under the salt form (butenafine hydrochloride) of the same active substance",
+     "translation": "مثبط لإنزيم سكوالين أحادي الأكسجيناز",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-cefoperazone-1",
+   "drug": "cefoperazone",
+   "file": "cefoperazone.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Cefoperazone هي (ترجمة غير رسمية): «مثبط البروتين البكتيري الرابط للبنسلين». النص الأصلي بالإنجليزية: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200482 (cefoperazone sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200482",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200482",
+     "note": "ChEMBL records this mechanism under the salt form (cefoperazone sodium) of the same active substance",
+     "translation": "مثبط البروتين البكتيري الرابط للبنسلين",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-ceftizoxime-1",
+   "drug": "ceftizoxime",
+   "file": "ceftizoxime.md",
+   "action": "mechanism",
+   "claim": "تفاصيل آلية العمل غير متوفرة في البيانات المجمّعة.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Ceftizoxime هي (ترجمة غير رسمية): «مثبط البروتين البكتيري الرابط للبنسلين». النص الأصلي بالإنجليزية: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1201019 (ceftizoxime sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201019)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201019 (ceftizoxime sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201019",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201019",
+     "note": "ChEMBL records this mechanism under the salt form (ceftizoxime sodium) of the same active substance",
+     "translation": "مثبط البروتين البكتيري الرابط للبنسلين",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-ceftolozane-1",
+   "drug": "ceftolozane",
+   "file": "ceftolozane.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Ceftolozane هي (ترجمة غير رسمية): «مثبط البروتين البكتيري الرابط للبنسلين». النص الأصلي بالإنجليزية: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1213250",
+     "note": "ChEMBL records this mechanism under the salt form (ceftolozane sulfate) of the same active substance",
+     "translation": "مثبط البروتين البكتيري الرابط للبنسلين",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-clavulanic_acid-1",
+   "drug": "clavulanic_acid",
+   "file": "clavulanic_acid.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Clavulanic Acid هي (ترجمة غير رسمية): «مثبط لإنزيم بيتا لاكتاماز TEM البكتيري». النص الأصلي بالإنجليزية: \"Bacterial beta-lactamase TEM inhibitor\" ([ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1003 (clavulanate potassium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1003",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial beta-lactamase TEM inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1003",
+     "note": "ChEMBL records this mechanism under the salt form (clavulanate potassium) of the same active substance",
+     "translation": "مثبط لإنزيم بيتا لاكتاماز TEM البكتيري",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-clidinium-1",
+   "drug": "clidinium",
+   "file": "clidinium.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء ضمن البيانات المجمّعة.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Clidinium هي (ترجمة غير رسمية): «مناهض لمستقبل الأسيتيل كولين المسكاريني M3؛ مناهض لمستقبل الأسيتيل كولين المسكاريني M1». النص الأصلي بالإنجليزية: \"Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist\" ([ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200950 (clidinium bromide): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200950",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200950",
+     "note": "ChEMBL records this mechanism under the salt form (clidinium bromide) of the same active substance",
+     "translation": "مناهض لمستقبل الأسيتيل كولين المسكاريني M3؛ مناهض لمستقبل الأسيتيل كولين المسكاريني M1",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-colistin-1",
+   "drug": "colistin",
+   "file": "colistin.md",
+   "action": "mechanism",
+   "claim": "تتوفر حاليًا بيانات تفصيلية عن آلية العمل غير متوفرة في البيانات المجمعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Colistin هي (ترجمة غير رسمية): «مثبط للغشاء الخارجي للخلية». النص الأصلي بالإنجليزية: \"Cell outer membrane inhibitor\" ([ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482",
+     "accessed": "2026-12-01",
+     "excerpt": "Cell outer membrane inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL6067482",
+     "note": "ChEMBL records this mechanism under the salt form (colistin sulfate) of the same active substance",
+     "translation": "مثبط للغشاء الخارجي للخلية",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-daclatasvir-1",
+   "drug": "daclatasvir",
+   "file": "daclatasvir.md",
+   "action": "mechanism",
+   "claim": "تتوفر حالياً بيانات تفصيلية عن آلية العمل غير متاحة.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Daclatasvir هي (ترجمة غير رسمية): «مثبط البروتين غير البنيوي 5A». النص الأصلي بالإنجليزية: \"Nonstructural protein 5A inhibitor\" ([ChEMBL CHEMBL2303621 (daclatasvir dihydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2303621)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2303621 (daclatasvir dihydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2303621",
+     "accessed": "2026-12-01",
+     "excerpt": "Nonstructural protein 5A inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2303621",
+     "note": "ChEMBL records this mechanism under the salt form (daclatasvir dihydrochloride) of the same active substance",
+     "translation": "مثبط البروتين غير البنيوي 5A",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-dexbrompheniramine-1",
+   "drug": "dexbrompheniramine",
+   "file": "dexbrompheniramine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Dexbrompheniramine هي (ترجمة غير رسمية): «مضاد لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1200638 (dexbrompheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200638)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200638 (dexbrompheniramine maleate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200638",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200638",
+     "note": "ChEMBL records this mechanism under the salt form (dexbrompheniramine maleate) of the same active substance",
+     "translation": "مضاد لمستقبلات الهيستامين H1",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-diethylcarbamazine-1",
+   "drug": "diethylcarbamazine",
+   "file": "diethylcarbamazine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء ضمن البيانات المجمّعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Diethylcarbamazine هي (ترجمة غير رسمية): «معدِّل إيجابي لمستقبل GABA-A لدى الديدان الخيطية». النص الأصلي بالإنجليزية: \"Nematode GABA-A receptor positive modulator\" ([ChEMBL CHEMBL937 (diethylcarbamazine citrate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL937)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL937 (diethylcarbamazine citrate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL937",
+     "accessed": "2026-12-01",
+     "excerpt": "Nematode GABA-A receptor positive modulator",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL937",
+     "note": "ChEMBL records this mechanism under the salt form (diethylcarbamazine citrate) of the same active substance",
+     "translation": "معدِّل إيجابي لمستقبل GABA-A لدى الديدان الخيطية",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-diphenylpyraline-1",
+   "drug": "diphenylpyraline",
+   "file": "diphenylpyraline.md",
+   "action": "mechanism",
+   "claim": "تفاصيل آلية العمل غير متوفرة في البيانات المجمّعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Diphenylpyraline هي (ترجمة غير رسمية): «مضاد لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1564 (diphenylpyraline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1564)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1564 (diphenylpyraline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1564",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1564",
+     "note": "ChEMBL records this mechanism under the salt form (diphenylpyraline hydrochloride) of the same active substance",
+     "translation": "مضاد لمستقبلات الهيستامين H1",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-ethambutol-1",
+   "drug": "ethambutol",
+   "file": "ethambutol.md",
+   "action": "mechanism",
+   "claim": "أما بيانات آلية العمل الأصلية في قاعدة البيانات المجمّعة لهذا التقرير فغير متوفرة، والوصف أعلاه مبني على المعرفة المعروفة عن الدواء.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Ethambutol هي (ترجمة غير رسمية): «مثبط لإنزيم أرابينوزيل ترانسفيراز A». النص الأصلي بالإنجليزية: \"Arabinosyltransferase A inhibitor\" ([ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3140361 (ethambutol hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3140361",
+     "accessed": "2026-12-01",
+     "excerpt": "Arabinosyltransferase A inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3140361",
+     "note": "ChEMBL records this mechanism under the salt form (ethambutol hydrochloride) of the same active substance",
+     "translation": "مثبط لإنزيم أرابينوزيل ترانسفيراز A",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-fexofenadine-1",
+   "drug": "fexofenadine",
+   "file": "fexofenadine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في المصادر المتاحة.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Fexofenadine هي (ترجمة غير رسمية): «مضاد لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200618",
+     "note": "ChEMBL records this mechanism under the salt form (fexofenadine hydrochloride) of the same active substance",
+     "translation": "مضاد لمستقبلات الهيستامين H1",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-gemifloxacin-1",
+   "drug": "gemifloxacin",
+   "file": "gemifloxacin.md",
+   "action": "mechanism",
+   "claim": "تفاصيل آلية العمل غير متوفرة حاليًا في البيانات المجمعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Gemifloxacin هي (ترجمة غير رسمية): «مثبط لإنزيم DNA جيراز؛ مثبط لإنزيم توبويزوميراز IV». النص الأصلي بالإنجليزية: \"DNA gyrase inhibitor; Topoisomerase IV inhibitor\" ([ChEMBL CHEMBL1200621 (gemifloxacin mesylate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200621)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200621 (gemifloxacin mesylate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200621",
+     "accessed": "2026-12-01",
+     "excerpt": "DNA gyrase inhibitor; Topoisomerase IV inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200621",
+     "note": "ChEMBL records this mechanism under the salt form (gemifloxacin mesylate) of the same active substance",
+     "translation": "مثبط لإنزيم DNA جيراز؛ مثبط لإنزيم توبويزوميراز IV",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-levamisole-1",
+   "drug": "levamisole",
+   "file": "levamisole.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الليفاميزول ضمن البيانات المجمّعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Levamisole هي (ترجمة غير رسمية): «ناهض للوحيدة ألفا لمستقبل الأسيتيل كولين النيكوتيني». النص الأصلي بالإنجليزية: \"Nicotinic acetylcholine receptor alpha subunit agonist\" ([ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1770 (levamisole hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1770",
+     "accessed": "2026-12-01",
+     "excerpt": "Nicotinic acetylcholine receptor alpha subunit agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1770",
+     "note": "ChEMBL records this mechanism under the salt form (levamisole hydrochloride) of the same active substance",
+     "translation": "ناهض للوحيدة ألفا لمستقبل الأسيتيل كولين النيكوتيني",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-levocabastine-1",
+   "drug": "levocabastine",
+   "file": "levocabastine.md",
+   "action": "mechanism",
+   "claim": "لم تتوفر في البيانات المجمّعة لهذا التقرير معلومات تفصيلية عن آلية العمل.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Levocabastine هي (ترجمة غير رسمية): «مضاد لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1237102 (levocabastine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1237102",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1237102",
+     "note": "ChEMBL records this mechanism under the salt form (levocabastine hydrochloride) of the same active substance",
+     "translation": "مضاد لمستقبلات الهيستامين H1",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-magnesium_trisilicate-1",
+   "drug": "magnesium_trisilicate",
+   "file": "magnesium_trisilicate.md",
+   "action": "mechanism",
+   "claim": "تتوفر حالياً بيانات تفصيلية عن آلية العمل غير متاحة.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Magnesium Trisilicate هي (ترجمة غير رسمية): «يعادل الحمض». النص الأصلي بالإنجليزية: \"Neutralises acid\" ([ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2096633 (magnesium trisilicate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2096633",
+     "accessed": "2026-12-01",
+     "excerpt": "Neutralises acid",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2096633",
+     "note": "ChEMBL records this mechanism under the salt form (magnesium trisilicate) of the same active substance",
+     "translation": "يعادل الحمض",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-methenamine-1",
+   "drug": "methenamine",
+   "file": "methenamine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمّعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Methenamine هي (ترجمة غير رسمية): «مثبط للحمض النووي DNA». النص الأصلي بالإنجليزية: \"DNA inhibitor\" ([ChEMBL CHEMBL1201104 (methenamine hippurate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201104)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201104 (methenamine hippurate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201104",
+     "accessed": "2026-12-01",
+     "excerpt": "DNA inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201104",
+     "note": "ChEMBL records this mechanism under the salt form (methenamine hippurate) of the same active substance",
+     "translation": "مثبط للحمض النووي DNA",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-phenazopyridine-1",
+   "drug": "phenazopyridine",
+   "file": "phenazopyridine.md",
+   "action": "mechanism",
+   "claim": "بيانات آلية العمل التفصيلية غير متوفرة حالياً.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Phenazopyridine هي (ترجمة غير رسمية): «حاصر للوحيدة ألفا لقناة الصوديوم». النص الأصلي بالإنجليزية: \"Sodium channel alpha subunit blocker\" ([ChEMBL CHEMBL1201022 (phenazopyridine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201022)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201022 (phenazopyridine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201022",
+     "accessed": "2026-12-01",
+     "excerpt": "Sodium channel alpha subunit blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201022",
+     "note": "ChEMBL records this mechanism under the salt form (phenazopyridine hydrochloride) of the same active substance",
+     "translation": "حاصر للوحيدة ألفا لقناة الصوديوم",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-pheniramine-1",
+   "drug": "pheniramine",
+   "file": "pheniramine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء في المصادر المجمّعة.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Pheniramine هي (ترجمة غير رسمية): «مضاد لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1653 (pheniramine maleate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1653",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1653",
+     "note": "ChEMBL records this mechanism under the salt form (pheniramine maleate) of the same active substance",
+     "translation": "مضاد لمستقبلات الهيستامين H1",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-piperacillin-1",
+   "drug": "piperacillin",
+   "file": "piperacillin.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Piperacillin هي (ترجمة غير رسمية): «مثبط البروتين البكتيري الرابط للبنسلين». النص الأصلي بالإنجليزية: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1200820 (piperacillin sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200820",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1200820",
+     "note": "ChEMBL records this mechanism under the salt form (piperacillin sodium) of the same active substance",
+     "translation": "مثبط البروتين البكتيري الرابط للبنسلين",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-procyclidine-1",
+   "drug": "procyclidine",
+   "file": "procyclidine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حاليًا بيانات تفصيلية عن آلية العمل الأصلية.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Procyclidine هي (ترجمة غير رسمية): «مناهض لمستقبل الأسيتيل كولين المسكاريني M1». النص الأصلي بالإنجليزية: \"Muscarinic acetylcholine receptor M1 antagonist\" ([ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1761 (procyclidine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1761",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M1 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1761",
+     "note": "ChEMBL records this mechanism under the salt form (procyclidine hydrochloride) of the same active substance",
+     "translation": "مناهض لمستقبل الأسيتيل كولين المسكاريني M1",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-propantheline-1",
+   "drug": "propantheline",
+   "file": "propantheline.md",
+   "action": "mechanism",
+   "claim": "بيانات آلية العمل التفصيلية غير متوفرة حالياً.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Propantheline هي (ترجمة غير رسمية): «مناهض لمستقبل الأسيتيل كولين المسكاريني M3؛ مناهض لمستقبل الأسيتيل كولين المسكاريني M1؛ مناهض لمستقبل الأسيتيل كولين المسكاريني M2». النص الأصلي بالإنجليزية: \"Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist; Muscarinic acetylcholine receptor M2 antagonist\" ([ChEMBL CHEMBL1240 (propantheline bromide): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1240)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1240 (propantheline bromide): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1240",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscarinic acetylcholine receptor M3 antagonist; Muscarinic acetylcholine receptor M1 antagonist; Muscarinic acetylcholine receptor M2 antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1240",
+     "note": "ChEMBL records this mechanism under the salt form (propantheline bromide) of the same active substance",
+     "translation": "مناهض لمستقبل الأسيتيل كولين المسكاريني M3؛ مناهض لمستقبل الأسيتيل كولين المسكاريني M1؛ مناهض لمستقبل الأسيتيل كولين المسكاريني M2",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-pseudoephedrine-1",
+   "drug": "pseudoephedrine",
+   "file": "pseudoephedrine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Pseudoephedrine هي (ترجمة غير رسمية): «عامل مُحرِّر عبر ناقل النورإبينفرين». النص الأصلي بالإنجليزية: \"Norepinephrine transporter releasing agent\" ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483",
+     "accessed": "2026-12-01",
+     "excerpt": "Norepinephrine transporter releasing agent",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201483",
+     "note": "ChEMBL records this mechanism under the salt form (pseudoephedrine polistirex) of the same active substance",
+     "translation": "عامل مُحرِّر عبر ناقل النورإبينفرين",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-simeprevir-1",
+   "drug": "simeprevir",
+   "file": "simeprevir.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في البيانات المجمّعة لهذا التقرير.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Simeprevir هي (ترجمة غير رسمية): «مثبّط إنزيم السيرين بروتياز NS3/NS4A لفيروس التهاب الكبد C». النص الأصلي بالإنجليزية: \"Hepatitis C virus serine protease, NS3/NS4A inhibitor\" ([ChEMBL CHEMBL3137358 (simeprevir sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3137358)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3137358 (simeprevir sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3137358",
+     "accessed": "2026-12-01",
+     "excerpt": "Hepatitis C virus serine protease, NS3/NS4A inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3137358",
+     "note": "ChEMBL records this mechanism under the salt form (simeprevir sodium) of the same active substance",
+     "translation": "مثبّط إنزيم السيرين بروتياز NS3/NS4A لفيروس التهاب الكبد C",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-thiopental-1",
+   "drug": "thiopental",
+   "file": "thiopental.md",
+   "action": "mechanism",
+   "claim": "بيانات آلية العمل التفصيلية غير متوفرة حالياً.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Thiopental هي (ترجمة غير رسمية): «معدِّل تفارغي إيجابي لمستقبل GABA-A (قناة الأنيونات)». النص الأصلي بالإنجليزية: \"GABA-A receptor; anion channel positive allosteric modulator\" ([ChEMBL CHEMBL738 (thiopental sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL738 (thiopental sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL738",
+     "accessed": "2026-12-01",
+     "excerpt": "GABA-A receptor; anion channel positive allosteric modulator",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL738",
+     "note": "ChEMBL records this mechanism under the salt form (thiopental sodium) of the same active substance",
+     "translation": "معدِّل تفارغي إيجابي لمستقبل GABA-A (قناة الأنيونات)",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-trifluoperazine-1",
+   "drug": "trifluoperazine",
+   "file": "trifluoperazine.md",
+   "action": "mechanism",
+   "claim": "بيانات آلية العمل الأصلية غير متوفرة حاليًا في المعطيات المجمّعة.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Trifluoperazine هي (ترجمة غير رسمية): «مناهض لمستقبلات السيروتونين 2a (5-HT2a)؛ مناهض لمستقبلات السيروتونين 2c (5-HT2c)؛ مناهض لمستقبلات الدوبامين الشبيهة بـ D2». النص الأصلي بالإنجليزية: \"Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist\" ([ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1257040 (trifluoperazine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257040",
+     "accessed": "2026-12-01",
+     "excerpt": "Serotonin 2a (5-HT2a) receptor antagonist; Serotonin 2c (5-HT2c) receptor antagonist; D2-like dopamine receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1257040",
+     "note": "ChEMBL records this mechanism under the salt form (trifluoperazine hydrochloride) of the same active substance",
+     "translation": "مناهض لمستقبلات السيروتونين 2a (5-HT2a)؛ مناهض لمستقبلات السيروتونين 2c (5-HT2c)؛ مناهض لمستقبلات الدوبامين الشبيهة بـ D2",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-triprolidine-1",
+   "drug": "triprolidine",
+   "file": "triprolidine.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Triprolidine هي (ترجمة غير رسمية): «مضاد لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: \"Histamine H1 receptor antagonist\" ([ChEMBL CHEMBL3188034 (triprolidine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3188034)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3188034 (triprolidine hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3188034",
+     "accessed": "2026-12-01",
+     "excerpt": "Histamine H1 receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3188034",
+     "note": "ChEMBL records this mechanism under the salt form (triprolidine hydrochloride) of the same active substance",
+     "translation": "مضاد لمستقبلات الهيستامين H1",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-tubocurarine-1",
+   "drug": "tubocurarine",
+   "file": "tubocurarine.md",
+   "action": "mechanism",
+   "claim": "حاليًا لا تتوفر بيانات تفصيلية عن آلية العمل المسجلة.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Tubocurarine هي (ترجمة غير رسمية): «مناهض لمستقبل الأسيتيل كولين النيكوتيني من النوع العضلي». النص الأصلي بالإنجليزية: \"Muscle-type nicotinic acetylcholine receptor antagonist\" ([ChEMBL CHEMBL3989821 (tubocurarine chloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989821)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3989821 (tubocurarine chloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3989821",
+     "accessed": "2026-12-01",
+     "excerpt": "Muscle-type nicotinic acetylcholine receptor antagonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3989821",
+     "note": "ChEMBL records this mechanism under the salt form (tubocurarine chloride) of the same active substance",
+     "translation": "مناهض لمستقبل الأسيتيل كولين النيكوتيني من النوع العضلي",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-moa-20261201-xylometazoline-1",
+   "drug": "xylometazoline",
+   "file": "xylometazoline.md",
+   "action": "mechanism",
+   "claim": "لا تتوفر حالياً بيانات تفصيلية عن آلية العمل في السجل المتاح.",
+   "replacement": "وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Xylometazoline هي (ترجمة غير رسمية): «ناهض لمستقبلات ألفا الأدرينالية». النص الأصلي بالإنجليزية: \"Adrenergic receptor alpha agonist\" ([ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-01).",
+   "summary": "استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1256400 (xylometazoline hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1256400",
+     "accessed": "2026-12-01",
+     "excerpt": "Adrenergic receptor alpha agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1256400",
+     "note": "ChEMBL records this mechanism under the salt form (xylometazoline hydrochloride) of the same active substance",
+     "translation": "ناهض لمستقبلات ألفا الأدرينالية",
+     "translation_lang": "ar",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }
