@@ -1,5 +1,85 @@
 {
-  "generated": "2026-12-02T00:55:48.797022+00:00",
-  "count": 0,
-  "news": []
+  "generated": "2026-12-02T22:21:24.901280+00:00",
+  "count": 3,
+  "news": [
+    {
+      "id": "b84cdc4f0e32",
+      "title": "صداع البرد في الشتاء.. 5 أسباب للشعور بألم الرأس وطرق تخفيفه والوقاية منه - جريدة الدستور",
+      "published": "2026-12-01T22:50:08+00:00",
+      "sources": [
+        {
+          "name": "جريدة الدستور",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1VMkFES2hyaTJnNTRqWkdmRlViZ1Nmb25Ia1BvSlotVVcxeFdjQ1pER2NjSXVsWVB5RFJMV0VaUzhZOVYy?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b4308576c1a6",
+      "title": "أخصائي أطفال يحذّر: الاكتظاظ والتلوث يفاقمان خطر الحمى الشوكية على أطفال غزة - وكـالـة مـعـا الاخـبـارية",
+      "published": "2026-11-30T12:10:19+00:00",
+      "sources": [
+        {
+          "name": "وكـالـة مـعـا الاخـبـارية",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaZzVIaWdmTU1BVkltdTNEQTd6M3F6QU1PQUtOVUlPMV94VFNGQjA2WkxKNW1PRjFtQ01IWm92VTBxTVdzRWtlckVTU29NaWpabW5OOQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcal infection",
+          "keyword": "الحمى الشوكية",
+          "related_drugs": [
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            },
+            {
+              "slug": "ethambutol",
+              "name": "Ethambutol",
+              "url": "/drugs/ethambutol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e83cc5743b3e",
+      "title": "اكتشاف آلية دماغية وراء الحساسية المفرطة للمس والحرارة لدى المصابين بالتوحد",
+      "published": "2026-11-29T13:13:53+00:00",
+      "sources": [
+        {
+          "name": "سانا",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TXzNhemZhV1FkcDJwSWpHQ3BDUkdVeEhFeFRtQXZ6ZjlQaWdCY09YTEZQbFdrTk96d3AwekhSY3FjQW4xNVlvVmRiSjBseVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "الحساسية المفرطة",
+          "related_drugs": [
+            {
+              "slug": "ipratropium",
+              "name": "Ipratropium",
+              "url": "/drugs/ipratropium/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

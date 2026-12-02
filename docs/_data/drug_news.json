@@ -1,1 +1,136 @@
-{}
+{
+  "/drugs/cefoperazone/": [
+    {
+      "url": "/news/cefoperazone/",
+      "title": "أخبار عن Cefoperazone",
+      "count": 1
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "أخبار عن الحمى الشوكية (meningococcal infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/droperidol/": [
+    {
+      "url": "/news/common-cold/",
+      "title": "أخبار عن البرد (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/epinephrine/": [
+    {
+      "url": "/news/epinephrine/",
+      "title": "أخبار عن Epinephrine",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "أخبار عن الحساسية المفرطة (anaphylaxis)",
+      "count": 1
+    }
+  ],
+  "/drugs/ethambutol/": [
+    {
+      "url": "/news/ethambutol/",
+      "title": "أخبار عن Ethambutol",
+      "count": 1
+    },
+    {
+      "url": "/news/meningococcal-infection/",
+      "title": "أخبار عن الحمى الشوكية (meningococcal infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/hydromorphone/": [
+    {
+      "url": "/news/hydromorphone/",
+      "title": "أخبار عن Hydromorphone",
+      "count": 1
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "أخبار عن البرد (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/ipratropium/": [
+    {
+      "url": "/news/ipratropium/",
+      "title": "أخبار عن Ipratropium",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "أخبار عن الحساسية المفرطة (anaphylaxis)",
+      "count": 1
+    }
+  ],
+  "/drugs/isoprenaline/": [
+    {
+      "url": "/news/isoprenaline/",
+      "title": "أخبار عن Isoprenaline",
+      "count": 1
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "أخبار عن البرد (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/meclizine/": [
+    {
+      "url": "/news/common-cold/",
+      "title": "أخبار عن البرد (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/methadone/": [
+    {
+      "url": "/news/common-cold/",
+      "title": "أخبار عن البرد (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/oxymetazoline/": [
+    {
+      "url": "/news/oxymetazoline/",
+      "title": "أخبار عن Oxymetazoline",
+      "count": 1
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "أخبار عن البرد (common cold)",
+      "count": 1
+    }
+  ],
+  "/drugs/salbutamol/": [
+    {
+      "url": "/news/salbutamol/",
+      "title": "أخبار عن Salbutamol",
+      "count": 1
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "أخبار عن البرد (common cold)",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "أخبار عن الحساسية المفرطة (anaphylaxis)",
+      "count": 1
+    }
+  ],
+  "/drugs/xylometazoline/": [
+    {
+      "url": "/news/xylometazoline/",
+      "title": "أخبار عن Xylometazoline",
+      "count": 1
+    },
+    {
+      "url": "/news/common-cold/",
+      "title": "أخبار عن البرد (common cold)",
+      "count": 1
+    }
+  ]
+}
