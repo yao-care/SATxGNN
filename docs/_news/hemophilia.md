@@ -1,0 +1,70 @@
+---
+layout: default
+title: "أخبار عن الهيموفيليا (hemophilia)"
+parent: أخبار صحية
+nav_exclude: true
+description: "أخبار صحية عن الهيموفيليا (hemophilia). 4 خبرًا، 6 من الأدوية ذات الصلة."
+permalink: /news/hemophilia/
+last_modified_at: 2026-12-03
+---
+
+# أخبار عن الهيموفيليا (hemophilia)
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الهيموفيليا (hemophilia)؟">
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الهيموفيليا (hemophilia)</strong> و6 من الأدوية ذات الصلة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الهيموفيليا» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية لها داعٍ متوقع ذو صلة</strong>
+<p>تشمل دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي للأدوية التالية هذا المرض. لم يتم التحقق من التنبؤات سريريًا:</p>
+<ul>
+<li><a href="{{ '/drugs/caplacizumab/' | relative_url }}">Caplacizumab</a></li>
+</ul>
+</div>
+
+## أخبار ذات صلة (4)
+
+### [حصول مستحضر FREHEMGO®️ (فريهيمجو (دينيسيميج)) على الموافقة في الاتحاد الأوروبي لعلاج الهيموفيليا أ، مع توفر خيار الجرعات الشهرية أو كل أسبوعين أو الأسبوعية - جريدة المدينة](https://news.google.com/rss/articles/CBMiV0FVX3lxTE13S1hMYjh4Q0x0V213Q3Q2R1ZCRm5EdnpGWFRBMkNtU1oybF93VFBqQUhMV1k3YW12LTVNUXJKdkdqakM0bVJkM2FUd0V5elluRS1RdU1FQdIBV0FVX3lxTE13S1hMYjh4Q0x0V213Q3Q2R1ZCRm5EdnpGWFRBMkNtU1oybF93VFBqQUhMV1k3YW12LTVNUXJKdkdqakM0bVJkM2FUd0V5elluRS1RdU1FQQ?oc=5)
+
+2026-12-01
+
+المصدر: [جريدة المدينة](https://news.google.com/rss/articles/CBMiV0FVX3lxTE13S1hMYjh4Q0x0V213Q3Q2R1ZCRm5EdnpGWFRBMkNtU1oybF93VFBqQUhMV1k3YW12LTVNUXJKdkdqakM0bVJkM2FUd0V5elluRS1RdU1FQdIBV0FVX3lxTE13S1hMYjh4Q0x0V213Q3Q2R1ZCRm5EdnpGWFRBMkNtU1oybF93VFBqQUhMV1k3YW12LTVNUXJKdkdqakM0bVJkM2FUd0V5elluRS1RdU1FQQ?oc=5)
+
+---
+
+### [من البحر الميت إلى البحر الأحمر.. متعايشون مع "الهيموفيليا" يبعثون برسالة أمل وإنجاز - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMijgVBVV95cUxNUW1UMmZKTXIxQnhYN1VlM3N6VFdPUmQyelhydzY5bXpCcWZoeHVvbnJWenQ0WmZYN2h6bjNVODVSRm5JR3BNUUFtZlVkM0tOMjM2SzM2cFFwX2l2U2xaaGVGN2p3MWI1eTFPbER1SWM4dDFwMWtMMHZLZWpiYmY3em45YWZhSjZMSVZqT0tTd1RubzJlLVBnWFpfUXpUWG1ya3FXaGt6ZkswV2ZGRUZXUkRVT2JCU05NRGdLRWtLbnNHTlZ4bzJsdlJsMm9xdGdkYk5wS2UzS1BHN0RqMEZXSjFhUWtHTEliTnhYNVdqbEFVbzJPUnlEeF9xdXRZY3FvN0lhU0dSUWx2azRTNzRKLWc0OUttaHU3UUQxamNaOThkV0lVUFk1VlkxUG1rM291MVA1Qm1jT2x1NGFVdmlZeV9wUHJPUUxxaXRteGVmWXNPNEhMZzRqQ2pCekIybEc3RlpEaGYyWm9wTElnOHJtMl8tTG9oLUVvWTVoQjRuRWd0QWswb0RPY0I2T2lCdXlUSkNfSTh5Z1lqUUNLUWRYMGJLYjJndDY5Tk05WHBncWloRkZxbDllQ2pNQUtmVjJpM1J3MmVwUzZIMUVBTFVzdUlTTzFLWnZKOWhHRXZSMDdLWTdCMnpQY0pLck1WX3VJNkdDTmtHSjdteXY5N25iRXp0ZElldEgteldJdjVIQjNSaXlTa3owbEFlYWdDelZsdjh1ZVBHbzNQaE5heU05THRid0VkS1BuRXRWbVlDRTlzZTZDNjk4bl91MTFZOVNSVjZGaUVnWmdiZDZFOG5valVDOW1BLUZZaWliLWZFaWktU0U5ak0wQVJUYkNTcWhjTXFHdWdtdHpYYXhrcGc?oc=5)
+
+2026-12-01
+
+المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMijgVBVV95cUxNUW1UMmZKTXIxQnhYN1VlM3N6VFdPUmQyelhydzY5bXpCcWZoeHVvbnJWenQ0WmZYN2h6bjNVODVSRm5JR3BNUUFtZlVkM0tOMjM2SzM2cFFwX2l2U2xaaGVGN2p3MWI1eTFPbER1SWM4dDFwMWtMMHZLZWpiYmY3em45YWZhSjZMSVZqT0tTd1RubzJlLVBnWFpfUXpUWG1ya3FXaGt6ZkswV2ZGRUZXUkRVT2JCU05NRGdLRWtLbnNHTlZ4bzJsdlJsMm9xdGdkYk5wS2UzS1BHN0RqMEZXSjFhUWtHTEliTnhYNVdqbEFVbzJPUnlEeF9xdXRZY3FvN0lhU0dSUWx2azRTNzRKLWc0OUttaHU3UUQxamNaOThkV0lVUFk1VlkxUG1rM291MVA1Qm1jT2x1NGFVdmlZeV9wUHJPUUxxaXRteGVmWXNPNEhMZzRqQ2pCekIybEc3RlpEaGYyWm9wTElnOHJtMl8tTG9oLUVvWTVoQjRuRWd0QWswb0RPY0I2T2lCdXlUSkNfSTh5Z1lqUUNLUWRYMGJLYjJndDY5Tk05WHBncWloRkZxbDllQ2pNQUtmVjJpM1J3MmVwUzZIMUVBTFVzdUlTTzFLWnZKOWhHRXZSMDdLWTdCMnpQY0pLck1WX3VJNkdDTmtHSjdteXY5N25iRXp0ZElldEgteldJdjVIQjNSaXlTa3owbEFlYWdDelZsdjh1ZVBHbzNQaE5heU05THRid0VkS1BuRXRWbVlDRTlzZTZDNjk4bl91MTFZOVNSVjZGaUVnWmdiZDZFOG5valVDOW1BLUZZaWliLWZFaWktU0U5ak0wQVJUYkNTcWhjTXFHdWdtdHpYYXhrcGc?oc=5)
+
+---
+
+### [اعتماد سعودي وأوروبي لعقار «فريهيمجو» الجديد لعلاج الهيموفيليا - لحظات نيوز](https://news.google.com/rss/articles/CBMi7gNBVV95cUxPU1Bwdjh1b2lxWVM2cXMtQlljVjZ0RFcyQ3JWZmhscUg5MHdBdlM3SEhTYzlWYmxvUUxQSEF6S29PazBRRk1MUERVVWNRUkRUZE1NSHZSUVBOVjJOZlp1ZWl4akd4R0tpQTlhTW9CczJmUVRyNTFub00xQ3ZJYVozNlRYTXpJZTc2cGZKM0xNd3UyLTNQNWVFV0FNVlJrMXlMaldfUGJfRnh5RFpuaFRrTmk3STJYYjBkelkyZUpTSjZWOWpVRkllSGJXS2dNRHhuTm1ndGN6elprbVkta2tLbFNURTByOGNKcTN0MGVkdzlLSHdBRmNlZ2dycmtFU1ZPS3VvNG1VX1FfNlJlZnZMNDZ3Y3V4Y0paMU93b2tJTWdDUEVWNlM5dHM5XzN3N2lwcEhscHZ4bG92aUk1NlNKSkJ0Tmo1TEhXdFBKd2VqeE0wbXhBMlc0ZHkyWU00azlpLXZvSG9nLXNpNHJOU0U5R1N5V1B6dUlmcTQxNHRMUlBfOGRVbm1yVHdOUHhPeU43ZkpXSUdqWEFCNWo5Qm9RY0NHdjFFRXJQdUxfVHBSLThYTGp0cVRXUy1Cei1kMmdhVG5iRDRDZm55ei1EbExmUXM4WENSdFZ5V0pYenl1MWhfRmpWdE5TOGdybV9JZw?oc=5)
+
+2026-11-30
+
+المصدر: [لحظات نيوز](https://news.google.com/rss/articles/CBMi7gNBVV95cUxPU1Bwdjh1b2lxWVM2cXMtQlljVjZ0RFcyQ3JWZmhscUg5MHdBdlM3SEhTYzlWYmxvUUxQSEF6S29PazBRRk1MUERVVWNRUkRUZE1NSHZSUVBOVjJOZlp1ZWl4akd4R0tpQTlhTW9CczJmUVRyNTFub00xQ3ZJYVozNlRYTXpJZTc2cGZKM0xNd3UyLTNQNWVFV0FNVlJrMXlMaldfUGJfRnh5RFpuaFRrTmk3STJYYjBkelkyZUpTSjZWOWpVRkllSGJXS2dNRHhuTm1ndGN6elprbVkta2tLbFNURTByOGNKcTN0MGVkdzlLSHdBRmNlZ2dycmtFU1ZPS3VvNG1VX1FfNlJlZnZMNDZ3Y3V4Y0paMU93b2tJTWdDUEVWNlM5dHM5XzN3N2lwcEhscHZ4bG92aUk1NlNKSkJ0Tmo1TEhXdFBKd2VqeE0wbXhBMlc0ZHkyWU00azlpLXZvSG9nLXNpNHJOU0U5R1N5V1B6dUlmcTQxNHRMUlBfOGRVbm1yVHdOUHhPeU43ZkpXSUdqWEFCNWo5Qm9RY0NHdjFFRXJQdUxfVHBSLThYTGp0cVRXUy1Cei1kMmdhVG5iRDRDZm55ei1EbExmUXM4WENSdFZ5V0pYenl1MWhfRmpWdE5TOGdybV9JZw?oc=5)
+
+---
+
+### [اعتماد سعودي وأوروبي لعقار جديد لعلاج الهيموفيليا - جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiWEFVX3lxTE14cTNhR1l4WXRfbHp0V3FtZEVKUDRTUzRQVFpZT1F2ZlNaWjNod0ZwVXFzSmJwMTQzSENpSHk3UTJOajdYU25CT1RwUUFHOFg2OGgwb25yTULSAVhBVV95cUxNeHEzYUdZeFl0X2x6dFdxbWRFSlA0U1M0UFRaWU9RdmZTWlozaHdGcFVxc0picDE0M0hDaUh5N1EyTmo3WFNuQk9UcFFBRzhYNjhoMG9uck1C?oc=5)
+
+2026-11-30
+
+المصدر: [جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiWEFVX3lxTE14cTNhR1l4WXRfbHp0V3FtZEVKUDRTUzRQVFpZT1F2ZlNaWjNod0ZwVXFzSmJwMTQzSENpSHk3UTJOajdYU25CT1RwUUFHOFg2OGgwb25yTULSAVhBVV95cUxNeHEzYUdZeFl0X2x6dFdxbWRFSlA0U1M0UFRaWU9RdmZTWlozaHdGcFVxc0picDE0M0hDaUh5N1EyTmo3WFNuQk9UcFFBRzhYNjhoMG9uck1C?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>

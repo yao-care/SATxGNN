@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cefoperazone. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/cefoperazone/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-03
 ---
 
 # أخبار عن Cefoperazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cefoperazone؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Cefoperazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Cefoperazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-02
 <p><a href="{{ '/drugs/cefoperazone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
 
 ### [أخصائي أطفال يحذّر: الاكتظاظ والتلوث يفاقمان خطر الحمى الشوكية على أطفال غزة - وكـالـة مـعـا الاخـبـارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaZzVIaWdmTU1BVkltdTNEQTd6M3F6QU1PQUtOVUlPMV94VFNGQjA2WkxKNW1PRjFtQ01IWm92VTBxTVdzRWtlckVTU29NaWpabW5OOQ?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-02
 <span class="news-basis">الصلة: “الحمى الشوكية” → داعي الاستعمال المتوقع «meningococcal infection» (L5)</span>
 
 المصدر: [وكـالـة مـعـا الاخـبـارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaZzVIaWdmTU1BVkltdTNEQTd6M3F6QU1PQUtOVUlPMV94VFNGQjA2WkxKNW1PRjFtQ01IWm92VTBxTVdzRWtlckVTU29NaWpabW5OOQ?oc=5)
+
+---
+
+### [النقرس - شبكة أجيال](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EQTI3bVFOTW9ES1gyS0k2VTQxbGFHR0dkajJzMm1UcnBWM3NScV9PSjJQY3RLVmpKY0R1R0pCeGQ4RlpEbUIwRkVMVQ?oc=5)
+
+2026-11-30 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [شبكة أجيال](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EQTI3bVFOTW9ES1gyS0k2VTQxbGFHR0dkajJzMm1UcnBWM3NScV9PSjJQY3RLVmpKY0R1R0pCeGQ4RlpEbUIwRkVMVQ?oc=5)
 
 ---
 

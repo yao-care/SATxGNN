@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/gemfibrozil/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Gemfibrozil"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Gemfibrozil. 9 من دواعي الاستعمال المتوقعة."
+permalink: /news/gemfibrozil/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/gemfibrozil/">
-<meta http-equiv="refresh" content="0; url=/drugs/gemfibrozil/">
-<script>location="/drugs/gemfibrozil/"</script>
-<a href="/drugs/gemfibrozil/">/drugs/gemfibrozil/</a>
-</html>
+
+# أخبار عن Gemfibrozil
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Gemfibrozil؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Gemfibrozil</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Gemfibrozil وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L4</li>
+<li><strong>دواعي الاستعمال المتوقعة (9)</strong>:<ul>
+<li>التهاب المفاصل الرثياني (rheumatoid arthritis)</li>
+<li>الورم الصماوي المتعدد (multiple endocrine neoplasia)</li>
+<li>عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)</li>
+<li>نقص البروتين الدهني ألفا (hypoalphalipoproteinemia)</li>
+<li>متلازمة قصر الأصابع والتصاق الأصابع (brachydactyly-syndactyly syndrome)</li>
+<li>متلازمة صغر العين الشقوقي مع الحثل الجذري القزمي (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
+<li>methemoglobinemia, alpha type</li>
+<li>التهاب الأقنية الصفراوية المصلّب (sclerosing cholangitis)</li>
+<li>methemoglobin reductase deficiency</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [منظمة الصحة العالمية: علاج فيروس نقص المناعة البشرية أصبح أكثر سهولة](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPS0otLVVwUGdndmw5UER2WGJ0UmVaZFluZ0tsUUFpNlZnR3VUQWZyUVRBd19WQUZOTHpHMkcwZWV5aE1xTWRFX1pkS1dQbDhZVHU0QjNXbUZ6MkZneGtQSFpVY2ItTjh5VUJ3emc3QWs2U3RJb2lRUDNaSjdDUDhoY3JXUU5lVXVhNXB1UU5RQ3FVQzczX0JJZ3lDb3FyUVhVYy01VmRLR3BKLXBlUnl3a0N4aEtGcFFpX08zOHNUaU10VHY1X1BMWlRfZkdYVUlyV0luemhQbjlMVVR0el9zdUdTUkdXLU8wdWJ0WWFzM3B5RF9yQjZFMlpWS2x3NGtzUVBKcVU3RDVWZzNjTFoxdmJjWkRnYUlqSXY2N082Q1lodVF2Q08waEJPdGxDRWNtaEN4RWlCTW4yWktPX1dhVHdrWQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">فيروس نقص المناعة البشرية</span>
+
+<span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L2)</span>
+
+المصدر: [برلمان.كوم](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPS0otLVVwUGdndmw5UER2WGJ0UmVaZFluZ0tsUUFpNlZnR3VUQWZyUVRBd19WQUZOTHpHMkcwZWV5aE1xTWRFX1pkS1dQbDhZVHU0QjNXbUZ6MkZneGtQSFpVY2ItTjh5VUJ3emc3QWs2U3RJb2lRUDNaSjdDUDhoY3JXUU5lVXVhNXB1UU5RQ3FVQzczX0JJZ3lDb3FyUVhVYy01VmRLR3BKLXBlUnl3a0N4aEtGcFFpX08zOHNUaU10VHY1X1BMWlRfZkdYVUlyV0luemhQbjlMVVR0el9zdUdTUkdXLU8wdWJ0WWFzM3B5RF9yQjZFMlpWS2x3NGtzUVBKcVU3RDVWZzNjTFoxdmJjWkRnYUlqSXY2N082Q1lodVF2Q08waEJPdGxDRWNtaEN4RWlCTW4yWktPX1dhVHdrWQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

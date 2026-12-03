@@ -1,0 +1,125 @@
+---
+layout: default
+title: "أخبار عن سرطان (cancer)"
+parent: أخبار صحية
+nav_exclude: true
+description: "أخبار صحية عن سرطان (cancer). 9 خبرًا، 17 من الأدوية ذات الصلة."
+permalink: /news/cancer/
+last_modified_at: 2026-12-03
+---
+
+# أخبار عن سرطان (cancer)
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان (cancer)؟">
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>سرطان (cancer)</strong> و17 من الأدوية ذات الصلة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «سرطان» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية لها داعٍ متوقع ذو صلة</strong>
+<p>تشمل دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي للأدوية التالية هذا المرض. لم يتم التحقق من التنبؤات سريريًا:</p>
+<ul>
+<li><a href="{{ '/drugs/bendamustine/' | relative_url }}">Bendamustine</a></li>
+<li><a href="{{ '/drugs/ceritinib/' | relative_url }}">Ceritinib</a></li>
+<li><a href="{{ '/drugs/cytarabine/' | relative_url }}">Cytarabine</a></li>
+<li><a href="{{ '/drugs/dasatinib/' | relative_url }}">Dasatinib</a></li>
+<li><a href="{{ '/drugs/daunorubicin/' | relative_url }}">Daunorubicin</a></li>
+<li><a href="{{ '/drugs/docetaxel/' | relative_url }}">Docetaxel</a></li>
+<li><a href="{{ '/drugs/everolimus/' | relative_url }}">Everolimus</a></li>
+<li><a href="{{ '/drugs/lamotrigine/' | relative_url }}">Lamotrigine</a></li>
+<li><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Lenalidomide</a></li>
+<li><a href="{{ '/drugs/lenvatinib/' | relative_url }}">Lenvatinib</a></li>
+<li><a href="{{ '/drugs/methotrexate/' | relative_url }}">Methotrexate</a></li>
+<li><a href="{{ '/drugs/oxaliplatin/' | relative_url }}">Oxaliplatin</a></li>
+<li><a href="{{ '/drugs/pazopanib/' | relative_url }}">Pazopanib</a></li>
+<li><a href="{{ '/drugs/regorafenib/' | relative_url }}">Regorafenib</a></li>
+<li><a href="{{ '/drugs/ribociclib/' | relative_url }}">Ribociclib</a></li>
+<li><a href="{{ '/drugs/vinorelbine/' | relative_url }}">Vinorelbine</a></li>
+</ul>
+</div>
+
+## أخبار ذات صلة (9)
+
+### [أيفا تتيح دواء داراكسونراسيب مجاناً لمرضى سرطان البنكرياس النقيلي في إيطاليا](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWWgwQ1IxWXJsdkZzU3YwTm5DY0UtYy00Y21ZM0ZBU3dQX25CUG5xQWF5ZlpkWlMwLXVIZENUZzkyTXhJaDVKQ3JqVE5Jc0FhNzlTVUxHZVJGRlN4bG9xTjRnY3hpVFVNLWtoZklDSmF6OWZxQnVrQ2FxX3FnZnA3QnVHTk1PYjZHTGhRVDZxc2EyTW02WnFLbVJNcWN5em55My00UHR1ZEJ3Nm9PVWRwc0xwVkhKcXVaYktnX2hYb1IwNTBtNi1vZA?oc=5)
+
+2026-12-03
+
+المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWWgwQ1IxWXJsdkZzU3YwTm5DY0UtYy00Y21ZM0ZBU3dQX25CUG5xQWF5ZlpkWlMwLXVIZENUZzkyTXhJaDVKQ3JqVE5Jc0FhNzlTVUxHZVJGRlN4bG9xTjRnY3hpVFVNLWtoZklDSmF6OWZxQnVrQ2FxX3FnZnA3QnVHTk1PYjZHTGhRVDZxc2EyTW02WnFLbVJNcWN5em55My00UHR1ZEJ3Nm9PVWRwc0xwVkhKcXVaYktnX2hYb1IwNTBtNi1vZA?oc=5)
+
+---
+
+### [أدوية إنقاص الوزن قد تمنع عودة سرطان الثدي.. دراسة تكشف التفاصيل - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaTVpV0NfWXB3Q1BjUWF5QlpYVFU3OEItUlg5NEExdURiUGxsa2hvd3B5WV9jVnBuX3RDRUZnTGxOcGpxZVUzNUxFamZscGd6?oc=5)
+
+2026-12-03
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1yaTVpV0NfWXB3Q1BjUWF5QlpYVFU3OEItUlg5NEExdURiUGxsa2hvd3B5WV9jVnBuX3RDRUZnTGxOcGpxZVUzNUxFamZscGd6?oc=5)
+
+---
+
+### [طمأنة زائفة.. تطبيقات الـ«AI» لا تكشف سرطان الجلد - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxMGdwVUxCNzlZUnpIZ3VlUmZUcFkwb1h3aXctNFRHOTZHMDhmRDM4Nm9fRVNITlVTWnFDMzlZSkVBeHdiOG5fd0ppZ05OaThPQlpn?oc=5)
+
+2026-12-03
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxMGdwVUxCNzlZUnpIZ3VlUmZUcFkwb1h3aXctNFRHOTZHMDhmRDM4Nm9fRVNITlVTWnFDMzlZSkVBeHdiOG5fd0ppZ05OaThPQlpn?oc=5)
+
+---
+
+### [فتاة تبلغ من العمر 15 عامًا مصابة بنوع نادر من سرطان الدم تنجو بأعجوبة من الموت، ولم يقم الأطباء إلا بالإشارة إلى الأعراض.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2ZXTzY5UVpGVGNWMjR6VTViUlhhdEZLTVo0aklta2RxOGt6NWpMenZhb0w2eVJ6UTUyRDhiT1BSMG1JdlU4cmZmalZRTXQ5U2RzNllRSkRYSTNSRlBFM055UXdjWmloRzFnWUNJNG9wVGdiT2pwazFsUnN1MFJ0N01uRk9IS0lGcTduZjJfUVU5clpGa2ZqV0dn?oc=5)
+
+2026-12-02
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2ZXTzY5UVpGVGNWMjR6VTViUlhhdEZLTVo0aklta2RxOGt6NWpMenZhb0w2eVJ6UTUyRDhiT1BSMG1JdlU4cmZmalZRTXQ5U2RzNllRSkRYSTNSRlBFM055UXdjWmloRzFnWUNJNG9wVGdiT2pwazFsUnN1MFJ0N01uRk9IS0lGcTduZjJfUVU5clpGa2ZqV0dn?oc=5)
+
+---
+
+### [تحذير من تطبيقات الذكاء الاصطناعي للكشف عن سرطان الجلد - الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5jYmtBVFdGa19Zdkd4ejF1SWdVTDhVbTRrZ2tvWnMwUmc1YVU5Ml9NaVhMTEJHNDM3aW5DWndBMVktSVNBQUE?oc=5)
+
+2026-12-02
+
+المصدر: [الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5jYmtBVFdGa19Zdkd4ejF1SWdVTDhVbTRrZ2tvWnMwUmc1YVU5Ml9NaVhMTEJHNDM3aW5DWndBMVktSVNBQUE?oc=5)
+
+---
+
+### [فتاة تبلغ من العمر 15 عامًا تتغلب على سرطان الدم الحاد النادر.](https://news.google.com/rss/articles/CBMikgFBVV95cUxONFhEbHgxd2xoaGxtMDdpMkdCcl83UGRGNTBNdFQtaTJwUEpDS2hOZEVNMzNTRXpXODZsb0lpMmdTNG5ZbmFycTVwMlpSQTZ2R0Zrai1nOVR2WmxaczAwMFAtQVZtVDhPVXdFQURFaFVMZEY2OVM1NnZhZktzdzZWOVY0Wjdfa2lrOF9FRVo0VFVtZw?oc=5)
+
+2026-12-02
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxONFhEbHgxd2xoaGxtMDdpMkdCcl83UGRGNTBNdFQtaTJwUEpDS2hOZEVNMzNTRXpXODZsb0lpMmdTNG5ZbmFycTVwMlpSQTZ2R0Zrai1nOVR2WmxaczAwMFAtQVZtVDhPVXdFQURFaFVMZEY2OVM1NnZhZktzdzZWOVY0Wjdfa2lrOF9FRVo0VFVtZw?oc=5)
+
+---
+
+### [أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة - الشرق للأخبار](https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5)
+
+2026-12-01
+
+المصدر: [الشرق للأخبار](https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5)
+
+---
+
+### [دواء تجريبي يحقق نتائج واعدة في علاج سرطان البنكرياس](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTDZWNEd4X2YyUmxid2EtNU1idGduanVjT0tQVXFCNHRoUGcwbDh5bEM0Rmp2dzVPUVctYVJGOHhPN3N5d2F2aUFJUU5EQVVHWWZ4RzlxOEVVeG1mX05wYUMteGFPVTVYSzBQY0RZTVFyemEzb0dRREp4MER6LVAzNVF3REYzRFZiN0RRb0JqMEU1WWlsbGp1Mzg5aXdVU0ZNa2VRSHFyWG80Y1ZNY2xzN2YxVXR3cW42RmlhUnh3?oc=5)
+
+2026-11-30
+
+المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOTDZWNEd4X2YyUmxid2EtNU1idGduanVjT0tQVXFCNHRoUGcwbDh5bEM0Rmp2dzVPUVctYVJGOHhPN3N5d2F2aUFJUU5EQVVHWWZ4RzlxOEVVeG1mX05wYUMteGFPVTVYSzBQY0RZTVFyemEzb0dRREp4MER6LVAzNVF3REYzRFZiN0RRb0JqMEU1WWlsbGp1Mzg5aXdVU0ZNa2VRSHFyWG80Y1ZNY2xzN2YxVXR3cW42RmlhUnh3?oc=5)
+
+---
+
+### [نتائج أولية واعدة لعلاج جديد يستهدف سرطان الجلد الأكثر خطورة](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Jbmt3ZGZLTGg2djVPNkI4Tm1QdWt0T2xsUk9YMkdwN05WVHJBUDk2cjIzUUd5b3EwS21LVGZjREFBbnk2TlhTWkNR?oc=5)
+
+2026-11-29
+
+المصدر: [خليجيون](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Jbmt3ZGZLTGg2djVPNkI4Tm1QdWt0T2xsUk9YMkdwN05WVHJBUDk2cjIzUUd5b3EwS21LVGZjREFBbnk2TlhTWkNR?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>

@@ -1,16 +1,142 @@
 ---
-layout: id_redirect
-permalink: /news/quinidine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Quinidine"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Quinidine. 1 من دواعي الاستعمال المتوقعة."
+permalink: /news/quinidine/
+last_modified_at: 2026-12-03
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/quinidine/">
-<meta http-equiv="refresh" content="0; url=/drugs/quinidine/">
-<script>location="/drugs/quinidine/"</script>
-<a href="/drugs/quinidine/">/drugs/quinidine/</a>
-</html>
+
+# أخبار عن Quinidine
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Quinidine؟">
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Quinidine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Quinidine وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (1)</strong>:<ul>
+<li>متلازمة عدم تناسب إدرار البول المنشأ الكلوي (nephrogenic syndrome of inappropriate antidiuresis)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/quinidine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (6)
+
+### [مخاوف صحية في لحج ومطالبات عاجلة لمواجهة تفشي "الملاريا" - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMbDBlRXhIaUsxZ1hxcGk0OFJHUkJMckNBTFR5TFFPbkNHdmdvNXdtOE1ZenBFaVI0dlVmZzRWMWM5eWxCU0xQN0hKOWlYMnc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMbDBlRXhIaUsxZ1hxcGk0OFJHUkJMckNBTFR5TFFPbkNHdmdvNXdtOE1ZenBFaVI0dlVmZzRWMWM5eWxCU0xQN0hKOWlYMnc?oc=5)
+
+---
+
+### [حزمة من المخرجات لبرنامج الملاريا بولاية سنار لدعم خطط المكافحة - اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4NF9uMFc1bGVpX1NNdzBmcmY0bXplZ0ZFUzJaSGNrcE53THREbmhDLTJHS0Y4SVo2TlBwV0lnN21YNi1QZ3duVHh1Zw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4NF9uMFc1bGVpX1NNdzBmcmY0bXplZ0ZFUzJaSGNrcE53THREbmhDLTJHS0Y4SVo2TlBwV0lnN21YNi1QZ3duVHh1Zw?oc=5)
+
+---
+
+### [تفشي الملاريا في السودان... هل يهدد مصر؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxORFM3YmM5ZW5xbEoxcnlVU2Z5d05VZDY2X1BMY3ZfSmVlUmpieVI3RHpzZlZjSWJvY29jZC1lX0p3cG5MRk5YSzZqY09YUWh0UEtWZTlUazMzQ2lIN1ZuNEU2SFJSdjg5elRLV2tFM1dpSEFZN2tNaWV4bDFvZW9vcUtubkJOYjg1dlJ3N1o1bl92MHFuNXA2dVFWcERqUVI2SUdLQm5OWDVYUHpwSFBja0loTUM1dmJlOThVSVZUOHY5VEV0OHFPdWF4S1FuWjBpMzZkS3Z6dlViM2lNMFl6b1ctR3VMSWlJbXUzLVdXOFpLamItaWV2ekZvUEdidGk0OHJieFJSS3dYUHRXNzMyNTZWbzJqZEN4Y0dyMHQ1a2hDenh5X1NRanc0LXJiTzJyZGljRXhmZTIzZ3o0dUxmZzRCU0JzNHloNkN0MThwdXdveTlhVVk1czV5NzFiZUJVU1pvTzhLYms1NTZDZ1ljeThiVXh3NHl1V2xLOTUtYS0zS25xVDd5cjFDVmd0aTBIWXEwenpTemtZaWR6d3dxREV3QlBzckVaMGZiWmk3UHU5YWNlV3k3d1lLeUQ1S1RSOGdjb3RIQzRaQkRXcVhTMkNNTlRGaDV0cnQ0Y2tKOHB4dHlIS3BWRUhWME5ad09Xb3A4Z3NMSHNLNXlJWlE?oc=5)
+
+2026-12-02 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxORFM3YmM5ZW5xbEoxcnlVU2Z5d05VZDY2X1BMY3ZfSmVlUmpieVI3RHpzZlZjSWJvY29jZC1lX0p3cG5MRk5YSzZqY09YUWh0UEtWZTlUazMzQ2lIN1ZuNEU2SFJSdjg5elRLV2tFM1dpSEFZN2tNaWV4bDFvZW9vcUtubkJOYjg1dlJ3N1o1bl92MHFuNXA2dVFWcERqUVI2SUdLQm5OWDVYUHpwSFBja0loTUM1dmJlOThVSVZUOHY5VEV0OHFPdWF4S1FuWjBpMzZkS3Z6dlViM2lNMFl6b1ctR3VMSWlJbXUzLVdXOFpLamItaWV2ekZvUEdidGk0OHJieFJSS3dYUHRXNzMyNTZWbzJqZEN4Y0dyMHQ1a2hDenh5X1NRanc0LXJiTzJyZGljRXhmZTIzZ3o0dUxmZzRCU0JzNHloNkN0MThwdXdveTlhVVk1czV5NzFiZUJVU1pvTzhLYms1NTZDZ1ljeThiVXh3NHl1V2xLOTUtYS0zS25xVDd5cjFDVmd0aTBIWXEwenpTemtZaWR6d3dxREV3QlBzckVaMGZiWmk3UHU5YWNlV3k3d1lLeUQ1S1RSOGdjb3RIQzRaQkRXcVhTMkNNTlRGaDV0cnQ0Y2tKOHB4dHlIS3BWRUhWME5ad09Xb3A4Z3NMSHNLNXlJWlE?oc=5)
+
+---
+
+### [القنصل العام بالإنابة في وادي حلفا يستقبل قافلة وزارة الصحة والإسكان لمكافحة نواقل الملاريا بالولاية الشمالية بالسودان - وزارة الخارجية المصرية](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xbjgzcjNsaFZoLWRqSXZYUTMzNDB4ekhaZG10VjhyeVU2MFRySmFleVNybEc2NmgtUTk0eTBsNkZOY0ZidDlpSnVGRUszRGNPMkFsS0JtMnJpZ2kwSkJjdjRuQ3N4ZDV4bzFQdlRn?oc=5)
+
+2026-12-02 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [وزارة الخارجية المصرية](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xbjgzcjNsaFZoLWRqSXZYUTMzNDB4ekhaZG10VjhyeVU2MFRySmFleVNybEc2NmgtUTk0eTBsNkZOY0ZidDlpSnVGRUszRGNPMkFsS0JtMnJpZ2kwSkJjdjRuQ3N4ZDV4bzFQdlRn?oc=5)
+
+---
+
+### [مصر تتحرك قبل فوات الأوان: بعثة طبية عاجلة إلى السودان لوقف زحف الملاريا نحو الحدود - تحت المجهر](https://news.google.com/rss/articles/CBMinAVBVV95cUxQdHF3OFJEZjdDRGN4ekhibDVsenhNeTJzRDBXQkFZTEtLZ1VCd2x3cFpwZDM5MzRXZl9WNHhOd0xfNjBZRXZWREJYLXdYd01MaG1lX2JLN2NHeVFwbXVKNjliUWxUYmZxTW1BcWJ2VE1TZl9tR0F4SnduaHhFbEpBRlMyTDAtSUhYYWo1ejBPR3lrVjN6U01XTVpxNWZaN3hjdXp5RjBKbW5EeWtDSWNaZnFSZDNrT0dQUFE4Z0ZfR3I5dXloczBjVFBsckhURUFXUzE3cm9VOFNnM0RYOFY4cjY3c2NnV05xOWJ0S2ktVzFDa3lJNVg4cXl0NnpRUXd5OGV0aUQ1QWtnYmxZMnI1Z2hVaTd5QjRUYnVPNHdEU1dTdzhDMkNzWEItRFktZFRuajMtY2M2eF9NSm9Ma3hTMEdmNzlwNm5PVEV0OVcyV0lfSFlLTmdDVVdpVmNlRDJ6X1pYTkhrQUdnTThOdndhNDZ2aXpuYllzQ3dmVU9IUVdPR1p2VkQxZjJPV3QzaUhCdHgtUkJRVV96MUl0STVzVDA5TnRXUzhXVHVfXy11ZDM4MUdURTBGLVJVOTlkZVVlTy1CU2pPYllyZ2h3QnlYeEJncVdyOTRhZkRjdTgxMlQ5RmJ5WVkydGVBcTljMG5ObTItTzVReHBmaDg0NWI0ZUctbHdtbmRxSjFxUWp3NDMyN3E5MHNNQVZyWDNxd0lkQ2dxdGpxWEtFN19IZHJFeWtaXzY2dEFmcDZ0Njh6NzFuajU4dzF3SXU1TWw1QmpkeFBNZmVIMkhKTldzRjdudzB1eHFxSGstMEJWcHZFMXRVTkJ3QUJDZnowdDFna1BvY0ZTdWFYSF9oWEdPS1dkX1FmWWlmOERYRlBXaw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [تحت المجهر](https://news.google.com/rss/articles/CBMinAVBVV95cUxQdHF3OFJEZjdDRGN4ekhibDVsenhNeTJzRDBXQkFZTEtLZ1VCd2x3cFpwZDM5MzRXZl9WNHhOd0xfNjBZRXZWREJYLXdYd01MaG1lX2JLN2NHeVFwbXVKNjliUWxUYmZxTW1BcWJ2VE1TZl9tR0F4SnduaHhFbEpBRlMyTDAtSUhYYWo1ejBPR3lrVjN6U01XTVpxNWZaN3hjdXp5RjBKbW5EeWtDSWNaZnFSZDNrT0dQUFE4Z0ZfR3I5dXloczBjVFBsckhURUFXUzE3cm9VOFNnM0RYOFY4cjY3c2NnV05xOWJ0S2ktVzFDa3lJNVg4cXl0NnpRUXd5OGV0aUQ1QWtnYmxZMnI1Z2hVaTd5QjRUYnVPNHdEU1dTdzhDMkNzWEItRFktZFRuajMtY2M2eF9NSm9Ma3hTMEdmNzlwNm5PVEV0OVcyV0lfSFlLTmdDVVdpVmNlRDJ6X1pYTkhrQUdnTThOdndhNDZ2aXpuYllzQ3dmVU9IUVdPR1p2VkQxZjJPV3QzaUhCdHgtUkJRVV96MUl0STVzVDA5TnRXUzhXVHVfXy11ZDM4MUdURTBGLVJVOTlkZVVlTy1CU2pPYllyZ2h3QnlYeEJncVdyOTRhZkRjdTgxMlQ5RmJ5WVkydGVBcTljMG5ObTItTzVReHBmaDg0NWI0ZUctbHdtbmRxSjFxUWp3NDMyN3E5MHNNQVZyWDNxd0lkQ2dxdGpxWEtFN19IZHJFeWtaXzY2dEFmcDZ0Njh6NzFuajU4dzF3SXU1TWw1QmpkeFBNZmVIMkhKTldzRjdudzB1eHFxSGstMEJWcHZFMXRVTkJ3QUJDZnowdDFna1BvY0ZTdWFYSF9oWEdPS1dkX1FmWWlmOERYRlBXaw?oc=5)
+
+---
+
+### [مجتمع مدني - البرنامج الوطني لمكافحة الملاريا يطلق حملة واسعة لحماية مليون نازح بتوزيع نصف مليون ناموسية مشبعة بالمبيد - عدن تايم](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UMFFzUDlDaUw3RkllOUZEam5xazZLSTZIZFNIR1REd0hnbk84U3ZqQnpoaUx3eHpPZUtZT2FBd3ExT3Q5UFZTZi1UTQ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [عدن تايم](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UMFFzUDlDaUw3RkllOUZEam5xazZLSTZIZFNIR1REd0hnbk84U3ZqQnpoaUx3eHpPZUtZT2FBd3ExT3Q5UFZTZi1UTQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

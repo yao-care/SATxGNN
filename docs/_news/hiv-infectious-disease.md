@@ -1,0 +1,90 @@
+---
+layout: default
+title: "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)"
+parent: أخبار صحية
+nav_exclude: true
+description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 1 خبرًا، 40 من الأدوية ذات الصلة."
+permalink: /news/hiv-infectious-disease/
+last_modified_at: 2026-12-03
+---
+
+# أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ فيروس نقص المناعة البشرية (hiv infectious disease)؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «فيروس نقص المناعة البشرية» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية لها داعٍ متوقع ذو صلة</strong>
+<p>تشمل دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي للأدوية التالية هذا المرض. لم يتم التحقق من التنبؤات سريريًا:</p>
+<ul>
+<li><a href="{{ '/drugs/atorvastatin/' | relative_url }}">Atorvastatin</a></li>
+<li><a href="{{ '/drugs/busulfan/' | relative_url }}">Busulfan</a></li>
+<li><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Cabazitaxel</a></li>
+<li><a href="{{ '/drugs/daclatasvir/' | relative_url }}">Daclatasvir</a></li>
+<li><a href="{{ '/drugs/darolutamide/' | relative_url }}">Darolutamide</a></li>
+<li><a href="{{ '/drugs/deferasirox/' | relative_url }}">Deferasirox</a></li>
+<li><a href="{{ '/drugs/elbasvir/' | relative_url }}">Elbasvir</a></li>
+<li><a href="{{ '/drugs/eltrombopag/' | relative_url }}">Eltrombopag</a></li>
+<li><a href="{{ '/drugs/entecavir/' | relative_url }}">Entecavir</a></li>
+<li><a href="{{ '/drugs/flutamide/' | relative_url }}">Flutamide</a></li>
+<li><a href="{{ '/drugs/fluvastatin/' | relative_url }}">Fluvastatin</a></li>
+<li><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Fulvestrant</a></li>
+<li><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">Gemfibrozil</a></li>
+<li><a href="{{ '/drugs/glecaprevir/' | relative_url }}">Glecaprevir</a></li>
+<li><a href="{{ '/drugs/grazoprevir/' | relative_url }}">Grazoprevir</a></li>
+<li><a href="{{ '/drugs/ledipasvir/' | relative_url }}">Ledipasvir</a></li>
+<li><a href="{{ '/drugs/pibrentasvir/' | relative_url }}">Pibrentasvir</a></li>
+<li><a href="{{ '/drugs/pitavastatin/' | relative_url }}">Pitavastatin</a></li>
+<li><a href="{{ '/drugs/pravastatin/' | relative_url }}">Pravastatin</a></li>
+<li><a href="{{ '/drugs/prucalopride/' | relative_url }}">Prucalopride</a></li>
+<li><a href="{{ '/drugs/remdesivir/' | relative_url }}">Remdesivir</a></li>
+<li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
+<li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
+<li><a href="{{ '/drugs/rosuvastatin/' | relative_url }}">Rosuvastatin</a></li>
+<li><a href="{{ '/drugs/simeprevir/' | relative_url }}">Simeprevir</a></li>
+<li><a href="{{ '/drugs/simvastatin/' | relative_url }}">Simvastatin</a></li>
+<li><a href="{{ '/drugs/sofosbuvir/' | relative_url }}">Sofosbuvir</a></li>
+<li><a href="{{ '/drugs/telaprevir/' | relative_url }}">Telaprevir</a></li>
+<li><a href="{{ '/drugs/telbivudine/' | relative_url }}">Telbivudine</a></li>
+<li><a href="{{ '/drugs/velpatasvir/' | relative_url }}">Velpatasvir</a></li>
+<li><a href="{{ '/drugs/voxilaprevir/' | relative_url }}">Voxilaprevir</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية تذكر دواعي استعمالها الأصلية هذا المرض</strong>
+<p>يذكر نص دواعي الاستعمال الأصلية للأدوية التالية هذا المرض. هذا استعمال قائم وليس تنبؤًا:</p>
+<ul>
+<li><a href="{{ '/drugs/abacavir/' | relative_url }}">Abacavir</a></li>
+<li><a href="{{ '/drugs/dolutegravir/' | relative_url }}">Dolutegravir</a></li>
+<li><a href="{{ '/drugs/doravirine/' | relative_url }}">Doravirine</a></li>
+<li><a href="{{ '/drugs/efavirenz/' | relative_url }}">Efavirenz</a></li>
+<li><a href="{{ '/drugs/elvitegravir/' | relative_url }}">Elvitegravir</a></li>
+<li><a href="{{ '/drugs/raltegravir/' | relative_url }}">Raltegravir</a></li>
+<li><a href="{{ '/drugs/zalcitabine/' | relative_url }}">Zalcitabine</a></li>
+</ul>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [منظمة الصحة العالمية: علاج فيروس نقص المناعة البشرية أصبح أكثر سهولة](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPS0otLVVwUGdndmw5UER2WGJ0UmVaZFluZ0tsUUFpNlZnR3VUQWZyUVRBd19WQUZOTHpHMkcwZWV5aE1xTWRFX1pkS1dQbDhZVHU0QjNXbUZ6MkZneGtQSFpVY2ItTjh5VUJ3emc3QWs2U3RJb2lRUDNaSjdDUDhoY3JXUU5lVXVhNXB1UU5RQ3FVQzczX0JJZ3lDb3FyUVhVYy01VmRLR3BKLXBlUnl3a0N4aEtGcFFpX08zOHNUaU10VHY1X1BMWlRfZkdYVUlyV0luemhQbjlMVVR0el9zdUdTUkdXLU8wdWJ0WWFzM3B5RF9yQjZFMlpWS2x3NGtzUVBKcVU3RDVWZzNjTFoxdmJjWkRnYUlqSXY2N082Q1lodVF2Q08waEJPdGxDRWNtaEN4RWlCTW4yWktPX1dhVHdrWQ?oc=5)
+
+2026-12-03
+
+المصدر: [برلمان.كوم](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPS0otLVVwUGdndmw5UER2WGJ0UmVaZFluZ0tsUUFpNlZnR3VUQWZyUVRBd19WQUZOTHpHMkcwZWV5aE1xTWRFX1pkS1dQbDhZVHU0QjNXbUZ6MkZneGtQSFpVY2ItTjh5VUJ3emc3QWs2U3RJb2lRUDNaSjdDUDhoY3JXUU5lVXVhNXB1UU5RQ3FVQzczX0JJZ3lDb3FyUVhVYy01VmRLR3BKLXBlUnl3a0N4aEtGcFFpX08zOHNUaU10VHY1X1BMWlRfZkdYVUlyV0luemhQbjlMVVR0el9zdUdTUkdXLU8wdWJ0WWFzM3B5RF9yQjZFMlpWS2x3NGtzUVBKcVU3RDVWZzNjTFoxdmJjWkRnYUlqSXY2N082Q1lodVF2Q08waEJPdGxDRWNtaEN4RWlCTW4yWktPX1dhVHdrWQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
