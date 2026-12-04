@@ -1,0 +1,92 @@
+---
+layout: default
+title: "أخبار عن الروماتويد (rheumatoid arthritis)"
+parent: أخبار صحية
+nav_exclude: true
+description: "أخبار صحية عن الروماتويد (rheumatoid arthritis). 1 خبرًا، 44 من الأدوية ذات الصلة."
+permalink: /news/rheumatoid-arthritis/
+last_modified_at: 2026-12-04
+---
+
+# أخبار عن الروماتويد (rheumatoid arthritis)
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الروماتويد (rheumatoid arthritis)؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>الروماتويد (rheumatoid arthritis)</strong> و44 من الأدوية ذات الصلة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الروماتويد» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية لها داعٍ متوقع ذو صلة</strong>
+<p>تشمل دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي للأدوية التالية هذا المرض. لم يتم التحقق من التنبؤات سريريًا:</p>
+<ul>
+<li><a href="{{ '/drugs/amiodarone/' | relative_url }}">Amiodarone</a></li>
+<li><a href="{{ '/drugs/bosentan/' | relative_url }}">Bosentan</a></li>
+<li><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">Cabazitaxel</a></li>
+<li><a href="{{ '/drugs/cefoperazone/' | relative_url }}">Cefoperazone</a></li>
+<li><a href="{{ '/drugs/cefpodoxime/' | relative_url }}">Cefpodoxime</a></li>
+<li><a href="{{ '/drugs/chlorzoxazone/' | relative_url }}">Chlorzoxazone</a></li>
+<li><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Clopidogrel</a></li>
+<li><a href="{{ '/drugs/daptomycin/' | relative_url }}">Daptomycin</a></li>
+<li><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">Dexketoprofen</a></li>
+<li><a href="{{ '/drugs/diatrizoate/' | relative_url }}">Diatrizoate</a></li>
+<li><a href="{{ '/drugs/erdafitinib/' | relative_url }}">Erdafitinib</a></li>
+<li><a href="{{ '/drugs/flucloxacillin/' | relative_url }}">Flucloxacillin</a></li>
+<li><a href="{{ '/drugs/foscarnet/' | relative_url }}">Foscarnet</a></li>
+<li><a href="{{ '/drugs/fulvestrant/' | relative_url }}">Fulvestrant</a></li>
+<li><a href="{{ '/drugs/gadodiamide/' | relative_url }}">Gadodiamide</a></li>
+<li><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">Gemfibrozil</a></li>
+<li><a href="{{ '/drugs/iodixanol/' | relative_url }}">Iodixanol</a></li>
+<li><a href="{{ '/drugs/iopromide/' | relative_url }}">Iopromide</a></li>
+<li><a href="{{ '/drugs/ioversol/' | relative_url }}">Ioversol</a></li>
+<li><a href="{{ '/drugs/mesalazine/' | relative_url }}">Mesalazine</a></li>
+<li><a href="{{ '/drugs/nitrofurantoin/' | relative_url }}">Nitrofurantoin</a></li>
+<li><a href="{{ '/drugs/palbociclib/' | relative_url }}">Palbociclib</a></li>
+<li><a href="{{ '/drugs/piperacillin/' | relative_url }}">Piperacillin</a></li>
+<li><a href="{{ '/drugs/prasugrel/' | relative_url }}">Prasugrel</a></li>
+<li><a href="{{ '/drugs/rifampicin/' | relative_url }}">Rifampicin</a></li>
+<li><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">Rivaroxaban</a></li>
+<li><a href="{{ '/drugs/sacubitril/' | relative_url }}">Sacubitril</a></li>
+<li><a href="{{ '/drugs/silibinin/' | relative_url }}">Silibinin</a></li>
+<li><a href="{{ '/drugs/siponimod/' | relative_url }}">Siponimod</a></li>
+<li><a href="{{ '/drugs/warfarin/' | relative_url }}">Warfarin</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية تذكر دواعي استعمالها الأصلية هذا المرض</strong>
+<p>يذكر نص دواعي الاستعمال الأصلية للأدوية التالية هذا المرض. هذا استعمال قائم وليس تنبؤًا:</p>
+<ul>
+<li><a href="{{ '/drugs/baricitinib/' | relative_url }}">Baricitinib</a></li>
+<li><a href="{{ '/drugs/chloroquine/' | relative_url }}">Chloroquine</a></li>
+<li><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Cyclosporine</a></li>
+<li><a href="{{ '/drugs/diclofenac/' | relative_url }}">Diclofenac</a></li>
+<li><a href="{{ '/drugs/ibuprofen/' | relative_url }}">Ibuprofen</a></li>
+<li><a href="{{ '/drugs/leflunomide/' | relative_url }}">Leflunomide</a></li>
+<li><a href="{{ '/drugs/loxoprofen/' | relative_url }}">Loxoprofen</a></li>
+<li><a href="{{ '/drugs/naproxen/' | relative_url }}">Naproxen</a></li>
+<li><a href="{{ '/drugs/tocilizumab/' | relative_url }}">Tocilizumab</a></li>
+<li><a href="{{ '/drugs/upadacitinib/' | relative_url }}">Upadacitinib</a></li>
+</ul>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
+
+2026-12-03
+
+المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>

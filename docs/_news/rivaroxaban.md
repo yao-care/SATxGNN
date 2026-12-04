@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Rivaroxaban. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # أخبار عن Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivaroxaban؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Rivaroxaban</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Rivaroxaban</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">الروماتويد</span>
+
+<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
+
+المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
+
+---
 
 ### [النقرس - شبكة أجيال](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EQTI3bVFOTW9ES1gyS0k2VTQxbGFHR0dkajJzMm1UcnBWM3NScV9PSjJQY3RLVmpKY0R1R0pCeGQ4RlpEbUIwRkVMVQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cefoperazone. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/cefoperazone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # أخبار عن Cefoperazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cefoperazone؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Cefoperazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Cefoperazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/cefoperazone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">الروماتويد</span>
+
+<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
+
+المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
+
+---
 
 ### [أخصائي أطفال يحذّر: الاكتظاظ والتلوث يفاقمان خطر الحمى الشوكية على أطفال غزة - وكـالـة مـعـا الاخـبـارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaZzVIaWdmTU1BVkltdTNEQTd6M3F6QU1PQUtOVUlPMV94VFNGQjA2WkxKNW1PRjFtQ01IWm92VTBxTVdzRWtlckVTU29NaWpabW5OOQ?oc=5)
 

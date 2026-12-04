@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cytarabine. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # أخبار عن Cytarabine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cytarabine؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Cytarabine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Cytarabine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (11)
 
 ### [أيفا تتيح دواء داراكسونراسيب مجاناً لمرضى سرطان البنكرياس النقيلي في إيطاليا](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWWgwQ1IxWXJsdkZzU3YwTm5DY0UtYy00Y21ZM0ZBU3dQX25CUG5xQWF5ZlpkWlMwLXVIZENUZzkyTXhJaDVKQ3JqVE5Jc0FhNzlTVUxHZVJGRlN4bG9xTjRnY3hpVFVNLWtoZklDSmF6OWZxQnVrQ2FxX3FnZnA3QnVHTk1PYjZHTGhRVDZxc2EyTW02WnFLbVJNcWN5em55My00UHR1ZEJ3Nm9PVWRwc0xwVkhKcXVaYktnX2hYb1IwNTBtNi1vZA?oc=5)
 
@@ -100,6 +100,26 @@ last_modified_at: 2026-12-03
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxONFhEbHgxd2xoaGxtMDdpMkdCcl83UGRGNTBNdFQtaTJwUEpDS2hOZEVNMzNTRXpXODZsb0lpMmdTNG5ZbmFycTVwMlpSQTZ2R0Zrai1nOVR2WmxaczAwMFAtQVZtVDhPVXdFQURFaFVMZEY2OVM1NnZhZktzdzZWOVY0Wjdfa2lrOF9FRVo0VFVtZw?oc=5)
+
+---
+
+### [خفّض خطر تقدم المرض 30%..عقار أمريكي صيني جديد لعلاج سرطان الرئة - صحيفة الخليج](https://news.google.com/rss/articles/CBMitwRBVV95cUxNQkdPRkwzdU5IZllkM3FMOFp3QTh1VjhVZEFnUXhYRHNfeG1ES19GNEV5SGw4TFVlTmIya09tOTJ4NlVWLUpzeExHb2lnNGxzYnZPYjYxS09IQmFOZ3RVR0FKYlpmckZYbHlkc3hLa2dtUHpWZlotN0t6UXBUbHpVbGlNVVhyMFJlaGNXV1pWbjRDY2Z3bThqOTRvanFRa1Ewck1kbXNTUzdkOVV0V2RrVjNmYTYyVHFDNUEyNVZPODNYNlJpWmVYZDBDaW42alhobW50SVFIU1RQVTZXV0tJV2ZTQ3A0YnhrR205YjR5djFBQktxNUJiNUZDVWw3cWxfODBvY2wwa1FCcW5UU1NxelhjY05Hem4yd1hsVTVrWTd2bWFHSTR6bmRaZi1jRkc2MjREWHlaMDdUaW44aXZRUG9oQndaTWJid3A5MWlJeUg1TWotZXhXQmFkTmpSMFA3NGs2NzdOSGtsVVRBeEJ5VTBUUnlPUEdYRmNtbVpPWEFudW1HcndwYTY5cjNSMHhQcU0wUlR4M3ladWttczlOeVI3b29Kb2dGeTU2UnhpdTVReVcxLW1Xb0ZjdUZ5RTNpV2ZONFU4elpSelI0dFZNZmxuUkNRbTNaNTZaNjEzcXNMLVFybzRCZzdZdDl2MEQ3d2dnTXAwN25WUDZaTFotRnRXYlBwTlg1QVN0MExhVW9JM2JTOXR0YUd3QWRlS2tTa3Bsd1FDYkFISk5YZEtOd3BVN2huWHM?oc=5)
+
+2026-12-01 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [صحيفة الخليج](https://news.google.com/rss/articles/CBMitwRBVV95cUxNQkdPRkwzdU5IZllkM3FMOFp3QTh1VjhVZEFnUXhYRHNfeG1ES19GNEV5SGw4TFVlTmIya09tOTJ4NlVWLUpzeExHb2lnNGxzYnZPYjYxS09IQmFOZ3RVR0FKYlpmckZYbHlkc3hLa2dtUHpWZlotN0t6UXBUbHpVbGlNVVhyMFJlaGNXV1pWbjRDY2Z3bThqOTRvanFRa1Ewck1kbXNTUzdkOVV0V2RrVjNmYTYyVHFDNUEyNVZPODNYNlJpWmVYZDBDaW42alhobW50SVFIU1RQVTZXV0tJV2ZTQ3A0YnhrR205YjR5djFBQktxNUJiNUZDVWw3cWxfODBvY2wwa1FCcW5UU1NxelhjY05Hem4yd1hsVTVrWTd2bWFHSTR6bmRaZi1jRkc2MjREWHlaMDdUaW44aXZRUG9oQndaTWJid3A5MWlJeUg1TWotZXhXQmFkTmpSMFA3NGs2NzdOSGtsVVRBeEJ5VTBUUnlPUEdYRmNtbVpPWEFudW1HcndwYTY5cjNSMHhQcU0wUlR4M3ladWttczlOeVI3b29Kb2dGeTU2UnhpdTVReVcxLW1Xb0ZjdUZ5RTNpV2ZONFU4elpSelI0dFZNZmxuUkNRbTNaNTZaNjEzcXNMLVFybzRCZzdZdDl2MEQ3d2dnTXAwN25WUDZaTFotRnRXYlBwTlg1QVN0MExhVW9JM2JTOXR0YUd3QWRlS2tTa3Bsd1FDYkFISk5YZEtOd3BVN2huWHM?oc=5)
+
+---
+
+### [إن إهمال التهاب الكبد ب قد يؤدي إلى تطور سرطان الكبد بشكل صامت.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSFJmODlWVGRhZUk0a2hfVXdnWUh1ZWcyQkpkc3RRZWV5NXpIMWhRVmx0ZUtHNmFoTlVhbVc3LUpYTzNDNHlDblZpRlAwbVlQNVd4dWFuallWczdUc2FsLWYwWC00NkVrMHJyUkMtLXlRS2JXNTlocjFOZks2VE16ZHV4RDRmS2M?oc=5)
+
+2026-12-01 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQSFJmODlWVGRhZUk0a2hfVXdnWUh1ZWcyQkpkc3RRZWV5NXpIMWhRVmx0ZUtHNmFoTlVhbVc3LUpYTzNDNHlDblZpRlAwbVlQNVd4dWFuallWczdUc2FsLWYwWC00NkVrMHJyUkMtLXlRS2JXNTlocjFOZks2VE16ZHV4RDRmS2M?oc=5)
 
 ---
 

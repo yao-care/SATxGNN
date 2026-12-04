@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/silibinin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Silibinin"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Silibinin. 10 من دواعي الاستعمال المتوقعة."
+permalink: /news/silibinin/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/silibinin/">
-<meta http-equiv="refresh" content="0; url=/drugs/silibinin/">
-<script>location="/drugs/silibinin/"</script>
-<a href="/drugs/silibinin/">/drugs/silibinin/</a>
-</html>
+
+# أخبار عن Silibinin
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Silibinin؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Silibinin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Silibinin وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (10)</strong>:<ul>
+<li>اعتلال الهيموغلوبين (hemoglobinopathy)</li>
+<li>أمراض الخثار (thrombotic disease)</li>
+<li>antithrombin deficiency type 2</li>
+<li>نقص العامل المساعد للهيبارين 2 (heparin cofactor 2 deficiency)</li>
+<li>التهاب المفاصل الرثياني (rheumatoid arthritis)</li>
+<li>factor 5 excess with spontaneous thrombosis</li>
+<li>beta-thalassemia with other manifestations</li>
+<li>فرط التخثر (thrombophilia)</li>
+<li>partial deletion of the short arm of chromosome 16</li>
+<li>اعتلال الشبكية السكري الحاد غير التكاثري (severe nonproliferative diabetic retinopathy)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/silibinin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
+
+2026-12-03 <span class="news-indication-tag">الروماتويد</span>
+
+<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
+
+المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
