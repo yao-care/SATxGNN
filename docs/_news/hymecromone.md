@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Hymecromone. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/hymecromone/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-04
 ---
 
 # أخبار عن Hymecromone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hymecromone؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-03
 <li>intrinsic asthma</li>
 <li>النقرس (gout)</li>
 <li>اعتلال الهيموغلوبين (hemoglobinopathy)</li>
-<li>type 1 diabetes mellitus</li>
+<li class="indication-matched">type 1 diabetes mellitus<span class="indication-tag">📰 السكري من النوع الأول</span></li>
 <li>التهاب القصبات (bronchitis)</li>
 <li>partial deletion of the short arm of chromosome 16</li>
 </ul></li>
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/hymecromone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [الصحة العامة تعلن عن ندوة حول المراحل الصامتة لداء السكري من النوع الأول](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VaXBOR1ZFNU5PcjMtN0VuNUdiMS1qMVNCZHVMUXBrSDZqaG54QV9DWEZoOGctMW11d09kNWlyVVNtM2xZ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VaXBOR1ZFNU5PcjMtN0VuNUdiMS1qMVNCZHVMUXBrSDZqaG54QV9DWEZoOGctMW11d09kNWlyVVNtM2xZ?oc=5)
+
+---
 
 ### [النقرس - شبكة أجيال](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EQTI3bVFOTW9ES1gyS0k2VTQxbGFHR0dkajJzMm1UcnBWM3NScV9PSjJQY3RLVmpKY0R1R0pCeGQ4RlpEbUIwRkVMVQ?oc=5)
 

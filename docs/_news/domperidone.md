@@ -1,16 +1,92 @@
 ---
-layout: id_redirect
-permalink: /news/domperidone/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Domperidone"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Domperidone. 1 من دواعي الاستعمال المتوقعة."
+permalink: /news/domperidone/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/domperidone/">
-<meta http-equiv="refresh" content="0; url=/drugs/domperidone/">
-<script>location="/drugs/domperidone/"</script>
-<a href="/drugs/domperidone/">/drugs/domperidone/</a>
-</html>
+
+# أخبار عن Domperidone
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Domperidone؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Domperidone</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Domperidone وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (1)</strong>:<ul>
+<li>متلازمة عدم تناسب إدرار البول المنشأ الكلوي (nephrogenic syndrome of inappropriate antidiuresis)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/domperidone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [بعد انتشاره على السوشيال ميديا.. هل تعالج «حمية كوك» عسر الهضم وشلل المعدة؟ - مجلة الرجل](https://news.google.com/rss/articles/CBMi4gRBVV95cUxORHNfZU5rUmd1cTZVdldhUnRQZWl6OWNNc05iTEV0aUIxT2hSdHJGS2h5UU9fSU5ZNkt6TGZGWXZtNXM5VVVIWVVKV0VPbE1LY2pXV3F3blVzdERtOElpREx4d0lCeWNEZkgwYURzQ0JWMEJmVUI3MHJuejJ2REhnMmdXN0plZ0hnclNEYW8zcEZmOG5mNnk4N2doLVh4MFp1d1hfc3RCRVhVTVpIVWZSbWg1aDZwRHZ4RUxHZEEwd1BCaTd2Nk4wQVFqQ2pfZThWb0g2aTNha2FfYlkwSXQtTXBqamVfQ25QM2J0YkNGdmpMV2xDd0FaOVpmZ0U5SHRFaUQxWHFvcVJ1ZDVDX0JfMmF0M0RtV3hhRE56bElNR3FrM1dtZHhPekZMVHNMUm16ZVpsLTg1NXluZFVJNFpxSl9YVjdHZFF0NzlIR2h6YjlhdVhwRXVqUFRobkVfNjZYSE9VQVAyUW9SMmhVRzNJZFBoWkh4VkdYOGJlRUN0cmlEeVphVE40NWZwYVpxSWd4a2pJeXRKeUhNWDZBdE5NQ1dfRWQzcnA2em1OOEtpa0ZKN2lZSXdwTEN1bTRDWWN1ZkJ4UFVVZWJJSTg3QkJ6djVsTkhUVGVtelFKTm8yczRqb2R5VGltcnlxUVhtVXZmSWZkdHZVNzdPNUpCWmZSNi1nYk1mMXIxWEpLQVl3N3FIQ1JJa1FXaXJ6ZE1KSEFDb3FNZThFSDM1R0VpUXJFbllVNkFZTjEzcG8zRlVNelVPdWVwdmo3M1J1X3p4aEFpZDBsaWV1dFJSeGJVWW1pbVB3?oc=5)
+
+2026-11-30 <span class="news-indication-tag">عسر الهضم</span>
+
+<span class="news-basis">الصلة: “عسر الهضم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [مجلة الرجل](https://news.google.com/rss/articles/CBMi4gRBVV95cUxORHNfZU5rUmd1cTZVdldhUnRQZWl6OWNNc05iTEV0aUIxT2hSdHJGS2h5UU9fSU5ZNkt6TGZGWXZtNXM5VVVIWVVKV0VPbE1LY2pXV3F3blVzdERtOElpREx4d0lCeWNEZkgwYURzQ0JWMEJmVUI3MHJuejJ2REhnMmdXN0plZ0hnclNEYW8zcEZmOG5mNnk4N2doLVh4MFp1d1hfc3RCRVhVTVpIVWZSbWg1aDZwRHZ4RUxHZEEwd1BCaTd2Nk4wQVFqQ2pfZThWb0g2aTNha2FfYlkwSXQtTXBqamVfQ25QM2J0YkNGdmpMV2xDd0FaOVpmZ0U5SHRFaUQxWHFvcVJ1ZDVDX0JfMmF0M0RtV3hhRE56bElNR3FrM1dtZHhPekZMVHNMUm16ZVpsLTg1NXluZFVJNFpxSl9YVjdHZFF0NzlIR2h6YjlhdVhwRXVqUFRobkVfNjZYSE9VQVAyUW9SMmhVRzNJZFBoWkh4VkdYOGJlRUN0cmlEeVphVE40NWZwYVpxSWd4a2pJeXRKeUhNWDZBdE5NQ1dfRWQzcnA2em1OOEtpa0ZKN2lZSXdwTEN1bTRDWWN1ZkJ4UFVVZWJJSTg3QkJ6djVsTkhUVGVtelFKTm8yczRqb2R5VGltcnlxUVhtVXZmSWZkdHZVNzdPNUpCWmZSNi1nYk1mMXIxWEpLQVl3N3FIQ1JJa1FXaXJ6ZE1KSEFDb3FNZThFSDM1R0VpUXJFbllVNkFZTjEzcG8zRlVNelVPdWVwdmo3M1J1X3p4aEFpZDBsaWV1dFJSeGJVWW1pbVB3?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

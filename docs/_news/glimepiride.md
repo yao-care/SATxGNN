@@ -1,16 +1,110 @@
 ---
-layout: id_redirect
-permalink: /news/glimepiride/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Glimepiride"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Glimepiride. 9 من دواعي الاستعمال المتوقعة."
+permalink: /news/glimepiride/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/glimepiride/">
-<meta http-equiv="refresh" content="0; url=/drugs/glimepiride/">
-<script>location="/drugs/glimepiride/"</script>
-<a href="/drugs/glimepiride/">/drugs/glimepiride/</a>
-</html>
+
+# أخبار عن Glimepiride
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Glimepiride؟">
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Glimepiride</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Glimepiride وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (9)</strong>:<ul>
+<li>متلازمة الطرف المتيبس البؤرية (focal stiff limb syndrome)</li>
+<li>متلازمة الرجل المتيبس الكلاسيكية (classic stiff person syndrome)</li>
+<li>عسر التنسج العظمي (opsismodysplasia)</li>
+<li>thiamine-responsive dysfunction syndrome</li>
+<li>drug-induced localized lipodystrophy</li>
+<li>centrifugal lipodystrophy</li>
+<li>pressure-induced localized lipoatrophy</li>
+<li>idiopathic localized lipodystrophy</li>
+<li>غياب البنكرياس الخلقي (pancreatic agenesis)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/glimepiride/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (2)
+
+### [أزمة الإنسولين في غزة تهدد حياة آلاف مرضى السكري.. أطفال يستخدمون أقلاماً منتهية الصلاحية - سواليف - والهرج للجميع](https://news.google.com/rss/articles/CBMizgJBVV95cUxNQnlqQm5objVtMVM3ODBHUXNXY3BtOE1nMURkdFM5S0RnZHg3WmVLbEVQZHJ3OG43ODRaWjVQR0RSRU1vY3RRNk5KT2xxd29RaXZ0Qmx1aExCNWM1eTBqUWs5bEt3bkEzb2x1WnNKaENobWE1c1dYaWREekJ2Ync0dUo5ZXV0X1NyXzR6b0VRMWhST096T1Vudl9MZ1lfTlM1bVAtQ3l3aWVTZDI3Tkk3bTlsT2I4RUh2S0p3amplc2RrMnJGZmV0dmZMM0FrZzcybVZhMnlGX3Rpa1RpRjUtRktzaW9VTkVWZXNldUdLbUI3UElqc1VzUThXZTdGNXVSZ05Sc0YwUVBENTBtcnloOU1fc3VYa2s4eG1BbU1GbEl2WmJ3aWpwQjRsQkdLMkRZOURrLWVTVnVkQU0xMWozTGFrbEo2ajJjWFRkWUN3?oc=5)
+
+2026-12-02 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [سواليف - والهرج للجميع](https://news.google.com/rss/articles/CBMizgJBVV95cUxNQnlqQm5objVtMVM3ODBHUXNXY3BtOE1nMURkdFM5S0RnZHg3WmVLbEVQZHJ3OG43ODRaWjVQR0RSRU1vY3RRNk5KT2xxd29RaXZ0Qmx1aExCNWM1eTBqUWs5bEt3bkEzb2x1WnNKaENobWE1c1dYaWREekJ2Ync0dUo5ZXV0X1NyXzR6b0VRMWhST096T1Vudl9MZ1lfTlM1bVAtQ3l3aWVTZDI3Tkk3bTlsT2I4RUh2S0p3amplc2RrMnJGZmV0dmZMM0FrZzcybVZhMnlGX3Rpa1RpRjUtRktzaW9VTkVWZXNldUdLbUI3UElqc1VzUThXZTdGNXVSZ05Sc0YwUVBENTBtcnloOU1fc3VYa2s4eG1BbU1GbEl2WmJ3aWpwQjRsQkdLMkRZOURrLWVTVnVkQU0xMWozTGFrbEo2ajJjWFRkWUN3?oc=5)
+
+---
+
+### [الصحة العامة تعلن عن ندوة حول المراحل الصامتة لداء السكري من النوع الأول](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VaXBOR1ZFNU5PcjMtN0VuNUdiMS1qMVNCZHVMUXBrSDZqaG54QV9DWEZoOGctMW11d09kNWlyVVNtM2xZ?oc=5)
+
+2026-12-01 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VaXBOR1ZFNU5PcjMtN0VuNUdiMS1qMVNCZHVMUXBrSDZqaG54QV9DWEZoOGctMW11d09kNWlyVVNtM2xZ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

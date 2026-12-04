@@ -6,6 +6,30 @@
       "count": 1
     }
   ],
+  "/drugs/acarbose/": [
+    {
+      "url": "/news/acarbose/",
+      "title": "أخبار عن Acarbose",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "أخبار عن السكري (diabetes mellitus)",
+      "count": 2
+    }
+  ],
+  "/drugs/aflibercept/": [
+    {
+      "url": "/news/aflibercept/",
+      "title": "أخبار عن Aflibercept",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "أخبار عن السكري (diabetes mellitus)",
+      "count": 2
+    }
+  ],
   "/drugs/agomelatine/": [
     {
       "url": "/news/agomelatine/",
@@ -133,12 +157,36 @@
     {
       "url": "/news/bendamustine/",
       "title": "أخبار عن Bendamustine",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
+    }
+  ],
+  "/drugs/bevacizumab/": [
+    {
+      "url": "/news/bevacizumab/",
+      "title": "أخبار عن Bevacizumab",
+      "count": 2
+    },
+    {
+      "url": "/news/ovarian-cancer/",
+      "title": "أخبار عن سرطان المبيض (ovarian cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/biotin/": [
+    {
+      "url": "/news/biotin/",
+      "title": "أخبار عن Biotin",
+      "count": 1
+    },
+    {
+      "url": "/news/dyspepsia/",
+      "title": "أخبار عن عسر الهضم (dyspepsia)",
+      "count": 1
     }
   ],
   "/drugs/bosentan/": [
@@ -222,12 +270,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "أخبار عن Carfilzomib",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/melanoma/",
-      "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 3
+      "title": "أخبار عن سرطان الجلد الميلانيني (melanoma)",
+      "count": 4
     }
   ],
   "/drugs/cefoperazone/": [
@@ -292,12 +340,24 @@
     {
       "url": "/news/ceritinib/",
       "title": "أخبار عن Ceritinib",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
+    }
+  ],
+  "/drugs/chlorambucil/": [
+    {
+      "url": "/news/chlorambucil/",
+      "title": "أخبار عن Chlorambucil",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/chlordiazepoxide/": [
@@ -381,12 +441,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "أخبار عن Cobimetinib",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/melanoma/",
-      "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 3
+      "title": "أخبار عن سرطان الجلد الميلانيني (melanoma)",
+      "count": 4
     }
   ],
   "/drugs/colchicine/": [
@@ -434,12 +494,17 @@
     {
       "url": "/news/cytarabine/",
       "title": "أخبار عن Cytarabine",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/daclatasvir/": [
@@ -477,24 +542,29 @@
     {
       "url": "/news/dasatinib/",
       "title": "أخبار عن Dasatinib",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "أخبار عن Daunorubicin",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/deferasirox/": [
@@ -566,18 +636,30 @@
     {
       "url": "/news/docetaxel/",
       "title": "أخبار عن Docetaxel",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     }
   ],
   "/drugs/dolutegravir/": [
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/domperidone/": [
+    {
+      "url": "/news/domperidone/",
+      "title": "أخبار عن Domperidone",
+      "count": 1
+    },
+    {
+      "url": "/news/dyspepsia/",
+      "title": "أخبار عن عسر الهضم (dyspepsia)",
       "count": 1
     }
   ],
@@ -647,6 +729,18 @@
       "count": 1
     }
   ],
+  "/drugs/epirubicin/": [
+    {
+      "url": "/news/epirubicin/",
+      "title": "أخبار عن Epirubicin",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
+      "count": 1
+    }
+  ],
   "/drugs/erdafitinib/": [
     {
       "url": "/news/erdafitinib/",
@@ -699,12 +793,12 @@
     {
       "url": "/news/everolimus/",
       "title": "أخبار عن Everolimus",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     }
   ],
   "/drugs/felbinac/": [
@@ -834,6 +928,18 @@
       "count": 1
     }
   ],
+  "/drugs/glimepiride/": [
+    {
+      "url": "/news/glimepiride/",
+      "title": "أخبار عن Glimepiride",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "أخبار عن السكري (diabetes mellitus)",
+      "count": 2
+    }
+  ],
   "/drugs/glucagon/": [
     {
       "url": "/news/glucagon/",
@@ -898,6 +1004,11 @@
     {
       "url": "/news/hymecromone/",
       "title": "أخبار عن Hymecromone",
+      "count": 2
+    },
+    {
+      "url": "/news/type-1-diabetes-mellitus/",
+      "title": "أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)",
       "count": 1
     },
     {
@@ -987,12 +1098,12 @@
     {
       "url": "/news/ipilimumab/",
       "title": "أخبار عن Ipilimumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/melanoma/",
-      "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 3
+      "title": "أخبار عن سرطان الجلد الميلانيني (melanoma)",
+      "count": 4
     }
   ],
   "/drugs/ipratropium/": [
@@ -1030,12 +1141,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "أخبار عن Lamotrigine",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     }
   ],
   "/drugs/ledipasvir/": [
@@ -1066,24 +1177,24 @@
     {
       "url": "/news/lenalidomide/",
       "title": "أخبار عن Lenalidomide",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "أخبار عن Lenvatinib",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     }
   ],
   "/drugs/linaclotide/": [
@@ -1151,6 +1262,18 @@
       "count": 1
     }
   ],
+  "/drugs/mercaptopurine/": [
+    {
+      "url": "/news/mercaptopurine/",
+      "title": "أخبار عن Mercaptopurine",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
+      "count": 1
+    }
+  ],
   "/drugs/mesalazine/": [
     {
       "url": "/news/mesalazine/",
@@ -1191,12 +1314,12 @@
     {
       "url": "/news/methotrexate/",
       "title": "أخبار عن Methotrexate",
-      "count": 12
+      "count": 32
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/arthritis/",
@@ -1237,6 +1360,18 @@
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
+      "count": 1
+    }
+  ],
+  "/drugs/mitoxantrone/": [
+    {
+      "url": "/news/mitoxantrone/",
+      "title": "أخبار عن Mitoxantrone",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
       "count": 1
     }
   ],
@@ -1302,24 +1437,24 @@
     {
       "url": "/news/orlistat/",
       "title": "أخبار عن Orlistat",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/obesity/",
       "title": "أخبار عن السمنة (obesity)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/oxaliplatin/": [
     {
       "url": "/news/oxaliplatin/",
       "title": "أخبار عن Oxaliplatin",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     }
   ],
   "/drugs/oxymetazoline/": [
@@ -1367,12 +1502,12 @@
     {
       "url": "/news/pazopanib/",
       "title": "أخبار عن Pazopanib",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     }
   ],
   "/drugs/pibrentasvir/": [
@@ -1380,6 +1515,18 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 1
+    }
+  ],
+  "/drugs/pioglitazone/": [
+    {
+      "url": "/news/pioglitazone/",
+      "title": "أخبار عن Pioglitazone",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "أخبار عن السكري (diabetes mellitus)",
+      "count": 2
     }
   ],
   "/drugs/piperacillin/": [
@@ -1467,12 +1614,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "أخبار عن Regorafenib",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     }
   ],
   "/drugs/relebactam/": [
@@ -1498,12 +1645,12 @@
     {
       "url": "/news/ribociclib/",
       "title": "أخبار عن Ribociclib",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     }
   ],
   "/drugs/rifampicin/": [
@@ -1729,6 +1876,18 @@
       "count": 1
     }
   ],
+  "/drugs/trabectedin/": [
+    {
+      "url": "/news/trabectedin/",
+      "title": "أخبار عن Trabectedin",
+      "count": 2
+    },
+    {
+      "url": "/news/ovarian-cancer/",
+      "title": "أخبار عن سرطان المبيض (ovarian cancer)",
+      "count": 2
+    }
+  ],
   "/drugs/trifluoperazine/": [
     {
       "url": "/news/trifluoperazine/",
@@ -1794,6 +1953,18 @@
       "count": 1
     }
   ],
+  "/drugs/vandetanib/": [
+    {
+      "url": "/news/vandetanib/",
+      "title": "أخبار عن Vandetanib",
+      "count": 5
+    },
+    {
+      "url": "/news/renal-carcinoma/",
+      "title": "أخبار عن سرطان الكلى (renal carcinoma)",
+      "count": 5
+    }
+  ],
   "/drugs/velpatasvir/": [
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1801,16 +1972,28 @@
       "count": 1
     }
   ],
+  "/drugs/vildagliptin/": [
+    {
+      "url": "/news/vildagliptin/",
+      "title": "أخبار عن Vildagliptin",
+      "count": 2
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "أخبار عن السكري (diabetes mellitus)",
+      "count": 2
+    }
+  ],
   "/drugs/vinorelbine/": [
     {
       "url": "/news/vinorelbine/",
       "title": "أخبار عن Vinorelbine",
-      "count": 11
+      "count": 31
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 11
+      "count": 31
     }
   ],
   "/drugs/voxilaprevir/": [
