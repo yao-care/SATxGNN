@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ribociclib. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/ribociclib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # أخبار عن Ribociclib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ribociclib؟">
-يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>Ribociclib</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>34 خبرًا</strong> عن <strong>Ribociclib</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/ribociclib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (31)
+## أخبار ذات صلة (34)
+
+### [الحبوب الهرمونية لا تسبب سرطان الكبد عند النساء](https://news.google.com/rss/articles/CBMiREFVX3lxTFB2MnRPSk5lWmxMNEpoY1U4NGcyWFd5aEJWalVlREtnN1pGalJIRUQwbUNENVlfZkJ3ZUpybGRNXzFmblFh?oc=5)
+
+2026-12-05 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
+
+المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTFB2MnRPSk5lWmxMNEpoY1U4NGcyWFd5aEJWalVlREtnN1pGalJIRUQwbUNENVlfZkJ3ZUpybGRNXzFmblFh?oc=5)
+
+---
+
+### [دراسة تحذر: تطبيقات كشف سرطان الجلد بالذكاء الاصطناعي قد تفوّت حالات خطيرة - سواليف - والهرج للجميع](https://news.google.com/rss/articles/CBMizAJBVV95cUxPcFFzVnB6dWtBMW1MdXdTdnRQTDBVRUVReFdrY05zNEJSWkhtVjByaTNJWmxfZHVOUEFIem8ycU13VmF4Z21mc1B3aE1mNGNwemRyeDU5SS1tV0pWcHZNZkVlQjRCb0ZxWWVFSHc5a2xVZmZaaDNRbDg1Wmc3cnBKbE13U3A5NzUtNk1FSmxoMEtFRnVkY0JNM1FkME5PNTg1UkNqaGdPMURFamVwZGVpc3lydTN6SGhZOHF3OFlreWk2VGFKNy1wY09GNEoyblVVbVo3Y0w1OFNPNHkxaFFGclBnUS1aSTVabkltR1RQZmE0QjVySEp3N0hyVmJlWlpzSzNWd0lrdTVPa2x5cXNzTlNhMVVLT2U3TzJqYWI5NGtlNlJkNmdEaVU2SGNhOENBQ05wQ3gzN3hINmZMeERQN0J1UUd5NE9qVElTLQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
+
+المصدر: [سواليف - والهرج للجميع](https://news.google.com/rss/articles/CBMizAJBVV95cUxPcFFzVnB6dWtBMW1MdXdTdnRQTDBVRUVReFdrY05zNEJSWkhtVjByaTNJWmxfZHVOUEFIem8ycU13VmF4Z21mc1B3aE1mNGNwemRyeDU5SS1tV0pWcHZNZkVlQjRCb0ZxWWVFSHc5a2xVZmZaaDNRbDg1Wmc3cnBKbE13U3A5NzUtNk1FSmxoMEtFRnVkY0JNM1FkME5PNTg1UkNqaGdPMURFamVwZGVpc3lydTN6SGhZOHF3OFlreWk2VGFKNy1wY09GNEoyblVVbVo3Y0w1OFNPNHkxaFFGclBnUS1aSTVabkltR1RQZmE0QjVySEp3N0hyVmJlWlpzSzNWd0lrdTVPa2x5cXNzTlNhMVVLT2U3TzJqYWI5NGtlNlJkNmdEaVU2SGNhOENBQ05wQ3gzN3hINmZMeERQN0J1UUd5NE9qVElTLQ?oc=5)
+
+---
 
 ### [انخفاض خطر عودة سرطان الثدي.. ما علاقة أدوية إنقاص الوزن بذلك؟ | التلفزيون العربي - التلفزيون العربي](https://news.google.com/rss/articles/CBMi2ANBVV95cUxPYVBBRmFETjh5MEVrLVhXLTluSVRFLTZrTFRoeUV2cFFkUzFlQk1CMUROdlJyUXFlbW9objNqSmpqYUN5bS12c0h3clpEVWJQcG9yNll2cVVWN0JUMEVSTHh1TjRxTnBiY3VmdXBiVEdpLU10R2RWVW5TanFjSDlXeHdlVktBRUVZMk4tZFB1RVYzeEhTQXhPM1BBX242ZlBlUGZJRzRRWFVIbnEtZ0FDT29KWWpJYmJoYTg5TXQ2UEt3dkduSjlzQnRCV3VQbDdhZVVBdjJyZ092bkxiYWFzaHZXVXRRM1hjTlF2cmdOWmtWb0xWcXQ0Wk5nNGpuQ05mckdCdWs5ZTNCVVFPN3h0ZDk3dmZGMC1FMGlwZlI1dVNlV1RvZkRybHZCU0dVYjlfa0I5T2lHUmNSYWxCRGxUZWFhdjhZdkdQeHJPNzM3eXA2QU1VdGhPdERycjFoYlJlLVFJU3FEWTBFR0NUXzhYbExjUV9HUjNzTGNBZ25OMTlZQktHR2h2Z293UFk0b0NXVDBTbm5vTUZ2cnFvTjhTNk44bjVOeWZjSGJlYWExQkVzY1lpd19HNVpOYmNxdHF3Nk40Sk9SdkhtdFNUYldWRHJDeGh2eXBW0gHeA0FVX3lxTE9CSGFTT3JXNU5qQ0VHMF9iLXlpY0pXMEdXU0J4bmtScXNzemVldHpuSk04TkVPalhhM0FZSUxYU1RIbkVMaVJ1RTFOazB4ZzJWSkJsNmJlbVVwLTZuNXBVMEE2aVdtTnplSEZWRFBTNWVDdVJBWlJFSDh0aHI1TW9SUEwzMWViUXNfbW5TNHZ3al9FU3dNOWtUY0FSRFoxdndjYWJHT2diZnFscGlKVFlWc3ZkZ3VxZnByWnF1SDdfOXpuVmhiUTdMbEEweGQzWUNjb05EZkpoaHc3VFRxV0JUYVQyWm1qNkY0Ym9xRk9xdEVUWjZLX1FqOHRpUmxEekVlb1NzOF9ndEpXTmRMWUtMV1pHdkZHbnVzTkdfT2hVOWlPY1owcDNuY29MUFhKOTNVel9LX3lmVW05el82R2hQNUhkU1BqMGpJSHk5OGNSakpLVGlPekZYWmN3Q0N4OWYxZ0ROUUNUaDJSSHNVMHpMSGtNckR5V2pCQmRGM1hsOEo3dUg4SkNULUR1TmwwSXk0dkQwR2hMOUNJazRiUW1uQVVneFZxNTBhNVFrQWF3LThLNmZ6bkNLM00zTFVvb3NRdk5jeVVkcDRqbzA3WUxGQ3h6YjlhZ3FwQ3g5ZGc?oc=5)
 
@@ -215,6 +235,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2ZXTzY5UVpGVGNWMjR6VTViUlhhdEZLTVo0aklta2RxOGt6NWpMenZhb0w2eVJ6UTUyRDhiT1BSMG1JdlU4cmZmalZRTXQ5U2RzNllRSkRYSTNSRlBFM055UXdjWmloRzFnWUNJNG9wVGdiT2pwazFsUnN1MFJ0N01uRk9IS0lGcTduZjJfUVU5clpGa2ZqV0dn?oc=5)
+
+---
+
+### [دراسة تحذر من الاعتماد على تطبيقات الذكاء الاصطناعي في رصد سرطان الجلد لعدم دقتها](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOTGZrdzE5VE9OVXoyWG9vcWFVZjBkUWU5NWFhNDBNb2NqMTZoYjl5Mnhac2F4WUpLWl9WNmIyN3dLWmgzaWxMVmV5Qkd4cGhpYXFfMnRFYmlyY0VTMDd4NEVqU2E4NUlWamxlb0xXMnlqMS1jbGlmVGl2Z01KZGd6dVhldzhYZjI3NGxwMkFQQzJseVR6QTRCM3ZrZFBvQ1ZkMVQzamxQdF9CQVQtUG02Sm44SjhFQmlaSVhpcVZ1TEdpajB2STlkRkxDaHNIcUVSWUZVUUlVUjJWeXVMMWJhWElkd3M3dHdCTHA0VFl1OVVfQzJaQXlWakNEUnpsYVByTWlJQk9pTWUwcXlqMkVvQ0N4Ri1Oc1hLZ2Y0NFF1Nm9WRWVfeVRNUXZBUHpHVjhpbmxSemZQVkNXblRVeFhMclplSQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
+
+المصدر: [برلمان.كوم](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOTGZrdzE5VE9OVXoyWG9vcWFVZjBkUWU5NWFhNDBNb2NqMTZoYjl5Mnhac2F4WUpLWl9WNmIyN3dLWmgzaWxMVmV5Qkd4cGhpYXFfMnRFYmlyY0VTMDd4NEVqU2E4NUlWamxlb0xXMnlqMS1jbGlmVGl2Z01KZGd6dVhldzhYZjI3NGxwMkFQQzJseVR6QTRCM3ZrZFBvQ1ZkMVQzamxQdF9CQVQtUG02Sm44SjhFQmlaSVhpcVZ1TEdpajB2STlkRkxDaHNIcUVSWUZVUUlVUjJWeXVMMWJhWElkd3M3dHdCTHA0VFl1OVVfQzJaQXlWakNEUnpsYVByTWlJQk9pTWUwcXlqMkVvQ0N4Ri1Oc1hLZ2Y0NFF1Nm9WRWVfeVRNUXZBUHpHVjhpbmxSemZQVkNXblRVeFhMclplSQ?oc=5)
 
 ---
 

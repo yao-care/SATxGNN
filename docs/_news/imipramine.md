@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Imipramine. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/imipramine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # أخبار عن Imipramine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Imipramine؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Imipramine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Imipramine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/imipramine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [الملاريا تثير القلق على حدود مصر الجنوبية؟ القاهرة ترسل بعثة طبية إلى السودان - اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SeHYxN04wQy1PbC1Gal84N1FiU1lVZUlHX3JjMnpCcmo3VXEzVDEyUThPVXg5T1NWNkstQnVSQ0xLQXNua1Y3TzNRZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">القلق</span> <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SeHYxN04wQy1PbC1Gal84N1FiU1lVZUlHX3JjMnpCcmo3VXEzVDEyUThPVXg5T1NWNkstQnVSQ0xLQXNua1Y3TzNRZw?oc=5)
+
+---
 
 ### [ما أثر أدوية القلق والمنومات لكبار السن المصابين على الذاكرة؟](https://news.google.com/rss/articles/CBMi7gNBVV95cUxOaEZpWTRqaFhMZV9Kam5ySnRXUXQ1NWtDNTIxb1l3bEJzeTJZRlZuVFBMM0o5U3RlTExlTDJYV0kyOFFPd3JZdnFsRUs2dWxNQ3BQTVp6SFkwak1pa1l5bldRNVlfYnJoU3JFZWFnblNERDVJVEd6dGpqVnR4Z2hVdllQNEFvUXRtaXJ5Q2Z3Rk1YVnZvdWxEaVBEcW5QOUxrTWFoSGRvSnktSkMwWVBYajVYYmNvVkJEMjNuakMwOVZ6QnZQSWNVTU94NXFJX1NXd2tkdUZQbHJON0dVaVc0MkRHUklGUWpTVllUblpPSlJuQW5vOHlQdmJ2RXRPanZaN014VmhZeHVRZVJybkNQTzZYR2xZYlRfWko0N19kMDQyVXk1UEk3dndIWk1QVFFSb1NVa2NxVTBXZTJFMlFUbi11anUtdjlrSHA0SUgwYnVUMTJVZWVrOGlsMFdVTldBRmNieHljMS1HOTB2NVJkazN0UUdyRExIMU1BQm1oVTgzaFBiRHdubHk4NEE5bFYxSWRCQjNOenloT19zUk1IYm41MlFaYWZ5ZUEtRUpENWdhSHR3WmR5Wkg2c1pvaVFyVlJsVHhJRTZXd0lRMkpIejJJbEdkZFpsX00zdG1UdzRnNXItVlFvZG9jc01Odw?oc=5)
 

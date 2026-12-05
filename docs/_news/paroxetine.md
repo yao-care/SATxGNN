@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Paroxetine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # أخبار عن Paroxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Paroxetine؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [الملاريا تثير القلق على حدود مصر الجنوبية؟ القاهرة ترسل بعثة طبية إلى السودان - اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SeHYxN04wQy1PbC1Gal84N1FiU1lVZUlHX3JjMnpCcmo3VXEzVDEyUThPVXg5T1NWNkstQnVSQ0xLQXNua1Y3TzNRZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">القلق</span> <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SeHYxN04wQy1PbC1Gal84N1FiU1lVZUlHX3JjMnpCcmo3VXEzVDEyUThPVXg5T1NWNkstQnVSQ0xLQXNua1Y3TzNRZw?oc=5)
+
+---
 
 ### [عقار Ketamine وتحفيز الدماغ.. نهج جديد لتخفيف الاكتئاب المقاوم للأدوية - الشرق للأخبار](https://news.google.com/rss/articles/CBMivwNBVV95cUxPX1BKNjFyeFFnUUFxQ042RlFpZVhoZlpSajZaaHN6cnR0dHJaQW0yam14dTEtLVc4Z2pVbnNzNERXUzhsS2JfQ3g0Zm9WMU5STk1acXJPME9qMFJIWHl3ZC15Rm91a1lWNGY3Zml1eUY2NzY2eWgtSDBBSWV3WGdyYWxNajZiSjZJejNPbUY2ZnNBZ1VQNnhtTEl6VlRDTEVXajV2NlAwN0QxQXU5RWxKT1RvRVpKMmFNQndCZFFuQWs5VHVIeE5RTXZOMFVlVDZFRmY5S3hLeUtVbkd6RE9JMUhfaHN4NVhKZGtoTkhZZ1RMU21oSk4xdlZQdmxIMjhidjRFcUJ3eDQ1UVk3Wk1acFZmX0xCbjIwNWU4VmVuNFhzbFY4aTVJb0tLcXh3OWZOc20wbTNBSDc1VkhTMEFOOU5OaUVZU1RlVXBCVlh5aVZ2bU5mMlBDeEJGSHVNc1VfejVHUW9sdWN3Y213N281Wm1pcG9KWWYtY2pMWE44RC15ZHQxeHZYel9ZT1ZwMC0zZE9vVm94RWV4eFdneGRUM0x1Zjl0dC1OUEpLWmhyX1FVSkFwZUFadmk3ZnR3dDg?oc=5)
 

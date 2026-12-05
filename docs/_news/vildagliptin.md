@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Vildagliptin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # أخبار عن Vildagliptin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Vildagliptin؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Vildagliptin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Vildagliptin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [تحديث الأخبار الصحية بتاريخ 4 ديسمبر: تزايد عبء مرض السكري، والوقاية المبكرة أمر بالغ الأهمية.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1ZKMHNLdjN0NUJpZzZrNUR3VmlXdDdoNDFzY3B3em05b0UwSlVXN2loUWRqMzU3VUF5NF82cWZ1dHg1NlNETE53aFZOSFlTZTBnRXRrUGhCc281ekZvd2JoLUdoam1JdTJES2lpeU9XVFJwY0xuZ1Fmd0x0ZHNDS1VjLVdpQ0ExYXJpTzJSajJlbzE1eUF5NnE2UzNrLXRueVF0MGNaQzYxV2JE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1ZKMHNLdjN0NUJpZzZrNUR3VmlXdDdoNDFzY3B3em05b0UwSlVXN2loUWRqMzU3VUF5NF82cWZ1dHg1NlNETE53aFZOSFlTZTBnRXRrUGhCc281ekZvd2JoLUdoam1JdTJES2lpeU9XVFJwY0xuZ1Fmd0x0ZHNDS1VjLVdpQ0ExYXJpTzJSajJlbzE1eUF5NnE2UzNrLXRueVF0MGNaQzYxV2JE?oc=5)
+
+---
 
 ### [أزمة الإنسولين في غزة تهدد حياة آلاف مرضى السكري.. أطفال يستخدمون أقلاماً منتهية الصلاحية - سواليف - والهرج للجميع](https://news.google.com/rss/articles/CBMizgJBVV95cUxNQnlqQm5objVtMVM3ODBHUXNXY3BtOE1nMURkdFM5S0RnZHg3WmVLbEVQZHJ3OG43ODRaWjVQR0RSRU1vY3RRNk5KT2xxd29RaXZ0Qmx1aExCNWM1eTBqUWs5bEt3bkEzb2x1WnNKaENobWE1c1dYaWREekJ2Ync0dUo5ZXV0X1NyXzR6b0VRMWhST096T1Vudl9MZ1lfTlM1bVAtQ3l3aWVTZDI3Tkk3bTlsT2I4RUh2S0p3amplc2RrMnJGZmV0dmZMM0FrZzcybVZhMnlGX3Rpa1RpRjUtRktzaW9VTkVWZXNldUdLbUI3UElqc1VzUThXZTdGNXVSZ05Sc0YwUVBENTBtcnloOU1fc3VYa2s4eG1BbU1GbEl2WmJ3aWpwQjRsQkdLMkRZOURrLWVTVnVkQU0xMWozTGFrbEo2ajJjWFRkWUN3?oc=5)
 

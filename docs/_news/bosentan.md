@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Bosentan. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # أخبار عن Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Bosentan؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Bosentan</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Bosentan</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [حتى لو اقتصر تناول مرضى النقرس على الخضراوات في مرق الحساء الساخن، فإنهم ما زالوا معرضين لخطر الانتكاس.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWZiR1N3ZXVWRWtyVVFJbGhMbG1IcThnX3hVLVhtVDBxblVrVkU0aEc3NDFqcmc1R0xaS1pkSUtCQmlPX1I0Z0hYSHFkZTJLYjBaNnlQalg0UjdZcnY2TjlaclhpeUdsX0JBOGFmekY5YUlMOXFFcjZweDhfLXFVWFJxakxtZjRQY1hYdS1mWTRYQXdI?oc=5)
+
+2026-12-05 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWZiR1N3ZXVWRWtyVVFJbGhMbG1IcThnX3hVLVhtVDBxblVrVkU0aEc3NDFqcmc1R0xaS1pkSUtCQmlPX1I0Z0hYSHFkZTJLYjBaNnlQalg0UjdZcnY2TjlaclhpeUdsX0JBOGFmekY5YUlMOXFFcjZweDhfLXFVWFJxakxtZjRQY1hYdS1mWTRYQXdI?oc=5)
+
+---
 
 ### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 

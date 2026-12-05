@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Quinidine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # أخبار عن Quinidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Quinidine؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Quinidine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Quinidine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/quinidine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (9)
+
+### [أصيب ثلاثة أشخاص بمرض الملاريا الخطير بعد إصابتهم بحمى شديدة عند عودتهم من تنزانيا.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHpkc1RfQ0JVSlo0UWdQOG1KUGdQUjFqdDdsenVUbGtPdlVyN0JZVlREM25Md1JJUVBZbDlibTl2ejdsYUhYT0lJN3NWNlhnNVhLVUo5ZmM3MFhIUHdZREpRTU11YXB5d2U3aHNOaVpPd0E3Z3dlaE5icTZYd3hzcmZKaEpHRzExOXR1ZHBfV3M?oc=5)
+
+2026-12-04 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHpkc1RfQ0JVSlo0UWdQOG1KUGdQUjFqdDdsenVUbGtPdlVyN0JZVlREM25Md1JJUVBZbDlibTl2ejdsYUhYT0lJN3NWNlhnNVhLVUo5ZmM3MFhIUHdZREpRTU11YXB5d2U3aHNOaVpPd0E3Z3dlaE5icTZYd3hzcmZKaEpHRzExOXR1ZHBfV3M?oc=5)
+
+---
+
+### [الملاريا تثير القلق على حدود مصر الجنوبية؟ القاهرة ترسل بعثة طبية إلى السودان - اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SeHYxN04wQy1PbC1Gal84N1FiU1lVZUlHX3JjMnpCcmo3VXEzVDEyUThPVXg5T1NWNkstQnVSQ0xLQXNua1Y3TzNRZw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">القلق</span> <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SeHYxN04wQy1PbC1Gal84N1FiU1lVZUlHX3JjMnpCcmo3VXEzVDEyUThPVXg5T1NWNkstQnVSQ0xLQXNua1Y3TzNRZw?oc=5)
+
+---
+
+### [أديرة تاريخية بالأقصر.. دير القديس تواضروس المحارب بالبر الغربى تاريخ يعود لـ 130 سنة.. عاش قصة تاريخية فى الأربعينات لإستقباله وحمايته الأهالى من وباء الملاريا وأطلق عليه من وقتها "دير الصعايدة".. صور - اليوم السابع](https://news.google.com/rss/articles/CBMitgRBVV95cUxNSDFKamctMmNVLUtuSXNTXzY4X21pdDltcng5N0ZYYjV3N3JaQ2VhOW80UkM1U093b1dwcUJRRmlPT25xT1Vwa0JsaGlPM0tjSGVsSExGYmNGV1V6VGhPWlVrRy1CRHhNVzhKUzRwV0g0aGZyOURLdmZUaGd6eUM0NVUyYUVNLTBvZHA5TEtvaUxmSXlabmM3bUMweWMzOURkOEVnamhIWDV2NkJRamRnM1FKVXo0SEV3c1RxUEVPQS1EdUNidkNuZkcySkZodEJkeVdCdzZvcUxFYUhLLTA5dzlOeHR6Nnl3YUdyc0dHZ0tXSC10T3Z0MEJ1bU80TlQ2enpPejFRQmhKR2NBN1YtaHRzQ0wxZGVnQkJHR3RMVTZWbFJYMUYyM0JBTGFIUHpXem1qZDRRd3dOU0RhVlluV2RvZkVJNTJ6eXdFQjRNM0VFQmJHOWhBT1c3NVVIMzN1Y1BfcXZSXzVYemk5V1dRUG1iTjZrVUFZRFhWQmlVaWRqOVlBRHBCLV9LZ2Z6ZWRxMnVmTXlMNjlZX2NIQkVJaDEtTTNaZXBMUGhTby1tMTFQa045S1dBVkNPbzBjNlVHVkFWcTduekpQYkRKc2xrWk9mNlBJZzRRaXhNYWY0bEI2Y3lhbVJBQk1tcEJFbGNzYy1hck1kSVZZeTZkOGRhR2JhamNVbjBMOW43SW5nRU9uQWkzY2VSR0czU0loTTNuZG9tQVhEeWVBTGVUbWRRRFZuaThPQdIBsARBVV95cUxOSGZyR1JDRGthOUY0TC1zX1BFc3VuMTg0ZWNIczE5Y2dJT3FUdENldnBKb3Q0Si0zM1dmZ0t0SVZ0VFZ2OVBvUnc4TUZOR2c0eUFaUWI0N3RpNlN2V0kxWGpQWko0dWFqd1V1UEd0ZzJkZXFBVjdpZXZidVJrV1lQLXRCOHlGbkdzSjljRmdUZk5mX1lXY2ZSVEcyRDR0YW52TEswTTNUYkZsT05ZUVhxSWxKTnExTW52T20zN0dfajVlTmt5ZXh0aXFuQTZYVFNYYVdRSTJtNlEwcHRheElUbGhjajNLcnBIVkUxRmE4TVMxa0dOLVd6MnFwZDlHX09ETjQzSDJIUm5zTDJTY1RhRHZtSGgtRDVoaGwwX0V3UnBKc1VaNGJua0U1V1RYdERUcDVmRXgxU1plZXVENkJVYVUzenRuNFQyc3VJR1hVRWdGcThzX2ZFSkRCOGJFTjZBcmZQMGFSZER6OXhLMnljTm5zaWxUQmJ4cDdhem9yS0t6N1FkZTlDVFJjbHoxMDJHYTdpZnNNTEpTN2c4MDh4emtsRWpoa05jTEhDNzJnOE9PTzVOczhOM3R2dEdzUWtON3d1bVoyWUNPUDU5RDI0MFctRkpSRlpNVlVOT3dTTUpIUEVhdkcxblJ3bWdLLWJxZU15aGNYZnNpVGItdkFYV3F4R2JCSURzR0lOVUZ0eTRtQ0t5T2VoeEdPbkE5WE53azFBTVpQaHFjci1fTFozUw?oc=5)
+
+2026-12-04 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMitgRBVV95cUxNSDFKamctMmNVLUtuSXNTXzY4X21pdDltcng5N0ZYYjV3N3JaQ2VhOW80UkM1U093b1dwcUJRRmlPT25xT1Vwa0JsaGlPM0tjSGVsSExGYmNGV1V6VGhPWlVrRy1CRHhNVzhKUzRwV0g0aGZyOURLdmZUaGd6eUM0NVUyYUVNLTBvZHA5TEtvaUxmSXlabmM3bUMweWMzOURkOEVnamhIWDV2NkJRamRnM1FKVXo0SEV3c1RxUEVPQS1EdUNidkNuZkcySkZodEJkeVdCdzZvcUxFYUhLLTA5dzlOeHR6Nnl3YUdyc0dHZ0tXSC10T3Z0MEJ1bU80TlQ2enpPejFRQmhKR2NBN1YtaHRzQ0wxZGVnQkJHR3RMVTZWbFJYMUYyM0JBTGFIUHpXem1qZDRRd3dOU0RhVlluV2RvZkVJNTJ6eXdFQjRNM0VFQmJHOWhBT1c3NVVIMzN1Y1BfcXZSXzVYemk5V1dRUG1iTjZrVUFZRFhWQmlVaWRqOVlBRHBCLV9LZ2Z6ZWRxMnVmTXlMNjlZX2NIQkVJaDEtTTNaZXBMUGhTby1tMTFQa045S1dBVkNPbzBjNlVHVkFWcTduekpQYkRKc2xrWk9mNlBJZzRRaXhNYWY0bEI2Y3lhbVJBQk1tcEJFbGNzYy1hck1kSVZZeTZkOGRhR2JhamNVbjBMOW43SW5nRU9uQWkzY2VSR0czU0loTTNuZG9tQVhEeWVBTGVUbWRRRFZuaThPQdIBsARBVV95cUxOSGZyR1JDRGthOUY0TC1zX1BFc3VuMTg0ZWNIczE5Y2dJT3FUdENldnBKb3Q0Si0zM1dmZ0t0SVZ0VFZ2OVBvUnc4TUZOR2c0eUFaUWI0N3RpNlN2V0kxWGpQWko0dWFqd1V1UEd0ZzJkZXFBVjdpZXZidVJrV1lQLXRCOHlGbkdzSjljRmdUZk5mX1lXY2ZSVEcyRDR0YW52TEswTTNUYkZsT05ZUVhxSWxKTnExTW52T20zN0dfajVlTmt5ZXh0aXFuQTZYVFNYYVdRSTJtNlEwcHRheElUbGhjajNLcnBIVkUxRmE4TVMxa0dOLVd6MnFwZDlHX09ETjQzSDJIUm5zTDJTY1RhRHZtSGgtRDVoaGwwX0V3UnBKc1VaNGJua0U1V1RYdERUcDVmRXgxU1plZXVENkJVYVUzenRuNFQyc3VJR1hVRWdGcThzX2ZFSkRCOGJFTjZBcmZQMGFSZER6OXhLMnljTm5zaWxUQmJ4cDdhem9yS0t6N1FkZTlDVFJjbHoxMDJHYTdpZnNNTEpTN2c4MDh4emtsRWpoa05jTEhDNzJnOE9PTzVOczhOM3R2dEdzUWtON3d1bVoyWUNPUDU5RDI0MFctRkpSRlpNVlVOT3dTTUpIUEVhdkcxblJ3bWdLLWJxZU15aGNYZnNpVGItdkFYV3F4R2JCSURzR0lOVUZ0eTRtQ0t5T2VoeEdPbkE5WE53azFBTVpQaHFjci1fTFozUw?oc=5)
+
+---
 
 ### [مخاوف صحية في لحج ومطالبات عاجلة لمواجهة تفشي "الملاريا" - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMbDBlRXhIaUsxZ1hxcGk0OFJHUkJMckNBTFR5TFFPbkNHdmdvNXdtOE1ZenBFaVI0dlVmZzRWMWM5eWxCU0xQN0hKOWlYMnc?oc=5)
 

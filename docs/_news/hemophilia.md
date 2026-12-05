@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الهيموفيليا (hemophilia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الهيموفيليا (hemophilia). 4 خبرًا، 6 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الهيموفيليا (hemophilia). 8 خبرًا، 6 من الأدوية ذات الصلة."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # أخبار عن الهيموفيليا (hemophilia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الهيموفيليا (hemophilia)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الهيموفيليا (hemophilia)</strong> و6 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>الهيموفيليا (hemophilia)</strong> و6 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,37 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (8)
+
+### ["التأمين الصحي" تنظم يوماً استثنائياً لأبطال التحدي.. دعم ورعاية متكاملة لأطفال الهيموفيليا بالإسكندرية - بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Gei15ZERuSVFCQ2ZYUXZSV0lSNmtzNVA2dTFoTEJkbGdZUUtQbTBiVklMNURrRWxadWlMNEdSY3RWX3RDVnc?oc=5)
+
+2026-12-04
+
+المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Gei15ZERuSVFCQ2ZYUXZSV0lSNmtzNVA2dTFoTEJkbGdZUUtQbTBiVklMNURrRWxadWlMNEdSY3RWX3RDVnc?oc=5)
+
+---
+
+### [من البحر الميت إلى البحر الأحمر.. متعايشون مع "الهيموفيليا" يبعثون برسالة أمل وإنجاز - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMijAVBVV95cUxPOEJhSS04X0xrM0JXaGJfNllFdmZuV2xMSlRfdTV2TW9JZklNTFRHRS1rQzZqVWFMNXBRcHMtMG04QVZtTi00SXR2VHBqTUlzdjAxM1JWYmRRVWJ1WEdCb1RiQW9RREVWbmZqRTJQMFNKWTdaaG5IdzFWRC1VVnVnM1lYdlRxcGhBUlJiREczekZ4Q25WYTJIMS1yMkhfWDRxdXZzZFFpa2ZQWHM0alQ0UmRXb1NBUnZZYW1wZWM2eXRZZ1U1M2ZnS1I0dHFCQzdrenZucnY4RnNvS0RnUHJfSFNuXzNYMkVkUjhiQm1yV25scG5RX1BMU054ZVF2c0xWdmR4QXo1ZUc5eHI1U3hEQVNqSzU2cWdZZWxoZUl4OTA0eWFnclBJYjF1Z21GTUNLaW9oV3g5dlpWVzdKb014Y1NBeTdkdWRmWHpSRUNVejY2dVd6YWpkWndxTnNFMjd4TV9XeXRia3FmejlfMzJjRWU2R0RFWElEX3AtNzl1LVBVdklncEg1eFFYMXo5Y2ZIdlhHQ3dldnl0bkZ0dkJ0d0N2Z0FhSEdXWWUtSFFVN1lzS3JEenFpdEt1MGFFOS1aYkVxNndqQnJsazh4UzFNR1VVSlkwclladWJaRVNLbmxnbzBHOTFGRHFKajgxak94bkZtWjFseVcyRUFkdEpVVGVyVmtIeTNQTUhldEF1UTFVTTY2bElTNVF6bEpjNGhmMzZaTGFxSDRoRmRYNHBHLTBBN2l0Z1FRNWMtSXVzX182V0xkaE14UkxRYU9yNVNuRThGLTdlT21rWTJWdmRreDg3d3RfV1JEckp1amJaMm1ZTkxsSHM5aXNnR003UlB6dmRqR29HeVM5dFZu?oc=5)
+
+2026-12-02
+
+المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMijAVBVV95cUxPOEJhSS04X0xrM0JXaGJfNllFdmZuV2xMSlRfdTV2TW9JZklNTFRHRS1rQzZqVWFMNXBRcHMtMG04QVZtTi00SXR2VHBqTUlzdjAxM1JWYmRRVWJ1WEdCb1RiQW9RREVWbmZqRTJQMFNKWTdaaG5IdzFWRC1VVnVnM1lYdlRxcGhBUlJiREczekZ4Q25WYTJIMS1yMkhfWDRxdXZzZFFpa2ZQWHM0alQ0UmRXb1NBUnZZYW1wZWM2eXRZZ1U1M2ZnS1I0dHFCQzdrenZucnY4RnNvS0RnUHJfSFNuXzNYMkVkUjhiQm1yV25scG5RX1BMU054ZVF2c0xWdmR4QXo1ZUc5eHI1U3hEQVNqSzU2cWdZZWxoZUl4OTA0eWFnclBJYjF1Z21GTUNLaW9oV3g5dlpWVzdKb014Y1NBeTdkdWRmWHpSRUNVejY2dVd6YWpkWndxTnNFMjd4TV9XeXRia3FmejlfMzJjRWU2R0RFWElEX3AtNzl1LVBVdklncEg1eFFYMXo5Y2ZIdlhHQ3dldnl0bkZ0dkJ0d0N2Z0FhSEdXWWUtSFFVN1lzS3JEenFpdEt1MGFFOS1aYkVxNndqQnJsazh4UzFNR1VVSlkwclladWJaRVNLbmxnbzBHOTFGRHFKajgxak94bkZtWjFseVcyRUFkdEpVVGVyVmtIeTNQTUhldEF1UTFVTTY2bElTNVF6bEpjNGhmMzZaTGFxSDRoRmRYNHBHLTBBN2l0Z1FRNWMtSXVzX182V0xkaE14UkxRYU9yNVNuRThGLTdlT21rWTJWdmRreDg3d3RfV1JEckp1amJaMm1ZTkxsSHM5aXNnR003UlB6dmRqR29HeVM5dFZu?oc=5)
+
+---
 
 ### [حصول مستحضر FREHEMGO®️ (فريهيمجو (دينيسيميج)) على الموافقة في الاتحاد الأوروبي لعلاج الهيموفيليا أ، مع توفر خيار الجرعات الشهرية أو كل أسبوعين أو الأسبوعية - جريدة المدينة](https://news.google.com/rss/articles/CBMiV0FVX3lxTE13S1hMYjh4Q0x0V213Q3Q2R1ZCRm5EdnpGWFRBMkNtU1oybF93VFBqQUhMV1k3YW12LTVNUXJKdkdqakM0bVJkM2FUd0V5elluRS1RdU1FQdIBV0FVX3lxTE13S1hMYjh4Q0x0V213Q3Q2R1ZCRm5EdnpGWFRBMkNtU1oybF93VFBqQUhMV1k3YW12LTVNUXJKdkdqakM0bVJkM2FUd0V5elluRS1RdU1FQQ?oc=5)
 
 2026-12-01
 
 المصدر: [جريدة المدينة](https://news.google.com/rss/articles/CBMiV0FVX3lxTE13S1hMYjh4Q0x0V213Q3Q2R1ZCRm5EdnpGWFRBMkNtU1oybF93VFBqQUhMV1k3YW12LTVNUXJKdkdqakM0bVJkM2FUd0V5elluRS1RdU1FQdIBV0FVX3lxTE13S1hMYjh4Q0x0V213Q3Q2R1ZCRm5EdnpGWFRBMkNtU1oybF93VFBqQUhMV1k3YW12LTVNUXJKdkdqakM0bVJkM2FUd0V5elluRS1RdU1FQQ?oc=5)
+
+---
+
+### [حصول «فريهيمجو» على الموافقة الأوروبية لعلاج الهيموفيليا أ بجرعات شهرية أو كل أسبوعين أو أسبوعية - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1femg1bjVCVzFVMkZiMHBYQmhTbjRsT1lWNDhIVVltTEN2TURhc1VtRnNYUHZMLUVWSTVWVmppSnJsSEFSMGVj?oc=5)
+
+2026-12-01
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1femg1bjVCVzFVMkZiMHBYQmhTbjRsT1lWNDhIVVltTEN2TURhc1VtRnNYUHZMLUVWSTVWVmppSnJsSEFSMGVj?oc=5)
 
 ---
 
@@ -53,6 +77,14 @@ last_modified_at: 2026-12-03
 2026-11-30
 
 المصدر: [لحظات نيوز](https://news.google.com/rss/articles/CBMi7gNBVV95cUxPU1Bwdjh1b2lxWVM2cXMtQlljVjZ0RFcyQ3JWZmhscUg5MHdBdlM3SEhTYzlWYmxvUUxQSEF6S29PazBRRk1MUERVVWNRUkRUZE1NSHZSUVBOVjJOZlp1ZWl4akd4R0tpQTlhTW9CczJmUVRyNTFub00xQ3ZJYVozNlRYTXpJZTc2cGZKM0xNd3UyLTNQNWVFV0FNVlJrMXlMaldfUGJfRnh5RFpuaFRrTmk3STJYYjBkelkyZUpTSjZWOWpVRkllSGJXS2dNRHhuTm1ndGN6elprbVkta2tLbFNURTByOGNKcTN0MGVkdzlLSHdBRmNlZ2dycmtFU1ZPS3VvNG1VX1FfNlJlZnZMNDZ3Y3V4Y0paMU93b2tJTWdDUEVWNlM5dHM5XzN3N2lwcEhscHZ4bG92aUk1NlNKSkJ0Tmo1TEhXdFBKd2VqeE0wbXhBMlc0ZHkyWU00azlpLXZvSG9nLXNpNHJOU0U5R1N5V1B6dUlmcTQxNHRMUlBfOGRVbm1yVHdOUHhPeU43ZkpXSUdqWEFCNWo5Qm9RY0NHdjFFRXJQdUxfVHBSLThYTGp0cVRXUy1Cei1kMmdhVG5iRDRDZm55ei1EbExmUXM4WENSdFZ5V0pYenl1MWhfRmpWdE5TOGdybV9JZw?oc=5)
+
+---
+
+### [اعتماد سعودي وأوروبي لعقار جديد لعلاج الهيموفيليا - جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hVUluM2JXN3BRVl9qTlUyRFQxQl9qbmVzN3cyOV9uaVc0bUxCQmtvbWVxWFk5SHJNcGtJVENmaFZHYzhKOHFTT1RLUDZDSVJyQjJJbNIBWEFVX3lxTE14cTNhR1l4WXRfbHp0V3FtZEVKUDRTUzRQVFpZT1F2ZlNaWjNod0ZwVXFzSmJwMTQzSENpSHk3UTJOajdYU25CT1RwUUFHOFg2OGgwb25yTUI?oc=5)
+
+2026-11-30
+
+المصدر: [جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hVUluM2JXN3BRVl9qTlUyRFQxQl9qbmVzN3cyOV9uaVc0bUxCQmtvbWVxWFk5SHJNcGtJVENmaFZHYzhKOHFTT1RLUDZDSVJyQjJJbNIBWEFVX3lxTE14cTNhR1l4WXRfbHp0V3FtZEVKUDRTUzRQVFpZT1F2ZlNaWjNod0ZwVXFzSmJwMTQzSENpSHk3UTJOajdYU25CT1RwUUFHOFg2OGgwb25yTUI?oc=5)
 
 ---
 
