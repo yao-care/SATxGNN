@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 1 خبرًا، 40 من الأدوية ذات الصلة."
+description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 3 خبرًا، 40 من الأدوية ذات الصلة."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-05
 ---
 
 # أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ فيروس نقص المناعة البشرية (hiv infectious disease)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -74,13 +74,29 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (3)
 
 ### [منظمة الصحة العالمية: علاج فيروس نقص المناعة البشرية أصبح أكثر سهولة](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPS0otLVVwUGdndmw5UER2WGJ0UmVaZFluZ0tsUUFpNlZnR3VUQWZyUVRBd19WQUZOTHpHMkcwZWV5aE1xTWRFX1pkS1dQbDhZVHU0QjNXbUZ6MkZneGtQSFpVY2ItTjh5VUJ3emc3QWs2U3RJb2lRUDNaSjdDUDhoY3JXUU5lVXVhNXB1UU5RQ3FVQzczX0JJZ3lDb3FyUVhVYy01VmRLR3BKLXBlUnl3a0N4aEtGcFFpX08zOHNUaU10VHY1X1BMWlRfZkdYVUlyV0luemhQbjlMVVR0el9zdUdTUkdXLU8wdWJ0WWFzM3B5RF9yQjZFMlpWS2x3NGtzUVBKcVU3RDVWZzNjTFoxdmJjWkRnYUlqSXY2N082Q1lodVF2Q08waEJPdGxDRWNtaEN4RWlCTW4yWktPX1dhVHdrWQ?oc=5)
 
 2026-12-03
 
 المصدر: [برلمان.كوم](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPS0otLVVwUGdndmw5UER2WGJ0UmVaZFluZ0tsUUFpNlZnR3VUQWZyUVRBd19WQUZOTHpHMkcwZWV5aE1xTWRFX1pkS1dQbDhZVHU0QjNXbUZ6MkZneGtQSFpVY2ItTjh5VUJ3emc3QWs2U3RJb2lRUDNaSjdDUDhoY3JXUU5lVXVhNXB1UU5RQ3FVQzczX0JJZ3lDb3FyUVhVYy01VmRLR3BKLXBlUnl3a0N4aEtGcFFpX08zOHNUaU10VHY1X1BMWlRfZkdYVUlyV0luemhQbjlMVVR0el9zdUdTUkdXLU8wdWJ0WWFzM3B5RF9yQjZFMlpWS2x3NGtzUVBKcVU3RDVWZzNjTFoxdmJjWkRnYUlqSXY2N082Q1lodVF2Q08waEJPdGxDRWNtaEN4RWlCTW4yWktPX1dhVHdrWQ?oc=5)
+
+---
+
+### [فيروس نقص المناعة البشرية في الجزائر.. الكشف المبكر يعزز فرص العلاج - الأيام نيوز](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTDkzMEFRZFY0R3M4Y2RtR1BDRE9vZmZ0TmdYYmlWNm1oMmpwUG5wa1ZWc2tSR0RZZkVYa2xuZXFWSEFPUDU2NUNFWS02cy1VN0hhcW9RTUtnZnhKQ251VGNvb2JYcmhSWVRRYUR6RFZOWWVOUTBmNHg5b01nOGFQc0lMYWlkRzE1OXBEamZydnNhSXYwN0sxbVBuR2pUQXhVT3REdjVjMHlrUzAzYmdiMXVrdVVlODd2VGZuWDJJenA5SDc0akIyZ0tGWVNWOWNnWHhKNmxwVzR5V2NsTHZJRm14RmViQmx4SzRhV0hkajVjc0dpcFR6QkZ4eVV4V25sbmxyblotMEZUSzB2RVVkTGtFS1NFRjB1eVcxa2pNVUR0MGROTEJsV3NTRDRSLXdtVnpCNmh1c2pLdGVYTXlDMA?oc=5)
+
+2026-12-02
+
+المصدر: [الأيام نيوز](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTDkzMEFRZFY0R3M4Y2RtR1BDRE9vZmZ0TmdYYmlWNm1oMmpwUG5wa1ZWc2tSR0RZZkVYa2xuZXFWSEFPUDU2NUNFWS02cy1VN0hhcW9RTUtnZnhKQ251VGNvb2JYcmhSWVRRYUR6RFZOWWVOUTBmNHg5b01nOGFQc0lMYWlkRzE1OXBEamZydnNhSXYwN0sxbVBuR2pUQXhVT3REdjVjMHlrUzAzYmdiMXVrdVVlODd2VGZuWDJJenA5SDc0akIyZ0tGWVNWOWNnWHhKNmxwVzR5V2NsTHZJRm14RmViQmx4SzRhV0hkajVjc0dpcFR6QkZ4eVV4V25sbmxyblotMEZUSzB2RVVkTGtFS1NFRjB1eVcxa2pNVUR0MGROTEJsV3NTRDRSLXdtVnpCNmh1c2pLdGVYTXlDMA?oc=5)
+
+---
+
+### [اليوم العالمي للإيدز.. كيف ينتقل فيروس نقص المناعة البشرية؟.. حقائق طبية تصحح أشهر المفاهيم الخاطئة وتنهي الخوف من التعامل مع المصابين - البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzTFhCbFIwZlNOa2lkTFlaUllPbG12ejNyQmRxbVhpRUZhVVBub2F6YnVSd3NlTVhLXzFqWlAyUFk2bGlib3RlZWVoQU8?oc=5)
+
+2026-12-01
+
+المصدر: [البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzTFhCbFIwZlNOa2lkTFlaUllPbG12ejNyQmRxbVhpRUZhVVBub2F6YnVSd3NlTVhLXzFqWlAyUFk2bGlib3RlZWVoQU8?oc=5)
 
 ---
 

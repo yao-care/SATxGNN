@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/midodrine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Midodrine"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Midodrine. 10 من دواعي الاستعمال المتوقعة."
+permalink: /news/midodrine/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/midodrine/">
-<meta http-equiv="refresh" content="0; url=/drugs/midodrine/">
-<script>location="/drugs/midodrine/"</script>
-<a href="/drugs/midodrine/">/drugs/midodrine/</a>
-</html>
+
+# أخبار عن Midodrine
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Midodrine؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Midodrine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Midodrine وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (10)</strong>:<ul>
+<li>variably protease-sensitive prionopathy</li>
+<li>المتلازمة الوجهية الإصبعية التناسلية (faciodigitogenital syndrome)</li>
+<li>اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)</li>
+<li>اضطرابات انخفاض ضغط الدم (hypotensive disorder)</li>
+<li>attention deficit hyperactivity disorder, inattentive type</li>
+<li>sinoatrial node disease</li>
+<li>السمنة (obesity disorder) والسمنة أحادية الجين (monogenic obesity)</li>
+<li>اضطراب نمائي نوعي (specific developmental disorder)</li>
+<li>obsolete hypertelorism (disease)</li>
+<li>sinoatrial block</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/midodrine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [دراسة بجامعة قنا تكشف مؤشرات هبوط ضغط الدم لدى الحوامل أثناء الولادة - الخبر لايف](https://news.google.com/rss/articles/CBMizARBVV95cUxPSVE0ZUFFX0VZMDYyZEEtcWp6RlIxWmFBTlVRbUsxd1ZkLVB1eDFrQTNNN0lLRVZMX09mRTVHczJQRDA2bmhwd0lYSUpVdEozWXI5UmRtZm1renYzdkFMMUZMWXJ3dVVTVkVOZS02MVIySG1OZFgtMm84TkthX1dOSE8wanV0NGZlX3FtWDg3R3NhNkpWbGhzWUZOaS0zbXFyRzFtQlE2UlFXRjJTUllISFlQMlhieHpRR2dURHZBZldWdm9hSWV5eGJPWS01N2JMOFE4ZXNDQTBmNExIVVVlR0d4N1FSb2I3RXk0RUhMTU4xZVdRQ2JQYng4NU9PT1dweW9GUktpUURHNy1xSnV4QlVZT296SnJZQVhNSzhWaHhjTW16RldoTnF2Zlo2ejVJYTRZcmlBa2ZvRlM1SUd1UmJBMS1xU0U0QnU4ejdpTnVYMDlybE9Ddmo4aHc5WGl1ckx0ZTE4RlM4R3duZmoxdnVSWktuNC1KUVIxcmZqUGQ1aXBrVFFiRDdzOUIzd3JUODNDUFNITl85emVzQWRPa0NLQ0c1aXNsYmdKRXdvbjhwZEpUOG8yam9QNFBpVnhsN01acVJnUURiSk95UXlodjgxbnlCOHhnS1pVZjFpOURCSThMVG04Z0FjNFlCTG5iZXNkUGs4NHc3dkxvWDdqQm91Y0FmaVBUS1RUdXFwdDVwWm5QbG9NaVAyWnhucFYwWGV3bjVGRkswR0NFTi1GazczQ1BrSmpTQm5ZcVh1QUN0dmF4SGVRaXp5N1g?oc=5)
+
+2026-12-04 <span class="news-indication-tag">هبوط ضغط الدم</span>
+
+<span class="news-basis">الصلة: “هبوط ضغط الدم” → داعي الاستعمال المتوقع «اضطرابات انخفاض ضغط الدم (hypotensive disorder)» (L5)</span>
+
+المصدر: [الخبر لايف](https://news.google.com/rss/articles/CBMizARBVV95cUxPSVE0ZUFFX0VZMDYyZEEtcWp6RlIxWmFBTlVRbUsxd1ZkLVB1eDFrQTNNN0lLRVZMX09mRTVHczJQRDA2bmhwd0lYSUpVdEozWXI5UmRtZm1renYzdkFMMUZMWXJ3dVVTVkVOZS02MVIySG1OZFgtMm84TkthX1dOSE8wanV0NGZlX3FtWDg3R3NhNkpWbGhzWUZOaS0zbXFyRzFtQlE2UlFXRjJTUllISFlQMlhieHpRR2dURHZBZldWdm9hSWV5eGJPWS01N2JMOFE4ZXNDQTBmNExIVVVlR0d4N1FSb2I3RXk0RUhMTU4xZVdRQ2JQYng4NU9PT1dweW9GUktpUURHNy1xSnV4QlVZT296SnJZQVhNSzhWaHhjTW16RldoTnF2Zlo2ejVJYTRZcmlBa2ZvRlM1SUd1UmJBMS1xU0U0QnU4ejdpTnVYMDlybE9Ddmo4aHc5WGl1ckx0ZTE4RlM4R3duZmoxdnVSWktuNC1KUVIxcmZqUGQ1aXBrVFFiRDdzOUIzd3JUODNDUFNITl85emVzQWRPa0NLQ0c1aXNsYmdKRXdvbjhwZEpUOG8yam9QNFBpVnhsN01acVJnUURiSk95UXlodjgxbnlCOHhnS1pVZjFpOURCSThMVG04Z0FjNFlCTG5iZXNkUGs4NHc3dkxvWDdqQm91Y0FmaVBUS1RUdXFwdDVwWm5QbG9NaVAyWnhucFYwWGV3bjVGRkswR0NFTi1GazczQ1BrSmpTQm5ZcVh1QUN0dmF4SGVRaXp5N1g?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
