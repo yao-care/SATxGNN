@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cyclosporine. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # أخبار عن Cyclosporine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cyclosporine؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Cyclosporine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Cyclosporine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
 
 ### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 
@@ -48,6 +48,16 @@ last_modified_at: 2026-12-04
 <span class="news-basis">الصلة: “الروماتويد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
+
+---
+
+### [غشاء بيولوجي تحت عدسة لاصقة يقلص أعراض جفاف العين بنسبة 36% خلال ستة أيام](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOGl0MjItMlAwX3dNX1dlcG95VTBhY3ZZVjVTLVVkMmJMaVBfV1M0a3lycW1IM2NvRk8zTF9DOXVyemNr?oc=5)
+
+2026-11-30 <span class="news-indication-tag">جفاف العين</span>
+
+<span class="news-basis">الصلة: “جفاف العين” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOGl0MjItMlAwX3dNX1dlcG95VTBhY3ZZVjVTLVVkMmJMaVBfV1M0a3lycW1IM2NvRk8zTF9DOXVyemNr?oc=5)
 
 ---
 

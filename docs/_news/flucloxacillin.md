@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Flucloxacillin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/flucloxacillin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # أخبار عن Flucloxacillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Flucloxacillin؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Flucloxacillin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Flucloxacillin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/flucloxacillin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [لا تتهاونوا بشأن مرض الجذام، على الرغم من انخفاض عدد الحالات الجديدة بشكل حاد.](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzNGR1h5ZFB3ZlZfS255OWo0WU1lODZlVmlPcGc2V21ZeDNDWmY2WHNtaGdUcExGc2o5S3otY1NVNlFrQ1ZCTXpiMjhzaFJFMXhKeVhadjhJbkpXblBjR0w0M21kM2pxcW83WWt0NER3cUNUazNZdmZTcFBrRnhvMW1YMW15a1N4akE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">الجذام</span>
+
+<span class="news-basis">الصلة: “الجذام” → داعي الاستعمال المتوقع «الجذام (leprosy)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzNGR1h5ZFB3ZlZfS255OWo0WU1lODZlVmlPcGc2V21ZeDNDWmY2WHNtaGdUcExGc2o5S3otY1NVNlFrQ1ZCTXpiMjhzaFJFMXhKeVhadjhJbkpXblBjR0w0M21kM2pxcW83WWt0NER3cUNUazNZdmZTcFBrRnhvMW1YMW15a1N4akE?oc=5)
+
+---
 
 ### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 

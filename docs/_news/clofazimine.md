@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Clofazimine؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Clofazimine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Clofazimine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (10)
+
+### [لا تتهاونوا بشأن مرض الجذام، على الرغم من انخفاض عدد الحالات الجديدة بشكل حاد.](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzNGR1h5ZFB3ZlZfS255OWo0WU1lODZlVmlPcGc2V21ZeDNDWmY2WHNtaGdUcExGc2o5S3otY1NVNlFrQ1ZCTXpiMjhzaFJFMXhKeVhadjhJbkpXblBjR0w0M21kM2pxcW83WWt0NER3cUNUazNZdmZTcFBrRnhvMW1YMW15a1N4akE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">الجذام</span>
+
+<span class="news-basis">الصلة: “الجذام” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzNGR1h5ZFB3ZlZfS255OWo0WU1lODZlVmlPcGc2V21ZeDNDWmY2WHNtaGdUcExGc2o5S3otY1NVNlFrQ1ZCTXpiMjhzaFJFMXhKeVhadjhJbkpXblBjR0w0M21kM2pxcW83WWt0NER3cUNUazNZdmZTcFBrRnhvMW1YMW15a1N4akE?oc=5)
+
+---
 
 ### [أصيب ثلاثة أشخاص بمرض الملاريا الخطير بعد إصابتهم بحمى شديدة عند عودتهم من تنزانيا.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHpkc1RfQ0JVSlo0UWdQOG1KUGdQUjFqdDdsenVUbGtPdlVyN0JZVlREM25Md1JJUVBZbDlibTl2ejdsYUhYT0lJN3NWNlhnNVhLVUo5ZmM3MFhIUHdZREpRTU11YXB5d2U3aHNOaVpPd0E3Z3dlaE5icTZYd3hzcmZKaEpHRzExOXR1ZHBfV3M?oc=5)
 

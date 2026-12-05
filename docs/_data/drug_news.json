@@ -18,6 +18,18 @@
       "count": 3
     }
   ],
+  "/drugs/acetylcysteine/": [
+    {
+      "url": "/news/acetylcysteine/",
+      "title": "أخبار عن Acetylcysteine",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "أخبار عن جفاف العين (dry eye syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/aflibercept/": [
     {
       "url": "/news/aflibercept/",
@@ -100,6 +112,18 @@
       "count": 1
     }
   ],
+  "/drugs/aprepitant/": [
+    {
+      "url": "/news/aprepitant/",
+      "title": "أخبار عن Aprepitant",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "أخبار عن الجذام (leprosy)",
+      "count": 1
+    }
+  ],
   "/drugs/articaine/": [
     {
       "url": "/news/articaine/",
@@ -157,12 +181,12 @@
     {
       "url": "/news/bendamustine/",
       "title": "أخبار عن Bendamustine",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/bevacizumab/": [
@@ -175,6 +199,18 @@
       "url": "/news/ovarian-cancer/",
       "title": "أخبار عن سرطان المبيض (ovarian cancer)",
       "count": 2
+    }
+  ],
+  "/drugs/bicalutamide/": [
+    {
+      "url": "/news/bicalutamide/",
+      "title": "أخبار عن Bicalutamide",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "أخبار عن الجذام (leprosy)",
+      "count": 1
     }
   ],
   "/drugs/biotin/": [
@@ -352,12 +388,12 @@
     {
       "url": "/news/ceritinib/",
       "title": "أخبار عن Ceritinib",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/chlorambucil/": [
@@ -429,12 +465,17 @@
     {
       "url": "/news/clofazimine/",
       "title": "أخبار عن Clofazimine",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/malaria/",
       "title": "أخبار عن الملاريا (malaria)",
       "count": 9
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "أخبار عن الجذام (leprosy)",
+      "count": 1
     }
   ],
   "/drugs/clopidogrel/": [
@@ -489,7 +530,12 @@
     {
       "url": "/news/cyclosporine/",
       "title": "أخبار عن Cyclosporine",
-      "count": 2
+      "count": 3
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "أخبار عن جفاف العين (dry eye syndrome)",
+      "count": 1
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -506,12 +552,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "أخبار عن Cytarabine",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -554,24 +600,24 @@
     {
       "url": "/news/dasatinib/",
       "title": "أخبار عن Dasatinib",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "أخبار عن Daunorubicin",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -644,16 +690,28 @@
       "count": 1
     }
   ],
+  "/drugs/dihydralazine/": [
+    {
+      "url": "/news/dihydralazine/",
+      "title": "أخبار عن Dihydralazine",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "أخبار عن أمراض القلب (heart disease)",
+      "count": 1
+    }
+  ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "أخبار عن Docetaxel",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/dolutegravir/": [
@@ -745,7 +803,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "أخبار عن Epinephrine",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
+      "count": 3
     },
     {
       "url": "/news/anaphylaxis/",
@@ -817,12 +880,12 @@
     {
       "url": "/news/everolimus/",
       "title": "أخبار عن Everolimus",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/famciclovir/": [
@@ -853,6 +916,11 @@
     {
       "url": "/news/flucloxacillin/",
       "title": "أخبار عن Flucloxacillin",
+      "count": 2
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "أخبار عن الجذام (leprosy)",
       "count": 1
     },
     {
@@ -1009,6 +1077,18 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
+      "count": 3
+    }
+  ],
+  "/drugs/heparin/": [
+    {
+      "url": "/news/heparin/",
+      "title": "أخبار عن Heparin",
+      "count": 3
+    },
+    {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
       "count": 3
     }
   ],
@@ -1189,12 +1269,12 @@
     {
       "url": "/news/lamotrigine/",
       "title": "أخبار عن Lamotrigine",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/ledipasvir/": [
@@ -1225,24 +1305,36 @@
     {
       "url": "/news/lenalidomide/",
       "title": "أخبار عن Lenalidomide",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "أخبار عن Lenvatinib",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
+    }
+  ],
+  "/drugs/lifitegrast/": [
+    {
+      "url": "/news/lifitegrast/",
+      "title": "أخبار عن Lifitegrast",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "أخبار عن جفاف العين (dry eye syndrome)",
+      "count": 1
     }
   ],
   "/drugs/linaclotide/": [
@@ -1255,6 +1347,18 @@
       "url": "/news/irritable-bowel-syndrome/",
       "title": "أخبار عن القولون العصبي (irritable bowel syndrome)",
       "count": 2
+    }
+  ],
+  "/drugs/lisinopril/": [
+    {
+      "url": "/news/lisinopril/",
+      "title": "أخبار عن Lisinopril",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "أخبار عن أمراض القلب (heart disease)",
+      "count": 1
     }
   ],
   "/drugs/lomefloxacin/": [
@@ -1295,6 +1399,18 @@
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/lynestrenol/": [
+    {
+      "url": "/news/lynestrenol/",
+      "title": "أخبار عن Lynestrenol",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "أخبار عن الجذام (leprosy)",
       "count": 1
     }
   ],
@@ -1362,12 +1478,12 @@
     {
       "url": "/news/methotrexate/",
       "title": "أخبار عن Methotrexate",
-      "count": 35
+      "count": 36
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/arthritis/",
@@ -1464,6 +1580,18 @@
       "count": 1
     }
   ],
+  "/drugs/niclosamide/": [
+    {
+      "url": "/news/niclosamide/",
+      "title": "أخبار عن Niclosamide",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "أخبار عن أمراض القلب (heart disease)",
+      "count": 1
+    }
+  ],
   "/drugs/nitrofurantoin/": [
     {
       "url": "/news/nitrofurantoin/",
@@ -1479,6 +1607,18 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 1
+    }
+  ],
+  "/drugs/norepinephrine/": [
+    {
+      "url": "/news/norepinephrine/",
+      "title": "أخبار عن Norepinephrine",
+      "count": 3
+    },
+    {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
+      "count": 3
     }
   ],
   "/drugs/nortriptyline/": [
@@ -1509,12 +1649,12 @@
     {
       "url": "/news/oxaliplatin/",
       "title": "أخبار عن Oxaliplatin",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/oxymetazoline/": [
@@ -1562,12 +1702,12 @@
     {
       "url": "/news/pazopanib/",
       "title": "أخبار عن Pazopanib",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/pibrentasvir/": [
@@ -1608,10 +1748,27 @@
       "count": 3
     }
   ],
+  "/drugs/povidone/": [
+    {
+      "url": "/news/povidone/",
+      "title": "أخبار عن Povidone",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "أخبار عن جفاف العين (dry eye syndrome)",
+      "count": 1
+    }
+  ],
   "/drugs/prasugrel/": [
     {
       "url": "/news/prasugrel/",
       "title": "أخبار عن Prasugrel",
+      "count": 2
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "أخبار عن الجذام (leprosy)",
       "count": 1
     },
     {
@@ -1674,12 +1831,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "أخبار عن Regorafenib",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/relebactam/": [
@@ -1705,12 +1862,12 @@
     {
       "url": "/news/ribociclib/",
       "title": "أخبار عن Ribociclib",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/rifampicin/": [
@@ -1781,6 +1938,30 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 3
+    }
+  ],
+  "/drugs/roxadustat/": [
+    {
+      "url": "/news/roxadustat/",
+      "title": "أخبار عن Roxadustat",
+      "count": 1
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "أخبار عن جفاف العين (dry eye syndrome)",
+      "count": 1
+    }
+  ],
+  "/drugs/roxithromycin/": [
+    {
+      "url": "/news/roxithromycin/",
+      "title": "أخبار عن Roxithromycin",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "أخبار عن الجذام (leprosy)",
+      "count": 1
     }
   ],
   "/drugs/sacubitril/": [
@@ -2048,12 +2229,12 @@
     {
       "url": "/news/vinorelbine/",
       "title": "أخبار عن Vinorelbine",
-      "count": 34
+      "count": 35
     },
     {
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
-      "count": 34
+      "count": 35
     }
   ],
   "/drugs/voxilaprevir/": [
