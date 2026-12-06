@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Dasatinib؟">
-يوجد حاليًا <strong>36 خبرًا</strong> عن <strong>Dasatinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>39 خبرًا</strong> عن <strong>Dasatinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (36)
+## أخبار ذات صلة (39)
+
+### [مادتان كيميائيتان شائعتان قد ترتبطان بزيادة خطر سرطان الثدي - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NFljc3YwWlB3MFpUbnZLeGo4Nm5QZ2hlOC1QemFaVHpVUUhZWUtvd20zUFdSM3RVaDBmRi1uQ0R1cFJJY1hyeVhTWW1LUHJY?oc=5)
+
+2026-12-06 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L3)</span>
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NFljc3YwWlB3MFpUbnZLeGo4Nm5QZ2hlOC1QemFaVHpVUUhZWUtvd20zUFdSM3RVaDBmRi1uQ0R1cFJJY1hyeVhTWW1LUHJY?oc=5)
+
+---
+
+### [بمساعدة روبوت.. تقنية حديثة تكشف سرطان الرئة عبر الخزعة - CNN Arabic](https://news.google.com/rss/articles/CBMimAFBVV95cUxORWZ3cUpfX3Npd1ZOOFBJajlBbFZEM2pfNnRCZ01ZUFJXMENzUHByOVd1VUk0Y0lYZ1ZjbmNCSWgxRjdoYXZWT0RlLUlXWEh5WDc1MWNvMnZGMzl0TU9aazA0ekNrTDhLb19yQTdpU1gzWnJWYTMteUtJMUNfNUhUVEZxRWVja2Vpd3RyYzBOZy1wZlFBRmRrVA?oc=5)
+
+2026-12-06 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L3)</span>
+
+المصدر: [CNN Arabic](https://news.google.com/rss/articles/CBMimAFBVV95cUxORWZ3cUpfX3Npd1ZOOFBJajlBbFZEM2pfNnRCZ01ZUFJXMENzUHByOVd1VUk0Y0lYZ1ZjbmNCSWgxRjdoYXZWT0RlLUlXWEh5WDc1MWNvMnZGMzl0TU9aazA0ekNrTDhLb19yQTdpU1gzWnJWYTMteUtJMUNfNUhUVEZxRWVja2Vpd3RyYzBOZy1wZlFBRmRrVA?oc=5)
+
+---
+
+### [750 ألف مستوطن.. سرطان الاستيطان ينهش الأراضي الفلسطينية - Anadolu Ajansı](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVNSb0NPU1ZaUkZSLVlha01zOFlHeEpweDAzcTFwd2NmcnliSTJZRG51TWI4OTJuZktQTEpKdUpvVTVCbVFkUE5RejdnQmJGbnhvZko5dnk3b1ZRT3YwM3VxMmp4WE5wc2tiRjN4Vk81V0k0TGxLUUcyOVZnN1N5TWdsUV9sLWRtWU5raWdUSmdQSVpoLVRN?oc=5)
+
+2026-12-06 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L3)</span>
+
+المصدر: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVNSb0NPU1ZaUkZSLVlha01zOFlHeEpweDAzcTFwd2NmcnliSTJZRG51TWI4OTJuZktQTEpKdUpvVTVCbVFkUE5RejdnQmJGbnhvZko5dnk3b1ZRT3YwM3VxMmp4WE5wc2tiRjN4Vk81V0k0TGxLUUcyOVZnN1N5TWdsUV9sLWRtWU5raWdUSmdQSVpoLVRN?oc=5)
+
+---
 
 ### [الحبوب الهرمونية لا تسبب سرطان الكبد عند النساء](https://news.google.com/rss/articles/CBMiREFVX3lxTFB2MnRPSk5lWmxMNEpoY1U4NGcyWFd5aEJWalVlREtnN1pGalJIRUQwbUNENVlfZkJ3ZUpybGRNXzFmblFh?oc=5)
 
@@ -113,13 +143,13 @@ last_modified_at: 2026-12-06
 
 ---
 
-### [دراسة تحذر: تطبيقات الذكاء الاصطناعي تفشل في اكتشاف أورام جلدية خطيرة](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBVVUZFalZkSm9Bb3dVNUFWOFFPYkFrR29rakdSbGZzbUR0dnFCMmhnc1BFZGRDQVF0ZnNyNFYyYnlDUTA?oc=5)
+### [دراسة تحذر: تطبيقات الذكاء الاصطناعي تفشل في اكتشاف أورام جلدية خطيرة](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SNDVmNU5tV2JaRVJDc1A3SEJiUmdaWDdDSmlyOHVOM2xqZkJkWVNaMU1sX1kzYVZiUTVqMVZtdXpxVmpmNW9kd0pnMHpTR1dCbUpfNdIBVEFVX3lxTE16RG1NRVpTYXNnOTNRMHo5WDMyX0ZKeVllOEVvY2pxb0htUlJFYTJxc1VZeS1aZTVWS0JfOHVDazg0YnhxUGZ1ZU9hX1VlRjlPZHRFTw?oc=5)
 
 2026-12-04 <span class="news-indication-tag">أورام</span>
 
 <span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L3)</span>
 
-المصدر: [بالبلدي](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBVVUZFalZkSm9Bb3dVNUFWOFFPYkFrR29rakdSbGZzbUR0dnFCMmhnc1BFZGRDQVF0ZnNyNFYyYnlDUTA?oc=5) · [عكاظ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SNDVmNU5tV2JaRVJDc1A3SEJiUmdaWDdDSmlyOHVOM2xqZkJkWVNaMU1sX1kzYVZiUTVqMVZtdXpxVmpmNW9kd0pnMHpTR1dCbUpfNdIBVEFVX3lxTE16RG1NRVpTYXNnOTNRMHo5WDMyX0ZKeVllOEVvY2pxb0htUlJFYTJxc1VZeS1aZTVWS0JfOHVDazg0YnhxUGZ1ZU9hX1VlRjlPZHRFTw?oc=5)
+المصدر: [عكاظ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SNDVmNU5tV2JaRVJDc1A3SEJiUmdaWDdDSmlyOHVOM2xqZkJkWVNaMU1sX1kzYVZiUTVqMVZtdXpxVmpmNW9kd0pnMHpTR1dCbUpfNdIBVEFVX3lxTE16RG1NRVpTYXNnOTNRMHo5WDMyX0ZKeVllOEVvY2pxb0htUlJFYTJxc1VZeS1aZTVWS0JfOHVDazg0YnhxUGZ1ZU9hX1VlRjlPZHRFTw?oc=5)
 
 ---
 
@@ -353,13 +383,13 @@ last_modified_at: 2026-12-06
 
 ---
 
-### [سرطان الدم قد يبدأ قبل اكتشافه بـ50 عاماً… ما القصة؟ - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lODZacU1ORFMyenRTWFhtaGpQejBYSmpUcU8waWx1dHpaM3N4ZV9IRnBnSXJLOE1EeDJsU1hjaWwzdEJQODcycFhEbmVta0JCLWE0?oc=5)
+### [سرطان الدم قد يبدأ قبل اكتشافه بـ50 عاماً... ما القصة؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMisANBVV95cUxQcFo0MVIyQnRUM1Y2TDUwU3dDVk9LQlo4anlGLUpKQ3FjVUR5cDdGZWhNQ1ZPMFExTUJzcmpMMWlJaW04emVSRlNKeGpiaVhMOXNlLXM0N09DUGRMcHdQR0RpYjZBbS1hb3hpclBFYkxYbG1UWnc2bXdlRGVXanpkNEVYeVFCcnc1N0xDWkppdW1DRlNySjk0cEQyWUJvSDV6U2dISzVZQmVWYWVIbTBKSkdZS3NkT3UzOThmWUtnNUlOdVVvNEN2ek1MR2xYS0Jfd3paZkhyM05pMWp2QXVONm11UkJFOXFhZVQyTWl1SzdfUFVzRHIxREhaZGhBWEN4OWdYdEdKc3R6eWw2S2xURFFWS3JVMVhNem5HWlpsYnprNWhFV09xblR3YnRpa2czZnp6NEIwZDF1b1ZNX1d1TVM4bHZuQmx6MkZaSlhsUW5ZQUF1ZklkSkJXcWtmOFYtdjF0ZE1IM2R4dzlueThvUnUxb0RIb1Y4M0tKakJXSm5zOEVaN0VjZThMQmc5Zkk0UXpSR1NpR0N6MWMxSGhIWG1xb0VoWFc0cjh1OG1aUFU?oc=5)
 
 2026-11-30 <span class="news-indication-tag">سرطان</span>
 
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L3)</span>
 
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lODZacU1ORFMyenRTWFhtaGpQejBYSmpUcU8waWx1dHpaM3N4ZV9IRnBnSXJLOE1EeDJsU1hjaWwzdEJQODcycFhEbmVta0JCLWE0?oc=5) · [الشرق الأوسط](https://news.google.com/rss/articles/CBMisANBVV95cUxQcFo0MVIyQnRUM1Y2TDUwU3dDVk9LQlo4anlGLUpKQ3FjVUR5cDdGZWhNQ1ZPMFExTUJzcmpMMWlJaW04emVSRlNKeGpiaVhMOXNlLXM0N09DUGRMcHdQR0RpYjZBbS1hb3hpclBFYkxYbG1UWnc2bXdlRGVXanpkNEVYeVFCcnc1N0xDWkppdW1DRlNySjk0cEQyWUJvSDV6U2dISzVZQmVWYWVIbTBKSkdZS3NkT3UzOThmWUtnNUlOdVVvNEN2ek1MR2xYS0Jfd3paZkhyM05pMWp2QXVONm11UkJFOXFhZVQyTWl1SzdfUFVzRHIxREhaZGhBWEN4OWdYdEdKc3R6eWw2S2xURFFWS3JVMVhNem5HWlpsYnprNWhFV09xblR3YnRpa2czZnp6NEIwZDF1b1ZNX1d1TVM4bHZuQmx6MkZaSlhsUW5ZQUF1ZklkSkJXcWtmOFYtdjF0ZE1IM2R4dzlueThvUnUxb0RIb1Y4M0tKakJXSm5zOEVaN0VjZThMQmc5Zkk0UXpSR1NpR0N6MWMxSGhIWG1xb0VoWFc0cjh1OG1aUFU?oc=5)
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMisANBVV95cUxQcFo0MVIyQnRUM1Y2TDUwU3dDVk9LQlo4anlGLUpKQ3FjVUR5cDdGZWhNQ1ZPMFExTUJzcmpMMWlJaW04emVSRlNKeGpiaVhMOXNlLXM0N09DUGRMcHdQR0RpYjZBbS1hb3hpclBFYkxYbG1UWnc2bXdlRGVXanpkNEVYeVFCcnc1N0xDWkppdW1DRlNySjk0cEQyWUJvSDV6U2dISzVZQmVWYWVIbTBKSkdZS3NkT3UzOThmWUtnNUlOdVVvNEN2ek1MR2xYS0Jfd3paZkhyM05pMWp2QXVONm11UkJFOXFhZVQyTWl1SzdfUFVzRHIxREhaZGhBWEN4OWdYdEdKc3R6eWw2S2xURFFWS3JVMVhNem5HWlpsYnprNWhFV09xblR3YnRpa2czZnp6NEIwZDF1b1ZNX1d1TVM4bHZuQmx6MkZaSlhsUW5ZQUF1ZklkSkJXcWtmOFYtdjF0ZE1IM2R4dzlueThvUnUxb0RIb1Y4M0tKakJXSm5zOEVaN0VjZThMQmc5Zkk0UXpSR1NpR0N6MWMxSGhIWG1xb0VoWFc0cjh1OG1aUFU?oc=5)
 
 ---
 
