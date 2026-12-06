@@ -1,16 +1,115 @@
 ---
-layout: id_redirect
-permalink: /news/risperidone/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Risperidone"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Risperidone. 4 من دواعي الاستعمال المتوقعة."
+permalink: /news/risperidone/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/risperidone/">
-<meta http-equiv="refresh" content="0; url=/drugs/risperidone/">
-<script>location="/drugs/risperidone/"</script>
-<a href="/drugs/risperidone/">/drugs/risperidone/</a>
-</html>
+
+# أخبار عن Risperidone
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Risperidone؟">
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Risperidone</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Risperidone وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (4)</strong>:<ul>
+<li>gaze palsy, familial horizontal, with progressive scoliosis</li>
+<li>amelocerebrohypohidrotic syndrome</li>
+<li>Phelan-McDermid syndrome</li>
+<li>هوس نتف الشعر (trichotillomania)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/risperidone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (3)
+
+### [الكرياتين يفتح باباً جديداً لفهم الاضطراب ثنائي القطب - صحيفة الخليج](https://news.google.com/rss/articles/CBMikARBVV95cUxOcndMNGJTU05Pa3pJSklvbGZMYnFUZlRyX2ppemhna3JZSWJkZmdJU3c2RXVwakItWUdWX0dSLUViZFNEaDFTb0YtOWJrRHNtM2d1YjBEOThRUEZyR2JWN0M4MlFFdmcwaElyMm55eTRqaVRCd09ESnJHOFVMd1BzeGhEdnRVUEVQYWx2ekotU3NWZ1FueTA2blVXWmFYV09SQkEwMkZ5UHpLcnhjakJPaDZuakdrUjZXY29leThBVkNSSVBpRmM5TWNRcXpTT052dXA3dWN5NHlTaktzV2JKMm96RHJtT1ZpclVwXzBFSUdMRXYtdEhrMENkeHJYT2ctQzNhVGFRbFVJZl9ueG5SUUgxVnhXLTZpSTUyNGdnUnYteFBBb3o3Mi0wT1JtNFRQVXBUYUtjT1MyQXg5MkwyOThvbS1EYzBWRUlHaGZIdmJkdDV0YTdpekVQZzUyOGplakhMc0kwTzl0clUtRTJ2eVhPbUg0VEhIVmdTRDJLY3VfMWlaSWQ1SmhsSXR4b3pfVV9lNmFiY1ZoTlhheURXRmloMVFaNlV2Rmtma1FFRGJJZGRxVl9nLW1OSjdfUXlsczJ5TFlTemRlLXZlbFFXZFpLVTc1X21jb0s2dkUyaXFOVHdRb1dyb2VScTFEaE55LWtxdnp0TFUtNW1tMHBVY0w4VExxWWN5T0Z4NUxHTXQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">الاضطراب ثنائي القطب</span>
+
+<span class="news-basis">الصلة: “الاضطراب ثنائي القطب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صحيفة الخليج](https://news.google.com/rss/articles/CBMikARBVV95cUxOcndMNGJTU05Pa3pJSklvbGZMYnFUZlRyX2ppemhna3JZSWJkZmdJU3c2RXVwakItWUdWX0dSLUViZFNEaDFTb0YtOWJrRHNtM2d1YjBEOThRUEZyR2JWN0M4MlFFdmcwaElyMm55eTRqaVRCd09ESnJHOFVMd1BzeGhEdnRVUEVQYWx2ekotU3NWZ1FueTA2blVXWmFYV09SQkEwMkZ5UHpLcnhjakJPaDZuakdrUjZXY29leThBVkNSSVBpRmM5TWNRcXpTT052dXA3dWN5NHlTaktzV2JKMm96RHJtT1ZpclVwXzBFSUdMRXYtdEhrMENkeHJYT2ctQzNhVGFRbFVJZl9ueG5SUUgxVnhXLTZpSTUyNGdnUnYteFBBb3o3Mi0wT1JtNFRQVXBUYUtjT1MyQXg5MkwyOThvbS1EYzBWRUlHaGZIdmJkdDV0YTdpekVQZzUyOGplakhMc0kwTzl0clUtRTJ2eVhPbUg0VEhIVmdTRDJLY3VfMWlaSWQ1SmhsSXR4b3pfVV9lNmFiY1ZoTlhheURXRmloMVFaNlV2Rmtma1FFRGJJZGRxVl9nLW1OSjdfUXlsczJ5TFlTemRlLXZlbFFXZFpLVTc1X21jb0s2dkUyaXFOVHdRb1dyb2VScTFEaE55LWtxdnp0TFUtNW1tMHBVY0w4VExxWWN5T0Z4NUxHTXQ?oc=5)
+
+---
+
+### [ما علاقة الكرياتين بنوبات الهوس لدى مرضى الاضطراب ثنائي القطب؟](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aZVdYRm1EeExmQVdueGN5RWlkaDY5LTQ2SEFISDB5VmZ4N19vcWpaYUxVTG9NcW1kcW1rb2xWeldmbkdQWHYyV2U2TEIxblE?oc=5)
+
+2026-12-04 <span class="news-indication-tag">الاضطراب ثنائي القطب</span>
+
+<span class="news-basis">الصلة: “الاضطراب ثنائي القطب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [سانا](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aZVdYRm1EeExmQVdueGN5RWlkaDY5LTQ2SEFISDB5VmZ4N19vcWpaYUxVTG9NcW1kcW1rb2xWeldmbkdQWHYyV2U2TEIxblE?oc=5)
+
+---
+
+### [دراسة تفتح مساراً جديداً لفهم اضطراب ثنائي القطب عبر الكبد والكرياتين - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rdXI0a3BxRzJxYlFheWRRdDZrZzg3ZHpCdkJ1WlRwVzlsLWNoOHRCR3lTWG9fR1dGSVBOZGhmaU9ZLU5lS0NtX3VVS01XQUk?oc=5)
+
+2026-12-03 <span class="news-indication-tag">اضطراب ثنائي القطب</span>
+
+<span class="news-basis">الصلة: “اضطراب ثنائي القطب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rdXI0a3BxRzJxYlFheWRRdDZrZzg3ZHpCdkJ1WlRwVzlsLWNoOHRCR3lTWG9fR1dGSVBOZGhmaU9ZLU5lS0NtX3VVS01XQUk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

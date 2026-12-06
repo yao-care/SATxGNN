@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن السكري (diabetes mellitus)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السكري (diabetes mellitus). 4 خبرًا، 8 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السكري (diabetes mellitus). 10 خبرًا، 8 من الأدوية ذات الصلة."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-06
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السكري (diabetes mellitus)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>السكري (diabetes mellitus)</strong> و8 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>السكري (diabetes mellitus)</strong> و8 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -34,13 +34,37 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (10)
+
+### [حملة مجانية للكشف المبكر عن اعتلال الشبكية السكري في مركز الروضة بدمشق - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QWktUYnFtMHdFakxkWkMwbmhVZHdRcUVSWGtBa0FhZUVJeEEzVlJ6d0w5RDJQRjlqNmhxb0t0QXBoT3M4MGZzTDZNYU0ycDV4WFhZ?oc=5)
+
+2026-12-06
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QWktUYnFtMHdFakxkWkMwbmhVZHdRcUVSWGtBa0FhZUVJeEEzVlJ6d0w5RDJQRjlqNmhxb0t0QXBoT3M4MGZzTDZNYU0ycDV4WFhZ?oc=5) · [سانا](https://news.google.com/rss/articles/CBMiREFVX3lxTFBveXQwTHpmVEt6dkJvVUF4eDdwTzVxVHJhTW9ZSzNiNjg1cFdhNGFnN2NkZkZtNjMtQU5PaXJ0OWpPOFJp?oc=5)
+
+---
+
+### [اكتشف رجل يبلغ من العمر 35 عامًا أنه يعاني من مضاعفات مرض السكري نتيجة عرض يتجاهله الكثير من الناس.](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlhweWxlcE5hcE0xM0RLaTV3cGgzLTRBN2FzRW5hcmZFb0dkcUVVUVE5ZXk0MFlKRUEwNmlRYVNjM0p3NzdxNTk3TkpaZ2JkZ1lodm13MlAzLTMxaTlFUUJVOU1QS3dfaVJFQW5MVGtLT3hwUnJIc3ZEYzY5UWtPVXlFN0hqaGVHVVZSdHpQdGdUMDR0NmZIb3NWQVhpQ1ZlckZIcTFBOGlkSVVYb0pj?oc=5)
+
+2026-12-06
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlhweWxlcE5hcE0xM0RLaTV3cGgzLTRBN2FzRW5hcmZFb0dkcUVVUVE5ZXk0MFlKRUEwNmlRYVNjM0p3NzdxNTk3TkpaZ2JkZ1lodm13MlAzLTMxaTlFUUJVOU1QS3dfaVJFQW5MVGtLT3hwUnJIc3ZEYzY5UWtPVXlFN0hqaGVHVVZSdHpQdGdUMDR0NmZIb3NWQVhpQ1ZlckZIcTFBOGlkSVVYb0pj?oc=5)
+
+---
 
 ### [تحديث الأخبار الصحية بتاريخ 4 ديسمبر: تزايد عبء مرض السكري، والوقاية المبكرة أمر بالغ الأهمية.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1ZKMHNLdjN0NUJpZzZrNUR3VmlXdDdoNDFzY3B3em05b0UwSlVXN2loUWRqMzU3VUF5NF82cWZ1dHg1NlNETE53aFZOSFlTZTBnRXRrUGhCc281ekZvd2JoLUdoam1JdTJES2lpeU9XVFJwY0xuZ1Fmd0x0ZHNDS1VjLVdpQ0ExYXJpTzJSajJlbzE1eUF5NnE2UzNrLXRueVF0MGNaQzYxV2JE?oc=5)
 
 2026-12-04
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1ZKMHNLdjN0NUJpZzZrNUR3VmlXdDdoNDFzY3B3em05b0UwSlVXN2loUWRqMzU3VUF5NF82cWZ1dHg1NlNETE53aFZOSFlTZTBnRXRrUGhCc281ekZvd2JoLUdoam1JdTJES2lpeU9XVFJwY0xuZ1Fmd0x0ZHNDS1VjLVdpQ0ExYXJpTzJSajJlbzE1eUF5NnE2UzNrLXRueVF0MGNaQzYxV2JE?oc=5)
+
+---
+
+### [اكتشاف جيني جديد يكشف ارتباطاً بين السكري وتيبس الكتف - شفق نيوز](https://news.google.com/rss/articles/CBMi3gNBVV95cUxNTlVEUFpwaUNnTm03ZkFpT0FNMXBVT0VKVVB0enJfczVadUZHSmJza0doT0JZWjhKeWpBaHh3Y1d1QS1vSk5yTW82RHpTYTV5U1V5ZGI3TjlWRklvR2NSMVJBaHFhZmZ3cEVfeHpvNFk4MEFuak1DdHVoY0RLYXZzQ1dPZm1rVnFVdzg3NUxnbG5jNVg5OEl4UDN5VkY5YUc2OTFwbTJFY1VhbEF3YXFpTG1EYzd0NF93RUc4UGp6bjVacTRQb05URzc3TzhZMV9hdDJIS3VCNDFqQWZJWjVpcHE0d3M0OTc3WHJCUGo0dG02NHdyOFhNTWNHY2x0VTMtU3JfcW9GM3RrRnpKWjdQMjBkem1DMUM3RFdMRmtmNlBZV3cxMU1qajBPVUVaWm42c2hQcXdSR0RKbjRVOTQtVUhINlcxOEg5MlQzTmJ5RVZwSFVNbno3VHpraU9JOEphcm13SUZrYUhZTE5RV1ROelZwdjdWRXZ4azRJZnpKalNXb0F0TWJqTlJWSXlOeXRLemxHR2M1NjkzNjRxWlhsb19pLU8xaXJLMzl3X0hLMW5xX2J4WGhfbWp2eWhheV9XRE9QdDZNTkd6SFhhUWotSW1xUzZpaVlHU3lhR19B?oc=5)
+
+2026-12-03
+
+المصدر: [شفق نيوز](https://news.google.com/rss/articles/CBMi3gNBVV95cUxNTlVEUFpwaUNnTm03ZkFpT0FNMXBVT0VKVVB0enJfczVadUZHSmJza0doT0JZWjhKeWpBaHh3Y1d1QS1vSk5yTW82RHpTYTV5U1V5ZGI3TjlWRklvR2NSMVJBaHFhZmZ3cEVfeHpvNFk4MEFuak1DdHVoY0RLYXZzQ1dPZm1rVnFVdzg3NUxnbG5jNVg5OEl4UDN5VkY5YUc2OTFwbTJFY1VhbEF3YXFpTG1EYzd0NF93RUc4UGp6bjVacTRQb05URzc3TzhZMV9hdDJIS3VCNDFqQWZJWjVpcHE0d3M0OTc3WHJCUGo0dG02NHdyOFhNTWNHY2x0VTMtU3JfcW9GM3RrRnpKWjdQMjBkem1DMUM3RFdMRmtmNlBZV3cxMU1qajBPVUVaWm42c2hQcXdSR0RKbjRVOTQtVUhINlcxOEg5MlQzTmJ5RVZwSFVNbno3VHpraU9JOEphcm13SUZrYUhZTE5RV1ROelZwdjdWRXZ4azRJZnpKalNXb0F0TWJqTlJWSXlOeXRLemxHR2M1NjkzNjRxWlhsb19pLU8xaXJLMzl3X0hLMW5xX2J4WGhfbWp2eWhheV9XRE9QdDZNTkd6SFhhUWotSW1xUzZpaVlHU3lhR19B?oc=5)
 
 ---
 
@@ -57,6 +81,30 @@ last_modified_at: 2026-12-06
 2026-12-02
 
 المصدر: [سواليف - والهرج للجميع](https://news.google.com/rss/articles/CBMizgJBVV95cUxNQnlqQm5objVtMVM3ODBHUXNXY3BtOE1nMURkdFM5S0RnZHg3WmVLbEVQZHJ3OG43ODRaWjVQR0RSRU1vY3RRNk5KT2xxd29RaXZ0Qmx1aExCNWM1eTBqUWs5bEt3bkEzb2x1WnNKaENobWE1c1dYaWREekJ2Ync0dUo5ZXV0X1NyXzR6b0VRMWhST096T1Vudl9MZ1lfTlM1bVAtQ3l3aWVTZDI3Tkk3bTlsT2I4RUh2S0p3amplc2RrMnJGZmV0dmZMM0FrZzcybVZhMnlGX3Rpa1RpRjUtRktzaW9VTkVWZXNldUdLbUI3UElqc1VzUThXZTdGNXVSZ05Sc0YwUVBENTBtcnloOU1fc3VYa2s4eG1BbU1GbEl2WmJ3aWpwQjRsQkdLMkRZOURrLWVTVnVkQU0xMWozTGFrbEo2ajJjWFRkWUN3?oc=5)
+
+---
+
+### [اكتشاف واعد قد يحمي مرضى السكري من فقدان البصر](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkhNSzg2Sy1yWHdodmVWZHd1WDFxbzRUc243ME94MXBLb28yc0FkWkx1N0pXYm96Ykp3N2xwa2lpZnVJd1ZpNm9Eb0RUTU5KVWpraDNtT2VLU1FmbHFCUTVtUXphbXo2WWRXZmhDaktoRl9nSTZ3YzJJSlUwVV8zYk5YR1k5ckljTHdnem04WFBINS03OTZjTw?oc=5)
+
+2026-12-02
+
+المصدر: [www.annaharkw.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkhNSzg2Sy1yWHdodmVWZHd1WDFxbzRUc243ME94MXBLb28yc0FkWkx1N0pXYm96Ykp3N2xwa2lpZnVJd1ZpNm9Eb0RUTU5KVWpraDNtT2VLU1FmbHFCUTVtUXphbXo2WWRXZmhDaktoRl9nSTZ3YzJJSlUwVV8zYk5YR1k5ckljTHdnem04WFBINS03OTZjTw?oc=5)
+
+---
+
+### [316 عيادة لمتابعة السكري بـ«الرعاية الأولية» - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PZzhzVDhKelVqYnF2YkFkR2N6T094eUl6TDh2MGtIb2dwTmVOVDFYVnRRODZyeU5GcUJod00xYkFTZy1LS2Q1Slh0akVuY3NNZF9z?oc=5)
+
+2026-12-01
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PZzhzVDhKelVqYnF2YkFkR2N6T094eUl6TDh2MGtIb2dwTmVOVDFYVnRRODZyeU5GcUJod00xYkFTZy1LS2Q1Slh0akVuY3NNZF9z?oc=5)
+
+---
+
+### [316 عيادة لمتابعة السكري في مراكز الرعاية الصحية الأولية بالكويت - الكويت بوست](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wR1pYODkxYU1Tcy1lS1VjOXNlckpkaVg2UUhZbDhyOE8xV2I5ZkQ0NkhyQTBtXzNaQUNkWWxRU2loRlB5WDAxT2xwN3ZiU0dVdVl3?oc=5)
+
+2026-12-01
+
+المصدر: [الكويت بوست](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wR1pYODkxYU1Tcy1lS1VjOXNlckpkaVg2UUhZbDhyOE8xV2I5ZkQ0NkhyQTBtXzNaQUNkWWxRU2loRlB5WDAxT2xwN3ZiU0dVdVl3?oc=5)
 
 ---
 

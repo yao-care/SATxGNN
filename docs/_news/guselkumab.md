@@ -1,16 +1,99 @@
 ---
-layout: id_redirect
-permalink: /news/guselkumab/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Guselkumab"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Guselkumab. 8 من دواعي الاستعمال المتوقعة."
+permalink: /news/guselkumab/
+last_modified_at: 2026-12-06
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/guselkumab/">
-<meta http-equiv="refresh" content="0; url=/drugs/guselkumab/">
-<script>location="/drugs/guselkumab/"</script>
-<a href="/drugs/guselkumab/">/drugs/guselkumab/</a>
-</html>
+
+# أخبار عن Guselkumab
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Guselkumab؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Guselkumab</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Guselkumab وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (8)</strong>:<ul>
+<li>هشاشة العظام الناجمة عن الأدوية (drug-induced osteoporosis)</li>
+<li>اعتلال الشبكية السكري الحاد غير التكاثري (severe nonproliferative diabetic retinopathy)</li>
+<li>اعتلال الشبكية السكري (diabetic retinopathy)</li>
+<li>هشاشة العظام الكلوية (renal osteodystrophy)</li>
+<li>نقص الشعر الخلقي مع حثل البقعة الشبابي (congenital hypotrichosis with juvenile macular dystrophy)</li>
+<li>اضطراب إطلاق الصفائح الأولي (primary release disorder of platelets)</li>
+<li>وهن الصفيحات غلانزمان (Glanzmann thrombasthenia)</li>
+<li>non-renal secondary hyperparathyroidism</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/guselkumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [حملة مجانية للكشف المبكر عن اعتلال الشبكية السكري في مركز الروضة بدمشق - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QWktUYnFtMHdFakxkWkMwbmhVZHdRcUVSWGtBa0FhZUVJeEEzVlJ6d0w5RDJQRjlqNmhxb0t0QXBoT3M4MGZzTDZNYU0ycDV4WFhZ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">اعتلال الشبكية السكري</span>
+
+<span class="news-basis">الصلة: “اعتلال الشبكية السكري” → داعي الاستعمال المتوقع «اعتلال الشبكية السكري (diabetic retinopathy)» (L5)</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QWktUYnFtMHdFakxkWkMwbmhVZHdRcUVSWGtBa0FhZUVJeEEzVlJ6d0w5RDJQRjlqNmhxb0t0QXBoT3M4MGZzTDZNYU0ycDV4WFhZ?oc=5) · [سانا](https://news.google.com/rss/articles/CBMiREFVX3lxTFBveXQwTHpmVEt6dkJvVUF4eDdwTzVxVHJhTW9ZSzNiNjg1cFdhNGFnN2NkZkZtNjMtQU5PaXJ0OWpPOFJp?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
