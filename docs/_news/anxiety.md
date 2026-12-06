@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن القلق (anxiety)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن القلق (anxiety). 2 خبرًا، 11 من الأدوية ذات الصلة."
+description: "أخبار صحية عن القلق (anxiety). 6 خبرًا، 11 من الأدوية ذات الصلة."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # أخبار عن القلق (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ القلق (anxiety)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>القلق (anxiety)</strong> و11 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>القلق (anxiety)</strong> و11 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,13 +46,45 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (6)
+
+### [احذروا توريث القلق للأبناء](https://news.google.com/rss/articles/CBMiREFVX3lxTE9FbFN1djR5WDRfSWxfTWliN3czLUlPRnVQWkVzbzBFaVhZcHVwOWdWeVFXai1ZVWlLRzdjdFhJaUd6TWtj?oc=5)
+
+2026-12-04
+
+المصدر: [Assabah](https://news.google.com/rss/articles/CBMiREFVX3lxTE9FbFN1djR5WDRfSWxfTWliN3czLUlPRnVQWkVzbzBFaVhZcHVwOWdWeVFXai1ZVWlLRzdjdFhJaUd6TWtj?oc=5)
+
+---
 
 ### [الملاريا تثير القلق على حدود مصر الجنوبية؟ القاهرة ترسل بعثة طبية إلى السودان - اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SeHYxN04wQy1PbC1Gal84N1FiU1lVZUlHX3JjMnpCcmo3VXEzVDEyUThPVXg5T1NWNkstQnVSQ0xLQXNua1Y3TzNRZw?oc=5)
 
 2026-12-04
 
 المصدر: [اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SeHYxN04wQy1PbC1Gal84N1FiU1lVZUlHX3JjMnpCcmo3VXEzVDEyUThPVXg5T1NWNkstQnVSQ0xLQXNua1Y3TzNRZw?oc=5)
+
+---
+
+### [تقرير من هارفارد يبرز الفرق بين القلق العابر والاضطرابات النفسية](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zbFZia0tWenBxb3ZtX3d0YmxuQk10QmhkSHN3X3R3MmJXTXZmaWs5MFVvU3dMR0IxUklfYTBuV0VTTWds?oc=5)
+
+2026-12-03
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zbFZia0tWenBxb3ZtX3d0YmxuQk10QmhkSHN3X3R3MmJXTXZmaWs5MFVvU3dMR0IxUklfYTBuV0VTTWds?oc=5)
+
+---
+
+### [تقرير : الافراط في تناول السكريات خلال الطفولة قد يزيد خطر الاضطرابات القلق - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfazNyNmJKUkZLNWdrYndISk95dUdSU0p4RG1rVEhablJXZ2hncGx5UkV4Y3EydFlPbXFLcHd5R2wyazBUaUZOaDBMd1N0MXUyRWZtQk1mTHN3LU0xTmc?oc=5)
+
+2026-12-02
+
+المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfazNyNmJKUkZLNWdrYndISk95dUdSU0p4RG1rVEhablJXZ2hncGx5UkV4Y3EydFlPbXFLcHd5R2wyazBUaUZOaDBMd1N0MXUyRWZtQk1mTHN3LU0xTmc?oc=5)
+
+---
+
+### [السبيرولينا لمحاربة القلق.. مكمل غذائي قد يعزز الذاكرة والتركيز - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0psYmNqUG92MnlWUFpVVzcxaHFzbHgzN0wyaHo4V3czWUZPb240NDB0N3NUdGVPNzZBRERiejdsOXdRcHRvNE5jRWV1WkpqNy1WUGQtdVA5ejgzSTRHRm03cDljQ2Itc082YkN1TkN5YWZMMTkybVBDVmU4ZHp5SzhudmFtaVF0bWxEQlc2dnhnZXZobjY5ZVRfZDJiWEpDdm5HS2t3UGduUFNmTjBYUVNHWU9xQVBOZVc3eTB2NmRRNGRQSnVsZVU3bmRXNVhUUHZEZkhJYUF5VUxNVXJ4VF8zUQ?oc=5)
+
+2026-11-30
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0psYmNqUG92MnlWUFpVVzcxaHFzbHgzN0wyaHo4V3czWUZPb240NDB0N3NUdGVPNzZBRERiejdsOXdRcHRvNE5jRWV1WkpqNy1WUGQtdVA5ejgzSTRHRm03cDljQ2Itc082YkN1TkN5YWZMMTkybVBDVmU4ZHp5SzhudmFtaVF0bWxEQlc2dnhnZXZobjY5ZVRfZDJiWEpDdm5HS2t3UGduUFNmTjBYUVNHWU9xQVBOZVc3eTB2NmRRNGRQSnVsZVU3bmRXNVhUUHZEZkhJYUF5VUxNVXJ4VF8zUQ?oc=5)
 
 ---
 

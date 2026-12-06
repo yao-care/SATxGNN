@@ -1,0 +1,71 @@
+---
+layout: default
+title: "أخبار عن الاضطراب ثنائي القطب (bipolar disorder)"
+parent: أخبار صحية
+nav_exclude: true
+description: "أخبار صحية عن الاضطراب ثنائي القطب (bipolar disorder). 3 خبرًا، 5 من الأدوية ذات الصلة."
+permalink: /news/bipolar-disorder/
+last_modified_at: 2026-12-06
+---
+
+# أخبار عن الاضطراب ثنائي القطب (bipolar disorder)
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الاضطراب ثنائي القطب (bipolar disorder)؟">
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>الاضطراب ثنائي القطب (bipolar disorder)</strong> و5 من الأدوية ذات الصلة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الاضطراب ثنائي القطب» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية لها داعٍ متوقع ذو صلة</strong>
+<p>تشمل دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي للأدوية التالية هذا المرض. لم يتم التحقق من التنبؤات سريريًا:</p>
+<ul>
+<li><a href="{{ '/drugs/clozapine/' | relative_url }}">Clozapine</a></li>
+<li><a href="{{ '/drugs/enflurane/' | relative_url }}">Enflurane</a></li>
+</ul>
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية تذكر دواعي استعمالها الأصلية هذا المرض</strong>
+<p>يذكر نص دواعي الاستعمال الأصلية للأدوية التالية هذا المرض. هذا استعمال قائم وليس تنبؤًا:</p>
+<ul>
+<li><a href="{{ '/drugs/risperidone/' | relative_url }}">Risperidone</a></li>
+</ul>
+</div>
+
+## أخبار ذات صلة (3)
+
+### [الكرياتين يفتح باباً جديداً لفهم الاضطراب ثنائي القطب - صحيفة الخليج](https://news.google.com/rss/articles/CBMikARBVV95cUxOcndMNGJTU05Pa3pJSklvbGZMYnFUZlRyX2ppemhna3JZSWJkZmdJU3c2RXVwakItWUdWX0dSLUViZFNEaDFTb0YtOWJrRHNtM2d1YjBEOThRUEZyR2JWN0M4MlFFdmcwaElyMm55eTRqaVRCd09ESnJHOFVMd1BzeGhEdnRVUEVQYWx2ekotU3NWZ1FueTA2blVXWmFYV09SQkEwMkZ5UHpLcnhjakJPaDZuakdrUjZXY29leThBVkNSSVBpRmM5TWNRcXpTT052dXA3dWN5NHlTaktzV2JKMm96RHJtT1ZpclVwXzBFSUdMRXYtdEhrMENkeHJYT2ctQzNhVGFRbFVJZl9ueG5SUUgxVnhXLTZpSTUyNGdnUnYteFBBb3o3Mi0wT1JtNFRQVXBUYUtjT1MyQXg5MkwyOThvbS1EYzBWRUlHaGZIdmJkdDV0YTdpekVQZzUyOGplakhMc0kwTzl0clUtRTJ2eVhPbUg0VEhIVmdTRDJLY3VfMWlaSWQ1SmhsSXR4b3pfVV9lNmFiY1ZoTlhheURXRmloMVFaNlV2Rmtma1FFRGJJZGRxVl9nLW1OSjdfUXlsczJ5TFlTemRlLXZlbFFXZFpLVTc1X21jb0s2dkUyaXFOVHdRb1dyb2VScTFEaE55LWtxdnp0TFUtNW1tMHBVY0w4VExxWWN5T0Z4NUxHTXQ?oc=5)
+
+2026-12-05
+
+المصدر: [صحيفة الخليج](https://news.google.com/rss/articles/CBMikARBVV95cUxOcndMNGJTU05Pa3pJSklvbGZMYnFUZlRyX2ppemhna3JZSWJkZmdJU3c2RXVwakItWUdWX0dSLUViZFNEaDFTb0YtOWJrRHNtM2d1YjBEOThRUEZyR2JWN0M4MlFFdmcwaElyMm55eTRqaVRCd09ESnJHOFVMd1BzeGhEdnRVUEVQYWx2ekotU3NWZ1FueTA2blVXWmFYV09SQkEwMkZ5UHpLcnhjakJPaDZuakdrUjZXY29leThBVkNSSVBpRmM5TWNRcXpTT052dXA3dWN5NHlTaktzV2JKMm96RHJtT1ZpclVwXzBFSUdMRXYtdEhrMENkeHJYT2ctQzNhVGFRbFVJZl9ueG5SUUgxVnhXLTZpSTUyNGdnUnYteFBBb3o3Mi0wT1JtNFRQVXBUYUtjT1MyQXg5MkwyOThvbS1EYzBWRUlHaGZIdmJkdDV0YTdpekVQZzUyOGplakhMc0kwTzl0clUtRTJ2eVhPbUg0VEhIVmdTRDJLY3VfMWlaSWQ1SmhsSXR4b3pfVV9lNmFiY1ZoTlhheURXRmloMVFaNlV2Rmtma1FFRGJJZGRxVl9nLW1OSjdfUXlsczJ5TFlTemRlLXZlbFFXZFpLVTc1X21jb0s2dkUyaXFOVHdRb1dyb2VScTFEaE55LWtxdnp0TFUtNW1tMHBVY0w4VExxWWN5T0Z4NUxHTXQ?oc=5)
+
+---
+
+### [ما علاقة الكرياتين بنوبات الهوس لدى مرضى الاضطراب ثنائي القطب؟](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aZVdYRm1EeExmQVdueGN5RWlkaDY5LTQ2SEFISDB5VmZ4N19vcWpaYUxVTG9NcW1kcW1rb2xWeldmbkdQWHYyV2U2TEIxblE?oc=5)
+
+2026-12-04
+
+المصدر: [سانا](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5aZVdYRm1EeExmQVdueGN5RWlkaDY5LTQ2SEFISDB5VmZ4N19vcWpaYUxVTG9NcW1kcW1rb2xWeldmbkdQWHYyV2U2TEIxblE?oc=5)
+
+---
+
+### [دراسة تفتح مساراً جديداً لفهم اضطراب ثنائي القطب عبر الكبد والكرياتين - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rdXI0a3BxRzJxYlFheWRRdDZrZzg3ZHpCdkJ1WlRwVzlsLWNoOHRCR3lTWG9fR1dGSVBOZGhmaU9ZLU5lS0NtX3VVS01XQUk?oc=5)
+
+2026-12-03
+
+المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rdXI0a3BxRzJxYlFheWRRdDZrZzg3ZHpCdkJ1WlRwVzlsLWNoOHRCR3lTWG9fR1dGSVBOZGhmaU9ZLU5lS0NtX3VVS01XQUk?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Desvenlafaxine. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-06
 ---
 
 # أخبار عن Desvenlafaxine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Desvenlafaxine؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Desvenlafaxine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Desvenlafaxine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [الرجل البالغ من العمر 45 عاماً، والذي كان يعاني من الاكتئاب بعد فقدان وظيفته، تظاهر بالذهاب إلى العمل كل يوم لإبقاء زوجته غافلة عن الأمر.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYldsbWtfb3FXZExyUGRJSXBnQ0RNTEI4Tmd0dVVEaWV6cExhRlptNktJRFZiS1BuUGNrT21aalM5cGV2X1dGVjNlLWtLOW5HZ0xjdWowY1VzMExsWnZWbHhuOFJvcGJ0SXJlNlBJOFdUem13cGppQzhWcmNjSkFFVW45NFQwVWpZNmFFcm00djVnWkl2bTFraElYb2FBUjlTUTBlSHprdGdTd2p4ZGZCUEt6Z18wSHVQU0hJ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">الاكتئاب</span>
+
+<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYldsbWtfb3FXZExyUGRJSXBnQ0RNTEI4Tmd0dVVEaWV6cExhRlptNktJRFZiS1BuUGNrT21aalM5cGV2X1dGVjNlLWtLOW5HZ0xjdWowY1VzMExsWnZWbHhuOFJvcGJ0SXJlNlBJOFdUem13cGppQzhWcmNjSkFFVW45NFQwVWpZNmFFcm00djVnWkl2bTFraElYb2FBUjlTUTBlSHprdGdTd2p4ZGZCUEt6Z18wSHVQU0hJ?oc=5)
+
+---
 
 ### [عقار Ketamine وتحفيز الدماغ.. نهج جديد لتخفيف الاكتئاب المقاوم للأدوية - الشرق للأخبار](https://news.google.com/rss/articles/CBMivwNBVV95cUxPX1BKNjFyeFFnUUFxQ042RlFpZVhoZlpSajZaaHN6cnR0dHJaQW0yam14dTEtLVc4Z2pVbnNzNERXUzhsS2JfQ3g0Zm9WMU5STk1acXJPME9qMFJIWHl3ZC15Rm91a1lWNGY3Zml1eUY2NzY2eWgtSDBBSWV3WGdyYWxNajZiSjZJejNPbUY2ZnNBZ1VQNnhtTEl6VlRDTEVXajV2NlAwN0QxQXU5RWxKT1RvRVpKMmFNQndCZFFuQWs5VHVIeE5RTXZOMFVlVDZFRmY5S3hLeUtVbkd6RE9JMUhfaHN4NVhKZGtoTkhZZ1RMU21oSk4xdlZQdmxIMjhidjRFcUJ3eDQ1UVk3Wk1acFZmX0xCbjIwNWU4VmVuNFhzbFY4aTVJb0tLcXh3OWZOc20wbTNBSDc1VkhTMEFOOU5OaUVZU1RlVXBCVlh5aVZ2bU5mMlBDeEJGSHVNc1VfejVHUW9sdWN3Y213N281Wm1pcG9KWWYtY2pMWE44RC15ZHQxeHZYel9ZT1ZwMC0zZE9vVm94RWV4eFdneGRUM0x1Zjl0dC1OUEpLWmhyX1FVSkFwZUFadmk3ZnR3dDg?oc=5)
 
