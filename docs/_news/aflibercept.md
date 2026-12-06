@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Aflibercept. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/aflibercept/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # أخبار عن Aflibercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Aflibercept؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Aflibercept</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Aflibercept</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/aflibercept/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
 
 ### [تحديث الأخبار الصحية بتاريخ 4 ديسمبر: تزايد عبء مرض السكري، والوقاية المبكرة أمر بالغ الأهمية.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1ZKMHNLdjN0NUJpZzZrNUR3VmlXdDdoNDFzY3B3em05b0UwSlVXN2loUWRqMzU3VUF5NF82cWZ1dHg1NlNETE53aFZOSFlTZTBnRXRrUGhCc281ekZvd2JoLUdoam1JdTJES2lpeU9XVFJwY0xuZ1Fmd0x0ZHNDS1VjLVdpQ0ExYXJpTzJSajJlbzE1eUF5NnE2UzNrLXRueVF0MGNaQzYxV2JE?oc=5)
 
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-05
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1ZKMHNLdjN0NUJpZzZrNUR3VmlXdDdoNDFzY3B3em05b0UwSlVXN2loUWRqMzU3VUF5NF82cWZ1dHg1NlNETE53aFZOSFlTZTBnRXRrUGhCc281ekZvd2JoLUdoam1JdTJES2lpeU9XVFJwY0xuZ1Fmd0x0ZHNDS1VjLVdpQ0ExYXJpTzJSajJlbzE1eUF5NnE2UzNrLXRueVF0MGNaQzYxV2JE?oc=5)
+
+---
+
+### [تساعد أقراص Bách Bộ على تخفيف السعال وهي مناسبة للأشخاص المصابين بمرض السكري.](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNXdyVUk2NnI2Z29KeGhtT3FsUzdxX1hwa3FDZXBwVHFxRVVBSDJiV3RPd1RvWVZlVnNYUzB1MFB2ZndZZl9GTWF6eVJXXzJNd0h0cHhlZWZpcFAzQVNteHQ3THlNVDJaM3pUcU9kM25KdUpEdnBiZmdLR3BCeUd2N3NfclVOT3lxbjFpcU1sMGk?oc=5)
+
+2026-12-03 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNNXdyVUk2NnI2Z29KeGhtT3FsUzdxX1hwa3FDZXBwVHFxRVVBSDJiV3RPd1RvWVZlVnNYUzB1MFB2ZndZZl9GTWF6eVJXXzJNd0h0cHhlZWZpcFAzQVNteHQ3THlNVDJaM3pUcU9kM25KdUpEdnBiZmdLR3BCeUd2N3NfclVOT3lxbjFpcU1sMGk?oc=5)
 
 ---
 

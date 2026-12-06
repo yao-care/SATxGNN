@@ -1,0 +1,70 @@
+---
+layout: default
+title: "أخبار عن التصلب اللويحي (multiple sclerosis)"
+parent: أخبار صحية
+nav_exclude: true
+description: "أخبار صحية عن التصلب اللويحي (multiple sclerosis). 4 خبرًا، 2 من الأدوية ذات الصلة."
+permalink: /news/multiple-sclerosis/
+last_modified_at: 2026-12-06
+---
+
+# أخبار عن التصلب اللويحي (multiple sclerosis)
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ التصلب اللويحي (multiple sclerosis)؟">
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>التصلب اللويحي (multiple sclerosis)</strong> و2 من الأدوية ذات الصلة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «التصلب اللويحي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية تذكر دواعي استعمالها الأصلية هذا المرض</strong>
+<p>يذكر نص دواعي الاستعمال الأصلية للأدوية التالية هذا المرض. هذا استعمال قائم وليس تنبؤًا:</p>
+<ul>
+<li><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">Ocrelizumab</a></li>
+</ul>
+</div>
+
+## أخبار ذات صلة (4)
+
+### [مناشدة حول توفير علاج مرضى التصلب اللويحي المتعدد .. الرد مكفول - الواجهة](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96OGlNTWhxeVVYUXdqX2hTSHZRNTVIcXFTRzljRUk3RDJDU3hnUDR4d0l1bjNMQUlJcU56Vy15dnllMkJmTmhjMWlnaUNnYXFm?oc=5)
+
+2026-11-30
+
+المصدر: [الواجهة - المربد](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96OGlNTWhxeVVYUXdqX2hTSHZRNTVIcXFTRzljRUk3RDJDU3hnUDR4d0l1bjNMQUlJcU56Vy15dnllMkJmTmhjMWlnaUNnYXFm?oc=5)
+
+---
+
+### [إليكسير فارما والهيئة العامة للرعاية الصحية توقعان شراكة لتطوير مراكز التميز لعلاج التصلب المتعدد في مصر - Dawaa News MENA](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDdQcC1sakhzbnh2OXZTYVVYQ2dHUXAzRElFcUVVSGY5RXpVX05YUG55Q1ZNSjIyVmtLVlU4VFk0TzdFTUtGUm9mZzV0RW85YTVVMnFUdGZLc3o0SV9ydFl1NUhrU3hLanVjWW1pSm45bGdTTG5Sb1QxVzgyT2hxcjd0bnBXcmczV0hpOHJyTnVDSW5tc0w3eQ?oc=5)
+
+2026-11-29
+
+المصدر: [Dawaa News MENA](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDdQcC1sakhzbnh2OXZTYVVYQ2dHUXAzRElFcUVVSGY5RXpVX05YUG55Q1ZNSjIyVmtLVlU4VFk0TzdFTUtGUm9mZzV0RW85YTVVMnFUdGZLc3o0SV9ydFl1NUhrU3hLanVjWW1pSm45bGdTTG5Sb1QxVzgyT2hxcjd0bnBXcmczV0hpOHJyTnVDSW5tc0w3eQ?oc=5)
+
+---
+
+### [الهيئة العامة للرعاية الصحية وإليكسير فارما توقّعان مذكرة تفاهم لدعم رعاية مرضى التصلب المتعدد](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJOUlrVnFGZ1VUTlo5Nm9SWkRScTVERm0zaDlqaGtuRmhsM3pHYTI5azFlM3MxSTFramJNZ0xLVEtFRDIwZ3Ffc1RLTTVzalA1RTl1QnZRZk9pOW5JV0E?oc=5)
+
+2026-11-29
+
+المصدر: [almotawwer.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJOUlrVnFGZ1VUTlo5Nm9SWkRScTVERm0zaDlqaGtuRmhsM3pHYTI5azFlM3MxSTFramJNZ0xLVEtFRDIwZ3Ffc1RLTTVzalA1RTl1QnZRZk9pOW5JV0E?oc=5)
+
+---
+
+### [إليكسير فارما تتعاون مع الرعاية الصحية لتعزيز رعاية مرضى التصلب المتعدد - أموال الغد](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQNUZyd1AxRnlPVy1oMVJMWlFoRTNOalAyS0g3MVlmdnQ4QnlUMUZtTVRSYkM1Y1FpczZLbXJGdnNVdFlKZ1dQWFUxZXRsMndaMzMwQTJqSHJtRGFRR0Fnemp2UEVYYW9xeVBoa2Ytell1VEtLZDZyMUlQTnVVd3dwSExndWh0TzNuaFRWVHBMcElIQjBaUHZyZmprTk1qS3ZWbnhhRkZ2OUVhLXlhSDBkakx3NXFTRmVYc0tVZnQyQ3lPY251Ujh5NXhDZ2l0TXVXZU5kTUtOY3h4Vm1XeG9oaUtGVHRyXzFha1dyTVI3TWNHYW1YNjh3X0ZhLTFiazlJZzRfNGNzaXRyU21LTHI2b1ZtMUNRVnBtekNNQ1pGQ05lSS1qY1RuOWw5aHRNVWhORldiWUJaZExiUXNrV2pFNkc5M0xuZFBhUTBkY3hjUU1nZzQ?oc=5)
+
+2026-11-29
+
+المصدر: [أموال الغد](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQNUZyd1AxRnlPVy1oMVJMWlFoRTNOalAyS0g3MVlmdnQ4QnlUMUZtTVRSYkM1Y1FpczZLbXJGdnNVdFlKZ1dQWFUxZXRsMndaMzMwQTJqSHJtRGFRR0Fnemp2UEVYYW9xeVBoa2Ytell1VEtLZDZyMUlQTnVVd3dwSExndWh0TzNuaFRWVHBMcElIQjBaUHZyZmprTk1qS3ZWbnhhRkZ2OUVhLXlhSDBkakx3NXFTRmVYc0tVZnQyQ3lPY251Ujh5NXhDZ2l0TXVXZU5kTUtOY3h4Vm1XeG9oaUtGVHRyXzFha1dyTVI3TWNHYW1YNjh3X0ZhLTFiazlJZzRfNGNzaXRyU21LTHI2b1ZtMUNRVnBtekNNQ1pGQ05lSS1qY1RuOWw5aHRNVWhORldiWUJaZExiUXNrV2pFNkc5M0xuZFBhUTBkY3hjUU1nZzQ?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>

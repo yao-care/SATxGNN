@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن سرطان (cancer)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن سرطان (cancer). 35 خبرًا، 17 من الأدوية ذات الصلة."
+description: "أخبار صحية عن سرطان (cancer). 36 خبرًا، 17 من الأدوية ذات الصلة."
 permalink: /news/cancer/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # أخبار عن سرطان (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان (cancer)؟">
-يوجد حاليًا <strong>35 خبرًا</strong> عن <strong>سرطان (cancer)</strong> و17 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>36 خبرًا</strong> عن <strong>سرطان (cancer)</strong> و17 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## أخبار ذات صلة (35)
+## أخبار ذات صلة (36)
 
 ### [الحبوب الهرمونية لا تسبب سرطان الكبد عند النساء](https://news.google.com/rss/articles/CBMiREFVX3lxTFB2MnRPSk5lWmxMNEpoY1U4NGcyWFd5aEJWalVlREtnN1pGalJIRUQwbUNENVlfZkJ3ZUpybGRNXzFmblFh?oc=5)
 
@@ -76,6 +76,14 @@ last_modified_at: 2026-12-05
 2026-12-04
 
 المصدر: [التلفزيون العربي](https://news.google.com/rss/articles/CBMi2ANBVV95cUxPYVBBRmFETjh5MEVrLVhXLTluSVRFLTZrTFRoeUV2cFFkUzFlQk1CMUROdlJyUXFlbW9objNqSmpqYUN5bS12c0h3clpEVWJQcG9yNll2cVVWN0JUMEVSTHh1TjRxTnBiY3VmdXBiVEdpLU10R2RWVW5TanFjSDlXeHdlVktBRUVZMk4tZFB1RVYzeEhTQXhPM1BBX242ZlBlUGZJRzRRWFVIbnEtZ0FDT29KWWpJYmJoYTg5TXQ2UEt3dkduSjlzQnRCV3VQbDdhZVVBdjJyZ092bkxiYWFzaHZXVXRRM1hjTlF2cmdOWmtWb0xWcXQ0Wk5nNGpuQ05mckdCdWs5ZTNCVVFPN3h0ZDk3dmZGMC1FMGlwZlI1dVNlV1RvZkRybHZCU0dVYjlfa0I5T2lHUmNSYWxCRGxUZWFhdjhZdkdQeHJPNzM3eXA2QU1VdGhPdERycjFoYlJlLVFJU3FEWTBFR0NUXzhYbExjUV9HUjNzTGNBZ25OMTlZQktHR2h2Z293UFk0b0NXVDBTbm5vTUZ2cnFvTjhTNk44bjVOeWZjSGJlYWExQkVzY1lpd19HNVpOYmNxdHF3Nk40Sk9SdkhtdFNUYldWRHJDeGh2eXBW0gHeA0FVX3lxTE9CSGFTT3JXNU5qQ0VHMF9iLXlpY0pXMEdXU0J4bmtScXNzemVldHpuSk04TkVPalhhM0FZSUxYU1RIbkVMaVJ1RTFOazB4ZzJWSkJsNmJlbVVwLTZuNXBVMEE2aVdtTnplSEZWRFBTNWVDdVJBWlJFSDh0aHI1TW9SUEwzMWViUXNfbW5TNHZ3al9FU3dNOWtUY0FSRFoxdndjYWJHT2diZnFscGlKVFlWc3ZkZ3VxZnByWnF1SDdfOXpuVmhiUTdMbEEweGQzWUNjb05EZkpoaHc3VFRxV0JUYVQyWm1qNkY0Ym9xRk9xdEVUWjZLX1FqOHRpUmxEekVlb1NzOF9ndEpXTmRMWUtMV1pHdkZHbnVzTkdfT2hVOWlPY1owcDNuY29MUFhKOTNVel9LX3lmVW05el82R2hQNUhkU1BqMGpJSHk5OGNSakpLVGlPekZYWmN3Q0N4OWYxZ0ROUUNUaDJSSHNVMHpMSGtNckR5V2pCQmRGM1hsOEo3dUg4SkNULUR1TmwwSXk0dkQwR2hMOUNJazRiUW1uQVVneFZxNTBhNVFrQWF3LThLNmZ6bkNLM00zTFVvb3NRdk5jeVVkcDRqbzA3WUxGQ3h6YjlhZ3FwQ3g5ZGc?oc=5)
+
+---
+
+### [أورام الغدة النخامية.. 3 شخصيات شهيرة تكشف تجاربها مع البرولاكتين - التلفزيون العربي](https://news.google.com/rss/articles/CBMi-ANBVV95cUxNZmFZM0UyZG5kX1BBdXJfWU9VcXFOTGJ4RjJUc1FzNjU3dDN3dVdDa1pFbkpuUklLYThnVkFYRlFPdS1IQ0I3YUEtQUhkNmpYWlc3SjBydXJkdUs4dEwtN2l5UW9PeFh1andhZllOVWJOcUZqcENWSDIybHNVdmJwLVdPT0lXMTF3czFSQWw5MlBoS2JKNmxXd3dVNDJhbXpsS0htZjc2Z0otM25CX0ZTNGU3RjloMERvVVg3cS1NLVZHZDI3NDRtMWpINS1kYWxGMTluSjVEUXc3SGJ1d1c5Zjh2S1BpUTZacVp2M2JHODJlNElBOUp6bjRsb1ZoZEZxakFVNEJTUWE2QWZaTjVNWkQ5TzF0Rm40QWtXVHJhNDlCNmtXa1Rvdk9KQ1B2R0ZZYlRwd0h0eVNHM2w3cDJxTmRldHU2Q0tUZUU5VEV2YnlYN1kxMUJ0a3VQam5pMkNtSTNwSEZ1OGtsa2N2ekppNHBQdFlQZF9MYWVaWVVNcVFWTWpoMVpPaXBUXzduZ3doMktQVVExZXo3d003QXNpTHFRaVhXbzktQmZ1T2lZS0dPTzVnVXNRaVc4V2o2eXJFXzQ5UzBjR0hvNXZOSjVvSUtTV3FfcU5NTk9NQmpOU29McG94V093aFdXVUZoS05VR3hHdzdPdkk?oc=5)
+
+2026-12-04
+
+المصدر: [التلفزيون العربي](https://news.google.com/rss/articles/CBMi-ANBVV95cUxNZmFZM0UyZG5kX1BBdXJfWU9VcXFOTGJ4RjJUc1FzNjU3dDN3dVdDa1pFbkpuUklLYThnVkFYRlFPdS1IQ0I3YUEtQUhkNmpYWlc3SjBydXJkdUs4dEwtN2l5UW9PeFh1andhZllOVWJOcUZqcENWSDIybHNVdmJwLVdPT0lXMTF3czFSQWw5MlBoS2JKNmxXd3dVNDJhbXpsS0htZjc2Z0otM25CX0ZTNGU3RjloMERvVVg3cS1NLVZHZDI3NDRtMWpINS1kYWxGMTluSjVEUXc3SGJ1d1c5Zjh2S1BpUTZacVp2M2JHODJlNElBOUp6bjRsb1ZoZEZxakFVNEJTUWE2QWZaTjVNWkQ5TzF0Rm40QWtXVHJhNDlCNmtXa1Rvdk9KQ1B2R0ZZYlRwd0h0eVNHM2w3cDJxTmRldHU2Q0tUZUU5VEV2YnlYN1kxMUJ0a3VQam5pMkNtSTNwSEZ1OGtsa2N2ekppNHBQdFlQZF9MYWVaWVVNcVFWTWpoMVpPaXBUXzduZ3doMktQVVExZXo3d003QXNpTHFRaVhXbzktQmZ1T2lZS0dPTzVnVXNRaVc4V2o2eXJFXzQ5UzBjR0hvNXZOSjVvSUtTV3FfcU5NTk9NQmpOU29McG94V093aFdXVUZoS05VR3hHdzdPdkk?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن البرد (common cold)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن البرد (common cold). 4 خبرًا، 9 من الأدوية ذات الصلة."
+description: "أخبار صحية عن البرد (common cold). 13 خبرًا، 9 من الأدوية ذات الصلة."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # أخبار عن البرد (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ البرد (common cold)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>البرد (common cold)</strong> و9 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>البرد (common cold)</strong> و9 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,79 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (13)
+
+### [«الجو بيصقع».. 8 نصائح لمواجهة البرد والوقاية من الإنفلونزا في الشتاء - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1neUxBUGppMWpFQ3ltUk9uRHRyR2daTmh2SzlJVjNLejU0eEVLUkVnbHloR3ZiNDkzclZRZkN6SVMxNnZHZU1aMmZPUWJQVEZOT1Z6NFIzWERqY1hqYkc4?oc=5)
+
+2026-12-05
+
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1neUxBUGppMWpFQ3ltUk9uRHRyR2daTmh2SzlJVjNLejU0eEVLUkVnbHloR3ZiNDkzclZRZkN6SVMxNnZHZU1aMmZPUWJQVEZOT1Z6NFIzWERqY1hqYkc4?oc=5)
+
+---
+
+### [الزمن بين عدالة الضوء وقسوة البرد ـ بقلم: تغريد جميل قرقودة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92a0xnejFzZnI1bmJVTk9oNXA5UlpSeWF2d1piSmE4OW5wSXNjVGhLWExmNy1UXzNJaktQQ3VrUmRBamlKWS1QYk5VbFNrYkQ1TWpB?oc=5)
+
+2026-12-05
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE92a0xnejFzZnI1bmJVTk9oNXA5UlpSeWF2d1piSmE4OW5wSXNjVGhLWExmNy1UXzNJaktQQ3VrUmRBamlKWS1QYk5VbFNrYkQ1TWpB?oc=5)
+
+---
+
+### [الأوقاف تطلق نداء استغاثة لإنقاذ النازحين من البرد وغرق الخيام - فلسطين أون لاين](https://news.google.com/rss/articles/CBMihARBVV95cUxNTG1oMDlXTEdXdGs3M0xvZ1ZIaDZ4TE1zWWRMbFlUdW5DRUlDVUJmNEktLXpXakU2c1RWaWdIUi03RWpEYS1jZXI4ZGc4NFUyay1pb1RxLW1OTDdBdzlRc2plbHA5NWxqNHdSTHZQUVk2bTZmekdFemZGRW1rdFpLSTRmWFB3TXhoVi0xUTdTNE5jS1VEZDdWdzlFM1B4M3Z2RHY2aU8yN25ZVUkwemd0eGxmRnJKX2RlYjNGaTViU3pjbXJVLTFweHZ1OE5kMmFZNU8xZ05vak0tRWRTSkpyVEZEbHYzZGdKMjV0ZHFQU013R3RYOXFVMGtTb3VEU1BxMVBjdnNPNUpJVGhhdVRNbmJnSjFoeVBGM2U2M3ZBelljRU12aHhiaDY5ci10VlZpbkxabTJ3clZWUnU1bTFyUzVVaUpHV05BSm5nREdOU1BNUXVQWFZwdTB1aUt2OXNQendmYWUxdVY5NGtROG42TkEtVmp6LUxnSFpTc0hkcWFrZ08teV9IOHJfdnNEQ3FBaXMtSDhrV3pSVWtKemRfTjJDMEhpVHhjZ2kwVVQ3VEVHLXFIemxEZFN4RTlNeEhuOFVEMHlRbTZQTmtabU8tXzdDOVl5QmxqY0xMbFkxeW1TLWo0akxyRm9JQVlySElGM0pqbEZEekEtMnQ4NFdXMzFQTFE?oc=5)
+
+2026-12-05
+
+المصدر: [فلسطين أون لاين](https://news.google.com/rss/articles/CBMihARBVV95cUxNTG1oMDlXTEdXdGs3M0xvZ1ZIaDZ4TE1zWWRMbFlUdW5DRUlDVUJmNEktLXpXakU2c1RWaWdIUi03RWpEYS1jZXI4ZGc4NFUyay1pb1RxLW1OTDdBdzlRc2plbHA5NWxqNHdSTHZQUVk2bTZmekdFemZGRW1rdFpLSTRmWFB3TXhoVi0xUTdTNE5jS1VEZDdWdzlFM1B4M3Z2RHY2aU8yN25ZVUkwemd0eGxmRnJKX2RlYjNGaTViU3pjbXJVLTFweHZ1OE5kMmFZNU8xZ05vak0tRWRTSkpyVEZEbHYzZGdKMjV0ZHFQU013R3RYOXFVMGtTb3VEU1BxMVBjdnNPNUpJVGhhdVRNbmJnSjFoeVBGM2U2M3ZBelljRU12aHhiaDY5ci10VlZpbkxabTJ3clZWUnU1bTFyUzVVaUpHV05BSm5nREdOU1BNUXVQWFZwdTB1aUt2OXNQendmYWUxdVY5NGtROG42TkEtVmp6LUxnSFpTc0hkcWFrZ08teV9IOHJfdnNEQ3FBaXMtSDhrV3pSVWtKemRfTjJDMEhpVHhjZ2kwVVQ3VEVHLXFIemxEZFN4RTlNeEhuOFVEMHlRbTZQTmtabU8tXzdDOVl5QmxqY0xMbFkxeW1TLWo0akxyRm9JQVlySElGM0pqbEZEekEtMnQ4NFdXMzFQTFE?oc=5)
+
+---
+
+### [أوقاف غزة تحذر من تفاقم معاناة النازحين وتدعو لإنقاذ الأطفال من البرد - الرسالة نت](https://news.google.com/rss/articles/CBMiqgRBVV95cUxPRWpIRW5saUs1Y084Wk1QdmhENVg0SEFJRFBPNG9wSzJsSm8zMGdKLWZXWDVqU2taMERvOEpJdkZvMGl0Z29fcUFGX2cxVW5CcTBoOEpUU2VETWtxOTZEOVQ1SUNnRzBZcXVDbzdKNjU4WGpjS3hJMHozcC1EZkx6RC1BSTdPYjJ1dnZpelRla2N2UVNGVjUyYmZnQTRDZjBXbjNLWm5XRTI5MWtLazZpOVBQcDFrRi1OXzRmZkluckQ4M3VCTEl6djRuNnQzQ2c5RTFWbm5JWkFNWTVBNGc4azJYX3VmYXNJbW16RkNyTWp6cUtyaXFnX01ZMW14VTk2V0NZMFcxRU02WWdTV3daeFM4ekdtdWc1LU1wcU40aW83VFJNSHIyTEhSalY4ZmJLTHB2OWJEZGp1cTM4UnQxeUE1MjFMdGxJcXFfY3UwdHVrRHJKSGFuQkk0dV82blBfeUxkdkwxNGpLZWlRVU93bFpWUWoybDFkcVcwcTcyUUtWV3FPY2dDVmx0a3B3bmpPSzlLZTFaa1AtbW1zdGFKTEJUNnhlbUFwRkxEeHJlWjBnV1dpczdOR01KdmxJVEE0V180bDl2ZDUzcUJhLXlIQk1tck5rTW9INkwwNWpPanFOS0FhNGJSV1ZVWkJGMnA1aVZENjhkTGROMEVTVzJKelZERjBubldaa0czSUZ5ZmkzTGQteGFkQkwybExvd2toMl9rUlZUa25IZw?oc=5)
+
+2026-12-05
+
+المصدر: [الرسالة نت](https://news.google.com/rss/articles/CBMiqgRBVV95cUxPRWpIRW5saUs1Y084Wk1QdmhENVg0SEFJRFBPNG9wSzJsSm8zMGdKLWZXWDVqU2taMERvOEpJdkZvMGl0Z29fcUFGX2cxVW5CcTBoOEpUU2VETWtxOTZEOVQ1SUNnRzBZcXVDbzdKNjU4WGpjS3hJMHozcC1EZkx6RC1BSTdPYjJ1dnZpelRla2N2UVNGVjUyYmZnQTRDZjBXbjNLWm5XRTI5MWtLazZpOVBQcDFrRi1OXzRmZkluckQ4M3VCTEl6djRuNnQzQ2c5RTFWbm5JWkFNWTVBNGc4azJYX3VmYXNJbW16RkNyTWp6cUtyaXFnX01ZMW14VTk2V0NZMFcxRU02WWdTV3daeFM4ekdtdWc1LU1wcU40aW83VFJNSHIyTEhSalY4ZmJLTHB2OWJEZGp1cTM4UnQxeUE1MjFMdGxJcXFfY3UwdHVrRHJKSGFuQkk0dV82blBfeUxkdkwxNGpLZWlRVU93bFpWUWoybDFkcVcwcTcyUUtWV3FPY2dDVmx0a3B3bmpPSzlLZTFaa1AtbW1zdGFKTEJUNnhlbUFwRkxEeHJlWjBnV1dpczdOR01KdmxJVEE0V180bDl2ZDUzcUJhLXlIQk1tck5rTW9INkwwNWpPanFOS0FhNGJSV1ZVWkJGMnA1aVZENjhkTGROMEVTVzJKelZERjBubldaa0czSUZ5ZmkzTGQteGFkQkwybExvd2toMl9rUlZUa25IZw?oc=5)
+
+---
+
+### [نزلات البرد الطويلة... متى تقلق وكيف تستعيد عافيتك؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMiswNBVV95cUxQSGZvd1haTmh6SjhZMFdONzJwVE1xUGJWVXV4OHBQTXRqMGd6YjBsTEE5ZUpLenEwN1gtakQ2cHRwejFHLWlTdGVmUVFYWGxWeWUyZkRPamdDOFd4bWgzZmZTckMwdmduQ2RvbU1NVVBadGxCMEhOWEcxVkJVcVh2Y3dVQWRTTGxaRFJFOEc3bGpPb0I0VkR5bDdIZDYtRDZFUk5mWXhUczhoMV9iU1FyNXMwSW10T2xMVVFsMmkzVzlsTzZ6dWdCMEg2eU4zMVJmR0swV2tqSXZEOVE5RTNUZHM0R2F6ZURid0hpRVJmMWZxb1F5eHBOSGRsTkNMbThhN2FmUnhxS3Y3R0ltLTRLdTQyaFk0TzBsMUtYZ1R6clYtcF85Q1lXakQxT0o0bFd4LVJFbmdrTFhZZmsxbkhyN0k5WDBrZERFNGNjSjgxTmNmenprdExTbWxPYXhJZVpnNWRxR2RhZldtT2R6OGpOUkVYeUI1dnBBY2s0OVBISVJraFR5SGVZb0xjZ1d6ejd4SU1vOG5lbERaLThZTkdxcnh5LV9pQldHckRsWHlQdW5LU1k?oc=5)
+
+2026-12-05
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiswNBVV95cUxQSGZvd1haTmh6SjhZMFdONzJwVE1xUGJWVXV4OHBQTXRqMGd6YjBsTEE5ZUpLenEwN1gtakQ2cHRwejFHLWlTdGVmUVFYWGxWeWUyZkRPamdDOFd4bWgzZmZTckMwdmduQ2RvbU1NVVBadGxCMEhOWEcxVkJVcVh2Y3dVQWRTTGxaRFJFOEc3bGpPb0I0VkR5bDdIZDYtRDZFUk5mWXhUczhoMV9iU1FyNXMwSW10T2xMVVFsMmkzVzlsTzZ6dWdCMEg2eU4zMVJmR0swV2tqSXZEOVE5RTNUZHM0R2F6ZURid0hpRVJmMWZxb1F5eHBOSGRsTkNMbThhN2FmUnhxS3Y3R0ltLTRLdTQyaFk0TzBsMUtYZ1R6clYtcF85Q1lXakQxT0o0bFd4LVJFbmdrTFhZZmsxbkhyN0k5WDBrZERFNGNjSjgxTmNmenprdExTbWxPYXhJZVpnNWRxR2RhZldtT2R6OGpOUkVYeUI1dnBBY2s0OVBISVJraFR5SGVZb0xjZ1d6ejd4SU1vOG5lbERaLThZTkdxcnh5LV9pQldHckRsWHlQdW5LU1k?oc=5)
+
+---
+
+### [خمسة أيام في الحياة.. البرد يطفئ حكاية الرضيع مجدي دهمان داخل خيمة بغزة - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oZXZmR3BibXhwcFljR3hSVlAxZm5iakVEUXNTWUw5Zzd0ajhpRGhJblBaT3lDbmNNLVBfTG12UU80ejNvM0JObDVqTk91WDQ?oc=5)
+
+2026-12-05
+
+المصدر: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oZXZmR3BibXhwcFljR3hSVlAxZm5iakVEUXNTWUw5Zzd0ajhpRGhJblBaT3lDbmNNLVBfTG12UU80ejNvM0JObDVqTk91WDQ?oc=5)
+
+---
+
+### [حركة الأحرار: الاحتلال يوظف البرد والجوع والتشرّد سلاحاً لتهديد حياة سكان غزة - المسيرة نت](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhcTZ1OE94QVdHV1pxSmEydjdzbVBLQ3Q0dEJlOUM2c3RXeGZKMHdOQ1NEVUpraHpXQmtyVkZ5UUFjcklmclIyag?oc=5)
+
+2026-12-05
+
+المصدر: [المسيرة نت](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBhcTZ1OE94QVdHV1pxSmEydjdzbVBLQ3Q0dEJlOUM2c3RXeGZKMHdOQ1NEVUpraHpXQmtyVkZ5UUFjcklmclIyag?oc=5)
+
+---
+
+### [مع اشتداد البرد.. فان تفرش مائدة الطعام للكائنات البرية على ضفاف إرجك - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsUnNFemhlTHMyWl9teWZsSDcyUTBtTFREM2l2XzJCTmFMMmJ6UXVzazZ5LXA2LTNvU2xPWFdGZWZYcnozMmo0NVRxUWFuZE9iMHJj?oc=5)
+
+2026-12-05
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsUnNFemhlTHMyWl9teWZsSDcyUTBtTFREM2l2XzJCTmFMMmJ6UXVzazZ5LXA2LTNvU2xPWFdGZWZYcnozMmo0NVRxUWFuZE9iMHJj?oc=5)
+
+---
+
+### [روشتة وقائية من نزلات البرد.. مستشار الرئيس للصحة يكشف طرق الحماية من عدوى الشتاء - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQTFRKX2k3dXVaY0dXSUpBazBqVWFDOHNzc1RpamNzLXN6M2EwdHpmVFdXekRmNHZ5a0QyVzBUdGxfTG43X25wbmFXRVpMV3dhNkRRWTFzSks1dHM4ODNheDlDQlBORkRoNnJlYjA4TTk1bVFXTzR4UmVUMVBFOFJXVGZidko1U3RtQ3dkdXNVVUJXU1hZSnBVcXlxREYtLUdVNDRJU2gzMmExTXJMRmhuMkNhQ0c2VWVXRGFjdWszTVphREltV1EzSmZHWjFWdzh6aWt6c3pjMFZhY0VCUDAxck1SWm51WVB4TWRXN0ViS1o4NlQ5bm1VcUVIVlhqLWwwSEFrcEFCTEp6YlNxZ2dxcEc0YkhfSklxbnBib2R4ODMzRnpfVlBkaDdrejNQemhmVUZ0S1doV3NzcW9uRXVCRkUzVlNucjQ1ZnYtcURlVmFBQWRPT0ZjOG9YM2U1el9QR3hsVlNHeVBWdmxRbWxHamhKeVY1Wk0?oc=5)
+
+2026-12-05
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi9wJBVV95cUxQTFRKX2k3dXVaY0dXSUpBazBqVWFDOHNzc1RpamNzLXN6M2EwdHpmVFdXekRmNHZ5a0QyVzBUdGxfTG43X25wbmFXRVpMV3dhNkRRWTFzSks1dHM4ODNheDlDQlBORkRoNnJlYjA4TTk1bVFXTzR4UmVUMVBFOFJXVGZidko1U3RtQ3dkdXNVVUJXU1hZSnBVcXlxREYtLUdVNDRJU2gzMmExTXJMRmhuMkNhQ0c2VWVXRGFjdWszTVphREltV1EzSmZHWjFWdzh6aWt6c3pjMFZhY0VCUDAxck1SWm51WVB4TWRXN0ViS1o4NlQ5bm1VcUVIVlhqLWwwSEFrcEFCTEp6YlNxZ2dxcEc0YkhfSklxbnBib2R4ODMzRnpfVlBkaDdrejNQemhmVUZ0S1doV3NzcW9uRXVCRkUzVlNucjQ1ZnYtcURlVmFBQWRPT0ZjOG9YM2U1el9QR3hsVlNHeVBWdmxRbWxHamhKeVY1Wk0?oc=5)
+
+---
 
 ### [نزلات البرد في الشتاء.. مستشار الرئيس للصحة يحذر من أخطاء العلاج الشائعة - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uUnUzSnhpOXFOUjU5dEZfeWk5UlV1cXVHN1UxNDJIVkthM2JTZXBNdDZ6NUxud2lJOE9NX19obXItQWg2cENN?oc=5)
 
