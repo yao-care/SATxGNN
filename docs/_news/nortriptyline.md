@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Nortriptyline. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/nortriptyline/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # أخبار عن Nortriptyline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Nortriptyline؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Nortriptyline</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Nortriptyline</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/nortriptyline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### [اختفاء أدوية فرط الحركة وتشتت الانتباه من الصيدليات وبيعها بأكثر من 1000 درهم في السوق السوداء يصل إلى البرلمان](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaVN4YWxKSzI3UVh3T0VodHlhS0VneG1hcVRXX1ZtZGtfcm1wUUdvSllzVDZGVjFDWmdSbTRDd1lwTW1TVmxhU3lDVFVSbjZUa2tlS1Mtckx2alNKTmtlakVrN004bHk4N1JyRVZWMjBYakFrSXkw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L2)</span>
+
+المصدر: [الأول](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaVN4YWxKSzI3UVh3T0VodHlhS0VneG1hcVRXX1ZtZGtfcm1wUUdvSllzVDZGVjFDWmdSbTRDd1lwTW1TVmxhU3lDVFVSbjZUa2tlS1Mtckx2alNKTmtlakVrN004bHk4N1JyRVZWMjBYakFrSXkw?oc=5)
+
+---
 
 ### [أزمة أدوية اضطراب فرط الحركة وتشتت الانتباه.. أسر مغربية تواجه الغلاء والسوق السوداء - زنقة 20](https://news.google.com/rss/articles/CBMiREFVX3lxTE12UEdzWF9jMm9EMHV5c2FoaFhBVW9kUHVhaExtemFpQktGMkh2NkNLMTNDaVdELXRGWWZ0LXNhN0J1UTRh?oc=5)
 

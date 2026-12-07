@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Paroxetine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # أخبار عن Paroxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Paroxetine؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (9)
+
+### [تقنية ذكاء اصطناعي لرصد تناول أدوية الاكتئاب بدقة عالية](https://news.google.com/rss/articles/CBMi6wNBVV95cUxQVTZkdjU3ZllPY0FpMElDXzI2d0ZuZGNwa3pwWHZJbUNsaDYtdDU3dW5fdnZPVjF5ZF9TTjNBUDZYdXJ6T0FMRlRwWDRhTWpJbmI0Mkh5dUYwV2gzcDd3UzBtaF9CcFZXcmMyNEZlajhxYmlRdW8zV21xY1dLOFVxMGtjdHkzLUEwUmdyOTZHaVNPdFdOSDVkajZ4c0M0cnB2Y0lOMlpzVDBlVzg1WnVxeFpRem5GRG9reldGaEo5cVJJOTgwRlJVTzJMeGVQQ2QtSkV1dXJMRzJMX1BtbW1uLVBnTjFyYnhnRlhqOXJRQlY0d2RsSkxuZHNCVkZVajF5elgxaXdjb0hwN29hSHVKYUdWZGVYN3JjZDlKbWNFZDFud1IxWElZbzhNQWZzNUZpQkZJNm1HTldIeE54bk9FemZPeXNMTThLUDJfeUZxcFJGLXF3QmYzQ3ozX25ZRHNiRlY1YS1EY0h2emp0Vk82UTZOWEJ4T2VhUFhUNWZhTXFqQWx6emt2RS1LTXN4ZWFDLThuLWZIWW5WTElINkhFUmk0amZyNUIzTmVGWWZCTmlmcUdXOE00MDRnZTJsZmJRMjJxbEFiOTgwYUFlMWcyQzlpLUtLcmhZd3RhcmxUaWgxMDJCcDNJeFJ4aw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">الاكتئاب</span>
+
+<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [annahar.com](https://news.google.com/rss/articles/CBMi6wNBVV95cUxQVTZkdjU3ZllPY0FpMElDXzI2d0ZuZGNwa3pwWHZJbUNsaDYtdDU3dW5fdnZPVjF5ZF9TTjNBUDZYdXJ6T0FMRlRwWDRhTWpJbmI0Mkh5dUYwV2gzcDd3UzBtaF9CcFZXcmMyNEZlajhxYmlRdW8zV21xY1dLOFVxMGtjdHkzLUEwUmdyOTZHaVNPdFdOSDVkajZ4c0M0cnB2Y0lOMlpzVDBlVzg1WnVxeFpRem5GRG9reldGaEo5cVJJOTgwRlJVTzJMeGVQQ2QtSkV1dXJMRzJMX1BtbW1uLVBnTjFyYnhnRlhqOXJRQlY0d2RsSkxuZHNCVkZVajF5elgxaXdjb0hwN29hSHVKYUdWZGVYN3JjZDlKbWNFZDFud1IxWElZbzhNQWZzNUZpQkZJNm1HTldIeE54bk9FemZPeXNMTThLUDJfeUZxcFJGLXF3QmYzQ3ozX25ZRHNiRlY1YS1EY0h2emp0Vk82UTZOWEJ4T2VhUFhUNWZhTXFqQWx6emt2RS1LTXN4ZWFDLThuLWZIWW5WTElINkhFUmk0amZyNUIzTmVGWWZCTmlmcUdXOE00MDRnZTJsZmJRMjJxbEFiOTgwYUFlMWcyQzlpLUtLcmhZd3RhcmxUaWgxMDJCcDNJeFJ4aw?oc=5)
+
+---
 
 ### [احذروا توريث القلق للأبناء](https://news.google.com/rss/articles/CBMiREFVX3lxTE9FbFN1djR5WDRfSWxfTWliN3czLUlPRnVQWkVzbzBFaVhZcHVwOWdWeVFXai1ZVWlLRzdjdFhJaUd6TWtj?oc=5)
 

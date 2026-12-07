@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)"
+title: "أخبار عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder). 1 خبرًا، 17 من الأدوية ذات الصلة."
+description: "أخبار صحية عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder). 2 خبرًا، 17 من الأدوية ذات الصلة."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)
+# أخبار عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)</strong> و17 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)؟">
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)</strong> و17 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «اضطراب فرط الحركة وتشتت الانتباه» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «فرط الحركة وتشتت الانتباه» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -53,7 +53,15 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [اختفاء أدوية فرط الحركة وتشتت الانتباه من الصيدليات وبيعها بأكثر من 1000 درهم في السوق السوداء يصل إلى البرلمان](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaVN4YWxKSzI3UVh3T0VodHlhS0VneG1hcVRXX1ZtZGtfcm1wUUdvSllzVDZGVjFDWmdSbTRDd1lwTW1TVmxhU3lDVFVSbjZUa2tlS1Mtckx2alNKTmtlakVrN004bHk4N1JyRVZWMjBYakFrSXkw?oc=5)
+
+2026-12-07
+
+المصدر: [الأول](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaVN4YWxKSzI3UVh3T0VodHlhS0VneG1hcVRXX1ZtZGtfcm1wUUdvSllzVDZGVjFDWmdSbTRDd1lwTW1TVmxhU3lDVFVSbjZUa2tlS1Mtckx2alNKTmtlakVrN004bHk4N1JyRVZWMjBYakFrSXkw?oc=5)
+
+---
 
 ### [أزمة أدوية اضطراب فرط الحركة وتشتت الانتباه.. أسر مغربية تواجه الغلاء والسوق السوداء - زنقة 20](https://news.google.com/rss/articles/CBMiREFVX3lxTE12UEdzWF9jMm9EMHV5c2FoaFhBVW9kUHVhaExtemFpQktGMkh2NkNLMTNDaVdELXRGWWZ0LXNhN0J1UTRh?oc=5)
 

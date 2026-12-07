@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Lamotrigine. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/lamotrigine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # أخبار عن Lamotrigine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Lamotrigine؟">
-يوجد حاليًا <strong>39 خبرًا</strong> عن <strong>Lamotrigine</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>40 خبرًا</strong> عن <strong>Lamotrigine</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/lamotrigine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (39)
+## أخبار ذات صلة (40)
+
+### [توفي نجم تطبيق تيك توك دان ثاي عن عمر يناهز 23 عامًا بسبب سرطان الدم: علامات يسهل تجاهلها على الجلد.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUktJcS16Vmt2M3FVRkxyZlFKdHVES3d2OWlsZEtLbjFZUUZac0xhaUp3dDAwWjR0MWlLMGRYQVRSTE40S05NY0dnSlk2MW9ROWI5YU5temZNX0oyd3pydU4wSUtiR0ZmN01DcWc2b1lOcDFiZFhndnFVVmJjdHdrT3lqWmNRSG9ETHFid0VDSnN2anpSRmVvanl4SVQ4VEk?oc=5)
+
+2026-12-07 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ورم العصب مثلث التوائم (trigeminal nerve neoplasm)» (L2)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOUktJcS16Vmt2M3FVRkxyZlFKdHVES3d2OWlsZEtLbjFZUUZac0xhaUp3dDAwWjR0MWlLMGRYQVRSTE40S05NY0dnSlk2MW9ROWI5YU5temZNX0oyd3pydU4wSUtiR0ZmN01DcWc2b1lOcDFiZFhndnFVVmJjdHdrT3lqWmNRSG9ETHFid0VDSnN2anpSRmVvanl4SVQ4VEk?oc=5)
+
+---
 
 ### [مادتان كيميائيتان شائعتان قد ترتبطان بزيادة خطر سرطان الثدي - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NFljc3YwWlB3MFpUbnZLeGo4Nm5QZ2hlOC1QemFaVHpVUUhZWUtvd20zUFdSM3RVaDBmRi1uQ0R1cFJJY1hyeVhTWW1LUHJY?oc=5)
 
