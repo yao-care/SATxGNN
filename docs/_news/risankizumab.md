@@ -1,16 +1,101 @@
 ---
-layout: id_redirect
-permalink: /news/risankizumab/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Risankizumab"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Risankizumab. 10 من دواعي الاستعمال المتوقعة."
+permalink: /news/risankizumab/
+last_modified_at: 2026-12-07
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/risankizumab/">
-<meta http-equiv="refresh" content="0; url=/drugs/risankizumab/">
-<script>location="/drugs/risankizumab/"</script>
-<a href="/drugs/risankizumab/">/drugs/risankizumab/</a>
-</html>
+
+# أخبار عن Risankizumab
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Risankizumab؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Risankizumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Risankizumab وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L2</li>
+<li><strong>دواعي الاستعمال المتوقعة (10)</strong>:<ul>
+<li>التهاب الجلد (dermatitis)</li>
+<li>neonatal dermatomyositis</li>
+<li>amyopathic dermatomyositis</li>
+<li>الشرى المزمن الضموري الطرفي (acrodermatitis chronica atrophicans)</li>
+<li>الجدرة الشبابية (acne keloid)</li>
+<li>secondary interstitial lung disease specific to childhood associated with a connective tissue disease</li>
+<li>hydroa vacciniforme, familial</li>
+<li>اعتلال الشبكية السكري الحاد غير التكاثري (severe nonproliferative diabetic retinopathy)</li>
+<li>pityriasis lichenoides</li>
+<li>acute lichenoid pityriasis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/risankizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [انتبه..الصدفية قد تنشط في البرد والشتاء - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE81RjRSQUtxNXNtMEszTlRTOVpPNmRYeHdYdjVaNC0wZURiX2NoWmttZi1xbVpQRjY1V1g4ZS1UbWJZbFh6UFJkTHRzMGtwNEM3cW9jVENlUE94XzJtYTJYd3hLZ0E?oc=5)
+
+2026-12-06 <span class="news-indication-tag">البرد</span> <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE81RjRSQUtxNXNtMEszTlRTOVpPNmRYeHdYdjVaNC0wZURiX2NoWmttZi1xbVpQRjY1V1g4ZS1UbWJZbFh6UFJkTHRzMGtwNEM3cW9jVENlUE94XzJtYTJYd3hLZ0E?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

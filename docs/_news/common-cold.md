@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن البرد (common cold)"
+title: "أخبار عن الزكام (common cold)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن البرد (common cold). 14 خبرًا، 9 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الزكام (common cold). 19 خبرًا، 9 من الأدوية ذات الصلة."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# أخبار عن البرد (common cold)
+# أخبار عن الزكام (common cold)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ البرد (common cold)؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>البرد (common cold)</strong> و9 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الزكام (common cold)؟">
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>الزكام (common cold)</strong> و9 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «البرد» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الزكام» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,39 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (19)
+
+### [الزكام والسعال والتهاب الحلق.. متى يكون المضاد الحيوي ضرورياً؟ - راديو بيت لحم 2000](https://news.google.com/rss/articles/CBMiywJBVV95cUxPMktpMGhLVGJTeUJEejMtNy1wWTRFZzlHNVJyYWlTakVKbDR4cllGOUZHeDRsN0ZXUmxHNFNWVGxRWkVWVlFjUVp6R29udDh5X016VXNRd3RlS1pnRGZ2ekJHaERFUW5fbE91Z3BpVjkxeXpLajd3aUlJcDVPQVNGNGdSRzd3RUItRm1VZ0hjVXM0akp3X3FubHliUnZkYm9sWmVjOEpBRi1GSkNBYkgtc1hkbE5hUU9lSm42SnJmTVdSY1dNY0hMREtxQVFiWThSOC1FT04xTnpGMHN2b3hvd1UxOGZGVFhLUi03SzBnRm8wWGxmZmZVMnJ3clBQbDkyZ0NnSEhyY2hucjNDRG5idFVQZklIaGVzWktCZ2Z6eVQtVkhGX3o2SGFFcThCWUpmbUFWZjNFdjhYb2RQNlVpVnllcFNSaHpqWndr?oc=5)
+
+2026-12-06
+
+المصدر: [راديو بيت لحم 2000](https://news.google.com/rss/articles/CBMiywJBVV95cUxPMktpMGhLVGJTeUJEejMtNy1wWTRFZzlHNVJyYWlTakVKbDR4cllGOUZHeDRsN0ZXUmxHNFNWVGxRWkVWVlFjUVp6R29udDh5X016VXNRd3RlS1pnRGZ2ekJHaERFUW5fbE91Z3BpVjkxeXpLajd3aUlJcDVPQVNGNGdSRzd3RUItRm1VZ0hjVXM0akp3X3FubHliUnZkYm9sWmVjOEpBRi1GSkNBYkgtc1hkbE5hUU9lSm42SnJmTVdSY1dNY0hMREtxQVFiWThSOC1FT04xTnpGMHN2b3hvd1UxOGZGVFhLUi03SzBnRm8wWGxmZmZVMnJ3clBQbDkyZ0NnSEhyY2hucjNDRG5idFVQZklIaGVzWktCZ2Z6eVQtVkhGX3o2SGFFcThCWUpmbUFWZjNFdjhYb2RQNlVpVnllcFNSaHpqWndr?oc=5)
+
+---
+
+### [نصائح للتعامل مع الزكام - تليجراف مصر](https://news.google.com/rss/articles/CBMigAJBVV95cUxPVFdTS1Fham5GbkllMDhiUUh4SmZ2bnhhXzNHSE1sc2pLdmhoMHB3LUZzQzQ1eXI1WnMta0hSSl9vbXF5NFg0UWpZQlJ1Nm9qUThtNEI1YkRXdWs0Y195VVppek5MSjBleG9OcW5OSUt6eTRyS3o3cGNHTjNqcFBIV1dnREFHeXNmQmxaelNFdW41N1VEamNyUG53bUZTYzhKX1ZEdnhTemdjMzN0b2toZDZuY0RGWlpyLWV5N045eTIwLTRuZFZ6bUt6QVUtX2kyVmNfcWFqX1pXT19ZSDJLOUlqWjk1X05SV1pUR3p6MHRWRUg4bG43UUFKUUZtY0xS?oc=5)
+
+2026-12-06
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMigAJBVV95cUxPVFdTS1Fham5GbkllMDhiUUh4SmZ2bnhhXzNHSE1sc2pLdmhoMHB3LUZzQzQ1eXI1WnMta0hSSl9vbXF5NFg0UWpZQlJ1Nm9qUThtNEI1YkRXdWs0Y195VVppek5MSjBleG9OcW5OSUt6eTRyS3o3cGNHTjNqcFBIV1dnREFHeXNmQmxaelNFdW41N1VEamNyUG53bUZTYzhKX1ZEdnhTemdjMzN0b2toZDZuY0RGWlpyLWV5N045eTIwLTRuZFZ6bUt6QVUtX2kyVmNfcWFqX1pXT19ZSDJLOUlqWjk1X05SV1pUR3p6MHRWRUg4bG43UUFKUUZtY0xS?oc=5)
+
+---
+
+### [انتبه..الصدفية قد تنشط في البرد والشتاء - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE81RjRSQUtxNXNtMEszTlRTOVpPNmRYeHdYdjVaNC0wZURiX2NoWmttZi1xbVpQRjY1V1g4ZS1UbWJZbFh6UFJkTHRzMGtwNEM3cW9jVENlUE94XzJtYTJYd3hLZ0E?oc=5)
+
+2026-12-06
+
+المصدر: [بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE81RjRSQUtxNXNtMEszTlRTOVpPNmRYeHdYdjVaNC0wZURiX2NoWmttZi1xbVpQRjY1V1g4ZS1UbWJZbFh6UFJkTHRzMGtwNEM3cW9jVENlUE94XzJtYTJYd3hLZ0E?oc=5)
+
+---
+
+### [بشرتك في خطر مع البرد؟ 3 نصائح للعناية بها خلال الشتاء - تركيا اليوم](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2FzV0tMVGNITkI4aDNrTWkyOXlXSlBlTE1qN0tzUXFpMUU0dXQwak9uNll3X3pQdHJzN2psdjdfeEJXWEZReDB4dzRsdlFqbWQyZG41MWJfaFVBVFczM21vZldTUWZBMkFLM3ppNkZ5SXZLdnpGQzBDU0E2M3cwYnVZTUoyRV9XTzdBblcxc1dQaFZxOXZNdWU0Nk9nVDNiWGZ0eGZYZ212WmM?oc=5)
+
+2026-12-06
+
+المصدر: [تركيا اليوم](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2FzV0tMVGNITkI4aDNrTWkyOXlXSlBlTE1qN0tzUXFpMUU0dXQwak9uNll3X3pQdHJzN2psdjdfeEJXWEZReDB4dzRsdlFqbWQyZG41MWJfaFVBVFczM21vZldTUWZBMkFLM3ppNkZ5SXZLdnpGQzBDU0E2M3cwYnVZTUoyRV9XTzdBblcxc1dQaFZxOXZNdWU0Nk9nVDNiWGZ0eGZYZ212WmM?oc=5)
+
+---
 
 ### [«الجو بيصقع».. 8 نصائح لمواجهة البرد والوقاية من الإنفلونزا في الشتاء - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1neUxBUGppMWpFQ3ltUk9uRHRyR2daTmh2SzlJVjNLejU0eEVLUkVnbHloR3ZiNDkzclZRZkN6SVMxNnZHZU1aMmZPUWJQVEZOT1Z6NFIzWERqY1hqYkc4?oc=5)
 
@@ -139,6 +171,14 @@ last_modified_at: 2026-12-06
 2026-12-03
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMirgNBVV95cUxQOGN2SEVVZGN3MW9KZFlQNDNYemVPRW1SVXFEbmtDakN1elp6WUJXUTMzbC16UmFxbU9NUkZhaUVET055NkYweHZCWlQxdEloZ05yUzNmU3R4SEFsaEdpOU0yUHRjb0pvR3hKazZDanJZNU52XzdZdjVYbGF6VzhMdWc1SzYxaURlZ2Zkb2lyLWVtdEtBX1JJZkV0Qk02blVzc3E4ZDZBMm1DZ0hqXzlLdmZ1N3RhNDhtV1BxT2gzQ3ZOdnVvWk41cm1ORmJKZ3p3djNzMWpGNDVaVkhYY0RKRnBoTzJLd1FnRzlUQmR1MjA3d0c0QmMtU3JGOXZLdzM4aEE3cWZYaklxUG5pZlcycldGM0c4NWxXTmg2QnVYdkRiZThqbWczRlg1WXJOeXNiTEhYN1VDclE3R19ZRDN5RzhPWWRRUlB2bGFlNzJmT1BZYVpCbUNuMG9ULWhTZmx0ajgxSmxodnVUUldrTTBpT1VTNU1GcEtZaHlTZXN6ZDNQanVUQTBZc2lsMmRneDZIdmFnM0FOQXBjSmVScjB0NE1pV0lSSTkyVUxWaG530gGoA0FVX3lxTFBsVTdJYTNGZjdDc0xKMW1kMVBoTS10UHEtcXc4SDV2dW1fcl9BS3JYSllTSnpOY0xTRU51UUtFWFBWSFBwdkFlZy13enBaMW5wQXdORGhwZ19lcEFPck5oSjdwUTVLeUNsOWRSUE5kdndTYzh5SUlkdFlHQkNobUliNzIxR0hTQ3g3azBUTEEzS01menpfT3lGTU9mcHFoZERPU0l5RFU5V05DNVExbFZkNzZtNFZMcHV0dlh4MmIzSDhGaUstVlhmQm1ncEhtOEN5VUh1R2drZDRGc2hqbEhYcjNRQ2FLemV3bXl1c2pDUDI4Vk1zdlZrSkVfNWZDUzM5WUtpcDNBZ19OTk5fbHlOOWM5VG1CZ2pmOTFQRC1EV1JJcWdOTXdKeFNmNktDRDcyMzFpNndUR0J6and4em5LdFBSRG9fbG5IZXdlVWFoTFE1S1ZnMFBoZXByRkdjR1dvWGJnNzBDcXdDTjdabXo0bzBPcl94WVRBZXhxZzNELVJ6OWhaT2syOTlEd1Y4cHlsMU54Mld4dm01ZGVzZmdRck5VMVZOOXg?oc=5)
+
+---
+
+### [طبيب ينصح بحيلة منزلية بسيطة قد تساعد على تخفيف أعراض نزلات البرد - طنجة 24 إعلام يتطور في عالم يتغير](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQLV9mdzdmczl4SVNlY2Y1d2xTclIxSHV4YW1KSjZ3QmY2RzR4bl95VWVwN2hSR2FpUFBjTjZwVzdoY3ltVWJEVXFCZHR4cmdoYUVuT2prV1FMMkgxa2lVdWNfR0dkOVp4Vm55N1VfQkVlLTduU25BVXFDbFpKbzNHaFlBRUwwM2FUOG9Bb0pJS0ZMTHF5UnotMXBtZGpPWG1vZ2RXeS0tdVc0TlJTYmxBWGlhLUtOLXZBNnZnOXpmS0ZlbVFZZENidFdFTUJLYW9xTFNGdUk0X3Zxb045d3M3TjZ4X3dyYWtaOTB3TTh0MU1aM01pWk9iN05ibWRTV0ppb2VaVi1PV0FTZjl6dElXLU82aFQ4dmN0bF82QkkxVldQekluY3ZFelhpSjY1TFBXMGVSSVZBYUQ2SlFCSDN3RFhn?oc=5)
+
+2026-12-02
+
+المصدر: [طنجة 24 إعلام يتطور في عالم يتغير](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQLV9mdzdmczl4SVNlY2Y1d2xTclIxSHV4YW1KSjZ3QmY2RzR4bl95VWVwN2hSR2FpUFBjTjZwVzdoY3ltVWJEVXFCZHR4cmdoYUVuT2prV1FMMkgxa2lVdWNfR0dkOVp4Vm55N1VfQkVlLTduU25BVXFDbFpKbzNHaFlBRUwwM2FUOG9Bb0pJS0ZMTHF5UnotMXBtZGpPWG1vZ2RXeS0tdVc0TlJTYmxBWGlhLUtOLXZBNnZnOXpmS0ZlbVFZZENidFdFTUJLYW9xTFNGdUk0X3Zxb045d3M3TjZ4X3dyYWtaOTB3TTh0MU1aM01pWk9iN05ibWRTV0ppb2VaVi1PV0FTZjl6dElXLU82aFQ4dmN0bF82QkkxVldQekluY3ZFelhpSjY1TFBXMGVSSVZBYUQ2SlFCSDN3RFhn?oc=5)
 
 ---
 

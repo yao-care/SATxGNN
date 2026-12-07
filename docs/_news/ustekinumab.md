@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ustekinumab. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 ---
 
 # أخبار عن Ustekinumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ustekinumab؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [انتبه..الصدفية قد تنشط في البرد والشتاء - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE81RjRSQUtxNXNtMEszTlRTOVpPNmRYeHdYdjVaNC0wZURiX2NoWmttZi1xbVpQRjY1V1g4ZS1UbWJZbFh6UFJkTHRzMGtwNEM3cW9jVENlUE94XzJtYTJYd3hLZ0E?oc=5)
+
+2026-12-06 <span class="news-indication-tag">البرد</span> <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE81RjRSQUtxNXNtMEszTlRTOVpPNmRYeHdYdjVaNC0wZURiX2NoWmttZi1xbVpQRjY1V1g4ZS1UbWJZbFh6UFJkTHRzMGtwNEM3cW9jVENlUE94XzJtYTJYd3hLZ0E?oc=5)
+
+---
 
 ### [لماذا تزداد آلام التهاب المفاصل في الشتاء؟.. طبيب يوضح الأسباب وطرق الوقاية - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YSFdzZHVaMXJ3VTA2VnMta0RxbTMyQVVIUXc2R0laNnR6QkFON05jMVNqMTBDbmFzZlI2Zl9MTWcyZjNCenc?oc=5)
 

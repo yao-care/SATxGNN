@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Droperidol. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # أخبار عن Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Droperidol؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Droperidol</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Droperidol</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (4)
+
+### [الزكام والسعال والتهاب الحلق.. متى يكون المضاد الحيوي ضرورياً؟ - راديو بيت لحم 2000](https://news.google.com/rss/articles/CBMiywJBVV95cUxPMktpMGhLVGJTeUJEejMtNy1wWTRFZzlHNVJyYWlTakVKbDR4cllGOUZHeDRsN0ZXUmxHNFNWVGxRWkVWVlFjUVp6R29udDh5X016VXNRd3RlS1pnRGZ2ekJHaERFUW5fbE91Z3BpVjkxeXpLajd3aUlJcDVPQVNGNGdSRzd3RUItRm1VZ0hjVXM0akp3X3FubHliUnZkYm9sWmVjOEpBRi1GSkNBYkgtc1hkbE5hUU9lSm42SnJmTVdSY1dNY0hMREtxQVFiWThSOC1FT04xTnpGMHN2b3hvd1UxOGZGVFhLUi03SzBnRm8wWGxmZmZVMnJ3clBQbDkyZ0NnSEhyY2hucjNDRG5idFVQZklIaGVzWktCZ2Z6eVQtVkhGX3o2SGFFcThCWUpmbUFWZjNFdjhYb2RQNlVpVnllcFNSaHpqWndr?oc=5)
+
+2026-12-06 <span class="news-indication-tag">الزكام</span>
+
+<span class="news-basis">الصلة: “الزكام” → داعي الاستعمال المتوقع «الزكام (common cold)» (L5)</span>
+
+المصدر: [راديو بيت لحم 2000](https://news.google.com/rss/articles/CBMiywJBVV95cUxPMktpMGhLVGJTeUJEejMtNy1wWTRFZzlHNVJyYWlTakVKbDR4cllGOUZHeDRsN0ZXUmxHNFNWVGxRWkVWVlFjUVp6R29udDh5X016VXNRd3RlS1pnRGZ2ekJHaERFUW5fbE91Z3BpVjkxeXpLajd3aUlJcDVPQVNGNGdSRzd3RUItRm1VZ0hjVXM0akp3X3FubHliUnZkYm9sWmVjOEpBRi1GSkNBYkgtc1hkbE5hUU9lSm42SnJmTVdSY1dNY0hMREtxQVFiWThSOC1FT04xTnpGMHN2b3hvd1UxOGZGVFhLUi03SzBnRm8wWGxmZmZVMnJ3clBQbDkyZ0NnSEhyY2hucjNDRG5idFVQZklIaGVzWktCZ2Z6eVQtVkhGX3o2SGFFcThCWUpmbUFWZjNFdjhYb2RQNlVpVnllcFNSaHpqWndr?oc=5)
+
+---
+
+### [نصائح للتعامل مع الزكام - تليجراف مصر](https://news.google.com/rss/articles/CBMigAJBVV95cUxPVFdTS1Fham5GbkllMDhiUUh4SmZ2bnhhXzNHSE1sc2pLdmhoMHB3LUZzQzQ1eXI1WnMta0hSSl9vbXF5NFg0UWpZQlJ1Nm9qUThtNEI1YkRXdWs0Y195VVppek5MSjBleG9OcW5OSUt6eTRyS3o3cGNHTjNqcFBIV1dnREFHeXNmQmxaelNFdW41N1VEamNyUG53bUZTYzhKX1ZEdnhTemdjMzN0b2toZDZuY0RGWlpyLWV5N045eTIwLTRuZFZ6bUt6QVUtX2kyVmNfcWFqX1pXT19ZSDJLOUlqWjk1X05SV1pUR3p6MHRWRUg4bG43UUFKUUZtY0xS?oc=5)
+
+2026-12-06 <span class="news-indication-tag">الزكام</span>
+
+<span class="news-basis">الصلة: “الزكام” → داعي الاستعمال المتوقع «الزكام (common cold)» (L5)</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMigAJBVV95cUxPVFdTS1Fham5GbkllMDhiUUh4SmZ2bnhhXzNHSE1sc2pLdmhoMHB3LUZzQzQ1eXI1WnMta0hSSl9vbXF5NFg0UWpZQlJ1Nm9qUThtNEI1YkRXdWs0Y195VVppek5MSjBleG9OcW5OSUt6eTRyS3o3cGNHTjNqcFBIV1dnREFHeXNmQmxaelNFdW41N1VEamNyUG53bUZTYzhKX1ZEdnhTemdjMzN0b2toZDZuY0RGWlpyLWV5N045eTIwLTRuZFZ6bUt6QVUtX2kyVmNfcWFqX1pXT19ZSDJLOUlqWjk1X05SV1pUR3p6MHRWRUg4bG43UUFKUUZtY0xS?oc=5)
+
+---
 
 ### [أزمة أدوية اضطراب فرط الحركة وتشتت الانتباه.. أسر مغربية تواجه الغلاء والسوق السوداء - زنقة 20](https://news.google.com/rss/articles/CBMiREFVX3lxTE12UEdzWF9jMm9EMHV5c2FoaFhBVW9kUHVhaExtemFpQktGMkh2NkNLMTNDaVdELXRGWWZ0LXNhN0J1UTRh?oc=5)
 

@@ -10,12 +10,12 @@
     {
       "url": "/news/acarbose/",
       "title": "أخبار عن Acarbose",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 10
+      "count": 12
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -34,12 +34,12 @@
     {
       "url": "/news/aflibercept/",
       "title": "أخبار عن Aflibercept",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 10
+      "count": 12
     }
   ],
   "/drugs/agomelatine/": [
@@ -54,6 +54,18 @@
       "count": 2
     }
   ],
+  "/drugs/allantoin/": [
+    {
+      "url": "/news/allantoin/",
+      "title": "أخبار عن Allantoin",
+      "count": 1
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "أخبار عن الصدفية (psoriasis)",
+      "count": 1
+    }
+  ],
   "/drugs/allopurinol/": [
     {
       "url": "/news/allopurinol/",
@@ -64,6 +76,25 @@
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
       "count": 2
+    }
+  ],
+  "/drugs/amikacin/": [
+    {
+      "url": "/news/salmonellosis/",
+      "title": "أخبار عن السالمونيلا (salmonellosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/aminophylline/": [
+    {
+      "url": "/news/aminophylline/",
+      "title": "أخبار عن Aminophylline",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/amiodarone/": [
@@ -81,6 +112,18 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 1
+    }
+  ],
+  "/drugs/amodiaquine/": [
+    {
+      "url": "/news/amodiaquine/",
+      "title": "أخبار عن Amodiaquine",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/amoxicillin/": [
@@ -110,6 +153,18 @@
       "url": "/news/uveitis/",
       "title": "أخبار عن التهاب القزحية (uveitis)",
       "count": 1
+    }
+  ],
+  "/drugs/apixaban/": [
+    {
+      "url": "/news/apixaban/",
+      "title": "أخبار عن Apixaban",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/aprepitant/": [
@@ -145,6 +200,18 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
+      "count": 3
+    }
+  ],
+  "/drugs/atosiban/": [
+    {
+      "url": "/news/atosiban/",
+      "title": "أخبار عن Atosiban",
+      "count": 3
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
       "count": 3
     }
   ],
@@ -225,6 +292,23 @@
       "count": 1
     }
   ],
+  "/drugs/bimatoprost/": [
+    {
+      "url": "/news/bimatoprost/",
+      "title": "أخبار عن Bimatoprost",
+      "count": 3
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
+    },
+    {
+      "url": "/news/genetic-alopecia/",
+      "title": "أخبار عن الصلع الوراثي (genetic alopecia)",
+      "count": 1
+    }
+  ],
   "/drugs/biotin/": [
     {
       "url": "/news/biotin/",
@@ -268,6 +352,30 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/bromazepam/": [
+    {
+      "url": "/news/bromazepam/",
+      "title": "أخبار عن Bromazepam",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
+  "/drugs/budesonide/": [
+    {
+      "url": "/news/budesonide/",
+      "title": "أخبار عن Budesonide",
+      "count": 1
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "أخبار عن الربو (asthma)",
       "count": 1
     }
   ],
@@ -329,6 +437,18 @@
       "url": "/news/obsolete-vitamin-d-deficiency/",
       "title": "أخبار عن نقص فيتامين د (obsolete vitamin d deficiency)",
       "count": 1
+    }
+  ],
+  "/drugs/camphor/": [
+    {
+      "url": "/news/camphor/",
+      "title": "أخبار عن Camphor",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/caplacizumab/": [
@@ -482,7 +602,12 @@
     {
       "url": "/news/chlorzoxazone/",
       "title": "أخبار عن Chlorzoxazone",
-      "count": 1
+      "count": 9
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -490,11 +615,47 @@
       "count": 1
     }
   ],
+  "/drugs/ciclesonide/": [
+    {
+      "url": "/news/ciclesonide/",
+      "title": "أخبار عن Ciclesonide",
+      "count": 1
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "أخبار عن الربو (asthma)",
+      "count": 1
+    }
+  ],
+  "/drugs/cilastatin/": [
+    {
+      "url": "/news/salmonellosis/",
+      "title": "أخبار عن السالمونيلا (salmonellosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/ciprofloxacin/": [
+    {
+      "url": "/news/ciprofloxacin/",
+      "title": "أخبار عن Ciprofloxacin",
+      "count": 1
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "أخبار عن السالمونيلا (salmonellosis)",
+      "count": 1
+    }
+  ],
   "/drugs/cisatracurium/": [
     {
       "url": "/news/cisatracurium/",
       "title": "أخبار عن Cisatracurium",
-      "count": 2
+      "count": 10
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -535,7 +696,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "أخبار عن Clopidogrel",
-      "count": 1
+      "count": 9
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -642,6 +808,18 @@
       "count": 3
     }
   ],
+  "/drugs/dapoxetine/": [
+    {
+      "url": "/news/dapoxetine/",
+      "title": "أخبار عن Dapoxetine",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
   "/drugs/daptomycin/": [
     {
       "url": "/news/daptomycin/",
@@ -735,12 +913,29 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "أخبار عن Dexketoprofen",
-      "count": 1
+      "count": 9
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 1
+    }
+  ],
+  "/drugs/dexmedetomidine/": [
+    {
+      "url": "/news/dexmedetomidine/",
+      "title": "أخبار عن Dexmedetomidine",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/diatrizoate/": [
@@ -788,12 +983,29 @@
     {
       "url": "/news/dihydralazine/",
       "title": "أخبار عن Dihydralazine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 1
+      "count": 2
+    }
+  ],
+  "/drugs/dobutamine/": [
+    {
+      "url": "/news/dobutamine/",
+      "title": "أخبار عن Dobutamine",
+      "count": 11
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
     }
   ],
   "/drugs/docetaxel/": [
@@ -834,16 +1046,40 @@
       "count": 3
     }
   ],
+  "/drugs/dorzolamide/": [
+    {
+      "url": "/news/dorzolamide/",
+      "title": "أخبار عن Dorzolamide",
+      "count": 3
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
+    }
+  ],
+  "/drugs/doxazosin/": [
+    {
+      "url": "/news/doxazosin/",
+      "title": "أخبار عن Doxazosin",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
   "/drugs/droperidol/": [
     {
       "url": "/news/common-cold/",
-      "title": "أخبار عن البرد (common cold)",
-      "count": 14
+      "title": "أخبار عن الزكام (common cold)",
+      "count": 19
     },
     {
       "url": "/news/droperidol/",
       "title": "أخبار عن Droperidol",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -895,7 +1131,12 @@
     {
       "url": "/news/enflurane/",
       "title": "أخبار عن Enflurane",
-      "count": 3
+      "count": 11
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -914,12 +1155,17 @@
     {
       "url": "/news/epinephrine/",
       "title": "أخبار عن Epinephrine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
       "count": 3
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "أخبار عن الربو (asthma)",
+      "count": 1
     },
     {
       "url": "/news/anaphylaxis/",
@@ -987,6 +1233,18 @@
       "count": 1
     }
   ],
+  "/drugs/etoricoxib/": [
+    {
+      "url": "/news/etoricoxib/",
+      "title": "أخبار عن Etoricoxib",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
@@ -997,6 +1255,18 @@
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
       "count": 39
+    }
+  ],
+  "/drugs/exemestane/": [
+    {
+      "url": "/news/exemestane/",
+      "title": "أخبار عن Exemestane",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/famciclovir/": [
@@ -1171,12 +1441,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "أخبار عن Glimepiride",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 10
+      "count": 12
     }
   ],
   "/drugs/glucagon/": [
@@ -1195,7 +1465,17 @@
     {
       "url": "/news/glycerin/",
       "title": "أخبار عن Glycerin",
-      "count": 2
+      "count": 13
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1279,12 +1559,12 @@
     {
       "url": "/news/hydromorphone/",
       "title": "أخبار عن Hydromorphone",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/common-cold/",
-      "title": "أخبار عن البرد (common cold)",
-      "count": 14
+      "title": "أخبار عن الزكام (common cold)",
+      "count": 19
     }
   ],
   "/drugs/hymecromone/": [
@@ -1321,6 +1601,13 @@
       "count": 1
     }
   ],
+  "/drugs/imipenem/": [
+    {
+      "url": "/news/salmonellosis/",
+      "title": "أخبار عن السالمونيلا (salmonellosis)",
+      "count": 1
+    }
+  ],
   "/drugs/imipramine/": [
     {
       "url": "/news/imipramine/",
@@ -1336,6 +1623,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
       "count": 1
+    }
+  ],
+  "/drugs/inclisiran/": [
+    {
+      "url": "/news/inclisiran/",
+      "title": "أخبار عن Inclisiran",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/iodixanol/": [
@@ -1366,7 +1665,12 @@
     {
       "url": "/news/iopromide/",
       "title": "أخبار عن Iopromide",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1378,7 +1682,12 @@
     {
       "url": "/news/ioversol/",
       "title": "أخبار عن Ioversol",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1422,16 +1731,28 @@
       "count": 2
     }
   ],
+  "/drugs/isoflurane/": [
+    {
+      "url": "/news/isoflurane/",
+      "title": "أخبار عن Isoflurane",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
   "/drugs/isoprenaline/": [
     {
       "url": "/news/isoprenaline/",
       "title": "أخبار عن Isoprenaline",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/common-cold/",
-      "title": "أخبار عن البرد (common cold)",
-      "count": 14
+      "title": "أخبار عن الزكام (common cold)",
+      "count": 19
     }
   ],
   "/drugs/ketamine/": [
@@ -1439,6 +1760,18 @@
       "url": "/news/ketamine/",
       "title": "أخبار عن Ketamine",
       "count": 1
+    }
+  ],
+  "/drugs/lacosamide/": [
+    {
+      "url": "/news/lacosamide/",
+      "title": "أخبار عن Lacosamide",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/lamotrigine/": [
@@ -1546,12 +1879,12 @@
     {
       "url": "/news/lisinopril/",
       "title": "أخبار عن Lisinopril",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lomefloxacin/": [
@@ -1578,6 +1911,18 @@
       "count": 6
     }
   ],
+  "/drugs/lornoxicam/": [
+    {
+      "url": "/news/lornoxicam/",
+      "title": "أخبار عن Lornoxicam",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
   "/drugs/loxoprofen/": [
     {
       "url": "/news/loxoprofen/",
@@ -1599,7 +1944,12 @@
     {
       "url": "/news/lynestrenol/",
       "title": "أخبار عن Lynestrenol",
-      "count": 1
+      "count": 9
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/leprosy/",
@@ -1610,13 +1960,13 @@
   "/drugs/meclizine/": [
     {
       "url": "/news/common-cold/",
-      "title": "أخبار عن البرد (common cold)",
-      "count": 14
+      "title": "أخبار عن الزكام (common cold)",
+      "count": 19
     },
     {
       "url": "/news/meclizine/",
       "title": "أخبار عن Meclizine",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -1646,13 +1996,13 @@
   "/drugs/methadone/": [
     {
       "url": "/news/common-cold/",
-      "title": "أخبار عن البرد (common cold)",
-      "count": 14
+      "title": "أخبار عن الزكام (common cold)",
+      "count": 19
     },
     {
       "url": "/news/methadone/",
       "title": "أخبار عن Methadone",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/methenamine/": [
@@ -1725,11 +2075,33 @@
       "count": 1
     }
   ],
+  "/drugs/milrinone/": [
+    {
+      "url": "/news/milrinone/",
+      "title": "أخبار عن Milrinone",
+      "count": 11
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
+    }
+  ],
   "/drugs/minoxidil/": [
     {
       "url": "/news/minoxidil/",
       "title": "أخبار عن Minoxidil",
-      "count": 1
+      "count": 4
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -1773,6 +2145,30 @@
       "count": 6
     }
   ],
+  "/drugs/morphine/": [
+    {
+      "url": "/news/morphine/",
+      "title": "أخبار عن Morphine",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
+  "/drugs/moxonidine/": [
+    {
+      "url": "/news/moxonidine/",
+      "title": "أخبار عن Moxonidine",
+      "count": 3
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
+    }
+  ],
   "/drugs/naproxen/": [
     {
       "url": "/news/naproxen/",
@@ -1790,16 +2186,52 @@
       "count": 1
     }
   ],
+  "/drugs/natalizumab/": [
+    {
+      "url": "/news/natalizumab/",
+      "title": "أخبار عن Natalizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "أخبار عن الصدفية (psoriasis)",
+      "count": 1
+    }
+  ],
+  "/drugs/nicergoline/": [
+    {
+      "url": "/news/nicergoline/",
+      "title": "أخبار عن Nicergoline",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
   "/drugs/niclosamide/": [
     {
       "url": "/news/niclosamide/",
       "title": "أخبار عن Niclosamide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 1
+      "count": 2
+    }
+  ],
+  "/drugs/nicorandil/": [
+    {
+      "url": "/news/nicorandil/",
+      "title": "أخبار عن Nicorandil",
+      "count": 3
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
     }
   ],
   "/drugs/nitrofurantoin/": [
@@ -1817,6 +2249,23 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 1
+    }
+  ],
+  "/drugs/nitroprusside/": [
+    {
+      "url": "/news/nitroprusside/",
+      "title": "أخبار عن Nitroprusside",
+      "count": 11
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
     }
   ],
   "/drugs/norepinephrine/": [
@@ -1888,12 +2337,12 @@
     {
       "url": "/news/oxymetazoline/",
       "title": "أخبار عن Oxymetazoline",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/common-cold/",
-      "title": "أخبار عن البرد (common cold)",
-      "count": 14
+      "title": "أخبار عن الزكام (common cold)",
+      "count": 19
     }
   ],
   "/drugs/palbociclib/": [
@@ -1906,6 +2355,18 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 1
+    }
+  ],
+  "/drugs/parecoxib/": [
+    {
+      "url": "/news/parecoxib/",
+      "title": "أخبار عن Parecoxib",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/paroxetine/": [
@@ -1972,12 +2433,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "أخبار عن Pioglitazone",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 10
+      "count": 12
     }
   ],
   "/drugs/piperacillin/": [
@@ -2027,7 +2488,12 @@
     {
       "url": "/news/prasugrel/",
       "title": "أخبار عن Prasugrel",
-      "count": 2
+      "count": 10
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/leprosy/",
@@ -2052,6 +2518,30 @@
       "count": 3
     }
   ],
+  "/drugs/pregabalin/": [
+    {
+      "url": "/news/pregabalin/",
+      "title": "أخبار عن Pregabalin",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
+  "/drugs/prilocaine/": [
+    {
+      "url": "/news/prilocaine/",
+      "title": "أخبار عن Prilocaine",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
   "/drugs/procyclidine/": [
     {
       "url": "/news/procyclidine/",
@@ -2074,6 +2564,18 @@
       "url": "/news/irritable-bowel-syndrome/",
       "title": "أخبار عن القولون العصبي (irritable bowel syndrome)",
       "count": 2
+    }
+  ],
+  "/drugs/propofol/": [
+    {
+      "url": "/news/propofol/",
+      "title": "أخبار عن Propofol",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/prucalopride/": [
@@ -2174,6 +2676,18 @@
       "count": 1
     }
   ],
+  "/drugs/risankizumab/": [
+    {
+      "url": "/news/risankizumab/",
+      "title": "أخبار عن Risankizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "أخبار عن الصدفية (psoriasis)",
+      "count": 1
+    }
+  ],
   "/drugs/risperidone/": [
     {
       "url": "/news/risperidone/",
@@ -2230,6 +2744,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
       "count": 1
+    }
+  ],
+  "/drugs/ropivacaine/": [
+    {
+      "url": "/news/ropivacaine/",
+      "title": "أخبار عن Ropivacaine",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/rosuvastatin/": [
@@ -2290,18 +2816,47 @@
   "/drugs/salbutamol/": [
     {
       "url": "/news/common-cold/",
-      "title": "أخبار عن البرد (common cold)",
-      "count": 14
+      "title": "أخبار عن الزكام (common cold)",
+      "count": 19
     },
     {
       "url": "/news/salbutamol/",
       "title": "أخبار عن Salbutamol",
-      "count": 2
+      "count": 5
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "أخبار عن الربو (asthma)",
+      "count": 1
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "أخبار عن الحساسية المفرطة (anaphylaxis)",
       "count": 1
+    }
+  ],
+  "/drugs/selpercatinib/": [
+    {
+      "url": "/news/selpercatinib/",
+      "title": "أخبار عن Selpercatinib",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
+  "/drugs/sennosides/": [
+    {
+      "url": "/news/sennosides/",
+      "title": "أخبار عن Sennosides",
+      "count": 3
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
     }
   ],
   "/drugs/serine/": [
@@ -2314,6 +2869,18 @@
       "url": "/news/glaucoma/",
       "title": "أخبار عن المياه الزرقاء (glaucoma)",
       "count": 1
+    }
+  ],
+  "/drugs/sevoflurane/": [
+    {
+      "url": "/news/sevoflurane/",
+      "title": "أخبار عن Sevoflurane",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/silibinin/": [
@@ -2346,7 +2913,12 @@
     {
       "url": "/news/siponimod/",
       "title": "أخبار عن Siponimod",
-      "count": 1
+      "count": 9
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2361,6 +2933,30 @@
       "count": 3
     }
   ],
+  "/drugs/tamsulosin/": [
+    {
+      "url": "/news/tamsulosin/",
+      "title": "أخبار عن Tamsulosin",
+      "count": 3
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
+    }
+  ],
+  "/drugs/tazarotene/": [
+    {
+      "url": "/news/tazarotene/",
+      "title": "أخبار عن Tazarotene",
+      "count": 1
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "أخبار عن الصدفية (psoriasis)",
+      "count": 1
+    }
+  ],
   "/drugs/telaprevir/": [
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2372,6 +2968,35 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
+      "count": 3
+    }
+  ],
+  "/drugs/tenoxicam/": [
+    {
+      "url": "/news/tenoxicam/",
+      "title": "أخبار عن Tenoxicam",
+      "count": 3
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
+    }
+  ],
+  "/drugs/terazosin/": [
+    {
+      "url": "/news/terazosin/",
+      "title": "أخبار عن Terazosin",
+      "count": 11
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
       "count": 3
     }
   ],
@@ -2399,6 +3024,42 @@
       "count": 1
     }
   ],
+  "/drugs/theophylline/": [
+    {
+      "url": "/news/theophylline/",
+      "title": "أخبار عن Theophylline",
+      "count": 1
+    },
+    {
+      "url": "/news/asthma/",
+      "title": "أخبار عن الربو (asthma)",
+      "count": 1
+    }
+  ],
+  "/drugs/thiopental/": [
+    {
+      "url": "/news/thiopental/",
+      "title": "أخبار عن Thiopental",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
+  "/drugs/tiapride/": [
+    {
+      "url": "/news/tiapride/",
+      "title": "أخبار عن Tiapride",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
   "/drugs/tildrakizumab/": [
     {
       "url": "/news/tildrakizumab/",
@@ -2409,6 +3070,18 @@
       "url": "/news/diabetic-retinopathy/",
       "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
       "count": 1
+    }
+  ],
+  "/drugs/tizanidine/": [
+    {
+      "url": "/news/tizanidine/",
+      "title": "أخبار عن Tizanidine",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/tobramycin/": [
@@ -2452,6 +3125,18 @@
       "count": 2
     }
   ],
+  "/drugs/triclocarban/": [
+    {
+      "url": "/news/triclocarban/",
+      "title": "أخبار عن Triclocarban",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
   "/drugs/trifluoperazine/": [
     {
       "url": "/news/trifluoperazine/",
@@ -2476,6 +3161,18 @@
       "count": 1
     }
   ],
+  "/drugs/trimebutine/": [
+    {
+      "url": "/news/trimebutine/",
+      "title": "أخبار عن Trimebutine",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
   "/drugs/tropicamide/": [
     {
       "url": "/news/tropicamide/",
@@ -2486,6 +3183,18 @@
       "url": "/news/irritable-bowel-syndrome/",
       "title": "أخبار عن القولون العصبي (irritable bowel syndrome)",
       "count": 2
+    }
+  ],
+  "/drugs/tropisetron/": [
+    {
+      "url": "/news/tropisetron/",
+      "title": "أخبار عن Tropisetron",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
     }
   ],
   "/drugs/tubocurarine/": [
@@ -2517,15 +3226,39 @@
       "count": 1
     }
   ],
+  "/drugs/urofollitropin/": [
+    {
+      "url": "/news/urofollitropin/",
+      "title": "أخبار عن Urofollitropin",
+      "count": 8
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    }
+  ],
   "/drugs/ustekinumab/": [
     {
       "url": "/news/ustekinumab/",
       "title": "أخبار عن Ustekinumab",
+      "count": 2
+    },
+    {
+      "url": "/news/psoriasis/",
+      "title": "أخبار عن الصدفية (psoriasis)",
       "count": 1
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
+      "count": 1
+    }
+  ],
+  "/drugs/vancomycin/": [
+    {
+      "url": "/news/salmonellosis/",
+      "title": "أخبار عن السالمونيلا (salmonellosis)",
       "count": 1
     }
   ],
@@ -2541,6 +3274,23 @@
       "count": 5
     }
   ],
+  "/drugs/varenicline/": [
+    {
+      "url": "/news/varenicline/",
+      "title": "أخبار عن Varenicline",
+      "count": 11
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الصداع النصفي (migraine disorder)",
+      "count": 8
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "أخبار عن الصلع (alopecia)",
+      "count": 3
+    }
+  ],
   "/drugs/velpatasvir/": [
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2552,12 +3302,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "أخبار عن Vildagliptin",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 10
+      "count": 12
     }
   ],
   "/drugs/vinorelbine/": [
@@ -2595,12 +3345,12 @@
     {
       "url": "/news/xylometazoline/",
       "title": "أخبار عن Xylometazoline",
-      "count": 14
+      "count": 19
     },
     {
       "url": "/news/common-cold/",
-      "title": "أخبار عن البرد (common cold)",
-      "count": 14
+      "title": "أخبار عن الزكام (common cold)",
+      "count": 19
     }
   ],
   "/drugs/zalcitabine/": [

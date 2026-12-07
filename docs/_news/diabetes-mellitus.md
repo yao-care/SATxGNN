@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن السكري (diabetes mellitus)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السكري (diabetes mellitus). 10 خبرًا، 8 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السكري (diabetes mellitus). 12 خبرًا، 8 من الأدوية ذات الصلة."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # أخبار عن السكري (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السكري (diabetes mellitus)؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>السكري (diabetes mellitus)</strong> و8 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>السكري (diabetes mellitus)</strong> و8 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (12)
 
 ### [حملة مجانية للكشف المبكر عن اعتلال الشبكية السكري في مركز الروضة بدمشق - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QWktUYnFtMHdFakxkWkMwbmhVZHdRcUVSWGtBa0FhZUVJeEEzVlJ6d0w5RDJQRjlqNmhxb0t0QXBoT3M4MGZzTDZNYU0ycDV4WFhZ?oc=5)
 
@@ -44,11 +44,27 @@ last_modified_at: 2026-12-06
 
 ---
 
+### [علاج السكري بالخلايا الجذعية في الأردن: تقرير قديم عن 4 حالات، وليس دليلاً على الشفاء](https://news.google.com/rss/articles/CBMingJBVV95cUxOdGVPcXhKa1FHZ24zbW5xZ3ZVcFJYNU10Nzd6OThTcnJJTmFNZGt2S1l3SlZrZWtUZEduWVJyTGxhaEFZM2QzdzR4NE5zV2JRWUVSOU5pVWQzbFhYaVcwRzhnUng1UTVueXFGWXRmS19Welp5Y0ZDYVBES3NZOXVBWXlvOENWa3RKcHFMVjM1TEpOOE9xWW9wc0hFMVFzYWpGMkhZMzVsVXNUZklUZlRHUEFwR1psTFlNNnMyUHU1TWc1OVlzdlhaMjY5QUdXZlpZNGJjNmFlajNPblQ4UW5COTV6dUpmS0pLSnRsSWxLbU1WZG5QUHQ5YWh1c1N4empVaWlubnBpLWYtenBiY0x6Y2pfU01tZUFIOFhCNkVn?oc=5)
+
+2026-12-06
+
+المصدر: [arabpage.net](https://news.google.com/rss/articles/CBMingJBVV95cUxOdGVPcXhKa1FHZ24zbW5xZ3ZVcFJYNU10Nzd6OThTcnJJTmFNZGt2S1l3SlZrZWtUZEduWVJyTGxhaEFZM2QzdzR4NE5zV2JRWUVSOU5pVWQzbFhYaVcwRzhnUng1UTVueXFGWXRmS19Welp5Y0ZDYVBES3NZOXVBWXlvOENWa3RKcHFMVjM1TEpOOE9xWW9wc0hFMVFzYWpGMkhZMzVsVXNUZklUZlRHUEFwR1psTFlNNnMyUHU1TWc1OVlzdlhaMjY5QUdXZlpZNGJjNmFlajNPblQ4UW5COTV6dUpmS0pLSnRsSWxLbU1WZG5QUHQ5YWh1c1N4empVaWlubnBpLWYtenBiY0x6Y2pfU01tZUFIOFhCNkVn?oc=5)
+
+---
+
 ### [اكتشف رجل يبلغ من العمر 35 عامًا أنه يعاني من مضاعفات مرض السكري نتيجة عرض يتجاهله الكثير من الناس.](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlhweWxlcE5hcE0xM0RLaTV3cGgzLTRBN2FzRW5hcmZFb0dkcUVVUVE5ZXk0MFlKRUEwNmlRYVNjM0p3NzdxNTk3TkpaZ2JkZ1lodm13MlAzLTMxaTlFUUJVOU1QS3dfaVJFQW5MVGtLT3hwUnJIc3ZEYzY5UWtPVXlFN0hqaGVHVVZSdHpQdGdUMDR0NmZIb3NWQVhpQ1ZlckZIcTFBOGlkSVVYb0pj?oc=5)
 
 2026-12-06
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlhweWxlcE5hcE0xM0RLaTV3cGgzLTRBN2FzRW5hcmZFb0dkcUVVUVE5ZXk0MFlKRUEwNmlRYVNjM0p3NzdxNTk3TkpaZ2JkZ1lodm13MlAzLTMxaTlFUUJVOU1QS3dfaVJFQW5MVGtLT3hwUnJIc3ZEYzY5UWtPVXlFN0hqaGVHVVZSdHpQdGdUMDR0NmZIb3NWQVhpQ1ZlckZIcTFBOGlkSVVYb0pj?oc=5)
+
+---
+
+### [مطالب بتوسيع تعويضات التأمين الصحي لتشمل أجهزة مراقبة السكري - الجريدة 24](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81X3JocS1FeVRfUVo1aE9lTDM3c1F3RmF1WnQ4aGwtUWR0OUQyMGNpMFY3ektTUjFITlhWQ0F2OENWUHNnNGRpM3pPVTFEMFdNSnMyMw?oc=5)
+
+2026-12-05
+
+المصدر: [الجريدة 24](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81X3JocS1FeVRfUVo1aE9lTDM3c1F3RmF1WnQ4aGwtUWR0OUQyMGNpMFY3ektTUjFITlhWQ0F2OENWUHNnNGRpM3pPVTFEMFdNSnMyMw?oc=5)
 
 ---
 
