@@ -808,6 +808,18 @@
       "count": 3
     }
   ],
+  "/drugs/danazol/": [
+    {
+      "url": "/news/danazol/",
+      "title": "أخبار عن Danazol",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/dapoxetine/": [
     {
       "url": "/news/dapoxetine/",
@@ -897,6 +909,18 @@
       "count": 1
     }
   ],
+  "/drugs/desogestrel/": [
+    {
+      "url": "/news/desogestrel/",
+      "title": "أخبار عن Desogestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/desvenlafaxine/": [
     {
       "url": "/news/desvenlafaxine/",
@@ -979,16 +1003,40 @@
       "count": 1
     }
   ],
+  "/drugs/dienogest/": [
+    {
+      "url": "/news/dienogest/",
+      "title": "أخبار عن Dienogest",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/dihydralazine/": [
     {
       "url": "/news/dihydralazine/",
       "title": "أخبار عن Dihydralazine",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 2
+      "count": 4
+    }
+  ],
+  "/drugs/diosmin/": [
+    {
+      "url": "/news/diosmin/",
+      "title": "أخبار عن Diosmin",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/dobutamine/": [
@@ -1189,6 +1237,11 @@
     {
       "url": "/news/erdafitinib/",
       "title": "أخبار عن Erdafitinib",
+      "count": 2
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
       "count": 1
     },
     {
@@ -1233,6 +1286,18 @@
       "count": 1
     }
   ],
+  "/drugs/etonogestrel/": [
+    {
+      "url": "/news/etonogestrel/",
+      "title": "أخبار عن Etonogestrel",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
+      "count": 1
+    }
+  ],
   "/drugs/etoricoxib/": [
     {
       "url": "/news/etoricoxib/",
@@ -1261,12 +1326,17 @@
     {
       "url": "/news/exemestane/",
       "title": "أخبار عن Exemestane",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الصداع النصفي (migraine disorder)",
       "count": 8
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/famciclovir/": [
@@ -1422,6 +1492,11 @@
     {
       "url": "/news/ginseng/",
       "title": "أخبار عن Ginseng",
+      "count": 2
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
       "count": 1
     },
     {
@@ -1481,6 +1556,18 @@
       "url": "/news/irritable-bowel-syndrome/",
       "title": "أخبار عن القولون العصبي (irritable bowel syndrome)",
       "count": 2
+    }
+  ],
+  "/drugs/goserelin/": [
+    {
+      "url": "/news/goserelin/",
+      "title": "أخبار عن Goserelin",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/grazoprevir/": [
@@ -1547,6 +1634,11 @@
     {
       "url": "/news/hyaluronidase/",
       "title": "أخبار عن Hyaluronidase",
+      "count": 2
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
       "count": 1
     },
     {
@@ -1879,12 +1971,12 @@
     {
       "url": "/news/lisinopril/",
       "title": "أخبار عن Lisinopril",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/lomefloxacin/": [
@@ -2214,12 +2306,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "أخبار عن Niclosamide",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/nicorandil/": [
@@ -2266,6 +2358,18 @@
       "url": "/news/alopecia/",
       "title": "أخبار عن الصلع (alopecia)",
       "count": 3
+    }
+  ],
+  "/drugs/norelgestromin/": [
+    {
+      "url": "/news/norelgestromin/",
+      "title": "أخبار عن Norelgestromin",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/norepinephrine/": [
@@ -2595,6 +2699,18 @@
       "url": "/news/malaria/",
       "title": "أخبار عن الملاريا (malaria)",
       "count": 9
+    }
+  ],
+  "/drugs/raloxifene/": [
+    {
+      "url": "/news/raloxifene/",
+      "title": "أخبار عن Raloxifene",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/raltegravir/": [
@@ -2998,6 +3114,18 @@
       "url": "/news/alopecia/",
       "title": "أخبار عن الصلع (alopecia)",
       "count": 3
+    }
+  ],
+  "/drugs/teriparatide/": [
+    {
+      "url": "/news/teriparatide/",
+      "title": "أخبار عن Teriparatide",
+      "count": 1
+    },
+    {
+      "url": "/news/amenorrhea/",
+      "title": "أخبار عن انقطاع الطمث (amenorrhea)",
+      "count": 1
     }
   ],
   "/drugs/tetracaine/": [

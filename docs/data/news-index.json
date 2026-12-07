@@ -1,41 +1,11 @@
 {
-  "generated": "2026-12-07T12:06:00.797853+00:00",
-  "count": 157,
+  "generated": "2026-12-07T15:41:59.784942+00:00",
+  "count": 159,
   "news": [
-    {
-      "id": "faaee83e3d4e",
-      "title": "اختفاء أدوية فرط الحركة وتشتت الانتباه من الصيدليات وبيعها بأكثر من 1000 درهم في السوق السوداء يصل إلى البرلمان",
-      "published": "2026-12-07T11:54:15+00:00",
-      "sources": [
-        {
-          "name": "الأول",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaVN4YWxKSzI3UVh3T0VodHlhS0VneG1hcVRXX1ZtZGtfcm1wUUdvSllzVDZGVjFDWmdSbTRDd1lwTW1TVmxhU3lDVFVSbjZUa2tlS1Mtckx2alNKTmtlakVrN004bHk4N1JyRVZWMjBYakFrSXkw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "فرط الحركة وتشتت الانتباه",
-          "related_drugs": [
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "44f643a619b4",
       "title": "الصدفية العنيدة.. لماذا تفشل الكريمات في علاجها؟",
-      "published": "2026-12-07T10:01:53+00:00",
+      "published": "2026-12-07T10:01:00+00:00",
       "sources": [
         {
           "name": "الكونسلتو",
@@ -73,106 +43,6 @@
           "name": "depression",
           "keyword": "الاكتئاب",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "aff18379b6e3",
-      "title": "توفي نجم تطبيق تيك توك دان ثاي عن عمر يناهز 23 عامًا بسبب سرطان الدم: علامات يسهل تجاهلها على الجلد.",
-      "published": "2026-12-07T04:22:13+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUktJcS16Vmt2M3FVRkxyZlFKdHVES3d2OWlsZEtLbjFZUUZac0xhaUp3dDAwWjR0MWlLMGRYQVRSTE40S05NY0dnSlk2MW9ROWI5YU5temZNX0oyd3pydU4wSUtiR0ZmN01DcWc2b1lOcDFiZFhndnFVVmJjdHdrT3lqWmNRSG9ETHFid0VDSnN2anpSRmVvanl4SVQ4VEk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
         }
       ]
     },
@@ -315,21 +185,139 @@
       ]
     },
     {
-      "id": "f5ed90b23241",
-      "title": "ليست كل نزلات البرد بحاجة إلى مضاد حيوي.. تحذيرات من مضاعفات خطيرة - الحق والضلال",
-      "published": "2026-12-02T13:38:42+00:00",
+      "id": "91949bc14c22",
+      "title": "خارج أسوار المستشفى.. كوادر «القطيف المركزي» ترسم خارطة الوقاية من أمراض القلب",
+      "published": "2026-12-04T03:45:00+00:00",
       "sources": [
         {
-          "name": "الحق والضلال",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sb0Z1b1JMTF8wemptaWRucjcwYmVRT1JLX3hjSWg5czlrYWQweGJYVm5ZcjA4M1Z0TG9SeVF4bjVzZG82OVVzcDQxZkxRQVps?oc=5"
+          "name": "alqhat.com",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Pc0QxOEQzTjdUVXRVaXhxUzVyUC1ETUxzM1pmbXZ4aU5vbjg3MmEzVW9hNXhwbjZQQ1lNZlZxdXk?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "common cold",
-          "keyword": "البرد",
-          "related_drugs": []
+          "name": "heart disease",
+          "keyword": "أمراض القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c5fd61305a35",
+      "title": "هل انقطاع الطمث قبل الأربعين يزيد خطر قصور القلب؟.. طبيب يجيب",
+      "published": "2026-12-02T12:11:03+00:00",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMinARBVV95cUxNRUNGdFBESjNfYkhQUF9FdGNQeEM0TVpaMDVGajZvbFNBQXA5cHBZZnJ1dWxNdUJUczQ3YUp2bmRlYzBzeXZwOURuWGdrbngwb2o3NnUyS3E5VjNtUnU2WHVlc1ZiQzBIMTZUR3A5OFVfVThnZk5ZbzdEUzJiY2dZeklsVW5hWFFKalRHUXc0SkI4aEtoSmlvTVNGbUktUDZzcWtsRHFxTXQtVEdJTFE1SlgxMHdvTWpuZzRRaUd5ZElBdFViSDdaWHRVa2l2N212VUNhM1hoeDJfbXJZNXhlcG4xTmdmVzNxSUZOTldZSXBxb1ZZN3VWVEdoYjl4R0R5cWZtbmNqTVlVaEVmeF9GUEdvTUlTVUNwTUxkUkhtcDVRMXZlOWhtcGFVMk9VdGlDZFNxdng1eEl3b1VrQ0otbjJEeURrT2dBYTI4VEFfTTdIQlRUMEtDeUN3RDdkM0pIUUtqRlZCdEpyS05DZTQzNDZtY3ZBUVc5REVnYTItQ29aS1Q2bkJEcmM2aTBMemtCZ0pyaGlwb1NfRHdqaXQwb2FYb05Ob0xXMlJCVHBBbXpETXJ0NzdJUS1mV0ZURU85V1l3d1hCY2lOSjhNbXpkN2FIZ0tOZjhsUHQxR2NjVFd0d094eGZZbk1qbERRQkpYenhBSU5wUHN6ZlB2SEkwTlkyd3daX0kxZHZXUFR6OW9QeDdDOWo5UFFac2rSAaIEQVVfeXFMT2tfeG9ZVEtTMXN2SXdIazVWNmNFdGtERXlmLWpQX1RrZ19DbExnaThYbWtodThXamxUUDRnSU1ySDNMNVc2M0hiVUlRemFxeVFob1lNcFpSakNKWTg3aGVQSENoVlluVnItb2h0cEtWUFFQdmttajFJdXpxS0lJQ3BfS1Q3XzJXWndnRkxPUnNOcE5oVHFlTmpiVXFhb1ZBRGlPZFpmQmthc2kxbmhFcjljOUF6blFqUDRtRFJtUXl6RWFHN1FQX01jRE5leTA1QnNyQnpFeGlQWWJTa0FjdGgwY1dRWVpVZkUtUjl3ME9uS09tWE52YmVfOTYtTEU4WWhtSmp4UmJYWVZPRVVxZTVOd01hQTZRQ3o2dVdMSE9YakNtMWU1Nm1qMDhqVUNTRGpRWnBHYkpSSjlrSjEwZUUtaUVqTXdZZ2h4a3ZRTGVId3JzUFp2WTdESjhILVE2bEZqenFXdC1rNDRCQmdteUlnRWxJS25SdVhpX2x6dTVEa2xyaXpoNVZsT2pWSkhYNmd2OGFEQzlxSzlnU2lPSUJJbXlQYkNYazNDNm10SlF3TVZOVmowUTJFOEJBaV9oTklJb3NIQ2dpTkhIYnJfZWlPaF9QTUZBVWlDVDB4VF9LNjlTdWktUjRpdnppd0Z4alNOVHpvLWlKTDBnNzQzU3NkdjNSc2dUY21keEc0S05MMzJVY2pRR01pMWdPQ2hpaDlR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "قصور القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "amenorrhea",
+          "keyword": "انقطاع الطمث",
+          "related_drugs": [
+            {
+              "slug": "danazol",
+              "name": "Danazol",
+              "url": "/drugs/danazol/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            },
+            {
+              "slug": "diosmin",
+              "name": "Diosmin",
+              "url": "/drugs/diosmin/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "etonogestrel",
+              "name": "Etonogestrel",
+              "url": "/drugs/etonogestrel/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            },
+            {
+              "slug": "goserelin",
+              "name": "Goserelin",
+              "url": "/drugs/goserelin/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "norelgestromin",
+              "name": "Norelgestromin",
+              "url": "/drugs/norelgestromin/"
+            },
+            {
+              "slug": "teriparatide",
+              "name": "Teriparatide",
+              "url": "/drugs/teriparatide/"
+            }
+          ]
         }
       ]
     },
@@ -348,6 +336,155 @@
           "type": "indication",
           "name": "obesity",
           "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "faaee83e3d4e",
+      "title": "اختفاء أدوية فرط الحركة وتشتت الانتباه من الصيدليات وبيعها بأكثر من 1000 درهم في السوق السوداء يصل إلى البرلمان",
+      "published": "2026-12-07T11:54:15+00:00",
+      "sources": [
+        {
+          "name": "الأول",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaVN4YWxKSzI3UVh3T0VodHlhS0VneG1hcVRXX1ZtZGtfcm1wUUdvSllzVDZGVjFDWmdSbTRDd1lwTW1TVmxhU3lDVFVSbjZUa2tlS1Mtckx2alNKTmtlakVrN004bHk4N1JyRVZWMjBYakFrSXkw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "فرط الحركة وتشتت الانتباه",
+          "related_drugs": [
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aff18379b6e3",
+      "title": "توفي نجم تطبيق تيك توك دان ثاي عن عمر يناهز 23 عامًا بسبب سرطان الدم: علامات يسهل تجاهلها على الجلد.",
+      "published": "2026-12-07T04:22:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUktJcS16Vmt2M3FVRkxyZlFKdHVES3d2OWlsZEtLbjFZUUZac0xhaUp3dDAwWjR0MWlLMGRYQVRSTE40S05NY0dnSlk2MW9ROWI5YU5temZNX0oyd3pydU4wSUtiR0ZmN01DcWc2b1lOcDFiZFhndnFVVmJjdHdrT3lqWmNRSG9ETHFid0VDSnN2anpSRmVvanl4SVQ4VEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f5ed90b23241",
+      "title": "ليست كل نزلات البرد بحاجة إلى مضاد حيوي.. تحذيرات من مضاعفات خطيرة - الحق والضلال",
+      "published": "2026-12-02T13:38:42+00:00",
+      "sources": [
+        {
+          "name": "الحق والضلال",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9sb0Z1b1JMTF8wemptaWRucjcwYmVRT1JLX3hjSWg5czlrYWQweGJYVm5ZcjA4M1Z0TG9SeVF4bjVzZG82OVVzcDQxZkxRQVps?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
           "related_drugs": []
         }
       ]
