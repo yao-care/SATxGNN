@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Doxazosin. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/doxazosin/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # أخبار عن Doxazosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Doxazosin؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Doxazosin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Doxazosin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/doxazosin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (9)
 
 ### [دراسة: التدريب عبر الهواتف قد يساعد في الوقاية من الصداع النصفي - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZjFud3d0TGJaUUEyUUl0Mm5zMEdlNklZQjNyWTNaalFjdW8zdmkwMzlsdWhQLVhkVnJSN1V1MjFUbW40U0d0NHBPVGlOcC1PNjZndFhsUnFjaTdtMTBr?oc=5)
 
@@ -113,6 +113,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
 
 المصدر: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT19FUlJsenZXVUVpb2t2QTNjQkJaVG5RVjNGXzJpVENtbDlsVGk5TXZTTFpROUxGWmdvQmdBWFNfaVdwanc4bkY5bHMxYU0zNUp1RG01LWV0M2p0X1dLWGh6b2ltNGNieGJHV2JhRlZRRnBDc3RKelVZWDJDTGNMcjR0ZVptd2xqQ1k5b0lFVVA4Uk8yejNtZm0xUFZ3Y1NfQjRz?oc=5)
+
+---
+
+### [دراسة تربط ارتفاع ضغط الدم أثناء الحمل بزيادة خطر النوبة القلبية والسكتة لاحقاً](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUZnbEJ3MHAyblVqdG92VWU5cDdRTUV5RjhxM1ZtWUVxcXhrMjVwcHp6TW9lODlXTWg1a0V3MEVoT3dmeF92ejRYakE1NEFlY3VqazlxQm5rOGJueEZfejhWV3VKdnBlcFN0MUtYQlVHVWRkMDVkdnNOdmRaaU1aRkdGdEtfLWQ0Uk4zMzJqYnhSX1RiMTB3bVFURzRfSmppY2dNZV9mcnRtSEZzUVpaSE5TTlhVa2xLWXFocS1CR0tEeXB1aExibg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUZnbEJ3MHAyblVqdG92VWU5cDdRTUV5RjhxM1ZtWUVxcXhrMjVwcHp6TW9lODlXTWg1a0V3MEVoT3dmeF92ejRYakE1NEFlY3VqazlxQm5rOGJueEZfejhWV3VKdnBlcFN0MUtYQlVHVWRkMDVkdnNOdmRaaU1aRkdGdEtfLWQ0Uk4zMzJqYnhSX1RiMTB3bVFURzRfSmppY2dNZV9mcnRtSEZzUVpaSE5TTlhVa2xLWXFocS1CR0tEeXB1aExibg?oc=5)
 
 ---
 

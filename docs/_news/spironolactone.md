@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/spironolactone/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Spironolactone"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Spironolactone. 2 من دواعي الاستعمال المتوقعة."
+permalink: /news/spironolactone/
+last_modified_at: 2026-12-08
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/spironolactone/">
-<meta http-equiv="refresh" content="0; url=/drugs/spironolactone/">
-<script>location="/drugs/spironolactone/"</script>
-<a href="/drugs/spironolactone/">/drugs/spironolactone/</a>
-</html>
+
+# أخبار عن Spironolactone
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Spironolactone؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Spironolactone</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Spironolactone وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (2)</strong>:<ul>
+<li>نقص الشعر البسيط في فروة الرأس (hypotrichosis simplex of the scalp)</li>
+<li>نقص الشعر الخلقي المصحوب بالميليا (congenital hypotrichosis milia)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/spironolactone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [دراسة تربط ارتفاع ضغط الدم أثناء الحمل بزيادة خطر النوبة القلبية والسكتة لاحقاً](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUZnbEJ3MHAyblVqdG92VWU5cDdRTUV5RjhxM1ZtWUVxcXhrMjVwcHp6TW9lODlXTWg1a0V3MEVoT3dmeF92ejRYakE1NEFlY3VqazlxQm5rOGJueEZfejhWV3VKdnBlcFN0MUtYQlVHVWRkMDVkdnNOdmRaaU1aRkdGdEtfLWQ0Uk4zMzJqYnhSX1RiMTB3bVFURzRfSmppY2dNZV9mcnRtSEZzUVpaSE5TTlhVa2xLWXFocS1CR0tEeXB1aExibg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUZnbEJ3MHAyblVqdG92VWU5cDdRTUV5RjhxM1ZtWUVxcXhrMjVwcHp6TW9lODlXTWg1a0V3MEVoT3dmeF92ejRYakE1NEFlY3VqazlxQm5rOGJueEZfejhWV3VKdnBlcFN0MUtYQlVHVWRkMDVkdnNOdmRaaU1aRkdGdEtfLWQ0Uk4zMzJqYnhSX1RiMTB3bVFURzRfSmppY2dNZV9mcnRtSEZzUVpaSE5TTlhVa2xLWXFocS1CR0tEeXB1aExibg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

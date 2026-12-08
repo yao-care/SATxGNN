@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Guanfacine. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/guanfacine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # أخبار عن Guanfacine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Guanfacine؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Guanfacine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Guanfacine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,15 +39,35 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/guanfacine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (5)
 
-### [اختفاء أدوية فرط الحركة وتشتت الانتباه من الصيدليات وبيعها بأكثر من 1000 درهم في السوق السوداء يصل إلى البرلمان](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaVN4YWxKSzI3UVh3T0VodHlhS0VneG1hcVRXX1ZtZGtfcm1wUUdvSllzVDZGVjFDWmdSbTRDd1lwTW1TVmxhU3lDVFVSbjZUa2tlS1Mtckx2alNKTmtlakVrN004bHk4N1JyRVZWMjBYakFrSXkw?oc=5)
+### [غياب أدوية فرط الحركة وتشتت الانتباه بالمغرب يصل إلى البرلمان](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5sVk4yTC1EVlZTY1ZRQnA3cUNodnJJa0NMRjQzNVJDM3hOUTd1Y3pJbENLRkppa1RXMENhNzVhaXdJZWc?oc=5)
 
 2026-12-07 <span class="news-indication-tag">فرط الحركة وتشتت الانتباه</span>
 
 <span class="news-basis">الصلة: “فرط الحركة وتشتت الانتباه” → دواعي الاستعمال الأصلية</span>
 
-المصدر: [الأول](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaVN4YWxKSzI3UVh3T0VodHlhS0VneG1hcVRXX1ZtZGtfcm1wUUdvSllzVDZGVjFDWmdSbTRDd1lwTW1TVmxhU3lDVFVSbjZUa2tlS1Mtckx2alNKTmtlakVrN004bHk4N1JyRVZWMjBYakFrSXkw?oc=5)
+المصدر: [inews.ma](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5sVk4yTC1EVlZTY1ZRQnA3cUNodnJJa0NMRjQzNVJDM3hOUTd1Y3pJbENLRkppa1RXMENhNzVhaXdJZWc?oc=5)
+
+---
+
+### [اختفاء أدوية فرط الحركة وتشتت الانتباه من الصيدليات وبيعها بأكثر من 1000 درهم في السوق السوداء يصل إلى البرلمان](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ldFZ3RzZLSmtIRmU3SVRfekQxenNYNnB5bGV2X2VGU0hNTzZzN3RjM0s3NW5IbjBCalBvZWI0eVkyRVE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “فرط الحركة وتشتت الانتباه” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://inews.ma/](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ldFZ3RzZLSmtIRmU3SVRfekQxenNYNnB5bGV2X2VGU0hNTzZzN3RjM0s3NW5IbjBCalBvZWI0eVkyRVE?oc=5) · [الأول](https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaVN4YWxKSzI3UVh3T0VodHlhS0VneG1hcVRXX1ZtZGtfcm1wUUdvSllzVDZGVjFDWmdSbTRDd1lwTW1TVmxhU3lDVFVSbjZUa2tlS1Mtckx2alNKTmtlakVrN004bHk4N1JyRVZWMjBYakFrSXkw?oc=5)
+
+---
+
+### [سؤال برلماني يطالب بتوفير أدوية اضطراب فرط الحركة وتشتت الانتباه بأسعار مناسبة](https://news.google.com/rss/articles/CBMiigRBVV95cUxQZEE5VFVxQUpBTS1JQzU5QmhPSjNoSUV6SVpsRUlWM21ZVjh1LXZkMXlVMjJBaGdyc2M1TDFaN3dIWjFhdU1aeDlVdnYwTmJCbVRhQnUwQnpQcTlSaE5kZWZZYy1oZE42RUYxNk1RYk81SWR3d1pIT0pMN3RScFhwV3ByckFzQldXSld6SzFMdUdVcjlUVmNKZUhQNmVyYUdwU0VXSm0tZDBrTnJYLVpRdFY4YWNFWG1OZzFiWmo2bm5JOGN4cTdSZzloSjNHWmxnek9lTmhqNDRkbXVzYzFKbWdDeVRtZDM2QkxNWDlYSGJQdlhGNG1JcC1pa3F1ODJUMUN1OVdQN3Z1ek83bnVqTGpGaVhPUGVQcGVadVlaYnpEMWdfNHU1MS1jOHNUbnRieG5HNElwOUZ3bkE1QktnU0s1cnZUMTRVUEVTd1dBSENvZDhaTDFBd0VmMll6aF9OVU9FMWF0dExIcEt6M2hmY012b3JqTXpHdU9rR0pFWFJxaG53dEFWVFNSMVBYWHJudWhQbjctdkRRQS1LR1h2cmRjQk54MlZtQzM2TXh1YVFLbHgtTWNFMWdvNnA4WkNiUEZyTFB6Z0U4NGxrUm1NcEJ0eHhhUGNvenJMb012NmRQemlpU2xiN1B1N2g4MDZjWGhEeVBYdG5PaDVIRnVxZXc5SWI2bkJDSHc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [2M.ma](https://news.google.com/rss/articles/CBMiigRBVV95cUxQZEE5VFVxQUpBTS1JQzU5QmhPSjNoSUV6SVpsRUlWM21ZVjh1LXZkMXlVMjJBaGdyc2M1TDFaN3dIWjFhdU1aeDlVdnYwTmJCbVRhQnUwQnpQcTlSaE5kZWZZYy1oZE42RUYxNk1RYk81SWR3d1pIT0pMN3RScFhwV3ByckFzQldXSld6SzFMdUdVcjlUVmNKZUhQNmVyYUdwU0VXSm0tZDBrTnJYLVpRdFY4YWNFWG1OZzFiWmo2bm5JOGN4cTdSZzloSjNHWmxnek9lTmhqNDRkbXVzYzFKbWdDeVRtZDM2QkxNWDlYSGJQdlhGNG1JcC1pa3F1ODJUMUN1OVdQN3Z1ek83bnVqTGpGaVhPUGVQcGVadVlaYnpEMWdfNHU1MS1jOHNUbnRieG5HNElwOUZ3bkE1QktnU0s1cnZUMTRVUEVTd1dBSENvZDhaTDFBd0VmMll6aF9OVU9FMWF0dExIcEt6M2hmY012b3JqTXpHdU9rR0pFWFJxaG53dEFWVFNSMVBYWHJudWhQbjctdkRRQS1LR1h2cmRjQk54MlZtQzM2TXh1YVFLbHgtTWNFMWdvNnA4WkNiUEZyTFB6Z0U4NGxrUm1NcEJ0eHhhUGNvenJMb012NmRQemlpU2xiN1B1N2g4MDZjWGhEeVBYdG5PaDVIRnVxZXc5SWI2bkJDSHc?oc=5)
 
 ---
 
@@ -58,6 +78,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [زنقة 20](https://news.google.com/rss/articles/CBMiREFVX3lxTE12UEdzWF9jMm9EMHV5c2FoaFhBVW9kUHVhaExtemFpQktGMkh2NkNLMTNDaVdELXRGWWZ0LXNhN0J1UTRh?oc=5)
+
+---
+
+### [دراسة تربط ارتفاع ضغط الدم أثناء الحمل بزيادة خطر النوبة القلبية والسكتة لاحقاً](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUZnbEJ3MHAyblVqdG92VWU5cDdRTUV5RjhxM1ZtWUVxcXhrMjVwcHp6TW9lODlXTWg1a0V3MEVoT3dmeF92ejRYakE1NEFlY3VqazlxQm5rOGJueEZfejhWV3VKdnBlcFN0MUtYQlVHVWRkMDVkdnNOdmRaaU1aRkdGdEtfLWQ0Uk4zMzJqYnhSX1RiMTB3bVFURzRfSmppY2dNZV9mcnRtSEZzUVpaSE5TTlhVa2xLWXFocS1CR0tEeXB1aExibg?oc=5)
+
+2026-12-02 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUZnbEJ3MHAyblVqdG92VWU5cDdRTUV5RjhxM1ZtWUVxcXhrMjVwcHp6TW9lODlXTWg1a0V3MEVoT3dmeF92ejRYakE1NEFlY3VqazlxQm5rOGJueEZfejhWV3VKdnBlcFN0MUtYQlVHVWRkMDVkdnNOdmRaaU1aRkdGdEtfLWQ0Uk4zMzJqYnhSX1RiMTB3bVFURzRfSmppY2dNZV9mcnRtSEZzUVpaSE5TTlhVa2xLWXFocS1CR0tEeXB1aExibg?oc=5)
 
 ---
 

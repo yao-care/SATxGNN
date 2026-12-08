@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Dihydralazine. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/dihydralazine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # أخبار عن Dihydralazine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Dihydralazine؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Dihydralazine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Dihydralazine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/dihydralazine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
 
 ### [دهون البطن الحشوية.. مؤشر خفي قد يكشف مخاطر أمراض القلب والكلى قبل ظهور الأعراض - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxQS3NrMkFhZ25tejI4bDJ3OTQwRmhlTXQ2V1hUNTNYXzlZdTZSWTR0eHBBZWxWWFF5Y05kWDN4Y21pOFUtRE5zZ0JLLUQ2Vy1DNlY1aW1ERUJveDgxVGJjY2RCbk5FaGRfcExvZnVEUU1xX2NaNUZWRnV0VEY2cHd2SW9RbUR3NWZPTnRhS1R5V3JsTTZvajRqQzd4TTBrVXlTZlJHcE5JeFl4MDBEU0gxRGRYdGVPZHVFQWxHdnVxWmxfRW5BUUVndkZmUG85N19sYzRWU2xIZ0RmakpkdEQwOTBYUjA5d1ltNThZSVZBVEZOc1pBbG5jRFIzbDliMVc0WFdmRjdzanFxSVZycUIwUHpEUkYzVGhrbDNMbVpBZ2JNeldnaUR1WFlkaThPYVl6ajJ4VDNfMy1sY05WQi1kbXdSeWRCQTNVUE9tRlFSaXRPVzlpY0ZJU0ZkUGlrSEtUcGR3YmpxYzc5S3dWTWRHNA?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
 
 المصدر: [alqhat.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Pc0QxOEQzTjdUVXRVaXhxUzVyUC1ETUxzM1pmbXZ4aU5vbjg3MmEzVW9hNXhwbjZQQ1lNZlZxdXk?oc=5)
+
+---
+
+### [أدلة جديدة تمهد لعلاج أمراض القلب والأوعية الدموية - صحيفة الخليج](https://news.google.com/rss/articles/CBMiiARBVV95cUxPOGdVRzdKdEpmUnNlT2hJaFhFWTNkY2FjYWxrZk1zSE5iUGd0RUtXbjhHZ0hGSzFGYW1SRUk4VTZTcTEtMXQ4SVp4X1FBMFVEc1o3SERrUjlsUVFIMEtLaThScHJlTEIxNlNUVWJNS0ZMbjA2Rld6cUZab0ZUU19uSjQ0UUNYWlZuZEllVEFyYm5FN01QbEpTU3lWWlpBcWZTbVZnYjduQU1wb21DWHFXSzZkOWMwbXItZWZudDV4MU5YMm9jOC10UjkzZHVPVTZFcjAtQWZvb3VnbVA4eks2bUhPTVpzbXlaM2RIaTUwOF9naVdQYllIdWFDNS1HSkNhY3pJU2RsUGtGSkd2MTFKRk5jRkRnM3hUVkdNa2hZcVByRDF6YXFMcFpiaFF5VXI5NFhVbFowa0RyX0Rab2RQaXZQdlktTDJhaWwzQXBGNjFqaWItbUdIYjJ4MzF4RjlkcjlQV2tBYlFiM2ExNTdqN0VDYmE3TmZxTVB2OExtaENKcy05b1dxRXN5TzdwX25VSUp2YzVRYzBoeGJId2NpeXVGY2Z3Y0ptMVl2TU9rNmxKMi1xRnNseG4zZDJWc0pnakdDM2M2NG1iVmVVVmZZQ05kSVEwMHRrbEZnajktU19hcEdlTU1HSVU3akhILURITTg2S2MtSTZZYXFJelNPQ3JuTDlyYWM1?oc=5)
+
+2026-12-03 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [صحيفة الخليج](https://news.google.com/rss/articles/CBMiiARBVV95cUxPOGdVRzdKdEpmUnNlT2hJaFhFWTNkY2FjYWxrZk1zSE5iUGd0RUtXbjhHZ0hGSzFGYW1SRUk4VTZTcTEtMXQ4SVp4X1FBMFVEc1o3SERrUjlsUVFIMEtLaThScHJlTEIxNlNUVWJNS0ZMbjA2Rld6cUZab0ZUU19uSjQ0UUNYWlZuZEllVEFyYm5FN01QbEpTU3lWWlpBcWZTbVZnYjduQU1wb21DWHFXSzZkOWMwbXItZWZudDV4MU5YMm9jOC10UjkzZHVPVTZFcjAtQWZvb3VnbVA4eks2bUhPTVpzbXlaM2RIaTUwOF9naVdQYllIdWFDNS1HSkNhY3pJU2RsUGtGSkd2MTFKRk5jRkRnM3hUVkdNa2hZcVByRDF6YXFMcFpiaFF5VXI5NFhVbFowa0RyX0Rab2RQaXZQdlktTDJhaWwzQXBGNjFqaWItbUdIYjJ4MzF4RjlkcjlQV2tBYlFiM2ExNTdqN0VDYmE3TmZxTVB2OExtaENKcy05b1dxRXN5TzdwX25VSUp2YzVRYzBoeGJId2NpeXVGY2Z3Y0ptMVl2TU9rNmxKMi1xRnNseG4zZDJWc0pnakdDM2M2NG1iVmVVVmZZQ05kSVEwMHRrbEZnajktU19hcEdlTU1HSVU3akhILURITTg2S2MtSTZZYXFJelNPQ3JuTDlyYWM1?oc=5)
 
 ---
 

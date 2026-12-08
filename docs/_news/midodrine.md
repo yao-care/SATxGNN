@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Midodrine. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # أخبار عن Midodrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Midodrine؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Midodrine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Midodrine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/midodrine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [سؤال برلماني يطالب بتوفير أدوية اضطراب فرط الحركة وتشتت الانتباه بأسعار مناسبة](https://news.google.com/rss/articles/CBMiigRBVV95cUxQZEE5VFVxQUpBTS1JQzU5QmhPSjNoSUV6SVpsRUlWM21ZVjh1LXZkMXlVMjJBaGdyc2M1TDFaN3dIWjFhdU1aeDlVdnYwTmJCbVRhQnUwQnpQcTlSaE5kZWZZYy1oZE42RUYxNk1RYk81SWR3d1pIT0pMN3RScFhwV3ByckFzQldXSld6SzFMdUdVcjlUVmNKZUhQNmVyYUdwU0VXSm0tZDBrTnJYLVpRdFY4YWNFWG1OZzFiWmo2bm5JOGN4cTdSZzloSjNHWmxnek9lTmhqNDRkbXVzYzFKbWdDeVRtZDM2QkxNWDlYSGJQdlhGNG1JcC1pa3F1ODJUMUN1OVdQN3Z1ek83bnVqTGpGaVhPUGVQcGVadVlaYnpEMWdfNHU1MS1jOHNUbnRieG5HNElwOUZ3bkE1QktnU0s1cnZUMTRVUEVTd1dBSENvZDhaTDFBd0VmMll6aF9OVU9FMWF0dExIcEt6M2hmY012b3JqTXpHdU9rR0pFWFJxaG53dEFWVFNSMVBYWHJudWhQbjctdkRRQS1LR1h2cmRjQk54MlZtQzM2TXh1YVFLbHgtTWNFMWdvNnA4WkNiUEZyTFB6Z0U4NGxrUm1NcEJ0eHhhUGNvenJMb012NmRQemlpU2xiN1B1N2g4MDZjWGhEeVBYdG5PaDVIRnVxZXc5SWI2bkJDSHc?oc=5)
+
+2026-12-07 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L5)</span>
+
+المصدر: [2M.ma](https://news.google.com/rss/articles/CBMiigRBVV95cUxQZEE5VFVxQUpBTS1JQzU5QmhPSjNoSUV6SVpsRUlWM21ZVjh1LXZkMXlVMjJBaGdyc2M1TDFaN3dIWjFhdU1aeDlVdnYwTmJCbVRhQnUwQnpQcTlSaE5kZWZZYy1oZE42RUYxNk1RYk81SWR3d1pIT0pMN3RScFhwV3ByckFzQldXSld6SzFMdUdVcjlUVmNKZUhQNmVyYUdwU0VXSm0tZDBrTnJYLVpRdFY4YWNFWG1OZzFiWmo2bm5JOGN4cTdSZzloSjNHWmxnek9lTmhqNDRkbXVzYzFKbWdDeVRtZDM2QkxNWDlYSGJQdlhGNG1JcC1pa3F1ODJUMUN1OVdQN3Z1ek83bnVqTGpGaVhPUGVQcGVadVlaYnpEMWdfNHU1MS1jOHNUbnRieG5HNElwOUZ3bkE1QktnU0s1cnZUMTRVUEVTd1dBSENvZDhaTDFBd0VmMll6aF9OVU9FMWF0dExIcEt6M2hmY012b3JqTXpHdU9rR0pFWFJxaG53dEFWVFNSMVBYWHJudWhQbjctdkRRQS1LR1h2cmRjQk54MlZtQzM2TXh1YVFLbHgtTWNFMWdvNnA4WkNiUEZyTFB6Z0U4NGxrUm1NcEJ0eHhhUGNvenJMb012NmRQemlpU2xiN1B1N2g4MDZjWGhEeVBYdG5PaDVIRnVxZXc5SWI2bkJDSHc?oc=5)
+
+---
 
 ### [دراسة بجامعة قنا تكشف مؤشرات هبوط ضغط الدم لدى الحوامل أثناء الولادة - الخبر لايف](https://news.google.com/rss/articles/CBMizARBVV95cUxPSVE0ZUFFX0VZMDYyZEEtcWp6RlIxWmFBTlVRbUsxd1ZkLVB1eDFrQTNNN0lLRVZMX09mRTVHczJQRDA2bmhwd0lYSUpVdEozWXI5UmRtZm1renYzdkFMMUZMWXJ3dVVTVkVOZS02MVIySG1OZFgtMm84TkthX1dOSE8wanV0NGZlX3FtWDg3R3NhNkpWbGhzWUZOaS0zbXFyRzFtQlE2UlFXRjJTUllISFlQMlhieHpRR2dURHZBZldWdm9hSWV5eGJPWS01N2JMOFE4ZXNDQTBmNExIVVVlR0d4N1FSb2I3RXk0RUhMTU4xZVdRQ2JQYng4NU9PT1dweW9GUktpUURHNy1xSnV4QlVZT296SnJZQVhNSzhWaHhjTW16RldoTnF2Zlo2ejVJYTRZcmlBa2ZvRlM1SUd1UmJBMS1xU0U0QnU4ejdpTnVYMDlybE9Ddmo4aHc5WGl1ckx0ZTE4RlM4R3duZmoxdnVSWktuNC1KUVIxcmZqUGQ1aXBrVFFiRDdzOUIzd3JUODNDUFNITl85emVzQWRPa0NLQ0c1aXNsYmdKRXdvbjhwZEpUOG8yam9QNFBpVnhsN01acVJnUURiSk95UXlodjgxbnlCOHhnS1pVZjFpOURCSThMVG04Z0FjNFlCTG5iZXNkUGs4NHc3dkxvWDdqQm91Y0FmaVBUS1RUdXFwdDVwWm5QbG9NaVAyWnhucFYwWGV3bjVGRkswR0NFTi1GazczQ1BrSmpTQm5ZcVh1QUN0dmF4SGVRaXp5N1g?oc=5)
 

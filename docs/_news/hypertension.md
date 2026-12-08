@@ -1,0 +1,58 @@
+---
+layout: default
+title: "أخبار عن ارتفاع ضغط الدم (hypertension)"
+parent: أخبار صحية
+nav_exclude: true
+description: "أخبار صحية عن ارتفاع ضغط الدم (hypertension). 1 خبرًا، 14 من الأدوية ذات الصلة."
+permalink: /news/hypertension/
+last_modified_at: 2026-12-08
+---
+
+# أخبار عن ارتفاع ضغط الدم (hypertension)
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ ارتفاع ضغط الدم (hypertension)؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>ارتفاع ضغط الدم (hypertension)</strong> و14 من الأدوية ذات الصلة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «ارتفاع ضغط الدم» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية تذكر دواعي استعمالها الأصلية هذا المرض</strong>
+<p>يذكر نص دواعي الاستعمال الأصلية للأدوية التالية هذا المرض. هذا استعمال قائم وليس تنبؤًا:</p>
+<ul>
+<li><a href="{{ '/drugs/amlodipine/' | relative_url }}">Amlodipine</a></li>
+<li><a href="{{ '/drugs/carvedilol/' | relative_url }}">Carvedilol</a></li>
+<li><a href="{{ '/drugs/chlorthalidone/' | relative_url }}">Chlorthalidone</a></li>
+<li><a href="{{ '/drugs/doxazosin/' | relative_url }}">Doxazosin</a></li>
+<li><a href="{{ '/drugs/guanfacine/' | relative_url }}">Guanfacine</a></li>
+<li><a href="{{ '/drugs/iloprost/' | relative_url }}">Iloprost</a></li>
+<li><a href="{{ '/drugs/minoxidil/' | relative_url }}">Minoxidil</a></li>
+<li><a href="{{ '/drugs/moxonidine/' | relative_url }}">Moxonidine</a></li>
+<li><a href="{{ '/drugs/propranolol/' | relative_url }}">Propranolol</a></li>
+<li><a href="{{ '/drugs/quinapril/' | relative_url }}">Quinapril</a></li>
+<li><a href="{{ '/drugs/spironolactone/' | relative_url }}">Spironolactone</a></li>
+<li><a href="{{ '/drugs/terazosin/' | relative_url }}">Terazosin</a></li>
+<li><a href="{{ '/drugs/triamterene/' | relative_url }}">Triamterene</a></li>
+</ul>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [دراسة تربط ارتفاع ضغط الدم أثناء الحمل بزيادة خطر النوبة القلبية والسكتة لاحقاً](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUZnbEJ3MHAyblVqdG92VWU5cDdRTUV5RjhxM1ZtWUVxcXhrMjVwcHp6TW9lODlXTWg1a0V3MEVoT3dmeF92ejRYakE1NEFlY3VqazlxQm5rOGJueEZfejhWV3VKdnBlcFN0MUtYQlVHVWRkMDVkdnNOdmRaaU1aRkdGdEtfLWQ0Uk4zMzJqYnhSX1RiMTB3bVFURzRfSmppY2dNZV9mcnRtSEZzUVpaSE5TTlhVa2xLWXFocS1CR0tEeXB1aExibg?oc=5)
+
+2026-12-02
+
+المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUZnbEJ3MHAyblVqdG92VWU5cDdRTUV5RjhxM1ZtWUVxcXhrMjVwcHp6TW9lODlXTWg1a0V3MEVoT3dmeF92ejRYakE1NEFlY3VqazlxQm5rOGJueEZfejhWV3VKdnBlcFN0MUtYQlVHVWRkMDVkdnNOdmRaaU1aRkdGdEtfLWQ0Uk4zMzJqYnhSX1RiMTB3bVFURzRfSmppY2dNZV9mcnRtSEZzUVpaSE5TTlhVa2xLWXFocS1CR0tEeXB1aExibg?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>

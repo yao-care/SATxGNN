@@ -1,16 +1,106 @@
 ---
-layout: id_redirect
-permalink: /news/citalopram/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Citalopram"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Citalopram. 5 من دواعي الاستعمال المتوقعة."
+permalink: /news/citalopram/
+last_modified_at: 2026-12-08
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/citalopram/">
-<meta http-equiv="refresh" content="0; url=/drugs/citalopram/">
-<script>location="/drugs/citalopram/"</script>
-<a href="/drugs/citalopram/">/drugs/citalopram/</a>
-</html>
+
+# أخبار عن Citalopram
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Citalopram؟">
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Citalopram</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Citalopram وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L2</li>
+<li><strong>دواعي الاستعمال المتوقعة (5)</strong>:<ul>
+<li>اضطراب الوسواس القهري (obsessive-compulsive disorder)</li>
+<li>schizoid personality disorder</li>
+<li>paranoid personality disorder</li>
+<li>histrionic personality disorder (disease)</li>
+<li>schizotypal personality disorder</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/citalopram/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (2)
+
+### [استشاري: الوسواس القهري يمتد تأثيره إلى الدراسة والعمل والعلاقات الاجتماعية - أضواء الوطن](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBYTlSb3Q1aTRuVzZmaU5xdW5ydzFHUjhrdmhKMzZVV28zbk5vTWRLZXNPaFdwV3BBYzZVaWRUQjU5TzQtUHo4?oc=5)
+
+2026-12-06 <span class="news-indication-tag">الوسواس القهري</span>
+
+<span class="news-basis">الصلة: “الوسواس القهري” → داعي الاستعمال المتوقع «اضطراب الوسواس القهري (obsessive-compulsive disorder)» (L2)</span>
+
+المصدر: [أضواء الوطن](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBYTlSb3Q1aTRuVzZmaU5xdW5ydzFHUjhrdmhKMzZVV28zbk5vTWRLZXNPaFdwV3BBYzZVaWRUQjU5TzQtUHo4?oc=5) · [صحيفة عاجل](https://news.google.com/rss/articles/CBMiREFVX3lxTFBPMHBaU1cxbjczLXdHZ19nc0NLOW0tSXhNZTlCSzRoX3ZQdFFuS2t0ekN0MGtaNFg2ejg3eTR2ZGgzV3hq?oc=5)
+
+---
+
+### [الوسواس القهري... - Mosaique FM](https://news.google.com/rss/articles/CBMib0FVX3lxTE1EeEFOVGF3d1RNc1BQVHpFYVM0QlVMUU5SRUlwUV9DdGUzRkhDdl9mYU82OWd1Q3lCVnNRRW52NDdLRXhjdGg3ZDdROTJPemtQQ3lKcUpIUVVrQ284eWVLVEtuX1dmQzNCUUM0OVZSOA?oc=5)
+
+2026-12-05 <span class="news-indication-tag">الوسواس القهري</span>
+
+<span class="news-basis">الصلة: “الوسواس القهري” → داعي الاستعمال المتوقع «اضطراب الوسواس القهري (obsessive-compulsive disorder)» (L2)</span>
+
+المصدر: [Mosaique FM](https://news.google.com/rss/articles/CBMib0FVX3lxTE1EeEFOVGF3d1RNc1BQVHpFYVM0QlVMUU5SRUlwUV9DdGUzRkhDdl9mYU82OWd1Q3lCVnNRRW52NDdLRXhjdGg3ZDdROTJPemtQQ3lKcUpIUVVrQ284eWVLVEtuX1dmQzNCUUM0OVZSOA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

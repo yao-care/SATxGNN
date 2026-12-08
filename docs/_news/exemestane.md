@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Exemestane. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/exemestane/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # أخبار عن Exemestane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Exemestane؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Exemestane</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Exemestane</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/exemestane/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (11)
+
+### [قلة النوم تعزز الهبات الساخنة لدى النساء بعد انقطاع الطمث - مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNWTUxWUtES2xQQTlmM2ZKTDN3TURJSE1SQUQxUnhocjRmVUMxZmVBWXM1WUN6X3FYQzB5NWc2MDJYbDJVR2NGMUllcTRXUk5lTUJsMjAwSGR5N0c3Q25kYWw1MjhTSFI5Q3lCWExiaUhrbXpQZjFJd01KUW5mX2lwU0RPTkFHemQ0NGZ5d0pOUmtwMjZnS3c2YnVHSU9wUW9Wc1BDSDB1MW5LSVgtOHdoTl9MSjFndkdDWFRMVW1EanhGdmhwTEI5aE5rRVNKSUdDZllfN0ZXZEFMUHpXSzViQWw0T2U3VHBkU3Y5QmpvUnhFOHlPSEZ2ZWV0bXlRUHJORW14NjEzVEJ5TDRfM3o3S3ZzOHk3MFQwUzlKRm9mclJGa0xIZFlYaGlEeEY4SFd3MXVDTDk1dXU4TU9udXAtcg?oc=5)
+
+2026-12-07 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNWTUxWUtES2xQQTlmM2ZKTDN3TURJSE1SQUQxUnhocjRmVUMxZmVBWXM1WUN6X3FYQzB5NWc2MDJYbDJVR2NGMUllcTRXUk5lTUJsMjAwSGR5N0c3Q25kYWw1MjhTSFI5Q3lCWExiaUhrbXpQZjFJd01KUW5mX2lwU0RPTkFHemQ0NGZ5d0pOUmtwMjZnS3c2YnVHSU9wUW9Wc1BDSDB1MW5LSVgtOHdoTl9MSjFndkdDWFRMVW1EanhGdmhwTEI5aE5rRVNKSUdDZllfN0ZXZEFMUHpXSzViQWw0T2U3VHBkU3Y5QmpvUnhFOHlPSEZ2ZWV0bXlRUHJORW14NjEzVEJ5TDRfM3o3S3ZzOHk3MFQwUzlKRm9mclJGa0xIZFlYaGlEeEY4SFd3MXVDTDk1dXU4TU9udXAtcg?oc=5)
+
+---
+
+### [قلة النوم تزيد الهبات الساخنة لدى النساء بعد انقطاع الطمث.. دراسة تكشف - اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxOZ0NxV25mLTg0TGxMQl95RTlXWXdhbkFRai1zelRraFFFTFZVN2VNTG81eUFPZS1TWXRGdEpRb2ZpdWdaZjAyekVYWExTSXRySnRUSTN4OVVLWDBoaFp3STdrZF95QlkycWRHODk2YlFfQkFRY2Y3V0Yta2lYc1lhM21scGI1bm90SDR3YkJnc0NLMXJQTC01WVhyYkVISFdUSnQwcFItS25Oa1RPc282Q2ZYOVVsbFAtYzVUV1lVdmdfWVFFeGI4T05iQVFkNWRXOG5xRHA1WGRQYW5fa1Jud0dGenpyZGpieXhISV9IQUVSVVRyMUQzRFZDSDMyTnZwb2NZNl9fSDB0ZkVYSk1CZW1fRDhpSTlHTnBVYUVxTjdfUEFNbldFT2g0S2hsbHE5MDdvbUlxQUE5OEZtdUZwV2hjcmY5TVRzZHh1UWswcHNUaHNBWUpDYUhwRmh4U0ZCcF9EMDYtOGlOYlIyY0pHdi0yeGhyYzRZQ1pVbS1vOW4xNGktYmxxQm5aN1NSSjg1aFV0MnJHSDRyb0NOSlNrMHRYVkJSZDVhNTR1SEZla1VIN0NGMVV4QWNpb21aM2t6elI0M2ZQaS1DbTNFRHJZWHR1UVpmVVFGQXFhSE0zaDB4VWwtd2fSAeADQVVfeXFMUEdCR3hhS3loRlRkTjQyMUs0OW9fVktrdEVSMDQ3anFwMXJqWE13Rjk3YXJiQm82SE5sOFBsTHJubWNnd0JZUFRfNHg5anNKT2hoYnEyUk9IWHNOOHVrZ21iS3kxMDl3UXZ3R0tScDhOX1BDcU5IUnVuMDU3aTdRdmo3MFNPeF9sTDlDZkpYTTRsVnNDTnFrQXM4MU9YRk9IaWtsLTNuV2JpOV9ZRjNXbjIyOVBCdjdlVGNOWFBmckZPMmlRQW1mNngwMXd4clJvQ2M2TXlLcTB1Q19rTjBpcHdNQ1dINmtCSWpLTDdsRlBRN3I4VXAwcWhCb21lemFGbXBZZ3JaN2tqREN1dEkxaE5vSzdBdWQtR0hJbDNUSGRqcWJOOURoZndYcnFPVmJDODcwY1BfbkRWRG13YWtkcXJNbjVXQTBCbTUtUXFKWVgtcGYxY2NjOEVOb2NBMGhlY3ZRMG5JR25hcS1lNXZXM2l5VjF3b05XYlp5Q2oyZi1ZckNfV2l3MUxrZFBYRm1uYXJtdVlOYlZ0c0RQZjNhdVNkWW5qTmFFLXk3VW8zczU3ZUdiN2t2bmpSeW52eG84bC1UOXhXc2s4NUJMcGdNREFNWEJDdjdwdU5QS0xZQkxT?oc=5)
+
+2026-12-07 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxOZ0NxV25mLTg0TGxMQl95RTlXWXdhbkFRai1zelRraFFFTFZVN2VNTG81eUFPZS1TWXRGdEpRb2ZpdWdaZjAyekVYWExTSXRySnRUSTN4OVVLWDBoaFp3STdrZF95QlkycWRHODk2YlFfQkFRY2Y3V0Yta2lYc1lhM21scGI1bm90SDR3YkJnc0NLMXJQTC01WVhyYkVISFdUSnQwcFItS25Oa1RPc282Q2ZYOVVsbFAtYzVUV1lVdmdfWVFFeGI4T05iQVFkNWRXOG5xRHA1WGRQYW5fa1Jud0dGenpyZGpieXhISV9IQUVSVVRyMUQzRFZDSDMyTnZwb2NZNl9fSDB0ZkVYSk1CZW1fRDhpSTlHTnBVYUVxTjdfUEFNbldFT2g0S2hsbHE5MDdvbUlxQUE5OEZtdUZwV2hjcmY5TVRzZHh1UWswcHNUaHNBWUpDYUhwRmh4U0ZCcF9EMDYtOGlOYlIyY0pHdi0yeGhyYzRZQ1pVbS1vOW4xNGktYmxxQm5aN1NSSjg1aFV0MnJHSDRyb0NOSlNrMHRYVkJSZDVhNTR1SEZla1VIN0NGMVV4QWNpb21aM2t6elI0M2ZQaS1DbTNFRHJZWHR1UVpmVVFGQXFhSE0zaDB4VWwtd2fSAeADQVVfeXFMUEdCR3hhS3loRlRkTjQyMUs0OW9fVktrdEVSMDQ3anFwMXJqWE13Rjk3YXJiQm82SE5sOFBsTHJubWNnd0JZUFRfNHg5anNKT2hoYnEyUk9IWHNOOHVrZ21iS3kxMDl3UXZ3R0tScDhOX1BDcU5IUnVuMDU3aTdRdmo3MFNPeF9sTDlDZkpYTTRsVnNDTnFrQXM4MU9YRk9IaWtsLTNuV2JpOV9ZRjNXbjIyOVBCdjdlVGNOWFBmckZPMmlRQW1mNngwMXd4clJvQ2M2TXlLcTB1Q19rTjBpcHdNQ1dINmtCSWpLTDdsRlBRN3I4VXAwcWhCb21lemFGbXBZZ3JaN2tqREN1dEkxaE5vSzdBdWQtR0hJbDNUSGRqcWJOOURoZndYcnFPVmJDODcwY1BfbkRWRG13YWtkcXJNbjVXQTBCbTUtUXFKWVgtcGYxY2NjOEVOb2NBMGhlY3ZRMG5JR25hcS1lNXZXM2l5VjF3b05XYlp5Q2oyZi1ZckNfV2l3MUxrZFBYRm1uYXJtdVlOYlZ0c0RQZjNhdVNkWW5qTmFFLXk3VW8zczU3ZUdiN2t2bmpSeW52eG84bC1UOXhXc2s4NUJMcGdNREFNWEJDdjdwdU5QS0xZQkxT?oc=5)
+
+---
 
 ### [دراسة: التدريب عبر الهواتف قد يساعد في الوقاية من الصداع النصفي - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZjFud3d0TGJaUUEyUUl0Mm5zMEdlNklZQjNyWTNaalFjdW8zdmkwMzlsdWhQLVhkVnJSN1V1MjFUbW40U0d0NHBPVGlOcC1PNjZndFhsUnFjaTdtMTBr?oc=5)
 
