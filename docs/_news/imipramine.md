@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Imipramine؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Imipramine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Imipramine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/imipramine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (9)
+
+### [أبحاث علمية تدرس فاعلية الأعشاب الطبيعية في تعزيز الذاكرة ومواجهة القلق - جريدة القدس](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkR0ejc3a2ljX044d0lXa2F2U1VObDBrQ0tBV2MxZGZPSmdUaWY0SUFBU1hiLXQ2a05tWkdvQk9GUkNfSWR2bjJ2QTdDNDZKNTZ3ZXRtc0NXbnFBZi1nNUtSNDhMWXFYcVE3dnF0MnBxR0wxMFdBcms3OXR4ZV9hYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة القدس](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkR0ejc3a2ljX044d0lXa2F2U1VObDBrQ0tBV2MxZGZPSmdUaWY0SUFBU1hiLXQ2a05tWkdvQk9GUkNfSWR2bjJ2QTdDNDZKNTZ3ZXRtc0NXbnFBZi1nNUtSNDhMWXFYcVE3dnF0MnBxR0wxMFdBcms3OXR4ZV9hYw?oc=5)
+
+---
 
 ### [سؤال برلماني يطالب بتوفير أدوية اضطراب فرط الحركة وتشتت الانتباه بأسعار مناسبة](https://news.google.com/rss/articles/CBMiigRBVV95cUxQZEE5VFVxQUpBTS1JQzU5QmhPSjNoSUV6SVpsRUlWM21ZVjh1LXZkMXlVMjJBaGdyc2M1TDFaN3dIWjFhdU1aeDlVdnYwTmJCbVRhQnUwQnpQcTlSaE5kZWZZYy1oZE42RUYxNk1RYk81SWR3d1pIT0pMN3RScFhwV3ByckFzQldXSld6SzFMdUdVcjlUVmNKZUhQNmVyYUdwU0VXSm0tZDBrTnJYLVpRdFY4YWNFWG1OZzFiWmo2bm5JOGN4cTdSZzloSjNHWmxnek9lTmhqNDRkbXVzYzFKbWdDeVRtZDM2QkxNWDlYSGJQdlhGNG1JcC1pa3F1ODJUMUN1OVdQN3Z1ek83bnVqTGpGaVhPUGVQcGVadVlaYnpEMWdfNHU1MS1jOHNUbnRieG5HNElwOUZ3bkE1QktnU0s1cnZUMTRVUEVTd1dBSENvZDhaTDFBd0VmMll6aF9OVU9FMWF0dExIcEt6M2hmY012b3JqTXpHdU9rR0pFWFJxaG53dEFWVFNSMVBYWHJudWhQbjctdkRRQS1LR1h2cmRjQk54MlZtQzM2TXh1YVFLbHgtTWNFMWdvNnA4WkNiUEZyTFB6Z0U4NGxrUm1NcEJ0eHhhUGNvenJMb012NmRQemlpU2xiN1B1N2g4MDZjWGhEeVBYdG5PaDVIRnVxZXc5SWI2bkJDSHc?oc=5)
 

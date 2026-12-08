@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Iohexol. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/iohexol/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # أخبار عن Iohexol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Iohexol؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Iohexol</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Iohexol</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/iohexol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [أبحاث علمية تدرس فاعلية الأعشاب الطبيعية في تعزيز الذاكرة ومواجهة القلق - جريدة القدس](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkR0ejc3a2ljX044d0lXa2F2U1VObDBrQ0tBV2MxZGZPSmdUaWY0SUFBU1hiLXQ2a05tWkdvQk9GUkNfSWR2bjJ2QTdDNDZKNTZ3ZXRtc0NXbnFBZi1nNUtSNDhMWXFYcVE3dnF0MnBxR0wxMFdBcms3OXR4ZV9hYw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → داعي الاستعمال المتوقع «القلق (anxiety)» (L5)</span>
+
+المصدر: [جريدة القدس](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkR0ejc3a2ljX044d0lXa2F2U1VObDBrQ0tBV2MxZGZPSmdUaWY0SUFBU1hiLXQ2a05tWkdvQk9GUkNfSWR2bjJ2QTdDNDZKNTZ3ZXRtc0NXbnFBZi1nNUtSNDhMWXFYcVE3dnF0MnBxR0wxMFdBcms3OXR4ZV9hYw?oc=5)
+
+---
 
 ### [احذروا توريث القلق للأبناء](https://news.google.com/rss/articles/CBMiREFVX3lxTE9FbFN1djR5WDRfSWxfTWliN3czLUlPRnVQWkVzbzBFaVhZcHVwOWdWeVFXai1ZVWlLRzdjdFhJaUd6TWtj?oc=5)
 

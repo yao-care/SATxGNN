@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 3 خبرًا، 40 من الأدوية ذات الصلة."
+description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 4 خبرًا، 40 من الأدوية ذات الصلة."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ فيروس نقص المناعة البشرية (hiv infectious disease)؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -74,7 +74,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [روسيا تتوقع القضاء على فيروس نقص المناعة البشرية بحلول 2035](https://news.google.com/rss/articles/CBMiREFVX3lxTE9IQmI1UzlwMklaUThGSXFid2JIS2FaSVc0eFlfMkktMlk5Qy1jdHl5M1VzSWVRN0FrSzhuR3Fwb1h0TUh5?oc=5)
+
+2026-12-08
+
+المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE9IQmI1UzlwMklaUThGSXFid2JIS2FaSVc0eFlfMkktMlk5Qy1jdHl5M1VzSWVRN0FrSzhuR3Fwb1h0TUh5?oc=5)
+
+---
 
 ### [منظمة الصحة العالمية: علاج فيروس نقص المناعة البشرية أصبح أكثر سهولة](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPS0otLVVwUGdndmw5UER2WGJ0UmVaZFluZ0tsUUFpNlZnR3VUQWZyUVRBd19WQUZOTHpHMkcwZWV5aE1xTWRFX1pkS1dQbDhZVHU0QjNXbUZ6MkZneGtQSFpVY2ItTjh5VUJ3emc3QWs2U3RJb2lRUDNaSjdDUDhoY3JXUU5lVXVhNXB1UU5RQ3FVQzczX0JJZ3lDb3FyUVhVYy01VmRLR3BKLXBlUnl3a0N4aEtGcFFpX08zOHNUaU10VHY1X1BMWlRfZkdYVUlyV0luemhQbjlMVVR0el9zdUdTUkdXLU8wdWJ0WWFzM3B5RF9yQjZFMlpWS2x3NGtzUVBKcVU3RDVWZzNjTFoxdmJjWkRnYUlqSXY2N082Q1lodVF2Q08waEJPdGxDRWNtaEN4RWlCTW4yWktPX1dhVHdrWQ?oc=5)
 

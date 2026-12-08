@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Risperidone. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # أخبار عن Risperidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Risperidone؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Risperidone</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Risperidone</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [من مكمل الطاقة إلى شرارة الهوس: دراسة تكشف كيف يحرّض الكرياتين الدماغ في الاضطراب ثنائي القطب - أخبار حياة](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOTGg4SDRPWmdxdjY5MUhsVldtRlRfVGNQc0tTUWJTR0NZSG9yQk5Xa1hCMm1TaVlCeW54MWcwM0VILU5HNE5WZG05WlFuei1tLXlOeFZ4dXgyY2dYcDEzdmpIUVlnZWstanhsNFNjN0U1blRqU29LckpjQmh5YVFnMzlxUWc0UTJFYlhFYzBzdzhjamM5NnlvT1VteTZKSHIyRTUxbEdQU0dPRV8zZk1vMzZUdDR5TndHa3RaSGdteWNmYmFsNDE4eG9wbDlVWnlvaV9QdFk3dlNrbWZHLW5KdVJ0TmN6QTIyd2w4ZTZvWFBJeEh3S3VpMllVdWxSa0gzai1GdkNnUUVaVlRQWGJySGxja3QzbWNIT0tfMXZ4djVEQU1xX244OXhnX0FMVUNfZDNDdHhLTWxVZ2ZId3l5OGd5REd5V2ZIZ1VyN3dVSFU?oc=5)
+
+2026-12-07 <span class="news-indication-tag">الاضطراب ثنائي القطب</span>
+
+<span class="news-basis">الصلة: “الاضطراب ثنائي القطب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [أخبار حياة](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOTGg4SDRPWmdxdjY5MUhsVldtRlRfVGNQc0tTUWJTR0NZSG9yQk5Xa1hCMm1TaVlCeW54MWcwM0VILU5HNE5WZG05WlFuei1tLXlOeFZ4dXgyY2dYcDEzdmpIUVlnZWstanhsNFNjN0U1blRqU29LckpjQmh5YVFnMzlxUWc0UTJFYlhFYzBzdzhjamM5NnlvT1VteTZKSHIyRTUxbEdQU0dPRV8zZk1vMzZUdDR5TndHa3RaSGdteWNmYmFsNDE4eG9wbDlVWnlvaV9QdFk3dlNrbWZHLW5KdVJ0TmN6QTIyd2w4ZTZvWFBJeEh3S3VpMllVdWxSa0gzai1GdkNnUUVaVlRQWGJySGxja3QzbWNIT0tfMXZ4djVEQU1xX244OXhnX0FMVUNfZDNDdHhLTWxVZ2ZId3l5OGd5REd5V2ZIZ1VyN3dVSFU?oc=5)
+
+---
 
 ### [الكرياتين يفتح باباً جديداً لفهم الاضطراب ثنائي القطب - صحيفة الخليج](https://news.google.com/rss/articles/CBMikARBVV95cUxOcndMNGJTU05Pa3pJSklvbGZMYnFUZlRyX2ppemhna3JZSWJkZmdJU3c2RXVwakItWUdWX0dSLUViZFNEaDFTb0YtOWJrRHNtM2d1YjBEOThRUEZyR2JWN0M4MlFFdmcwaElyMm55eTRqaVRCd09ESnJHOFVMd1BzeGhEdnRVUEVQYWx2ekotU3NWZ1FueTA2blVXWmFYV09SQkEwMkZ5UHpLcnhjakJPaDZuakdrUjZXY29leThBVkNSSVBpRmM5TWNRcXpTT052dXA3dWN5NHlTaktzV2JKMm96RHJtT1ZpclVwXzBFSUdMRXYtdEhrMENkeHJYT2ctQzNhVGFRbFVJZl9ueG5SUUgxVnhXLTZpSTUyNGdnUnYteFBBb3o3Mi0wT1JtNFRQVXBUYUtjT1MyQXg5MkwyOThvbS1EYzBWRUlHaGZIdmJkdDV0YTdpekVQZzUyOGplakhMc0kwTzl0clUtRTJ2eVhPbUg0VEhIVmdTRDJLY3VfMWlaSWQ1SmhsSXR4b3pfVV9lNmFiY1ZoTlhheURXRmloMVFaNlV2Rmtma1FFRGJJZGRxVl9nLW1OSjdfUXlsczJ5TFlTemRlLXZlbFFXZFpLVTc1X21jb0s2dkUyaXFOVHdRb1dyb2VScTFEaE55LWtxdnp0TFUtNW1tMHBVY0w4VExxWWN5T0Z4NUxHTXQ?oc=5)
 

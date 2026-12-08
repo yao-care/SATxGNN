@@ -1,16 +1,109 @@
 ---
-layout: id_redirect
-permalink: /news/donepezil/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Donepezil"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Donepezil. 8 من دواعي الاستعمال المتوقعة."
+permalink: /news/donepezil/
+last_modified_at: 2026-12-08
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/donepezil/">
-<meta http-equiv="refresh" content="0; url=/drugs/donepezil/">
-<script>location="/drugs/donepezil/"</script>
-<a href="/drugs/donepezil/">/drugs/donepezil/</a>
-</html>
+
+# أخبار عن Donepezil
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Donepezil؟">
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Donepezil</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Donepezil وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (8)</strong>:<ul>
+<li>اضطرابات الحركة النفسية المنشأ (psychogenic movement disorders)</li>
+<li>chronic tic disorder</li>
+<li>primary orthostatic tremor</li>
+<li class="indication-matched">extrapyramidal and movement disease<span class="indication-tag">📰 اضطرابات الحركة</span></li>
+<li>benign shuddering attacks</li>
+<li>tremor-nystagmus-duodenal ulcer syndrome</li>
+<li>benign paroxysmal tonic upgaze of childhood with ataxia</li>
+<li>lingual-facial-buccal dyskinesia</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/donepezil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (2)
+
+### [وهران: أسبوع جراحي متخصص للتكفل بمرضى اضطرابات الحركة بالمؤسسة الاستشفائية الجامعية أول نوفمبر 1954 - يومية الاتحاد الجزائرية](https://news.google.com/rss/articles/CBMiygJBVV95cUxQMDdlZUNJMk9ISGVXbU5uejB4UDQ5WkU1MDJ0NExrb2xWZkdWYV9vNUZlQmMyVndVUl9qcnQzWWphU0hsbDdhS3pZbFpuMmNkZXZ6ZlZQTWpuV1IwOHhpT0FyYkJ1eUdRT3JfR3JIeGd2YjBkNHF1N21peXlRV1VzaURZbmhNNUd1QjdCNzRkZHdVZ1FPT3ViYTdVM2lMTWdYX1NmYkJlSWJibzFGa2VYYXE1aVMwSVpCU1lodlZmbldUZWVqYjdFSklLemtVMkZRV2ZJdFFxV29ocXhKUHhYNVh2NGVEZXJDS3NGUE5Bc0U1VTF2U2RFaU1DUXFFdlRlOGQyeG5hNVVTQmhvbWRpVk5DU2F2SEplM0NQaGg0ZjRQWUlaVV9JUmhnemV2R2U3ZXRDR3kzb01naTNqMDlNVWRYZ1E4NklGcXc?oc=5)
+
+2026-12-08 <span class="news-indication-tag">اضطرابات الحركة</span>
+
+<span class="news-basis">الصلة: “اضطرابات الحركة” → داعي الاستعمال المتوقع «extrapyramidal and movement disease» (L5)</span>
+
+المصدر: [يومية الاتحاد الجزائرية](https://news.google.com/rss/articles/CBMiygJBVV95cUxQMDdlZUNJMk9ISGVXbU5uejB4UDQ5WkU1MDJ0NExrb2xWZkdWYV9vNUZlQmMyVndVUl9qcnQzWWphU0hsbDdhS3pZbFpuMmNkZXZ6ZlZQTWpuV1IwOHhpT0FyYkJ1eUdRT3JfR3JIeGd2YjBkNHF1N21peXlRV1VzaURZbmhNNUd1QjdCNzRkZHdVZ1FPT3ViYTdVM2lMTWdYX1NmYkJlSWJibzFGa2VYYXE1aVMwSVpCU1lodlZmbldUZWVqYjdFSklLemtVMkZRV2ZJdFFxV29ocXhKUHhYNVh2NGVEZXJDS3NGUE5Bc0U1VTF2U2RFaU1DUXFFdlRlOGQyeG5hNVVTQmhvbWRpVk5DU2F2SEplM0NQaGg0ZjRQWUlaVV9JUmhnemV2R2U3ZXRDR3kzb01naTNqMDlNVWRYZ1E4NklGcXc?oc=5)
+
+---
+
+### [المؤسسة الاستشفائية 1 نوفمبر تنظم أسبوعا متخصصا في جراحة اضطرابات الحركة](https://news.google.com/rss/articles/CBMiwAJBVV95cUxONUFFOW0tbVRIeGR2NE9Cb2ZiREVaeVpsZmJ4c0xRMVlwTXlYb194Tkl0b3psTW04TU9BU0lBZTZBN1M3emdPNldVX3ZQODRsLUtsbFIteFkzM3VWLUNkaVZoaUhKbTcwMURTN09kY0xtdnpLVjR3ckVJX3RiUTM4eGpiRUJWUk1ZYmwtSXBmUlBIcWppR3dqUC1IU1R0RHRSZGt6NU1YcGhmdjVNV2M5aEpERm9wVld1WnpLY0sxMmZnRGhzM3d3TGIwZExGZGZueFIyMmpVN2lyWjZUVDFUU20yWW1LSFByOXo3UGFJQ3dKYWd3M1A1YnRzd1ZYTVgxLUxINXhUOHRZOEdYdTNOa05ZLS14TmY3VXNLZ3dTZ2pjWjBvaGMwejhSNGZsZXJldHJpT3BYTU5fM00waEhueA?oc=5)
+
+2026-12-07 <span class="news-indication-tag">اضطرابات الحركة</span>
+
+<span class="news-basis">الصلة: “اضطرابات الحركة” → داعي الاستعمال المتوقع «extrapyramidal and movement disease» (L5)</span>
+
+المصدر: [Elmawkie.dz](https://news.google.com/rss/articles/CBMiwAJBVV95cUxONUFFOW0tbVRIeGR2NE9Cb2ZiREVaeVpsZmJ4c0xRMVlwTXlYb194Tkl0b3psTW04TU9BU0lBZTZBN1M3emdPNldVX3ZQODRsLUtsbFIteFkzM3VWLUNkaVZoaUhKbTcwMURTN09kY0xtdnpLVjR3ckVJX3RiUTM4eGpiRUJWUk1ZYmwtSXBmUlBIcWppR3dqUC1IU1R0RHRSZGt6NU1YcGhmdjVNV2M5aEpERm9wVld1WnpLY0sxMmZnRGhzM3d3TGIwZExGZGZueFIyMmpVN2lyWjZUVDFUU20yWW1LSFByOXo3UGFJQ3dKYWd3M1A1YnRzd1ZYTVgxLUxINXhUOHRZOEdYdTNOa05ZLS14TmY3VXNLZ3dTZ2pjWjBvaGMwejhSNGZsZXJldHJpT3BYTU5fM00waEhueA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>
