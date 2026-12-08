@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن السكري (diabetes mellitus)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السكري (diabetes mellitus). 12 خبرًا، 8 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السكري (diabetes mellitus). 13 خبرًا، 8 من الأدوية ذات الصلة."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # أخبار عن السكري (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السكري (diabetes mellitus)؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>السكري (diabetes mellitus)</strong> و8 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>السكري (diabetes mellitus)</strong> و8 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (13)
+
+### [هل يحمل ارتفاع السكري آملا لعلاج مرض السرطان؟](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FLWU0TXk3Rjk3aURFbGZoVnpsN29ERW1XS1hrY3dhRmJyT2EwMjYteDJPUjdFaVZvZFQ0Wm1RdTF1bW5zSGdmb1UxSEJnRjk4M2NzaGR1T2VUYW1jZ3RyaURkaXlMZDBoTXc?oc=5)
+
+2026-12-07
+
+المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FLWU0TXk3Rjk3aURFbGZoVnpsN29ERW1XS1hrY3dhRmJyT2EwMjYteDJPUjdFaVZvZFQ0Wm1RdTF1bW5zSGdmb1UxSEJnRjk4M2NzaGR1T2VUYW1jZ3RyaURkaXlMZDBoTXc?oc=5)
+
+---
 
 ### [حملة مجانية للكشف المبكر عن اعتلال الشبكية السكري في مركز الروضة بدمشق - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9QWktUYnFtMHdFakxkWkMwbmhVZHdRcUVSWGtBa0FhZUVJeEEzVlJ6d0w5RDJQRjlqNmhxb0t0QXBoT3M4MGZzTDZNYU0ycDV4WFhZ?oc=5)
 
