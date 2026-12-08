@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Orlistat؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (6)
+
+### [ليلي تكشف نتائج دواء السمنة الشهري برينيباتيد - Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPRGxjaHNPaWRlWlZwaWd3SWZBM09QVzY3Y2Exc0I0VmpiY2RKRUQ3eGdWc3M5aFdyOGxXN2JLNjlibUk3LWVNTG11VnNkOUhINnBmWTBIUktkSjJ2alM2NnZoak0teDNyX21IWWw4LW91V1RmNDBlZl85MzNiVXZyX0VQX0dUTl9yajloNFhhWVZfbjhWU09RcnZlNTIxRy02alZNR2NHc19HSGl3Y2xDa01zUDhLcWVlRVFIaU9vYnRWT0haVkZCbm9YZ3dpNk53R25fRXctcEFQZ290Vk42UWlCRXlJTU96VUVaZEgyVnlwYWNaMXBOX0toUzJ3WFB4ZlBzY19UZ2w1TVd1YmFVMWJhRXg0WDJHc1c5VkJZc2R4UVIxZmxFRm5QYUZzUDRJbFM5TzEtVFhxWE9fTXRtZDNB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPRGxjaHNPaWRlWlZwaWd3SWZBM09QVzY3Y2Exc0I0VmpiY2RKRUQ3eGdWc3M5aFdyOGxXN2JLNjlibUk3LWVNTG11VnNkOUhINnBmWTBIUktkSjJ2alM2NnZoak0teDNyX21IWWw4LW91V1RmNDBlZl85MzNiVXZyX0VQX0dUTl9yajloNFhhWVZfbjhWU09RcnZlNTIxRy02alZNR2NHc19HSGl3Y2xDa01zUDhLcWVlRVFIaU9vYnRWT0haVkZCbm9YZ3dpNk53R25fRXctcEFQZ290Vk42UWlCRXlJTU96VUVaZEgyVnlwYWNaMXBOX0toUzJ3WFB4ZlBzY19UZ2w1TVd1YmFVMWJhRXg0WDJHc1c5VkJZc2R4UVIxZmxFRm5QYUZzUDRJbFM5TzEtVFhxWE9fTXRtZDNB?oc=5)
+
+---
 
 ### [ليلي تكشف نتائج دواء السمنة الشهري برينيباتيد - Oz Arab Media](https://news.google.com/rss/articles/CBMirwZBVV95cUxOcGpPQTNpcmZ6OWMwTFZNWFdTSGRyQU5tajJnSVFhQkNvMGZDYjdQV1g4QUF2a0dTa2xhU2dmTDFUbkpZZmR1eFA5ZWt4STUtaTNSZldmQ1pZNm5iMlJyQWRlLS1jY1hUeFltMmFQaG96R0luOFJjOHN3Z2Q0SlM3eVN6N1VsVnFEZm1ZUVFUZFlTWWFybGFaR0hqai1LTlV5bnNLb25RSEtSZjdwdkNnbFVkRElNR014N3J2dXB0ZFdPdUNETnhqOWh2RTNYQlRnQUE0a2VCaGI5WW9aZlFGUkg0cm1wXzhLeFRxYjJqVWRmMGV1cVRIYjJvMWJxTW1WOWIzcnFUZExCbHd3R2RIeDQya0kwTnM1RHAteTRwQmJRenZrVF80VHJXSzJhQ0ZFS2F0azkwSmdzZlpQT2tyZ3NQMmtPR3hyQWNKdXB1MmhuWDZmZ1RwRF9tMzdEdkpER2pSQ3NJM2NsbFI2eXNRRzJHRXFuV2hpLVl1VUpUX2IyLVNKbDFDdEdJTjg4M0hMUkZxaXJzVDFVS3h4b2NXRDN6V0E1NFNDUnM2NGt2aVR0UVRoX2NmdUgwdDFDaThjLXRTU1VTdVhDSWNMUHZibTVvR3llSVg5WHk1ZGRGQXB0Z0FaWFR2S1VrN2Rja2hPWXVZSUN4eERNZnh2S0JzQlBwU2xOTTNGVFNMWFZSVG5vS1lfTXJDMnFpTDhTNXJIU2xXd1ZPaGZwZDlzRV82RHdxamxGMGcwdUZaUDU3dVh6UExwcUVTejRMY0FyVV94bHdEZDJ1MDJ0OEoySm5FN1lsN1VabWtKYlU1c0VPME9WZ0c4RmJLVU1Sb053T1FrOWl1aEVycTJUdlZ0dm9UMExOa1pDM2lUT1VVcTVJaHBjU05rSzFrU1hTNmFjcWJvejl1VVlaNFJNdEtrY3lOV1pGQVJ3Y0tkUEkyel9vck9fNzhUX25ySzFnbENtbU15eE9YTnRMYUY0RjI3eVlYSXhyZm12NHlmUWpQc3dlUUJhVWxLZ0RRUmxXdFlIRVlBbFc4REtTMzhPdzhJdU0xY2FLMWZ2d2o3emE0Q1d4WQ?oc=5)
 

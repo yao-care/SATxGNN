@@ -41,6 +41,16 @@ last_modified_at: 2026-12-08
 
 ## أخبار ذات صلة (50)
 
+### [دراسة تتيح لمرضى سرطان الرئة المتقدم فرصة أكبر للخضوع للجراحة - قناة المملكة](https://news.google.com/rss/articles/CBMi8wNBVV95cUxPMFN4ODZTX0NXR2piTWxMY1R5cmE0WGdRSkZSS096bFRLSUZTWE9Mcnc5RnVIZ2V6Q1J5enJKNEZSVmVkVWVTRHRZcWRVVWNrcWtfZUpRX0t1SXB3QXBqVUF0cEtaUGZZVU9HcTdBVERWaTJxZEFEMEc4UGpDa2JaWHl6YjJIQUlaTEstRW5oNks2QzhFX3F4aVZSdDMwaDFkeF9TNjRDVUduSzR6YXhvMzAwTzJkVnZnTUpZUjRKZXFZazdxdDIzWFg1QUgzS0VrLWJFN1dZZDhLZURuQnpTQlhlUTFHeDNFc2M3a2p4SmNSdVZCdE13YUc4NURQSGxvRzVPUGhmQ3k5MTM4bTN1NFBlS2sxdU1xa1Y3ZzZoOGRBeFJwZkRrTFpibzY3Y1JOR0NvWUM3Y2tRaDBYeFZJS0xrYWRTSExVUmhaVVFobERjUnNYUWp0ekJNVldqSWoySFhJczlmWDIwUHVFOUVMVEt5eGtrLUc1NDIxRF9WcGRIRWN3UlZuRTk0M1QtNVVNNTlPREd0YWFPM1ZpZGU5aFRFREtKVUhiWWRLZm04ek1jN0NwZjBrQmRVRUh3WmZfQ0VFcG9yLU1Xb1hzQ2g2cmZGZXdTQXg4cllRUXB4V3FmYlNYbG51Y01kSld2VGZBS1dr?oc=5)
+
+2026-12-08 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
+
+المصدر: [قناة المملكة](https://news.google.com/rss/articles/CBMi8wNBVV95cUxPMFN4ODZTX0NXR2piTWxMY1R5cmE0WGdRSkZSS096bFRLSUZTWE9Mcnc5RnVIZ2V6Q1J5enJKNEZSVmVkVWVTRHRZcWRVVWNrcWtfZUpRX0t1SXB3QXBqVUF0cEtaUGZZVU9HcTdBVERWaTJxZEFEMEc4UGpDa2JaWHl6YjJIQUlaTEstRW5oNks2QzhFX3F4aVZSdDMwaDFkeF9TNjRDVUduSzR6YXhvMzAwTzJkVnZnTUpZUjRKZXFZazdxdDIzWFg1QUgzS0VrLWJFN1dZZDhLZURuQnpTQlhlUTFHeDNFc2M3a2p4SmNSdVZCdE13YUc4NURQSGxvRzVPUGhmQ3k5MTM4bTN1NFBlS2sxdU1xa1Y3ZzZoOGRBeFJwZkRrTFpibzY3Y1JOR0NvWUM3Y2tRaDBYeFZJS0xrYWRTSExVUmhaVVFobERjUnNYUWp0ekJNVldqSWoySFhJczlmWDIwUHVFOUVMVEt5eGtrLUc1NDIxRF9WcGRIRWN3UlZuRTk0M1QtNVVNNTlPREd0YWFPM1ZpZGU5aFRFREtKVUhiWWRLZm04ek1jN0NwZjBrQmRVRUh3WmZfQ0VFcG9yLU1Xb1hzQ2g2cmZGZXdTQXg4cllRUXB4V3FmYlNYbG51Y01kSld2VGZBS1dr?oc=5)
+
+---
+
 ### [روسيا تطور لقاحًا جينيًا لعلاج سرطان البنكرياس - صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FMXZEamw1QUVra2Zqcjc3MzhFRHVNRldERHRCSUVmbDUya1Rab1dFQkkzazJWSjJkYm1OUTRIR1RqY3lwMDhJaG05cWN1dw?oc=5)
 
 2026-12-08 <span class="news-indication-tag">سرطان</span>
@@ -237,7 +247,7 @@ last_modified_at: 2026-12-08
 
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
 
-المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTFB2MnRPSk5lWmxMNEpoY1U4NGcyWFd5aEJWalVlREtnN1pGalJIRUQwbUNENVlfZkJ3ZUpybGRNXzFmblFh?oc=5)
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTFB2MnRPSk5lWmxMNEpoY1U4NGcyWFd5aEJWalVlREtnN1pGalJIRUQwbUNENVlfZkJ3ZUpybGRNXzFmblFh?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-08
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
 
 المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi9wJBVV95cUxOcnZLN1BlOFpzeGs1b3Z1eGFhamI1UVhyWkRYVmxTdHlZaDJlWGw4RmJOQVlVV09FczJLTkhzR3kxSVM0NDJlMnRPODFYX05zT3p6NWtDZ0xqVEV2eDRMaF9PQXc1ZkhUdmpGY3VuT3VQaEN0NVBvNS1MUXB2NnNIUlpQWVYwYkhUYjFNX1lsX2l5SlJDNkZ2Zkp3V1RfekJoNGxCUEdLT1BpLWU5cW1TcDZ6NjY1T29XSmV0VmhiYUNqV0o4Q3VpVV9TS3VfSEZDSUptZVR1Z3hweWxBRkduaFZ5MHROV3E1ck81Z2YtZHJXYy1ZTWVsbVZhb0JmanRYNHBXdkQ5aThJX3pwWlNoTXA0WnU3S3JaRkN5c0pzSEtOQ1BwdVVDS2JybXhwbXdYZ3J6Rnp3OE9nTlJEUnpGS0R6UGI4eVM1SlhnUjNRd200VC1wbkM0SWdMVGpUOUdrMnRjY1gzVnlhU3IzaHNnSU1GODA3dTA?oc=5)
-
----
-
-### [إرشادات روسية تحذر من عادات تزيد خطر سرطان الكلى والحالب - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPWHJhOUlsY3RlTEt0Y1BkajVUWmkwT29LWU0wUnNWSE4yRWtZcGZYcHg2ektPY3EyenFIWFY0V1NYcmk0REZKTlpYYTJjY3ZGNDQ1MUdrR2JJZnhMQ1hobGVhZkM4OHdENF9KR24wN2MtbDdVUERrQmZKSGgtOFl4cDVpMjUtTEpYa0dlNE1ad21NQVpxOTdvRzdGUzQxZ2poQXMwcE1PMlNNNnRuT3FuX1VySnhEUlpvN3pyTEFDaC1wX3BOTk5ndzRwN0EwN0Nod3Y2Mm9jVGRwUEFsRVBwTTBlVzFLTGNKTDFTNUR5SWhpNDA0UWZwcExPODdEQmdqVEhQVVpSLXBndDVqU0VQaHdUZV9vaWJ1T2trbl9QUEVoNWxFTndFUTFiQTMtTzRYYUZQV2hBWVMyNFlVZUxjdkYwXzl4UUZFUXM1eHBIWnBfMXhZUW82YnJXNHZNT2xuZ2RZcEpNckdMbEtPVkpKYw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
-
-المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPWHJhOUlsY3RlTEt0Y1BkajVUWmkwT29LWU0wUnNWSE4yRWtZcGZYcHg2ektPY3EyenFIWFY0V1NYcmk0REZKTlpYYTJjY3ZGNDQ1MUdrR2JJZnhMQ1hobGVhZkM4OHdENF9KR24wN2MtbDdVUERrQmZKSGgtOFl4cDVpMjUtTEpYa0dlNE1ad21NQVpxOTdvRzdGUzQxZ2poQXMwcE1PMlNNNnRuT3FuX1VySnhEUlpvN3pyTEFDaC1wX3BOTk5ndzRwN0EwN0Nod3Y2Mm9jVGRwUEFsRVBwTTBlVzFLTGNKTDFTNUR5SWhpNDA0UWZwcExPODdEQmdqVEhQVVpSLXBndDVqU0VQaHdUZV9vaWJ1T2trbl9QUEVoNWxFTndFUTFiQTMtTzRYYUZQV2hBWVMyNFlVZUxjdkYwXzl4UUZFUXM1eHBIWnBfMXhZUW82YnJXNHZNT2xuZ2RZcEpNckdMbEtPVkpKYw?oc=5)
 
 ---
 

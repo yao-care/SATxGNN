@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن السكري (diabetes mellitus)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السكري (diabetes mellitus). 13 خبرًا، 8 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السكري (diabetes mellitus). 14 خبرًا، 8 من الأدوية ذات الصلة."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-08
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السكري (diabetes mellitus)؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>السكري (diabetes mellitus)</strong> و8 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>السكري (diabetes mellitus)</strong> و8 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (14)
+
+### [من الاكتشاف العلمي إلى إتاحة العلاج للمرضى: فصل جديد في رعاية مرضى السكري في الإمارات](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Md3kzM0VxUnVnNDYzV0ZyV2RjRnNaLUJOQUxZUjMxRmdiYTNpbkM1NWl3elZla29fbGtFVk04Nkp3UzFWTHdxb2NKck4xUEwyWGlzV2dSMjBYQQ?oc=5)
+
+2026-12-08
+
+المصدر: [البيان](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Md3kzM0VxUnVnNDYzV0ZyV2RjRnNaLUJOQUxZUjMxRmdiYTNpbkM1NWl3elZla29fbGtFVk04Nkp3UzFWTHdxb2NKck4xUEwyWGlzV2dSMjBYQQ?oc=5)
+
+---
 
 ### [هل يحمل ارتفاع السكري آملا لعلاج مرض السرطان؟](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FLWU0TXk3Rjk3aURFbGZoVnpsN29ERW1XS1hrY3dhRmJyT2EwMjYteDJPUjdFaVZvZFQ0Wm1RdTF1bW5zSGdmb1UxSEJnRjk4M2NzaGR1T2VUYW1jZ3RyaURkaXlMZDBoTXc?oc=5)
 

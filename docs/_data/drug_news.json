@@ -10,12 +10,12 @@
     {
       "url": "/news/acarbose/",
       "title": "أخبار عن Acarbose",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -34,12 +34,12 @@
     {
       "url": "/news/aflibercept/",
       "title": "أخبار عن Aflibercept",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/agomelatine/": [
@@ -147,6 +147,18 @@
     {
       "url": "/news/urinary-tract-infection/",
       "title": "أخبار عن التهاب المسالك البولية (urinary tract infection)",
+      "count": 1
+    }
+  ],
+  "/drugs/ampicillin/": [
+    {
+      "url": "/news/ampicillin/",
+      "title": "أخبار عن Ampicillin",
+      "count": 1
+    },
+    {
+      "url": "/news/gingivitis/",
+      "title": "أخبار عن التهاب اللثة (gingivitis)",
       "count": 1
     }
   ],
@@ -878,6 +890,16 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    },
+    {
+      "url": "/news/daclatasvir/",
+      "title": "أخبار عن Daclatasvir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/danazol/": [
@@ -926,6 +948,13 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    }
+  ],
+  "/drugs/dasabuvir/": [
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/dasatinib/": [
@@ -1272,6 +1301,16 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    },
+    {
+      "url": "/news/elbasvir/",
+      "title": "أخبار عن Elbasvir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/eltrombopag/": [
@@ -1635,18 +1674,23 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/glimepiride/": [
     {
       "url": "/news/glimepiride/",
       "title": "أخبار عن Glimepiride",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/glucagon/": [
@@ -1705,6 +1749,11 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/guanfacine/": [
@@ -2030,6 +2079,18 @@
       "count": 2
     }
   ],
+  "/drugs/lamivudine/": [
+    {
+      "url": "/news/lamivudine/",
+      "title": "أخبار عن Lamivudine",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
+    }
+  ],
   "/drugs/lamotrigine/": [
     {
       "url": "/news/lamotrigine/",
@@ -2059,6 +2120,16 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    },
+    {
+      "url": "/news/ledipasvir/",
+      "title": "أخبار عن Ledipasvir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/leflunomide/": [
@@ -2603,12 +2674,12 @@
     {
       "url": "/news/orlistat/",
       "title": "أخبار عن Orlistat",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/obesity/",
       "title": "أخبار عن السمنة (obesity)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -2705,6 +2776,11 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/pimozide/": [
@@ -2723,12 +2799,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "أخبار عن Pioglitazone",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/piperacillin/": [
@@ -3250,6 +3326,11 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/simvastatin/": [
@@ -3281,6 +3362,16 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    },
+    {
+      "url": "/news/sofosbuvir/",
+      "title": "أخبار عن Sofosbuvir",
+      "count": 1
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/spironolactone/": [
@@ -3324,6 +3415,11 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/telbivudine/": [
@@ -3699,18 +3795,23 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/vildagliptin/": [
     {
       "url": "/news/vildagliptin/",
       "title": "أخبار عن Vildagliptin",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/vinorelbine/": [
@@ -3730,6 +3831,11 @@
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    },
+    {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 1
     }
   ],
   "/drugs/warfarin/": [
