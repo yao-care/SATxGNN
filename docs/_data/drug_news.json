@@ -10,12 +10,12 @@
     {
       "url": "/news/acarbose/",
       "title": "أخبار عن Acarbose",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -34,12 +34,12 @@
     {
       "url": "/news/aflibercept/",
       "title": "أخبار عن Aflibercept",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/agomelatine/": [
@@ -79,6 +79,16 @@
     }
   ],
   "/drugs/amikacin/": [
+    {
+      "url": "/news/amikacin/",
+      "title": "أخبار عن Amikacin",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
+      "count": 1
+    },
     {
       "url": "/news/salmonellosis/",
       "title": "أخبار عن السالمونيلا (salmonellosis)",
@@ -239,6 +249,18 @@
       "count": 5
     }
   ],
+  "/drugs/azithromycin/": [
+    {
+      "url": "/news/azithromycin/",
+      "title": "أخبار عن Azithromycin",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
+      "count": 1
+    }
+  ],
   "/drugs/bacampicillin/": [
     {
       "url": "/news/bacampicillin/",
@@ -349,12 +371,12 @@
     {
       "url": "/news/biotin/",
       "title": "أخبار عن Biotin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dyspepsia/",
       "title": "أخبار عن عسر الهضم (dyspepsia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/biperiden/": [
@@ -547,6 +569,18 @@
       "count": 1
     }
   ],
+  "/drugs/cefazolin/": [
+    {
+      "url": "/news/cefazolin/",
+      "title": "أخبار عن Cefazolin",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
+      "count": 1
+    }
+  ],
   "/drugs/cefoperazone/": [
     {
       "url": "/news/cefoperazone/",
@@ -585,6 +619,11 @@
     {
       "url": "/news/cefprozil/",
       "title": "أخبار عن Cefprozil",
+      "count": 2
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
       "count": 1
     },
     {
@@ -1197,12 +1236,12 @@
     {
       "url": "/news/domperidone/",
       "title": "أخبار عن Domperidone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dyspepsia/",
       "title": "أخبار عن عسر الهضم (dyspepsia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/donepezil/": [
@@ -1250,6 +1289,18 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/doxycycline/": [
+    {
+      "url": "/news/doxycycline/",
+      "title": "أخبار عن Doxycycline",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
       "count": 1
     }
   ],
@@ -1685,12 +1736,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "أخبار عن Glimepiride",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/glucagon/": [
@@ -1897,6 +1948,16 @@
     }
   ],
   "/drugs/imipenem/": [
+    {
+      "url": "/news/imipenem/",
+      "title": "أخبار عن Imipenem",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
+      "count": 1
+    },
     {
       "url": "/news/salmonellosis/",
       "title": "أخبار عن السالمونيلا (salmonellosis)",
@@ -2296,6 +2357,18 @@
       "count": 3
     }
   ],
+  "/drugs/mepolizumab/": [
+    {
+      "url": "/news/mepolizumab/",
+      "title": "أخبار عن Mepolizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
+      "count": 1
+    }
+  ],
   "/drugs/mercaptopurine/": [
     {
       "url": "/news/mercaptopurine/",
@@ -2499,6 +2572,18 @@
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الصداع النصفي (migraine disorder)",
       "count": 8
+    }
+  ],
+  "/drugs/moxifloxacin/": [
+    {
+      "url": "/news/moxifloxacin/",
+      "title": "أخبار عن Moxifloxacin",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
+      "count": 1
     }
   ],
   "/drugs/moxonidine/": [
@@ -2799,12 +2884,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "أخبار عن Pioglitazone",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/piperacillin/": [
@@ -3422,11 +3507,35 @@
       "count": 1
     }
   ],
+  "/drugs/telavancin/": [
+    {
+      "url": "/news/telavancin/",
+      "title": "أخبار عن Telavancin",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
+      "count": 1
+    }
+  ],
   "/drugs/telbivudine/": [
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
+    }
+  ],
+  "/drugs/telithromycin/": [
+    {
+      "url": "/news/telithromycin/",
+      "title": "أخبار عن Telithromycin",
+      "count": 1
+    },
+    {
+      "url": "/news/pneumonia/",
+      "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
+      "count": 1
     }
   ],
   "/drugs/tenoxicam/": [
@@ -3806,12 +3915,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "أخبار عن Vildagliptin",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/vinorelbine/": [

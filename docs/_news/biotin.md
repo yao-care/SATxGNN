@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Biotin. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/biotin/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Biotin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Biotin؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Biotin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Biotin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [Sante 2024 د. سعاده إبراهيم - عسر الهضم - MTV Lebanon](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OSWFYZlBjSHFxaVI3REhxdndaQW9nTG9IdkdzMnRQOEFSbTVYVWY0NU9TQWJZcnBHdkVHX1YxRW4xTkRHZnF2WVpDYkZyYTZ1cGlTSE1n?oc=5)
+
+2026-12-04 <span class="news-indication-tag">عسر الهضم</span>
+
+<span class="news-basis">الصلة: “عسر الهضم” → داعي الاستعمال المتوقع «عسر الهضم (dyspepsia)» (L5)</span>
+
+المصدر: [MTV Lebanon](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OSWFYZlBjSHFxaVI3REhxdndaQW9nTG9IdkdzMnRQOEFSbTVYVWY0NU9TQWJZcnBHdkVHX1YxRW4xTkRHZnF2WVpDYkZyYTZ1cGlTSE1n?oc=5)
+
+---
 
 ### [بعد انتشاره على السوشيال ميديا.. هل تعالج «حمية كوك» عسر الهضم وشلل المعدة؟ - مجلة الرجل](https://news.google.com/rss/articles/CBMi4gRBVV95cUxORHNfZU5rUmd1cTZVdldhUnRQZWl6OWNNc05iTEV0aUIxT2hSdHJGS2h5UU9fSU5ZNkt6TGZGWXZtNXM5VVVIWVVKV0VPbE1LY2pXV3F3blVzdERtOElpREx4d0lCeWNEZkgwYURzQ0JWMEJmVUI3MHJuejJ2REhnMmdXN0plZ0hnclNEYW8zcEZmOG5mNnk4N2doLVh4MFp1d1hfc3RCRVhVTVpIVWZSbWg1aDZwRHZ4RUxHZEEwd1BCaTd2Nk4wQVFqQ2pfZThWb0g2aTNha2FfYlkwSXQtTXBqamVfQ25QM2J0YkNGdmpMV2xDd0FaOVpmZ0U5SHRFaUQxWHFvcVJ1ZDVDX0JfMmF0M0RtV3hhRE56bElNR3FrM1dtZHhPekZMVHNMUm16ZVpsLTg1NXluZFVJNFpxSl9YVjdHZFF0NzlIR2h6YjlhdVhwRXVqUFRobkVfNjZYSE9VQVAyUW9SMmhVRzNJZFBoWkh4VkdYOGJlRUN0cmlEeVphVE40NWZwYVpxSWd4a2pJeXRKeUhNWDZBdE5NQ1dfRWQzcnA2em1OOEtpa0ZKN2lZSXdwTEN1bTRDWWN1ZkJ4UFVVZWJJSTg3QkJ6djVsTkhUVGVtelFKTm8yczRqb2R5VGltcnlxUVhtVXZmSWZkdHZVNzdPNUpCWmZSNi1nYk1mMXIxWEpLQVl3N3FIQ1JJa1FXaXJ6ZE1KSEFDb3FNZThFSDM1R0VpUXJFbllVNkFZTjEzcG8zRlVNelVPdWVwdmo3M1J1X3p4aEFpZDBsaWV1dFJSeGJVWW1pbVB3?oc=5)
 

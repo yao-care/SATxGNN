@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cefprozil. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Cefprozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cefprozil؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Cefprozil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Cefprozil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [ندوة بالرياض تناقش تحديات تشخيص الالتهاب الرئوي لدى المرضى المناعيين](https://news.google.com/rss/articles/CBMiREFVX3lxTE91elE3WUlnbXNwbjZqdWl0eVlydDVEa1ZWblpQRndlWFM3SXNlTUg2WHd3Z1NEczdhdEtUbWJ5Q0dRdGVx?oc=5)
+
+2026-12-05 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → داعي الاستعمال المتوقع «الالتهاب الرئوي (pneumonia)» (L5)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE91elE3WUlnbXNwbjZqdWl0eVlydDVEa1ZWblpQRndlWFM3SXNlTUg2WHd3Z1NEczdhdEtUbWJ5Q0dRdGVx?oc=5)
+
+---
 
 ### [أطعمة ومشروبات تقلل تكرار التهاب المسالك البولية.. أبرزها التوت البري والتفاح - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpbEJMQkFXRTUwd1dTZXNYRTk2ajdUWk5IMkZMcERIWmlpQlBJbGo0djZNQXVhWlRab1FnZUl1dkdEQkZvLWNF?oc=5)
 

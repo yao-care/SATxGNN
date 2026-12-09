@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Pioglitazone. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Pioglitazone؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Pioglitazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Pioglitazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
 
 ### [من الاكتشاف العلمي إلى إتاحة العلاج للمرضى: فصل جديد في رعاية مرضى السكري في الإمارات](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Md3kzM0VxUnVnNDYzV0ZyV2RjRnNaLUJOQUxZUjMxRmdiYTNpbkM1NWl3elZla29fbGtFVk04Nkp3UzFWTHdxb2NKck4xUEwyWGlzV2dSMjBYQQ?oc=5)
 
@@ -60,6 +60,16 @@ last_modified_at: 2026-12-08
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTE1FLWU0TXk3Rjk3aURFbGZoVnpsN29ERW1XS1hrY3dhRmJyT2EwMjYteDJPUjdFaVZvZFQ0Wm1RdTF1bW5zSGdmb1UxSEJnRjk4M2NzaGR1T2VUYW1jZ3RyaURkaXlMZDBoTXc?oc=5)
+
+---
+
+### [مريض السكري.. 6 خطوات تحمي قلبك من الجلطات القاتلة](https://news.google.com/rss/articles/CBMixANBVV95cUxOeXVoYUp0T3dEak5Db0MzTkxnNDNvUGZDeVVhYkJnckFXQ3lvSVNGcklScVIwLXBtd3R0QWFhdUxyZEZUcjZlam8zcFR6eWl4b1IyM3dsbzlhT1BuRXBDWEZCbGpJWFZVSjNqeXpza183OW1UZkd2ZmVCTnNMRFhQVnhHT2RhUE1vSnY2Um1xM2xXN1E5bll6RGxKTkJHUUg0ME5KbjRjUWZLWnFmTW1TcTlFb2d6dDZXYXhpSndWbzV0cVhTNVVPZEJxNVcwa1U5OTNXQjJEczdJWWZkazUtcDRMaFpaVFptSUtBT0VsMFA2YW4yMVVnWmpERF90bVZGbmREX1FsN0pIb25FSlREWWJmbTNPS3lzX2JwUjl0U2lILVliYnFJSWlIOTNpR1FSNHpGZVpheHhYWHN5WDI0SWtBTmFzQ1VEZ2pKOXdhV1h2TUx2R3BCLUNjY1ZKSTlpZEtjbGxFdW43R0tjbk8wU3hxUllVajFrT0pxcy1IQjV0bTJPaFF4UmduNF84bHUxb0xCQlZWcDJVZTJPWDVvWDY2ZWtkQlJQWVJjSDc0MlZKcGtHZjVmSHdrZVo3T0gycFo5cdIBygNBVV95cUxQRU15LW0zcmIwMk5lOTd2eDJ3bzMyMGhneU5UVWNuX2ZjMjhfVHJCMjlGMUwwLWZqRndwQmZieXZnSXRsQUc0dlVCZE1sNnZUSjBfZ3Y3eUp6Z0ZnSjRTcVFTdUVfY2dVWjRTLVViNlo0NnlKR3NFWWZmRlVwTElueHFrb2dMbGpJUjhWd0FsQW9QTlFWQXZaZUdBYklVQXdBUlZhbG5BVGU5SWRDMEd1TVZPY3pPT0RaN2hTY1FMR1RhMFZrVU13ZjF3MmUtcXpzZW43cUlxRS1sbkZwSGc1ZlNjaFF5QjZFbjlJUlJLS2lsLUJqOU5NWXhpM3VBSGplanYyczNQV3FFUEc1ai1NbG4zdndoYWR5OUlISkhhSkc4LXB6SGRUcWd3SUFLemNjMWVFSzNLM2x6QlRmdHYzU3BMckp1NWpGMzJEa2FVMmdlcWFXdkVXVzdDMWd2SWwwTnV1ZjJtaGNKcmFaWEYxMDQybDYtTVM4Si13aFlKY1VkSVJGTzVWTkZtckpORWJJTW13MFEtbXZWZ1BMUlJsc0RTTW9CWUIwQzk5M2lBeGlhSmFfYkFXOUhJd1RBSkhLTTQxYnZpR05udw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الكونسلتو](https://news.google.com/rss/articles/CBMixANBVV95cUxOeXVoYUp0T3dEak5Db0MzTkxnNDNvUGZDeVVhYkJnckFXQ3lvSVNGcklScVIwLXBtd3R0QWFhdUxyZEZUcjZlam8zcFR6eWl4b1IyM3dsbzlhT1BuRXBDWEZCbGpJWFZVSjNqeXpza183OW1UZkd2ZmVCTnNMRFhQVnhHT2RhUE1vSnY2Um1xM2xXN1E5bll6RGxKTkJHUUg0ME5KbjRjUWZLWnFmTW1TcTlFb2d6dDZXYXhpSndWbzV0cVhTNVVPZEJxNVcwa1U5OTNXQjJEczdJWWZkazUtcDRMaFpaVFptSUtBT0VsMFA2YW4yMVVnWmpERF90bVZGbmREX1FsN0pIb25FSlREWWJmbTNPS3lzX2JwUjl0U2lILVliYnFJSWlIOTNpR1FSNHpGZVpheHhYWHN5WDI0SWtBTmFzQ1VEZ2pKOXdhV1h2TUx2R3BCLUNjY1ZKSTlpZEtjbGxFdW43R0tjbk8wU3hxUllVajFrT0pxcy1IQjV0bTJPaFF4UmduNF84bHUxb0xCQlZWcDJVZTJPWDVvWDY2ZWtkQlJQWVJjSDc0MlZKcGtHZjVmSHdrZVo3T0gycFo5cdIBygNBVV95cUxQRU15LW0zcmIwMk5lOTd2eDJ3bzMyMGhneU5UVWNuX2ZjMjhfVHJCMjlGMUwwLWZqRndwQmZieXZnSXRsQUc0dlVCZE1sNnZUSjBfZ3Y3eUp6Z0ZnSjRTcVFTdUVfY2dVWjRTLVViNlo0NnlKR3NFWWZmRlVwTElueHFrb2dMbGpJUjhWd0FsQW9QTlFWQXZaZUdBYklVQXdBUlZhbG5BVGU5SWRDMEd1TVZPY3pPT0RaN2hTY1FMR1RhMFZrVU13ZjF3MmUtcXpzZW43cUlxRS1sbkZwSGc1ZlNjaFF5QjZFbjlJUlJLS2lsLUJqOU5NWXhpM3VBSGplanYyczNQV3FFUEc1ai1NbG4zdndoYWR5OUlISkhhSkc4LXB6SGRUcWd3SUFLemNjMWVFSzNLM2x6QlRmdHYzU3BMckp1NWpGMzJEa2FVMmdlcWFXdkVXVzdDMWd2SWwwTnV1ZjJtaGNKcmFaWEYxMDQybDYtTVM4Si13aFlKY1VkSVJGTzVWTkZtckpORWJJTW13MFEtbXZWZ1BMUlJsc0RTTW9CWUIwQzk5M2lBeGlhSmFfYkFXOUhJd1RBSkhLTTQxYnZpR05udw?oc=5)
 
 ---
 
