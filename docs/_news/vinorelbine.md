@@ -42,6 +42,26 @@ last_modified_at: 2026-12-09
 
 ## أخبار ذات صلة (50)
 
+### [فحص نظر يكشف سرطان نادر في عين أمريكي ويُنقذه من فقدان البصر](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RSEhVbDYwXzU4TU51U0x2Tzl4T1g0SVdYbnc5OTYwVDlic1l3OWw1b0hrOGNYeWxMY1I5SjFpTVhHMWVw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RSEhVbDYwXzU4TU51U0x2Tzl4T1g0SVdYbnc5OTYwVDlic1l3OWw1b0hrOGNYeWxMY1I5SjFpTVhHMWVw?oc=5)
+
+---
+
+### [روسيا تعمل على تطوير لقاح لعلاج سرطان البنكرياس - شبكة الساعة](https://news.google.com/rss/articles/CBMilANBVV95cUxPZFNYbHJCNnZLNDNkVVlCRW43Y2NWV1dfRjhrQWNKSXowbTNkVWt1NmFDblM2SFZmZ1dBOFNsYVZPcWtzYUVoUFZ3bUs3R2xvZjRMdjl1WjZWU1VUanJpakVYc1NsZjVYOXlGUGI2X3Bvc3FUWlhTMmJrLUl3R0xBLXlYRFk4WHUzVjBLY0JrcG81Q01HbDJ4Zk9YSzRwZ0N5aTV2VFdxSGhXSzhzTnVLYWhwNjBmUUVmWThUVmJaTUNUSHdLVnhRQmdNUUZDaldTUlE0VVZCXzd0R3VhY2tEQW1FaXotRXZlNXFLSndVcEdnLUZMUXQ5dFVJN0FWV3lackZBbHlMeXh5UHNWbUhOUXVuSjNpaGtMQTFCVnRDZVQxT2NwTlVja29EdmNQTTIyY0ZOeWx2MFMtT2s1YkhoNDBaeENYZW9YdlQ1QXlPWHJ4VFVGQlh4UUd4eEtBaGc5UnVCZXJONlM2d2EwQzZEZ1R2alU0WEx4M1oyZnNqeUI4SXJWb2tYWmtMSE1tUk50ZElNWg?oc=5)
+
+2026-12-08 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
+
+المصدر: [شبكة الساعة](https://news.google.com/rss/articles/CBMilANBVV95cUxPZFNYbHJCNnZLNDNkVVlCRW43Y2NWV1dfRjhrQWNKSXowbTNkVWt1NmFDblM2SFZmZ1dBOFNsYVZPcWtzYUVoUFZ3bUs3R2xvZjRMdjl1WjZWU1VUanJpakVYc1NsZjVYOXlGUGI2X3Bvc3FUWlhTMmJrLUl3R0xBLXlYRFk4WHUzVjBLY0JrcG81Q01HbDJ4Zk9YSzRwZ0N5aTV2VFdxSGhXSzhzTnVLYWhwNjBmUUVmWThUVmJaTUNUSHdLVnhRQmdNUUZDaldTUlE0VVZCXzd0R3VhY2tEQW1FaXotRXZlNXFLSndVcEdnLUZMUXQ5dFVJN0FWV3lackZBbHlMeXh5UHNWbUhOUXVuSjNpaGtMQTFCVnRDZVQxT2NwTlVja29EdmNQTTIyY0ZOeWx2MFMtT2s1YkhoNDBaeENYZW9YdlQ1QXlPWHJ4VFVGQlh4UUd4eEtBaGc5UnVCZXJONlM2d2EwQzZEZ1R2alU0WEx4M1oyZnNqeUI4SXJWb2tYWmtMSE1tUk50ZElNWg?oc=5)
+
+---
+
 ### [دراسة تتيح لمرضى سرطان الرئة المتقدم فرصة أكبر للخضوع للجراحة - قناة المملكة](https://news.google.com/rss/articles/CBMi8wNBVV95cUxPMFN4ODZTX0NXR2piTWxMY1R5cmE0WGdRSkZSS096bFRLSUZTWE9Mcnc5RnVIZ2V6Q1J5enJKNEZSVmVkVWVTRHRZcWRVVWNrcWtfZUpRX0t1SXB3QXBqVUF0cEtaUGZZVU9HcTdBVERWaTJxZEFEMEc4UGpDa2JaWHl6YjJIQUlaTEstRW5oNks2QzhFX3F4aVZSdDMwaDFkeF9TNjRDVUduSzR6YXhvMzAwTzJkVnZnTUpZUjRKZXFZazdxdDIzWFg1QUgzS0VrLWJFN1dZZDhLZURuQnpTQlhlUTFHeDNFc2M3a2p4SmNSdVZCdE13YUc4NURQSGxvRzVPUGhmQ3k5MTM4bTN1NFBlS2sxdU1xa1Y3ZzZoOGRBeFJwZkRrTFpibzY3Y1JOR0NvWUM3Y2tRaDBYeFZJS0xrYWRTSExVUmhaVVFobERjUnNYUWp0ekJNVldqSWoySFhJczlmWDIwUHVFOUVMVEt5eGtrLUc1NDIxRF9WcGRIRWN3UlZuRTk0M1QtNVVNNTlPREd0YWFPM1ZpZGU5aFRFREtKVUhiWWRLZm04ek1jN0NwZjBrQmRVRUh3WmZfQ0VFcG9yLU1Xb1hzQ2g2cmZGZXdTQXg4cllRUXB4V3FmYlNYbG51Y01kSld2VGZBS1dr?oc=5)
 
 2026-12-08 <span class="news-indication-tag">سرطان</span>
@@ -49,6 +69,26 @@ last_modified_at: 2026-12-09
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
 
 المصدر: [قناة المملكة](https://news.google.com/rss/articles/CBMi8wNBVV95cUxPMFN4ODZTX0NXR2piTWxMY1R5cmE0WGdRSkZSS096bFRLSUZTWE9Mcnc5RnVIZ2V6Q1J5enJKNEZSVmVkVWVTRHRZcWRVVWNrcWtfZUpRX0t1SXB3QXBqVUF0cEtaUGZZVU9HcTdBVERWaTJxZEFEMEc4UGpDa2JaWHl6YjJIQUlaTEstRW5oNks2QzhFX3F4aVZSdDMwaDFkeF9TNjRDVUduSzR6YXhvMzAwTzJkVnZnTUpZUjRKZXFZazdxdDIzWFg1QUgzS0VrLWJFN1dZZDhLZURuQnpTQlhlUTFHeDNFc2M3a2p4SmNSdVZCdE13YUc4NURQSGxvRzVPUGhmQ3k5MTM4bTN1NFBlS2sxdU1xa1Y3ZzZoOGRBeFJwZkRrTFpibzY3Y1JOR0NvWUM3Y2tRaDBYeFZJS0xrYWRTSExVUmhaVVFobERjUnNYUWp0ekJNVldqSWoySFhJczlmWDIwUHVFOUVMVEt5eGtrLUc1NDIxRF9WcGRIRWN3UlZuRTk0M1QtNVVNNTlPREd0YWFPM1ZpZGU5aFRFREtKVUhiWWRLZm04ek1jN0NwZjBrQmRVRUh3WmZfQ0VFcG9yLU1Xb1hzQ2g2cmZGZXdTQXg4cllRUXB4V3FmYlNYbG51Y01kSld2VGZBS1dr?oc=5)
+
+---
+
+### [روسيا تطور لقاحًا جينيًا لعلاج سرطان البنكرياس](https://news.google.com/rss/articles/CBMivgJBVV95cUxOSkJaeHhSOTQ3OTZNNXBGZ1pPQ1otcFNIdzRyOXJtcjdvQUNNd2g5djQtSmZhcHpPcEQzVzlDaEEwbHhfelBWMFNTeHpOSUdYckxfVmFHWGkxcGx2bElCaG4waVppd0ItNlFSNkwtZ2Q5T1Jza2tBUFVrbUgyWUxKMUE1NTJxeGxERG14SS1qS20xNWhhMllkTXV6ZzBleFJjU1dDQVMyVnEwX1UwaFpILTQ3VWZqSTZ0Tld2OWlyaVliRlRob01KcS1NWjlnZEZ2SnN0RXlwdzFSNWRBUm5UaTdTaGdJNDBvV0VsbC1WOUxiOG1TSmJvX0hERGk0dHljeTlCWnJQeHRtVE5ucUVwQ25VUVlEUjgwbnhZclQtU2pMOTVZUjA1dHc5NGNfcXdIaWhWX1VYaGVrNmpMLUE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
+
+المصدر: [https://dznews.dz/](https://news.google.com/rss/articles/CBMivgJBVV95cUxOSkJaeHhSOTQ3OTZNNXBGZ1pPQ1otcFNIdzRyOXJtcjdvQUNNd2g5djQtSmZhcHpPcEQzVzlDaEEwbHhfelBWMFNTeHpOSUdYckxfVmFHWGkxcGx2bElCaG4waVppd0ItNlFSNkwtZ2Q5T1Jza2tBUFVrbUgyWUxKMUE1NTJxeGxERG14SS1qS20xNWhhMllkTXV6ZzBleFJjU1dDQVMyVnEwX1UwaFpILTQ3VWZqSTZ0Tld2OWlyaVliRlRob01KcS1NWjlnZEZ2SnN0RXlwdzFSNWRBUm5UaTdTaGdJNDBvV0VsbC1WOUxiOG1TSmJvX0hERGk0dHljeTlCWnJQeHRtVE5ucUVwQ25VUVlEUjgwbnhZclQtU2pMOTVZUjA1dHc5NGNfcXdIaWhWX1VYaGVrNmpMLUE?oc=5)
+
+---
+
+### [علماء يكتشفون لقاحا جينيا لعلاج سرطان البنكرياس - فلسطين اليوم](https://news.google.com/rss/articles/CBMioAJBVV95cUxPRlVNanNXUzFtTzF1WEVNdWFWWTVXazJacG5oYnVwRF9SMVJJRWJGMGF5TnF5bl9uQ1JPYjgwNzh5R1BJX2dPSHRTb1R0Ui1KdkplMThkWEl0RlpvSmhuRFJTYy1LMi15VTR0RWRxNVVQUkhJRXRja1dVd1lHclRlTHRKTVZiMzQ2ZmEzSU02c29JVXN3aHZWdWJjbGRlQW5RMU1ZOG9MX2NsM0d5YlhMTDE1ek92ZjlMV2dnYzN0eVYzM01XcEhHcDU2VW9qX3VDS2tNWWt5Sll6UmF4RTItVDk3LW16WjJlc0U3dW1lbGUxWHVOUGhrbXoybEdPdjNWN1g2ck43Rk5BcmtmRDJucFpSUzhiQ29MM2xXYUxMaXk?oc=5)
+
+2026-12-08 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
+
+المصدر: [فلسطين اليوم](https://news.google.com/rss/articles/CBMioAJBVV95cUxPRlVNanNXUzFtTzF1WEVNdWFWWTVXazJacG5oYnVwRF9SMVJJRWJGMGF5TnF5bl9uQ1JPYjgwNzh5R1BJX2dPSHRTb1R0Ui1KdkplMThkWEl0RlpvSmhuRFJTYy1LMi15VTR0RWRxNVVQUkhJRXRja1dVd1lHclRlTHRKTVZiMzQ2ZmEzSU02c29JVXN3aHZWdWJjbGRlQW5RMU1ZOG9MX2NsM0d5YlhMTDE1ek92ZjlMV2dnYzN0eVYzM01XcEhHcDU2VW9qX3VDS2tNWWt5Sll6UmF4RTItVDk3LW16WjJlc0U3dW1lbGUxWHVOUGhrbXoybEdPdjNWN1g2ck43Rk5BcmtmRDJucFpSUzhiQ29MM2xXYUxMaXk?oc=5)
 
 ---
 
@@ -189,6 +229,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
 
 المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMizgJBVV95cUxPNkw4SmpEZGVRbWZtZERLRzhVbUxTdkZfWklodDFDNGFMTFduX1dMNFVfb0doWEJHWTJzczVYaTZkbjJaUlI5MWdxekdmbnpPMUdWOV9tbWRMQm5lejlPYy1TcDhva2ZPNGc0OGFBbDVYS201Q1BNVk4xVXdTZXNmeFVnRkpsd2pJcUtZZXJSZ20yRGwwUk5hdkg3R1RkaHkzSmRKU1ptLXZCbUw3VExFUFZJNFpORllxa3pTM0RqbzRySGM3azY5ejdtLWxGNV80OG5nRklPRWVNOVBRNm9HcndqUW5zS1Y2SThGR0UzT3dNNjlMNkRlUlg0ZXNmbXhzM190MGlUY0V1T3ViNzJKbGo1MmVtSXE2SUN6TWwwUE1NTW1QV3BEa2RodmRFVmVVUzAyUm9janIzdmJraUYwM29WMERBZ1BUcXdHdm13?oc=5)
+
+---
+
+### [فحص عين روتيني يكشف سرطانًا نادرًا لرجل أمريكي وينقذ بصره - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE50UUpSa3UxYzlib3MtcktIWVNpM3hQMVZRN1lENDdLS0xhd3dxRmU3d2thRkhiV3JGRkVlWEgzTzh1end6MG5xRmpvTDBzbFhjelNF?oc=5)
+
+2026-12-06 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE50UUpSa3UxYzlib3MtcktIWVNpM3hQMVZRN1lENDdLS0xhd3dxRmU3d2thRkhiV3JGRkVlWEgzTzh1end6MG5xRmpvTDBzbFhjelNF?oc=5)
 
 ---
 
@@ -489,56 +539,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi9wNBVV95cUxNQ3BGSU40bFNhLXVuYlJiSTRTWVlzeEpYNXZKeUpybWtjcnJ0NGdkaEpiRGtCdEVHSGtIYi1RellXU1dEZVRRTm5DdHhYTlRiSjN2cEFuOEpiaTlyTENfd29CMVJzeUU5RTR5bmxkTDFZTjBfV1pyVDZXY1Y1VGlXQ2lKWkE5TGxhNzd4V01vMDUtcVJDcWltZG8taDFRM0NtUnRsdjVITjEtYk9TcGJrNXBYdXZFTGpCQzRxNVRSQVpnZkN5Ym5ubE9DSHVscGNuaFBfanVMWEZuR2RmNzNkQmVxX294ODlrSGtta0VtZzlWZU5VR1Mzc2dhcHdMMTVrWWUtQ2F5WW05bnFDVWZ2T2NOUTQyQmZzekVTNEU0dGk3cXJRbzN3TWFwX1QyXzlIcERPTW9RY3B0Vlk3NGx5bW5tMXZHZ2FDSU1RSnd1SkRzcmRVQmktNE9ScDRLbXotZ0kzU21pODlON3hLOFlpY3FKeFZkS2c4STFjZWhnQ1hXLUc4SjdwOHFOanZxa1p4RzdfWjJSam5BeUFKVEc1bUxGcTdGQ21yNzkwcDdRb3owWjhmbHByRGtnbDBCd1YxSm1aUnR6R2ZVaHFDcGprM3lQc1BKXzBrY2JCS2w2U3NSdWRURzNXYlZpMXg5VGZLaVotRm5Oaw?oc=5)
-
----
-
-### [فيروس نقص المناعة البشري.. 5 مضاعفات محتملة أبرزها سرطان اللمفوما](https://news.google.com/rss/articles/CBMigwVBVV95cUxOZHo4d1hHQmFCbnE0QlpUMXo3cHFyaTlCSHAwV2VtcHV4djRpcjBCNFg3cExsandTWUNYWGgzMjBBSjg4YUhSX01POVY5VEhaUWp0R2h4aDNpVW9ocUR5Y1FLREpwaHo1NUZWUHpJa0RTM1UtV09OUzNLWDhKaFBMdjM4RmhBeUdMMUl3MzZySGE0ZUVQdGZkVGlDMUxFazlFX05Uc2pKWG9Qb3cxdGhUSjQzdW5udnR3VG0wNWFQaGl6bWFHY25CRlFvazRCR2xYRkg0N1NYNVZMc2xVMkJfZG94ZkRlM1VtOVBYZXFKelB5RlN1QzlRTmZXcWo5dk1VUFdVSzlUc1N4RnNwUkZDUWs3MTZhWHA2cGY5NjhHZVFEeDU5MVY1NWF2T05Vck9pMC0tWHRvU04tcWVMZHJZZUZEYWNhOU54QXhRZDJqSzRzcGFyenRZUDFGLXdBRFVVUnZlUEh1N3ViVUNETGE0MkN2MVozWEZ0dl8yRnpmWGIzb3lyU283VE9Ic2s3S05CUHBRTU82Y0llSzNHdC1PaUNCT2gwZnpoWFhscm9EZXhIeDFMUHRRdHhuZzlINkNpekR5eW4taExnVHZnTzhjRVVSMEdUcVBQekZWQ3BPdkFaVk82MFlyZDUwdk05YjBVQUhfREZxVEdaVGtaTTlsWGh3X1JZdEw1VDFoX0lUWWpucUF3UDk2TEdYUTdMTW5TWXNfLXFkN2lNNkhMZ0tuajJJREszUFJIMDdpYzB2WGpuWllLY1Q3NEFiSnJlOVRNRzcxM3ZjTVBlMkE3dGs1OWN0QVVNV3Z4d2VDOVBlanJqTkFURVZTYkNwamQ2dWxZOGdV0gFTQVVfeXFMT1UtTUxmLW54djFmS2k4b0kzNlU0Mlc0YmZIX3R0R3UtWDFmLU53elFHR25SUFVOSFhhUmtULU9iTEFldXUwR1Q3Z2FaR293blIxZUk?oc=5)
-
-2026-12-02 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
-
-المصدر: [alyaum](https://news.google.com/rss/articles/CBMigwVBVV95cUxOZHo4d1hHQmFCbnE0QlpUMXo3cHFyaTlCSHAwV2VtcHV4djRpcjBCNFg3cExsandTWUNYWGgzMjBBSjg4YUhSX01POVY5VEhaUWp0R2h4aDNpVW9ocUR5Y1FLREpwaHo1NUZWUHpJa0RTM1UtV09OUzNLWDhKaFBMdjM4RmhBeUdMMUl3MzZySGE0ZUVQdGZkVGlDMUxFazlFX05Uc2pKWG9Qb3cxdGhUSjQzdW5udnR3VG0wNWFQaGl6bWFHY25CRlFvazRCR2xYRkg0N1NYNVZMc2xVMkJfZG94ZkRlM1VtOVBYZXFKelB5RlN1QzlRTmZXcWo5dk1VUFdVSzlUc1N4RnNwUkZDUWs3MTZhWHA2cGY5NjhHZVFEeDU5MVY1NWF2T05Vck9pMC0tWHRvU04tcWVMZHJZZUZEYWNhOU54QXhRZDJqSzRzcGFyenRZUDFGLXdBRFVVUnZlUEh1N3ViVUNETGE0MkN2MVozWEZ0dl8yRnpmWGIzb3lyU283VE9Ic2s3S05CUHBRTU82Y0llSzNHdC1PaUNCT2gwZnpoWFhscm9EZXhIeDFMUHRRdHhuZzlINkNpekR5eW4taExnVHZnTzhjRVVSMEdUcVBQekZWQ3BPdkFaVk82MFlyZDUwdk05YjBVQUhfREZxVEdaVGtaTTlsWGh3X1JZdEw1VDFoX0lUWWpucUF3UDk2TEdYUTdMTW5TWXNfLXFkN2lNNkhMZ0tuajJJREszUFJIMDdpYzB2WGpuWllLY1Q3NEFiSnJlOVRNRzcxM3ZjTVBlMkE3dGs1OWN0QVVNV3Z4d2VDOVBlanJqTkFURVZTYkNwamQ2dWxZOGdV0gFTQVVfeXFMT1UtTUxmLW54djFmS2k4b0kzNlU0Mlc0YmZIX3R0R3UtWDFmLU53elFHR25SUFVOSFhhUmtULU9iTEFldXUwR1Q3Z2FaR293blIxZUk?oc=5)
-
----
-
-### [الذكاء الاصطناعي يساعد في التنبؤ باستجابة مريضات سرطان المبيض للعلاج](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZXVfYlNCXzhQZEtKS3BuUnBENjd3ZmRsYnJQVGtiSkh5RG11XzlGU1hKVklyVXRxU1lMWlJzcGVQSmg1YkRkaVRKTjNvejNMMDVHMlk2NU1mb3hLT3U1SWlxanNjUnUwa2JRYjZkYTZrOHMzUHBWYnJ1YnN5cFJDWUxQUURuYTRpa3ljLXd6alllNWp6ZmprY3l4V2dPQ1FvVTRXdTJrMFdFQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان المبيض</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
-
-المصدر: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZXVfYlNCXzhQZEtKS3BuUnBENjd3ZmRsYnJQVGtiSkh5RG11XzlGU1hKVklyVXRxU1lMWlJzcGVQSmg1YkRkaVRKTjNvejNMMDVHMlk2NU1mb3hLT3U1SWlxanNjUnUwa2JRYjZkYTZrOHMzUHBWYnJ1YnN5cFJDWUxQUURuYTRpa3ljLXd6alllNWp6ZmprY3l4V2dPQ1FvVTRXdTJrMFdFQQ?oc=5)
-
----
-
-### [فتاة تبلغ من العمر 15 عامًا مصابة بنوع نادر من سرطان الدم تنجو بأعجوبة من الموت، ولم يقم الأطباء إلا بالإشارة إلى الأعراض.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2ZXTzY5UVpGVGNWMjR6VTViUlhhdEZLTVo0aklta2RxOGt6NWpMenZhb0w2eVJ6UTUyRDhiT1BSMG1JdlU4cmZmalZRTXQ5U2RzNllRSkRYSTNSRlBFM055UXdjWmloRzFnWUNJNG9wVGdiT2pwazFsUnN1MFJ0N01uRk9IS0lGcTduZjJfUVU5clpGa2ZqV0dn?oc=5)
-
-2026-12-02 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2ZXTzY5UVpGVGNWMjR6VTViUlhhdEZLTVo0aklta2RxOGt6NWpMenZhb0w2eVJ6UTUyRDhiT1BSMG1JdlU4cmZmalZRTXQ5U2RzNllRSkRYSTNSRlBFM055UXdjWmloRzFnWUNJNG9wVGdiT2pwazFsUnN1MFJ0N01uRk9IS0lGcTduZjJfUVU5clpGa2ZqV0dn?oc=5)
-
----
-
-### [دراسة تحذر من الاعتماد على تطبيقات الذكاء الاصطناعي في رصد سرطان الجلد لعدم دقتها](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOTGZrdzE5VE9OVXoyWG9vcWFVZjBkUWU5NWFhNDBNb2NqMTZoYjl5Mnhac2F4WUpLWl9WNmIyN3dLWmgzaWxMVmV5Qkd4cGhpYXFfMnRFYmlyY0VTMDd4NEVqU2E4NUlWamxlb0xXMnlqMS1jbGlmVGl2Z01KZGd6dVhldzhYZjI3NGxwMkFQQzJseVR6QTRCM3ZrZFBvQ1ZkMVQzamxQdF9CQVQtUG02Sm44SjhFQmlaSVhpcVZ1TEdpajB2STlkRkxDaHNIcUVSWUZVUUlVUjJWeXVMMWJhWElkd3M3dHdCTHA0VFl1OVVfQzJaQXlWakNEUnpsYVByTWlJQk9pTWUwcXlqMkVvQ0N4Ri1Oc1hLZ2Y0NFF1Nm9WRWVfeVRNUXZBUHpHVjhpbmxSemZQVkNXblRVeFhMclplSQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
-
-المصدر: [برلمان.كوم](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOTGZrdzE5VE9OVXoyWG9vcWFVZjBkUWU5NWFhNDBNb2NqMTZoYjl5Mnhac2F4WUpLWl9WNmIyN3dLWmgzaWxMVmV5Qkd4cGhpYXFfMnRFYmlyY0VTMDd4NEVqU2E4NUlWamxlb0xXMnlqMS1jbGlmVGl2Z01KZGd6dVhldzhYZjI3NGxwMkFQQzJseVR6QTRCM3ZrZFBvQ1ZkMVQzamxQdF9CQVQtUG02Sm44SjhFQmlaSVhpcVZ1TEdpajB2STlkRkxDaHNIcUVSWUZVUUlVUjJWeXVMMWJhWElkd3M3dHdCTHA0VFl1OVVfQzJaQXlWakNEUnpsYVByTWlJQk9pTWUwcXlqMkVvQ0N4Ri1Oc1hLZ2Y0NFF1Nm9WRWVfeVRNUXZBUHpHVjhpbmxSemZQVkNXblRVeFhMclplSQ?oc=5)
-
----
-
-### [تحذير من تطبيقات الذكاء الاصطناعي للكشف عن سرطان الجلد - الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5jYmtBVFdGa19Zdkd4ejF1SWdVTDhVbTRrZ2tvWnMwUmc1YVU5Ml9NaVhMTEJHNDM3aW5DWndBMVktSVNBQUE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
-
-المصدر: [الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5jYmtBVFdGa19Zdkd4ejF1SWdVTDhVbTRrZ2tvWnMwUmc1YVU5Ml9NaVhMTEJHNDM3aW5DWndBMVktSVNBQUE?oc=5)
 
 ---
 

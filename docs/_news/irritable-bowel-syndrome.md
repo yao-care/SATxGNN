@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن القولون العصبي (irritable bowel syndrome)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 2 خبرًا، 10 من الأدوية ذات الصلة."
+description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 3 خبرًا، 10 من الأدوية ذات الصلة."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن القولون العصبي (irritable bowel syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ القولون العصبي (irritable bowel syndrome)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و10 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و10 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-03
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [هل الفول بريء من تهمة القولون العصبي؟.. هاني جبران يكشف الأسباب الحقيقية للانتفاخ ويحذر من أعراض خطيرة - مصر تايمز](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5obFFaU3NsQjlnQjFtdUlrZ2luODVXR0lGamptYk5RdmotSVk4b3U5ZkFQZjlEckRFenpVWkFRNVNIZlBWS01J?oc=5)
+
+2026-12-07
+
+المصدر: [مصر تايمز](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5obFFaU3NsQjlnQjFtdUlrZ2luODVXR0lGamptYk5RdmotSVk4b3U5ZkFQZjlEckRFenpVWkFRNVNIZlBWS01J?oc=5)
+
+---
 
 ### [دراسة جديدة: تناول «السناك» بشكل منتظم يقلل أعراض القولون العصبي - الشرق الأوسط](https://news.google.com/rss/articles/CBMijgRBVV95cUxPV210WUFCTEFHR1ZpZ3FLM3paZ2tOVGVxMGswZVpXUVZ6MExDUG9ydmZ5U1Zhc2I5N3BTVWQ1ZlNQbkw1Q1puRUNsRm51WnZ1am1ZRjRqNDZfTFJfa25ObTc5STk2WHE2YVc1VXp0NFlISEg3RTU3VlpOUGNjNXNaei0xMWRuSDVIWXFRYXlfaXZCcnpkczQ5Uk4yRU5tZlVodjNjbDJHOFE1OFlNbWRtMWJUV3ZIUUlsQm91Y0U1Y3dlMkNaUHhLcVQ1UzNrVmRaV2FWMDJUSTJVSTJJS3dETFRuZ1Y0NXJxb01GN3A2bVBrdDROWUFNOFdJMnh4NUVfWDdmeHN5emJGaWNjU2RiVno0RUhETlhVdlZSdk1acDk4MEFuRmFoN0VZWVVLaHJRTnB6bjdYeXI0eTJoOXhfLXZweGVZMWpxUGlNYk5RMExWeDBJbnJhRnJIeUFJbWRmTkNnSXgyaEJYX0VEckc0N3BBbXl4V0h6Sy11M2hfaExkNjJZWTJydS1JM0lmSVFueTlLQ2ZIQ3VZX09zdldQOXBBRkdfZjJVOW1VeURQVmE2SW9DTm9fTGlIZ1ZNQWhjbUVGc3BfSW9QRVNMVzlfa25aWU9KcHF6VFBNMFhGeWI2X1BYbVR1RklxRDZZNmQtWkw4UTk5TDNya0V5Y0FpZkNlTTgydWhVUGNMdExB?oc=5)
 

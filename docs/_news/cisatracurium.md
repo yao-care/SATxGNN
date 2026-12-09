@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cisatracurium؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Cisatracurium</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Cisatracurium</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
 
 ### [محافظ الدرعية يستقبل سفير مملكة البحرين لدى المملكة العربية السعودية الشقيقة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [https://ekhbary24.com/](https://news.google.com/rss/articles/CBMiS0FVX3lxTE12QlpIeFNpc2kzc2dpUUJ5Xy1EMFpDa3FlWnJjT1JXNXQ3ejZwY19IdFVKa0s5NmhfU1F2MXB6MmV1UUdyS1NFSG9hdw?oc=5)
+
+---
+
+### [هل الفول بريء من تهمة القولون العصبي؟.. هاني جبران يكشف الأسباب الحقيقية للانتفاخ ويحذر من أعراض خطيرة - مصر تايمز](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5obFFaU3NsQjlnQjFtdUlrZ2luODVXR0lGamptYk5RdmotSVk4b3U5ZkFQZjlEckRFenpVWkFRNVNIZlBWS01J?oc=5)
+
+2026-12-07 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [مصر تايمز](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5obFFaU3NsQjlnQjFtdUlrZ2luODVXR0lGamptYk5RdmotSVk4b3U5ZkFQZjlEckRFenpVWkFRNVNIZlBWS01J?oc=5)
 
 ---
 

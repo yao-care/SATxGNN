@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Agomelatine. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/agomelatine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Agomelatine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Agomelatine؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Agomelatine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Agomelatine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/agomelatine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
 
 ### [تقنية ذكاء اصطناعي لرصد تناول أدوية الاكتئاب بدقة عالية](https://news.google.com/rss/articles/CBMi6wNBVV95cUxQVTZkdjU3ZllPY0FpMElDXzI2d0ZuZGNwa3pwWHZJbUNsaDYtdDU3dW5fdnZPVjF5ZF9TTjNBUDZYdXJ6T0FMRlRwWDRhTWpJbmI0Mkh5dUYwV2gzcDd3UzBtaF9CcFZXcmMyNEZlajhxYmlRdW8zV21xY1dLOFVxMGtjdHkzLUEwUmdyOTZHaVNPdFdOSDVkajZ4c0M0cnB2Y0lOMlpzVDBlVzg1WnVxeFpRem5GRG9reldGaEo5cVJJOTgwRlJVTzJMeGVQQ2QtSkV1dXJMRzJMX1BtbW1uLVBnTjFyYnhnRlhqOXJRQlY0d2RsSkxuZHNCVkZVajF5elgxaXdjb0hwN29hSHVKYUdWZGVYN3JjZDlKbWNFZDFud1IxWElZbzhNQWZzNUZpQkZJNm1HTldIeE54bk9FemZPeXNMTThLUDJfeUZxcFJGLXF3QmYzQ3ozX25ZRHNiRlY1YS1EY0h2emp0Vk82UTZOWEJ4T2VhUFhUNWZhTXFqQWx6emt2RS1LTXN4ZWFDLThuLWZIWW5WTElINkhFUmk0amZyNUIzTmVGWWZCTmlmcUdXOE00MDRnZTJsZmJRMjJxbEFiOTgwYUFlMWcyQzlpLUtLcmhZd3RhcmxUaWgxMDJCcDNJeFJ4aw?oc=5)
 
@@ -48,6 +48,16 @@ last_modified_at: 2026-12-07
 <span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [annahar.com](https://news.google.com/rss/articles/CBMi6wNBVV95cUxQVTZkdjU3ZllPY0FpMElDXzI2d0ZuZGNwa3pwWHZJbUNsaDYtdDU3dW5fdnZPVjF5ZF9TTjNBUDZYdXJ6T0FMRlRwWDRhTWpJbmI0Mkh5dUYwV2gzcDd3UzBtaF9CcFZXcmMyNEZlajhxYmlRdW8zV21xY1dLOFVxMGtjdHkzLUEwUmdyOTZHaVNPdFdOSDVkajZ4c0M0cnB2Y0lOMlpzVDBlVzg1WnVxeFpRem5GRG9reldGaEo5cVJJOTgwRlJVTzJMeGVQQ2QtSkV1dXJMRzJMX1BtbW1uLVBnTjFyYnhnRlhqOXJRQlY0d2RsSkxuZHNCVkZVajF5elgxaXdjb0hwN29hSHVKYUdWZGVYN3JjZDlKbWNFZDFud1IxWElZbzhNQWZzNUZpQkZJNm1HTldIeE54bk9FemZPeXNMTThLUDJfeUZxcFJGLXF3QmYzQ3ozX25ZRHNiRlY1YS1EY0h2emp0Vk82UTZOWEJ4T2VhUFhUNWZhTXFqQWx6emt2RS1LTXN4ZWFDLThuLWZIWW5WTElINkhFUmk0amZyNUIzTmVGWWZCTmlmcUdXOE00MDRnZTJsZmJRMjJxbEFiOTgwYUFlMWcyQzlpLUtLcmhZd3RhcmxUaWgxMDJCcDNJeFJ4aw?oc=5)
+
+---
+
+### [زيت القرفة يخفف أعراض الاكتئاب - جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HTWJDM293VC1oTnRwcWFwd2EtaE1Tckx4YjdobW9KNlpiT0E3a1NfbDBVaW82WnJIT1ZveUoyUlBob1VPM0ZuNkdBM2xwblo2M2hNdFlDRFDSAVhBVV95cUxPR01iQzNvd1QtaE50cHFhcHdhLWhNU3JMeGI3aG1vSjZaYk9BN2tTX2wwVWlvNlpySE9Wb3lKMlJQaG9VTzNGbjZHQTNscG5aNjNoTXRZQ0RQ?oc=5)
+
+2026-12-05 <span class="news-indication-tag">الاكتئاب</span>
+
+<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HTWJDM293VC1oTnRwcWFwd2EtaE1Tckx4YjdobW9KNlpiT0E3a1NfbDBVaW82WnJIT1ZveUoyUlBob1VPM0ZuNkdBM2xwblo2M2hNdFlDRFDSAVhBVV95cUxPR01iQzNvd1QtaE50cHFhcHdhLWhNU3JMeGI3aG1vSjZaYk9BN2tTX2wwVWlvNlpySE9Wb3lKMlJQaG9VTzNGbjZHQTNscG5aNjNoTXRZQ0RQ?oc=5)
 
 ---
 

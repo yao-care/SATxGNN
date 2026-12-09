@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن سرطان الجلد الميلانيني (melanoma)"
+title: "أخبار عن الميلانوما (melanoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن سرطان الجلد الميلانيني (melanoma). 4 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الميلانوما (melanoma). 5 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
-# أخبار عن سرطان الجلد الميلانيني (melanoma)
+# أخبار عن الميلانوما (melanoma)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان الجلد الميلانيني (melanoma)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>سرطان الجلد الميلانيني (melanoma)</strong> و3 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الميلانوما (melanoma)؟">
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>الميلانوما (melanoma)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «سرطان الجلد الميلانيني» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الميلانوما» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [انتصار النور: رحلة مواجهة الميلانوما وقوة الأمل](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOYWt6aFFCaGtlT0wzUVlTQk1vMXVscGtsQ1BpNEhUME1mcmFqcVNBNWJGN1BEcXBUaF81RnpMMndzMDU3TV9OdE5pVm9zMVVDN2xYWmZfdFdBTXJDZlVnX2g0cDFOSFV0TnVYZmlCLThvYnVkWUxpamZIQ05iRElRM2xfZ0N1SG9aYTZ1VERJbklET3BGd00tRXlBX2JLYjVCYjRoUHdTa1NUT0dNcVF3eWFHRVlhckVqSEVhdFBTdWN4V2FRUWl6Smx6cXlOVC16U0MxUDY1RXNjckZGSDlsZWg3dWVCRFNlNEVZZ0FGOTNLaEdnT2JjVk43andtcDNUTDdGbzNaT0F5ZHRqbVR4eFRBS2w0bWd1QS12eVJQZkliZ1F3V28zRnROVWtWekEyS1ZtanZrZ3czTjNRZllUVlVRRW83N1ZWT1ZtNVVTNVhINkxDNmEtdWQtb0ZOZ3dybEQyNG1IV0RQOTA0Tk5hdGlGbUVXNnZrZjVVS1ZfbG9RMFE2Z2hQN0hNUEFqLU9qSnc4cWxEbms3ck5MV2RGTDdrc1VKRUV4aUdZ?oc=5)
+
+2026-12-08
+
+المصدر: [annahar.com](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOYWt6aFFCaGtlT0wzUVlTQk1vMXVscGtsQ1BpNEhUME1mcmFqcVNBNWJGN1BEcXBUaF81RnpMMndzMDU3TV9OdE5pVm9zMVVDN2xYWmZfdFdBTXJDZlVnX2g0cDFOSFV0TnVYZmlCLThvYnVkWUxpamZIQ05iRElRM2xfZ0N1SG9aYTZ1VERJbklET3BGd00tRXlBX2JLYjVCYjRoUHdTa1NUT0dNcVF3eWFHRVlhckVqSEVhdFBTdWN4V2FRUWl6Smx6cXlOVC16U0MxUDY1RXNjckZGSDlsZWg3dWVCRFNlNEVZZ0FGOTNLaEdnT2JjVk43andtcDNUTDdGbzNaT0F5ZHRqbVR4eFRBS2w0bWd1QS12eVJQZkliZ1F3V28zRnROVWtWekEyS1ZtanZrZ3czTjNRZllUVlVRRW83N1ZWT1ZtNVVTNVhINkxDNmEtdWQtb0ZOZ3dybEQyNG1IV0RQOTA0Tk5hdGlGbUVXNnZrZjVVS1ZfbG9RMFE2Z2hQN0hNUEFqLU9qSnc4cWxEbms3ck5MV2RGTDdrc1VKRUV4aUdZ?oc=5)
+
+---
 
 ### [سرطان الجلد الميلانيني - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMihgJBVV95cUxPR1MtOUY2N09RZXF0OGMwangxWFZjX1pzMHdtX3RNNWVld3VHcjVoX0NwM0hid0ZVZEJqTVZfcllHN29uN1EzaUxwX0Y4d20wWkxGSkR0SDlmT2xrbGJNTjltTGs2TE5YdUdZc3V4eEhEZmJGc1NqanB2QURNUUhGZXZOYnJNXzllTHJSVzRKZWpONUdreUJtbmctQ2p5R2J6dlFtRl9USDRjcnVBSXpQM0Y1VTJ2VG45cHhleTM3WGRGQnVoZGlvQmM1U0c1UjQ4MzVkYVNQWGVvbGZiTFdlTGxWNlJUN09EYzNfMW5vTXptOW55UjMzM3Z5XzZDT1RTSHFEMXp3?oc=5)
 

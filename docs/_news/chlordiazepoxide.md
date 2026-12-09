@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Chlordiazepoxide. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/chlordiazepoxide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Chlordiazepoxide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Chlordiazepoxide؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Chlordiazepoxide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Chlordiazepoxide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/chlordiazepoxide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (15)
+
+### [على وقع الأزمات: ماذا يفعل القلق بشهيّة اللبنانيين؟](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQMUQyX2lVUmhkclBia0VRT3ZFN29Uc2hhTGdkWGJxQ0h3UklEVy1UWVM4Q21QWmpvbHdpNV9weHdwTnZFV2VvWnplWF90a0JEeXBrNVNNSkZWa1ZjbTBRcHlsZnF5T2xxMWUwekRBNHkwRy1EQXdwNVZHWDAzd25PWmhlS0xnbXpYWFd6ZVNlTDJvb2JIU1lMS3p2RGt2VHZkeVhYU1VwVk9ZbUpzTlNkMTR0Q1E5ZTQtUGNieWNMWlUzbURCam8yaUhkVXRjNDRveHNYN0tQS3RiRWd3cS1KekJrMnJSbmRaWVIyN0lub1BDMVY5R0VqWDBJcUlwb0JrdGc0MkNlZk9aQmx5c1JEZ3ZfUmpCcldzOExUNGNhZGN5djFYeHhYXzNxdndsWEFlMlBPU3phSTlOZzlNeUZUVFpJaUhJb3A1S2lkbVl4Y2xWalY0WkY1dnJ5aUw3M3Zma0ZfQnhMMlJ1bW0yU2JBaGk3NkJOVlFUQ09kOTk3amNFZUFka05DNm5xaWpBNGpfWGtla21rOTFDTTZpR1dEeGtkb3FndFpuQ1lr?oc=5)
+
+2026-12-09 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [annahar.com](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQMUQyX2lVUmhkclBia0VRT3ZFN29Uc2hhTGdkWGJxQ0h3UklEVy1UWVM4Q21QWmpvbHdpNV9weHdwTnZFV2VvWnplWF90a0JEeXBrNVNNSkZWa1ZjbTBRcHlsZnF5T2xxMWUwekRBNHkwRy1EQXdwNVZHWDAzd25PWmhlS0xnbXpYWFd6ZVNlTDJvb2JIU1lMS3p2RGt2VHZkeVhYU1VwVk9ZbUpzTlNkMTR0Q1E5ZTQtUGNieWNMWlUzbURCam8yaUhkVXRjNDRveHNYN0tQS3RiRWd3cS1KekJrMnJSbmRaWVIyN0lub1BDMVY5R0VqWDBJcUlwb0JrdGc0MkNlZk9aQmx5c1JEZ3ZfUmpCcldzOExUNGNhZGN5djFYeHhYXzNxdndsWEFlMlBPU3phSTlOZzlNeUZUVFpJaUhJb3A1S2lkbVl4Y2xWalY0WkY1dnJ5aUw3M3Zma0ZfQnhMMlJ1bW0yU2JBaGk3NkJOVlFUQ09kOTk3amNFZUFka05DNm5xaWpBNGpfWGtla21rOTFDTTZpR1dEeGtkb3FndFpuQ1lr?oc=5)
+
+---
+
+### [شرط جزائي يثير القلق في بشكتاش بشأن فلاهوفيتش](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQdFpNQ1hqOTZPbnJoTlBVb3pGT1dYR1VnMnJjQzAtaFdnMFdGYm94bXI4ZDlER0VjTmxaalRzR1diRG5EUzUzSENLVWM4b0JnQVdMbmdDUEJjZ0h0aVItVGtPNjFQSk1rMl9FSm8yNExoaE5nRlZmNGU3d2lBeHFFSEFHNnhMSVc4S3hQUWlUMjFhdHZjVlpoUkpmdnZ5NUFmMnYtaExhYXNzZUV5SzlDVnBTa0RtSzhLdndDSzdNWExIWHlTZ2FhUlloYVJqVXFzTDlUZzAwOFoycHZHbnFnVGptZU5xeTFJNC1DaG1COGZ0ZDZLMVU3c3M3Q19nWHhWeW00UFhpQjg1SVo3blpqeXpyRFh2eWQ3Wk9pUGRIaUhCUDMzUGhnY3oxSE9GQmxCX2ZiaG5ZMW5NWWN3clJSYlRJallqUDY0aHF1RGU5UW83STFCeEtSMTRSTEhaSkRiMmpiQTdOTF9HNHNnNFhWeVdaYUdldw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Elsport](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQdFpNQ1hqOTZPbnJoTlBVb3pGT1dYR1VnMnJjQzAtaFdnMFdGYm94bXI4ZDlER0VjTmxaalRzR1diRG5EUzUzSENLVWM4b0JnQVdMbmdDUEJjZ0h0aVItVGtPNjFQSk1rMl9FSm8yNExoaE5nRlZmNGU3d2lBeHFFSEFHNnhMSVc4S3hQUWlUMjFhdHZjVlpoUkpmdnZ5NUFmMnYtaExhYXNzZUV5SzlDVnBTa0RtSzhLdndDSzdNWExIWHlTZ2FhUlloYVJqVXFzTDlUZzAwOFoycHZHbnFnVGptZU5xeTFJNC1DaG1COGZ0ZDZLMVU3c3M3Q19nWHhWeW00UFhpQjg1SVo3blpqeXpyRFh2eWQ3Wk9pUGRIaUhCUDMzUGhnY3oxSE9GQmxCX2ZiaG5ZMW5NWWN3clJSYlRJallqUDY0aHF1RGU5UW83STFCeEtSMTRSTEhaSkRiMmpiQTdOTF9HNHNnNFhWeVdaYUdldw?oc=5)
+
+---
+
+### [دراسة: السعودية الرابعة عالمياً في التفاؤل بالذكاء الاصطناعي رغم القلق من مخاطره - الشرق الأوسط](https://news.google.com/rss/articles/CBMiuAVBVV95cUxPaW12SWs1YlhZLXEwekMxSXBIX19rUXlIbnYxUExXdWpHbzVzQThfUjhOOU1OcEtnLXcxWVBsUlAxeGxLZU5vcEkzcjRjR01iSURPTDdheGplekE4YVF4dDNvZG1ycmJLcWpFQ2FiWG5VVFhWOEJOd1ZIZXhTOUNiT1pYVHNWbXlDOE5tbTk5S0h5b190U3BpdjVESjBPczYwNEY1ZTBDX0JfdmtTN0Q3cmtTc0hydERkeHZSTHV5ZTdwSjNvYWZxdnR5SVlQQzQ2Sm9fR0t0eEpzc3hJU0VsVVpmT3IzSVR0MzBnWjZ1YjJHem9sZXNmbllNS1M4bnRGUmhGOTZhTzJzUktWVndxT2ppRkhfc29icjVfb2c1VDhpQW1Tb0lKY0dMeTExTllrSXhhRWpsU2FRT2pPRkRqMExOT1RPVVVCMFptemZncXNoc2ZIbmxFeVo4QkF0TEE2NDdCNTNIOVNWZE5mX0tsMHYzQXBVVnF2MVVmUjZFdFAwcUJQVy1vVEtDLXRobEgtZmxabHlONzlzSTlKZXNIWmdHR2JiSHczQU45ZUpkSm02cEU2RENXTGlWS0lGakJlX1B1R1FkQk9PUnpQWi1vSFJlanY5ZGJ6NUtWMDlhTzZIZTlzNWdmUEJjdlctZFJrR0dZdTJ4STBvMVdVYUtPdXBhMUNxbWtjVU9QOFpUVWN5cVMzRV9FQnRJRE9TOHVLNER6bEJHR2F0TWJxOTM1eW5FekNwSHJSR296UHBROVhUcjh0UElDMlV5TkZhaFhZaE5LcnlpeV9EWTB0dEdSRGVON2tYbzVqOGxoSFh4R2RyNnlTM1hzemZoTkpIWktNa3E3NkhSTTdyX3p4SHQ0RWhUc2JWeG9LaGE5VmRyUnctMS1ZQURGaHBwMXlVVC14eGhibUNZeEk?oc=5)
+
+2026-12-09 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiuAVBVV95cUxPaW12SWs1YlhZLXEwekMxSXBIX19rUXlIbnYxUExXdWpHbzVzQThfUjhOOU1OcEtnLXcxWVBsUlAxeGxLZU5vcEkzcjRjR01iSURPTDdheGplekE4YVF4dDNvZG1ycmJLcWpFQ2FiWG5VVFhWOEJOd1ZIZXhTOUNiT1pYVHNWbXlDOE5tbTk5S0h5b190U3BpdjVESjBPczYwNEY1ZTBDX0JfdmtTN0Q3cmtTc0hydERkeHZSTHV5ZTdwSjNvYWZxdnR5SVlQQzQ2Sm9fR0t0eEpzc3hJU0VsVVpmT3IzSVR0MzBnWjZ1YjJHem9sZXNmbllNS1M4bnRGUmhGOTZhTzJzUktWVndxT2ppRkhfc29icjVfb2c1VDhpQW1Tb0lKY0dMeTExTllrSXhhRWpsU2FRT2pPRkRqMExOT1RPVVVCMFptemZncXNoc2ZIbmxFeVo4QkF0TEE2NDdCNTNIOVNWZE5mX0tsMHYzQXBVVnF2MVVmUjZFdFAwcUJQVy1vVEtDLXRobEgtZmxabHlONzlzSTlKZXNIWmdHR2JiSHczQU45ZUpkSm02cEU2RENXTGlWS0lGakJlX1B1R1FkQk9PUnpQWi1vSFJlanY5ZGJ6NUtWMDlhTzZIZTlzNWdmUEJjdlctZFJrR0dZdTJ4STBvMVdVYUtPdXBhMUNxbWtjVU9QOFpUVWN5cVMzRV9FQnRJRE9TOHVLNER6bEJHR2F0TWJxOTM1eW5FekNwSHJSR296UHBROVhUcjh0UElDMlV5TkZhaFhZaE5LcnlpeV9EWTB0dEdSRGVON2tYbzVqOGxoSFh4R2RyNnlTM1hzemZoTkpIWktNa3E3NkhSTTdyX3p4SHQ0RWhUc2JWeG9LaGE5VmRyUnctMS1ZQURGaHBwMXlVVC14eGhibUNZeEk?oc=5)
+
+---
+
+### [غريب آبادي: تصريح المفوض السامي لحقوق الإنسان بشأن إيران مضلل ويثير القلق - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZ182TDkxbXZCd1JiWGVTWWhOZmxPeFJOemJ5RlBSN2cwSHlGQnRvT3Q2bEt0NWJ2MzZfQlBsbWNLaG1JN2J2Q002QlBVNTg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZ182TDkxbXZCd1JiWGVTWWhOZmxPeFJOemJ5RlBSN2cwSHlGQnRvT3Q2bEt0NWJ2MzZfQlBsbWNLaG1JN2J2Q002QlBVNTg?oc=5)
+
+---
+
+### [دراسة دولية: أدمغة المصابين باضطرابات القلق تبدو أكبر سنًا من أعمارهم - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KNnhXTjJiQjk0eVlTZWEyUGU5Uk1CblQ0WWFDclRxZUhjT3N2VVBhYnp4c2tDcFBpSURkSFhhNjVESnNqb0Zj?oc=5)
+
+2026-12-09 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KNnhXTjJiQjk0eVlTZWEyUGU5Uk1CblQ0WWFDclRxZUhjT3N2VVBhYnp4c2tDcFBpSURkSFhhNjVESnNqb0Zj?oc=5)
+
+---
+
+### [دراسة في مستشفيين أردنيين تكشف العلاقة بين القلق والقولون العصبي.. نتائج لافتة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51X3VTbWtQN0NyMWtXX1J1TUxSdXh5S3JtbXp4QkgycEZ6TkVfVERNZXRMQlFaN0hUZW5sMXMyZkRFelVDaWlxc1czdHdvSl9WMXo4?oc=5)
+
+2026-12-09 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51X3VTbWtQN0NyMWtXX1J1TUxSdXh5S3JtbXp4QkgycEZ6TkVfVERNZXRMQlFaN0hUZW5sMXMyZkRFelVDaWlxc1czdHdvSl9WMXo4?oc=5) · [مدار الساعة](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSVlkaE9ycUFHQklKTEQ2Q2hsTU1ZeGxoQTJ1Qk1EdHFPOEd1dHBsenVaVGF5STlzdmxtQWVTbVMyQ1lyTjh6enl5aDlDN0E4THM5TC1VYmw2REE5SkJCNEFXcTJYWWQ2UU1QUDV4aHBrbU9DcGNtU09pc1NMN2JMWVBtNnl6TVU2TmtPZnFPN2NOUmQ5Y0ZpV1FBcDkzb2xqem8yQWhMWU9pRk1rNXp2N081TW1GY2F1NVZiMmtQdWJveGdZdFI1SUJoalZNRTdPTkhJUHpDTU9ia0VOTC04aU1pS3BsYWo1N1ctVmlDYkNpem9uQWRR0gH3AUFVX3lxTE9JWWRoT3JxQUdCSUpMRDZDaGxNTVl4bGhBMnVCTUR0cU84R3V0cGx6dVpUYXlJOXN2bG1BZVNtUzJDWXJOOHp6eXloOUM3QThMczlMLVVibDZEQTlKQkI0QVdxMlhZZDZRTVBQNXhocGttT0NwY21TT2lzU0w3YkxZUG02eXpNVTZOa09mcU83Y05SZDljRmlXUUFwOTNvbGp6bzJBaExZT2lGTWs1enY3TzVNbUZjYXU1VmIya1B1Ym94Z1l0UjVJQmhqVk1FN09OSElQekNNT2JrRU5MLThpTWlLcGxhajU3Vy1WaUNiQ2l6b25BZFE?oc=5)
+
+---
+
+### [طفلة تثير القلق بإشارة استغاثة.. والشرطة تكشف مفاجأة! - الشروق أونلاين](https://news.google.com/rss/articles/CBMizAJBVV95cUxNcmU3Z0t4RWFuc0VLRlYzY0tCOXROUEFLakpjVlB6VGdnNlNmUllvSHdCbVdQbllHRVN0TjNjbE5xUHBUMmNOYkdvVHIxcGVScllOS3IyWjB6eE9GTG1paTI2dFNTNFczUzk4NE85T2lzeGRDdUItTUM2aDE0NU9PV1dKaFhTSG9TTEkyYUV0Z09XU2VtQWRTQXJjeXUzWmNYM0pEelFOWENmZ09vVTFqMzJkWERJTl9FQVdYRHZ4RGE0YVk2VmJrQkltYVB2M05aSlJXOEhMcTVGMlhUcTZsNmxaeVR2ZVJLVmJpclNJZHZkTzVabU5yeHFpVVJMMlZncWZZSmRmR29XYmdFZHNTOS1HTzhKZ3FUaWR1V09VM19GbWxUZkxrOFVKbkg1eVJuamZUZnVISTNnNXE4Z3owMFVXbVNoZi10a19rZg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشروق أونلاين](https://news.google.com/rss/articles/CBMizAJBVV95cUxNcmU3Z0t4RWFuc0VLRlYzY0tCOXROUEFLakpjVlB6VGdnNlNmUllvSHdCbVdQbllHRVN0TjNjbE5xUHBUMmNOYkdvVHIxcGVScllOS3IyWjB6eE9GTG1paTI2dFNTNFczUzk4NE85T2lzeGRDdUItTUM2aDE0NU9PV1dKaFhTSG9TTEkyYUV0Z09XU2VtQWRTQXJjeXUzWmNYM0pEelFOWENmZ09vVTFqMzJkWERJTl9FQVdYRHZ4RGE0YVk2VmJrQkltYVB2M05aSlJXOEhMcTVGMlhUcTZsNmxaeVR2ZVJLVmJpclNJZHZkTzVabU5yeHFpVVJMMlZncWZZSmRmR29XYmdFZHNTOS1HTzhKZ3FUaWR1V09VM19GbWxUZkxrOFVKbkg1eVJuamZUZnVISTNnNXE4Z3owMFVXbVNoZi10a19rZg?oc=5)
+
+---
+
+### [جنوب لبنان بعد اليونيفيل: بين القلق والانتظار - VDL NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxbUswOHJLMk1JLW1MQ0dfREY5aTI3M01GRXhieEZPeXhhcjRTOHVNNk1aMGlmUG1MbmZZUTczVEFVUTA1SHNmVUdvTQ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [VDL NEWS](https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxbUswOHJLMk1JLW1MQ0dfREY5aTI3M01GRXhieEZPeXhhcjRTOHVNNk1aMGlmUG1MbmZZUTczVEFVUTA1SHNmVUdvTQ?oc=5)
+
+---
 
 ### [أبحاث علمية تدرس فاعلية الأعشاب الطبيعية في تعزيز الذاكرة ومواجهة القلق - جريدة القدس](https://news.google.com/rss/articles/CBMigAFBVV95cUxPSkR0ejc3a2ljX044d0lXa2F2U1VObDBrQ0tBV2MxZGZPSmdUaWY0SUFBU1hiLXQ2a05tWkdvQk9GUkNfSWR2bjJ2QTdDNDZKNTZ3ZXRtc0NXbnFBZi1nNUtSNDhMWXFYcVE3dnF0MnBxR0wxMFdBcms3OXR4ZV9hYw?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Aflibercept؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Aflibercept</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Aflibercept</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/aflibercept/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (19)
+
+### [مؤسسة الرعاية الأولية: الفحص المبكر يحمي العين من مضاعفات السكري - جريدة الشرق](https://news.google.com/rss/articles/CBMijgRBVV95cUxNb2pkLTJFMXpHR2NKZzloX2gtNGYzdXBuenFOSm9kZ3gzbXZZN2cyUlItbG9GNXFYeGF3MDdOZ1JvT2pycGhNSEY4S2xLblEwSXd1X1lITUNoYi1JX1BUMnVJRlkyTi02UC1sYnRGWDBCYmozcjV1aXd1a3dyWXhyNlBhYTk0WGg2V0d5NlFGSUluYUVqa3JDZlczTnMzYUdyLWxWUkllUEljWUdGWDZWZUtteUUxcklkaUVkal9sVUtSaWdvSzBTeVZOd0hJVTdxcHVNWm1SNmVEeHJIOTBFbXVxYnZvN3VEMEFuUVhUSmIwQnRpdk1UZ2ZhUGVtNGx2Unc4RjY1OEpvY2psQk5DanNLcTRVelZIdFAtU2llOW5jX2t3eEx1NmZWQVZoTDE2QXVjT3pNaWkxMWxGZENyQTM1bkxVRkVYV0RhRjVTdVotWElnb09lQW5kUl9rU21XQmJSd3lSVnVOV3NQQUxRS3I0RVljbFVHSDRZOWQ5bXYwM0c1ZFpmN0p3d0p2Yk5MUDJtd3JMYzhwbktBRGt1dUpPRFdrV3RDU0U5bWJfaHFmbHplODJCbExmLURkWWJOZ2owcmVqNjhxQXFKdmhsNFJ3bXUyQ0ZtbF91eUYyVVFKOXVMUm9aMENnSGRCcEJMOGUwNXBTVHhPbnhCekhBeVVEQ01LSWZDMXRmTHFn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الشرق](https://news.google.com/rss/articles/CBMijgRBVV95cUxNb2pkLTJFMXpHR2NKZzloX2gtNGYzdXBuenFOSm9kZ3gzbXZZN2cyUlItbG9GNXFYeGF3MDdOZ1JvT2pycGhNSEY4S2xLblEwSXd1X1lITUNoYi1JX1BUMnVJRlkyTi02UC1sYnRGWDBCYmozcjV1aXd1a3dyWXhyNlBhYTk0WGg2V0d5NlFGSUluYUVqa3JDZlczTnMzYUdyLWxWUkllUEljWUdGWDZWZUtteUUxcklkaUVkal9sVUtSaWdvSzBTeVZOd0hJVTdxcHVNWm1SNmVEeHJIOTBFbXVxYnZvN3VEMEFuUVhUSmIwQnRpdk1UZ2ZhUGVtNGx2Unc4RjY1OEpvY2psQk5DanNLcTRVelZIdFAtU2llOW5jX2t3eEx1NmZWQVZoTDE2QXVjT3pNaWkxMWxGZENyQTM1bkxVRkVYV0RhRjVTdVotWElnb09lQW5kUl9rU21XQmJSd3lSVnVOV3NQQUxRS3I0RVljbFVHSDRZOWQ5bXYwM0c1ZFpmN0p3d0p2Yk5MUDJtd3JMYzhwbktBRGt1dUpPRFdrV3RDU0U5bWJfaHFmbHplODJCbExmLURkWWJOZ2owcmVqNjhxQXFKdmhsNFJ3bXUyQ0ZtbF91eUYyVVFKOXVMUm9aMENnSGRCcEJMOGUwNXBTVHhPbnhCekhBeVVEQ01LSWZDMXRmTHFn?oc=5)
+
+---
 
 ### [أدوية السمنة الحديثة تتفوق على الميتفورمين في الوقاية من السكري - الرسالة نت](https://news.google.com/rss/articles/CBMihwRBVV95cUxQZkZJOFpMVm9fVThxWGlLaXpfSGNPNXZ5aDU5MmJLOVNVS2pjU2JhUGpqT0U2QVhPU3hkNFoxQ0t3NDF0Q1d6MTBlaWFfcDhIV3cyNWNEVm5Xbk84dkZLYjlaUlZBQlpQS2UxNjFnVEhpekhOcnFnUGoyQm9RYnoxTmtvVVFNVUhyd3YyTU5SNlJBdlZWSDlFeWRsZDdXRTAxdi1MWXE4Qlc1bVEzSnQxcGMtOTA2YVpiWjZYVlBaVVpoaVZvaDlvYkg3ZVFXZi1FMjJIckpqbTdlX0xybG4wdl95UzFmZkZPYkFzVE84VElzQXZvZUNCQ3ZLZGRqXzE1MmZUVTBDeDdUcUFUbWJFTURFWlRXZUowU2RoUkVoZFoydTNxaG5jNDNjeXNMLUVJZjV0NkljblQzUXotTDJHMUxpM1J6V0xBeHVBOGEzM0Vlb2w5eXlES2xxOHEwSEIyMWt0aXNUX3FVTVlPdGVjbHRPRHItdlRpMHRJbTFqNW92VHUtV0tXZnJPQmhiYXdVZWdYZnhscmVWYVJrLUU4MDhfTGVmU3pzMHZicEdGVHl3bUcwTGtvYWhVVHFYaVIyVUdCOVRSSXN3bjF4VGM5U1p4Q1o0VDE3REFQUFJCbTFESlBWb0FOcC1XdjNnZVNWVkE5TjlMc3MybWJNOU9JZF9ncDBnT00?oc=5)
 
