@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Galantamine. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Galantamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Galantamine؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Galantamine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Galantamine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [أدوية شائعة في الصيدليات.. هل تهدد الذاكرة وتزيد خطر الخرف؟](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QZE5TS25uWkRsVUdmOFROTEZqMWVWTldIN3NfXy1udzdxRXNYam9Td0V4Z1lFcDBFMVpzdnJJYVE0S3hkNUZFemhmYnAxcTRNX095R9IBVEFVX3lxTE9UUS0xN2lsWnk3SkhnVDltMUxENDBLNk5hcHV4RncycTZPZG9IZjR3dVZpcGY0WUxRaXUxQklaTk9ObVR5UXNuZVBqQWc4OVdISVZobg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">الخرف</span>
+
+<span class="news-basis">الصلة: “الخرف” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [عكاظ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QZE5TS25uWkRsVUdmOFROTEZqMWVWTldIN3NfXy1udzdxRXNYam9Td0V4Z1lFcDBFMVpzdnJJYVE0S3hkNUZFemhmYnAxcTRNX095R9IBVEFVX3lxTE9UUS0xN2lsWnk3SkhnVDltMUxENDBLNk5hcHV4RncycTZPZG9IZjR3dVZpcGY0WUxRaXUxQklaTk9ObVR5UXNuZVBqQWc4OVdISVZobg?oc=5)
+
+---
 
 ### [وهران: أسبوع جراحي متخصص للتكفل بمرضى اضطرابات الحركة بالمؤسسة الاستشفائية الجامعية أول نوفمبر 1954 - يومية الاتحاد الجزائرية](https://news.google.com/rss/articles/CBMiygJBVV95cUxQMDdlZUNJMk9ISGVXbU5uejB4UDQ5WkU1MDJ0NExrb2xWZkdWYV9vNUZlQmMyVndVUl9qcnQzWWphU0hsbDdhS3pZbFpuMmNkZXZ6ZlZQTWpuV1IwOHhpT0FyYkJ1eUdRT3JfR3JIeGd2YjBkNHF1N21peXlRV1VzaURZbmhNNUd1QjdCNzRkZHdVZ1FPT3ViYTdVM2lMTWdYX1NmYkJlSWJibzFGa2VYYXE1aVMwSVpCU1lodlZmbldUZWVqYjdFSklLemtVMkZRV2ZJdFFxV29ocXhKUHhYNVh2NGVEZXJDS3NGUE5Bc0U1VTF2U2RFaU1DUXFFdlRlOGQyeG5hNVVTQmhvbWRpVk5DU2F2SEplM0NQaGg0ZjRQWUlaVV9JUmhnemV2R2U3ZXRDR3kzb01naTNqMDlNVWRYZ1E4NklGcXc?oc=5)
 

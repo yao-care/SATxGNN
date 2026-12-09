@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Rivastigmine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivastigmine؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-03
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [أدوية شائعة في الصيدليات.. هل تهدد الذاكرة وتزيد خطر الخرف؟](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QZE5TS25uWkRsVUdmOFROTEZqMWVWTldIN3NfXy1udzdxRXNYam9Td0V4Z1lFcDBFMVpzdnJJYVE0S3hkNUZFemhmYnAxcTRNX095R9IBVEFVX3lxTE9UUS0xN2lsWnk3SkhnVDltMUxENDBLNk5hcHV4RncycTZPZG9IZjR3dVZpcGY0WUxRaXUxQklaTk9ObVR5UXNuZVBqQWc4OVdISVZobg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">الخرف</span>
+
+<span class="news-basis">الصلة: “الخرف” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [عكاظ](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QZE5TS25uWkRsVUdmOFROTEZqMWVWTldIN3NfXy1udzdxRXNYam9Td0V4Z1lFcDBFMVpzdnJJYVE0S3hkNUZFemhmYnAxcTRNX095R9IBVEFVX3lxTE9UUS0xN2lsWnk3SkhnVDltMUxENDBLNk5hcHV4RncycTZPZG9IZjR3dVZpcGY0WUxRaXUxQklaTk9ObVR5UXNuZVBqQWc4OVdISVZobg?oc=5)
+
+---
 
 ### [تضافر الجهود للحفاظ على المياه الزرقاء لنهر كون داو: من الأسس العلمية إلى العمل العملي.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDlqYm10bzNHaWs2bUt0cXRaYkZQd1hFamtQdi1Mb2pKVGM1MldMTDBVbldaN3BqWXBZZm5JQnIzalN6TDR4Y2E3WFhscFp0UjM2bXAtVGRpazlUUVozMTFsOWpMcG5MbkluVWdXaGNRSDFOQm1ENUlBN0toSlMwX2Z1S2l6X2lLd1JseXlwSTk1VkpPczZmak42TVhfdkdDeWV1ZXhCbmtnUQ?oc=5)
 

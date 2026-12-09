@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Etofenamate. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/etofenamate/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Etofenamate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Etofenamate؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Etofenamate</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Etofenamate</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/etofenamate/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [الرنين المغناطيسي يكشف.. هل تسبب فرقعة الأصابع التهاب المفاصل؟ - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mV0ZBaGpndUwxS2hFVTB5djNLUDNYRk1pVHhmNlJySFpxUzRBQ0lwU3dmYW5TRjZnUHhWWmx4eHhYSFY1cnhyeEtFTTNZMVJM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mV0ZBaGpndUwxS2hFVTB5djNLUDNYRk1pVHhmNlJySFpxUzRBQ0lwU3dmYW5TRjZnUHhWWmx4eHhYSFY1cnhyeEtFTTNZMVJM?oc=5)
+
+---
 
 ### [لماذا تزداد آلام التهاب المفاصل في الشتاء؟.. طبيب يوضح الأسباب وطرق الوقاية - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YSFdzZHVaMXJ3VTA2VnMta0RxbTMyQVVIUXc2R0laNnR6QkFON05jMVNqMTBDbmFzZlI2Zl9MTWcyZjNCenc?oc=5)
 

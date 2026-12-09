@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن الزكام (common cold)"
+title: "أخبار عن البرد (common cold)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الزكام (common cold). 20 خبرًا، 9 من الأدوية ذات الصلة."
+description: "أخبار صحية عن البرد (common cold). 21 خبرًا، 9 من الأدوية ذات الصلة."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
-# أخبار عن الزكام (common cold)
+# أخبار عن البرد (common cold)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الزكام (common cold)؟">
-يوجد حاليًا <strong>20 خبرًا</strong> عن <strong>الزكام (common cold)</strong> و9 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ البرد (common cold)؟">
+يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>البرد (common cold)</strong> و9 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «الزكام» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «البرد» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -44,7 +44,15 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## أخبار ذات صلة (20)
+## أخبار ذات صلة (21)
+
+### [تشرب الماء البارد في عز البرد؟.. النتيجة لا تتوقعها بفصل الشتاء](https://news.google.com/rss/articles/CBMiqgRBVV95cUxPNkpQVFFDU2lXTml0N0dSQTN4YnBNa1psMUQxQkdlYy1NNzFMWmkyNUVfb1MwenhnblBpaVFmY09MemNPYUc1blhqeTlhOHh3eE5jNDVpNzBrMnRUYTBpdEZYYWpCS3JFcXdUY05aR3VlNjJhRS1CVEdzNGt4dmdtQjAyRnN5d1lZcFoyOHNZYzQ2NC1MdDVaNVZnY0lsdDVUTmdoUkZKckV6dDUxVHg3WWtBZWxzblp2WTJaMDY4LUg0a05EdVM0SkRWd0c4cDJ5SDIzbkpvZUwzQVdtb0c4ODFYNlFVTnRvTUQ3NGFjaHpXVVphM2trRUo1aDI3cVZndHN0RlpRNUQyazFjQTZwc0pIZFJjd3lzWUM0VzdKcGp2TXk4YjBDMGhqYk5GMExsYlBTWU9GaEwyOUNzakwyLUhRaWZJWld0TE5nVnZjVXFLeDJlaXFPVzd2ZmM4OERfQ2p6RmJIdWVEb1EzYlVnQ2JELVZfdEhqc0VuZjY0eTVMYTRxdVRFeGVZSERIVGhiSlYtOW9mQnZ4Y1NnTkpvNW5wWV9DTFpIWk90V1ZXOW5hZFkwR01GWFFVX0xYMnlxekVFRUZzVi1ZaDdlSkU3d20xd29NbnduUGhxbkU2NWh2SHNhY3lLSU05YTZkb002YWNFalhvV3d6TjJfV0taZ3JqUmpMQ2NBaENXcHZsQ0hYOFh6ZXFTYjJnMmgxd2tfVzdwdnJCRXkzZ9IBqgRBVV95cUxPNkpQVFFDU2lXTml0N0dSQTN4YnBNa1psMUQxQkdlYy1NNzFMWmkyNUVfb1MwenhnblBpaVFmY09MemNPYUc1blhqeTlhOHh3eE5jNDVpNzBrMnRUYTBpdEZYYWpCS3JFcXdUY05aR3VlNjJhRS1CVEdzNGt4dmdtQjAyRnN5d1lZcFoyOHNZYzQ2NC1MdDVaNVZnY0lsdDVUTmdoUkZKckV6dDUxVHg3WWtBZWxzblp2WTJaMDY4LUg0a05EdVM0SkRWd0c4cDJ5SDIzbkpvZUwzQVdtb0c4ODFYNlFVTnRvTUQ3NGFjaHpXVVphM2trRUo1aDI3cVZndHN0RlpRNUQyazFjQTZwc0pIZFJjd3lzWUM0VzdKcGp2TXk4YjBDMGhqYk5GMExsYlBTWU9GaEwyOUNzakwyLUhRaWZJWld0TE5nVnZjVXFLeDJlaXFPVzd2ZmM4OERfQ2p6RmJIdWVEb1EzYlVnQ2JELVZfdEhqc0VuZjY0eTVMYTRxdVRFeGVZSERIVGhiSlYtOW9mQnZ4Y1NnTkpvNW5wWV9DTFpIWk90V1ZXOW5hZFkwR01GWFFVX0xYMnlxekVFRUZzVi1ZaDdlSkU3d20xd29NbnduUGhxbkU2NWh2SHNhY3lLSU05YTZkb002YWNFalhvV3d6TjJfV0taZ3JqUmpMQ2NBaENXcHZsQ0hYOFh6ZXFTYjJnMmgxd2tfVzdwdnJCRXkzZw?oc=5)
+
+2026-12-07
+
+المصدر: [الكونسلتو](https://news.google.com/rss/articles/CBMiqgRBVV95cUxPNkpQVFFDU2lXTml0N0dSQTN4YnBNa1psMUQxQkdlYy1NNzFMWmkyNUVfb1MwenhnblBpaVFmY09MemNPYUc1blhqeTlhOHh3eE5jNDVpNzBrMnRUYTBpdEZYYWpCS3JFcXdUY05aR3VlNjJhRS1CVEdzNGt4dmdtQjAyRnN5d1lZcFoyOHNZYzQ2NC1MdDVaNVZnY0lsdDVUTmdoUkZKckV6dDUxVHg3WWtBZWxzblp2WTJaMDY4LUg0a05EdVM0SkRWd0c4cDJ5SDIzbkpvZUwzQVdtb0c4ODFYNlFVTnRvTUQ3NGFjaHpXVVphM2trRUo1aDI3cVZndHN0RlpRNUQyazFjQTZwc0pIZFJjd3lzWUM0VzdKcGp2TXk4YjBDMGhqYk5GMExsYlBTWU9GaEwyOUNzakwyLUhRaWZJWld0TE5nVnZjVXFLeDJlaXFPVzd2ZmM4OERfQ2p6RmJIdWVEb1EzYlVnQ2JELVZfdEhqc0VuZjY0eTVMYTRxdVRFeGVZSERIVGhiSlYtOW9mQnZ4Y1NnTkpvNW5wWV9DTFpIWk90V1ZXOW5hZFkwR01GWFFVX0xYMnlxekVFRUZzVi1ZaDdlSkU3d20xd29NbnduUGhxbkU2NWh2SHNhY3lLSU05YTZkb002YWNFalhvV3d6TjJfV0taZ3JqUmpMQ2NBaENXcHZsQ0hYOFh6ZXFTYjJnMmgxd2tfVzdwdnJCRXkzZ9IBqgRBVV95cUxPNkpQVFFDU2lXTml0N0dSQTN4YnBNa1psMUQxQkdlYy1NNzFMWmkyNUVfb1MwenhnblBpaVFmY09MemNPYUc1blhqeTlhOHh3eE5jNDVpNzBrMnRUYTBpdEZYYWpCS3JFcXdUY05aR3VlNjJhRS1CVEdzNGt4dmdtQjAyRnN5d1lZcFoyOHNZYzQ2NC1MdDVaNVZnY0lsdDVUTmdoUkZKckV6dDUxVHg3WWtBZWxzblp2WTJaMDY4LUg0a05EdVM0SkRWd0c4cDJ5SDIzbkpvZUwzQVdtb0c4ODFYNlFVTnRvTUQ3NGFjaHpXVVphM2trRUo1aDI3cVZndHN0RlpRNUQyazFjQTZwc0pIZFJjd3lzWUM0VzdKcGp2TXk4YjBDMGhqYk5GMExsYlBTWU9GaEwyOUNzakwyLUhRaWZJWld0TE5nVnZjVXFLeDJlaXFPVzd2ZmM4OERfQ2p6RmJIdWVEb1EzYlVnQ2JELVZfdEhqc0VuZjY0eTVMYTRxdVRFeGVZSERIVGhiSlYtOW9mQnZ4Y1NnTkpvNW5wWV9DTFpIWk90V1ZXOW5hZFkwR01GWFFVX0xYMnlxekVFRUZzVi1ZaDdlSkU3d20xd29NbnduUGhxbkU2NWh2SHNhY3lLSU05YTZkb002YWNFalhvV3d6TjJfV0taZ3JqUmpMQ2NBaENXcHZsQ0hYOFh6ZXFTYjJnMmgxd2tfVzdwdnJCRXkzZw?oc=5)
+
+---
 
 ### [الزكام والسعال والتهاب الحلق.. متى يكون المضاد الحيوي ضرورياً؟ - راديو بيت لحم 2000](https://news.google.com/rss/articles/CBMiywJBVV95cUxPMktpMGhLVGJTeUJEejMtNy1wWTRFZzlHNVJyYWlTakVKbDR4cllGOUZHeDRsN0ZXUmxHNFNWVGxRWkVWVlFjUVp6R29udDh5X016VXNRd3RlS1pnRGZ2ekJHaERFUW5fbE91Z3BpVjkxeXpLajd3aUlJcDVPQVNGNGdSRzd3RUItRm1VZ0hjVXM0akp3X3FubHliUnZkYm9sWmVjOEpBRi1GSkNBYkgtc1hkbE5hUU9lSm42SnJmTVdSY1dNY0hMREtxQVFiWThSOC1FT04xTnpGMHN2b3hvd1UxOGZGVFhLUi03SzBnRm8wWGxmZmZVMnJ3clBQbDkyZ0NnSEhyY2hucjNDRG5idFVQZklIaGVzWktCZ2Z6eVQtVkhGX3o2SGFFcThCWUpmbUFWZjNFdjhYb2RQNlVpVnllcFNSaHpqWndr?oc=5)
 

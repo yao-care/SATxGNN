@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Inclisiran. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/inclisiran/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Inclisiran
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Inclisiran؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Inclisiran</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Inclisiran</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,67 @@ last_modified_at: 2026-12-07
 <p><a href="{{ '/drugs/inclisiran/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (14)
+
+### [محافظ الدرعية يستقبل سفير مملكة البحرين لدى المملكة العربية السعودية الشقيقة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
+
+---
+
+### [اجتماع الصداع النصفي والتدخين لدى النساء يرفع خطر السكتة الدماغية - جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxSjA0SFNGN0xiSEF4cVpueEFGWlJtczIzeXR1SzdBb3FJMkN4QjdZWXhERFhBSTF2SmxMMHFoQ2EzdkkyVjY3Y3lRNzRfcFhDZDB4c9IBWEFVX3lxTE1zQ09hcUFXVDFKaTR6V2JOOWhsMlF0T091di1zZjYtSV9UUHc2YkR0cmJqc2l1YVV4MGJPRnJSTXh2Q2l4WDR3RUVabVNCaVBZVWxpOUd4NC0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxSjA0SFNGN0xiSEF4cVpueEFGWlJtczIzeXR1SzdBb3FJMkN4QjdZWXhERFhBSTF2SmxMMHFoQ2EzdkkyVjY3Y3lRNzRfcFhDZDB4c9IBWEFVX3lxTE1zQ09hcUFXVDFKaTR6V2JOOWhsMlF0T091di1zZjYtSV9UUHc2YkR0cmJqc2l1YVV4MGJPRnJSTXh2Q2l4WDR3RUVabVNCaVBZVWxpOUd4NC0?oc=5)
+
+---
+
+### [دراسة: الصداع النصفي والتدخين يضاعفان خطر السكتة الدماغية المبكرة لدى النساء](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVRiU1ZzQjN0amYwRXM3N1ZUdWJlSk1YMHZCYzFiTkRKZVJkVkdrZnJsbS1NbkFLejdYWnpsQUFySE1TZmQ1WTBWQVIxMXQ1MjNqUFliWXJZbFMxTFZqZG1OQ1h1YVprNUlxaHg5ckRCeGFOeVJubjRIdl9WaWsyNFZBU0I0WjdMR2FEc1pLSkFmQktYSVlvMXRIQmpheHJWR1ppVHhWRkxKQQ?oc=5)
+
+2026-12-08 <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVRiU1ZzQjN0amYwRXM3N1ZUdWJlSk1YMHZCYzFiTkRKZVJkVkdrZnJsbS1NbkFLejdYWnpsQUFySE1TZmQ1WTBWQVIxMXQ1MjNqUFliWXJZbFMxTFZqZG1OQ1h1YVprNUlxaHg5ckRCeGFOeVJubjRIdl9WaWsyNFZBU0I0WjdMR2FEc1pLSkFmQktYSVlvMXRIQmpheHJWR1ppVHhWRkxKQQ?oc=5)
+
+---
+
+### [مصر تدين الاعتداءات على أراضي الكويت الشقيقة](https://news.google.com/rss/articles/CBMiS0FVX3lxTE12QlpIeFNpc2kzc2dpUUJ5Xy1EMFpDa3FlWnJjT1JXNXQ3ejZwY19IdFVKa0s5NmhfU1F2MXB6MmV1UUdyS1NFSG9hdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [https://ekhbary24.com/](https://news.google.com/rss/articles/CBMiS0FVX3lxTE12QlpIeFNpc2kzc2dpUUJ5Xy1EMFpDa3FlWnJjT1JXNXQ3ejZwY19IdFVKa0s5NmhfU1F2MXB6MmV1UUdyS1NFSG9hdw?oc=5)
+
+---
+
+### [النمر يكشف حقيقة علاج الشقيقة ببطاطس ماك والدايت كولا.. ويحذر من ترند تيك توك - صحيفة المرصد](https://news.google.com/rss/articles/CBMi1ARBVV95cUxQWnV2eVNwb05US08wUmxOZmZua18wWGJuNXIwVVVBZ1FQNnFYdmNZckNVc1BzZzNhMzNBOW12ZmJoR0ZDeDJMMkY3dFQzUExUWUZGeGowZEJlbU5jdGxKcThyQ2o5eGJGTWtodzgzblkwZHh5SEJXaU1Ec2gzbGlkaEFaQnVFQlEyNFM2MkNsVmphTEhhOVkyQlZSb0xZOGdPVWpKaDBSTDU0c2luVE1CUDJzNmF4clVnR3pqM3dpTHNuWXFHM014N3FxYjl4dnNiUXF2bVZJdnczaDZHM3BYcmY2T3pjRkZWbml6MUdWUXozZ1EzN3NmbVQzdkhBSjRMOW5xdUpyaGc3Y3BSWUxGRjhnenhSQTJnYmdiT290ZXNCM0Qtb2RqdkFBRlVkUHVVN3hSZHRqZ2M1TktaUTVvb0h5cld6OHhRTUlXcUFqVVlBbUpSNFVic0hoSWpHb3piVzE4aktKZ2VVVmI1NGxlblFnVlRvVVhsQVVNRDdfcElDNGNmcWxCak5rSjNGajY4NHpxTlIyaUprNUpzSnZjY1N2bTY2eUdfay1RR0ZKUlBSTG5XYlpwc3dmY0lXMXZwMWgwdFh1Y2ZvMDNTQm83eEpFUFJyTUk2ei1RT0tXUkQ5empReVBHR2d2YmxnUEp6NGdnS2txRzdaNm55WU1ZTmRrZE1MYTYyVzM3MWREUHA2S09uczVqcmFzUlRodUx2NFFFVkx1Vkp1SDFfdjRBdGFLZFNXQm9La3VMMVd6Z2J1RENKWEZBcnlHZVBXYjNnX0hvaw?oc=5)
+
+2026-12-07 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMi1ARBVV95cUxQWnV2eVNwb05US08wUmxOZmZua18wWGJuNXIwVVVBZ1FQNnFYdmNZckNVc1BzZzNhMzNBOW12ZmJoR0ZDeDJMMkY3dFQzUExUWUZGeGowZEJlbU5jdGxKcThyQ2o5eGJGTWtodzgzblkwZHh5SEJXaU1Ec2gzbGlkaEFaQnVFQlEyNFM2MkNsVmphTEhhOVkyQlZSb0xZOGdPVWpKaDBSTDU0c2luVE1CUDJzNmF4clVnR3pqM3dpTHNuWXFHM014N3FxYjl4dnNiUXF2bVZJdnczaDZHM3BYcmY2T3pjRkZWbml6MUdWUXozZ1EzN3NmbVQzdkhBSjRMOW5xdUpyaGc3Y3BSWUxGRjhnenhSQTJnYmdiT290ZXNCM0Qtb2RqdkFBRlVkUHVVN3hSZHRqZ2M1TktaUTVvb0h5cld6OHhRTUlXcUFqVVlBbUpSNFVic0hoSWpHb3piVzE4aktKZ2VVVmI1NGxlblFnVlRvVVhsQVVNRDdfcElDNGNmcWxCak5rSjNGajY4NHpxTlIyaUprNUpzSnZjY1N2bTY2eUdfay1RR0ZKUlBSTG5XYlpwc3dmY0lXMXZwMWgwdFh1Y2ZvMDNTQm83eEpFUFJyTUk2ei1RT0tXUkQ5empReVBHR2d2YmxnUEp6NGdnS2txRzdaNm55WU1ZTmRrZE1MYTYyVzM3MWREUHA2S09uczVqcmFzUlRodUx2NFFFVkx1Vkp1SDFfdjRBdGFLZFNXQm9La3VMMVd6Z2J1RENKWEZBcnlHZVBXYjNnX0hvaw?oc=5)
+
+---
+
+### [تطبيق إلكتروني قد يساعد على تقليل نوبات الصداع النصفي - خبرگزاری آنا](https://news.google.com/rss/articles/CBMitgNBVV95cUxQdU93TFhXVWJQVndDdjFzREFKSldsa3A1T0NYbGlxT3RDZURKa1oyZjlPaWNYVW9URDB4c3JING9UcG51MnN3SDg2SGhRQlAyUEVhdjVFbWVON1FYVmRsZUZjTGRsU1Q2a3VmZHJoSG91dFJibG5tcEFrTEhHZU1DQWpaQTJKRlVOdjhuVk8ybDJObUlfQVI4Wl9vTWRMbl91Y0Ytb3NieTk5NDRaQkZCQXJIQzRkVjhSZlZqOUU3OE0tT0ZWSFV3X0gyWVVLNVI1bEZWcy1jb2NDeVBra0RyT1N6YW5IcVV2NVBZakxGaHNleFpPQWZKN1VKSTM4YjZoRWJ2MllxdmMwTl8xLTQ4dUZEYmt3dXJsbTVTeHRCcnNXLV9hTlNfNzd5NzMxTkZCeVJGY0l2dkhMNU9KczFoS0RkR0V6UmdUTkV6OTI0d2xYLVFVYW92T1J5Y2VDeFhSbk1vbGxXSktIdkxwYUZvZTVpMWVHM1lwb19GOUF1Z2RKVEFheTlvN2NtQ3NWNDdna2FqVXFhLU95cDFuZ1d4QUl1QXZKRUFyX1ZGMXR6UXlYWlRwaEE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMitgNBVV95cUxQdU93TFhXVWJQVndDdjFzREFKSldsa3A1T0NYbGlxT3RDZURKa1oyZjlPaWNYVW9URDB4c3JING9UcG51MnN3SDg2SGhRQlAyUEVhdjVFbWVON1FYVmRsZUZjTGRsU1Q2a3VmZHJoSG91dFJibG5tcEFrTEhHZU1DQWpaQTJKRlVOdjhuVk8ybDJObUlfQVI4Wl9vTWRMbl91Y0Ytb3NieTk5NDRaQkZCQXJIQzRkVjhSZlZqOUU3OE0tT0ZWSFV3X0gyWVVLNVI1bEZWcy1jb2NDeVBra0RyT1N6YW5IcVV2NVBZakxGaHNleFpPQWZKN1VKSTM4YjZoRWJ2MllxdmMwTl8xLTQ4dUZEYmt3dXJsbTVTeHRCcnNXLV9hTlNfNzd5NzMxTkZCeVJGY0l2dkhMNU9KczFoS0RkR0V6UmdUTkV6OTI0d2xYLVFVYW92T1J5Y2VDeFhSbk1vbGxXSktIdkxwYUZvZTVpMWVHM1lwb19GOUF1Z2RKVEFheTlvN2NtQ3NWNDdna2FqVXFhLU95cDFuZ1d4QUl1QXZKRUFyX1ZGMXR6UXlYWlRwaEE?oc=5)
+
+---
 
 ### [دراسة: التدريب عبر الهواتف قد يساعد في الوقاية من الصداع النصفي - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZjFud3d0TGJaUUEyUUl0Mm5zMEdlNklZQjNyWTNaalFjdW8zdmkwMzlsdWhQLVhkVnJSN1V1MjFUbW40U0d0NHBPVGlOcC1PNjZndFhsUnFjaTdtMTBr?oc=5)
 

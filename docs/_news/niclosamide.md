@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Niclosamide. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Niclosamide؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Niclosamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Niclosamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (6)
+
+### [أمراض القلب غير المشخصة تهدد حياة المصابين بالفصام - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xWGNJVnl2clp6LVo5R2MwTkFlUXdUSjlQTGg0SF9aeS1HbEl3SDFpQlRyVFdVWWxNVUNUUnNydDhVZTNnYmRxR09yNWJkZE5X?oc=5)
+
+2026-12-09 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xWGNJVnl2clp6LVo5R2MwTkFlUXdUSjlQTGg0SF9aeS1HbEl3SDFpQlRyVFdVWWxNVUNUUnNydDhVZTNnYmRxR09yNWJkZE5X?oc=5)
+
+---
 
 ### [دهون البطن الحشوية.. مؤشر خفي قد يكشف مخاطر أمراض القلب والكلى قبل ظهور الأعراض - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxQS3NrMkFhZ25tejI4bDJ3OTQwRmhlTXQ2V1hUNTNYXzlZdTZSWTR0eHBBZWxWWFF5Y05kWDN4Y21pOFUtRE5zZ0JLLUQ2Vy1DNlY1aW1ERUJveDgxVGJjY2RCbk5FaGRfcExvZnVEUU1xX2NaNUZWRnV0VEY2cHd2SW9RbUR3NWZPTnRhS1R5V3JsTTZvajRqQzd4TTBrVXlTZlJHcE5JeFl4MDBEU0gxRGRYdGVPZHVFQWxHdnVxWmxfRW5BUUVndkZmUG85N19sYzRWU2xIZ0RmakpkdEQwOTBYUjA5d1ltNThZSVZBVEZOc1pBbG5jRFIzbDliMVc0WFdmRjdzanFxSVZycUIwUHpEUkYzVGhrbDNMbVpBZ2JNeldnaUR1WFlkaThPYVl6ajJ4VDNfMy1sY05WQi1kbXdSeWRCQTNVUE9tRlFSaXRPVzlpY0ZJU0ZkUGlrSEtUcGR3YmpxYzc5S3dWTWRHNA?oc=5)
 

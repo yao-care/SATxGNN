@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Risperidone. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Risperidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Risperidone؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Risperidone</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Risperidone</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (7)
 
 ### [من مكمل الطاقة إلى شرارة الهوس: دراسة تكشف كيف يحرّض الكرياتين الدماغ في الاضطراب ثنائي القطب - أخبار حياة](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOTGg4SDRPWmdxdjY5MUhsVldtRlRfVGNQc0tTUWJTR0NZSG9yQk5Xa1hCMm1TaVlCeW54MWcwM0VILU5HNE5WZG05WlFuei1tLXlOeFZ4dXgyY2dYcDEzdmpIUVlnZWstanhsNFNjN0U1blRqU29LckpjQmh5YVFnMzlxUWc0UTJFYlhFYzBzdzhjamM5NnlvT1VteTZKSHIyRTUxbEdQU0dPRV8zZk1vMzZUdDR5TndHa3RaSGdteWNmYmFsNDE4eG9wbDlVWnlvaV9QdFk3dlNrbWZHLW5KdVJ0TmN6QTIyd2w4ZTZvWFBJeEh3S3VpMllVdWxSa0gzai1GdkNnUUVaVlRQWGJySGxja3QzbWNIT0tfMXZ4djVEQU1xX244OXhnX0FMVUNfZDNDdHhLTWxVZ2ZId3l5OGd5REd5V2ZIZ1VyN3dVSFU?oc=5)
 
@@ -75,6 +75,36 @@ last_modified_at: 2026-12-08
 <span class="news-basis">الصلة: “اضطراب ثنائي القطب” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rdXI0a3BxRzJxYlFheWRRdDZrZzg3ZHpCdkJ1WlRwVzlsLWNoOHRCR3lTWG9fR1dGSVBOZGhmaU9ZLU5lS0NtX3VVS01XQUk?oc=5)
+
+---
+
+### [الفصام بحث مع المبعوث الصيني لشؤون الشرق الأوسط تطورات الأوضاع الإقليمية - جريدة الأنباء الكويتية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNDNGRDIyY1ZZRjh0Wjk2N3VYTTBPWkhsMEdRSEV4ZVBORkJQRWpjYi1NbDFVeXVfR1l1RlFNZjE5SU1jUjlKdQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">الفصام</span>
+
+<span class="news-basis">الصلة: “الفصام” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الأنباء الكويتية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNDNGRDIyY1ZZRjh0Wjk2N3VYTTBPWkhsMEdRSEV4ZVBORkJQRWpjYi1NbDFVeXVfR1l1RlFNZjE5SU1jUjlKdQ?oc=5)
+
+---
+
+### [السفير الفصام يبحث مع مبعوث الصين لشؤون الشرق الأوسط الأوضاع الإقليمية - شبكة سرمد الإعلامية](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5ydVZGLW1Uai1nVVl2Q3RkeFdwSUh6Y0hadHV0bkhUSmptd005NWYwZl9KdkJQUl8yT3h1M09qWQ?oc=5)
+
+2026-12-03 <span class="news-indication-tag">الفصام</span>
+
+<span class="news-basis">الصلة: “الفصام” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة سرمد الإعلامية](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5ydVZGLW1Uai1nVVl2Q3RkeFdwSUh6Y0hadHV0bkhUSmptd005NWYwZl9KdkJQUl8yT3h1M09qWQ?oc=5)
+
+---
+
+### [الفصام ومدير جامعة بكين بحثا تعزيز التعاون الأكاديمي والثقافي - جريدة الأنباء الكويتية](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBWUZCbzU3UzQ2WE8yTmFCbjdlUzlfMDByQmh1bDlER3psa3hhTS1jaTZhQURVdm92ZGNOTUNUT1g5TDVyVFhWbw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">الفصام</span>
+
+<span class="news-basis">الصلة: “الفصام” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الأنباء الكويتية](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBBWUZCbzU3UzQ2WE8yTmFCbjdlUzlfMDByQmh1bDlER3psa3hhTS1jaTZhQURVdm92ZGNOTUNUT1g5TDVyVFhWbw?oc=5)
 
 ---
 

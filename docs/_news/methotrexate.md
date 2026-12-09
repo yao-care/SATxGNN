@@ -61,6 +61,16 @@ last_modified_at: 2026-12-09
 
 ---
 
+### [الرنين المغناطيسي يكشف.. هل تسبب فرقعة الأصابع التهاب المفاصل؟ - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mV0ZBaGpndUwxS2hFVTB5djNLUDNYRk1pVHhmNlJySFpxUzRBQ0lwU3dmYW5TRjZnUHhWWmx4eHhYSFY1cnhyeEtFTTNZMVJM?oc=5)
+
+2026-12-08 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mV0ZBaGpndUwxS2hFVTB5djNLUDNYRk1pVHhmNlJySFpxUzRBQ0lwU3dmYW5TRjZnUHhWWmx4eHhYSFY1cnhyeEtFTTNZMVJM?oc=5)
+
+---
+
 ### [ذكاء اصطناعي يكتشف جميع حالات سرطان الكلى بين 4 آلاف شخص.. ماذا حدث في التجربة؟ - تليجراف مصر](https://news.google.com/rss/articles/CBMi-gJBVV95cUxQMlZ5Y0M0ZHNpX2RvU19pWlJNeks0a2Nta3dRLWJXZy12RjJ5MjVwM0RMdjJraGY5eXQzRGFzSUJuYVU4aDhvbDdvbjdXQUZSTjNLR0RNRU5POW5iQU9qQkxoNW1ZZHo3MXpIYXpzVkUtb04wajQxWnhxSXNGdE9nWVE4c1dzNDc2QTZ1Y0xXNTc1RURPaXplY1F5TUxadHlvazF1N3MtaW1mbkMyQnZycFMzcUx0ZXlVb2pPVFhwcWJHTW5rUTdaZ2NINGliajZfaHBoWXdZTlJLMVhiOXJmNk1fVHY5T3c4RzlqR1JlbTJwTjFGMklmMlNNeG10Sk13cFoyN1AzR25Dblk4RWtyM3U2eXdwcllRZ0xwaWk0Y1gwVEFrcmU3MVR4Y3JELWh6akt5dWlvRFc2V3ZMNGJNRGxkdjZLcnJOUUpGNnVUelVpcXJCT0ZkNUpOOVBseWU2cWo1RUgxRWlPSmVzSE4yUWNaaUhBdFlWdkE?oc=5)
 
 2026-12-07 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-09
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [برلمان.كوم](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOTGZrdzE5VE9OVXoyWG9vcWFVZjBkUWU5NWFhNDBNb2NqMTZoYjl5Mnhac2F4WUpLWl9WNmIyN3dLWmgzaWxMVmV5Qkd4cGhpYXFfMnRFYmlyY0VTMDd4NEVqU2E4NUlWamxlb0xXMnlqMS1jbGlmVGl2Z01KZGd6dVhldzhYZjI3NGxwMkFQQzJseVR6QTRCM3ZrZFBvQ1ZkMVQzamxQdF9CQVQtUG02Sm44SjhFQmlaSVhpcVZ1TEdpajB2STlkRkxDaHNIcUVSWUZVUUlVUjJWeXVMMWJhWElkd3M3dHdCTHA0VFl1OVVfQzJaQXlWakNEUnpsYVByTWlJQk9pTWUwcXlqMkVvQ0N4Ri1Oc1hLZ2Y0NFF1Nm9WRWVfeVRNUXZBUHpHVjhpbmxSemZQVkNXblRVeFhMclplSQ?oc=5)
-
----
-
-### [تحذير من تطبيقات الذكاء الاصطناعي للكشف عن سرطان الجلد - الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5jYmtBVFdGa19Zdkd4ejF1SWdVTDhVbTRrZ2tvWnMwUmc1YVU5Ml9NaVhMTEJHNDM3aW5DWndBMVktSVNBQUE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5jYmtBVFdGa19Zdkd4ejF1SWdVTDhVbTRrZ2tvWnMwUmc1YVU5Ml9NaVhMTEJHNDM3aW5DWndBMVktSVNBQUE?oc=5)
 
 ---
 

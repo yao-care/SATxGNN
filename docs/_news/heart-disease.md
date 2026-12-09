@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن أمراض القلب (heart disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن أمراض القلب (heart disease). 5 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن أمراض القلب (heart disease). 6 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن أمراض القلب (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ أمراض القلب (heart disease)؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (6)
+
+### [أمراض القلب غير المشخصة تهدد حياة المصابين بالفصام - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xWGNJVnl2clp6LVo5R2MwTkFlUXdUSjlQTGg0SF9aeS1HbEl3SDFpQlRyVFdVWWxNVUNUUnNydDhVZTNnYmRxR09yNWJkZE5X?oc=5)
+
+2026-12-09
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xWGNJVnl2clp6LVo5R2MwTkFlUXdUSjlQTGg0SF9aeS1HbEl3SDFpQlRyVFdVWWxNVUNUUnNydDhVZTNnYmRxR09yNWJkZE5X?oc=5)
+
+---
 
 ### [دهون البطن الحشوية.. مؤشر خفي قد يكشف مخاطر أمراض القلب والكلى قبل ظهور الأعراض - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxQS3NrMkFhZ25tejI4bDJ3OTQwRmhlTXQ2V1hUNTNYXzlZdTZSWTR0eHBBZWxWWFF5Y05kWDN4Y21pOFUtRE5zZ0JLLUQ2Vy1DNlY1aW1ERUJveDgxVGJjY2RCbk5FaGRfcExvZnVEUU1xX2NaNUZWRnV0VEY2cHd2SW9RbUR3NWZPTnRhS1R5V3JsTTZvajRqQzd4TTBrVXlTZlJHcE5JeFl4MDBEU0gxRGRYdGVPZHVFQWxHdnVxWmxfRW5BUUVndkZmUG85N19sYzRWU2xIZ0RmakpkdEQwOTBYUjA5d1ltNThZSVZBVEZOc1pBbG5jRFIzbDliMVc0WFdmRjdzanFxSVZycUIwUHpEUkYzVGhrbDNMbVpBZ2JNeldnaUR1WFlkaThPYVl6ajJ4VDNfMy1sY05WQi1kbXdSeWRCQTNVUE9tRlFSaXRPVzlpY0ZJU0ZkUGlrSEtUcGR3YmpxYzc5S3dWTWRHNA?oc=5)
 
