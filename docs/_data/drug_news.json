@@ -70,12 +70,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "أخبار عن Allopurinol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
-      "count": 2
+      "title": "أخبار عن داء الملوك (gout)",
+      "count": 3
     }
   ],
   "/drugs/amikacin/": [
@@ -101,12 +101,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "أخبار عن Amiodarone",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
-      "count": 2
+      "title": "أخبار عن داء الملوك (gout)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -207,12 +207,12 @@
     {
       "url": "/news/articaine/",
       "title": "أخبار عن Articaine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
-      "count": 2
+      "title": "أخبار عن داء الملوك (gout)",
+      "count": 3
     }
   ],
   "/drugs/atorvastatin/": [
@@ -373,12 +373,12 @@
     {
       "url": "/news/bosentan/",
       "title": "أخبار عن Bosentan",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
-      "count": 2
+      "title": "أخبار عن داء الملوك (gout)",
+      "count": 3
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -515,12 +515,12 @@
     {
       "url": "/news/carbocisteine/",
       "title": "أخبار عن Carbocisteine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
-      "count": 2
+      "title": "أخبار عن داء الملوك (gout)",
+      "count": 3
     }
   ],
   "/drugs/carfilzomib/": [
@@ -551,12 +551,12 @@
     {
       "url": "/news/cefoperazone/",
       "title": "أخبار عن Cefoperazone",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
-      "count": 2
+      "title": "أخبار عن داء الملوك (gout)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -826,12 +826,12 @@
     {
       "url": "/news/colchicine/",
       "title": "أخبار عن Colchicine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
-      "count": 2
+      "title": "أخبار عن داء الملوك (gout)",
+      "count": 3
     }
   ],
   "/drugs/cyclopentolate/": [
@@ -930,12 +930,12 @@
     {
       "url": "/news/daptomycin/",
       "title": "أخبار عن Daptomycin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
-      "count": 2
+      "title": "أخبار عن داء الملوك (gout)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1854,12 +1854,12 @@
     {
       "url": "/news/hymecromone/",
       "title": "أخبار عن Hymecromone",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
-      "count": 2
+      "title": "أخبار عن داء الملوك (gout)",
+      "count": 3
     },
     {
       "url": "/news/type-1-diabetes-mellitus/",
@@ -2587,12 +2587,12 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "أخبار عن Nitrofurantoin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
-      "count": 2
+      "title": "أخبار عن داء الملوك (gout)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3128,19 +3128,19 @@
   ],
   "/drugs/rivaroxaban/": [
     {
+      "url": "/news/rivaroxaban/",
+      "title": "أخبار عن Rivaroxaban",
+      "count": 4
+    },
+    {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 4
     },
     {
-      "url": "/news/rivaroxaban/",
-      "title": "أخبار عن Rivaroxaban",
-      "count": 3
-    },
-    {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
-      "count": 2
+      "title": "أخبار عن داء الملوك (gout)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",

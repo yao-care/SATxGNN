@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Bosentan. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-09
 ---
 
 # أخبار عن Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Bosentan؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Bosentan</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Bosentan</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [«داء الملوك» يعود للانتشار... ما أعراضه ومحفزاته؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
+
+2026-12-08 <span class="news-indication-tag">داء الملوك</span>
+
+<span class="news-basis">الصلة: “داء الملوك” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
+
+---
 
 ### [حتى لو اقتصر تناول مرضى النقرس على الخضراوات في مرق الحساء الساخن، فإنهم ما زالوا معرضين لخطر الانتكاس.](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWZiR1N3ZXVWRWtyVVFJbGhMbG1IcThnX3hVLVhtVDBxblVrVkU0aEc3NDFqcmc1R0xaS1pkSUtCQmlPX1I0Z0hYSHFkZTJLYjBaNnlQalg0UjdZcnY2TjlaclhpeUdsX0JBOGFmekY5YUlMOXFFcjZweDhfLXFVWFJxakxtZjRQY1hYdS1mWTRYQXdI?oc=5)
 
