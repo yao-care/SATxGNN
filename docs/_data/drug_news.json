@@ -82,12 +82,12 @@
     {
       "url": "/news/amikacin/",
       "title": "أخبار عن Amikacin",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/salmonellosis/",
@@ -256,16 +256,28 @@
       "count": 5
     }
   ],
+  "/drugs/avatrombopag/": [
+    {
+      "url": "/news/avatrombopag/",
+      "title": "أخبار عن Avatrombopag",
+      "count": 1
+    },
+    {
+      "url": "/news/amyotrophic-lateral-sclerosis/",
+      "title": "أخبار عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis)",
+      "count": 1
+    }
+  ],
   "/drugs/azithromycin/": [
     {
       "url": "/news/azithromycin/",
       "title": "أخبار عن Azithromycin",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/bacampicillin/": [
@@ -443,12 +455,12 @@
     {
       "url": "/news/budesonide/",
       "title": "أخبار عن Budesonide",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/buprenorphine/": [
@@ -509,6 +521,18 @@
       "url": "/news/glaucoma/",
       "title": "أخبار عن المياه الزرقاء (glaucoma)",
       "count": 2
+    }
+  ],
+  "/drugs/cabozantinib/": [
+    {
+      "url": "/news/cabozantinib/",
+      "title": "أخبار عن Cabozantinib",
+      "count": 1
+    },
+    {
+      "url": "/news/amyotrophic-lateral-sclerosis/",
+      "title": "أخبار عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis)",
+      "count": 1
     }
   ],
   "/drugs/calcitriol/": [
@@ -587,12 +611,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "أخبار عن Cefazolin",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/cefoperazone/": [
@@ -633,12 +657,12 @@
     {
       "url": "/news/cefprozil/",
       "title": "أخبار عن Cefprozil",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -744,12 +768,12 @@
     {
       "url": "/news/ciclesonide/",
       "title": "أخبار عن Ciclesonide",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/cilastatin/": [
@@ -853,13 +877,13 @@
       "count": 6
     },
     {
-      "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
+      "url": "/news/bipolar-disorder/",
+      "title": "أخبار عن الاضطراب ثنائي القطب (bipolar disorder)",
       "count": 4
     },
     {
-      "url": "/news/bipolar-disorder/",
-      "title": "أخبار عن الاضطراب ثنائي القطب (bipolar disorder)",
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "أخبار عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
       "count": 4
     }
   ],
@@ -867,12 +891,17 @@
     {
       "url": "/news/cobimetinib/",
       "title": "أخبار عن Cobimetinib",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
       "count": 5
+    },
+    {
+      "url": "/news/amyotrophic-lateral-sclerosis/",
+      "title": "أخبار عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis)",
+      "count": 1
     }
   ],
   "/drugs/colchicine/": [
@@ -1310,19 +1339,19 @@
     {
       "url": "/news/doxycycline/",
       "title": "أخبار عن Doxycycline",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/droperidol/": [
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 21
+      "count": 28
     },
     {
       "url": "/news/droperidol/",
@@ -1420,17 +1449,17 @@
     {
       "url": "/news/epinephrine/",
       "title": "أخبار عن Epinephrine",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1454,12 +1483,17 @@
     {
       "url": "/news/erdafitinib/",
       "title": "أخبار عن Erdafitinib",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/amenorrhea/",
       "title": "أخبار عن انقطاع الطمث (amenorrhea)",
       "count": 3
+    },
+    {
+      "url": "/news/amyotrophic-lateral-sclerosis/",
+      "title": "أخبار عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis)",
+      "count": 1
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1560,12 +1594,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "أخبار عن Famciclovir",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/chickenpox/",
       "title": "أخبار عن جدري الماء (chickenpox)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/felbinac/": [
@@ -1859,12 +1893,12 @@
     {
       "url": "/news/heparin/",
       "title": "أخبار عن Heparin",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
-      "count": 3
+      "count": 7
     }
   ],
   "/drugs/homatropine/": [
@@ -1912,12 +1946,12 @@
     {
       "url": "/news/hydromorphone/",
       "title": "أخبار عن Hydromorphone",
-      "count": 21
+      "count": 28
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 21
+      "count": 28
     }
   ],
   "/drugs/hymecromone/": [
@@ -1970,12 +2004,12 @@
     {
       "url": "/news/imipenem/",
       "title": "أخبار عن Imipenem",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/salmonellosis/",
@@ -2127,12 +2161,12 @@
     {
       "url": "/news/isoprenaline/",
       "title": "أخبار عن Isoprenaline",
-      "count": 21
+      "count": 28
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 21
+      "count": 28
     }
   ],
   "/drugs/ketamine/": [
@@ -2368,7 +2402,7 @@
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 21
+      "count": 28
     },
     {
       "url": "/news/meclizine/",
@@ -2380,12 +2414,12 @@
     {
       "url": "/news/mepolizumab/",
       "title": "أخبار عن Mepolizumab",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/mercaptopurine/": [
@@ -2416,7 +2450,7 @@
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 21
+      "count": 28
     },
     {
       "url": "/news/methadone/",
@@ -2597,12 +2631,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "أخبار عن Moxifloxacin",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/moxonidine/": [
@@ -2737,12 +2771,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "أخبار عن Norepinephrine",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
-      "count": 3
+      "count": 7
     }
   ],
   "/drugs/nortriptyline/": [
@@ -2766,12 +2800,12 @@
     {
       "url": "/news/ocrelizumab/",
       "title": "أخبار عن Ocrelizumab",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "أخبار عن التصلب اللويحي (multiple sclerosis)",
-      "count": 4
+      "count": 7
     }
   ],
   "/drugs/orlistat/": [
@@ -2809,12 +2843,12 @@
     {
       "url": "/news/oxymetazoline/",
       "title": "أخبار عن Oxymetazoline",
-      "count": 21
+      "count": 28
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 21
+      "count": 28
     }
   ],
   "/drugs/palbociclib/": [
@@ -3391,17 +3425,17 @@
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 21
+      "count": 28
     },
     {
       "url": "/news/salbutamol/",
       "title": "أخبار عن Salbutamol",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/anaphylaxis/",
@@ -3593,12 +3627,12 @@
     {
       "url": "/news/telavancin/",
       "title": "أخبار عن Telavancin",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/telbivudine/": [
@@ -3612,12 +3646,12 @@
     {
       "url": "/news/telithromycin/",
       "title": "أخبار عن Telithromycin",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/tenoxicam/": [
@@ -3694,12 +3728,12 @@
     {
       "url": "/news/theophylline/",
       "title": "أخبار عن Theophylline",
-      "count": 1
+      "count": 5
     },
     {
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/thiopental/": [
@@ -4050,12 +4084,12 @@
     {
       "url": "/news/xylometazoline/",
       "title": "أخبار عن Xylometazoline",
-      "count": 21
+      "count": 28
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 21
+      "count": 28
     }
   ],
   "/drugs/zalcitabine/": [

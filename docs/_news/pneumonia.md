@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الالتهاب الرئوي (pneumonia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الالتهاب الرئوي (pneumonia). 1 خبرًا، 10 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الالتهاب الرئوي (pneumonia). 3 خبرًا، 10 من الأدوية ذات الصلة."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # أخبار عن الالتهاب الرئوي (pneumonia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الالتهاب الرئوي (pneumonia)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>الالتهاب الرئوي (pneumonia)</strong> و10 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>الالتهاب الرئوي (pneumonia)</strong> و10 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,23 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (3)
+
+### [الالتهاب الرئوي أعراضه ومضاعفاته - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43TEltUjd2STJsQ0NKd3FYV2o2bU1oNlYtVWt6OVZuODk3bEVBdkFxcXJMajhsYWo3V2R4YnpvaTVadklRdmc0aVc1dGtvUG5KQTRIR2hROTlxb1Q2UF9UdkctYjE?oc=5)
+
+2026-12-09
+
+المصدر: [بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43TEltUjd2STJsQ0NKd3FYV2o2bU1oNlYtVWt6OVZuODk3bEVBdkFxcXJMajhsYWo3V2R4YnpvaTVadklRdmc0aVc1dGtvUG5KQTRIR2hROTlxb1Q2UF9UdkctYjE?oc=5)
+
+---
+
+### [أعراض الالتهاب الرئوي - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HeUhzYXBWQnZ6WldId3V0ZXp1MmNfcmdxdXl0NmFrdW9IQnNuTjdiVjY2QjhvWEJxbHlId3JkT2NacHd1Z3lsY1ZwSmUweVB2aUhwZi03TzNSbkREcEpBVW8yR2M?oc=5)
+
+2026-12-07
+
+المصدر: [بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HeUhzYXBWQnZ6WldId3V0ZXp1MmNfcmdxdXl0NmFrdW9IQnNuTjdiVjY2QjhvWEJxbHlId3JkT2NacHd1Z3lsY1ZwSmUweVB2aUhwZi03TzNSbkREcEpBVW8yR2M?oc=5)
+
+---
 
 ### [ندوة بالرياض تناقش تحديات تشخيص الالتهاب الرئوي لدى المرضى المناعيين](https://news.google.com/rss/articles/CBMiREFVX3lxTE91elE3WUlnbXNwbjZqdWl0eVlydDVEa1ZWblpQRndlWFM3SXNlTUg2WHd3Z1NEczdhdEtUbWJ5Q0dRdGVx?oc=5)
 

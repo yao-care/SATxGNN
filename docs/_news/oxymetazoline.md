@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Oxymetazoline. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/oxymetazoline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # أخبار عن Oxymetazoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Oxymetazoline؟">
-يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Oxymetazoline</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>28 خبرًا</strong> عن <strong>Oxymetazoline</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,77 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/oxymetazoline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (21)
+## أخبار ذات صلة (28)
+
+### [كيهك.. شهر البرد والبركة وبداية أربعينية الشتاء وأهم التوصيات الزراعية للمزارعين - الفلاح اليوم](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPbjQtSG0yQXo3cG5VRUdMYVRxdHJXYTI5MGJzUEo2U2JzeXctaS1MTTlGRmRsRllnanZ3OFl6b2Z4cUhVN1o2WDFEeW9SLXd4N2JIZXFNOHV1dnNNUFJVWWNrcDlYamNIZXZUMVgzbDRETS05cmNqenl3RWZxMlNWVkd2MTdGdEdEMFhnMUY1LU02cW9OdXBteGVkb1k0aU9FdzVHY3diTXFOVEZvYTNlbV9yaEdIV0J5UjZkOEdtelRSSFFFWjA5aXA4QkJ0NHJEQmM4OVE5TjFLTUVaWG1pLWRRZnNpaTNOSUVmbGlSNXN0V1laTkY2VUlWeG5NUmxkREo3MDZkaHRaY2QtczI3NHZyUDdGR2o2V1dfMFFmTXN6ZTd5UlFrcDRsNnNYYnVUQkJwZkJCcU1XZnRVamFfejNiWWVBTDZ4STAyOUJvRGs?oc=5)
+
+2026-12-10 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الفلاح اليوم](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPbjQtSG0yQXo3cG5VRUdMYVRxdHJXYTI5MGJzUEo2U2JzeXctaS1MTTlGRmRsRllnanZ3OFl6b2Z4cUhVN1o2WDFEeW9SLXd4N2JIZXFNOHV1dnNNUFJVWWNrcDlYamNIZXZUMVgzbDRETS05cmNqenl3RWZxMlNWVkd2MTdGdEdEMFhnMUY1LU02cW9OdXBteGVkb1k0aU9FdzVHY3diTXFOVEZvYTNlbV9yaEdIV0J5UjZkOEdtelRSSFFFWjA5aXA4QkJ0NHJEQmM4OVE5TjFLTUVaWG1pLWRRZnNpaTNOSUVmbGlSNXN0V1laTkY2VUlWeG5NUmxkREo3MDZkaHRaY2QtczI3NHZyUDdGR2o2V1dfMFFmTXN6ZTd5UlFrcDRsNnNYYnVUQkJwZkJCcU1XZnRVamFfejNiWWVBTDZ4STAyOUJvRGs?oc=5)
+
+---
+
+### [الصقيع يضرب تبوك بصفر مئوية.. وموجة البرد تهوي بحرارة الرياض إلى 6 درجات - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWYWRuYlI4NFY1QVFDaWlVQnhqVFZCNHFEZlRoa2hJWHJmTThTeHlXYk5rcDNJczRQQmY5MDR4VTN3WlNXQ2RV?oc=5)
+
+2026-12-09 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWYWRuYlI4NFY1QVFDaWlVQnhqVFZCNHFEZlRoa2hJWHJmTThTeHlXYk5rcDNJczRQQmY5MDR4VTN3WlNXQ2RV?oc=5)
+
+---
+
+### [رصيف الصحافة: البرد القارس يلفح أجساد المشردين في جهة فاس مكناس - Hespress - هسبريس جريدة إلكترونية مغربية](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNaTVaWE5LTGdMSzUyNllCZlhnaFgxdlcwYnA0YjBnbFg0dzZLLWlkSE0yOWs2SlB0VVR1bVdMNUZ4UEo3VjhZaU8yYzl3X3ExcFJhZHVKWnpZanRsOFpjRENBSF9qaUp5ZUF0T0FqTzZROEJLcXVDMHk1WFZ2VWJObzg0djFvVFJ5UDdJX29pLUVpVDhBZm5vNWZQOERGUmF5VkdVa3M2R1BUc0VUTExTUnZzYzRWRTVoMGlQTWV5allqZ3BpcmhMcEtKNTg2WUREQlp1S3cyQUloLXRVTFVCWHpoX25QTUszd1pRMGxrWDVLNTNkdzRTT05HMndmb0l5azlGMWV0cDR3SEgyUWJVMFVFRm8zUDlLMVJtTHhRSUw5cjFQQ3kwWm0zOVRGRUpRMFFneVBPVHBrNEZfQjFoNGJhcGt2TmEtNlFNLW9CSzhtMDBHRVF3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Hespress - هسبريس جريدة إلكترونية مغربية](https://news.google.com/rss/articles/CBMi1wJBVV95cUxNaTVaWE5LTGdMSzUyNllCZlhnaFgxdlcwYnA0YjBnbFg0dzZLLWlkSE0yOWs2SlB0VVR1bVdMNUZ4UEo3VjhZaU8yYzl3X3ExcFJhZHVKWnpZanRsOFpjRENBSF9qaUp5ZUF0T0FqTzZROEJLcXVDMHk1WFZ2VWJObzg0djFvVFJ5UDdJX29pLUVpVDhBZm5vNWZQOERGUmF5VkdVa3M2R1BUc0VUTExTUnZzYzRWRTVoMGlQTWV5allqZ3BpcmhMcEtKNTg2WUREQlp1S3cyQUloLXRVTFVCWHpoX25QTUszd1pRMGxrWDVLNTNkdzRTT05HMndmb0l5azlGMWV0cDR3SEgyUWJVMFVFRm8zUDlLMVJtTHhRSUw5cjFQQ3kwWm0zOVRGRUpRMFFneVBPVHBrNEZfQjFoNGJhcGt2TmEtNlFNLW9CSzhtMDBHRVF3?oc=5)
+
+---
+
+### [البرد القارس يحصد الأرواح في خيام غزة.. مأساة متفاقمة تحت الحصار - شبكة مصدر الاخبارية](https://news.google.com/rss/articles/CBMi7wNBVV95cUxOX2dFRnhVNG5fM3BwUVZ5RnhDcG44WTkyOTJmV3J4U0dqZnFlN1U3aWlfbHFTc2RIbGZEMEtzMG5wVDRjMG1KNDhnSjREMXZzSnNaV0daRmhGWDVtUDQwc2RRQncteHlvS2xLcXNheTEtSEFGUUdGczBaMlYtUWZvN1RtTTVPMi1CQUo0Z0JMNXozYzgtU0d4SjRiZEs2akRLNXlhTktBNTN1YVFVcS1ISlItX29mRmV6cWpySXdiZ0x6cDhzQVBDMzFmNWpUTVBMRmdoNTFJaUNSQkFkcTNWX0xQSG1LQUtzRHloNW96cElTUWlqMnQ1V1RaQWF5T3JNTzE4TmFwbzZWNHIyUzZQZWhhRTBmVC1CMmtfQmx1NmRTbUZ1a05iTjY0YVBpMzVXQ29lU3RCMVpWR2JEY212UmJNWFdCTEpPajVpUlQ3R3RPMVlsVURlTkxMemFVMXA5SXJiRi1pejZtTUVlc2JCV2tiOXBockFfZFZtUHFVaDZnd2gxLXpWWk8yQWV0Tl9IVVB0aE9oX2NqVE54d1RPalhxV2pxa1pSU0VncmZFem1ISGhHWGhQODYzcC1PbDRvWDlTY2tWMHEtZzk1dGt6OVpLbF9RVFA5MDRJZGhBcUpYbW9sZzdxVlI3N2h6WEU?oc=5)
+
+2026-12-09 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة مصدر الاخبارية](https://news.google.com/rss/articles/CBMi7wNBVV95cUxOX2dFRnhVNG5fM3BwUVZ5RnhDcG44WTkyOTJmV3J4U0dqZnFlN1U3aWlfbHFTc2RIbGZEMEtzMG5wVDRjMG1KNDhnSjREMXZzSnNaV0daRmhGWDVtUDQwc2RRQncteHlvS2xLcXNheTEtSEFGUUdGczBaMlYtUWZvN1RtTTVPMi1CQUo0Z0JMNXozYzgtU0d4SjRiZEs2akRLNXlhTktBNTN1YVFVcS1ISlItX29mRmV6cWpySXdiZ0x6cDhzQVBDMzFmNWpUTVBMRmdoNTFJaUNSQkFkcTNWX0xQSG1LQUtzRHloNW96cElTUWlqMnQ1V1RaQWF5T3JNTzE4TmFwbzZWNHIyUzZQZWhhRTBmVC1CMmtfQmx1NmRTbUZ1a05iTjY0YVBpMzVXQ29lU3RCMVpWR2JEY212UmJNWFdCTEpPajVpUlQ3R3RPMVlsVURlTkxMemFVMXA5SXJiRi1pejZtTUVlc2JCV2tiOXBockFfZFZtUHFVaDZnd2gxLXpWWk8yQWV0Tl9IVVB0aE9oX2NqVE54d1RPalhxV2pxa1pSU0VncmZFem1ISGhHWGhQODYzcC1PbDRvWDlTY2tWMHEtZzk1dGt6OVpLbF9RVFA5MDRJZGhBcUpYbW9sZzdxVlI3N2h6WEU?oc=5)
+
+---
+
+### [هذا البرد الشديد - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQclB4UnBuNjFReGctbWl5YWswZl8wcDA0N2tkNW0zcjBKMkRCYVh2QlNyYTR3bnVjR1kyMm4yQXBoSG0tRmZmX3JRZFVPdnE5UUhHRnhQeGNUaUdjOTQxMWhnRXhOLVVfUm43ZFZneWV3QUxfQWVkT2tvTV9TenExdUp5LVR5cHJJdGtlajhFN3A4RU9PN29ja3hRb2pSZWhIZ2tWQWNKRDFILW9ydm1ZLXdhZmhpWUQxZU40aUxEMlI3N1dEVllidHZpekUzY2l3T2c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQclB4UnBuNjFReGctbWl5YWswZl8wcDA0N2tkNW0zcjBKMkRCYVh2QlNyYTR3bnVjR1kyMm4yQXBoSG0tRmZmX3JRZFVPdnE5UUhHRnhQeGNUaUdjOTQxMWhnRXhOLVVfUm43ZFZneWV3QUxfQWVkT2tvTV9TenExdUp5LVR5cHJJdGtlajhFN3A4RU9PN29ja3hRb2pSZWhIZ2tWQWNKRDFILW9ydm1ZLXdhZmhpWUQxZU40aUxEMlI3N1dEVllidHZpekUzY2l3T2c?oc=5)
+
+---
+
+### [«من البرد الأخضر إلى الفن».. لوحات الفنان الراحل محمد المدني تستلهم التراث الشعبي في معرض المتحف المصري - العالم اليوم](https://news.google.com/rss/articles/CBMiRkFVX3lxTE83U1VYaHo3Y0ZMT0dGRDlEdGV3S3JCU1FYanNzd0plQWlnZ0w5RERJQkhNcTg3a2g2dlowMm94X2lKVWZaY2c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [العالم اليوم](https://news.google.com/rss/articles/CBMiRkFVX3lxTE83U1VYaHo3Y0ZMT0dGRDlEdGV3S3JCU1FYanNzd0plQWlnZ0w5RERJQkhNcTg3a2g2dlowMm94X2lKVWZaY2c?oc=5)
+
+---
+
+### [الأنواء الجوية تكشف موعد انتهاء موجة البرد - موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WZVRzaE4td1k4UkRRUUZCSU5CWXNaaE5KZlFGWjFqaE4yTWQ3MGdMSnUwcjh0eU9UQjJQaGQwSE1NVmNiMWIzVE9MbWFPS1M5?oc=5)
+
+2026-12-09 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WZVRzaE4td1k4UkRRUUZCSU5CWXNaaE5KZlFGWjFqaE4yTWQ3MGdMSnUwcjh0eU9UQjJQaGQwSE1NVmNiMWIzVE9MbWFPS1M5?oc=5)
+
+---
 
 ### [تشرب الماء البارد في عز البرد؟.. النتيجة لا تتوقعها بفصل الشتاء](https://news.google.com/rss/articles/CBMiqgRBVV95cUxPNkpQVFFDU2lXTml0N0dSQTN4YnBNa1psMUQxQkdlYy1NNzFMWmkyNUVfb1MwenhnblBpaVFmY09MemNPYUc1blhqeTlhOHh3eE5jNDVpNzBrMnRUYTBpdEZYYWpCS3JFcXdUY05aR3VlNjJhRS1CVEdzNGt4dmdtQjAyRnN5d1lZcFoyOHNZYzQ2NC1MdDVaNVZnY0lsdDVUTmdoUkZKckV6dDUxVHg3WWtBZWxzblp2WTJaMDY4LUg0a05EdVM0SkRWd0c4cDJ5SDIzbkpvZUwzQVdtb0c4ODFYNlFVTnRvTUQ3NGFjaHpXVVphM2trRUo1aDI3cVZndHN0RlpRNUQyazFjQTZwc0pIZFJjd3lzWUM0VzdKcGp2TXk4YjBDMGhqYk5GMExsYlBTWU9GaEwyOUNzakwyLUhRaWZJWld0TE5nVnZjVXFLeDJlaXFPVzd2ZmM4OERfQ2p6RmJIdWVEb1EzYlVnQ2JELVZfdEhqc0VuZjY0eTVMYTRxdVRFeGVZSERIVGhiSlYtOW9mQnZ4Y1NnTkpvNW5wWV9DTFpIWk90V1ZXOW5hZFkwR01GWFFVX0xYMnlxekVFRUZzVi1ZaDdlSkU3d20xd29NbnduUGhxbkU2NWh2SHNhY3lLSU05YTZkb002YWNFalhvV3d6TjJfV0taZ3JqUmpMQ2NBaENXcHZsQ0hYOFh6ZXFTYjJnMmgxd2tfVzdwdnJCRXkzZ9IBqgRBVV95cUxPNkpQVFFDU2lXTml0N0dSQTN4YnBNa1psMUQxQkdlYy1NNzFMWmkyNUVfb1MwenhnblBpaVFmY09MemNPYUc1blhqeTlhOHh3eE5jNDVpNzBrMnRUYTBpdEZYYWpCS3JFcXdUY05aR3VlNjJhRS1CVEdzNGt4dmdtQjAyRnN5d1lZcFoyOHNZYzQ2NC1MdDVaNVZnY0lsdDVUTmdoUkZKckV6dDUxVHg3WWtBZWxzblp2WTJaMDY4LUg0a05EdVM0SkRWd0c4cDJ5SDIzbkpvZUwzQVdtb0c4ODFYNlFVTnRvTUQ3NGFjaHpXVVphM2trRUo1aDI3cVZndHN0RlpRNUQyazFjQTZwc0pIZFJjd3lzWUM0VzdKcGp2TXk4YjBDMGhqYk5GMExsYlBTWU9GaEwyOUNzakwyLUhRaWZJWld0TE5nVnZjVXFLeDJlaXFPVzd2ZmM4OERfQ2p6RmJIdWVEb1EzYlVnQ2JELVZfdEhqc0VuZjY0eTVMYTRxdVRFeGVZSERIVGhiSlYtOW9mQnZ4Y1NnTkpvNW5wWV9DTFpIWk90V1ZXOW5hZFkwR01GWFFVX0xYMnlxekVFRUZzVi1ZaDdlSkU3d20xd29NbnduUGhxbkU2NWh2SHNhY3lLSU05YTZkb002YWNFalhvV3d6TjJfV0taZ3JqUmpMQ2NBaENXcHZsQ0hYOFh6ZXFTYjJnMmgxd2tfVzdwdnJCRXkzZw?oc=5)
 

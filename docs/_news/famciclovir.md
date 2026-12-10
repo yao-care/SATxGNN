@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Famciclovir. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-10
 ---
 
 # أخبار عن Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Famciclovir؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [جدري الماء عند البالغين: لا تتهاون.](https://news.google.com/rss/articles/CBMic0FVX3lxTE83d2pGd3dEWjcxUUd3cURRV09kOXY4V1p1Y0NIeUdoTmhOQmZUQXJnNF83ZThNV21ibmZTTkl6cjNyajJ0QUN3cW15VTFxYWlYaEhOSjI2OUo4QXN0S0VULWRjZnFyUG9DNk9ISE1hdE1OZE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">جدري الماء</span>
+
+<span class="news-basis">الصلة: “جدري الماء” → داعي الاستعمال المتوقع «جدري الماء (chickenpox)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMic0FVX3lxTE83d2pGd3dEWjcxUUd3cURRV09kOXY4V1p1Y0NIeUdoTmhOQmZUQXJnNF83ZThNV21ibmZTTkl6cjNyajJ0QUN3cW15VTFxYWlYaEhOSjI2OUo4QXN0S0VULWRjZnFyUG9DNk9ISE1hdE1OZE0?oc=5)
+
+---
 
 ### [جدري الماء عند البالغين: لا تستهين بخطر حدوث مضاعفات خطيرة.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2pSX2JqR1YwUTVxalVGTWpQU0dsMkxjR3YtVEhQNkFncWJ2Q19wcDRFWFVFX2NnVkdtZExzbW1VQ3hlN3VlUGt6Q3hmZXkzVk5aMTkzNFRKTHFWWUpYVHcyaDZ2a2V5dS02X3I0Ri1nVWZqZUhKdEpuTWl2cUdMQlY0S3E2RWRvT1NueUc5WXdFQ2M?oc=5)
 

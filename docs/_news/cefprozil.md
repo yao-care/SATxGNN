@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cefprozil. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # أخبار عن Cefprozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cefprozil؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Cefprozil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Cefprozil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (4)
+
+### [الالتهاب الرئوي أعراضه ومضاعفاته - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43TEltUjd2STJsQ0NKd3FYV2o2bU1oNlYtVWt6OVZuODk3bEVBdkFxcXJMajhsYWo3V2R4YnpvaTVadklRdmc0aVc1dGtvUG5KQTRIR2hROTlxb1Q2UF9UdkctYjE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → داعي الاستعمال المتوقع «الالتهاب الرئوي (pneumonia)» (L5)</span>
+
+المصدر: [بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43TEltUjd2STJsQ0NKd3FYV2o2bU1oNlYtVWt6OVZuODk3bEVBdkFxcXJMajhsYWo3V2R4YnpvaTVadklRdmc0aVc1dGtvUG5KQTRIR2hROTlxb1Q2UF9UdkctYjE?oc=5)
+
+---
+
+### [أعراض الالتهاب الرئوي - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HeUhzYXBWQnZ6WldId3V0ZXp1MmNfcmdxdXl0NmFrdW9IQnNuTjdiVjY2QjhvWEJxbHlId3JkT2NacHd1Z3lsY1ZwSmUweVB2aUhwZi03TzNSbkREcEpBVW8yR2M?oc=5)
+
+2026-12-07 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → داعي الاستعمال المتوقع «الالتهاب الرئوي (pneumonia)» (L5)</span>
+
+المصدر: [بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HeUhzYXBWQnZ6WldId3V0ZXp1MmNfcmdxdXl0NmFrdW9IQnNuTjdiVjY2QjhvWEJxbHlId3JkT2NacHd1Z3lsY1ZwSmUweVB2aUhwZi03TzNSbkREcEpBVW8yR2M?oc=5)
+
+---
 
 ### [ندوة بالرياض تناقش تحديات تشخيص الالتهاب الرئوي لدى المرضى المناعيين](https://news.google.com/rss/articles/CBMiREFVX3lxTE91elE3WUlnbXNwbjZqdWl0eVlydDVEa1ZWblpQRndlWFM3SXNlTUg2WHd3Z1NEczdhdEtUbWJ5Q0dRdGVx?oc=5)
 

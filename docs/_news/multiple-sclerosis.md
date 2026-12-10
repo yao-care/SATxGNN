@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن التصلب اللويحي (multiple sclerosis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التصلب اللويحي (multiple sclerosis). 4 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التصلب اللويحي (multiple sclerosis). 7 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-10
 ---
 
 # أخبار عن التصلب اللويحي (multiple sclerosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التصلب اللويحي (multiple sclerosis)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>التصلب اللويحي (multiple sclerosis)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>التصلب اللويحي (multiple sclerosis)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-06
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (7)
+
+### [دراسة: ممارسة الرياضة قد تقلل خطر الانتكاس لدى مرضى التصلب اللويحي](https://news.google.com/rss/articles/CBMiugFBVV95cUxPV0pEZTNpTWNaT01RN1p0cjhkWS1mc1o4aDdhbmZzU0F1MXFobVVJUVJ0ZnFpZGRrUDJ2dkpkanJQNXJ0M3ViU0taMUZvQnN6VE5rMDNyNWVRRzJiZ1JrX21TY3JyQ3hTa1pmRV9DUjVIaXZWTFdXVXU4WXpuUTlqM1NmRmp5NmZoVVhFcnVPOTdMUUdsc3ZkemxUTXctQzNWaEpCYlJZYUJUN3EyUXp4aFNhdmRKUmNiNGc?oc=5)
+
+2026-12-09
+
+المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxPV0pEZTNpTWNaT01RN1p0cjhkWS1mc1o4aDdhbmZzU0F1MXFobVVJUVJ0ZnFpZGRrUDJ2dkpkanJQNXJ0M3ViU0taMUZvQnN6VE5rMDNyNWVRRzJiZ1JrX21TY3JyQ3hTa1pmRV9DUjVIaXZWTFdXVXU4WXpuUTlqM1NmRmp5NmZoVVhFcnVPOTdMUUdsc3ZkemxUTXctQzNWaEpCYlJZYUJUN3EyUXp4aFNhdmRKUmNiNGc?oc=5)
+
+---
+
+### [الرياضة قد تقلل انتكاسات التصلب المتعدد بنسبة 27% - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xTU1VUlNjeHF5WTJKZl9nMW1GMTJ2QmY3NG9FODZDbEQ1b0g5TXdpSU1SSGpiTDVpQ3N5d21RSUc4T2VoOGM0dWlsdkRKUlZo?oc=5)
+
+2026-12-09
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xTU1VUlNjeHF5WTJKZl9nMW1GMTJ2QmY3NG9FODZDbEQ1b0g5TXdpSU1SSGpiTDVpQ3N5d21RSUc4T2VoOGM0dWlsdkRKUlZo?oc=5)
+
+---
+
+### [باحثون يكشفون آليات جديدة لترميم الغلاف العصبي في "التصلب المتعدد" - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTFB4UUFrUFMzZjZwMmRDeG9qTkNramtkc19CM1ZlZzZmb3kxM0tYTHRRYlBuMWRWYXpCTS1JYWJnR0dmbUw3QTdZ?oc=5)
+
+2026-12-08
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTFB4UUFrUFMzZjZwMmRDeG9qTkNramtkc19CM1ZlZzZmb3kxM0tYTHRRYlBuMWRWYXpCTS1JYWJnR0dmbUw3QTdZ?oc=5)
+
+---
 
 ### [مناشدة حول توفير علاج مرضى التصلب اللويحي المتعدد .. الرد مكفول - الواجهة](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96OGlNTWhxeVVYUXdqX2hTSHZRNTVIcXFTRzljRUk3RDJDU3hnUDR4d0l1bjNMQUlJcU56Vy15dnllMkJmTmhjMWlnaUNnYXFm?oc=5)
 

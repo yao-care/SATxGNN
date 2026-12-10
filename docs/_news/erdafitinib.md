@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Erdafitinib. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-10
 ---
 
 # أخبار عن Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Erdafitinib؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [أبحاث التصلب الجانبي الضموري في تركيا تنتقل من التصميم الحاسوبي إلى المختبر - تركيا عاجل](https://news.google.com/rss/articles/CBMilAJBVV95cUxQWFlraEhGdTYwNDFqZWRiUWs0Vk1aTnBiV3EyWDdVWFdpZ29xOUtialcycGlrNzJjUDhpbGJ4X09fYVB2bGt1MU9WdUdIbl9iaWtBcDJZNWk3ck0zZk9ZeGhCOU90WlJ3ZWNzcXNkMjFYWW1zSXJoOVBTUmVDU2NIWEtUU2dPYVNWLWt4NzE5azU1MjJjMDU1ODE4LVNZYTFtaHhKMDdnb0FKWUdTNkMydGEzdmNCSVJoVVI4NEIzaVZJVl8xaVRMR0ZuamE5NHhRNmkwRUt3eWJpa2lOdDhiMnI3b1FfdGpTcTM3cFR1U1pQR2gtMHlibnFDejRXaWRHQVpOckRfb3pNcWFpb0dwRTZFVnk?oc=5)
+
+2026-12-08 <span class="news-indication-tag">التصلب الجانبي الضموري</span>
+
+<span class="news-basis">الصلة: “التصلب الجانبي الضموري” → داعي الاستعمال المتوقع «التصلب الجانبي الضموري (amyotrophic lateral sclerosis)» (L5)</span>
+
+المصدر: [تركيا عاجل](https://news.google.com/rss/articles/CBMilAJBVV95cUxQWFlraEhGdTYwNDFqZWRiUWs0Vk1aTnBiV3EyWDdVWFdpZ29xOUtialcycGlrNzJjUDhpbGJ4X09fYVB2bGt1MU9WdUdIbl9iaWtBcDJZNWk3ck0zZk9ZeGhCOU90WlJ3ZWNzcXNkMjFYWW1zSXJoOVBTUmVDU2NIWEtUU2dPYVNWLWt4NzE5azU1MjJjMDU1ODE4LVNZYTFtaHhKMDdnb0FKWUdTNkMydGEzdmNCSVJoVVI4NEIzaVZJVl8xaVRMR0ZuamE5NHhRNmkwRUt3eWJpa2lOdDhiMnI3b1FfdGpTcTM3cFR1U1pQR2gtMHlibnFDejRXaWRHQVpOckRfb3pNcWFpb0dwRTZFVnk?oc=5)
+
+---
 
 ### [قلة النوم تعزز الهبات الساخنة لدى النساء بعد انقطاع الطمث - مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNWTUxWUtES2xQQTlmM2ZKTDN3TURJSE1SQUQxUnhocjRmVUMxZmVBWXM1WUN6X3FYQzB5NWc2MDJYbDJVR2NGMUllcTRXUk5lTUJsMjAwSGR5N0c3Q25kYWw1MjhTSFI5Q3lCWExiaUhrbXpQZjFJd01KUW5mX2lwU0RPTkFHemQ0NGZ5d0pOUmtwMjZnS3c2YnVHSU9wUW9Wc1BDSDB1MW5LSVgtOHdoTl9MSjFndkdDWFRMVW1EanhGdmhwTEI5aE5rRVNKSUdDZllfN0ZXZEFMUHpXSzViQWw0T2U3VHBkU3Y5QmpvUnhFOHlPSEZ2ZWV0bXlRUHJORW14NjEzVEJ5TDRfM3o3S3ZzOHk3MFQwUzlKRm9mclJGa0xIZFlYaGlEeEY4SFd3MXVDTDk1dXU4TU9udXAtcg?oc=5)
 
