@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Isoprenaline؟">
-يوجد حاليًا <strong>28 خبرًا</strong> عن <strong>Isoprenaline</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>Isoprenaline</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/isoprenaline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (28)
+## أخبار ذات صلة (29)
 
 ### [كيهك.. شهر البرد والبركة وبداية أربعينية الشتاء وأهم التوصيات الزراعية للمزارعين - الفلاح اليوم](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPbjQtSG0yQXo3cG5VRUdMYVRxdHJXYTI5MGJzUEo2U2JzeXctaS1MTTlGRmRsRllnanZ3OFl6b2Z4cUhVN1o2WDFEeW9SLXd4N2JIZXFNOHV1dnNNUFJVWWNrcDlYamNIZXZUMVgzbDRETS05cmNqenl3RWZxMlNWVkd2MTdGdEdEMFhnMUY1LU02cW9OdXBteGVkb1k0aU9FdzVHY3diTXFOVEZvYTNlbV9yaEdIV0J5UjZkOEdtelRSSFFFWjA5aXA4QkJ0NHJEQmM4OVE5TjFLTUVaWG1pLWRRZnNpaTNOSUVmbGlSNXN0V1laTkY2VUlWeG5NUmxkREo3MDZkaHRaY2QtczI3NHZyUDdGR2o2V1dfMFFmTXN6ZTd5UlFrcDRsNnNYYnVUQkJwZkJCcU1XZnRVamFfejNiWWVBTDZ4STAyOUJvRGs?oc=5)
 
@@ -91,6 +91,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQclB4UnBuNjFReGctbWl5YWswZl8wcDA0N2tkNW0zcjBKMkRCYVh2QlNyYTR3bnVjR1kyMm4yQXBoSG0tRmZmX3JRZFVPdnE5UUhHRnhQeGNUaUdjOTQxMWhnRXhOLVVfUm43ZFZneWV3QUxfQWVkT2tvTV9TenExdUp5LVR5cHJJdGtlajhFN3A4RU9PN29ja3hRb2pSZWhIZ2tWQWNKRDFILW9ydm1ZLXdhZmhpWUQxZU40aUxEMlI3N1dEVllidHZpekUzY2l3T2c?oc=5)
+
+---
+
+### [طقس الخميس 10 ديسمبر.. موجة البرد تبلغ ذروتها والرياض 17 درجة وصقيع فجراً على المناطق الشمالية - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tX1hNRHJTeFRRNjZBSktnOHVUOVNRUWwtZmhaUUFTVzRFXzFMdUZIZklRQ3JURF91bEt2SUxBcUFDd3NsNXIzeTV4UVhaLTlzZ2JZ?oc=5)
+
+2026-12-09 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tX1hNRHJTeFRRNjZBSktnOHVUOVNRUWwtZmhaUUFTVzRFXzFMdUZIZklRQ3JURF91bEt2SUxBcUFDd3NsNXIzeTV4UVhaLTlzZ2JZ?oc=5)
 
 ---
 

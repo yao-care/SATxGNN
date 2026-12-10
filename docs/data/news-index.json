@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-10T06:28:20.229788+00:00",
-  "count": 266,
+  "generated": "2026-12-10T06:59:16.699324+00:00",
+  "count": 268,
   "news": [
     {
       "id": "2f68eaa3ddae",
@@ -17,25 +17,6 @@
           "type": "indication",
           "name": "asthma",
           "keyword": "الربو",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "a2dd7b27b50a",
-      "title": "كيهك.. شهر البرد والبركة وبداية أربعينية الشتاء وأهم التوصيات الزراعية للمزارعين - الفلاح اليوم",
-      "published": "2026-12-10T05:08:14+00:00",
-      "sources": [
-        {
-          "name": "الفلاح اليوم",
-          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPbjQtSG0yQXo3cG5VRUdMYVRxdHJXYTI5MGJzUEo2U2JzeXctaS1MTTlGRmRsRllnanZ3OFl6b2Z4cUhVN1o2WDFEeW9SLXd4N2JIZXFNOHV1dnNNUFJVWWNrcDlYamNIZXZUMVgzbDRETS05cmNqenl3RWZxMlNWVkd2MTdGdEdEMFhnMUY1LU02cW9OdXBteGVkb1k0aU9FdzVHY3diTXFOVEZvYTNlbV9yaEdIV0J5UjZkOEdtelRSSFFFWjA5aXA4QkJ0NHJEQmM4OVE5TjFLTUVaWG1pLWRRZnNpaTNOSUVmbGlSNXN0V1laTkY2VUlWeG5NUmxkREo3MDZkaHRaY2QtczI3NHZyUDdGR2o2V1dfMFFmTXN6ZTd5UlFrcDRsNnNYYnVUQkJwZkJCcU1XZnRVamFfejNiWWVBTDZ4STAyOUJvRGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "البرد",
           "related_drugs": []
         }
       ]
@@ -136,6 +117,25 @@
       ]
     },
     {
+      "id": "dd332c5457d1",
+      "title": "طقس الخميس 10 ديسمبر.. موجة البرد تبلغ ذروتها والرياض 17 درجة وصقيع فجراً على المناطق الشمالية - شبكة تواصل الإخبارية",
+      "published": "2026-12-09T19:08:53+00:00",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tX1hNRHJTeFRRNjZBSktnOHVUOVNRUWwtZmhaUUFTVzRFXzFMdUZIZklRQ3JURF91bEt2SUxBcUFDd3NsNXIzeTV4UVhaLTlzZ2JZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
       "id": "2adfa8e856f8",
       "title": "«من البرد الأخضر إلى الفن».. لوحات الفنان الراحل محمد المدني تستلهم التراث الشعبي في معرض المتحف المصري - العالم اليوم",
       "published": "2026-12-09T18:15:58+00:00",
@@ -170,6 +170,31 @@
           "name": "common cold",
           "keyword": "البرد",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8fce9b03ab2a",
+      "title": "الفحوصات السريرية وحدها لا تكفي لتشخيص الالتهاب الرئوي لدى الأطفال - الشرق الأوسط",
+      "published": "2026-12-09T14:40:15+00:00",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "الالتهاب الرئوي",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
         }
       ]
     },
@@ -752,6 +777,25 @@
               "url": "/drugs/enflurane/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "a2dd7b27b50a",
+      "title": "كيهك.. شهر البرد والبركة وبداية أربعينية الشتاء وأهم التوصيات الزراعية للمزارعين - الفلاح اليوم",
+      "published": "2026-12-10T05:08:14+00:00",
+      "sources": [
+        {
+          "name": "الفلاح اليوم",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPbjQtSG0yQXo3cG5VRUdMYVRxdHJXYTI5MGJzUEo2U2JzeXctaS1MTTlGRmRsRllnanZ3OFl6b2Z4cUhVN1o2WDFEeW9SLXd4N2JIZXFNOHV1dnNNUFJVWWNrcDlYamNIZXZUMVgzbDRETS05cmNqenl3RWZxMlNWVkd2MTdGdEdEMFhnMUY1LU02cW9OdXBteGVkb1k0aU9FdzVHY3diTXFOVEZvYTNlbV9yaEdIV0J5UjZkOEdtelRSSFFFWjA5aXA4QkJ0NHJEQmM4OVE5TjFLTUVaWG1pLWRRZnNpaTNOSUVmbGlSNXN0V1laTkY2VUlWeG5NUmxkREo3MDZkaHRaY2QtczI3NHZyUDdGR2o2V1dfMFFmTXN6ZTd5UlFrcDRsNnNYYnVUQkJwZkJCcU1XZnRVamFfejNiWWVBTDZ4STAyOUJvRGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
         }
       ]
     },
