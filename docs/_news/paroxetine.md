@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Paroxetine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # أخبار عن Paroxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Paroxetine؟">
-يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>20 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (19)
+## أخبار ذات صلة (20)
+
+### [بخاخ أنفي مستوحى من إفرازات الضفادع يخفف الاكتئاب لثمانية أسابيع - اندبندنت عربية](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRzFCWTJ0UWFFcHJST2hNcnU5bHl2U1JIQWJ6MFE1VHZHblY5R0NaR1Z0a2RINEwyQTd3ckU5UUJtbmdCNXA0Q0lVeGZ6MjVGajVRRTUxZVp2Qmpqc0ZTb2NlTTlPWjdUVUxhOEd0LUowU2NYelVqcndqeGlGbkVHa0pDZXhKZzIzcVNBUXB6YVVpVWpUOTZxM1pCdVV1X2Qya21rR1FDajlYbVNEakFiVGpxZTFfTmZHMzItZ0FmZV9LaFlmXzgtaTcyMU94VVZyXy1LMlVZZW1vbVF2VmlrTFZma1hsMDBvMEowSkxLRk5MX2d3T2JMbFdDMUk5QXQwMXdWTEtZWS0ySW1qOURZTkF2RUZlcFBhZy1LeGVsX1I4LWJQRGhvNmRvZVZkd0tvUUxQYVl1ZmxtSUlaU1hEbDBKQVV0RFlv?oc=5)
+
+2026-12-10 <span class="news-indication-tag">الاكتئاب</span>
+
+<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [اندبندنت عربية](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRzFCWTJ0UWFFcHJST2hNcnU5bHl2U1JIQWJ6MFE1VHZHblY5R0NaR1Z0a2RINEwyQTd3ckU5UUJtbmdCNXA0Q0lVeGZ6MjVGajVRRTUxZVp2Qmpqc0ZTb2NlTTlPWjdUVUxhOEd0LUowU2NYelVqcndqeGlGbkVHa0pDZXhKZzIzcVNBUXB6YVVpVWpUOTZxM1pCdVV1X2Qya21rR1FDajlYbVNEakFiVGpxZTFfTmZHMzItZ0FmZV9LaFlmXzgtaTcyMU94VVZyXy1LMlVZZW1vbVF2VmlrTFZma1hsMDBvMEowSkxLRk5MX2d3T2JMbFdDMUk5QXQwMXdWTEtZWS0ySW1qOURZTkF2RUZlcFBhZy1LeGVsX1I4LWJQRGhvNmRvZVZkd0tvUUxQYVl1ZmxtSUlaU1hEbDBKQVV0RFlv?oc=5)
+
+---
 
 ### [على وقع الأزمات: ماذا يفعل القلق بشهيّة اللبنانيين؟](https://news.google.com/rss/articles/CBMiqwNBVV95cUxQMUQyX2lVUmhkclBia0VRT3ZFN29Uc2hhTGdkWGJxQ0h3UklEVy1UWVM4Q21QWmpvbHdpNV9weHdwTnZFV2VvWnplWF90a0JEeXBrNVNNSkZWa1ZjbTBRcHlsZnF5T2xxMWUwekRBNHkwRy1EQXdwNVZHWDAzd25PWmhlS0xnbXpYWFd6ZVNlTDJvb2JIU1lMS3p2RGt2VHZkeVhYU1VwVk9ZbUpzTlNkMTR0Q1E5ZTQtUGNieWNMWlUzbURCam8yaUhkVXRjNDRveHNYN0tQS3RiRWd3cS1KekJrMnJSbmRaWVIyN0lub1BDMVY5R0VqWDBJcUlwb0JrdGc0MkNlZk9aQmx5c1JEZ3ZfUmpCcldzOExUNGNhZGN5djFYeHhYXzNxdndsWEFlMlBPU3phSTlOZzlNeUZUVFpJaUhJb3A1S2lkbVl4Y2xWalY0WkY1dnJ5aUw3M3Zma0ZfQnhMMlJ1bW0yU2JBaGk3NkJOVlFUQ09kOTk3amNFZUFka05DNm5xaWpBNGpfWGtla21rOTFDTTZpR1dEeGtkb3FndFpuQ1lr?oc=5)
 

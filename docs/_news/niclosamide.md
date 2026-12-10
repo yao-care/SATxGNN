@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Niclosamide. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # أخبار عن Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Niclosamide؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Niclosamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Niclosamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (11)
+
+### [دراستان فرنسيتان تربطان ملوّنات الأغذية وملوّثاتها بزيادة مخاطر أمراض القلب والضغط والسكري](https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkVPQ1M1X3BxRjc2RUVaZUZ6NzBwTGFQQjdCWXFpVXd4bVpYWGhJaWtnWjI2QmhPSEd0QzUxeHMwdXp2ZFNIVkE0RFY5MmxsREhLZDlHWG5FeU1mTS1fM0VYaTlWcGxHVUszazh5Z2M4TU5NREZBbjBaMFFHR3dOR3FoeXVxTEgxLVcwYmZsY1EzeVBOV0lkMEdZeFdaOC1fdGZ5dFJtaTFIanRJSkt0QmNHV3k4ck9rR0N4YTRXTlZQM0JEZTdZ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [Euronews](https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkVPQ1M1X3BxRjc2RUVaZUZ6NzBwTGFQQjdCWXFpVXd4bVpYWGhJaWtnWjI2QmhPSEd0QzUxeHMwdXp2ZFNIVkE0RFY5MmxsREhLZDlHWG5FeU1mTS1fM0VYaTlWcGxHVUszazh5Z2M4TU5NREZBbjBaMFFHR3dOR3FoeXVxTEgxLVcwYmZsY1EzeVBOV0lkMEdZeFdaOC1fdGZ5dFJtaTFIanRJSkt0QmNHV3k4ck9rR0N4YTRXTlZQM0JEZTdZ?oc=5)
+
+---
+
+### [الوقاية من أمراض القلب محور قافلة بالدارالبيضاء](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBHODhxUjJjdnlkOTVBMlA1Y21DSzk5TTJteUp2UU1vbGtjLUc2TWFKUFVwTWFKeUxqelVpT3hpUXI0am8?oc=5)
+
+2026-12-10 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [https://inews.ma/](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBHODhxUjJjdnlkOTVBMlA1Y21DSzk5TTJteUp2UU1vbGtjLUc2TWFKUFVwTWFKeUxqelVpT3hpUXI0am8?oc=5) · [مدار21](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rRFJWM2pFUmg3NnJ2V1p5RHZYRUNnUkdQTmp5Vml1dERORk1iY0JiVEEwajJZdFh4aDBQakJqS2pvQlZkNkE?oc=5)
+
+---
+
+### [من رسم القلب إلى التنبؤ بالجلطات.. كيف يوظف الذكاء الاصطناعي تقنياته للكشف المبكر عن أمراض القلب؟ - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE51cjRUUmVLbkVEQ1NWU3Z0SHp5R3gtUHRsRWIyYlQxZjF1R0lMVTlRM2NtMHJoOVplVGdETUREeUl6T09R?oc=5)
+
+2026-12-10 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE51cjRUUmVLbkVEQ1NWU3Z0SHp5R3gtUHRsRWIyYlQxZjF1R0lMVTlRM2NtMHJoOVplVGdETUREeUl6T09R?oc=5)
+
+---
+
+### [التعرف على الأعراض والتعامل معها ، تساعد التكنولوجيا الحديثة على علاج أمراض القلب](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PS2FfNTRoei1PRTNHLVlUX19KV3BTczRpYW9fWEpBTTVTelhiLXQwMU1NU1UyOHpuUFdKZUJDRWtkazB2UnpObnVzRQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [VOI.ID](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PS2FfNTRoei1PRTNHLVlUX19KV3BTczRpYW9fWEpBTTVTelhiLXQwMU1NU1UyOHpuUFdKZUJDRWtkazB2UnpObnVzRQ?oc=5)
+
+---
 
 ### [أمراض القلب غير المشخصة تهدد حياة المصابين بالفصام - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xWGNJVnl2clp6LVo5R2MwTkFlUXdUSjlQTGg0SF9aeS1HbEl3SDFpQlRyVFdVWWxNVUNUUnNydDhVZTNnYmRxR09yNWJkZE5X?oc=5)
 
@@ -51,6 +91,16 @@ last_modified_at: 2026-12-09
 <span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
 
 المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xWGNJVnl2clp6LVo5R2MwTkFlUXdUSjlQTGg0SF9aeS1HbEl3SDFpQlRyVFdVWWxNVUNUUnNydDhVZTNnYmRxR09yNWJkZE5X?oc=5)
+
+---
+
+### [دراستان تربطان بعض ملونات الأغذية والملوثات بارتفاع مخاطر أمراض القلب والسكري - أنوار بريس](https://news.google.com/rss/articles/CBMiREFVX3lxTE1Zc1o2MHlSTDlpV21naDIzTkRmV1hMdWtTSHc1N0dmeS1acU04ZzRyd0F0SThQY0NHdS1mUGZsR0dBbGFq?oc=5)
+
+2026-12-08 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [أنوار بريس](https://news.google.com/rss/articles/CBMiREFVX3lxTE1Zc1o2MHlSTDlpV21naDIzTkRmV1hMdWtTSHc1N0dmeS1acU04ZzRyd0F0SThQY0NHdS1mUGZsR0dBbGFq?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الاكتئاب (depression)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الاكتئاب (depression). 4 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الاكتئاب (depression). 5 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/depression/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # أخبار عن الاكتئاب (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الاكتئاب (depression)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الاكتئاب (depression)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>الاكتئاب (depression)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [بخاخ أنفي مستوحى من إفرازات الضفادع يخفف الاكتئاب لثمانية أسابيع - اندبندنت عربية](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRzFCWTJ0UWFFcHJST2hNcnU5bHl2U1JIQWJ6MFE1VHZHblY5R0NaR1Z0a2RINEwyQTd3ckU5UUJtbmdCNXA0Q0lVeGZ6MjVGajVRRTUxZVp2Qmpqc0ZTb2NlTTlPWjdUVUxhOEd0LUowU2NYelVqcndqeGlGbkVHa0pDZXhKZzIzcVNBUXB6YVVpVWpUOTZxM1pCdVV1X2Qya21rR1FDajlYbVNEakFiVGpxZTFfTmZHMzItZ0FmZV9LaFlmXzgtaTcyMU94VVZyXy1LMlVZZW1vbVF2VmlrTFZma1hsMDBvMEowSkxLRk5MX2d3T2JMbFdDMUk5QXQwMXdWTEtZWS0ySW1qOURZTkF2RUZlcFBhZy1LeGVsX1I4LWJQRGhvNmRvZVZkd0tvUUxQYVl1ZmxtSUlaU1hEbDBKQVV0RFlv?oc=5)
+
+2026-12-10
+
+المصدر: [اندبندنت عربية](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRzFCWTJ0UWFFcHJST2hNcnU5bHl2U1JIQWJ6MFE1VHZHblY5R0NaR1Z0a2RINEwyQTd3ckU5UUJtbmdCNXA0Q0lVeGZ6MjVGajVRRTUxZVp2Qmpqc0ZTb2NlTTlPWjdUVUxhOEd0LUowU2NYelVqcndqeGlGbkVHa0pDZXhKZzIzcVNBUXB6YVVpVWpUOTZxM1pCdVV1X2Qya21rR1FDajlYbVNEakFiVGpxZTFfTmZHMzItZ0FmZV9LaFlmXzgtaTcyMU94VVZyXy1LMlVZZW1vbVF2VmlrTFZma1hsMDBvMEowSkxLRk5MX2d3T2JMbFdDMUk5QXQwMXdWTEtZWS0ySW1qOURZTkF2RUZlcFBhZy1LeGVsX1I4LWJQRGhvNmRvZVZkd0tvUUxQYVl1ZmxtSUlaU1hEbDBKQVV0RFlv?oc=5)
+
+---
 
 ### [تقنية ذكاء اصطناعي لرصد تناول أدوية الاكتئاب بدقة عالية](https://news.google.com/rss/articles/CBMi6wNBVV95cUxQVTZkdjU3ZllPY0FpMElDXzI2d0ZuZGNwa3pwWHZJbUNsaDYtdDU3dW5fdnZPVjF5ZF9TTjNBUDZYdXJ6T0FMRlRwWDRhTWpJbmI0Mkh5dUYwV2gzcDd3UzBtaF9CcFZXcmMyNEZlajhxYmlRdW8zV21xY1dLOFVxMGtjdHkzLUEwUmdyOTZHaVNPdFdOSDVkajZ4c0M0cnB2Y0lOMlpzVDBlVzg1WnVxeFpRem5GRG9reldGaEo5cVJJOTgwRlJVTzJMeGVQQ2QtSkV1dXJMRzJMX1BtbW1uLVBnTjFyYnhnRlhqOXJRQlY0d2RsSkxuZHNCVkZVajF5elgxaXdjb0hwN29hSHVKYUdWZGVYN3JjZDlKbWNFZDFud1IxWElZbzhNQWZzNUZpQkZJNm1HTldIeE54bk9FemZPeXNMTThLUDJfeUZxcFJGLXF3QmYzQ3ozX25ZRHNiRlY1YS1EY0h2emp0Vk82UTZOWEJ4T2VhUFhUNWZhTXFqQWx6emt2RS1LTXN4ZWFDLThuLWZIWW5WTElINkhFUmk0amZyNUIzTmVGWWZCTmlmcUdXOE00MDRnZTJsZmJRMjJxbEFiOTgwYUFlMWcyQzlpLUtLcmhZd3RhcmxUaWgxMDJCcDNJeFJ4aw?oc=5)
 

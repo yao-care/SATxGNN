@@ -10,12 +10,12 @@
     {
       "url": "/news/acarbose/",
       "title": "أخبار عن Acarbose",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 19
+      "count": 22
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -34,24 +34,24 @@
     {
       "url": "/news/aflibercept/",
       "title": "أخبار عن Aflibercept",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 19
+      "count": 22
     }
   ],
   "/drugs/agomelatine/": [
     {
       "url": "/news/agomelatine/",
       "title": "أخبار عن Agomelatine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/allantoin/": [
@@ -1108,12 +1108,12 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "أخبار عن Desvenlafaxine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
@@ -1219,12 +1219,12 @@
     {
       "url": "/news/dihydralazine/",
       "title": "أخبار عن Dihydralazine",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 6
+      "count": 11
     }
   ],
   "/drugs/diosmin/": [
@@ -1789,12 +1789,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "أخبار عن Glimepiride",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 19
+      "count": 22
     }
   ],
   "/drugs/glucagon/": [
@@ -2320,12 +2320,12 @@
     {
       "url": "/news/lisinopril/",
       "title": "أخبار عن Lisinopril",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 6
+      "count": 11
     }
   ],
   "/drugs/lomefloxacin/": [
@@ -2583,12 +2583,12 @@
     {
       "url": "/news/mirtazapine/",
       "title": "أخبار عن Mirtazapine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/mitoxantrone/": [
@@ -2685,6 +2685,18 @@
       "count": 3
     }
   ],
+  "/drugs/nepafenac/": [
+    {
+      "url": "/news/nepafenac/",
+      "title": "أخبار عن Nepafenac",
+      "count": 3
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "أخبار عن أمراض العيون (eye disease)",
+      "count": 3
+    }
+  ],
   "/drugs/nicergoline/": [
     {
       "url": "/news/nicergoline/",
@@ -2701,12 +2713,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "أخبار عن Niclosamide",
-      "count": 6
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 6
+      "count": 11
     }
   ],
   "/drugs/nicorandil/": [
@@ -2891,7 +2903,7 @@
     {
       "url": "/news/paroxetine/",
       "title": "أخبار عن Paroxetine",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/anxiety/",
@@ -2901,7 +2913,7 @@
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/pazopanib/": [
@@ -2956,12 +2968,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "أخبار عن Pioglitazone",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 19
+      "count": 22
     }
   ],
   "/drugs/piperacillin/": [
@@ -4036,12 +4048,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "أخبار عن Vildagliptin",
-      "count": 19
+      "count": 22
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 19
+      "count": 22
     }
   ],
   "/drugs/vinorelbine/": [

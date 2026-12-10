@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Acarbose. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-10
 ---
 
 # أخبار عن Acarbose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Acarbose؟">
-يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Acarbose</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>Acarbose</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/acarbose/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (19)
+## أخبار ذات صلة (22)
+
+### [هل يوفر النظام النباتي الحماية من السكري وأمراض القلب؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMi3ANBVV95cUxORzNwZnFSRlFIM2dsS001YTNqX3Z6ZWdNbEZQR2ZBWkxIcE1FdTNDc3JlS0ZFdmppbFVPZFBBYm9meXlJcUw3WlpZcEl0aGprOFhMdkJNVXlqZnBBUG9rNDdHWGRkQVhCQjRrS3FtUFhRUTJOUHprSUFhTE1IbVRrYWpDdk5Zb0kySXJlUVZoYURkVU5XVTQwT1l6SmFLekRnS0ZRYWJQVXgtRG1ZS3lDUWsxRHd5c1ZWZEdRTmNfUUVQTUc2MW9YcVVEa014WUN5NVRKNmw0QVJiZEpuQVVZNFlZZ3ZDRGdQOU5VdlFuWUpyUGtmLUU2YmZONV80SFo1RFdDZjRYNkdyaEgyYWhGRG1NNjNhRU45MWNHS2JTdnlzamowX0s5cjB0UlIybDJtUkFDVnEtc3FfM2l5YU0tbVctVGJjbFk4cXRRUFRSNlJIWnhCeFI0YjNMVDludW5hWUNPb3lWZU1wUVljaGJuSXlkSDdOSTBMTnBvT1phcXpiSzBCNElWNldlQzQyWmVHekgzNk9qbU5rR0YwRDd2Y1Z0anVmRmt5OV9fNnlMU281WWFiTUhVQi1CRjNaRjA5S25oRzVHdGVSRXA3NVFLczRtM1NaOFRDN2Y0Zw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi3ANBVV95cUxORzNwZnFSRlFIM2dsS001YTNqX3Z6ZWdNbEZQR2ZBWkxIcE1FdTNDc3JlS0ZFdmppbFVPZFBBYm9meXlJcUw3WlpZcEl0aGprOFhMdkJNVXlqZnBBUG9rNDdHWGRkQVhCQjRrS3FtUFhRUTJOUHprSUFhTE1IbVRrYWpDdk5Zb0kySXJlUVZoYURkVU5XVTQwT1l6SmFLekRnS0ZRYWJQVXgtRG1ZS3lDUWsxRHd5c1ZWZEdRTmNfUUVQTUc2MW9YcVVEa014WUN5NVRKNmw0QVJiZEpuQVVZNFlZZ3ZDRGdQOU5VdlFuWUpyUGtmLUU2YmZONV80SFo1RFdDZjRYNkdyaEgyYWhGRG1NNjNhRU45MWNHS2JTdnlzamowX0s5cjB0UlIybDJtUkFDVnEtc3FfM2l5YU0tbVctVGJjbFk4cXRRUFRSNlJIWnhCeFI0YjNMVDludW5hWUNPb3lWZU1wUVljaGJuSXlkSDdOSTBMTnBvT1phcXpiSzBCNElWNldlQzQyWmVHekgzNk9qbU5rR0YwRDd2Y1Z0anVmRmt5OV9fNnlMU281WWFiTUhVQi1CRjNaRjA5S25oRzVHdGVSRXA3NVFLczRtM1NaOFRDN2Y0Zw?oc=5)
+
+---
+
+### [أخصائية تكشف مخاطـ.ـر السكري على عضلة القلب والشرايين - العالم 24](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQZDRVc1h3R29OVW9qT015RlFLbmtkaE1JRG5ZMVBjWlRMU2tvMVVWQmo0cEJWMy1rZVM5SFRpMlB3ZmM2V3FMZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [العالم 24](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQZDRVc1h3R29OVW9qT015RlFLbmtkaE1JRG5ZMVBjWlRMU2tvMVVWQmo0cEJWMy1rZVM5SFRpMlB3ZmM2V3FMZw?oc=5)
+
+---
+
+### [السكري وصحة القلب.. مضاعفات صامتة تستدعي الفحص الدوري - Medi1 News](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqdlNfaXlzWFJqVXBGQ3JlUW9QR3FzX1BHcC1Jdm5Eel9oTWY5YkFZSVF6akpzd0xlZVZ4a3FrNGpTQ0xtR1dRN1M3ZzZWZkszRlRCOEl1d2VubS1F?oc=5)
+
+2026-12-09 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Medi1 News](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqdlNfaXlzWFJqVXBGQ3JlUW9QR3FzX1BHcC1Jdm5Eel9oTWY5YkFZSVF6akpzd0xlZVZ4a3FrNGpTQ0xtR1dRN1M3ZzZWZkszRlRCOEl1d2VubS1F?oc=5)
+
+---
 
 ### [مؤسسة الرعاية الأولية: الفحص المبكر يحمي العين من مضاعفات السكري - جريدة الشرق](https://news.google.com/rss/articles/CBMijgRBVV95cUxNb2pkLTJFMXpHR2NKZzloX2gtNGYzdXBuenFOSm9kZ3gzbXZZN2cyUlItbG9GNXFYeGF3MDdOZ1JvT2pycGhNSEY4S2xLblEwSXd1X1lITUNoYi1JX1BUMnVJRlkyTi02UC1sYnRGWDBCYmozcjV1aXd1a3dyWXhyNlBhYTk0WGg2V0d5NlFGSUluYUVqa3JDZlczTnMzYUdyLWxWUkllUEljWUdGWDZWZUtteUUxcklkaUVkal9sVUtSaWdvSzBTeVZOd0hJVTdxcHVNWm1SNmVEeHJIOTBFbXVxYnZvN3VEMEFuUVhUSmIwQnRpdk1UZ2ZhUGVtNGx2Unc4RjY1OEpvY2psQk5DanNLcTRVelZIdFAtU2llOW5jX2t3eEx1NmZWQVZoTDE2QXVjT3pNaWkxMWxGZENyQTM1bkxVRkVYV0RhRjVTdVotWElnb09lQW5kUl9rU21XQmJSd3lSVnVOV3NQQUxRS3I0RVljbFVHSDRZOWQ5bXYwM0c1ZFpmN0p3d0p2Yk5MUDJtd3JMYzhwbktBRGt1dUpPRFdrV3RDU0U5bWJfaHFmbHplODJCbExmLURkWWJOZ2owcmVqNjhxQXFKdmhsNFJ3bXUyQ0ZtbF91eUYyVVFKOXVMUm9aMENnSGRCcEJMOGUwNXBTVHhPbnhCekhBeVVEQ01LSWZDMXRmTHFn?oc=5)
 
