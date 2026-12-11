@@ -98,6 +98,26 @@ last_modified_at: 2026-12-11
 
 ---
 
+### [«الصحة» تكشف تفاصيل مبادرة «نور صغير» للكشف المبكر وعلاج أورام الأطفال - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tTEJaTGxZa1Y3YVlYcG1kSmIxOFFHdGhVeGpZZHMtTUpBTzUwYnZDQ3dsSHkzTU5jazV1cXhsR3JnbjBadHo5cnFHcFJmZngyWjRN?oc=5)
+
+2026-12-09 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tTEJaTGxZa1Y3YVlYcG1kSmIxOFFHdGhVeGpZZHMtTUpBTzUwYnZDQ3dsSHkzTU5jazV1cXhsR3JnbjBadHo5cnFHcFJmZngyWjRN?oc=5)
+
+---
+
+### [«نور صغير» بـ1.8 مليار جنيه.. مبادرة رئاسية تستهدف تغيير خريطة علاج أورام الأطفال في مصر - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZYkJmNlNuOWkwVUZDWkVLS05Hbm9mNV8tUTBLd0VDcTNlR1BaRU5KbVAwWDBZVmpBRWhnV3pMdFBoVDBmN050Rl9TRi1oUTJuTjJN?oc=5)
+
+2026-12-09 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZYkJmNlNuOWkwVUZDWkVLS05Hbm9mNV8tUTBLd0VDcTNlR1BaRU5KbVAwWDBZVmpBRWhnV3pMdFBoVDBmN050Rl9TRi1oUTJuTjJN?oc=5)
+
+---
+
 ### [يجيب الأطباء على أسئلة حول ما إذا كان صبغ الشعر والسهر يسببان سرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlkeHZ4NGpBYmZyN1dCWWlpU2o1dXdCd3ppTm0zWE9FUjZxYWxMOVUzV1BiU3poVGU3ZTRzR2dTMlUyemplVE9UZS1rQk5CS0x2aEVEYksxOWxrcDdqYkdPWmtBS2tXOG1wSGJHc0tzVUN2VmkzUmRGdDNvRjBQNElXazI0UC1VWkRKZWxCLWw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">سرطان</span>
@@ -115,6 +135,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RSEhVbDYwXzU4TU51U0x2Tzl4T1g0SVdYbnc5OTYwVDlic1l3OWw1b0hrOGNYeWxMY1I5SjFpTVhHMWVw?oc=5)
+
+---
+
+### [وزارة الصحة تعلن إطلاق مبادرة نور صغير للكشف المبكر وعلاج أورام الأطفال.. المبادرة باستثمارات 1.8 مليار جنيه والفحص يشمل 6 أنواع من أورام الأطفال.. وتؤكد: حصول الأطفال على الرعاية الصحية دون تمييز - اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxOWmhLclNhcXduVFRUTldNSUlYMmJPNmtxQUY4cldTandzVlRhUUllUFZDaFUtakNxaThobzVzdnhkckVsY1U1ZTA3YlREUnhtZjZPeS12V3ZOTnJKRDJTLUNVMWEwT1A4UzFqaXBZb1ZKd2ZPQzA1ZFQwMm5mY1U4R0lpdDcyMmFHWk5XXzAyRTNtamJzeENoaXBjalFuWFQzNV8tb0djQk1GQ2lVWlNvVGNRdnUydnFWM2R0MzJjTnVST2NYeVJwSVZCSFlmaGo0TDdFTU1IVnI0dFU3emg1YnI2S3NCVjVJNUVVZDBHUm9uTXllSXdRUTNiVWxSa0VfZmdzQmZhekFRUFFQVGxCWnNBOVF1Z0pOMXlPUUhKWXhKZUpvVEpaWVdpaW1GQTZaOHVYZDNLeDZjeHYyR1Ztc1VoalVGOURaVjVUMVJyemZpLUFhcndUcmRLUVpFNlo5VmN1Nk9keGhUR3c4X0w4Z2pJU0R5S1FvdDZRVXlSRUFxc2FGTXMxaWFSbldwT3VJZ2pYSjNzWk1MZG9xRE5VUWx6MXVla1Y2Z3RPRDhLVEt0Z2FWWEpkTmtPc2NkOVloS0ZSSmZjSkJCbTNpYTRLd1dIbWx3aDJhalFlNnJuMlBLaXRoWVHSAeADQVVfeXFMUEhXcXd0Sm03ekVTTzk0d3FOMzItenlYSFFmN1JESUlodnFfZldIU2lOOGw5S0I2ZW5ZVkozRXZZNTJSRlhZV0ZqODNHRG9MMkw2SVZOZ0hZQVhkY3B5TUJaMVRKUms3VFYxNGk0NXNOczQ2bnYwUUZ2b2s4WmNMc3JWS3JIUmpiUmxPeU04TEVvRzl1TVFYUzJ2SnlQTzJUR0t0UEx6aXNlZDZZbVVsV0ZYUE9fXzBBdmswbVFqZGYwOVZ3TGdNUUN1TDRNV2huMFdZUnBvQ2tmVS1oRU5fMVZCUkdsUUVkY0F2TGNuRWlNWHEtenhELUNRelNCSTNLLWN3UTctMHpJZTZLanc0Ml9HWVRaRGRHemxrb2xFNnZqeXdVNGVESWQxLVFaMV9JWWRBWkVKVnRjQXNkNE5Jdzl3cGJpRF85QktfRk1rMS1GSy1qUEtzdGM0VnRGWEF3YUtkcUNyeFVMel9DZlJxZGJJZEQ4ZExLUHk4VVI0X0tMWjV4c0duZHFQZVRsYXN5c2N4aUlxYV9ySjNReEF3X3VCWG5tOTJrbUJ1WS1EX0V3dVVzMWRQRnZTemJ4OWZ5RHNFdUYtM2RSdmlvWWVPNk5sc2dXUkI3MVNJbGtnVTFX?oc=5)
+
+2026-12-08 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxOWmhLclNhcXduVFRUTldNSUlYMmJPNmtxQUY4cldTandzVlRhUUllUFZDaFUtakNxaThobzVzdnhkckVsY1U1ZTA3YlREUnhtZjZPeS12V3ZOTnJKRDJTLUNVMWEwT1A4UzFqaXBZb1ZKd2ZPQzA1ZFQwMm5mY1U4R0lpdDcyMmFHWk5XXzAyRTNtamJzeENoaXBjalFuWFQzNV8tb0djQk1GQ2lVWlNvVGNRdnUydnFWM2R0MzJjTnVST2NYeVJwSVZCSFlmaGo0TDdFTU1IVnI0dFU3emg1YnI2S3NCVjVJNUVVZDBHUm9uTXllSXdRUTNiVWxSa0VfZmdzQmZhekFRUFFQVGxCWnNBOVF1Z0pOMXlPUUhKWXhKZUpvVEpaWVdpaW1GQTZaOHVYZDNLeDZjeHYyR1Ztc1VoalVGOURaVjVUMVJyemZpLUFhcndUcmRLUVpFNlo5VmN1Nk9keGhUR3c4X0w4Z2pJU0R5S1FvdDZRVXlSRUFxc2FGTXMxaWFSbldwT3VJZ2pYSjNzWk1MZG9xRE5VUWx6MXVla1Y2Z3RPRDhLVEt0Z2FWWEpkTmtPc2NkOVloS0ZSSmZjSkJCbTNpYTRLd1dIbWx3aDJhalFlNnJuMlBLaXRoWVHSAeADQVVfeXFMUEhXcXd0Sm03ekVTTzk0d3FOMzItenlYSFFmN1JESUlodnFfZldIU2lOOGw5S0I2ZW5ZVkozRXZZNTJSRlhZV0ZqODNHRG9MMkw2SVZOZ0hZQVhkY3B5TUJaMVRKUms3VFYxNGk0NXNOczQ2bnYwUUZ2b2s4WmNMc3JWS3JIUmpiUmxPeU04TEVvRzl1TVFYUzJ2SnlQTzJUR0t0UEx6aXNlZDZZbVVsV0ZYUE9fXzBBdmswbVFqZGYwOVZ3TGdNUUN1TDRNV2huMFdZUnBvQ2tmVS1oRU5fMVZCUkdsUUVkY0F2TGNuRWlNWHEtenhELUNRelNCSTNLLWN3UTctMHpJZTZLanc0Ml9HWVRaRGRHemxrb2xFNnZqeXdVNGVESWQxLVFaMV9JWWRBWkVKVnRjQXNkNE5Jdzl3cGJpRF85QktfRk1rMS1GSy1qUEtzdGM0VnRGWEF3YUtkcUNyeFVMel9DZlJxZGJJZEQ4ZExLUHk4VVI0X0tMWjV4c0duZHFQZVRsYXN5c2N4aUlxYV9ySjNReEF3X3VCWG5tOTJrbUJ1WS1EX0V3dVVzMWRQRnZTemJ4OWZ5RHNFdUYtM2RSdmlvWWVPNk5sc2dXUkI3MVNJbGtnVTFX?oc=5)
 
 ---
 
@@ -505,36 +535,6 @@ last_modified_at: 2026-12-11
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
 
 المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xNmJGSkZaeVRLYkFYRjhybzZ2Z25OcjhXTzhWNHdrd0NnMVFRNXdJb01ycVlGRW5kSThwZ1NWbHNFWkl5ZFdDRE1QS21BWW9Vdmxj?oc=5)
-
----
-
-### [أداة جديدة تعتمد على الذكاء الاصطناعي للكشف عن سرطان الكلى - الاستاد الرياضي](https://news.google.com/rss/articles/CBMizgJBVV95cUxOZVZVa0taa2JxVllwSDEtVUE1SGxMTnh3TS1PMmluYlFKaFVfdmUyN0F5Mno0dEhNOEJIaGVxaVY3Mi1DYS1MTFBJTGVCZDFZOS1PVHlSb3l3X2ZqazZlWjRKNWxhc2ZNQnlXME15eXd3cDFwU1AxMjlNYldVQlRkYXhMZmJ5ckd6TnV6RS14YWpmMDdwd25adnlwQ0Z2cHhDamVRd2l2UFJ5NkFSdGxGbktnWEdIeExPeGRwbTdHSDd3MW12aVBtRVJaZUQzei1jZkxUT2ZVTGxONU1XS0d2dy1va2ZqWnQ1NWpiT0QzNC1CVUZ6d0NkZ242SXdINHEzbzZVT1FrN2R0RmhyOS1YS2U4Vlh3dTVfU1ItRFpDd21aM0J3a0JOTnhnZUpSVE0yU2dVMVdaYjhnMlpQRUV5Qi1mZmdnU0otVy1FYnBB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
-
-المصدر: [الاستاد الرياضي](https://news.google.com/rss/articles/CBMizgJBVV95cUxOZVZVa0taa2JxVllwSDEtVUE1SGxMTnh3TS1PMmluYlFKaFVfdmUyN0F5Mno0dEhNOEJIaGVxaVY3Mi1DYS1MTFBJTGVCZDFZOS1PVHlSb3l3X2ZqazZlWjRKNWxhc2ZNQnlXME15eXd3cDFwU1AxMjlNYldVQlRkYXhMZmJ5ckd6TnV6RS14YWpmMDdwd25adnlwQ0Z2cHhDamVRd2l2UFJ5NkFSdGxGbktnWEdIeExPeGRwbTdHSDd3MW12aVBtRVJaZUQzei1jZkxUT2ZVTGxONU1XS0d2dy1va2ZqWnQ1NWpiT0QzNC1CVUZ6d0NkZ242SXdINHEzbzZVT1FrN2R0RmhyOS1YS2U4Vlh3dTVfU1ItRFpDd21aM0J3a0JOTnhnZUpSVE0yU2dVMVdaYjhnMlpQRUV5Qi1mZmdnU0otVy1FYnBB?oc=5) · [البيان](https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0wxVHpLclM0RWRLSVNGVjh6REpQUG0wNTBzekxGWlNRMGJXakFHaDFJZlZUcUhkZVNLaUpxcHU5bWFFREVuSEJ6Qm9ScjVQNlhETUs1aDQ2NzNJeFF6TzcyS3FWZ1BHUC1IZ190Ul9tZ29wQkRRa3pmVlU2c2pZTWpZVExBNXpNb3BROQ?oc=5)
-
----
-
-### ["نيتشر" تكتشف بدايات ابيضاض الدم النقوي قبل 50 عاماً من التشخيص](https://news.google.com/rss/articles/CBMiREFVX3lxTE5sMGl0S3VoVHZOOTV2UW5Cc0VJd2dlUWV3dW8zUk9hWDQ0dDBHcHhFMERwREFpSkdSZk9udHktb1JZWWsz?oc=5)
-
-2026-12-04 <span class="news-indication-tag">ابيضاض الدم النقوي</span>
-
-<span class="news-basis">الصلة: “ابيضاض الدم النقوي” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5sMGl0S3VoVHZOOTV2UW5Cc0VJd2dlUWV3dW8zUk9hWDQ0dDBHcHhFMERwREFpSkdSZk9udHktb1JZWWsz?oc=5)
-
----
-
-### [تجربة سريرية تظهر هدأة سرطان الدم لدى 3 من 8 مرضى بالعقار الجديد "سيتارابين"](https://news.google.com/rss/articles/CBMiREFVX3lxTE9HYTdYM18zelQ0Z1NZMlFVaU4za3VuSUEtZnhuNmMxY19DN2ZhQmF1Qm0tRHBpTS11enMwRm9Kenl1NkNo?oc=5)
-
-2026-12-04 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9HYTdYM18zelQ0Z1NZMlFVaU4za3VuSUEtZnhuNmMxY19DN2ZhQmF1Qm0tRHBpTS11enMwRm9Kenl1NkNo?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Dihydralazine. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/dihydralazine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن Dihydralazine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Dihydralazine؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Dihydralazine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Dihydralazine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/dihydralazine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (13)
 
 ### [دراستان فرنسيتان تربطان ملوّنات الأغذية وملوّثاتها بزيادة مخاطر أمراض القلب والضغط والسكري](https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkVPQ1M1X3BxRjc2RUVaZUZ6NzBwTGFQQjdCWXFpVXd4bVpYWGhJaWtnWjI2QmhPSEd0QzUxeHMwdXp2ZFNIVkE0RFY5MmxsREhLZDlHWG5FeU1mTS1fM0VYaTlWcGxHVUszazh5Z2M4TU5NREZBbjBaMFFHR3dOR3FoeXVxTEgxLVcwYmZsY1EzeVBOV0lkMEdZeFdaOC1fdGZ5dFJtaTFIanRJSkt0QmNHV3k4ck9rR0N4YTRXTlZQM0JEZTdZ?oc=5)
 
@@ -81,6 +81,26 @@ last_modified_at: 2026-12-10
 <span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
 
 المصدر: [VOI.ID](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PS2FfNTRoei1PRTNHLVlUX19KV3BTczRpYW9fWEpBTTVTelhiLXQwMU1NU1UyOHpuUFdKZUJDRWtkazB2UnpObnVzRQ?oc=5)
+
+---
+
+### [مرضى قصور القلب الحاد قد يستعيدون وظائف قلوبهم ويستغنون عن المضخات الميكانيكية دون زراعة](https://news.google.com/rss/articles/CBMiREFVX3lxTE10b25YWEMzWUlaeHZvVHB3aml0RGpvUWZzdjk3TEVXNFFhQU5WdkxfcDNiQjQ1bEkyMGN1bGVwNGoxMEhJ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">قصور القلب</span>
+
+<span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE10b25YWEMzWUlaeHZvVHB3aml0RGpvUWZzdjk3TEVXNFFhQU5WdkxfcDNiQjQ1bEkyMGN1bGVwNGoxMEhJ?oc=5)
+
+---
+
+### [سر لدى حديثي الولادة يفتح آفاقاً لعلاج قصور القلب - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iSFVTRDN4dkJlU2VuektRT3FUTkpHN0tSMkphbS1WYTlxbUFxSzJUOXdsWG9KeDdybWZxZkM2eEczZ3JpQmkxNmd0MDd1bmE5?oc=5)
+
+2026-12-09 <span class="news-indication-tag">قصور القلب</span>
+
+<span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iSFVTRDN4dkJlU2VuektRT3FUTkpHN0tSMkphbS1WYTlxbUFxSzJUOXdsWG9KeDdybWZxZkM2eEczZ3JpQmkxNmd0MDd1bmE5?oc=5)
 
 ---
 

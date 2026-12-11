@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن البرد (common cold)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن البرد (common cold). 29 خبرًا، 9 من الأدوية ذات الصلة."
+description: "أخبار صحية عن البرد (common cold). 31 خبرًا، 9 من الأدوية ذات الصلة."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن البرد (common cold)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ البرد (common cold)؟">
-يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>البرد (common cold)</strong> و9 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>البرد (common cold)</strong> و9 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -44,7 +44,7 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## أخبار ذات صلة (29)
+## أخبار ذات صلة (31)
 
 ### [كيهك.. شهر البرد والبركة وبداية أربعينية الشتاء وأهم التوصيات الزراعية للمزارعين - الفلاح اليوم](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPbjQtSG0yQXo3cG5VRUdMYVRxdHJXYTI5MGJzUEo2U2JzeXctaS1MTTlGRmRsRllnanZ3OFl6b2Z4cUhVN1o2WDFEeW9SLXd4N2JIZXFNOHV1dnNNUFJVWWNrcDlYamNIZXZUMVgzbDRETS05cmNqenl3RWZxMlNWVkd2MTdGdEdEMFhnMUY1LU02cW9OdXBteGVkb1k0aU9FdzVHY3diTXFOVEZvYTNlbV9yaEdIV0J5UjZkOEdtelRSSFFFWjA5aXA4QkJ0NHJEQmM4OVE5TjFLTUVaWG1pLWRRZnNpaTNOSUVmbGlSNXN0V1laTkY2VUlWeG5NUmxkREo3MDZkaHRaY2QtczI3NHZyUDdGR2o2V1dfMFFmTXN6ZTd5UlFrcDRsNnNYYnVUQkJwZkJCcU1XZnRVamFfejNiWWVBTDZ4STAyOUJvRGs?oc=5)
 
@@ -110,6 +110,14 @@ last_modified_at: 2026-12-10
 
 ---
 
+### [صيدلي يحذر من مخاطر جرعات زائدة لأدوية البرد والإنفلونزا تؤثر سلباً على الكبد](https://news.google.com/rss/articles/CBMiREFVX3lxTE96SDZWQzJScTF4ZXl1VnVWM3RhMVY3T2dQek5Fbld1b0ZGUUR4TzNpNFJtcDhQSDhYbmtqR01yUko4eUFB?oc=5)
+
+2026-12-07
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE96SDZWQzJScTF4ZXl1VnVWM3RhMVY3T2dQek5Fbld1b0ZGUUR4TzNpNFJtcDhQSDhYbmtqR01yUko4eUFB?oc=5)
+
+---
+
 ### [تشرب الماء البارد في عز البرد؟.. النتيجة لا تتوقعها بفصل الشتاء](https://news.google.com/rss/articles/CBMiqgRBVV95cUxPNkpQVFFDU2lXTml0N0dSQTN4YnBNa1psMUQxQkdlYy1NNzFMWmkyNUVfb1MwenhnblBpaVFmY09MemNPYUc1blhqeTlhOHh3eE5jNDVpNzBrMnRUYTBpdEZYYWpCS3JFcXdUY05aR3VlNjJhRS1CVEdzNGt4dmdtQjAyRnN5d1lZcFoyOHNZYzQ2NC1MdDVaNVZnY0lsdDVUTmdoUkZKckV6dDUxVHg3WWtBZWxzblp2WTJaMDY4LUg0a05EdVM0SkRWd0c4cDJ5SDIzbkpvZUwzQVdtb0c4ODFYNlFVTnRvTUQ3NGFjaHpXVVphM2trRUo1aDI3cVZndHN0RlpRNUQyazFjQTZwc0pIZFJjd3lzWUM0VzdKcGp2TXk4YjBDMGhqYk5GMExsYlBTWU9GaEwyOUNzakwyLUhRaWZJWld0TE5nVnZjVXFLeDJlaXFPVzd2ZmM4OERfQ2p6RmJIdWVEb1EzYlVnQ2JELVZfdEhqc0VuZjY0eTVMYTRxdVRFeGVZSERIVGhiSlYtOW9mQnZ4Y1NnTkpvNW5wWV9DTFpIWk90V1ZXOW5hZFkwR01GWFFVX0xYMnlxekVFRUZzVi1ZaDdlSkU3d20xd29NbnduUGhxbkU2NWh2SHNhY3lLSU05YTZkb002YWNFalhvV3d6TjJfV0taZ3JqUmpMQ2NBaENXcHZsQ0hYOFh6ZXFTYjJnMmgxd2tfVzdwdnJCRXkzZ9IBqgRBVV95cUxPNkpQVFFDU2lXTml0N0dSQTN4YnBNa1psMUQxQkdlYy1NNzFMWmkyNUVfb1MwenhnblBpaVFmY09MemNPYUc1blhqeTlhOHh3eE5jNDVpNzBrMnRUYTBpdEZYYWpCS3JFcXdUY05aR3VlNjJhRS1CVEdzNGt4dmdtQjAyRnN5d1lZcFoyOHNZYzQ2NC1MdDVaNVZnY0lsdDVUTmdoUkZKckV6dDUxVHg3WWtBZWxzblp2WTJaMDY4LUg0a05EdVM0SkRWd0c4cDJ5SDIzbkpvZUwzQVdtb0c4ODFYNlFVTnRvTUQ3NGFjaHpXVVphM2trRUo1aDI3cVZndHN0RlpRNUQyazFjQTZwc0pIZFJjd3lzWUM0VzdKcGp2TXk4YjBDMGhqYk5GMExsYlBTWU9GaEwyOUNzakwyLUhRaWZJWld0TE5nVnZjVXFLeDJlaXFPVzd2ZmM4OERfQ2p6RmJIdWVEb1EzYlVnQ2JELVZfdEhqc0VuZjY0eTVMYTRxdVRFeGVZSERIVGhiSlYtOW9mQnZ4Y1NnTkpvNW5wWV9DTFpIWk90V1ZXOW5hZFkwR01GWFFVX0xYMnlxekVFRUZzVi1ZaDdlSkU3d20xd29NbnduUGhxbkU2NWh2SHNhY3lLSU05YTZkb002YWNFalhvV3d6TjJfV0taZ3JqUmpMQ2NBaENXcHZsQ0hYOFh6ZXFTYjJnMmgxd2tfVzdwdnJCRXkzZw?oc=5)
 
 2026-12-07
@@ -155,6 +163,14 @@ last_modified_at: 2026-12-10
 2026-12-05
 
 المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1neUxBUGppMWpFQ3ltUk9uRHRyR2daTmh2SzlJVjNLejU0eEVLUkVnbHloR3ZiNDkzclZRZkN6SVMxNnZHZU1aMmZPUWJQVEZOT1Z6NFIzWERqY1hqYkc4?oc=5)
+
+---
+
+### [خبراء يحذرون من مكونات في أدوية البرد والإنفلونزا.. قد تسبب الدوار وتلف الكبد - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uRGRBd0VySTBGUWYxRmh1LUlHVnRLSUg0cXRCZHI1N1NqT1Z2SmlqRXl0Mlp5d2FoRUpVTkF1ZGdSdE96azYweGZ1TXZfTF94Yllj?oc=5)
+
+2026-12-05
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uRGRBd0VySTBGUWYxRmh1LUlHVnRLSUg0cXRCZHI1N1NqT1Z2SmlqRXl0Mlp5d2FoRUpVTkF1ZGdSdE96azYweGZ1TXZfTF94Yllj?oc=5)
 
 ---
 

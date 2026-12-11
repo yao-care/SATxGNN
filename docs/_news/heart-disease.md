@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن أمراض القلب (heart disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن أمراض القلب (heart disease). 11 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن أمراض القلب (heart disease). 13 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن أمراض القلب (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ أمراض القلب (heart disease)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (13)
 
 ### [دراستان فرنسيتان تربطان ملوّنات الأغذية وملوّثاتها بزيادة مخاطر أمراض القلب والضغط والسكري](https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkVPQ1M1X3BxRjc2RUVaZUZ6NzBwTGFQQjdCWXFpVXd4bVpYWGhJaWtnWjI2QmhPSEd0QzUxeHMwdXp2ZFNIVkE0RFY5MmxsREhLZDlHWG5FeU1mTS1fM0VYaTlWcGxHVUszazh5Z2M4TU5NREZBbjBaMFFHR3dOR3FoeXVxTEgxLVcwYmZsY1EzeVBOV0lkMEdZeFdaOC1fdGZ5dFJtaTFIanRJSkt0QmNHV3k4ck9rR0N4YTRXTlZQM0JEZTdZ?oc=5)
 
@@ -63,6 +63,22 @@ last_modified_at: 2026-12-10
 2026-12-10
 
 المصدر: [VOI.ID](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9PS2FfNTRoei1PRTNHLVlUX19KV3BTczRpYW9fWEpBTTVTelhiLXQwMU1NU1UyOHpuUFdKZUJDRWtkazB2UnpObnVzRQ?oc=5)
+
+---
+
+### [مرضى قصور القلب الحاد قد يستعيدون وظائف قلوبهم ويستغنون عن المضخات الميكانيكية دون زراعة](https://news.google.com/rss/articles/CBMiREFVX3lxTE10b25YWEMzWUlaeHZvVHB3aml0RGpvUWZzdjk3TEVXNFFhQU5WdkxfcDNiQjQ1bEkyMGN1bGVwNGoxMEhJ?oc=5)
+
+2026-12-10
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE10b25YWEMzWUlaeHZvVHB3aml0RGpvUWZzdjk3TEVXNFFhQU5WdkxfcDNiQjQ1bEkyMGN1bGVwNGoxMEhJ?oc=5)
+
+---
+
+### [سر لدى حديثي الولادة يفتح آفاقاً لعلاج قصور القلب - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iSFVTRDN4dkJlU2VuektRT3FUTkpHN0tSMkphbS1WYTlxbUFxSzJUOXdsWG9KeDdybWZxZkM2eEczZ3JpQmkxNmd0MDd1bmE5?oc=5)
+
+2026-12-09
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iSFVTRDN4dkJlU2VuektRT3FUTkpHN0tSMkphbS1WYTlxbUFxSzJUOXdsWG9KeDdybWZxZkM2eEczZ3JpQmkxNmd0MDd1bmE5?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 4 خبرًا، 40 من الأدوية ذات الصلة."
+description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 7 خبرًا، 40 من الأدوية ذات الصلة."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ فيروس نقص المناعة البشرية (hiv infectious disease)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -74,7 +74,31 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (7)
+
+### [اقتراح لإجراء اختبارات فيروس نقص المناعة البشرية مباشرة في المركز الصحي.](https://news.google.com/rss/articles/CBMidkFVX3lxTE9tVFJaQzV3b1ZDSmpsT2M5aE1LSVpnSUdxSUVRM2pPMURyTGlzR0tYSkpSUjlPZFBmTGI0dDJMMjQ5a3RiZlpZYktwcVZVTHhXUjZjZm1UMVRzN1BKZEx0UHRDeGdlNmJoRC1USmUtVmZkOWpUb2c?oc=5)
+
+2026-12-11
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTE9tVFJaQzV3b1ZDSmpsT2M5aE1LSVpnSUdxSUVRM2pPMURyTGlzR0tYSkpSUjlPZFBmTGI0dDJMMjQ5a3RiZlpZYktwcVZVTHhXUjZjZm1UMVRzN1BKZEx0UHRDeGdlNmJoRC1USmUtVmZkOWpUb2c?oc=5)
+
+---
+
+### [تعمل منظمة دونغ ناي على تعزيز الوقاية من فيروس نقص المناعة البشرية/الإيدز والأمراض الأخرى ومكافحتها.](https://news.google.com/rss/articles/CBMihgFBVV95cUxON09JS2FqLVpBRlh5bzg1andQVlUta2FtQ2ZTY1ZqeEtSdXlUZXRMVkRTYzJ4WnpmRXVmOGFsSFFaSGR5bVpkRS1nM0pVWkVwclFEX21XRFVOdThEVlI1ak9zVDA3OUNiQy14ZDJYdkVuMDJCRFB6Wm1HalhWNmtpRVV1WHpWUQ?oc=5)
+
+2026-12-10
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxON09JS2FqLVpBRlh5bzg1andQVlUta2FtQ2ZTY1ZqeEtSdXlUZXRMVkRTYzJ4WnpmRXVmOGFsSFFaSGR5bVpkRS1nM0pVWkVwclFEX21XRFVOdThEVlI1ak9zVDA3OUNiQy14ZDJYdkVuMDJCRFB6Wm1HalhWNmtpRVV1WHpWUQ?oc=5)
+
+---
+
+### [القضاء على الوصمة الاجتماعية لتوسيع فرص القضاء على فيروس نقص المناعة البشرية/الإيدز.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbE1nSUVrUDl4NFpmdVJuZTdFa2dwSnhHSUpVX3ltMTdUZThva1VUT3M2ZEVJWEdVSktnNV90UFRidUhZZThpYTZhT0JHcXp2bDFWZUY3NzVhWVFVRUVCU1JJM2kwT3F0ckplbkx3U1FIWmFpa1d6SGlUMTRncHE2alNLdks?oc=5)
+
+2026-12-09
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQbE1nSUVrUDl4NFpmdVJuZTdFa2dwSnhHSUpVX3ltMTdUZThva1VUT3M2ZEVJWEdVSktnNV90UFRidUhZZThpYTZhT0JHcXp2bDFWZUY3NzVhWVFVRUVCU1JJM2kwT3F0ckplbkx3U1FIWmFpa1d6SGlUMTRncHE2alNLdks?oc=5)
+
+---
 
 ### [روسيا تتوقع القضاء على فيروس نقص المناعة البشرية بحلول 2035](https://news.google.com/rss/articles/CBMiREFVX3lxTE9IQmI1UzlwMklaUThGSXFid2JIS2FaSVc0eFlfMkktMlk5Qy1jdHl5M1VzSWVRN0FrSzhuR3Fwb1h0TUh5?oc=5)
 
