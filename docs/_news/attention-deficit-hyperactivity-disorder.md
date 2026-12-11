@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder). 4 خبرًا، 17 من الأدوية ذات الصلة."
+description: "أخبار صحية عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder). 6 خبرًا، 17 من الأدوية ذات الصلة."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)</strong> و17 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)</strong> و17 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,23 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (6)
+
+### [دراسة: ارتباط "فرط الحركة وتشتت الانتباه" لدى كبار السن بعادتين خطيرتين - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pbGYyTHhLTjNuNEY1YlI5OFpTaXl1RmJob2xjR2lQaHNJUHJJaE9tU2QydExuLW9mNTdoeERmcTBkUkt2cFFF?oc=5)
+
+2026-12-10
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pbGYyTHhLTjNuNEY1YlI5OFpTaXl1RmJob2xjR2lQaHNJUHJJaE9tU2QydExuLW9mNTdoeERmcTBkUkt2cFFF?oc=5)
+
+---
+
+### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+2026-12-09
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+---
 
 ### [غياب أدوية فرط الحركة وتشتت الانتباه بالمغرب يصل إلى البرلمان](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5sVk4yTC1EVlZTY1ZRQnA3cUNodnJJa0NMRjQzNVJDM3hOUTd1Y3pJbENLRkppa1RXMENhNzVhaXdJZWc?oc=5)
 

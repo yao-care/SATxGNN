@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Moxonidine. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/moxonidine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن Moxonidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Moxonidine؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Moxonidine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Moxonidine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/moxonidine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [ينصح الخبراء أولئك الذين خضعوا مؤخراً لعلاج ارتفاع ضغط الدم بالبدء في اتباع هذا النظام الغذائي.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2VpYUlXYVN1RUkxYXNfTGdZSTNueG9icVh3ZDBGd0dZUHhyTFU4NnZadU1vU0NHVnRNR1ZqNHFiVVctbEFVTmtacGNnbDJqaUNqaGVRMi01NkVJb2Z3OW9Sdld0S2xNVlVHX3lDcGpnU3JhRUF5dXNYNGpWRUV4ZWFfQ2dSYnRBWnBSaFZHWV8wLW5Ib1lLOVhYZkk?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2VpYUlXYVN1RUkxYXNfTGdZSTNueG9icVh3ZDBGd0dZUHhyTFU4NnZadU1vU0NHVnRNR1ZqNHFiVVctbEFVTmtacGNnbDJqaUNqaGVRMi01NkVJb2Z3OW9Sdld0S2xNVlVHX3lDcGpnU3JhRUF5dXNYNGpWRUV4ZWFfQ2dSYnRBWnBSaFZHWV8wLW5Ib1lLOVhYZkk?oc=5)
+
+---
 
 ### [الصلع والشيب المبكر يرتبطان بأمراض القلب](https://news.google.com/rss/articles/CBMivgJBVV95cUxOTE9waTdHM3hxLVRnSGI1Vmg4Sm8tRDUzemVhQWRYR2FxTkdETkNUaUpsbGpWY0dxQnVTZW5nX2dTdVFpWnd1bkxLdGh1b3Q2dWhGR1E0RmxRQUNMRVphYU9hekNlRkpmcHNVcU9vZjNfU1lRdVhOOU15RGVNWERYeF91UjBUcEV6WDVvc1RvTkM5eUhTcFVoUEJrV0lUN2JEU2hzbkpVaTQ4dUNfbjR3MGlaOUVndTVvTUZpOW12d0lTM3lkSEdqU0RTUmJYemhhOHItQzNyQ3ZWMU9GbTB1S1FiZlFYNVZnY2xxeVZHbUhINjdmOUNtM2J5clpMUUppX0xqOWt6WGEwMEZna3BmT3psNGVVd1ZETFNILW45djhzRWJ6N01Bd3psbWY5VGRoMlZXWnZIcmFvSlRsUEE?oc=5)
 

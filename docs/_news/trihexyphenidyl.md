@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Trihexyphenidyl. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/trihexyphenidyl/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن Trihexyphenidyl
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Trihexyphenidyl؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Trihexyphenidyl</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Trihexyphenidyl</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/trihexyphenidyl/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+2026-12-09 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+---
 
 ### [سؤال برلماني يطالب بتوفير أدوية اضطراب فرط الحركة وتشتت الانتباه بأسعار مناسبة](https://news.google.com/rss/articles/CBMiigRBVV95cUxQZEE5VFVxQUpBTS1JQzU5QmhPSjNoSUV6SVpsRUlWM21ZVjh1LXZkMXlVMjJBaGdyc2M1TDFaN3dIWjFhdU1aeDlVdnYwTmJCbVRhQnUwQnpQcTlSaE5kZWZZYy1oZE42RUYxNk1RYk81SWR3d1pIT0pMN3RScFhwV3ByckFzQldXSld6SzFMdUdVcjlUVmNKZUhQNmVyYUdwU0VXSm0tZDBrTnJYLVpRdFY4YWNFWG1OZzFiWmo2bm5JOGN4cTdSZzloSjNHWmxnek9lTmhqNDRkbXVzYzFKbWdDeVRtZDM2QkxNWDlYSGJQdlhGNG1JcC1pa3F1ODJUMUN1OVdQN3Z1ek83bnVqTGpGaVhPUGVQcGVadVlaYnpEMWdfNHU1MS1jOHNUbnRieG5HNElwOUZ3bkE1QktnU0s1cnZUMTRVUEVTd1dBSENvZDhaTDFBd0VmMll6aF9OVU9FMWF0dExIcEt6M2hmY012b3JqTXpHdU9rR0pFWFJxaG53dEFWVFNSMVBYWHJudWhQbjctdkRRQS1LR1h2cmRjQk54MlZtQzM2TXh1YVFLbHgtTWNFMWdvNnA4WkNiUEZyTFB6Z0U4NGxrUm1NcEJ0eHhhUGNvenJMb012NmRQemlpU2xiN1B1N2g4MDZjWGhEeVBYdG5PaDVIRnVxZXc5SWI2bkJDSHc?oc=5)
 

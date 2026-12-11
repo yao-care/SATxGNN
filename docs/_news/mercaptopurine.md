@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Mercaptopurine. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/mercaptopurine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن Mercaptopurine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Mercaptopurine؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Mercaptopurine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Mercaptopurine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### ["نيتشر" تكتشف بدايات ابيضاض الدم النقوي قبل 50 عاماً من التشخيص](https://news.google.com/rss/articles/CBMiREFVX3lxTE5sMGl0S3VoVHZOOTV2UW5Cc0VJd2dlUWV3dW8zUk9hWDQ0dDBHcHhFMERwREFpSkdSZk9udHktb1JZWWsz?oc=5)
+
+2026-12-04 <span class="news-indication-tag">ابيضاض الدم النقوي</span>
+
+<span class="news-basis">الصلة: “ابيضاض الدم النقوي” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L5)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5sMGl0S3VoVHZOOTV2UW5Cc0VJd2dlUWV3dW8zUk9hWDQ0dDBHcHhFMERwREFpSkdSZk9udHktb1JZWWsz?oc=5)
+
+---
 
 ### [تشنغدو: تثبيط إنزيم PRMT5 يكبح سرطان الرئة صغير الخلايا في النماذج](https://news.google.com/rss/articles/CBMiREFVX3lxTE00dEJ1UktLblpSaFZNcXpJWndxMUxCckVzYzQ2RFhLTzJmR0FQazc5cnVuRHdWeUozRXJGOWFodWVnUWFP?oc=5)
 

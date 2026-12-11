@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ceritinib. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/ceritinib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن Ceritinib
@@ -100,6 +100,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «lung germ cell tumor» (L4), داعي الاستعمال المتوقع «pulmonary sulcus neoplasm» (L4)</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMitwRBVV95cUxPRGdCRnBGQ2ctMnUzSzRvZnpnemNmVnhFUGxnVzZKTEc5MXlaNjRSVmRuNGcyeHQ4ZjhOS2M4YUd3eEFINGszOEVMNnBJZjN2T0pTMExuRkRUdTk0bnJ4RmpacEo1Q2VYT3JZWHB5QTN5aHA1S2dES1R1amZRU3NpeGdtdXVlR3hRRG5rOHRDaktRUi1GQktCVmstWHZBMDJDMmgzSlFzVGJPQ1lvT0Vua20xMTgzbGxoWW9sV2pOS1A3TUd6N2FUQV9FV1haaHNoWm1MM1B0b0hTa2RxSjQ4eV9pWGY2YTJpdmduVGZmOGtCbmpXOVd3UVQyUTJtTzc1SXQ5cnJmVG90YkN4YjNrbzlRMUVwUWtPT3Z1aVJKU3lldUhUM3RaeXEwOHd0QTJEYlJkR0pNZnF1d09oc0Q3c0U1endWTnBiTnVGZWxrbFZpckY2ek45dmJCZGxic0R6OWl3NURUS1gtZDRHSHExUHRjZ1NZRlp5YXYyOS1GMGVUS3JydWVlR2U3SU16ZlJ6djNpY096UTJpU1JrVFFrdEYzQUlkQVV4TkJlUFAzQ0J1SzZBemx6Uk82Q05MbGxFNUZMYUFKNkFTeUY4dTJBVmpTckg1T0c5ajhkQ05xenlCS1BLYnVzejdfVG5VenhqbFkwRG5BT1Y5UkJLM0ctOWdsbzBVaEZtRFdUdWlVaENyLXFkdnNJdDdQLUFHb3l4S01WUjJZMjI5d1p6Ni00R2doUklrTW_SAbIEQVVfeXFMUDE2azBCV0pJdzNOS3Q2b0pWbTlPNkYxY0gyV211dlhVRlJJWXA2RHFkN0NCRGkxeGtJdmJaRWlkdjlTaXo2Y1U2c0hfaEJod0VPa3VzX3hJSks2Z2RlV1l6VkdzMWtycmNHdEVVY2t6VDAyNVV1YS1UUzR1eGhtNkM2VUFaZERtZWZOMGc1enVkdnNlQ1QtQUlERlJTM3BmenA2ZmFFMXE4cVlrX1pzNlR5ck4zWUNaVG4xWlhXUUoxbWlvaS1aQWt1Z0ZpRW9oa0dzRjFUTkFBOUJpNWZCS3pMOGZraXFfTWdaeXlxY00wemZGaC1jS3pVOFNhR1VaaklES0VNTnp5RGtTWXdpUjJYM3lhUU16dFZWUG83eEhJdk5UT1RvU2NPTWJiSWx4Q0tJd2xoa0tVemM0dGpGNEN1a0xNTU94eHZkTTVxVlZONE9GTW9GUWNuT0J4WWdTLTFxR3FfN1dtQlNNazFCV3lxamNBdnlNdTdWUnNZcXhZNGFIb2JIbHlQYUhzdF9wcFp4THdaUG1NT3BYZEFXVXRMQUd1dmdWWjZoODVUbThucmltUFBjYUhTTVVuekI4Wl9pdlZSb1N3SHpEanpKb3BNRVNTYmtRcEJhUV9UdEdGQmxrUTNzMWkybGZKTGt1cHNwbXA5UW5TTjgwdlIyQ0x4eTZWdzg0QW9Ga3RrTjNEeXdLcm1wMktUYUpUNmtIS1dlalM1LVctUTRzeUlSOVVWUQ?oc=5)
+
+---
+
+### [يجيب الأطباء على أسئلة حول ما إذا كان صبغ الشعر والسهر يسببان سرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlkeHZ4NGpBYmZyN1dCWWlpU2o1dXdCd3ppTm0zWE9FUjZxYWxMOVUzV1BiU3poVGU3ZTRzR2dTMlUyemplVE9UZS1rQk5CS0x2aEVEYksxOWxrcDdqYkdPWmtBS2tXOG1wSGJHc0tzVUN2VmkzUmRGdDNvRjBQNElXazI0UC1VWkRKZWxCLWw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «lung germ cell tumor» (L4), داعي الاستعمال المتوقع «pulmonary sulcus neoplasm» (L4)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlkeHZ4NGpBYmZyN1dCWWlpU2o1dXdCd3ppTm0zWE9FUjZxYWxMOVUzV1BiU3poVGU3ZTRzR2dTMlUyemplVE9UZS1rQk5CS0x2aEVEYksxOWxrcDdqYkdPWmtBS2tXOG1wSGJHc0tzVUN2VmkzUmRGdDNvRjBQNElXazI0UC1VWkRKZWxCLWw?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-10
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «lung germ cell tumor» (L4), داعي الاستعمال المتوقع «pulmonary sulcus neoplasm» (L4)</span>
 
 المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QNmJCRmYtRG4tSXQ4ZnRWb3hCM01vQktMMHgzTnp6VVJlZGd1d29YSTdONlJMaDJlQmxLYkZjdm80LWVKVDI0QnI5SllVYW9NMkZF?oc=5)
-
----
-
-### [سرطان الجلد الميلانيني - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMihgJBVV95cUxPR1MtOUY2N09RZXF0OGMwangxWFZjX1pzMHdtX3RNNWVld3VHcjVoX0NwM0hid0ZVZEJqTVZfcllHN29uN1EzaUxwX0Y4d20wWkxGSkR0SDlmT2xrbGJNTjltTGs2TE5YdUdZc3V4eEhEZmJGc1NqanB2QURNUUhGZXZOYnJNXzllTHJSVzRKZWpONUdreUJtbmctQ2p5R2J6dlFtRl9USDRjcnVBSXpQM0Y1VTJ2VG45cHhleTM3WGRGQnVoZGlvQmM1U0c1UjQ4MzVkYVNQWGVvbGZiTFdlTGxWNlJUN09EYzNfMW5vTXptOW55UjMzM3Z5XzZDT1RTSHFEMXp3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الجلد الميلانيني</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «lung germ cell tumor» (L4), داعي الاستعمال المتوقع «pulmonary sulcus neoplasm» (L4)</span>
-
-المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMihgJBVV95cUxPR1MtOUY2N09RZXF0OGMwangxWFZjX1pzMHdtX3RNNWVld3VHcjVoX0NwM0hid0ZVZEJqTVZfcllHN29uN1EzaUxwX0Y4d20wWkxGSkR0SDlmT2xrbGJNTjltTGs2TE5YdUdZc3V4eEhEZmJGc1NqanB2QURNUUhGZXZOYnJNXzllTHJSVzRKZWpONUdreUJtbmctQ2p5R2J6dlFtRl9USDRjcnVBSXpQM0Y1VTJ2VG45cHhleTM3WGRGQnVoZGlvQmM1U0c1UjQ4MzVkYVNQWGVvbGZiTFdlTGxWNlJUN09EYzNfMW5vTXptOW55UjMzM3Z5XzZDT1RTSHFEMXp3?oc=5)
 
 ---
 

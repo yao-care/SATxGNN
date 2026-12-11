@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Glimepiride. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Glimepiride؟">
-يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>Glimepiride</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Glimepiride</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (22)
+## أخبار ذات صلة (23)
 
 ### [هل يوفر النظام النباتي الحماية من السكري وأمراض القلب؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMi3ANBVV95cUxORzNwZnFSRlFIM2dsS001YTNqX3Z6ZWdNbEZQR2ZBWkxIcE1FdTNDc3JlS0ZFdmppbFVPZFBBYm9meXlJcUw3WlpZcEl0aGprOFhMdkJNVXlqZnBBUG9rNDdHWGRkQVhCQjRrS3FtUFhRUTJOUHprSUFhTE1IbVRrYWpDdk5Zb0kySXJlUVZoYURkVU5XVTQwT1l6SmFLekRnS0ZRYWJQVXgtRG1ZS3lDUWsxRHd5c1ZWZEdRTmNfUUVQTUc2MW9YcVVEa014WUN5NVRKNmw0QVJiZEpuQVVZNFlZZ3ZDRGdQOU5VdlFuWUpyUGtmLUU2YmZONV80SFo1RFdDZjRYNkdyaEgyYWhGRG1NNjNhRU45MWNHS2JTdnlzamowX0s5cjB0UlIybDJtUkFDVnEtc3FfM2l5YU0tbVctVGJjbFk4cXRRUFRSNlJIWnhCeFI0YjNMVDludW5hWUNPb3lWZU1wUVljaGJuSXlkSDdOSTBMTnBvT1phcXpiSzBCNElWNldlQzQyWmVHekgzNk9qbU5rR0YwRDd2Y1Z0anVmRmt5OV9fNnlMU281WWFiTUhVQi1CRjNaRjA5S25oRzVHdGVSRXA3NVFLczRtM1NaOFRDN2Y0Zw?oc=5)
 
@@ -60,6 +60,16 @@ last_modified_at: 2026-12-10
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [العالم 24](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQZDRVc1h3R29OVW9qT015RlFLbmtkaE1JRG5ZMVBjWlRMU2tvMVVWQmo0cEJWMy1rZVM5SFRpMlB3ZmM2V3FMZw?oc=5)
+
+---
+
+### [النساء أكثر عرضة لمضاعفات نفسية بعد تشخيص السكري - الشرق الأوسط](https://news.google.com/rss/articles/CBMiswNBVV95cUxPdmFBOS1WMUFLaGt2SzdhMHNMcjBic1NSdlA4TDdsYVNncDF3Z1Y4Rnk3dWFraVFYNXRUc0p5dWptZzRNUHdDUHRWSGszUU9mbkZGdURkcmdHT3J4V0xJYUxsVWRvMDBKS3hkV1RscThZNUtmaGROU1JkTy1lLUVFMnhDMnZ2cHBqelpaWWpBLXdKZDZEdjNSSHdSZzQxaEpOOUttYURwUnQ2VC1FbGtZXzZmS1pTaG9hUkRfS1VHWHdtblYxSTBxdlpsRjB0ZlpQTTdXQnFNdzRLVlBhSVdFaE1lVkxZOU9ia2JzVjdaSHJRWW5OOWg1LVpOMDZPS18xWGVJV1FUUGJQMU11RTZhWUhlT25fOFVxS01wUEQ0SmFDSG5PVXN5eHpFTTFOX2JYRDJTQ290UzJwUVFCT0xPRWNJUGhNSlJuU3dKUEZldFRrMTg4RW0tOURUbTRHc2lZdnZsOWstd2V1NmhRNEZzbGIzR1U1RG4wb0tCcnktZnE1S211NU05WFlreFdVVFczX0lETjhUYllDaktZSlljYXJqSlExRnVuYzJMcVliN2pfYk0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiswNBVV95cUxPdmFBOS1WMUFLaGt2SzdhMHNMcjBic1NSdlA4TDdsYVNncDF3Z1Y4Rnk3dWFraVFYNXRUc0p5dWptZzRNUHdDUHRWSGszUU9mbkZGdURkcmdHT3J4V0xJYUxsVWRvMDBKS3hkV1RscThZNUtmaGROU1JkTy1lLUVFMnhDMnZ2cHBqelpaWWpBLXdKZDZEdjNSSHdSZzQxaEpOOUttYURwUnQ2VC1FbGtZXzZmS1pTaG9hUkRfS1VHWHdtblYxSTBxdlpsRjB0ZlpQTTdXQnFNdzRLVlBhSVdFaE1lVkxZOU9ia2JzVjdaSHJRWW5OOWg1LVpOMDZPS18xWGVJV1FUUGJQMU11RTZhWUhlT25fOFVxS01wUEQ0SmFDSG5PVXN5eHpFTTFOX2JYRDJTQ290UzJwUVFCT0xPRWNJUGhNSlJuU3dKUEZldFRrMTg4RW0tOURUbTRHc2lZdnZsOWstd2V1NmhRNEZzbGIzR1U1RG4wb0tCcnktZnE1S211NU05WFlreFdVVFczX0lETjhUYllDaktZSlljYXJqSlExRnVuYzJMcVliN2pfYk0?oc=5)
 
 ---
 

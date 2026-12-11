@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Thiopental. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Thiopental؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,14 +33,24 @@ last_modified_at: 2026-12-09
 <li>متلازمة توريت (Tourette syndrome)</li>
 <li>الصداع النصفي مع الأورة الجذعية (migraine with brainstem aura)</li>
 <li>obsolete bundle branch block</li>
-<li>substance abuse/dependence</li>
+<li class="indication-matched">substance abuse/dependence<span class="indication-tag">📰 إدمان المخدرات</span></li>
 <li>متلازمة عدم تناسب إدرار البول المنشأ الكلوي (nephrogenic syndrome of inappropriate antidiuresis)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
+
+### [تقوم سا لي بتطبيق سياسة ائتمانية للأشخاص الذين تعافوا من إدمان المخدرات.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNjBDWHpjR2VoZENYY0VuZEVyRk5pXzdxN3JVN1NiX25EeUQ5WWxjYWd6QmczcW9CbWJZaEtUODloSGhJYmFEZkpyamhxSE85ZzVQWDByUndOaDdNMHJPSFpNMTk0VXVRU1NTSWh0NmlTSEJHQXh5SEVEMlY4Z2syVkRyb210SzQxRWR0dFBrZEx2aS1kb1lDaS1R?oc=5)
+
+2026-12-10 <span class="news-indication-tag">إدمان المخدرات</span>
+
+<span class="news-basis">الصلة: “إدمان المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNjBDWHpjR2VoZENYY0VuZEVyRk5pXzdxN3JVN1NiX25EeUQ5WWxjYWd6QmczcW9CbWJZaEtUODloSGhJYmFEZkpyamhxSE85ZzVQWDByUndOaDdNMHJPSFpNMTk0VXVRU1NTSWh0NmlTSEJHQXh5SEVEMlY4Z2syVkRyb210SzQxRWR0dFBrZEx2aS1kb1lDaS1R?oc=5)
+
+---
 
 ### [محافظ الدرعية يستقبل سفير مملكة البحرين لدى المملكة العربية السعودية الشقيقة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Agomelatine. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/agomelatine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-11
 ---
 
 # أخبار عن Agomelatine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Agomelatine؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Agomelatine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Agomelatine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/agomelatine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (7)
 
 ### [بخاخ أنفي مستوحى من إفرازات الضفادع يخفف الاكتئاب لثمانية أسابيع - اندبندنت عربية](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRzFCWTJ0UWFFcHJST2hNcnU5bHl2U1JIQWJ6MFE1VHZHblY5R0NaR1Z0a2RINEwyQTd3ckU5UUJtbmdCNXA0Q0lVeGZ6MjVGajVRRTUxZVp2Qmpqc0ZTb2NlTTlPWjdUVUxhOEd0LUowU2NYelVqcndqeGlGbkVHa0pDZXhKZzIzcVNBUXB6YVVpVWpUOTZxM1pCdVV1X2Qya21rR1FDajlYbVNEakFiVGpxZTFfTmZHMzItZ0FmZV9LaFlmXzgtaTcyMU94VVZyXy1LMlVZZW1vbVF2VmlrTFZma1hsMDBvMEowSkxLRk5MX2d3T2JMbFdDMUk5QXQwMXdWTEtZWS0ySW1qOURZTkF2RUZlcFBhZy1LeGVsX1I4LWJQRGhvNmRvZVZkd0tvUUxQYVl1ZmxtSUlaU1hEbDBKQVV0RFlv?oc=5)
 
@@ -48,6 +48,26 @@ last_modified_at: 2026-12-10
 <span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [اندبندنت عربية](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRzFCWTJ0UWFFcHJST2hNcnU5bHl2U1JIQWJ6MFE1VHZHblY5R0NaR1Z0a2RINEwyQTd3ckU5UUJtbmdCNXA0Q0lVeGZ6MjVGajVRRTUxZVp2Qmpqc0ZTb2NlTTlPWjdUVUxhOEd0LUowU2NYelVqcndqeGlGbkVHa0pDZXhKZzIzcVNBUXB6YVVpVWpUOTZxM1pCdVV1X2Qya21rR1FDajlYbVNEakFiVGpxZTFfTmZHMzItZ0FmZV9LaFlmXzgtaTcyMU94VVZyXy1LMlVZZW1vbVF2VmlrTFZma1hsMDBvMEowSkxLRk5MX2d3T2JMbFdDMUk5QXQwMXdWTEtZWS0ySW1qOURZTkF2RUZlcFBhZy1LeGVsX1I4LWJQRGhvNmRvZVZkd0tvUUxQYVl1ZmxtSUlaU1hEbDBKQVV0RFlv?oc=5)
+
+---
+
+### [العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
+
+2026-12-10 <span class="news-indication-tag">الاكتئاب</span> <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
+
+---
+
+### [نوع جديد من الاكتئاب قد يصيب واحداً من كل 4 مرضى... ما أعراضه؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMi4wNBVV95cUxON2tjY2Y2RWZScUZ5eXNPWG9ZSGpMcnd6RzB2djd4RzMwMTNwNlJ6NUJMei1RWkJtQWMyZFhPMUk3WGh0eVp4Q1JacXZLYW9YNktiVjNCTklJU0Jnd1JDVi1fOUg4MUpTT2JJM29PN1lsdVREM3M4MGhINlc5SUtzUmlOaHVZcjc3S0hiLUhyQ2ktNFEtRm1MaG1ibGtXN3pQS0IzQmNDdFBPUkUxcVJqaWI0aDBnS1VhOGdBOVBrcVlCSWVtUWFNWFhiWjBEaWVBVG1paXdvYm5BUEMxLWF6MVFSaGIwNThlMTlFbEh4ZlN1aDcxckF4bE9mZ0lMaWZYN3NXcVNzbms5SGtzeERCYXhKc2Y1c29vSDRyNzZyMmw2OGlwSWtlQTNnTnp1UE1KTlZqS096UWdjQkZUR1Y0cDRNbTQwMVlwZVNaYkZKOGpFNmQ2WFRacGk2cmJpQnh5ZFVpcmFFbDhzdFlnOXNySnp6RkMzaWZsTy1CRlhtRnhUSHQteXRxM25zYjUzLWttUHlyTzBPWHRPM1d1STRDMkxDV0ROVFhiZFpyQU1Oa1NzRGtyajF2WTVaeVByTDZBX08xOF94OWp6c0pGUXBnWE5rNmdfR3F5SS1KeU9WRnptT0k?oc=5)
+
+2026-12-09 <span class="news-indication-tag">الاكتئاب</span>
+
+<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi4wNBVV95cUxON2tjY2Y2RWZScUZ5eXNPWG9ZSGpMcnd6RzB2djd4RzMwMTNwNlJ6NUJMei1RWkJtQWMyZFhPMUk3WGh0eVp4Q1JacXZLYW9YNktiVjNCTklJU0Jnd1JDVi1fOUg4MUpTT2JJM29PN1lsdVREM3M4MGhINlc5SUtzUmlOaHVZcjc3S0hiLUhyQ2ktNFEtRm1MaG1ibGtXN3pQS0IzQmNDdFBPUkUxcVJqaWI0aDBnS1VhOGdBOVBrcVlCSWVtUWFNWFhiWjBEaWVBVG1paXdvYm5BUEMxLWF6MVFSaGIwNThlMTlFbEh4ZlN1aDcxckF4bE9mZ0lMaWZYN3NXcVNzbms5SGtzeERCYXhKc2Y1c29vSDRyNzZyMmw2OGlwSWtlQTNnTnp1UE1KTlZqS096UWdjQkZUR1Y0cDRNbTQwMVlwZVNaYkZKOGpFNmQ2WFRacGk2cmJpQnh5ZFVpcmFFbDhzdFlnOXNySnp6RkMzaWZsTy1CRlhtRnhUSHQteXRxM25zYjUzLWttUHlyTzBPWHRPM1d1STRDMkxDV0ROVFhiZFpyQU1Oa1NzRGtyajF2WTVaeVByTDZBX08xOF94OWp6c0pGUXBnWE5rNmdfR3F5SS1KeU9WRnptT0k?oc=5)
 
 ---
 

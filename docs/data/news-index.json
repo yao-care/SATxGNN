@@ -1,7 +1,762 @@
 {
-  "generated": "2026-12-10T23:32:24.805647+00:00",
-  "count": 287,
+  "generated": "2026-12-11T00:22:19.087342+00:00",
+  "count": 297,
   "news": [
+    {
+      "id": "b230f15d37a9",
+      "title": "ينصح الخبراء أولئك الذين خضعوا مؤخراً لعلاج ارتفاع ضغط الدم بالبدء في اتباع هذا النظام الغذائي.",
+      "published": "2026-12-10T23:47:18+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2VpYUlXYVN1RUkxYXNfTGdZSTNueG9icVh3ZDBGd0dZUHhyTFU4NnZadU1vU0NHVnRNR1ZqNHFiVVctbEFVTmtacGNnbDJqaUNqaGVRMi01NkVJb2Z3OW9Sdld0S2xNVlVHX3lDcGpnU3JhRUF5dXNYNGpWRUV4ZWFfQ2dSYnRBWnBSaFZHWV8wLW5Ib1lLOVhYZkk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "ارتفاع ضغط الدم",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4f3552a2cd53",
+      "title": "التدخين البديل والطب المتداخل يفتحان مسارات جديدة للتعامل مع إدمان النيكوتين مع إبراز دور التوعية والإعلام في حماية الشباب",
+      "published": "2026-12-10T15:24:00+00:00",
+      "sources": [
+        {
+          "name": "الصفقة",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBaS2t3NTViNldTYzBUSlhWbWtxdktPdkFxUzExRXZIQ2lUeWw2U2h0VjBXcEJNMFpvam5qNzRyRm9qanM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "إدمان النيكوتين",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aed9195bcd38",
+      "title": "بخاخ أنفي مستوحى من إفرازات الضفادع يخفف الاكتئاب لثمانية أسابيع - اندبندنت عربية",
+      "published": "2026-12-10T11:35:57+00:00",
+      "sources": [
+        {
+          "name": "اندبندنت عربية",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRzFCWTJ0UWFFcHJST2hNcnU5bHl2U1JIQWJ6MFE1VHZHblY5R0NaR1Z0a2RINEwyQTd3ckU5UUJtbmdCNXA0Q0lVeGZ6MjVGajVRRTUxZVp2Qmpqc0ZTb2NlTTlPWjdUVUxhOEd0LUowU2NYelVqcndqeGlGbkVHa0pDZXhKZzIzcVNBUXB6YVVpVWpUOTZxM1pCdVV1X2Qya21rR1FDajlYbVNEakFiVGpxZTFfTmZHMzItZ0FmZV9LaFlmXzgtaTcyMU94VVZyXy1LMlVZZW1vbVF2VmlrTFZma1hsMDBvMEowSkxLRk5MX2d3T2JMbFdDMUk5QXQwMXdWTEtZWS0ySW1qOURZTkF2RUZlcFBhZy1LeGVsX1I4LWJQRGhvNmRvZVZkd0tvUUxQYVl1ZmxtSUlaU1hEbDBKQVV0RFlv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "497c23f5a7e4",
+      "title": "العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط",
+      "published": "2026-12-10T09:58:53+00:00",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d11b5827a74a",
+      "title": "استشارى أورام: المبادرة الرئاسية لصحة المرأة تمثل فرصة لاكتشاف سرطان الثدى مبكرا - اليوم السابع",
+      "published": "2026-12-10T09:49:00+00:00",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPRGdCRnBGQ2ctMnUzSzRvZnpnemNmVnhFUGxnVzZKTEc5MXlaNjRSVmRuNGcyeHQ4ZjhOS2M4YUd3eEFINGszOEVMNnBJZjN2T0pTMExuRkRUdTk0bnJ4RmpacEo1Q2VYT3JZWHB5QTN5aHA1S2dES1R1amZRU3NpeGdtdXVlR3hRRG5rOHRDaktRUi1GQktCVmstWHZBMDJDMmgzSlFzVGJPQ1lvT0Vua20xMTgzbGxoWW9sV2pOS1A3TUd6N2FUQV9FV1haaHNoWm1MM1B0b0hTa2RxSjQ4eV9pWGY2YTJpdmduVGZmOGtCbmpXOVd3UVQyUTJtTzc1SXQ5cnJmVG90YkN4YjNrbzlRMUVwUWtPT3Z1aVJKU3lldUhUM3RaeXEwOHd0QTJEYlJkR0pNZnF1d09oc0Q3c0U1endWTnBiTnVGZWxrbFZpckY2ek45dmJCZGxic0R6OWl3NURUS1gtZDRHSHExUHRjZ1NZRlp5YXYyOS1GMGVUS3JydWVlR2U3SU16ZlJ6djNpY096UTJpU1JrVFFrdEYzQUlkQVV4TkJlUFAzQ0J1SzZBemx6Uk82Q05MbGxFNUZMYUFKNkFTeUY4dTJBVmpTckg1T0c5ajhkQ05xenlCS1BLYnVzejdfVG5VenhqbFkwRG5BT1Y5UkJLM0ctOWdsbzBVaEZtRFdUdWlVaENyLXFkdnNJdDdQLUFHb3l4S01WUjJZMjI5d1p6Ni00R2doUklrTW_SAbIEQVVfeXFMUDE2azBCV0pJdzNOS3Q2b0pWbTlPNkYxY0gyV211dlhVRlJJWXA2RHFkN0NCRGkxeGtJdmJaRWlkdjlTaXo2Y1U2c0hfaEJod0VPa3VzX3hJSks2Z2RlV1l6VkdzMWtycmNHdEVVY2t6VDAyNVV1YS1UUzR1eGhtNkM2VUFaZERtZWZOMGc1enVkdnNlQ1QtQUlERlJTM3BmenA2ZmFFMXE4cVlrX1pzNlR5ck4zWUNaVG4xWlhXUUoxbWlvaS1aQWt1Z0ZpRW9oa0dzRjFUTkFBOUJpNWZCS3pMOGZraXFfTWdaeXlxY00wemZGaC1jS3pVOFNhR1VaaklES0VNTnp5RGtTWXdpUjJYM3lhUU16dFZWUG83eEhJdk5UT1RvU2NPTWJiSWx4Q0tJd2xoa0tVemM0dGpGNEN1a0xNTU94eHZkTTVxVlZONE9GTW9GUWNuT0J4WWdTLTFxR3FfN1dtQlNNazFCV3lxamNBdnlNdTdWUnNZcXhZNGFIb2JIbHlQYUhzdF9wcFp4THdaUG1NT3BYZEFXVXRMQUd1dmdWWjZoODVUbThucmltUFBjYUhTTVVuekI4Wl9pdlZSb1N3SHpEanpKb3BNRVNTYmtRcEJhUV9UdEdGQmxrUTNzMWkybGZKTGt1cHNwbXA5UW5TTjgwdlIyQ0x4eTZWdzg0QW9Ga3RrTjNEeXdLcm1wMktUYUpUNmtIS1dlalM1LVctUTRzeUlSOVVWUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6f8c5466da45",
+      "title": "دراسة: ارتباط \"فرط الحركة وتشتت الانتباه\" لدى كبار السن بعادتين خطيرتين - صحيفة سبق الإلكترونية",
+      "published": "2026-12-10T08:40:56+00:00",
+      "sources": [
+        {
+          "name": "صحيفة سبق الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pbGYyTHhLTjNuNEY1YlI5OFpTaXl1RmJob2xjR2lQaHNJUHJJaE9tU2QydExuLW9mNTdoeERmcTBkUkt2cFFF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "فرط الحركة وتشتت الانتباه",
+          "related_drugs": [
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f417eb9d5fc4",
+      "title": "تقوم سا لي بتطبيق سياسة ائتمانية للأشخاص الذين تعافوا من إدمان المخدرات.",
+      "published": "2026-12-10T03:56:38+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNjBDWHpjR2VoZENYY0VuZEVyRk5pXzdxN3JVN1NiX25EeUQ5WWxjYWd6QmczcW9CbWJZaEtUODloSGhJYmFEZkpyamhxSE85ZzVQWDByUndOaDdNMHJPSFpNMTk0VXVRU1NTSWh0NmlTSEJHQXh5SEVEMlY4Z2syVkRyb210SzQxRWR0dFBrZEx2aS1kb1lDaS1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "إدمان المخدرات",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f141ab390b27",
+      "title": "اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط",
+      "published": "2026-12-09T18:02:56+00:00",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "اضطراب فرط الحركة وتشتت الانتباه",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "074ead4dfde5",
+      "title": "النساء أكثر عرضة لمضاعفات نفسية بعد تشخيص السكري - الشرق الأوسط",
+      "published": "2026-12-09T17:44:22+00:00",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxPdmFBOS1WMUFLaGt2SzdhMHNMcjBic1NSdlA4TDdsYVNncDF3Z1Y4Rnk3dWFraVFYNXRUc0p5dWptZzRNUHdDUHRWSGszUU9mbkZGdURkcmdHT3J4V0xJYUxsVWRvMDBKS3hkV1RscThZNUtmaGROU1JkTy1lLUVFMnhDMnZ2cHBqelpaWWpBLXdKZDZEdjNSSHdSZzQxaEpOOUttYURwUnQ2VC1FbGtZXzZmS1pTaG9hUkRfS1VHWHdtblYxSTBxdlpsRjB0ZlpQTTdXQnFNdzRLVlBhSVdFaE1lVkxZOU9ia2JzVjdaSHJRWW5OOWg1LVpOMDZPS18xWGVJV1FUUGJQMU11RTZhWUhlT25fOFVxS01wUEQ0SmFDSG5PVXN5eHpFTTFOX2JYRDJTQ290UzJwUVFCT0xPRWNJUGhNSlJuU3dKUEZldFRrMTg4RW0tOURUbTRHc2lZdnZsOWstd2V1NmhRNEZzbGIzR1U1RG4wb0tCcnktZnE1S211NU05WFlreFdVVFczX0lETjhUYllDaktZSlljYXJqSlExRnVuYzJMcVliN2pfYk0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "19724b30e98b",
+      "title": "نوع جديد من الاكتئاب قد يصيب واحداً من كل 4 مرضى... ما أعراضه؟ - الشرق الأوسط",
+      "published": "2026-12-09T14:53:32+00:00",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxON2tjY2Y2RWZScUZ5eXNPWG9ZSGpMcnd6RzB2djd4RzMwMTNwNlJ6NUJMei1RWkJtQWMyZFhPMUk3WGh0eVp4Q1JacXZLYW9YNktiVjNCTklJU0Jnd1JDVi1fOUg4MUpTT2JJM29PN1lsdVREM3M4MGhINlc5SUtzUmlOaHVZcjc3S0hiLUhyQ2ktNFEtRm1MaG1ibGtXN3pQS0IzQmNDdFBPUkUxcVJqaWI0aDBnS1VhOGdBOVBrcVlCSWVtUWFNWFhiWjBEaWVBVG1paXdvYm5BUEMxLWF6MVFSaGIwNThlMTlFbEh4ZlN1aDcxckF4bE9mZ0lMaWZYN3NXcVNzbms5SGtzeERCYXhKc2Y1c29vSDRyNzZyMmw2OGlwSWtlQTNnTnp1UE1KTlZqS096UWdjQkZUR1Y0cDRNbTQwMVlwZVNaYkZKOGpFNmQ2WFRacGk2cmJpQnh5ZFVpcmFFbDhzdFlnOXNySnp6RkMzaWZsTy1CRlhtRnhUSHQteXRxM25zYjUzLWttUHlyTzBPWHRPM1d1STRDMkxDV0ROVFhiZFpyQU1Oa1NzRGtyajF2WTVaeVByTDZBX08xOF94OWp6c0pGUXBnWE5rNmdfR3F5SS1KeU9WRnptT0k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "df990cbd2439",
+      "title": "أدوية السمنة الحديثة تتفوق على الميتفورمين في الوقاية من السكري - الرسالة نت",
+      "published": "2026-12-09T07:33:00+00:00",
+      "sources": [
+        {
+          "name": "الرسالة نت",
+          "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxQZkZJOFpMVm9fVThxWGlLaXpfSGNPNXZ5aDU5MmJLOVNVS2pjU2JhUGpqT0U2QVhPU3hkNFoxQ0t3NDF0Q1d6MTBlaWFfcDhIV3cyNWNEVm5Xbk84dkZLYjlaUlZBQlpQS2UxNjFnVEhpekhOcnFnUGoyQm9RYnoxTmtvVVFNVUhyd3YyTU5SNlJBdlZWSDlFeWRsZDdXRTAxdi1MWXE4Qlc1bVEzSnQxcGMtOTA2YVpiWjZYVlBaVVpoaVZvaDlvYkg3ZVFXZi1FMjJIckpqbTdlX0xybG4wdl95UzFmZkZPYkFzVE84VElzQXZvZUNCQ3ZLZGRqXzE1MmZUVTBDeDdUcUFUbWJFTURFWlRXZUowU2RoUkVoZFoydTNxaG5jNDNjeXNMLUVJZjV0NkljblQzUXotTDJHMUxpM1J6V0xBeHVBOGEzM0Vlb2w5eXlES2xxOHEwSEIyMWt0aXNUX3FVTVlPdGVjbHRPRHItdlRpMHRJbTFqNW92VHUtV0tXZnJPQmhiYXdVZWdYZnhscmVWYVJrLUU4MDhfTGVmU3pzMHZicEdGVHl3bUcwTGtvYWhVVHFYaVIyVUdCOVRSSXN3bjF4VGM5U1p4Q1o0VDE3REFQUFJCbTFESlBWb0FOcC1XdjNnZVNWVkE5TjlMc3MybWJNOU9JZF9ncDBnT00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1fd160c27621",
+      "title": "أدوية شائعة في الصيدليات.. هل تهدد الذاكرة وتزيد خطر الخرف؟",
+      "published": "2026-12-09T07:24:00+00:00",
+      "sources": [
+        {
+          "name": "عكاظ",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QZE5TS25uWkRsVUdmOFROTEZqMWVWTldIN3NfXy1udzdxRXNYam9Td0V4Z1lFcDBFMVpzdnJJYVE0S3hkNUZFemhmYnAxcTRNX095R9IBVEFVX3lxTE9UUS0xN2lsWnk3SkhnVDltMUxENDBLNk5hcHV4RncycTZPZG9IZjR3dVZpcGY0WUxRaXUxQklaTk9ObVR5UXNuZVBqQWc4OVdISVZobg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "الخرف",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4e60068bcb44",
+      "title": "يجيب الأطباء على أسئلة حول ما إذا كان صبغ الشعر والسهر يسببان سرطان الدم (اللوكيميا).",
+      "published": "2026-12-09T01:30:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlkeHZ4NGpBYmZyN1dCWWlpU2o1dXdCd3ppTm0zWE9FUjZxYWxMOVUzV1BiU3poVGU3ZTRzR2dTMlUyemplVE9UZS1rQk5CS0x2aEVEYksxOWxrcDdqYkdPWmtBS2tXOG1wSGJHc0tzVUN2VmkzUmRGdDNvRjBQNElXazI0UC1VWkRKZWxCLWw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f69cfd9014c",
+      "title": "غياب أدوية فرط الحركة وتشتت الانتباه بالمغرب يصل إلى البرلمان",
+      "published": "2026-12-07T21:46:13+00:00",
+      "sources": [
+        {
+          "name": "https://inews.ma/",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5sVk4yTC1EVlZTY1ZRQnA3cUNodnJJa0NMRjQzNVJDM3hOUTd1Y3pJbENLRkppa1RXMENhNzVhaXdJZWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "فرط الحركة وتشتت الانتباه",
+          "related_drugs": [
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faaee83e3d4e",
+      "title": "اختفاء أدوية فرط الحركة وتشتت الانتباه من الصيدليات وبيعها بأكثر من 1000 درهم في السوق السوداء يصل إلى البرلمان",
+      "published": "2026-12-07T12:01:04+00:00",
+      "sources": [
+        {
+          "name": "الأول",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaVN4YWxKSzI3UVh3T0VodHlhS0VneG1hcVRXX1ZtZGtfcm1wUUdvSllzVDZGVjFDWmdSbTRDd1lwTW1TVmxhU3lDVFVSbjZUa2tlS1Mtckx2alNKTmtlakVrN004bHk4N1JyRVZWMjBYakFrSXkw?oc=5"
+        },
+        {
+          "name": "https://inews.ma/",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ldFZ3RzZLSmtIRmU3SVRfekQxenNYNnB5bGV2X2VGU0hNTzZzN3RjM0s3NW5IbjBCalBvZWI0eVkyRVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "فرط الحركة وتشتت الانتباه",
+          "related_drugs": [
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "30526dfc70db",
+      "title": "سؤال برلماني يطالب بتوفير أدوية اضطراب فرط الحركة وتشتت الانتباه بأسعار مناسبة",
+      "published": "2026-12-07T04:00:00+00:00",
+      "sources": [
+        {
+          "name": "2M.ma",
+          "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxQZEE5VFVxQUpBTS1JQzU5QmhPSjNoSUV6SVpsRUlWM21ZVjh1LXZkMXlVMjJBaGdyc2M1TDFaN3dIWjFhdU1aeDlVdnYwTmJCbVRhQnUwQnpQcTlSaE5kZWZZYy1oZE42RUYxNk1RYk81SWR3d1pIT0pMN3RScFhwV3ByckFzQldXSld6SzFMdUdVcjlUVmNKZUhQNmVyYUdwU0VXSm0tZDBrTnJYLVpRdFY4YWNFWG1OZzFiWmo2bm5JOGN4cTdSZzloSjNHWmxnek9lTmhqNDRkbXVzYzFKbWdDeVRtZDM2QkxNWDlYSGJQdlhGNG1JcC1pa3F1ODJUMUN1OVdQN3Z1ek83bnVqTGpGaVhPUGVQcGVadVlaYnpEMWdfNHU1MS1jOHNUbnRieG5HNElwOUZ3bkE1QktnU0s1cnZUMTRVUEVTd1dBSENvZDhaTDFBd0VmMll6aF9OVU9FMWF0dExIcEt6M2hmY012b3JqTXpHdU9rR0pFWFJxaG53dEFWVFNSMVBYWHJudWhQbjctdkRRQS1LR1h2cmRjQk54MlZtQzM2TXh1YVFLbHgtTWNFMWdvNnA4WkNiUEZyTFB6Z0U4NGxrUm1NcEJ0eHhhUGNvenJMb012NmRQemlpU2xiN1B1N2g4MDZjWGhEeVBYdG5PaDVIRnVxZXc5SWI2bkJDSHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "اضطراب فرط الحركة وتشتت الانتباه",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "611240671b5d",
+      "title": "\"نيتشر\" تكتشف بدايات ابيضاض الدم النقوي قبل 50 عاماً من التشخيص",
+      "published": "2026-12-04T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5sMGl0S3VoVHZOOTV2UW5Cc0VJd2dlUWV3dW8zUk9hWDQ0dDBHcHhFMERwREFpSkdSZk9udHktb1JZWWsz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "myeloid leukemia",
+          "keyword": "ابيضاض الدم النقوي",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "duvelisib",
+              "name": "Duvelisib",
+              "url": "/drugs/duvelisib/"
+            },
+            {
+              "slug": "epirubicin",
+              "name": "Epirubicin",
+              "url": "/drugs/epirubicin/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "plerixafor",
+              "name": "Plerixafor",
+              "url": "/drugs/plerixafor/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "zanubrutinib",
+              "name": "Zanubrutinib",
+              "url": "/drugs/zanubrutinib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "0950fb6af987",
       "title": "دراستان فرنسيتان تربطان ملوّنات الأغذية وملوّثاتها بزيادة مخاطر أمراض القلب والضغط والسكري",
@@ -656,25 +1411,6 @@
       ]
     },
     {
-      "id": "aed9195bcd38",
-      "title": "بخاخ أنفي مستوحى من إفرازات الضفادع يخفف الاكتئاب لثمانية أسابيع - اندبندنت عربية",
-      "published": "2026-12-10T11:35:57+00:00",
-      "sources": [
-        {
-          "name": "اندبندنت عربية",
-          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRzFCWTJ0UWFFcHJST2hNcnU5bHl2U1JIQWJ6MFE1VHZHblY5R0NaR1Z0a2RINEwyQTd3ckU5UUJtbmdCNXA0Q0lVeGZ6MjVGajVRRTUxZVp2Qmpqc0ZTb2NlTTlPWjdUVUxhOEd0LUowU2NYelVqcndqeGlGbkVHa0pDZXhKZzIzcVNBUXB6YVVpVWpUOTZxM1pCdVV1X2Qya21rR1FDajlYbVNEakFiVGpxZTFfTmZHMzItZ0FmZV9LaFlmXzgtaTcyMU94VVZyXy1LMlVZZW1vbVF2VmlrTFZma1hsMDBvMEowSkxLRk5MX2d3T2JMbFdDMUk5QXQwMXdWTEtZWS0ySW1qOURZTkF2RUZlcFBhZy1LeGVsX1I4LWJQRGhvNmRvZVZkd0tvUUxQYVl1ZmxtSUlaU1hEbDBKQVV0RFlv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "الاكتئاب",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "9bd6b26d73ec",
       "title": "إجراء 4628 عملية جراحية لعلاج أمراض العيون لغير القادرين بأسيوط - بوابة روز اليوسف",
       "published": "2026-12-10T11:28:45+00:00",
@@ -729,106 +1465,6 @@
               "slug": "niclosamide",
               "name": "Niclosamide",
               "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d11b5827a74a",
-      "title": "استشارى أورام: المبادرة الرئاسية لصحة المرأة تمثل فرصة لاكتشاف سرطان الثدى مبكرا - اليوم السابع",
-      "published": "2026-12-10T09:49:00+00:00",
-      "sources": [
-        {
-          "name": "اليوم السابع",
-          "link": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPRGdCRnBGQ2ctMnUzSzRvZnpnemNmVnhFUGxnVzZKTEc5MXlaNjRSVmRuNGcyeHQ4ZjhOS2M4YUd3eEFINGszOEVMNnBJZjN2T0pTMExuRkRUdTk0bnJ4RmpacEo1Q2VYT3JZWHB5QTN5aHA1S2dES1R1amZRU3NpeGdtdXVlR3hRRG5rOHRDaktRUi1GQktCVmstWHZBMDJDMmgzSlFzVGJPQ1lvT0Vua20xMTgzbGxoWW9sV2pOS1A3TUd6N2FUQV9FV1haaHNoWm1MM1B0b0hTa2RxSjQ4eV9pWGY2YTJpdmduVGZmOGtCbmpXOVd3UVQyUTJtTzc1SXQ5cnJmVG90YkN4YjNrbzlRMUVwUWtPT3Z1aVJKU3lldUhUM3RaeXEwOHd0QTJEYlJkR0pNZnF1d09oc0Q3c0U1endWTnBiTnVGZWxrbFZpckY2ek45dmJCZGxic0R6OWl3NURUS1gtZDRHSHExUHRjZ1NZRlp5YXYyOS1GMGVUS3JydWVlR2U3SU16ZlJ6djNpY096UTJpU1JrVFFrdEYzQUlkQVV4TkJlUFAzQ0J1SzZBemx6Uk82Q05MbGxFNUZMYUFKNkFTeUY4dTJBVmpTckg1T0c5ajhkQ05xenlCS1BLYnVzejdfVG5VenhqbFkwRG5BT1Y5UkJLM0ctOWdsbzBVaEZtRFdUdWlVaENyLXFkdnNJdDdQLUFHb3l4S01WUjJZMjI5d1p6Ni00R2doUklrTW_SAbIEQVVfeXFMUDE2azBCV0pJdzNOS3Q2b0pWbTlPNkYxY0gyV211dlhVRlJJWXA2RHFkN0NCRGkxeGtJdmJaRWlkdjlTaXo2Y1U2c0hfaEJod0VPa3VzX3hJSks2Z2RlV1l6VkdzMWtycmNHdEVVY2t6VDAyNVV1YS1UUzR1eGhtNkM2VUFaZERtZWZOMGc1enVkdnNlQ1QtQUlERlJTM3BmenA2ZmFFMXE4cVlrX1pzNlR5ck4zWUNaVG4xWlhXUUoxbWlvaS1aQWt1Z0ZpRW9oa0dzRjFUTkFBOUJpNWZCS3pMOGZraXFfTWdaeXlxY00wemZGaC1jS3pVOFNhR1VaaklES0VNTnp5RGtTWXdpUjJYM3lhUU16dFZWUG83eEhJdk5UT1RvU2NPTWJiSWx4Q0tJd2xoa0tVemM0dGpGNEN1a0xNTU94eHZkTTVxVlZONE9GTW9GUWNuT0J4WWdTLTFxR3FfN1dtQlNNazFCV3lxamNBdnlNdTdWUnNZcXhZNGFIb2JIbHlQYUhzdF9wcFp4THdaUG1NT3BYZEFXVXRMQUd1dmdWWjZoODVUbThucmltUFBjYUhTTVVuekI4Wl9pdlZSb1N3SHpEanpKb3BNRVNTYmtRcEJhUV9UdEdGQmxrUTNzMWkybGZKTGt1cHNwbXA5UW5TTjgwdlIyQ0x4eTZWdzg0QW9Ga3RrTjNEeXdLcm1wMktUYUpUNmtIS1dlalM1LVctUTRzeUlSOVVWUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -893,50 +1529,6 @@
           "type": "indication",
           "name": "diabetes mellitus",
           "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "df990cbd2439",
-      "title": "أدوية السمنة الحديثة تتفوق على الميتفورمين في الوقاية من السكري - الرسالة نت",
-      "published": "2026-12-09T07:33:00+00:00",
-      "sources": [
-        {
-          "name": "الرسالة نت",
-          "link": "https://news.google.com/rss/articles/CBMihwRBVV95cUxQZkZJOFpMVm9fVThxWGlLaXpfSGNPNXZ5aDU5MmJLOVNVS2pjU2JhUGpqT0U2QVhPU3hkNFoxQ0t3NDF0Q1d6MTBlaWFfcDhIV3cyNWNEVm5Xbk84dkZLYjlaUlZBQlpQS2UxNjFnVEhpekhOcnFnUGoyQm9RYnoxTmtvVVFNVUhyd3YyTU5SNlJBdlZWSDlFeWRsZDdXRTAxdi1MWXE4Qlc1bVEzSnQxcGMtOTA2YVpiWjZYVlBaVVpoaVZvaDlvYkg3ZVFXZi1FMjJIckpqbTdlX0xybG4wdl95UzFmZkZPYkFzVE84VElzQXZvZUNCQ3ZLZGRqXzE1MmZUVTBDeDdUcUFUbWJFTURFWlRXZUowU2RoUkVoZFoydTNxaG5jNDNjeXNMLUVJZjV0NkljblQzUXotTDJHMUxpM1J6V0xBeHVBOGEzM0Vlb2w5eXlES2xxOHEwSEIyMWt0aXNUX3FVTVlPdGVjbHRPRHItdlRpMHRJbTFqNW92VHUtV0tXZnJPQmhiYXdVZWdYZnhscmVWYVJrLUU4MDhfTGVmU3pzMHZicEdGVHl3bUcwTGtvYWhVVHFYaVIyVUdCOVRSSXN3bjF4VGM5U1p4Q1o0VDE3REFQUFJCbTFESlBWb0FOcC1XdjNnZVNWVkE5TjlMc3MybWJNOU9JZF9ncDBnT00?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1fd160c27621",
-      "title": "أدوية شائعة في الصيدليات.. هل تهدد الذاكرة وتزيد خطر الخرف؟",
-      "published": "2026-12-09T07:24:00+00:00",
-      "sources": [
-        {
-          "name": "عكاظ",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QZE5TS25uWkRsVUdmOFROTEZqMWVWTldIN3NfXy1udzdxRXNYam9Td0V4Z1lFcDBFMVpzdnJJYVE0S3hkNUZFemhmYnAxcTRNX095R9IBVEFVX3lxTE9UUS0xN2lsWnk3SkhnVDltMUxENDBLNk5hcHV4RncycTZPZG9IZjR3dVZpcGY0WUxRaXUxQklaTk9ObVR5UXNuZVBqQWc4OVdISVZobg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "الخرف",
           "related_drugs": []
         }
       ]
@@ -5348,36 +5940,6 @@
       ]
     },
     {
-      "id": "8f69cfd9014c",
-      "title": "غياب أدوية فرط الحركة وتشتت الانتباه بالمغرب يصل إلى البرلمان",
-      "published": "2026-12-07T21:46:13+00:00",
-      "sources": [
-        {
-          "name": "https://inews.ma/",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5sVk4yTC1EVlZTY1ZRQnA3cUNodnJJa0NMRjQzNVJDM3hOUTd1Y3pJbENLRkppa1RXMENhNzVhaXdJZWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "فرط الحركة وتشتت الانتباه",
-          "related_drugs": [
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a01f8c5671bc",
       "title": "علاج مناعي يفتح باب الجراحة أمام مرضى سرطان الرئة صعبة الاستئصال - قناة المملكة",
       "published": "2026-12-07T13:31:42+00:00",
@@ -6416,40 +6978,6 @@
       ]
     },
     {
-      "id": "faaee83e3d4e",
-      "title": "اختفاء أدوية فرط الحركة وتشتت الانتباه من الصيدليات وبيعها بأكثر من 1000 درهم في السوق السوداء يصل إلى البرلمان",
-      "published": "2026-12-07T12:01:04+00:00",
-      "sources": [
-        {
-          "name": "الأول",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9PaVN4YWxKSzI3UVh3T0VodHlhS0VneG1hcVRXX1ZtZGtfcm1wUUdvSllzVDZGVjFDWmdSbTRDd1lwTW1TVmxhU3lDVFVSbjZUa2tlS1Mtckx2alNKTmtlakVrN004bHk4N1JyRVZWMjBYakFrSXkw?oc=5"
-        },
-        {
-          "name": "https://inews.ma/",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5ldFZ3RzZLSmtIRmU3SVRfekQxenNYNnB5bGV2X2VGU0hNTzZzN3RjM0s3NW5IbjBCalBvZWI0eVkyRVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "فرط الحركة وتشتت الانتباه",
-          "related_drugs": [
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "b35febcd07bb",
       "title": "أبحاث علمية تدرس فاعلية الأعشاب الطبيعية في تعزيز الذاكرة ومواجهة القلق - جريدة القدس",
       "published": "2026-12-07T11:28:05+00:00",
@@ -6469,106 +6997,6 @@
               "slug": "iohexol",
               "name": "Iohexol",
               "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "30526dfc70db",
-      "title": "سؤال برلماني يطالب بتوفير أدوية اضطراب فرط الحركة وتشتت الانتباه بأسعار مناسبة",
-      "published": "2026-12-07T04:00:00+00:00",
-      "sources": [
-        {
-          "name": "2M.ma",
-          "link": "https://news.google.com/rss/articles/CBMiigRBVV95cUxQZEE5VFVxQUpBTS1JQzU5QmhPSjNoSUV6SVpsRUlWM21ZVjh1LXZkMXlVMjJBaGdyc2M1TDFaN3dIWjFhdU1aeDlVdnYwTmJCbVRhQnUwQnpQcTlSaE5kZWZZYy1oZE42RUYxNk1RYk81SWR3d1pIT0pMN3RScFhwV3ByckFzQldXSld6SzFMdUdVcjlUVmNKZUhQNmVyYUdwU0VXSm0tZDBrTnJYLVpRdFY4YWNFWG1OZzFiWmo2bm5JOGN4cTdSZzloSjNHWmxnek9lTmhqNDRkbXVzYzFKbWdDeVRtZDM2QkxNWDlYSGJQdlhGNG1JcC1pa3F1ODJUMUN1OVdQN3Z1ek83bnVqTGpGaVhPUGVQcGVadVlaYnpEMWdfNHU1MS1jOHNUbnRieG5HNElwOUZ3bkE1QktnU0s1cnZUMTRVUEVTd1dBSENvZDhaTDFBd0VmMll6aF9OVU9FMWF0dExIcEt6M2hmY012b3JqTXpHdU9rR0pFWFJxaG53dEFWVFNSMVBYWHJudWhQbjctdkRRQS1LR1h2cmRjQk54MlZtQzM2TXh1YVFLbHgtTWNFMWdvNnA4WkNiUEZyTFB6Z0U4NGxrUm1NcEJ0eHhhUGNvenJMb012NmRQemlpU2xiN1B1N2g4MDZjWGhEeVBYdG5PaDVIRnVxZXc5SWI2bkJDSHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "اضطراب فرط الحركة وتشتت الانتباه",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
             }
           ]
         }

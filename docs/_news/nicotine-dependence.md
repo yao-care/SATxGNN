@@ -1,0 +1,46 @@
+---
+layout: default
+title: "أخبار عن إدمان النيكوتين (nicotine dependence)"
+parent: أخبار صحية
+nav_exclude: true
+description: "أخبار صحية عن إدمان النيكوتين (nicotine dependence). 1 خبرًا، 1 من الأدوية ذات الصلة."
+permalink: /news/nicotine-dependence/
+last_modified_at: 2026-12-11
+---
+
+# أخبار عن إدمان النيكوتين (nicotine dependence)
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ إدمان النيكوتين (nicotine dependence)؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>إدمان النيكوتين (nicotine dependence)</strong> و1 من الأدوية ذات الصلة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «إدمان النيكوتين» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية لها داعٍ متوقع ذو صلة</strong>
+<p>تشمل دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي للأدوية التالية هذا المرض. لم يتم التحقق من التنبؤات سريريًا:</p>
+<ul>
+<li><a href="{{ '/drugs/baclofen/' | relative_url }}">Baclofen</a></li>
+</ul>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [التدخين البديل والطب المتداخل يفتحان مسارات جديدة للتعامل مع إدمان النيكوتين مع إبراز دور التوعية والإعلام في حماية الشباب](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBaS2t3NTViNldTYzBUSlhWbWtxdktPdkFxUzExRXZIQ2lUeWw2U2h0VjBXcEJNMFpvam5qNzRyRm9qanM?oc=5)
+
+2026-12-10
+
+المصدر: [الصفقة](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBaS2t3NTViNldTYzBUSlhWbWtxdktPdkFxUzExRXZIQ2lUeWw2U2h0VjBXcEJNMFpvam5qNzRyRm9qanM?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
