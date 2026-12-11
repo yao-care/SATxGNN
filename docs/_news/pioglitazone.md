@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Pioglitazone؟">
-يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Pioglitazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>24 خبرًا</strong> عن <strong>Pioglitazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (23)
+## أخبار ذات صلة (24)
 
 ### [هل يوفر النظام النباتي الحماية من السكري وأمراض القلب؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMi3ANBVV95cUxORzNwZnFSRlFIM2dsS001YTNqX3Z6ZWdNbEZQR2ZBWkxIcE1FdTNDc3JlS0ZFdmppbFVPZFBBYm9meXlJcUw3WlpZcEl0aGprOFhMdkJNVXlqZnBBUG9rNDdHWGRkQVhCQjRrS3FtUFhRUTJOUHprSUFhTE1IbVRrYWpDdk5Zb0kySXJlUVZoYURkVU5XVTQwT1l6SmFLekRnS0ZRYWJQVXgtRG1ZS3lDUWsxRHd5c1ZWZEdRTmNfUUVQTUc2MW9YcVVEa014WUN5NVRKNmw0QVJiZEpuQVVZNFlZZ3ZDRGdQOU5VdlFuWUpyUGtmLUU2YmZONV80SFo1RFdDZjRYNkdyaEgyYWhGRG1NNjNhRU45MWNHS2JTdnlzamowX0s5cjB0UlIybDJtUkFDVnEtc3FfM2l5YU0tbVctVGJjbFk4cXRRUFRSNlJIWnhCeFI0YjNMVDludW5hWUNPb3lWZU1wUVljaGJuSXlkSDdOSTBMTnBvT1phcXpiSzBCNElWNldlQzQyWmVHekgzNk9qbU5rR0YwRDd2Y1Z0anVmRmt5OV9fNnlMU281WWFiTUhVQi1CRjNaRjA5S25oRzVHdGVSRXA3NVFLczRtM1NaOFRDN2Y0Zw?oc=5)
 
@@ -100,6 +100,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الرسالة نت](https://news.google.com/rss/articles/CBMihwRBVV95cUxQZkZJOFpMVm9fVThxWGlLaXpfSGNPNXZ5aDU5MmJLOVNVS2pjU2JhUGpqT0U2QVhPU3hkNFoxQ0t3NDF0Q1d6MTBlaWFfcDhIV3cyNWNEVm5Xbk84dkZLYjlaUlZBQlpQS2UxNjFnVEhpekhOcnFnUGoyQm9RYnoxTmtvVVFNVUhyd3YyTU5SNlJBdlZWSDlFeWRsZDdXRTAxdi1MWXE4Qlc1bVEzSnQxcGMtOTA2YVpiWjZYVlBaVVpoaVZvaDlvYkg3ZVFXZi1FMjJIckpqbTdlX0xybG4wdl95UzFmZkZPYkFzVE84VElzQXZvZUNCQ3ZLZGRqXzE1MmZUVTBDeDdUcUFUbWJFTURFWlRXZUowU2RoUkVoZFoydTNxaG5jNDNjeXNMLUVJZjV0NkljblQzUXotTDJHMUxpM1J6V0xBeHVBOGEzM0Vlb2w5eXlES2xxOHEwSEIyMWt0aXNUX3FVTVlPdGVjbHRPRHItdlRpMHRJbTFqNW92VHUtV0tXZnJPQmhiYXdVZWdYZnhscmVWYVJrLUU4MDhfTGVmU3pzMHZicEdGVHl3bUcwTGtvYWhVVHFYaVIyVUdCOVRSSXN3bjF4VGM5U1p4Q1o0VDE3REFQUFJCbTFESlBWb0FOcC1XdjNnZVNWVkE5TjlMc3MybWJNOU9JZF9ncDBnT00?oc=5)
+
+---
+
+### [دراسات فرنسية تحذر من مواد كيميائية في الأغذية ترفع مخاطر السكري وأمراض القلب - جريدة القدس](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHJPZ1ZETjZPWE1HT1hHaHJWV3VhcFlmTUZNS2N1c1FEc3hKN29uN0xad1J6R3VXOTdveDM2MTdXeEVtZi1JUzZsbm5oWFc2QW1NWkQzQk51alRvM3cwQ0V4ZDBWRTI3eVpfQXJWb0VSRWpnbllXMkpsSzIzNFcxTjdIN0JrVS1PVng0ektB?oc=5)
+
+2026-12-08 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة القدس](https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHJPZ1ZETjZPWE1HT1hHaHJWV3VhcFlmTUZNS2N1c1FEc3hKN29uN0xad1J6R3VXOTdveDM2MTdXeEVtZi1JUzZsbm5oWFc2QW1NWkQzQk51alRvM3cwQ0V4ZDBWRTI3eVpfQXJWb0VSRWpnbllXMkpsSzIzNFcxTjdIN0JrVS1PVng0ektB?oc=5)
 
 ---
 

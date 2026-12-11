@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 7 خبرًا، 40 من الأدوية ذات الصلة."
+description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 8 خبرًا، 40 من الأدوية ذات الصلة."
 permalink: /news/hiv-infectious-disease/
 last_modified_at: 2026-12-11
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ فيروس نقص المناعة البشرية (hiv infectious disease)؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -74,7 +74,7 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
 
 ### [اقتراح لإجراء اختبارات فيروس نقص المناعة البشرية مباشرة في المركز الصحي.](https://news.google.com/rss/articles/CBMidkFVX3lxTE9tVFJaQzV3b1ZDSmpsT2M5aE1LSVpnSUdxSUVRM2pPMURyTGlzR0tYSkpSUjlPZFBmTGI0dDJMMjQ5a3RiZlpZYktwcVZVTHhXUjZjZm1UMVRzN1BKZEx0UHRDeGdlNmJoRC1USmUtVmZkOWpUb2c?oc=5)
 
@@ -105,6 +105,14 @@ last_modified_at: 2026-12-11
 2026-12-08
 
 المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE9IQmI1UzlwMklaUThGSXFid2JIS2FaSVc0eFlfMkktMlk5Qy1jdHl5M1VzSWVRN0FrSzhuR3Fwb1h0TUh5?oc=5)
+
+---
+
+### [طبيب روسي يكشف متى سيكون بالإمكان القضاء التام على فيروس نقص المناعة البشرية - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE93czN6U3VJY3B6TGV3cEk3VGFucGgyNDg1ZS0zSzl4MUZfcWVadFQ3NlZmT1gtOF9XNklTY29JTDBZbTJIVFVNa0VnS2JZQ0tYUm5J?oc=5)
+
+2026-12-07
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE93czN6U3VJY3B6TGV3cEk3VGFucGgyNDg1ZS0zSzl4MUZfcWVadFQ3NlZmT1gtOF9XNklTY29JTDBZbTJIVFVNa0VnS2JZQ0tYUm5J?oc=5)
 
 ---
 

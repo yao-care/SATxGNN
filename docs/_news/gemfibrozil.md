@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Gemfibrozil؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Gemfibrozil</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Gemfibrozil</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (9)
 
 ### [اقتراح لإجراء اختبارات فيروس نقص المناعة البشرية مباشرة في المركز الصحي.](https://news.google.com/rss/articles/CBMidkFVX3lxTE9tVFJaQzV3b1ZDSmpsT2M5aE1LSVpnSUdxSUVRM2pPMURyTGlzR0tYSkpSUjlPZFBmTGI0dDJMMjQ5a3RiZlpZYktwcVZVTHhXUjZjZm1UMVRzN1BKZEx0UHRDeGdlNmJoRC1USmUtVmZkOWpUb2c?oc=5)
 
@@ -80,6 +80,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L2)</span>
 
 المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE9IQmI1UzlwMklaUThGSXFid2JIS2FaSVc0eFlfMkktMlk5Qy1jdHl5M1VzSWVRN0FrSzhuR3Fwb1h0TUh5?oc=5)
+
+---
+
+### [طبيب روسي يكشف متى سيكون بالإمكان القضاء التام على فيروس نقص المناعة البشرية - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE93czN6U3VJY3B6TGV3cEk3VGFucGgyNDg1ZS0zSzl4MUZfcWVadFQ3NlZmT1gtOF9XNklTY29JTDBZbTJIVFVNa0VnS2JZQ0tYUm5J?oc=5)
+
+2026-12-07 <span class="news-indication-tag">فيروس نقص المناعة البشرية</span>
+
+<span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L2)</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE93czN6U3VJY3B6TGV3cEk3VGFucGgyNDg1ZS0zSzl4MUZfcWVadFQ3NlZmT1gtOF9XNklTY29JTDBZbTJIVFVNa0VnS2JZQ0tYUm5J?oc=5)
 
 ---
 
