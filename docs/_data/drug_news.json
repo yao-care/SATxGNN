@@ -1547,6 +1547,18 @@
       "count": 16
     }
   ],
+  "/drugs/etelcalcetide/": [
+    {
+      "url": "/news/etelcalcetide/",
+      "title": "أخبار عن Etelcalcetide",
+      "count": 1
+    },
+    {
+      "url": "/news/varicose-disease/",
+      "title": "أخبار عن دوالي الساقين (varicose disease)",
+      "count": 1
+    }
+  ],
   "/drugs/ethambutol/": [
     {
       "url": "/news/ethambutol/",
@@ -2904,12 +2916,12 @@
     {
       "url": "/news/orlistat/",
       "title": "أخبار عن Orlistat",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/obesity/",
       "title": "أخبار عن السمنة (obesity)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/orphenadrine/": [
