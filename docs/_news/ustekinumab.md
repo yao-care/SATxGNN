@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ustekinumab. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Ustekinumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ustekinumab؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (7)
+
+### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+2026-12-11 <span class="news-indication-tag">التهاب المفاصل</span> <span class="news-indication-tag">التهاب المفاصل الروماتويدي</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+---
+
+### [قد يزيد التدخين من خطر الإصابة بمرض الصدفية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Tobaksfakta](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
+
+---
 
 ### [الرنين المغناطيسي يكشف.. هل تسبب فرقعة الأصابع التهاب المفاصل؟ - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mV0ZBaGpndUwxS2hFVTB5djNLUDNYRk1pVHhmNlJySFpxUzRBQ0lwU3dmYW5TRjZnUHhWWmx4eHhYSFY1cnhyeEtFTTNZMVJM?oc=5)
 

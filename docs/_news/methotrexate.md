@@ -91,6 +91,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+2026-12-11 <span class="news-indication-tag">التهاب المفاصل</span> <span class="news-indication-tag">التهاب المفاصل الروماتويدي</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+---
+
 ### [روسيا تطور لقاحًا جينيًّا لعلاج سرطان البنكرياس - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDWm5OZXUxZzFwU1VLNTR4WWJ6VnVTRVMtU3p3OVdVSUxBN21CbFlPQ0pTeUZkdFJ3Q3o1LUZZWlluZWNad01zbVNBeTJuRVZYdzVjclJZd2c3S0YxOUgzckd3?oc=5)
 
 2026-12-11 <span class="news-indication-tag">سرطان</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVNSb0NPU1ZaUkZSLVlha01zOFlHeEpweDAzcTFwd2NmcnliSTJZRG51TWI4OTJuZktQTEpKdUpvVTVCbVFkUE5RejdnQmJGbnhvZko5dnk3b1ZRT3YwM3VxMmp4WE5wc2tiRjN4Vk81V0k0TGxLUUcyOVZnN1N5TWdsUV9sLWRtWU5raWdUSmdQSVpoLVRN?oc=5)
-
----
-
-### [«الذكاء الاصطناعي» يقهر عقبات الكشف المبكر عن سرطان الكلى](https://news.google.com/rss/articles/CBMiekFVX3lxTE5ycEtSb2txV0E5WG5lTVQteDE0eFdsdVZVMnVXQ000LWhBY2V5SU55Z1J5OUtaRDVYYi1xMDkyZHdyM1BfMkh6Vk9vUHZEdzFQdDlfNWVaOG5sVEw0NzdfNEtSSWhqRl9CYWhjc0pHT3RTb2lVQkRXVldB?oc=5)
-
-2026-12-05 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [البيان](https://news.google.com/rss/articles/CBMiekFVX3lxTE5ycEtSb2txV0E5WG5lTVQteDE0eFdsdVZVMnVXQ000LWhBY2V5SU55Z1J5OUtaRDVYYi1xMDkyZHdyM1BfMkh6Vk9vUHZEdzFQdDlfNWVaOG5sVEw0NzdfNEtSSWhqRl9CYWhjc0pHT3RTb2lVQkRXVldB?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن الروماتويد (rheumatoid arthritis)"
+title: "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الروماتويد (rheumatoid arthritis). 1 خبرًا، 44 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التهاب المفاصل الروماتويدي (rheumatoid arthritis). 2 خبرًا، 44 من الأدوية ذات الصلة."
 permalink: /news/rheumatoid-arthritis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
-# أخبار عن الروماتويد (rheumatoid arthritis)
+# أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الروماتويد (rheumatoid arthritis)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>الروماتويد (rheumatoid arthritis)</strong> و44 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ التهاب المفاصل الروماتويدي (rheumatoid arthritis)؟">
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>التهاب المفاصل الروماتويدي (rheumatoid arthritis)</strong> و44 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «الروماتويد» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «التهاب المفاصل الروماتويدي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -76,7 +76,15 @@ last_modified_at: 2026-12-04
 </ul>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+2026-12-11
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+---
 
 ### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 

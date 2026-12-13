@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ampicillin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Ampicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ampicillin؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Ampicillin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Ampicillin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [تسبب التهاب اللثة - صدى البلد](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ra2R5dVo3alpONXI0QUlPTmxEeGZkYXVEc19sV3dDVG92eDVrZXRVUGtEX1dzdzNTU2lwM3Q1aGxTczBraFRDNktzRXEtS0RMV3c?oc=5)
+
+2026-12-09 <span class="news-indication-tag">التهاب اللثة</span>
+
+<span class="news-basis">الصلة: “التهاب اللثة” → داعي الاستعمال المتوقع «gingivitis» (L5)</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ra2R5dVo3alpONXI0QUlPTmxEeGZkYXVEc19sV3dDVG92eDVrZXRVUGtEX1dzdzNTU2lwM3Q1aGxTczBraFRDNktzRXEtS0RMV3c?oc=5)
+
+---
 
 ### [تحذير طبي: التهاب اللثة ينذر بأمراض القلب والسكتات · دايلي بيروت - Daily Beirut](https://news.google.com/rss/articles/CBMiiwRBVV95cUxQNG9LRFkwRXZJTXNmaXRRNEVQZllzZEhBZUg1cEFTX2Y4aDVMUl9GR3p4NDBrcWN1QThRdlJ1RTg5MEhJRG54UmowWnBuYnFVbEFfYjJGMGd0NS0zQzJCb0IxM2hvYS1qdkxrWmRNNUg4d29DYTZBbm5VUWdHSksxVkRVQ3VnaFVqU2tqTTlxSGtvVENQZW82ZG1fSDlsSnZVYzR6d3RiTzhONFFHTmJFOEZ0dkNDbWxzOE41Q1YwdHJWRC0zYS1QOEJWYndhSlBCdi0zS005TldBMnF5Z1pHUHQ1ZVJMTzljN3llNUtuVGZNQXAyR09zbko1REVtZGNCQU1HYVd3ZXg0T3dseVBmMGhJNWdPalRBaEhISUx3aEFaUThKdzFZdTdJeHFlNVFldDU0U24zWFc3X1ZXdkpaODQ1WHBTalNqWV9RWEVjNERXYW4ta3dScHV4dmpwVXU4akRZbl96Q25mRmhBUVBoSkhhVXdXVzAtVEEyMlc5UWdGZzFrdXpXLVJ3ekpNZWo1SUMxaDZrWkduQlByRkVMSG9Md214WDZSQVI4NnNMVEFBTDBEVzF2ZGpvbzhSYTdGZGdWYXFwNVNhb0IwQV9kaWVrYUxQR09LY2N3RXo2MG1IcHlaMWpGQmstcUlJQkYxSjUzNnhRVE91cU5rTHlNM2ZON1VHYlRwVHhV?oc=5)
 

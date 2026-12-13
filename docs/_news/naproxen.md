@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Naproxen. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/naproxen/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Naproxen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Naproxen؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Naproxen</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Naproxen</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/naproxen/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+2026-12-11 <span class="news-indication-tag">التهاب المفاصل</span> <span class="news-indication-tag">التهاب المفاصل الروماتويدي</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية; “التهاب المفاصل الروماتويدي” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+---
 
 ### [الرنين المغناطيسي يكشف.. هل تسبب فرقعة الأصابع التهاب المفاصل؟ - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mV0ZBaGpndUwxS2hFVTB5djNLUDNYRk1pVHhmNlJySFpxUzRBQ0lwU3dmYW5TRjZnUHhWWmx4eHhYSFY1cnhyeEtFTTNZMVJM?oc=5)
 

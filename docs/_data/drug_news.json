@@ -10,12 +10,12 @@
     {
       "url": "/news/acarbose/",
       "title": "أخبار عن Acarbose",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/acetazolamide/": [
@@ -46,12 +46,12 @@
     {
       "url": "/news/aflibercept/",
       "title": "أخبار عن Aflibercept",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/agomelatine/": [
@@ -70,12 +70,12 @@
     {
       "url": "/news/allantoin/",
       "title": "أخبار عن Allantoin",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/psoriasis/",
       "title": "أخبار عن الصدفية (psoriasis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/allopurinol/": [
@@ -123,7 +123,7 @@
     {
       "url": "/news/amiodarone/",
       "title": "أخبار عن Amiodarone",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
@@ -132,8 +132,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/amlodipine/": [
@@ -176,12 +176,12 @@
     {
       "url": "/news/ampicillin/",
       "title": "أخبار عن Ampicillin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/gingivitis/",
       "title": "أخبار عن التهاب اللثة (gingivitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/amylmetacresol/": [
@@ -272,12 +272,12 @@
     {
       "url": "/news/atosiban/",
       "title": "أخبار عن Atosiban",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     }
   ],
   "/drugs/avatrombopag/": [
@@ -337,17 +337,17 @@
     {
       "url": "/news/baricitinib/",
       "title": "أخبار عن Baricitinib",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/bendamustine/": [
@@ -414,12 +414,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "أخبار عن Bimatoprost",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     },
     {
       "url": "/news/genetic-alopecia/",
@@ -455,7 +455,7 @@
     {
       "url": "/news/bosentan/",
       "title": "أخبار عن Bosentan",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/gout/",
@@ -463,13 +463,13 @@
       "count": 7
     },
     {
-      "url": "/news/pulmonary-arterial-hypertension/",
-      "title": "أخبار عن ارتفاع ضغط الشريان الرئوي (pulmonary arterial hypertension)",
-      "count": 1
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
+      "url": "/news/pulmonary-arterial-hypertension/",
+      "title": "أخبار عن ارتفاع ضغط الشريان الرئوي (pulmonary arterial hypertension)",
       "count": 1
     }
   ],
@@ -544,16 +544,16 @@
     {
       "url": "/news/cabazitaxel/",
       "title": "أخبار عن Cabazitaxel",
+      "count": 3
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
       "count": 2
     },
     {
       "url": "/news/neuroblastoma/",
       "title": "أخبار عن الورم الأرومي العصبي (neuroblastoma)",
-      "count": 1
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 1
     }
   ],
@@ -669,7 +669,7 @@
     {
       "url": "/news/cefoperazone/",
       "title": "أخبار عن Cefoperazone",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/gout/",
@@ -678,8 +678,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     },
     {
       "url": "/news/meningococcal-infection/",
@@ -691,12 +691,12 @@
     {
       "url": "/news/cefpodoxime/",
       "title": "أخبار عن Cefpodoxime",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/cefprozil/": [
@@ -768,17 +768,17 @@
     {
       "url": "/news/chloroquine/",
       "title": "أخبار عن Chloroquine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/chlorthalidone/": [
@@ -797,7 +797,7 @@
     {
       "url": "/news/chlorzoxazone/",
       "title": "أخبار عن Chlorzoxazone",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/migraine-disorder/",
@@ -806,8 +806,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/ciclesonide/": [
@@ -920,7 +920,7 @@
     {
       "url": "/news/clopidogrel/",
       "title": "أخبار عن Clopidogrel",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/migraine-disorder/",
@@ -929,8 +929,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/clozapine/": [
@@ -995,21 +995,21 @@
     {
       "url": "/news/cyclosporine/",
       "title": "أخبار عن Cyclosporine",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
+      "count": 3
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
       "count": 2
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "أخبار عن جفاف العين (dry eye syndrome)",
-      "count": 1
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 1
     }
   ],
@@ -1080,7 +1080,7 @@
     {
       "url": "/news/daptomycin/",
       "title": "أخبار عن Daptomycin",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
@@ -1089,8 +1089,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/darolutamide/": [
@@ -1210,7 +1210,7 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "أخبار عن Dexketoprofen",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1219,8 +1219,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/dexmedetomidine/": [
@@ -1239,12 +1239,12 @@
     {
       "url": "/news/diatrizoate/",
       "title": "أخبار عن Diatrizoate",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/diazepam/": [
@@ -1263,17 +1263,17 @@
     {
       "url": "/news/diclofenac/",
       "title": "أخبار عن Diclofenac",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/dienogest/": [
@@ -1316,7 +1316,7 @@
     {
       "url": "/news/dobutamine/",
       "title": "أخبار عن Dobutamine",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1325,8 +1325,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     }
   ],
   "/drugs/docetaxel/": [
@@ -1383,12 +1383,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "أخبار عن Dorzolamide",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     }
   ],
   "/drugs/doxazosin/": [
@@ -1573,7 +1573,7 @@
     {
       "url": "/news/erdafitinib/",
       "title": "أخبار عن Erdafitinib",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/amenorrhea/",
@@ -1581,13 +1581,13 @@
       "count": 5
     },
     {
-      "url": "/news/amyotrophic-lateral-sclerosis/",
-      "title": "أخبار عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis)",
-      "count": 1
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
+      "url": "/news/amyotrophic-lateral-sclerosis/",
+      "title": "أخبار عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis)",
       "count": 1
     }
   ],
@@ -1631,12 +1631,12 @@
     {
       "url": "/news/etofenamate/",
       "title": "أخبار عن Etofenamate",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/etonogestrel/": [
@@ -1708,12 +1708,12 @@
     {
       "url": "/news/felbinac/",
       "title": "أخبار عن Felbinac",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/felypressin/": [
@@ -1744,16 +1744,16 @@
     {
       "url": "/news/flucloxacillin/",
       "title": "أخبار عن Flucloxacillin",
+      "count": 3
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
       "count": 2
     },
     {
       "url": "/news/leprosy/",
       "title": "أخبار عن الجذام (leprosy)",
-      "count": 1
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 1
     }
   ],
@@ -1787,12 +1787,12 @@
     {
       "url": "/news/foscarnet/",
       "title": "أخبار عن Foscarnet",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/framycetin/": [
@@ -1816,24 +1816,24 @@
     {
       "url": "/news/fulvestrant/",
       "title": "أخبار عن Fulvestrant",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/gadodiamide/": [
     {
       "url": "/news/gadodiamide/",
       "title": "أخبار عن Gadodiamide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/galantamine/": [
@@ -1857,7 +1857,7 @@
     {
       "url": "/news/gemfibrozil/",
       "title": "أخبار عن Gemfibrozil",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -1866,8 +1866,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/gilteritinib/": [
@@ -1915,12 +1915,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "أخبار عن Glimepiride",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/glucagon/": [
@@ -1939,7 +1939,7 @@
     {
       "url": "/news/glycerin/",
       "title": "أخبار عن Glycerin",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1948,8 +1948,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2113,17 +2113,17 @@
     {
       "url": "/news/ibuprofen/",
       "title": "أخبار عن Ibuprofen",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/iloprost/": [
@@ -2205,12 +2205,12 @@
     {
       "url": "/news/iodixanol/",
       "title": "أخبار عن Iodixanol",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/iohexol/": [
@@ -2229,34 +2229,34 @@
     {
       "url": "/news/iopromide/",
       "title": "أخبار عن Iopromide",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/ioversol/": [
     {
       "url": "/news/ioversol/",
       "title": "أخبار عن Ioversol",
-      "count": 6
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/ipilimumab/": [
@@ -2400,17 +2400,17 @@
     {
       "url": "/news/leflunomide/",
       "title": "أخبار عن Leflunomide",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/lenalidomide/": [
@@ -2523,17 +2523,17 @@
     {
       "url": "/news/loxoprofen/",
       "title": "أخبار عن Loxoprofen",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/lynestrenol/": [
@@ -2598,12 +2598,12 @@
     {
       "url": "/news/mesalazine/",
       "title": "أخبار عن Mesalazine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/methadone/": [
@@ -2644,7 +2644,7 @@
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/methylprednisolone/": [
@@ -2704,7 +2704,7 @@
     {
       "url": "/news/milrinone/",
       "title": "أخبار عن Milrinone",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2713,20 +2713,20 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     }
   ],
   "/drugs/minoxidil/": [
     {
       "url": "/news/minoxidil/",
       "title": "أخبار عن Minoxidil",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
@@ -2803,12 +2803,12 @@
     {
       "url": "/news/moxonidine/",
       "title": "أخبار عن Moxonidine",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
@@ -2820,29 +2820,29 @@
     {
       "url": "/news/naproxen/",
       "title": "أخبار عن Naproxen",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/natalizumab/": [
     {
       "url": "/news/natalizumab/",
       "title": "أخبار عن Natalizumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/psoriasis/",
       "title": "أخبار عن الصدفية (psoriasis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/nepafenac/": [
@@ -2885,12 +2885,12 @@
     {
       "url": "/news/nicorandil/",
       "title": "أخبار عن Nicorandil",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     }
   ],
   "/drugs/nilotinib/": [
@@ -2921,7 +2921,7 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "أخبار عن Nitrofurantoin",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
@@ -2930,15 +2930,15 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/nitroprusside/": [
     {
       "url": "/news/nitroprusside/",
       "title": "أخبار عن Nitroprusside",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2947,8 +2947,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     }
   ],
   "/drugs/norelgestromin/": [
@@ -3008,12 +3008,12 @@
     {
       "url": "/news/orlistat/",
       "title": "أخبار عن Orlistat",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/obesity/",
       "title": "أخبار عن السمنة (obesity)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/orphenadrine/": [
@@ -3051,12 +3051,12 @@
     {
       "url": "/news/palbociclib/",
       "title": "أخبار عن Palbociclib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/paliperidone/": [
@@ -3152,24 +3152,24 @@
     {
       "url": "/news/pioglitazone/",
       "title": "أخبار عن Pioglitazone",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/piperacillin/": [
     {
       "url": "/news/piperacillin/",
       "title": "أخبار عن Piperacillin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/pitavastatin/": [
@@ -3224,7 +3224,7 @@
     {
       "url": "/news/prasugrel/",
       "title": "أخبار عن Prasugrel",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3232,13 +3232,13 @@
       "count": 14
     },
     {
-      "url": "/news/leprosy/",
-      "title": "أخبار عن الجذام (leprosy)",
-      "count": 1
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
+      "url": "/news/leprosy/",
+      "title": "أخبار عن الجذام (leprosy)",
       "count": 1
     }
   ],
@@ -3457,12 +3457,12 @@
     {
       "url": "/news/rifampicin/",
       "title": "أخبار عن Rifampicin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/rimexolone/": [
@@ -3481,12 +3481,12 @@
     {
       "url": "/news/risankizumab/",
       "title": "أخبار عن Risankizumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/psoriasis/",
       "title": "أخبار عن الصدفية (psoriasis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/risperidone/": [
@@ -3508,14 +3508,14 @@
   ],
   "/drugs/rivaroxaban/": [
     {
-      "url": "/news/hiv-infectious-disease/",
-      "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
+      "url": "/news/rivaroxaban/",
+      "title": "أخبار عن Rivaroxaban",
       "count": 9
     },
     {
-      "url": "/news/rivaroxaban/",
-      "title": "أخبار عن Rivaroxaban",
-      "count": 8
+      "url": "/news/hiv-infectious-disease/",
+      "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
+      "count": 9
     },
     {
       "url": "/news/gout/",
@@ -3524,8 +3524,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/rivastigmine/": [
@@ -3626,12 +3626,12 @@
     {
       "url": "/news/sacubitril/",
       "title": "أخبار عن Sacubitril",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/salbutamol/": [
@@ -3679,12 +3679,12 @@
     {
       "url": "/news/sennosides/",
       "title": "أخبار عن Sennosides",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     }
   ],
   "/drugs/serine/": [
@@ -3715,12 +3715,12 @@
     {
       "url": "/news/silibinin/",
       "title": "أخبار عن Silibinin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/simeprevir/": [
@@ -3746,7 +3746,7 @@
     {
       "url": "/news/siponimod/",
       "title": "أخبار عن Siponimod",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3755,8 +3755,8 @@
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/sofosbuvir/": [
@@ -3804,24 +3804,24 @@
     {
       "url": "/news/tamsulosin/",
       "title": "أخبار عن Tamsulosin",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     }
   ],
   "/drugs/tazarotene/": [
     {
       "url": "/news/tazarotene/",
       "title": "أخبار عن Tazarotene",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/psoriasis/",
       "title": "أخبار عن الصدفية (psoriasis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/telaprevir/": [
@@ -3871,19 +3871,19 @@
     {
       "url": "/news/tenoxicam/",
       "title": "أخبار عن Tenoxicam",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     }
   ],
   "/drugs/terazosin/": [
     {
       "url": "/news/terazosin/",
       "title": "أخبار عن Terazosin",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3892,8 +3892,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
@@ -4018,17 +4018,17 @@
     {
       "url": "/news/tocilizumab/",
       "title": "أخبار عن Tocilizumab",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/trabectedin/": [
@@ -4160,17 +4160,17 @@
     {
       "url": "/news/upadacitinib/",
       "title": "أخبار عن Upadacitinib",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/urofollitropin/": [
@@ -4189,17 +4189,17 @@
     {
       "url": "/news/ustekinumab/",
       "title": "أخبار عن Ustekinumab",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/psoriasis/",
       "title": "أخبار عن الصدفية (psoriasis)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/arthritis/",
       "title": "أخبار عن التهاب المفاصل (arthritis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/vancomycin/": [
@@ -4225,7 +4225,7 @@
     {
       "url": "/news/varenicline/",
       "title": "أخبار عن Varenicline",
-      "count": 19
+      "count": 21
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4234,8 +4234,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن الصلع (alopecia)",
-      "count": 5
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 7
     }
   ],
   "/drugs/velpatasvir/": [
@@ -4254,12 +4254,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "أخبار عن Vildagliptin",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/vinblastine/": [
@@ -4314,12 +4314,12 @@
     {
       "url": "/news/warfarin/",
       "title": "أخبار عن Warfarin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 1
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/xylometazoline/": [

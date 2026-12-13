@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Erdafitinib؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+2026-12-11 <span class="news-indication-tag">التهاب المفاصل</span> <span class="news-indication-tag">التهاب المفاصل الروماتويدي</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل الروماتويدي” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+---
 
 ### [انقطاع الطمث.. كيف تسد التكنولوجيا فجوة الرعاية الصحية للنساء؟ | CNN Arabic | CNN - CNN Arabic](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHJjSnphLXVkbHZjdjBJRGk4bFp5a1owS1gwSndmRUxnX2lIcTZkNF9kQUhxOUt2c0pMMXR5alI5SFB4UTlyZnNWdThRQU9ydy1xTUZOS1lvREdnbXV0TzIySlBBR3VfTjN1eFoyXzQxREFCeEZ0OXBDUExYTnptZWxCS0o5RmlwZ2lSLU1LaVRvN3VJSGc?oc=5)
 

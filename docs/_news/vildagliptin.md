@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Vildagliptin؟">
-يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>Vildagliptin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Vildagliptin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (25)
+## أخبار ذات صلة (26)
 
 ### [مفاجأة بشأن السكري.. جوافة الأناناس قد تخفض ضغط الدم](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZMmtWMXpLdml0QlVDNEw0eGs4bmtaOHBzWnhBOUxXdW03N3ItcnpVRWlscjd4V1Z6UzM4MmVjNTgtV2dXUmZMQU1DR05pNENVN1M5SdIBVEFVX3lxTE5yUU8wYk5ibGR1RllRTHFfbHBBN3RCS1gyUmIyVW15VGNabk9ER1k3YVVhLUtrUWg0blB0ZFVsRFVIbXN4YkNUOTZVZ0x6T3ZDaVlyNw?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [عكاظ](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZMmtWMXpLdml0QlVDNEw0eGs4bmtaOHBzWnhBOUxXdW03N3ItcnpVRWlscjd4V1Z6UzM4MmVjNTgtV2dXUmZMQU1DR05pNENVN1M5SdIBVEFVX3lxTE5yUU8wYk5ibGR1RllRTHFfbHBBN3RCS1gyUmIyVW15VGNabk9ER1k3YVVhLUtrUWg0blB0ZFVsRFVIbXN4YkNUOTZVZ0x6T3ZDaVlyNw?oc=5)
+
+---
+
+### [قد يتعرض مرضى السكري لكسور غير متوقعة في العظام إذا تجاهلوا هذه الأمور.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnN5aTJWdkd5TTYySDA1S3ROY1ItOVVqaW00X25ORk96WjVwMlNYZko4LW1idUhfYzVtX2pzdUpqcHVWQmluT3B2ME9IZzBIWWNTcHVTQlpPLUM2MWJZTUJidjM4S0w1U2xyVkd5VTNVazA5NzBsVXBTWGRnOC1ya2h3cDJlN0NrejZvSjVRRkNnZmREZ18wcnVvWU1uZEtjeEhpRENWZGE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnN5aTJWdkd5TTYySDA1S3ROY1ItOVVqaW00X25ORk96WjVwMlNYZko4LW1idUhfYzVtX2pzdUpqcHVWQmluT3B2ME9IZzBIWWNTcHVTQlpPLUM2MWJZTUJidjM4S0w1U2xyVkd5VTNVazA5NzBsVXBTWGRnOC1ya2h3cDJlN0NrejZvSjVRRkNnZmREZ18wcnVvWU1uZEtjeEhpRENWZGE?oc=5)
 
 ---
 

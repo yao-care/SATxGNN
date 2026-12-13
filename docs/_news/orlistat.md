@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Orlistat؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (11)
+
+### [«فاينانشال تايمز»: «أسترازينيكا» تسعى بقوة إلى شراء «ريذم» المتخصصة في أدوية السمنة - بوابة الوسط](https://news.google.com/rss/articles/CBMiREFVX3lxTE1jZXVNc3lDdmtRZ2hSZTJQb3ZHdnNoR3JaR1pSNHZIZHB5X2phTjE3U0tKSlU1Y2lac2F0TldOTUJhT3VZ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة الوسط](https://news.google.com/rss/articles/CBMiREFVX3lxTE1jZXVNc3lDdmtRZ2hSZTJQb3ZHdnNoR3JaR1pSNHZIZHB5X2phTjE3U0tKSlU1Y2lac2F0TldOTUJhT3VZ?oc=5)
+
+---
 
 ### [صحيفة: أسترازينيكا تقترب من شراء ريذم المنتجة لأدوية السمنة - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoNjJINHRvT21GZjFvdmtuR0JULVd1NjJkOWllemxaUnVMOVJQS0V3SlVJQUk3VUprbFFfbUFidWw3MUpMUy1yOVpHWFZKRm1XTGJNSFNn?oc=5)
 
@@ -42,6 +52,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoNjJINHRvT21GZjFvdmtuR0JULVd1NjJkOWllemxaUnVMOVJQS0V3SlVJQUk3VUprbFFfbUFidWw3MUpMUy1yOVpHWFZKRm1XTGJNSFNn?oc=5)
+
+---
+
+### [أسترازينيكا تقترب من الاستحواذ على شركة ريذم المتخصصة في أدوية السمنة بصفقة مليارية - جريدة القدس](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0Y0emRic2VyMFJua0xydWI5cmlGTGh2OFRCTDBLYmVObEFKQ3NGa2NlcGZUVW9zS2k1b3JuNUt1bnNLN3VYbzNoSGVaekZJaVhFZUZSR3M5QTNDZTVteW52LTljcUZmS0FoZnh5aC1iNE9CRGRWUm51U1pHTk9KdGxSYWpRWVZ4YUUyTE9kZ3E?oc=5)
+
+2026-12-13 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة القدس](https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ0Y0emRic2VyMFJua0xydWI5cmlGTGh2OFRCTDBLYmVObEFKQ3NGa2NlcGZUVW9zS2k1b3JuNUt1bnNLN3VYbzNoSGVaekZJaVhFZUZSR3M5QTNDZTVteW52LTljcUZmS0FoZnh5aC1iNE9CRGRWUm51U1pHTk9KdGxSYWpRWVZ4YUUyTE9kZ3E?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ioversol. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Ioversol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ioversol؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Ioversol</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Ioversol</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/ioversol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (9)
+
+### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+2026-12-11 <span class="news-indication-tag">التهاب المفاصل</span> <span class="news-indication-tag">التهاب المفاصل الروماتويدي</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل الروماتويدي” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+---
+
+### [أستاذ أمراض جلدية يكشف أحدث تطورات علاج الثعلبة ويحذر من عودة الإصابة - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWngtVkJTWno5UzRWbkQzbU02bTZKT2QzMGdXdFl3cnZhak5rdjNMTTZqMWJxMVdxc0liNUR4LTFfcGxGdXZUcGhWVXlaOXVqMktOSWZjUGswdkM1U3M0?oc=5)
+
+2026-12-08 <span class="news-indication-tag">الثعلبة</span>
+
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWngtVkJTWno5UzRWbkQzbU02bTZKT2QzMGdXdFl3cnZhak5rdjNMTTZqMWJxMVdxc0liNUR4LTFfcGxGdXZUcGhWVXlaOXVqMktOSWZjUGswdkM1U3M0?oc=5)
+
+---
+
+### [استاذ أمراض جلدية: علاجات حديثة أحدثت طفرة فى علاج الثعلبة.. والأزهر يوفرها مجانا - اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxNWUNJMXhSYzRoNmYyelhwdEFGdGtzLV9yYzBfRFM5UmNEdE1JQlRwN3RvM0Q0THlJS0lLeVJWX2FNSGpEN3c4R2JkLU5XRlk0SlBldFNEOS14SjdDeWJIOXZKcjJlb0NtNE5QVXNrRUp3Tlg0cm9NMmRRVHBxdXQ2NExlLVhDVzc1TUw5aXNHVG4wZmVjNUVmNGwyS05qTG9qc2JhZXlHbFBqQVhPSFp3STdZY0xzTDV2M2J2SWt6UzE4LXZfN1U0UE5MNzBnYXRueDMwOW1KVFlMNnY1MkxWWWpSdFdxZERSWEdfQTNpbHNnWUUxU3VPZ0wxZDdRWGNlM0xDMXN0Y0QxSUdGcldlMVEwd25wQ3NfMFpCb0RqX1RzbkMyNmozb3htRFBYdG9hRE92ZG9fQVlWOGhQQmNkRjY5cG1WZWpjeU5pTlMxaml5NlQ5V3RqWU9FR3hPR0JKamRIYkM5d2E1UHRtX2R1aV9lZGh0U0RhNkVfUG1BWXRzOUp0UWFiQjJRTjNiNWMtWUIxcnFtUC1Zb01PcE53aWlWY2VuTFdEU0tNblc4SWItcno1aWh4ZGdmRzB1R3pFNXFfdFZTdHc2UzcyTXVpQ0pfTjJpWURpNE9ONjI2eUlUdF82QmfSAeADQVVfeXFMTVI4Zmw0YWMxSC1kWXVBdV8yZGxXaTNQSDF3Y1Y1YzBLZWVlM1Y2VGlvcE96bTJkcmQ3NVZzbWhTUXZoZldvNkdOaFE1SW9wM1RYamVZaDNSLXdKNUdKM05UY3gzSHZfZ0lFSGdxdHdXSi1TQnFxak12Tlg3LWRnYUpFMS00djhSVk5IS3k4WGc2TWN6ZFJfRTNUUGpWNENGZTZabHgwaklnVkoxZWFmdTk5NUN5VDBDbm9rS3JNb29jQ19ZX1ViaUZyQkVCWFd0cHZtd3ZuMFc4TTBpZnptUl9iU0gyT3hPM1FaQXVyUTZoUVp3RUlvbUFaeEd4bVJGVVk3a05wMmVrSTcwTUF5eWNlZmRPSGRCeWFFQ1lBbmhLdWs2VUFvWHJVTE1TTWFoWjhFbnFSV3RIX2h3TU9vWV9palVlcjYwaFVWb1hzV3RYdHdEY0Y1UnF6cU13UUtxSkZfY3NSYkVOZWVRc2ZkcUx2TlpRY3NQOWFDSFpRSzc3MnFMWjBWMjZuU19KdEc4MC1OMDV4eXJhNnRuTEZmQUF4Wk12UENFOXRPaFBrbV9Gd3d2ZnVqRXUxZmhWTTYwNWxBU1ItNlk4R1hVcE10Q3dlOG9OUlI1Q0tPQy1qeWV5?oc=5)
+
+2026-12-08 <span class="news-indication-tag">الثعلبة</span>
+
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxNWUNJMXhSYzRoNmYyelhwdEFGdGtzLV9yYzBfRFM5UmNEdE1JQlRwN3RvM0Q0THlJS0lLeVJWX2FNSGpEN3c4R2JkLU5XRlk0SlBldFNEOS14SjdDeWJIOXZKcjJlb0NtNE5QVXNrRUp3Tlg0cm9NMmRRVHBxdXQ2NExlLVhDVzc1TUw5aXNHVG4wZmVjNUVmNGwyS05qTG9qc2JhZXlHbFBqQVhPSFp3STdZY0xzTDV2M2J2SWt6UzE4LXZfN1U0UE5MNzBnYXRueDMwOW1KVFlMNnY1MkxWWWpSdFdxZERSWEdfQTNpbHNnWUUxU3VPZ0wxZDdRWGNlM0xDMXN0Y0QxSUdGcldlMVEwd25wQ3NfMFpCb0RqX1RzbkMyNmozb3htRFBYdG9hRE92ZG9fQVlWOGhQQmNkRjY5cG1WZWpjeU5pTlMxaml5NlQ5V3RqWU9FR3hPR0JKamRIYkM5d2E1UHRtX2R1aV9lZGh0U0RhNkVfUG1BWXRzOUp0UWFiQjJRTjNiNWMtWUIxcnFtUC1Zb01PcE53aWlWY2VuTFdEU0tNblc4SWItcno1aWh4ZGdmRzB1R3pFNXFfdFZTdHc2UzcyTXVpQ0pfTjJpWURpNE9ONjI2eUlUdF82QmfSAeADQVVfeXFMTVI4Zmw0YWMxSC1kWXVBdV8yZGxXaTNQSDF3Y1Y1YzBLZWVlM1Y2VGlvcE96bTJkcmQ3NVZzbWhTUXZoZldvNkdOaFE1SW9wM1RYamVZaDNSLXdKNUdKM05UY3gzSHZfZ0lFSGdxdHdXSi1TQnFxak12Tlg3LWRnYUpFMS00djhSVk5IS3k4WGc2TWN6ZFJfRTNUUGpWNENGZTZabHgwaklnVkoxZWFmdTk5NUN5VDBDbm9rS3JNb29jQ19ZX1ViaUZyQkVCWFd0cHZtd3ZuMFc4TTBpZnptUl9iU0gyT3hPM1FaQXVyUTZoUVp3RUlvbUFaeEd4bVJGVVk3a05wMmVrSTcwTUF5eWNlZmRPSGRCeWFFQ1lBbmhLdWs2VUFvWHJVTE1TTWFoWjhFbnFSV3RIX2h3TU9vWV9palVlcjYwaFVWb1hzV3RYdHdEY0Y1UnF6cU13UUtxSkZfY3NSYkVOZWVRc2ZkcUx2TlpRY3NQOWFDSFpRSzc3MnFMWjBWMjZuU19KdEc4MC1OMDV4eXJhNnRuTEZmQUF4Wk12UENFOXRPaFBrbV9Gd3d2ZnVqRXUxZmhWTTYwNWxBU1ItNlk4R1hVcE10Q3dlOG9OUlI1Q0tPQy1qeWV5?oc=5)
+
+---
 
 ### [الصلع والشيب المبكر يرتبطان بأمراض القلب](https://news.google.com/rss/articles/CBMivgJBVV95cUxOTE9waTdHM3hxLVRnSGI1Vmg4Sm8tRDUzemVhQWRYR2FxTkdETkNUaUpsbGpWY0dxQnVTZW5nX2dTdVFpWnd1bkxLdGh1b3Q2dWhGR1E0RmxRQUNMRVphYU9hekNlRkpmcHNVcU9vZjNfU1lRdVhOOU15RGVNWERYeF91UjBUcEV6WDVvc1RvTkM5eUhTcFVoUEJrV0lUN2JEU2hzbkpVaTQ4dUNfbjR3MGlaOUVndTVvTUZpOW12d0lTM3lkSEdqU0RTUmJYemhhOHItQzNyQ3ZWMU9GbTB1S1FiZlFYNVZnY2xxeVZHbUhINjdmOUNtM2J5clpMUUppX0xqOWt6WGEwMEZna3BmT3psNGVVd1ZETFNILW45djhzRWJ6N01Bd3psbWY5VGRoMlZXWnZIcmFvSlRsUEE?oc=5)
 

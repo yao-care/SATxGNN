@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Milrinone. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/milrinone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Milrinone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Milrinone؟">
-يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Milrinone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Milrinone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/milrinone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (19)
+## أخبار ذات صلة (21)
 
 ### [محافظ الدرعية يستقبل سفير مملكة البحرين لدى المملكة العربية السعودية الشقيقة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
 
@@ -70,6 +70,26 @@ last_modified_at: 2026-12-09
 <span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVRiU1ZzQjN0amYwRXM3N1ZUdWJlSk1YMHZCYzFiTkRKZVJkVkdrZnJsbS1NbkFLejdYWnpsQUFySE1TZmQ1WTBWQVIxMXQ1MjNqUFliWXJZbFMxTFZqZG1OQ1h1YVprNUlxaHg5ckRCeGFOeVJubjRIdl9WaWsyNFZBU0I0WjdMR2FEc1pLSkFmQktYSVlvMXRIQmpheHJWR1ppVHhWRkxKQQ?oc=5)
+
+---
+
+### [أستاذ أمراض جلدية يكشف أحدث تطورات علاج الثعلبة ويحذر من عودة الإصابة - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWngtVkJTWno5UzRWbkQzbU02bTZKT2QzMGdXdFl3cnZhak5rdjNMTTZqMWJxMVdxc0liNUR4LTFfcGxGdXZUcGhWVXlaOXVqMktOSWZjUGswdkM1U3M0?oc=5)
+
+2026-12-08 <span class="news-indication-tag">الثعلبة</span>
+
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWngtVkJTWno5UzRWbkQzbU02bTZKT2QzMGdXdFl3cnZhak5rdjNMTTZqMWJxMVdxc0liNUR4LTFfcGxGdXZUcGhWVXlaOXVqMktOSWZjUGswdkM1U3M0?oc=5)
+
+---
+
+### [استاذ أمراض جلدية: علاجات حديثة أحدثت طفرة فى علاج الثعلبة.. والأزهر يوفرها مجانا - اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxNWUNJMXhSYzRoNmYyelhwdEFGdGtzLV9yYzBfRFM5UmNEdE1JQlRwN3RvM0Q0THlJS0lLeVJWX2FNSGpEN3c4R2JkLU5XRlk0SlBldFNEOS14SjdDeWJIOXZKcjJlb0NtNE5QVXNrRUp3Tlg0cm9NMmRRVHBxdXQ2NExlLVhDVzc1TUw5aXNHVG4wZmVjNUVmNGwyS05qTG9qc2JhZXlHbFBqQVhPSFp3STdZY0xzTDV2M2J2SWt6UzE4LXZfN1U0UE5MNzBnYXRueDMwOW1KVFlMNnY1MkxWWWpSdFdxZERSWEdfQTNpbHNnWUUxU3VPZ0wxZDdRWGNlM0xDMXN0Y0QxSUdGcldlMVEwd25wQ3NfMFpCb0RqX1RzbkMyNmozb3htRFBYdG9hRE92ZG9fQVlWOGhQQmNkRjY5cG1WZWpjeU5pTlMxaml5NlQ5V3RqWU9FR3hPR0JKamRIYkM5d2E1UHRtX2R1aV9lZGh0U0RhNkVfUG1BWXRzOUp0UWFiQjJRTjNiNWMtWUIxcnFtUC1Zb01PcE53aWlWY2VuTFdEU0tNblc4SWItcno1aWh4ZGdmRzB1R3pFNXFfdFZTdHc2UzcyTXVpQ0pfTjJpWURpNE9ONjI2eUlUdF82QmfSAeADQVVfeXFMTVI4Zmw0YWMxSC1kWXVBdV8yZGxXaTNQSDF3Y1Y1YzBLZWVlM1Y2VGlvcE96bTJkcmQ3NVZzbWhTUXZoZldvNkdOaFE1SW9wM1RYamVZaDNSLXdKNUdKM05UY3gzSHZfZ0lFSGdxdHdXSi1TQnFxak12Tlg3LWRnYUpFMS00djhSVk5IS3k4WGc2TWN6ZFJfRTNUUGpWNENGZTZabHgwaklnVkoxZWFmdTk5NUN5VDBDbm9rS3JNb29jQ19ZX1ViaUZyQkVCWFd0cHZtd3ZuMFc4TTBpZnptUl9iU0gyT3hPM1FaQXVyUTZoUVp3RUlvbUFaeEd4bVJGVVk3a05wMmVrSTcwTUF5eWNlZmRPSGRCeWFFQ1lBbmhLdWs2VUFvWHJVTE1TTWFoWjhFbnFSV3RIX2h3TU9vWV9palVlcjYwaFVWb1hzV3RYdHdEY0Y1UnF6cU13UUtxSkZfY3NSYkVOZWVRc2ZkcUx2TlpRY3NQOWFDSFpRSzc3MnFMWjBWMjZuU19KdEc4MC1OMDV4eXJhNnRuTEZmQUF4Wk12UENFOXRPaFBrbV9Gd3d2ZnVqRXUxZmhWTTYwNWxBU1ItNlk4R1hVcE10Q3dlOG9OUlI1Q0tPQy1qeWV5?oc=5)
+
+2026-12-08 <span class="news-indication-tag">الثعلبة</span>
+
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxNWUNJMXhSYzRoNmYyelhwdEFGdGtzLV9yYzBfRFM5UmNEdE1JQlRwN3RvM0Q0THlJS0lLeVJWX2FNSGpEN3c4R2JkLU5XRlk0SlBldFNEOS14SjdDeWJIOXZKcjJlb0NtNE5QVXNrRUp3Tlg0cm9NMmRRVHBxdXQ2NExlLVhDVzc1TUw5aXNHVG4wZmVjNUVmNGwyS05qTG9qc2JhZXlHbFBqQVhPSFp3STdZY0xzTDV2M2J2SWt6UzE4LXZfN1U0UE5MNzBnYXRueDMwOW1KVFlMNnY1MkxWWWpSdFdxZERSWEdfQTNpbHNnWUUxU3VPZ0wxZDdRWGNlM0xDMXN0Y0QxSUdGcldlMVEwd25wQ3NfMFpCb0RqX1RzbkMyNmozb3htRFBYdG9hRE92ZG9fQVlWOGhQQmNkRjY5cG1WZWpjeU5pTlMxaml5NlQ5V3RqWU9FR3hPR0JKamRIYkM5d2E1UHRtX2R1aV9lZGh0U0RhNkVfUG1BWXRzOUp0UWFiQjJRTjNiNWMtWUIxcnFtUC1Zb01PcE53aWlWY2VuTFdEU0tNblc4SWItcno1aWh4ZGdmRzB1R3pFNXFfdFZTdHc2UzcyTXVpQ0pfTjJpWURpNE9ONjI2eUlUdF82QmfSAeADQVVfeXFMTVI4Zmw0YWMxSC1kWXVBdV8yZGxXaTNQSDF3Y1Y1YzBLZWVlM1Y2VGlvcE96bTJkcmQ3NVZzbWhTUXZoZldvNkdOaFE1SW9wM1RYamVZaDNSLXdKNUdKM05UY3gzSHZfZ0lFSGdxdHdXSi1TQnFxak12Tlg3LWRnYUpFMS00djhSVk5IS3k4WGc2TWN6ZFJfRTNUUGpWNENGZTZabHgwaklnVkoxZWFmdTk5NUN5VDBDbm9rS3JNb29jQ19ZX1ViaUZyQkVCWFd0cHZtd3ZuMFc4TTBpZnptUl9iU0gyT3hPM1FaQXVyUTZoUVp3RUlvbUFaeEd4bVJGVVk3a05wMmVrSTcwTUF5eWNlZmRPSGRCeWFFQ1lBbmhLdWs2VUFvWHJVTE1TTWFoWjhFbnFSV3RIX2h3TU9vWV9palVlcjYwaFVWb1hzV3RYdHdEY0Y1UnF6cU13UUtxSkZfY3NSYkVOZWVRc2ZkcUx2TlpRY3NQOWFDSFpRSzc3MnFMWjBWMjZuU19KdEc4MC1OMDV4eXJhNnRuTEZmQUF4Wk12UENFOXRPaFBrbV9Gd3d2ZnVqRXUxZmhWTTYwNWxBU1ItNlk4R1hVcE10Q3dlOG9OUlI1Q0tPQy1qeWV5?oc=5)
 
 ---
 

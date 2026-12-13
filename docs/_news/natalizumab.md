@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Natalizumab. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/natalizumab/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Natalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Natalizumab؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Natalizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Natalizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/natalizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [قد يزيد التدخين من خطر الإصابة بمرض الصدفية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → داعي الاستعمال المتوقع «الصدفية (psoriasis)» (L5)</span>
+
+المصدر: [Tobaksfakta](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
+
+---
 
 ### [دراسة أمريكية تكشف علاقة محتملة بين زيوت الطبخ وإثارة حكّة الصدفية والأكزيما - صحيفة المرصد](https://news.google.com/rss/articles/CBMisAVBVV95cUxQMUlGbmxIMkZwaUdOVmlTcDNMV1Y1YWl4bGZrUFpDTHJxUXZHZmtIN0JfRVpwZ1o0Wk9LS3BQWTg3Z3J3TjV2QzFINmNVZ0dmZmFNWmxFRVd4Mkd2WXdIbVVyM2NlSXNtcUwxYkRieEhkYTlIVWk3M2VndVFaLWM2YTN1SmI5MzJxTkViWVZ2cG5xZzVyajB6UU9iZ1FfOEVJa0phSjVsWkxmUWNBYzVIeUgtVVBjekd3QnZSQV9GX1J5Zlc3ZkhFc2N2YW55VkVUWTBwQzVkdWhUNDktUGo4NDREc2FDQXlySVBZY2lKSmVfdzRIcndZUUVTcGh0ZzhpeDJSMEdoMkZfWHRLazdqMkExeUhQV0NPVUI4VmZQaVdHYk5adExJZ1Z4ZHhzRHhvRXUwbXFwZlY2TllCazVkZzB3NFdram9iWXBkUGVETFZNOEViTkVONXNTUFRZMWpVeG4wNnl1Y0t6ajNTSWF4cmtiRFkzR0hXbEUwRlIyOFNUM0VGamRTSXNRMjlCelNBdXR6bzNyS1ZvOUkyczNVcG1XNzNkekZ1SDNlNzRKYkk1b2JrckZSQ0g1TUxtMVRvQk92WHRWUjM5X01xLWxCUVJiMGJLcUhwelZhRkxfYWFnc3RxSHJENGp3N2dZOUVkNVdWQkJNX2pDdmZrWU9VY3pYX3ZISG9JNkQ2aGdBUkFFd2hXcDV6a1Y5ZFVoRGhZek9MbkgtTWprRE5vQ21LQ1JtR1B5Y3MyTzJNZWZiVkd5X09GdUZnT0xUaWZxNWRGcEp4NXpESWFZdDB3b0NvalF5bTVQbkIxaDM2UVVMcThhVjRFc0R1TlNRM1Z0Wmk4SnNUMGhRdFpHV2M2X05NLW5VNm5xbGFqcEJiMUZ1cW1VQTZGNjBudjBmSVh4S0h5?oc=5)
 

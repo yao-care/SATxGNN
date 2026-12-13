@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الصدفية (psoriasis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الصدفية (psoriasis). 3 خبرًا، 6 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الصدفية (psoriasis). 4 خبرًا، 6 من الأدوية ذات الصلة."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن الصدفية (psoriasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الصدفية (psoriasis)؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>الصدفية (psoriasis)</strong> و6 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الصدفية (psoriasis)</strong> و6 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [قد يزيد التدخين من خطر الإصابة بمرض الصدفية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
+
+2026-12-10
+
+المصدر: [Tobaksfakta](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
+
+---
 
 ### [دراسة أمريكية تكشف علاقة محتملة بين زيوت الطبخ وإثارة حكّة الصدفية والأكزيما - صحيفة المرصد](https://news.google.com/rss/articles/CBMisAVBVV95cUxQMUlGbmxIMkZwaUdOVmlTcDNMV1Y1YWl4bGZrUFpDTHJxUXZHZmtIN0JfRVpwZ1o0Wk9LS3BQWTg3Z3J3TjV2QzFINmNVZ0dmZmFNWmxFRVd4Mkd2WXdIbVVyM2NlSXNtcUwxYkRieEhkYTlIVWk3M2VndVFaLWM2YTN1SmI5MzJxTkViWVZ2cG5xZzVyajB6UU9iZ1FfOEVJa0phSjVsWkxmUWNBYzVIeUgtVVBjekd3QnZSQV9GX1J5Zlc3ZkhFc2N2YW55VkVUWTBwQzVkdWhUNDktUGo4NDREc2FDQXlySVBZY2lKSmVfdzRIcndZUUVTcGh0ZzhpeDJSMEdoMkZfWHRLazdqMkExeUhQV0NPVUI4VmZQaVdHYk5adExJZ1Z4ZHhzRHhvRXUwbXFwZlY2TllCazVkZzB3NFdram9iWXBkUGVETFZNOEViTkVONXNTUFRZMWpVeG4wNnl1Y0t6ajNTSWF4cmtiRFkzR0hXbEUwRlIyOFNUM0VGamRTSXNRMjlCelNBdXR6bzNyS1ZvOUkyczNVcG1XNzNkekZ1SDNlNzRKYkk1b2JrckZSQ0g1TUxtMVRvQk92WHRWUjM5X01xLWxCUVJiMGJLcUhwelZhRkxfYWFnc3RxSHJENGp3N2dZOUVkNVdWQkJNX2pDdmZrWU9VY3pYX3ZISG9JNkQ2aGdBUkFFd2hXcDV6a1Y5ZFVoRGhZek9MbkgtTWprRE5vQ21LQ1JtR1B5Y3MyTzJNZWZiVkd5X09GdUZnT0xUaWZxNWRGcEp4NXpESWFZdDB3b0NvalF5bTVQbkIxaDM2UVVMcThhVjRFc0R1TlNRM1Z0Wmk4SnNUMGhRdFpHV2M2X05NLW5VNm5xbGFqcEJiMUZ1cW1VQTZGNjBudjBmSVh4S0h5?oc=5)
 
