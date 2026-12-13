@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن داء الملوك (gout)"
+title: "أخبار عن النقرس (gout)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن داء الملوك (gout). 3 خبرًا، 11 من الأدوية ذات الصلة."
+description: "أخبار صحية عن النقرس (gout). 7 خبرًا، 11 من الأدوية ذات الصلة."
 permalink: /news/gout/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
-# أخبار عن داء الملوك (gout)
+# أخبار عن النقرس (gout)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ داء الملوك (gout)؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>داء الملوك (gout)</strong> و11 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ النقرس (gout)؟">
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>النقرس (gout)</strong> و11 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «داء الملوك» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «النقرس» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -47,13 +47,45 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (7)
+
+### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة للعلاج الذاتي.](https://news.google.com/rss/articles/CBMimwFBVV95cUxORDRnVzFjWk9TZFdEZW9INHhPbE1JMkQ5bC0wc012NU0wbklrUGIwS3kzZ1J2eDVIcnlWR20zWUhCOVdsU1J3MkZqUDRJeFhDR2RyblBPYWNxVmZZT2dvWWhoYmk0ZGQ0MC1wYmZhSHFWTWtwbExOc3pCY3BqcVFPNjJyRjBFQjRSdnA4Ym9HRU1MdUtnc0I5NElrbw?oc=5)
+
+2026-12-12
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxORDRnVzFjWk9TZFdEZW9INHhPbE1JMkQ5bC0wc012NU0wbklrUGIwS3kzZ1J2eDVIcnlWR20zWUhCOVdsU1J3MkZqUDRJeFhDR2RyblBPYWNxVmZZT2dvWWhoYmk0ZGQ0MC1wYmZhSHFWTWtwbExOc3pCY3BqcVFPNjJyRjBFQjRSdnA4Ym9HRU1MdUtnc0I5NElrbw?oc=5)
+
+---
+
+### [تشوهت اليدان والقدمان بعد 10 سنوات من تناول دواء النقرس التقليدي الذي تم شراؤه عبر الإنترنت.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkswTkx0c2dfUHNvdkVJRmlLeWNrWnRJckQzcmhSSDJmcHRDZ2k0bW5Mb05JRnVJNFJTb2diQmxfLUdRdUN1WWt0ejlpendTNjlyenRyRkxpWGpqN0I0TEUwNFYwWWQxb1lXUTVtWjJtM3BwWU04S1lyVTFfWXZfWmJWWHN3c3dKRjk4aFFZbWNzUDhla0ZHeHcxNEQ?oc=5)
+
+2026-12-11
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNMkswTkx0c2dfUHNvdkVJRmlLeWNrWnRJckQzcmhSSDJmcHRDZ2k0bW5Mb05JRnVJNFJTb2diQmxfLUdRdUN1WWt0ejlpendTNjlyenRyRkxpWGpqN0I0TEUwNFYwWWQxb1lXUTVtWjJtM3BwWU04S1lyVTFfWXZfWmJWWHN3c3dKRjk4aFFZbWNzUDhla0ZHeHcxNEQ?oc=5)
+
+---
+
+### [تحذيرات طبية: الإفراط في الفواكه والتمر والعسل قد يزيد خطر النقرس](https://news.google.com/rss/articles/CBMiREFVX3lxTFBrMktPYzd2emZtZWtURXJtbm1PVHRpQS15YUl6THU3NGZaaGY2Wmo2bFFXZFhRbzRTYTBURWNkSndJQzdQ?oc=5)
+
+2026-12-10
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTFBrMktPYzd2emZtZWtURXJtbm1PVHRpQS15YUl6THU3NGZaaGY2Wmo2bFFXZFhRbzRTYTBURWNkSndJQzdQ?oc=5)
+
+---
 
 ### [«داء الملوك» يعود للانتشار... ما أعراضه ومحفزاته؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
 
 2026-12-08
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
+
+---
+
+### [تحذير طبي: الفواكه والتمر والعسل قد تحفز النقرس… - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIUzBpV3ZmNXNvcjBuYmtLQXpPNW5lanJvTkxoS2JoSld4ZmxuRFAxSWZvSkQzUzFfNmJOUVZjN1JCaElPOENJc1QxejRSLWQ3RGxj?oc=5)
+
+2026-12-08
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIUzBpV3ZmNXNvcjBuYmtLQXpPNW5lanJvTkxoS2JoSld4ZmxuRFAxSWZvSkQzUzFfNmJOUVZjN1JCaElPOENJc1QxejRSLWQ3RGxj?oc=5)
 
 ---
 

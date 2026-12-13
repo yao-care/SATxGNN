@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cabazitaxel. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Cabazitaxel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cabazitaxel؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Cabazitaxel</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Cabazitaxel</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [يعالج أخطر سرطانات الأطفال.. لقاح تجريبي بتقنية mRNA يقلّص الورم الأرومي العصبي بـ 70% - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GVTJXVFVBZ1VBVkprNXQ1UDVVOXo4MWkwd2hjZXFnZnFEZDdsQ3RHYk5TNWxrY2VSek5aanJja1hTamNnU3c0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">الورم الأرومي العصبي</span>
+
+<span class="news-basis">الصلة: “الورم الأرومي العصبي” → داعي الاستعمال المتوقع «الورم الأرومي العصبي (neuroblastoma)» (L5)</span>
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GVTJXVFVBZ1VBVkprNXQ1UDVVOXo4MWkwd2hjZXFnZnFEZDdsQ3RHYk5TNWxrY2VSek5aanJja1hTamNnU3c0?oc=5)
+
+---
 
 ### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Zanubrutinib. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/zanubrutinib/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Zanubrutinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Zanubrutinib؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Zanubrutinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Zanubrutinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/zanubrutinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [يعالج أخطر سرطانات الأطفال.. لقاح تجريبي بتقنية mRNA يقلّص الورم الأرومي العصبي بـ 70% - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GVTJXVFVBZ1VBVkprNXQ1UDVVOXo4MWkwd2hjZXFnZnFEZDdsQ3RHYk5TNWxrY2VSek5aanJja1hTamNnU3c0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">الورم الأرومي العصبي</span>
+
+<span class="news-basis">الصلة: “الورم الأرومي العصبي” → داعي الاستعمال المتوقع «الورم الأرومي العصبي (neuroblastoma)» (L5)</span>
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GVTJXVFVBZ1VBVkprNXQ1UDVVOXo4MWkwd2hjZXFnZnFEZDdsQ3RHYk5TNWxrY2VSek5aanJja1hTamNnU3c0?oc=5)
+
+---
 
 ### ["نيتشر" تكتشف بدايات ابيضاض الدم النقوي قبل 50 عاماً من التشخيص](https://news.google.com/rss/articles/CBMiREFVX3lxTE5sMGl0S3VoVHZOOTV2UW5Cc0VJd2dlUWV3dW8zUk9hWDQ0dDBHcHhFMERwREFpSkdSZk9udHktb1JZWWsz?oc=5)
 

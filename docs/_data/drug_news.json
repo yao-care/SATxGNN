@@ -70,12 +70,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "أخبار عن Allopurinol",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن داء الملوك (gout)",
-      "count": 3
+      "title": "أخبار عن النقرس (gout)",
+      "count": 7
     }
   ],
   "/drugs/amikacin/": [
@@ -111,12 +111,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "أخبار عن Amiodarone",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن داء الملوك (gout)",
-      "count": 3
+      "title": "أخبار عن النقرس (gout)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -189,6 +189,18 @@
       "count": 1
     }
   ],
+  "/drugs/anastrozole/": [
+    {
+      "url": "/news/anastrozole/",
+      "title": "أخبار عن Anastrozole",
+      "count": 1
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "أخبار عن الورم الأرومي العصبي (neuroblastoma)",
+      "count": 1
+    }
+  ],
   "/drugs/apixaban/": [
     {
       "url": "/news/apixaban/",
@@ -224,12 +236,12 @@
     {
       "url": "/news/articaine/",
       "title": "أخبار عن Articaine",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن داء الملوك (gout)",
-      "count": 3
+      "title": "أخبار عن النقرس (gout)",
+      "count": 7
     }
   ],
   "/drugs/atorvastatin/": [
@@ -419,12 +431,12 @@
     {
       "url": "/news/bosentan/",
       "title": "أخبار عن Bosentan",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن داء الملوك (gout)",
-      "count": 3
+      "title": "أخبار عن النقرس (gout)",
+      "count": 7
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -508,6 +520,11 @@
     {
       "url": "/news/cabazitaxel/",
       "title": "أخبار عن Cabazitaxel",
+      "count": 2
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "أخبار عن الورم الأرومي العصبي (neuroblastoma)",
       "count": 1
     },
     {
@@ -568,24 +585,24 @@
     {
       "url": "/news/caplacizumab/",
       "title": "أخبار عن Caplacizumab",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/hemophilia/",
-      "title": "أخبار عن الهيموفيليا (hemophilia)",
-      "count": 8
+      "title": "أخبار عن الناعور (hemophilia)",
+      "count": 13
     }
   ],
   "/drugs/carbocisteine/": [
     {
       "url": "/news/carbocisteine/",
       "title": "أخبار عن Carbocisteine",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن داء الملوك (gout)",
-      "count": 3
+      "title": "أخبار عن النقرس (gout)",
+      "count": 7
     }
   ],
   "/drugs/carfilzomib/": [
@@ -628,12 +645,12 @@
     {
       "url": "/news/cefoperazone/",
       "title": "أخبار عن Cefoperazone",
-      "count": 5
+      "count": 9
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن داء الملوك (gout)",
-      "count": 3
+      "title": "أخبار عن النقرس (gout)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -833,6 +850,11 @@
     {
       "url": "/news/clofarabine/",
       "title": "أخبار عن Clofarabine",
+      "count": 2
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "أخبار عن الورم الأرومي العصبي (neuroblastoma)",
       "count": 1
     },
     {
@@ -845,12 +867,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "أخبار عن Clofazimine",
-      "count": 15
+      "count": 21
     },
     {
       "url": "/news/malaria/",
       "title": "أخبار عن الملاريا (malaria)",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/leprosy/",
@@ -925,12 +947,12 @@
     {
       "url": "/news/colchicine/",
       "title": "أخبار عن Colchicine",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن داء الملوك (gout)",
-      "count": 3
+      "title": "أخبار عن النقرس (gout)",
+      "count": 7
     }
   ],
   "/drugs/cyclopentolate/": [
@@ -977,6 +999,11 @@
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "أخبار عن الورم الأرومي العصبي (neuroblastoma)",
+      "count": 1
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -1029,12 +1056,12 @@
     {
       "url": "/news/daptomycin/",
       "title": "أخبار عن Daptomycin",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن داء الملوك (gout)",
-      "count": 3
+      "title": "أخبار عن النقرس (gout)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1078,6 +1105,11 @@
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "أخبار عن الورم الأرومي العصبي (neuroblastoma)",
+      "count": 1
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -1672,6 +1704,18 @@
       "count": 1
     }
   ],
+  "/drugs/filgrastim/": [
+    {
+      "url": "/news/filgrastim/",
+      "title": "أخبار عن Filgrastim",
+      "count": 1
+    },
+    {
+      "url": "/news/c1-inhibitor-deficiency/",
+      "title": "أخبار عن الوذمة الوعائية الوراثية (c1 inhibitor deficiency)",
+      "count": 1
+    }
+  ],
   "/drugs/flucloxacillin/": [
     {
       "url": "/news/flucloxacillin/",
@@ -1901,6 +1945,18 @@
       "count": 3
     }
   ],
+  "/drugs/granisetron/": [
+    {
+      "url": "/news/granisetron/",
+      "title": "أخبار عن Granisetron",
+      "count": 1
+    },
+    {
+      "url": "/news/angioedema/",
+      "title": "أخبار عن الوذمة الوعائية (angioedema)",
+      "count": 1
+    }
+  ],
   "/drugs/grazoprevir/": [
     {
       "url": "/news/grazoprevir/",
@@ -2016,12 +2072,12 @@
     {
       "url": "/news/hymecromone/",
       "title": "أخبار عن Hymecromone",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن داء الملوك (gout)",
-      "count": 3
+      "title": "أخبار عن النقرس (gout)",
+      "count": 7
     },
     {
       "url": "/news/type-1-diabetes-mellitus/",
@@ -2825,16 +2881,28 @@
       "count": 1
     }
   ],
+  "/drugs/nitisinone/": [
+    {
+      "url": "/news/nitisinone/",
+      "title": "أخبار عن Nitisinone",
+      "count": 1
+    },
+    {
+      "url": "/news/c1-inhibitor-deficiency/",
+      "title": "أخبار عن الوذمة الوعائية الوراثية (c1 inhibitor deficiency)",
+      "count": 1
+    }
+  ],
   "/drugs/nitrofurantoin/": [
     {
       "url": "/news/nitrofurantoin/",
       "title": "أخبار عن Nitrofurantoin",
-      "count": 4
+      "count": 8
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن داء الملوك (gout)",
-      "count": 3
+      "title": "أخبار عن النقرس (gout)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3281,12 +3349,12 @@
     {
       "url": "/news/quinidine/",
       "title": "أخبار عن Quinidine",
-      "count": 14
+      "count": 20
     },
     {
       "url": "/news/malaria/",
       "title": "أخبار عن الملاريا (malaria)",
-      "count": 14
+      "count": 20
     }
   ],
   "/drugs/raloxifene/": [
@@ -3416,19 +3484,19 @@
   ],
   "/drugs/rivaroxaban/": [
     {
+      "url": "/news/rivaroxaban/",
+      "title": "أخبار عن Rivaroxaban",
+      "count": 8
+    },
+    {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 8
     },
     {
-      "url": "/news/rivaroxaban/",
-      "title": "أخبار عن Rivaroxaban",
-      "count": 4
-    },
-    {
       "url": "/news/gout/",
-      "title": "أخبار عن داء الملوك (gout)",
-      "count": 3
+      "title": "أخبار عن النقرس (gout)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4170,6 +4238,30 @@
       "count": 24
     }
   ],
+  "/drugs/vinblastine/": [
+    {
+      "url": "/news/vinblastine/",
+      "title": "أخبار عن Vinblastine",
+      "count": 1
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "أخبار عن الورم الأرومي العصبي (neuroblastoma)",
+      "count": 1
+    }
+  ],
+  "/drugs/vindesine/": [
+    {
+      "url": "/news/vindesine/",
+      "title": "أخبار عن Vindesine",
+      "count": 1
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "أخبار عن الورم الأرومي العصبي (neuroblastoma)",
+      "count": 1
+    }
+  ],
   "/drugs/vinorelbine/": [
     {
       "url": "/news/vinorelbine/",
@@ -4229,6 +4321,11 @@
     {
       "url": "/news/zanubrutinib/",
       "title": "أخبار عن Zanubrutinib",
+      "count": 2
+    },
+    {
+      "url": "/news/neuroblastoma/",
+      "title": "أخبار عن الورم الأرومي العصبي (neuroblastoma)",
       "count": 1
     },
     {
