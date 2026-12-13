@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Oxymetazoline. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/oxymetazoline/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Oxymetazoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Oxymetazoline؟">
-يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>Oxymetazoline</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>40 خبرًا</strong> عن <strong>Oxymetazoline</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,97 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/oxymetazoline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (31)
+## أخبار ذات صلة (40)
+
+### [التأمين الصحي يقدم 6 نصائح لحماية كبار السن من مضاعفات البرد الشديد - اليوم السابع](https://news.google.com/rss/articles/CBMiyANBVV95cUxPMG5BOTZxU3cyTXdCb0VLSlRqRmhzeTBfYWNZUFN1cEtLSjB4aTdfdFRtR05FQ1JOOGh0aFRVQllVQ1hyVGRCcEZIY3JCcWZXU1J5eVg1ODZvM0xaSVlRdGNnLVpuVjJFR281aHpPM0JlSF9MWVpORDRsVi1VX0F1YXBUN3Fndm1kMlQ3R2pMSkQybDkxaC1vbzdiRDJmUFk1dlN0ZWVrQ191UUFMUUR2Sm9IbF95M1FtYmFRejJjVmtqQWlxazVjNWIzVWxBYndYam1TZnhuVnhBZ2ZsblNKVHpTdzNXYVFkRVZWLXhJQ0YxOFljTXJVWkpWQ0RESG5wYkhTY1JsQ1hUWEd0ck9hcUtaLWhab2lwRXRrTlhibHBiTjEtcGRQOHRYQUNMZ09OUHZDbmIzN2lYdDZQbUVSWndXZGxaVXJYbWl3MmxtNlJ0RjVHZEc0ZzN0MnVLRGhmdjBqU0xqSVk1OWpwbHVxdWRUOXRuZDl5NUxhSDJSX09HTDQtQjZHY3UwYVJEYkV2dW5CUmNEZFgyU0IzRDZjMEgwRk5lS1ZMYlJ3VkVGeVVYOFR0V29mNWlYczdrUnFrQ1ZKdkM5ZG_SAcMDQVVfeXFMTzFxakd6OWk4NmZuaTJjcjZJSmE1ckFFRTczV2pURFMwX3JOX1Q2WXJ1Wk9ELXRwQ0RYVHBiWnZFcTlTRFRXTVFubHJjMnZUcDBTaG5DdXVENFNCdGhhbGN3elBxSUVEU0JCdUJGaFozSXhyYUZzQ0pYb3ZlNzlyZzZoV3JjLVc0X2gyblR0QkI4UTgyR0tNRHhSRG8zeldxTVdCN0VEV19sRGtnVlljY3kyLVd6cUM4WmRxUDB3VkNIREJWb1hYVnc1OHc0bm1TTktzNl9INHNNdmtuWlducmF4TDY5Z0YxVTk0alVlekpRMFJqNzVsMDFxTkhOZ0xpeHh4U1oweWQ4bUtEcDBLT0x1RE5hQ1dZTU1WNXVyTldza3JjNmhKU3lQSHVoWU5WS3lMbWFnN0lMUjVWaFgyYnlhXy1mY0hNZldsbXpza1FURFJTSmNIS0tQM3lnTkhKWXJNOEh0dXR4Z2cxSFNxdTFaNVpzWlJFeWlfTGtzcU1HNDg3ZXQ1eEZzUnhzQVRXTzhOVWFjejRsV3NoZ25jbUlQLS1ZeXAxeHA1VlF5YWxBRnpPbGQ0anBGUUdrcFFUTEV2SQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMiyANBVV95cUxPMG5BOTZxU3cyTXdCb0VLSlRqRmhzeTBfYWNZUFN1cEtLSjB4aTdfdFRtR05FQ1JOOGh0aFRVQllVQ1hyVGRCcEZIY3JCcWZXU1J5eVg1ODZvM0xaSVlRdGNnLVpuVjJFR281aHpPM0JlSF9MWVpORDRsVi1VX0F1YXBUN3Fndm1kMlQ3R2pMSkQybDkxaC1vbzdiRDJmUFk1dlN0ZWVrQ191UUFMUUR2Sm9IbF95M1FtYmFRejJjVmtqQWlxazVjNWIzVWxBYndYam1TZnhuVnhBZ2ZsblNKVHpTdzNXYVFkRVZWLXhJQ0YxOFljTXJVWkpWQ0RESG5wYkhTY1JsQ1hUWEd0ck9hcUtaLWhab2lwRXRrTlhibHBiTjEtcGRQOHRYQUNMZ09OUHZDbmIzN2lYdDZQbUVSWndXZGxaVXJYbWl3MmxtNlJ0RjVHZEc0ZzN0MnVLRGhmdjBqU0xqSVk1OWpwbHVxdWRUOXRuZDl5NUxhSDJSX09HTDQtQjZHY3UwYVJEYkV2dW5CUmNEZFgyU0IzRDZjMEgwRk5lS1ZMYlJ3VkVGeVVYOFR0V29mNWlYczdrUnFrQ1ZKdkM5ZG_SAcMDQVVfeXFMTzFxakd6OWk4NmZuaTJjcjZJSmE1ckFFRTczV2pURFMwX3JOX1Q2WXJ1Wk9ELXRwQ0RYVHBiWnZFcTlTRFRXTVFubHJjMnZUcDBTaG5DdXVENFNCdGhhbGN3elBxSUVEU0JCdUJGaFozSXhyYUZzQ0pYb3ZlNzlyZzZoV3JjLVc0X2gyblR0QkI4UTgyR0tNRHhSRG8zeldxTVdCN0VEV19sRGtnVlljY3kyLVd6cUM4WmRxUDB3VkNIREJWb1hYVnc1OHc0bm1TTktzNl9INHNNdmtuWlducmF4TDY5Z0YxVTk0alVlekpRMFJqNzVsMDFxTkhOZ0xpeHh4U1oweWQ4bUtEcDBLT0x1RE5hQ1dZTU1WNXVyTldza3JjNmhKU3lQSHVoWU5WS3lMbWFnN0lMUjVWaFgyYnlhXy1mY0hNZldsbXpza1FURFJTSmNIS0tQM3lnTkhKWXJNOEh0dXR4Z2cxSFNxdTFaNVpzWlJFeWlfTGtzcU1HNDg3ZXQ1eEZzUnhzQVRXTzhOVWFjejRsV3NoZ25jbUlQLS1ZeXAxeHA1VlF5YWxBRnpPbGQ0anBGUUdrcFFUTEV2SQ?oc=5)
+
+---
+
+### [منخفض جوي بارد يضرب البلاد.. كيف تحمي طفلك من دور البرد والإنفلونزا؟](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fTXRPcndKc2FiRTl0UjB5cXFOSGRLWjdoMDJDQzdZNE9iMmg3RFJabGRUWFdwTDRfMFkxTmtMQk96MWVJVVB1MFRrVzloYTJRbXYtTzhaMlhZUXVu?oc=5)
+
+2026-12-13 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fTXRPcndKc2FiRTl0UjB5cXFOSGRLWjdoMDJDQzdZNE9iMmg3RFJabGRUWFdwTDRfMFkxTmtMQk96MWVJVVB1MFRrVzloYTJRbXYtTzhaMlhZUXVu?oc=5)
+
+---
+
+### [إيدك تنقل نزلات البرد.. مجدي بدران يحذر من عادات خاطئة في الشتاء - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oV2pWLWQ1QXJ5UHRMenVtOWxNRjdSckhZS2YwUUtzSjNOQ2QyakhaY2lxRlFWWkJybE9pTzRMNWNvM0NYSng4?oc=5)
+
+2026-12-13 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oV2pWLWQ1QXJ5UHRMenVtOWxNRjdSckhZS2YwUUtzSjNOQ2QyakhaY2lxRlFWWkJybE9pTzRMNWNvM0NYSng4?oc=5)
+
+---
+
+### [الأرصاد تنبه من أمطار متوسطة وصواعق رعدية وتساقط البرد على منطقة حائل حتى الثامنة مساءً - صحيفة أحوال الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9tVFJ2RUNfdXpqUkpZRUpuUk1FNk51b2R0dWhoRVBseTNQX2RuVEJ5b2RFUzlrR2ZyZDJDckZLQjROeHlnRVE4?oc=5)
+
+2026-12-13 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صحيفة أحوال الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9tVFJ2RUNfdXpqUkpZRUpuUk1FNk51b2R0dWhoRVBseTNQX2RuVEJ5b2RFUzlrR2ZyZDJDckZLQjROeHlnRVE4?oc=5)
+
+---
+
+### [برق ورعد وسقوط حبات البرد.. «الأرصاد» تحذر من تقلبات جوية شديدة الساعات المقبلة](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iNk5TdUtsSi1Jb0JqbmJQeDNUZXBXVkVMSkxya0FvbWFRbHVOVmVtaFhDcUpqdGQxUXBHZ20wZ29QX3dpSC1ZTFVMbU9OM0o0U2xScTRkeVZMLWRn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iNk5TdUtsSi1Jb0JqbmJQeDNUZXBXVkVMSkxya0FvbWFRbHVOVmVtaFhDcUpqdGQxUXBHZ20wZ29QX3dpSC1ZTFVMbU9OM0o0U2xScTRkeVZMLWRn?oc=5)
+
+---
+
+### [جولة القبس على محال الملابس والمفروشات وأجهزة التدفئة: موجة البرد تنعش أسواق «مستلزمات الشتاء» - جريدة القبس](https://news.google.com/rss/articles/CBMi1AVBVV95cUxQRXJ3N1RUTTdoTzFPcVRyUlVqaWRyRmhQZld3YnVodjBOT1lyM1QtcF9VX3NfZ0JMMER0cWxPMDBYRU1JdEswdlFqOHRVQnBINEQ3QllFdWRwZVJBcFdSMVhIbmxEdklCMFZBMFRjek51RzZlc3owM1YtWDI3ZFR4SjBuUXNzRWVuUmptX2kwNThFUmxXU2U1Qm1nWmNHT2hBMmpJbG9KZjlhTjh3c0RBRVBMWkFzQlNIcm4tMHB4ejBTWFJlcENrdzJHZUdRWXZ0T1R1WXFHd1hLZUU3WWcwLW5qVWE0SzZoM2hDQmpLNEFpUWh3dksxQlJUOTZqS1p0TS1kVDlVWFdramZ1cEtiYVV1S1FjVGNTcEtyS3pTeUJDVU14UkFVTTJ5eVBTdEdoNnRZN0NVNkp2Unl2Vm1CVS1yU2k5c0FpaFl4UW45a0Q1dlpFVGwyZjdyOXBNakgzU1Q3M0trclpPRlZJek8tNzlSYWV2ZU8yQlVtUUE3QThFazM0aGRqQ1FTZkFlUGtXUW51UDdfM01iQW1wY3pkV1ktdHJ5bm9Ydzc4WDRzRWZLaV92WUpyMTlkOEF6V0xwOGdNT1Jva1kzMGRKQ1lrc1ZLLTFMMzNpVkx2QjIzRWl3M3NEZ1haMTNMdlRLMm0tZUZTVXNMV3dzb0wyeS1nRFpHYWs1SkFzQnZ3UFZtU0lPSF9rcVUwaXljdmswTWNqeFBsWlZaX1RMVWVjd0hZWjFMRDdwNkd3Y2MwMFZyWmJFWV85c05mV3h0Uzk0YWxNTFM0UElEZy1kMmltZ0FrWC1hb0ZmSHFveXkzM3E1SVJiUDZKTE1EbE02Ul9IQm0wSG9UY3ljYTdLSDFDODdWV0hpN3lXOTItNVZac05sUllrSFhyQWViQXRtTUM3NXlLQ2ZTS2x2M2FOSkQtSG5KSGlfb3VkNWVncDMtY056Rjc2OWhq?oc=5)
+
+2026-12-12 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة القبس](https://news.google.com/rss/articles/CBMi1AVBVV95cUxQRXJ3N1RUTTdoTzFPcVRyUlVqaWRyRmhQZld3YnVodjBOT1lyM1QtcF9VX3NfZ0JMMER0cWxPMDBYRU1JdEswdlFqOHRVQnBINEQ3QllFdWRwZVJBcFdSMVhIbmxEdklCMFZBMFRjek51RzZlc3owM1YtWDI3ZFR4SjBuUXNzRWVuUmptX2kwNThFUmxXU2U1Qm1nWmNHT2hBMmpJbG9KZjlhTjh3c0RBRVBMWkFzQlNIcm4tMHB4ejBTWFJlcENrdzJHZUdRWXZ0T1R1WXFHd1hLZUU3WWcwLW5qVWE0SzZoM2hDQmpLNEFpUWh3dksxQlJUOTZqS1p0TS1kVDlVWFdramZ1cEtiYVV1S1FjVGNTcEtyS3pTeUJDVU14UkFVTTJ5eVBTdEdoNnRZN0NVNkp2Unl2Vm1CVS1yU2k5c0FpaFl4UW45a0Q1dlpFVGwyZjdyOXBNakgzU1Q3M0trclpPRlZJek8tNzlSYWV2ZU8yQlVtUUE3QThFazM0aGRqQ1FTZkFlUGtXUW51UDdfM01iQW1wY3pkV1ktdHJ5bm9Ydzc4WDRzRWZLaV92WUpyMTlkOEF6V0xwOGdNT1Jva1kzMGRKQ1lrc1ZLLTFMMzNpVkx2QjIzRWl3M3NEZ1haMTNMdlRLMm0tZUZTVXNMV3dzb0wyeS1nRFpHYWs1SkFzQnZ3UFZtU0lPSF9rcVUwaXljdmswTWNqeFBsWlZaX1RMVWVjd0hZWjFMRDdwNkd3Y2MwMFZyWmJFWV85c05mV3h0Uzk0YWxNTFM0UElEZy1kMmltZ0FrWC1hb0ZmSHFveXkzM3E1SVJiUDZKTE1EbE02Ul9IQm0wSG9UY3ljYTdLSDFDODdWV0hpN3lXOTItNVZac05sUllrSFhyQWViQXRtTUM3NXlLQ2ZTS2x2M2FOSkQtSG5KSGlfb3VkNWVncDMtY056Rjc2OWhq?oc=5)
+
+---
+
+### [5 معتقدات خاطئة عن نزلات البرد في الشتاء.. إليك حقيقتها وطرق الوقاية - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE52WFZxNDd3YkFuVDBqaThEaE5ISzN3cG50RHAzUkFkRTRva09OTDV1V19ockR6UjZ6Q3RkOWxvSENkQk56Vk5LTU1MdmtPQzR3MkE4?oc=5)
+
+2026-12-12 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE52WFZxNDd3YkFuVDBqaThEaE5ISzN3cG50RHAzUkFkRTRva09OTDV1V19ockR6UjZ6Q3RkOWxvSENkQk56Vk5LTU1MdmtPQzR3MkE4?oc=5)
+
+---
+
+### [بين البرد القارس والفقر ووسائل التدفئة البدائية.. حريق يصيب 3 أطفال من ذوي الإعاقة في مخيمات قاح شمالي إدلب - المرصد السوري لحقوق الإنسان](https://news.google.com/rss/articles/CBMixAJBVV95cUxQV1NGZXdLVHJ4RXlmdGl0dVNXUm9TN1RzdGdoVnltZFliZWEwdFBXQ0pLcnFWamFZVDNINmp3b3dvdjM5OGhuYkVUdXE0aHB4Vkl5MllvcUFpTFBlTXNVSWdaV1IwX3hqUFlBNnN4cGZkZVBZbnFTczVuUVI4aHF3NGNnR1JMdWFSbDdhWVk0VGJta0hVVXQyR0c5aGpwOGNWMl94R3lUYWVuQXhoM1JPdUlwTS1uNTctMW5QcWJORkpDUWV3SEpyYXlINXh3c2FuclpTeHBIeU1qUUtKUzhycEFQdGNIWEtmVS1WSlozUmozTjkyS3JUR05lNjNUUV9EV2J5c1VBNzRZdGwtV095SmprTC1VZFZCcS1EN2FIUnN0WXlVQWZZSzVrdWFlQnZRMGZXaVkzRzQ1LXBHSVU1VEE2XzE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [المرصد السوري لحقوق الإنسان](https://news.google.com/rss/articles/CBMixAJBVV95cUxQV1NGZXdLVHJ4RXlmdGl0dVNXUm9TN1RzdGdoVnltZFliZWEwdFBXQ0pLcnFWamFZVDNINmp3b3dvdjM5OGhuYkVUdXE0aHB4Vkl5MllvcUFpTFBlTXNVSWdaV1IwX3hqUFlBNnN4cGZkZVBZbnFTczVuUVI4aHF3NGNnR1JMdWFSbDdhWVk0VGJta0hVVXQyR0c5aGpwOGNWMl94R3lUYWVuQXhoM1JPdUlwTS1uNTctMW5QcWJORkpDUWV3SEpyYXlINXh3c2FuclpTeHBIeU1qUUtKUzhycEFQdGNIWEtmVS1WSlozUmozTjkyS3JUR05lNjNUUV9EV2J5c1VBNzRZdGwtV095SmprTC1VZFZCcS1EN2FIUnN0WXlVQWZZSzVrdWFlQnZRMGZXaVkzRzQ1LXBHSVU1VEE2XzE?oc=5)
+
+---
+
+### [6 إجراءات للوقاية من تطور دور البرد: إهمالها قد يصيبك بمرض رئوي - المصري لايت](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BbEVBcWRQYWFjaU5ZUEdpa3MyU3BsRk9LY1FJMGpSa0I0NExHLTFkVlhWRy1OaXlCMUxMRlJiSUJrRElSaHNSX1FRZHlkem1oaWxtbGZkaUVsV1JWQTRiNkxHZWg?oc=5)
+
+2026-12-11 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [المصري لايت](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BbEVBcWRQYWFjaU5ZUEdpa3MyU3BsRk9LY1FJMGpSa0I0NExHLTFkVlhWRy1OaXlCMUxMRlJiSUJrRElSaHNSX1FRZHlkem1oaWxtbGZkaUVsV1JWQTRiNkxHZWg?oc=5)
+
+---
 
 ### [كيهك.. شهر البرد والبركة وبداية أربعينية الشتاء وأهم التوصيات الزراعية للمزارعين - الفلاح اليوم](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPbjQtSG0yQXo3cG5VRUdMYVRxdHJXYTI5MGJzUEo2U2JzeXctaS1MTTlGRmRsRllnanZ3OFl6b2Z4cUhVN1o2WDFEeW9SLXd4N2JIZXFNOHV1dnNNUFJVWWNrcDlYamNIZXZUMVgzbDRETS05cmNqenl3RWZxMlNWVkd2MTdGdEdEMFhnMUY1LU02cW9OdXBteGVkb1k0aU9FdzVHY3diTXFOVEZvYTNlbV9yaEdIV0J5UjZkOEdtelRSSFFFWjA5aXA4QkJ0NHJEQmM4OVE5TjFLTUVaWG1pLWRRZnNpaTNOSUVmbGlSNXN0V1laTkY2VUlWeG5NUmxkREo3MDZkaHRaY2QtczI3NHZyUDdGR2o2V1dfMFFmTXN6ZTd5UlFrcDRsNnNYYnVUQkJwZkJCcU1XZnRVamFfejNiWWVBTDZ4STAyOUJvRGs?oc=5)
 

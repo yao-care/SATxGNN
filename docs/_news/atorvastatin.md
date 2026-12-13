@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Atorvastatin. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/atorvastatin/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Atorvastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Atorvastatin؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Atorvastatin</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Atorvastatin</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/atorvastatin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (9)
 
 ### [اقتراح لإجراء اختبارات فيروس نقص المناعة البشرية مباشرة في المركز الصحي.](https://news.google.com/rss/articles/CBMidkFVX3lxTE9tVFJaQzV3b1ZDSmpsT2M5aE1LSVpnSUdxSUVRM2pPMURyTGlzR0tYSkpSUjlPZFBmTGI0dDJMMjQ5a3RiZlpZYktwcVZVTHhXUjZjZm1UMVRzN1BKZEx0UHRDeGdlNmJoRC1USmUtVmZkOWpUb2c?oc=5)
 
@@ -115,6 +115,16 @@ last_modified_at: 2026-12-11
 <span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV infectious disease)» (L2)</span>
 
 المصدر: [البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzTFhCbFIwZlNOa2lkTFlaUllPbG12ejNyQmRxbVhpRUZhVVBub2F6YnVSd3NlTVhLXzFqWlAyUFk2bGlib3RlZWVoQU8?oc=5)
+
+---
+
+### [زامبيا تستقبل أول شحنة من حقن وقاية جنيسة من فيروس نقص المناعة البشرية منخفضة التكلفة](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGgxR3FWQWNwS0gzMENMYWJvYVd6aU1oMHFqUUg5THlFTDRnYkNQcG1QdUFmWmxvV1p6ckgyUHpqdzlaQWNuRTZtYTlZZm5zdUlzclFwb1pGLTFaaDBWZjVyWlg3QlVIdVJ6NlkyQmRmNUFJNVRWc3RQWEE3ZmpjY2tFcDhkY1JwRHlwYi02a0dpamExVDkw?oc=5)
+
+2026-11-26 <span class="news-indication-tag">فيروس نقص المناعة البشرية</span>
+
+<span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV infectious disease)» (L2)</span>
+
+المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGgxR3FWQWNwS0gzMENMYWJvYVd6aU1oMHFqUUg5THlFTDRnYkNQcG1QdUFmWmxvV1p6ckgyUHpqdzlaQWNuRTZtYTlZZm5zdUlzclFwb1pGLTFaaDBWZjVyWlg3QlVIdVJ6NlkyQmRmNUFJNVRWc3RQWEE3ZmpjY2tFcDhkY1JwRHlwYi02a0dpamExVDkw?oc=5)
 
 ---
 

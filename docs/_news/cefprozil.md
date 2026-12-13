@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cefprozil. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Cefprozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cefprozil؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Cefprozil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Cefprozil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (8)
+
+### [تضاعف مخاطر الالتهاب الرئوي في الشتاء بالاعتماد على الأنماط المعيشية والتواجد بالمناطق المغلقة](https://news.google.com/rss/articles/CBMiREFVX3lxTE1rdHhieWNrbmM2RW91N0sycTZ5S3dmYWN0RVNfLVBKVDRoQVBrYWNHWUVEUnRwNGhJY1FGXzhaYXJsSkp4?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → داعي الاستعمال المتوقع «الالتهاب الرئوي (pneumonia)» (L5)</span>
+
+المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE1rdHhieWNrbmM2RW91N0sycTZ5S3dmYWN0RVNfLVBKVDRoQVBrYWNHWUVEUnRwNGhJY1FGXzhaYXJsSkp4?oc=5)
+
+---
+
+### [خطأ شائع في علاج الالتهاب الرئوي.. المضادات الحيوية لا تناسب جميع الحالات - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi9wJBVV95cUxOWjNPS0cwMDVRbllsNUhHdUw4YzhaQ3JQVHRrRldFbzZDUkZJNHFZa3ltYkI3bkVTZV9ramJxMmp5RzQ3eUw2TG5QVDlic1BpQzk4Vzd3anNKOXdOTzNjaEh6eng2Rnpxc3JCSW5udHlWOUFraFVNMWlsUzUwdUtZSzJILVE2bDV5TTZadnJMY0FyZ083LS0zbnVOcnRMOTJYZHgwLVdFMjBQX2I0OG9zVnJ5ZE9RSGhSYzE3Sy1uSnV3MFZXQTBmRjdlTmtLWU1ocWdRWHZ2OWZqcmtaN2JZMDN2R0p2OVNXaldWS1FaLVlOOW0zY21JZkUyMHU4N2Nma1Rldk05bEJHQkxZcXJlOEpzNG9VbVM4eVljNWVlbWFEVk9XNnB5dW81QndmcTAyQWc2dkVVcTBocnJ1MHVqWkJ1aFRXUUgyTU1sbHJ1Qkt5bnN4ODBweFZ4REZYWUdGcUdTQThRUGdpUjQ2WWcxSHlvUWRWbXM?oc=5)
+
+2026-12-11 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → داعي الاستعمال المتوقع «الالتهاب الرئوي (pneumonia)» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi9wJBVV95cUxOWjNPS0cwMDVRbllsNUhHdUw4YzhaQ3JQVHRrRldFbzZDUkZJNHFZa3ltYkI3bkVTZV9ramJxMmp5RzQ3eUw2TG5QVDlic1BpQzk4Vzd3anNKOXdOTzNjaEh6eng2Rnpxc3JCSW5udHlWOUFraFVNMWlsUzUwdUtZSzJILVE2bDV5TTZadnJMY0FyZ083LS0zbnVOcnRMOTJYZHgwLVdFMjBQX2I0OG9zVnJ5ZE9RSGhSYzE3Sy1uSnV3MFZXQTBmRjdlTmtLWU1ocWdRWHZ2OWZqcmtaN2JZMDN2R0p2OVNXaldWS1FaLVlOOW0zY21JZkUyMHU4N2Nma1Rldk05bEJHQkxZcXJlOEpzNG9VbVM4eVljNWVlbWFEVk9XNnB5dW81QndmcTAyQWc2dkVVcTBocnJ1MHVqWkJ1aFRXUUgyTU1sbHJ1Qkt5bnN4ODBweFZ4REZYWUdGcUdTQThRUGdpUjQ2WWcxSHlvUWRWbXM?oc=5)
+
+---
+
+### [نقص الزنك قد يفاقم الالتهاب الرئوي لدى الأطفال](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NLUFkdHEtN0NoUzFURnF0M2tfZ2p6VVR0eFB5YkxxcHVZdllkSWc4UTJzS25HTEczZTNSNFBZWWVxcXlydTVnOG9aTnBaLWpv?oc=5)
+
+2026-12-11 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → داعي الاستعمال المتوقع «الالتهاب الرئوي (pneumonia)» (L5)</span>
+
+المصدر: [ahdath24.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NLUFkdHEtN0NoUzFURnF0M2tfZ2p6VVR0eFB5YkxxcHVZdllkSWc4UTJzS25HTEczZTNSNFBZWWVxcXlydTVnOG9aTnBaLWpv?oc=5)
+
+---
 
 ### [الفحوصات السريرية وحدها لا تكفي لتشخيص الالتهاب الرئوي لدى الأطفال - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
 

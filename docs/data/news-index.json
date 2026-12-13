@@ -1,7 +1,826 @@
 {
-  "generated": "2026-12-13T01:20:42.800122+00:00",
-  "count": 346,
+  "generated": "2026-12-13T13:53:45.162388+00:00",
+  "count": 370,
   "news": [
+    {
+      "id": "5b3adca07bf3",
+      "title": "تضاعف مخاطر الالتهاب الرئوي في الشتاء بالاعتماد على الأنماط المعيشية والتواجد بالمناطق المغلقة",
+      "published": "2026-12-13T13:00:00+00:00",
+      "sources": [
+        {
+          "name": "capsulah.com",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1rdHhieWNrbmM2RW91N0sycTZ5S3dmYWN0RVNfLVBKVDRoQVBrYWNHWUVEUnRwNGhJY1FGXzhaYXJsSkp4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "الالتهاب الرئوي",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9558a9440d91",
+      "title": "صحة الدقهلية تعلن تشغيل وحدتي التصلب المتعدد بمستشفيي السنبلاوين وأجا وصرف الأدوية للمرضى - بوابة الأهرام",
+      "published": "2026-12-13T12:45:00+00:00",
+      "sources": [
+        {
+          "name": "بوابة الأهرام",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WmU4LW8yMllyZUFsOXY2ZUc5d00zeFJyVWhuYjkzazVydHRNclNSVHBXWXhkdm45dmh3cDI1VTRmbVQwNVptUlhJR2ZhUVhFTGRJZ2F3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "التصلب المتعدد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "be73bf0f3a2e",
+      "title": "صحيفة: أسترازينيكا تقترب من شراء ريذم المنتجة لأدوية السمنة - بوابة الأهرام",
+      "published": "2026-12-13T12:30:00+00:00",
+      "sources": [
+        {
+          "name": "بوابة الأهرام",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoNjJINHRvT21GZjFvdmtuR0JULVd1NjJkOWllemxaUnVMOVJQS0V3SlVJQUk3VUprbFFfbUFidWw3MUpMUy1yOVpHWFZKRm1XTGJNSFNn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ffbd4af02d26",
+      "title": "ليس كورونا ولا الإنفلونزا.. فيروس يثير القلق في بريطانيا - شبكة تواصل الإخبارية",
+      "published": "2026-12-13T12:24:22+00:00",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BNVlQdDBhY0RLdVZSa2pMenJ2VE0wakFrdEpidWxuUGQ1WlY5ZlZqSFoyZnQ3bFh6RElScmJQUDY4WklvR1RvSWF5ai1CYUdWcHNR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "78bb69fe5638",
+      "title": "التأمين الصحي يقدم 6 نصائح لحماية كبار السن من مضاعفات البرد الشديد - اليوم السابع",
+      "published": "2026-12-13T11:49:00+00:00",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPMG5BOTZxU3cyTXdCb0VLSlRqRmhzeTBfYWNZUFN1cEtLSjB4aTdfdFRtR05FQ1JOOGh0aFRVQllVQ1hyVGRCcEZIY3JCcWZXU1J5eVg1ODZvM0xaSVlRdGNnLVpuVjJFR281aHpPM0JlSF9MWVpORDRsVi1VX0F1YXBUN3Fndm1kMlQ3R2pMSkQybDkxaC1vbzdiRDJmUFk1dlN0ZWVrQ191UUFMUUR2Sm9IbF95M1FtYmFRejJjVmtqQWlxazVjNWIzVWxBYndYam1TZnhuVnhBZ2ZsblNKVHpTdzNXYVFkRVZWLXhJQ0YxOFljTXJVWkpWQ0RESG5wYkhTY1JsQ1hUWEd0ck9hcUtaLWhab2lwRXRrTlhibHBiTjEtcGRQOHRYQUNMZ09OUHZDbmIzN2lYdDZQbUVSWndXZGxaVXJYbWl3MmxtNlJ0RjVHZEc0ZzN0MnVLRGhmdjBqU0xqSVk1OWpwbHVxdWRUOXRuZDl5NUxhSDJSX09HTDQtQjZHY3UwYVJEYkV2dW5CUmNEZFgyU0IzRDZjMEgwRk5lS1ZMYlJ3VkVGeVVYOFR0V29mNWlYczdrUnFrQ1ZKdkM5ZG_SAcMDQVVfeXFMTzFxakd6OWk4NmZuaTJjcjZJSmE1ckFFRTczV2pURFMwX3JOX1Q2WXJ1Wk9ELXRwQ0RYVHBiWnZFcTlTRFRXTVFubHJjMnZUcDBTaG5DdXVENFNCdGhhbGN3elBxSUVEU0JCdUJGaFozSXhyYUZzQ0pYb3ZlNzlyZzZoV3JjLVc0X2gyblR0QkI4UTgyR0tNRHhSRG8zeldxTVdCN0VEV19sRGtnVlljY3kyLVd6cUM4WmRxUDB3VkNIREJWb1hYVnc1OHc0bm1TTktzNl9INHNNdmtuWlducmF4TDY5Z0YxVTk0alVlekpRMFJqNzVsMDFxTkhOZ0xpeHh4U1oweWQ4bUtEcDBLT0x1RE5hQ1dZTU1WNXVyTldza3JjNmhKU3lQSHVoWU5WS3lMbWFnN0lMUjVWaFgyYnlhXy1mY0hNZldsbXpza1FURFJTSmNIS0tQM3lnTkhKWXJNOEh0dXR4Z2cxSFNxdTFaNVpzWlJFeWlfTGtzcU1HNDg3ZXQ1eEZzUnhzQVRXTzhOVWFjejRsV3NoZ25jbUlQLS1ZeXAxeHA1VlF5YWxBRnpPbGQ0anBGUUdrcFFUTEV2SQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2424af29ad7a",
+      "title": "منخفض جوي بارد يضرب البلاد.. كيف تحمي طفلك من دور البرد والإنفلونزا؟",
+      "published": "2026-12-13T09:42:28+00:00",
+      "sources": [
+        {
+          "name": "الوطن",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fTXRPcndKc2FiRTl0UjB5cXFOSGRLWjdoMDJDQzdZNE9iMmg3RFJabGRUWFdwTDRfMFkxTmtMQk96MWVJVVB1MFRrVzloYTJRbXYtTzhaMlhZUXVu?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5389a80f8498",
+      "title": "إيدك تنقل نزلات البرد.. مجدي بدران يحذر من عادات خاطئة في الشتاء - صدى البلد",
+      "published": "2026-12-13T08:04:00+00:00",
+      "sources": [
+        {
+          "name": "صدى البلد",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1oV2pWLWQ1QXJ5UHRMenVtOWxNRjdSckhZS2YwUUtzSjNOQ2QyakhaY2lxRlFWWkJybE9pTzRMNWNvM0NYSng4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "526f07e040e1",
+      "title": "الأرصاد تنبه من أمطار متوسطة وصواعق رعدية وتساقط البرد على منطقة حائل حتى الثامنة مساءً - صحيفة أحوال الإلكترونية",
+      "published": "2026-12-13T07:40:28+00:00",
+      "sources": [
+        {
+          "name": "صحيفة أحوال الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9tVFJ2RUNfdXpqUkpZRUpuUk1FNk51b2R0dWhoRVBseTNQX2RuVEJ5b2RFUzlrR2ZyZDJDckZLQjROeHlnRVE4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "cabb78eb15c4",
+      "title": "برق ورعد وسقوط حبات البرد.. «الأرصاد» تحذر من تقلبات جوية شديدة الساعات المقبلة",
+      "published": "2026-12-12T21:43:40+00:00",
+      "sources": [
+        {
+          "name": "الوطن",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iNk5TdUtsSi1Jb0JqbmJQeDNUZXBXVkVMSkxya0FvbWFRbHVOVmVtaFhDcUpqdGQxUXBHZ20wZ29QX3dpSC1ZTFVMbU9OM0o0U2xScTRkeVZMLWRn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e37a37d23576",
+      "title": "جولة القبس على محال الملابس والمفروشات وأجهزة التدفئة: موجة البرد تنعش أسواق «مستلزمات الشتاء» - جريدة القبس",
+      "published": "2026-12-12T20:23:22+00:00",
+      "sources": [
+        {
+          "name": "جريدة القبس",
+          "link": "https://news.google.com/rss/articles/CBMi1AVBVV95cUxQRXJ3N1RUTTdoTzFPcVRyUlVqaWRyRmhQZld3YnVodjBOT1lyM1QtcF9VX3NfZ0JMMER0cWxPMDBYRU1JdEswdlFqOHRVQnBINEQ3QllFdWRwZVJBcFdSMVhIbmxEdklCMFZBMFRjek51RzZlc3owM1YtWDI3ZFR4SjBuUXNzRWVuUmptX2kwNThFUmxXU2U1Qm1nWmNHT2hBMmpJbG9KZjlhTjh3c0RBRVBMWkFzQlNIcm4tMHB4ejBTWFJlcENrdzJHZUdRWXZ0T1R1WXFHd1hLZUU3WWcwLW5qVWE0SzZoM2hDQmpLNEFpUWh3dksxQlJUOTZqS1p0TS1kVDlVWFdramZ1cEtiYVV1S1FjVGNTcEtyS3pTeUJDVU14UkFVTTJ5eVBTdEdoNnRZN0NVNkp2Unl2Vm1CVS1yU2k5c0FpaFl4UW45a0Q1dlpFVGwyZjdyOXBNakgzU1Q3M0trclpPRlZJek8tNzlSYWV2ZU8yQlVtUUE3QThFazM0aGRqQ1FTZkFlUGtXUW51UDdfM01iQW1wY3pkV1ktdHJ5bm9Ydzc4WDRzRWZLaV92WUpyMTlkOEF6V0xwOGdNT1Jva1kzMGRKQ1lrc1ZLLTFMMzNpVkx2QjIzRWl3M3NEZ1haMTNMdlRLMm0tZUZTVXNMV3dzb0wyeS1nRFpHYWs1SkFzQnZ3UFZtU0lPSF9rcVUwaXljdmswTWNqeFBsWlZaX1RMVWVjd0hZWjFMRDdwNkd3Y2MwMFZyWmJFWV85c05mV3h0Uzk0YWxNTFM0UElEZy1kMmltZ0FrWC1hb0ZmSHFveXkzM3E1SVJiUDZKTE1EbE02Ul9IQm0wSG9UY3ljYTdLSDFDODdWV0hpN3lXOTItNVZac05sUllrSFhyQWViQXRtTUM3NXlLQ2ZTS2x2M2FOSkQtSG5KSGlfb3VkNWVncDMtY056Rjc2OWhq?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c618be4f79c4",
+      "title": "5 معتقدات خاطئة عن نزلات البرد في الشتاء.. إليك حقيقتها وطرق الوقاية - شبكة تواصل الإخبارية",
+      "published": "2026-12-12T20:00:42+00:00",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52WFZxNDd3YkFuVDBqaThEaE5ISzN3cG50RHAzUkFkRTRva09OTDV1V19ockR6UjZ6Q3RkOWxvSENkQk56Vk5LTU1MdmtPQzR3MkE4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "df002951848b",
+      "title": "بين البرد القارس والفقر ووسائل التدفئة البدائية.. حريق يصيب 3 أطفال من ذوي الإعاقة في مخيمات قاح شمالي إدلب - المرصد السوري لحقوق الإنسان",
+      "published": "2026-12-12T18:58:48+00:00",
+      "sources": [
+        {
+          "name": "المرصد السوري لحقوق الإنسان",
+          "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQV1NGZXdLVHJ4RXlmdGl0dVNXUm9TN1RzdGdoVnltZFliZWEwdFBXQ0pLcnFWamFZVDNINmp3b3dvdjM5OGhuYkVUdXE0aHB4Vkl5MllvcUFpTFBlTXNVSWdaV1IwX3hqUFlBNnN4cGZkZVBZbnFTczVuUVI4aHF3NGNnR1JMdWFSbDdhWVk0VGJta0hVVXQyR0c5aGpwOGNWMl94R3lUYWVuQXhoM1JPdUlwTS1uNTctMW5QcWJORkpDUWV3SEpyYXlINXh3c2FuclpTeHBIeU1qUUtKUzhycEFQdGNIWEtmVS1WSlozUmozTjkyS3JUR05lNjNUUV9EV2J5c1VBNzRZdGwtV095SmprTC1VZFZCcS1EN2FIUnN0WXlVQWZZSzVrdWFlQnZRMGZXaVkzRzQ1LXBHSVU1VEE2XzE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c319d098d7b6",
+      "title": "6 إجراءات للوقاية من تطور دور البرد: إهمالها قد يصيبك بمرض رئوي - المصري لايت",
+      "published": "2026-12-11T22:31:58+00:00",
+      "sources": [
+        {
+          "name": "المصري لايت",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BbEVBcWRQYWFjaU5ZUEdpa3MyU3BsRk9LY1FJMGpSa0I0NExHLTFkVlhWRy1OaXlCMUxMRlJiSUJrRElSaHNSX1FRZHlkem1oaWxtbGZkaUVsV1JWQTRiNkxHZWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "77e0dcb64a03",
+      "title": "الصحة تقدم روشتة شتوية لمرضى الربو.. 4 نصائح لتجنب نوبات ضيق التنفس - اليوم السابع",
+      "published": "2026-12-11T21:21:00+00:00",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPZk14dkZsRTVwcDNLaC1rR3E2UldjYlYtZG9BZnRERnYxM0VYSTgweUZKRUhLNEtJbXNNS3pjdzlYLWdkQkRoeWdUX0JFT3VFVUFZRWQ4YkNPTGFUOGRoNnQyNjdBTzQ3NHZhc29wbWNfQ0lIaGF3YnJGUEt6bXdSakRDNWJtamUtYWdZRmlUYTJ2Q3hIYkdjdENoYnpFZXZLeWd4cHdjcERrWHZQSXN2d2YyMHJOUGFFX3FJdTVjMXBCTlRMWjJNTkk3SWpEZGxrMUpoOEdBdkRxRVJ0SlVTSFlldzhSSTdpRzdpY2IwZDBuM3c5c0JUb2N0em15RGtGcm5VTnZLbkU0a3ZsZEZlWDM0UnAycC1DOGhSVTdGZy1qQVJ1QmJDSFlPZUtobkY0blRWN2x6WFNvSEpjT1NFX1diLV9mLXBJbzQ5TUQ5eTZuVnRPQU1BMm83YXJLckc2d29lTGNDM2N3YlhsR1NUZnVVaG1HMFhTU0pOTlA2azU5SHFGcHYxck1HQ2VUMEdHY0ZtUWRGMUhsVG5QTnZXUVVkRmh4OGEyLVlrY1d2TlpoWmgzVnZJU3FWZm9jZXVUcGxxak9qX1LSAcMDQVVfeXFMTXVZaGkxWmhCQXhWX1ZxN1NlWnBvRmtSY2NISnpxSWNaMU91WFRGTFhEQ0t2emQxZ0QzTnJlcU9vZzhMUGNZOVNYcnNQY2cwZi1NdTR0ZzBNRVR3TlZTaThraGdOYUQ2UTFQaWloazMxb1RnV0dHMy1NWmVzYlJMbC1uTmdEYUJsSzhQX3EtQW5ldzk0U0JEaE5PX2tLXzM3NjRhOGpDdHo0azdIMnd2NmEtZm1mSlVWXzI2elZqX296WENSbTdMdVJrYjVlenBVY0Z5SE0tMVZ3ODZHU2dHNVJYQ196VzFJeFBnZVAzeGhCdEc0RnJJNlA1V0hva3BYZ01ETE96eklZUnZEOUtaRlFWX2JkR29qOXhoSXhZXzMwRHpCaEdHS1BjeUVjWk1SOGJTYWJuY19uMGgySkVSUENXTVQ2dlJhUjEtLWNhQmpTUWFpMjNlak9LQkcyWWRFQkgwWU5jWEF5bWM0UzBoZVM2Qks4ZTFldURnLUZUZTBXOXpIVjVnVkxVTjNfQmlOMWtlOUlyeEdCTFlUWlB6a005djJibFZ1QVg0WUk1VGVmZ2FmMmozbm0ta2R6VUhxWXhtQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "الربو",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d32983394f13",
+      "title": "سوق أجهزة البخاخات محددة الجرعة حتى 2035: عبء الربو والانسداد الرئوي يدعم النمو - الأخبار والإحصاءات",
+      "published": "2026-12-11T20:56:05+00:00",
+      "sources": [
+        {
+          "name": "IndexBox",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3lDcVNxblpSejFrSkJTSHc4aGFxQkh4cXRQVjVNcG43eUttTEs3b09teUJuOVBaZDZtNmtHb3hBU0hZRWJRTUFwOTNFV1V5NlpSVkktQlpUaU5ydUJGMDBIaWhEdmc3MkhVZWJkMS1JNF9GZEZxRzdyMGFEX0o5dzNUeG83SW5QdmJjcWVRaGtWd1VtbDNqYm95YXhIeXdWTzE4NlJlaXluU3BuQ09UMkVPX2tBQjFtSmF6VXZoZDNLX0hDVTBoZA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "الربو",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "487817e2a174",
+      "title": "خطأ شائع في علاج الالتهاب الرئوي.. المضادات الحيوية لا تناسب جميع الحالات - بوابة أخبار اليوم الإلكترونية",
+      "published": "2026-12-11T16:00:34+00:00",
+      "sources": [
+        {
+          "name": "بوابة أخبار اليوم الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOWjNPS0cwMDVRbllsNUhHdUw4YzhaQ3JQVHRrRldFbzZDUkZJNHFZa3ltYkI3bkVTZV9ramJxMmp5RzQ3eUw2TG5QVDlic1BpQzk4Vzd3anNKOXdOTzNjaEh6eng2Rnpxc3JCSW5udHlWOUFraFVNMWlsUzUwdUtZSzJILVE2bDV5TTZadnJMY0FyZ083LS0zbnVOcnRMOTJYZHgwLVdFMjBQX2I0OG9zVnJ5ZE9RSGhSYzE3Sy1uSnV3MFZXQTBmRjdlTmtLWU1ocWdRWHZ2OWZqcmtaN2JZMDN2R0p2OVNXaldWS1FaLVlOOW0zY21JZkUyMHU4N2Nma1Rldk05bEJHQkxZcXJlOEpzNG9VbVM4eVljNWVlbWFEVk9XNnB5dW81QndmcTAyQWc2dkVVcTBocnJ1MHVqWkJ1aFRXUUgyTU1sbHJ1Qkt5bnN4ODBweFZ4REZYWUdGcUdTQThRUGdpUjQ2WWcxSHlvUWRWbXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "الالتهاب الرئوي",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9faa8206fe29",
+      "title": "نقص الزنك قد يفاقم الالتهاب الرئوي لدى الأطفال",
+      "published": "2026-12-11T15:05:00+00:00",
+      "sources": [
+        {
+          "name": "ahdath24.com",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NLUFkdHEtN0NoUzFURnF0M2tfZ2p6VVR0eFB5YkxxcHVZdllkSWc4UTJzS25HTEczZTNSNFBZWWVxcXlydTVnOG9aTnBaLWpv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pneumonia",
+          "keyword": "الالتهاب الرئوي",
+          "related_drugs": [
+            {
+              "slug": "cefprozil",
+              "name": "Cefprozil",
+              "url": "/drugs/cefprozil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1fd932cd2c1e",
+      "title": "تعزيز السياسات للاستجابة لمرض الانسداد الرئوي المزمن.",
+      "published": "2026-12-11T10:51:39+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3dxRDdQOWRkZkRHZEp0eUJ2SXVxRURQc2pXX05uaVo1dEZyUUs1X0xxSTRHZXptd0dMRTFoMl9kQ2dwaW51T0JrZnNYT0FyTXpldkJsMFNWYnVyTUM4dGtSZEJrQlY3Y2NXcFQ4bzFYUmVaM2VPcVJWek96UHFhUkNndVJxaUY1YTc5TnFBWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ece9c7b8eac2",
+      "title": "التدخين يسرّع تدهور مرضى الانسداد الرئوي المزمن - أخبار 24",
+      "published": "2026-12-11T02:48:00+00:00",
+      "sources": [
+        {
+          "name": "أخبار 24",
+          "link": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOTWRkcHJqNFVRTTZ0UXlLcldoSmxTb01yRWpnY1pVc3BTYXdUYW9xd2tOMFBsMmtqU1B0Yk04UHNlM3Rlb0c1OUZ3QThWT3dRSEJGb3hsQ2VxUU1lTGRJamxldk1FRzBLbDVsSFpZVXdsZTFDNkVmRi1PelY0TjV4OEpvc0pVdnZ5T0NxaWNNWEFBMTI0VmlUX0lBZFUyaXJ4UFc3SU4tWk0yUTlJTExoLXU1TzVROXpfZ25DZjhqc0tBTXBUS29zTHN3SnVEYnpzOXItZ1o1SGdnVzQ1NmNEZTE3NjJYbmR0c3VNQjlaVEpsczBxM3dXNE1HeHIzZU5oOERJX0wzejFlOXdhUnFHMnhmU1RibkdjczkxQjFRcFd0TzYtRmxmQlRzYlluTXh4SGhvcXV2Z0JiaFVWSlducVNCT3FDRTNrWjQzSjZraVFzZVlkbTBjVkUwX3VaWWdTWEtGZVpENlM5bUZpTnBUQjE3eDBlSkF4b2dTb2FqdGhUSlMweVpGMENycUpFX0lPVFd2Y21KeVY3SDMtY3VWWExn?oc=5"
+        },
+        {
+          "name": "Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1YVzU5VWFxLWl5aU1USmt6M1E3QldIbjVMRTI0LXByRFB0M0dYOEc4V0NRN0xuQkIzOVFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea215b287f88",
+      "title": "العالم المصرى الدكتور محمود سلامة: تطوير علاجات لتجديد خلايا القلب ومواجهة السمنة دون خسارة العضلات - جريدة الدستور",
+      "published": "2026-12-10T17:25:10+00:00",
+      "sources": [
+        {
+          "name": "جريدة الدستور",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBzX1JXR0tJQVJ3VHN2c3MtQl9LZzlMSzdHVlNybjAxcnY0dmJIemlpQ1phM3A4YWEyV1VRS0lxYUhvc2F6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d11b5827a74a",
+      "title": "استشارى أورام: المبادرة الرئاسية لصحة المرأة تمثل فرصة لاكتشاف سرطان الثدى مبكرا - اليوم السابع",
+      "published": "2026-12-10T09:49:00+00:00",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPRGdCRnBGQ2ctMnUzSzRvZnpnemNmVnhFUGxnVzZKTEc5MXlaNjRSVmRuNGcyeHQ4ZjhOS2M4YUd3eEFINGszOEVMNnBJZjN2T0pTMExuRkRUdTk0bnJ4RmpacEo1Q2VYT3JZWHB5QTN5aHA1S2dES1R1amZRU3NpeGdtdXVlR3hRRG5rOHRDaktRUi1GQktCVmstWHZBMDJDMmgzSlFzVGJPQ1lvT0Vua20xMTgzbGxoWW9sV2pOS1A3TUd6N2FUQV9FV1haaHNoWm1MM1B0b0hTa2RxSjQ4eV9pWGY2YTJpdmduVGZmOGtCbmpXOVd3UVQyUTJtTzc1SXQ5cnJmVG90YkN4YjNrbzlRMUVwUWtPT3Z1aVJKU3lldUhUM3RaeXEwOHd0QTJEYlJkR0pNZnF1d09oc0Q3c0U1endWTnBiTnVGZWxrbFZpckY2ek45dmJCZGxic0R6OWl3NURUS1gtZDRHSHExUHRjZ1NZRlp5YXYyOS1GMGVUS3JydWVlR2U3SU16ZlJ6djNpY096UTJpU1JrVFFrdEYzQUlkQVV4TkJlUFAzQ0J1SzZBemx6Uk82Q05MbGxFNUZMYUFKNkFTeUY4dTJBVmpTckg1T0c5ajhkQ05xenlCS1BLYnVzejdfVG5VenhqbFkwRG5BT1Y5UkJLM0ctOWdsbzBVaEZtRFdUdWlVaENyLXFkdnNJdDdQLUFHb3l4S01WUjJZMjI5d1p6Ni00R2doUklrTW_SAbIEQVVfeXFMUDE2azBCV0pJdzNOS3Q2b0pWbTlPNkYxY0gyV211dlhVRlJJWXA2RHFkN0NCRGkxeGtJdmJaRWlkdjlTaXo2Y1U2c0hfaEJod0VPa3VzX3hJSks2Z2RlV1l6VkdzMWtycmNHdEVVY2t6VDAyNVV1YS1UUzR1eGhtNkM2VUFaZERtZWZOMGc1enVkdnNlQ1QtQUlERlJTM3BmenA2ZmFFMXE4cVlrX1pzNlR5ck4zWUNaVG4xWlhXUUoxbWlvaS1aQWt1Z0ZpRW9oa0dzRjFUTkFBOUJpNWZCS3pMOGZraXFfTWdaeXlxY00wemZGaC1jS3pVOFNhR1VaaklES0VNTnp5RGtTWXdpUjJYM3lhUU16dFZWUG83eEhJdk5UT1RvU2NPTWJiSWx4Q0tJd2xoa0tVemM0dGpGNEN1a0xNTU94eHZkTTVxVlZONE9GTW9GUWNuT0J4WWdTLTFxR3FfN1dtQlNNazFCV3lxamNBdnlNdTdWUnNZcXhZNGFIb2JIbHlQYUhzdF9wcFp4THdaUG1NT3BYZEFXVXRMQUd1dmdWWjZoODVUbThucmltUFBjYUhTTVVuekI4Wl9pdlZSb1N3SHpEanpKb3BNRVNTYmtRcEJhUV9UdEdGQmxrUTNzMWkybGZKTGt1cHNwbXA5UW5TTjgwdlIyQ0x4eTZWdzg0QW9Ga3RrTjNEeXdLcm1wMktUYUpUNmtIS1dlalM1LVctUTRzeUlSOVVWUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "29724691b48d",
+      "title": "اعتلال عضلة القلب التضخمي..هذه أسبابه - بوابة دار الهلال",
+      "published": "2026-12-09T10:33:07+00:00",
+      "sources": [
+        {
+          "name": "بوابة دار الهلال",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sSmhXdEVFdElEcTRXMURFcHpHSmg2bHIwZEh5OElHUUlMenA1RGhsb05UTXNLcnNjaWFyRms5S3dIbnd0dWJfWHNSQldpQmNlUXFnam13eDlxSkFoanctaGJSdlM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "اعتلال عضلة القلب",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75a401c2ef37",
+      "title": "بتقنية الحمض النووي الريبي.. روسيا تستهدف سرطان البنكرياس - اخبارك نت",
+      "published": "2026-12-09T08:36:05+00:00",
+      "sources": [
+        {
+          "name": "اخبارك نت",
+          "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxQTTdCN0t3Sk43QUZSdHFZMG00V3ppT1FWQXRYRmJTLTVkTjl3Ym1BTThFVlh1TGQwYmJFV0dxQURIaHNQZjdPNTlOb2d4R1N1QW1tSl9YTTZHYnB4SjA1M2swZ251QnFEU2lFM01IS2V6TG40MVhjVDVVVFZ0dW1uWk9fTVVfZ196NENvdzF3MmxtOTcxYW02al9VbEdYRmdMajZtVzRYX09mR1gxOW1KcGs0VDZQZW1OUTk2ZldpM3ROSlY3amxRY3JKcnRiSE1qdXVXRXhKVHJxa2UxU0lDRjJVZ3N5bzNJQl82a1VFaTAtUnpCMTFRR0RuaHFDVFlqclhfeXhUY3JxOExWb0RHWEFpdVVrb3RpRFZKVmpvV1dKd09SVDdoSC1ZVGpsNnFRZzhVWkNYdVRxWTJvRVhuRm51QW9ubEZEdVJ2Mk1aUkZCN1hCVDJyaGwyWHN0VDNvTEJFLUNYSHpqNjROYUlfbGFlMWFHc2gzYTZfNzZUX0V4d1ViS2U1YUc0bkJ0WGtDOFJldkVrU0ptZlQ1TTV5SGxIVk92bDhnOHR5MjhKTVpGVGtFeVRfQ2hQX245a3ZCMElMSTh4ZEpkNDl3N1ZGTlQ0TmRaMFpjUjV1VzJ1QXZHRWM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1fd160c27621",
+      "title": "أدوية شائعة في الصيدليات.. هل تهدد الذاكرة وتزيد خطر الخرف؟",
+      "published": "2026-12-09T07:24:00+00:00",
+      "sources": [
+        {
+          "name": "عكاظ",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QZE5TS25uWkRsVUdmOFROTEZqMWVWTldIN3NfXy1udzdxRXNYam9Td0V4Z1lFcDBFMVpzdnJJYVE0S3hkNUZFemhmYnAxcTRNX095R9IBVEFVX3lxTE9UUS0xN2lsWnk3SkhnVDltMUxENDBLNk5hcHV4RncycTZPZG9IZjR3dVZpcGY0WUxRaXUxQklaTk9ObVR5UXNuZVBqQWc4OVdISVZobg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "الخرف",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3912c97e067f",
+      "title": "د عز العرب : العلاج المناعي يفتح أملا جديدا لمرضى سرطان الكبد - شبكة تواصل الإخبارية",
+      "published": "2026-12-07T12:48:16+00:00",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MWms4T19NZHhULUlSWHJqelpHdHA5eUhGczZhTklwRmRFU192RC1pUmpEUVJHZy1teF9ZRm04Z2p6YjY2ZW1tRl83RlY5QzhtVkZr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d96eb6a7a26",
+      "title": "زامبيا تستقبل أول شحنة من حقن وقاية جنيسة من فيروس نقص المناعة البشرية منخفضة التكلفة",
+      "published": "2026-11-26T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGgxR3FWQWNwS0gzMENMYWJvYVd6aU1oMHFqUUg5THlFTDRnYkNQcG1QdUFmWmxvV1p6ckgyUHpqdzlaQWNuRTZtYTlZZm5zdUlzclFwb1pGLTFaaDBWZjVyWlg3QlVIdVJ6NlkyQmRmNUFJNVRWc3RQWEE3ZmpjY2tFcDhkY1JwRHlwYi02a0dpamExVDkw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "فيروس نقص المناعة البشرية",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a8cbbbc799c1",
       "title": "مفاجأة بشأن السكري.. جوافة الأناناس قد تخفض ضغط الدم",
@@ -374,106 +1193,6 @@
               "slug": "teriparatide",
               "name": "Teriparatide",
               "url": "/drugs/teriparatide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d11b5827a74a",
-      "title": "استشارى أورام: المبادرة الرئاسية لصحة المرأة تمثل فرصة لاكتشاف سرطان الثدى مبكرا - اليوم السابع",
-      "published": "2026-12-10T09:49:00+00:00",
-      "sources": [
-        {
-          "name": "اليوم السابع",
-          "link": "https://news.google.com/rss/articles/CBMitwRBVV95cUxPRGdCRnBGQ2ctMnUzSzRvZnpnemNmVnhFUGxnVzZKTEc5MXlaNjRSVmRuNGcyeHQ4ZjhOS2M4YUd3eEFINGszOEVMNnBJZjN2T0pTMExuRkRUdTk0bnJ4RmpacEo1Q2VYT3JZWHB5QTN5aHA1S2dES1R1amZRU3NpeGdtdXVlR3hRRG5rOHRDaktRUi1GQktCVmstWHZBMDJDMmgzSlFzVGJPQ1lvT0Vua20xMTgzbGxoWW9sV2pOS1A3TUd6N2FUQV9FV1haaHNoWm1MM1B0b0hTa2RxSjQ4eV9pWGY2YTJpdmduVGZmOGtCbmpXOVd3UVQyUTJtTzc1SXQ5cnJmVG90YkN4YjNrbzlRMUVwUWtPT3Z1aVJKU3lldUhUM3RaeXEwOHd0QTJEYlJkR0pNZnF1d09oc0Q3c0U1endWTnBiTnVGZWxrbFZpckY2ek45dmJCZGxic0R6OWl3NURUS1gtZDRHSHExUHRjZ1NZRlp5YXYyOS1GMGVUS3JydWVlR2U3SU16ZlJ6djNpY096UTJpU1JrVFFrdEYzQUlkQVV4TkJlUFAzQ0J1SzZBemx6Uk82Q05MbGxFNUZMYUFKNkFTeUY4dTJBVmpTckg1T0c5ajhkQ05xenlCS1BLYnVzejdfVG5VenhqbFkwRG5BT1Y5UkJLM0ctOWdsbzBVaEZtRFdUdWlVaENyLXFkdnNJdDdQLUFHb3l4S01WUjJZMjI5d1p6Ni00R2doUklrTW_SAbIEQVVfeXFMUDE2azBCV0pJdzNOS3Q2b0pWbTlPNkYxY0gyV211dlhVRlJJWXA2RHFkN0NCRGkxeGtJdmJaRWlkdjlTaXo2Y1U2c0hfaEJod0VPa3VzX3hJSks2Z2RlV1l6VkdzMWtycmNHdEVVY2t6VDAyNVV1YS1UUzR1eGhtNkM2VUFaZERtZWZOMGc1enVkdnNlQ1QtQUlERlJTM3BmenA2ZmFFMXE4cVlrX1pzNlR5ck4zWUNaVG4xWlhXUUoxbWlvaS1aQWt1Z0ZpRW9oa0dzRjFUTkFBOUJpNWZCS3pMOGZraXFfTWdaeXlxY00wemZGaC1jS3pVOFNhR1VaaklES0VNTnp5RGtTWXdpUjJYM3lhUU16dFZWUG83eEhJdk5UT1RvU2NPTWJiSWx4Q0tJd2xoa0tVemM0dGpGNEN1a0xNTU94eHZkTTVxVlZONE9GTW9GUWNuT0J4WWdTLTFxR3FfN1dtQlNNazFCV3lxamNBdnlNdTdWUnNZcXhZNGFIb2JIbHlQYUhzdF9wcFp4THdaUG1NT3BYZEFXVXRMQUd1dmdWWjZoODVUbThucmltUFBjYUhTTVVuekI4Wl9pdlZSb1N3SHpEanpKb3BNRVNTYmtRcEJhUV9UdEdGQmxrUTNzMWkybGZKTGt1cHNwbXA5UW5TTjgwdlIyQ0x4eTZWdzg0QW9Ga3RrTjNEeXdLcm1wMktUYUpUNmtIS1dlalM1LVctUTRzeUlSOVVWUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -2942,25 +3661,6 @@
           "type": "indication",
           "name": "obesity",
           "keyword": "السمنة",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "1fd160c27621",
-      "title": "أدوية شائعة في الصيدليات.. هل تهدد الذاكرة وتزيد خطر الخرف؟",
-      "published": "2026-12-09T07:24:00+00:00",
-      "sources": [
-        {
-          "name": "عكاظ",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QZE5TS25uWkRsVUdmOFROTEZqMWVWTldIN3NfXy1udzdxRXNYam9Td0V4Z1lFcDBFMVpzdnJJYVE0S3hkNUZFemhmYnAxcTRNX095R9IBVEFVX3lxTE9UUS0xN2lsWnk3SkhnVDltMUxENDBLNk5hcHV4RncycTZPZG9IZjR3dVZpcGY0WUxRaXUxQklaTk9ObVR5UXNuZVBqQWc4OVdISVZobg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "الخرف",
           "related_drugs": []
         }
       ]

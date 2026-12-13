@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ocrelizumab. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Ocrelizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ocrelizumab؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### [صحة الدقهلية تعلن تشغيل وحدتي التصلب المتعدد بمستشفيي السنبلاوين وأجا وصرف الأدوية للمرضى - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WmU4LW8yMllyZUFsOXY2ZUc5d00zeFJyVWhuYjkzazVydHRNclNSVHBXWXhkdm45dmh3cDI1VTRmbVQwNVptUlhJR2ZhUVhFTGRJZ2F3?oc=5)
+
+2026-12-13 <span class="news-indication-tag">التصلب المتعدد</span>
+
+<span class="news-basis">الصلة: “التصلب المتعدد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WmU4LW8yMllyZUFsOXY2ZUc5d00zeFJyVWhuYjkzazVydHRNclNSVHBXWXhkdm45dmh3cDI1VTRmbVQwNVptUlhJR2ZhUVhFTGRJZ2F3?oc=5)
+
+---
 
 ### [دراسة: ممارسة الرياضة قد تقلل خطر الانتكاس لدى مرضى التصلب اللويحي](https://news.google.com/rss/articles/CBMiugFBVV95cUxPV0pEZTNpTWNaT01RN1p0cjhkWS1mc1o4aDdhbmZzU0F1MXFobVVJUVJ0ZnFpZGRrUDJ2dkpkanJQNXJ0M3ViU0taMUZvQnN6VE5rMDNyNWVRRzJiZ1JrX21TY3JyQ3hTa1pmRV9DUjVIaXZWTFdXVXU4WXpuUTlqM1NmRmp5NmZoVVhFcnVPOTdMUUdsc3ZkemxUTXctQzNWaEpCYlJZYUJUN3EyUXp4aFNhdmRKUmNiNGc?oc=5)
 

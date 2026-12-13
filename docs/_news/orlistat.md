@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Orlistat؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (9)
+
+### [صحيفة: أسترازينيكا تقترب من شراء ريذم المنتجة لأدوية السمنة - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoNjJINHRvT21GZjFvdmtuR0JULVd1NjJkOWllemxaUnVMOVJQS0V3SlVJQUk3VUprbFFfbUFidWw3MUpMUy1yOVpHWFZKRm1XTGJNSFNn?oc=5)
+
+2026-12-13 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoNjJINHRvT21GZjFvdmtuR0JULVd1NjJkOWllemxaUnVMOVJQS0V3SlVJQUk3VUprbFFfbUFidWw3MUpMUy1yOVpHWFZKRm1XTGJNSFNn?oc=5)
+
+---
 
 ### [فاكهة الفيجوا تخفض ضغط الدم لدى الأشخاص الذين يعانون من زيادة الوزن | إضآءات](https://news.google.com/rss/articles/CBMijwRBVV95cUxPWWlZTHpFamVwbF9tQTdmR2paSVQtMkRjN3RHaU1JcGF5eTBsUkt1cl8xNkZTY25pbjRpUHU0czBrTVBvQ0Zqa0FobTE3bm5wNkgtV2NobC1FcjVKUHBJYzhHbGZmZHJPYXoyUjZiNVFDWHJUendlS1p6cEp1bDhQbUJuME81ZVRPbkxqaUZCdkxIb2tUTTVWSWI3Z3NkUzJtbU1KZFgxa0VxZ0VoLXJoNHRFQ0c3RVZLT0l4ajBwWWZQM1B2ZTU5YTZfMkRsWVRuSF9CYWYwdHd3dVU1Wm9fWlNGUXlrX08zTDZKbi00N3NPRGdyVDhpYlJHd3czeHZjTHRSQ3B4aEdHY3BnQ2NWZ0ZUNHFQUXRfQVl4V3hVWl9jVS04STEteWVBNXhrcGlobGtrRzM5bnRfM2pDUXdlZnFaRFhwSmxtbk5Lb3FhbHljQW9kelltNTVCal9kRGdCZ2VFQ2E2ell1c3FfVmQ4SDByU1BEckhkSXBzbkUzQmgwMmpfd190b016Tm12cV9PSWpGN2M5RkFxM3lzeFA1dzE3azF2OE9wY0hrLUhzVG5YVUxDMXhBdlk4OERnVWI0R1FPZ21wU2ptVjdLbDNSblYxNU02UkEwZVowRzVORTl2dHcxSDVyZGtmX3h1ZGRuQjVjcWMzY1l2ZU93QVNjVUF0NmVoSTlqdjdKd05VOA?oc=5)
 
@@ -42,6 +52,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">الصلة: “زيادة الوزن” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [ida2at.org](https://news.google.com/rss/articles/CBMijwRBVV95cUxPWWlZTHpFamVwbF9tQTdmR2paSVQtMkRjN3RHaU1JcGF5eTBsUkt1cl8xNkZTY25pbjRpUHU0czBrTVBvQ0Zqa0FobTE3bm5wNkgtV2NobC1FcjVKUHBJYzhHbGZmZHJPYXoyUjZiNVFDWHJUendlS1p6cEp1bDhQbUJuME81ZVRPbkxqaUZCdkxIb2tUTTVWSWI3Z3NkUzJtbU1KZFgxa0VxZ0VoLXJoNHRFQ0c3RVZLT0l4ajBwWWZQM1B2ZTU5YTZfMkRsWVRuSF9CYWYwdHd3dVU1Wm9fWlNGUXlrX08zTDZKbi00N3NPRGdyVDhpYlJHd3czeHZjTHRSQ3B4aEdHY3BnQ2NWZ0ZUNHFQUXRfQVl4V3hVWl9jVS04STEteWVBNXhrcGlobGtrRzM5bnRfM2pDUXdlZnFaRFhwSmxtbk5Lb3FhbHljQW9kelltNTVCal9kRGdCZ2VFQ2E2ell1c3FfVmQ4SDByU1BEckhkSXBzbkUzQmgwMmpfd190b016Tm12cV9PSWpGN2M5RkFxM3lzeFA1dzE3azF2OE9wY0hrLUhzVG5YVUxDMXhBdlk4OERnVWI0R1FPZ21wU2ptVjdLbDNSblYxNU02UkEwZVowRzVORTl2dHcxSDVyZGtmX3h1ZGRuQjVjcWMzY1l2ZU93QVNjVUF0NmVoSTlqdjdKd05VOA?oc=5)
+
+---
+
+### [العالم المصرى الدكتور محمود سلامة: تطوير علاجات لتجديد خلايا القلب ومواجهة السمنة دون خسارة العضلات - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTFBzX1JXR0tJQVJ3VHN2c3MtQl9LZzlMSzdHVlNybjAxcnY0dmJIemlpQ1phM3A4YWEyV1VRS0lxYUhvc2F6?oc=5)
+
+2026-12-10 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTFBzX1JXR0tJQVJ3VHN2c3MtQl9LZzlMSzdHVlNybjAxcnY0dmJIemlpQ1phM3A4YWEyV1VRS0lxYUhvc2F6?oc=5)
 
 ---
 

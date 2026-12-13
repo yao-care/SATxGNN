@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Salbutamol. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Salbutamol؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Salbutamol</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Salbutamol</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (11)
+
+### [الصحة تقدم روشتة شتوية لمرضى الربو.. 4 نصائح لتجنب نوبات ضيق التنفس - اليوم السابع](https://news.google.com/rss/articles/CBMiyANBVV95cUxPZk14dkZsRTVwcDNLaC1rR3E2UldjYlYtZG9BZnRERnYxM0VYSTgweUZKRUhLNEtJbXNNS3pjdzlYLWdkQkRoeWdUX0JFT3VFVUFZRWQ4YkNPTGFUOGRoNnQyNjdBTzQ3NHZhc29wbWNfQ0lIaGF3YnJGUEt6bXdSakRDNWJtamUtYWdZRmlUYTJ2Q3hIYkdjdENoYnpFZXZLeWd4cHdjcERrWHZQSXN2d2YyMHJOUGFFX3FJdTVjMXBCTlRMWjJNTkk3SWpEZGxrMUpoOEdBdkRxRVJ0SlVTSFlldzhSSTdpRzdpY2IwZDBuM3c5c0JUb2N0em15RGtGcm5VTnZLbkU0a3ZsZEZlWDM0UnAycC1DOGhSVTdGZy1qQVJ1QmJDSFlPZUtobkY0blRWN2x6WFNvSEpjT1NFX1diLV9mLXBJbzQ5TUQ5eTZuVnRPQU1BMm83YXJLckc2d29lTGNDM2N3YlhsR1NUZnVVaG1HMFhTU0pOTlA2azU5SHFGcHYxck1HQ2VUMEdHY0ZtUWRGMUhsVG5QTnZXUVVkRmh4OGEyLVlrY1d2TlpoWmgzVnZJU3FWZm9jZXVUcGxxak9qX1LSAcMDQVVfeXFMTXVZaGkxWmhCQXhWX1ZxN1NlWnBvRmtSY2NISnpxSWNaMU91WFRGTFhEQ0t2emQxZ0QzTnJlcU9vZzhMUGNZOVNYcnNQY2cwZi1NdTR0ZzBNRVR3TlZTaThraGdOYUQ2UTFQaWloazMxb1RnV0dHMy1NWmVzYlJMbC1uTmdEYUJsSzhQX3EtQW5ldzk0U0JEaE5PX2tLXzM3NjRhOGpDdHo0azdIMnd2NmEtZm1mSlVWXzI2elZqX296WENSbTdMdVJrYjVlenBVY0Z5SE0tMVZ3ODZHU2dHNVJYQ196VzFJeFBnZVAzeGhCdEc0RnJJNlA1V0hva3BYZ01ETE96eklZUnZEOUtaRlFWX2JkR29qOXhoSXhZXzMwRHpCaEdHS1BjeUVjWk1SOGJTYWJuY19uMGgySkVSUENXTVQ2dlJhUjEtLWNhQmpTUWFpMjNlak9LQkcyWWRFQkgwWU5jWEF5bWM0UzBoZVM2Qks4ZTFldURnLUZUZTBXOXpIVjVnVkxVTjNfQmlOMWtlOUlyeEdCTFlUWlB6a005djJibFZ1QVg0WUk1VGVmZ2FmMmozbm0ta2R6VUhxWXhtQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">الربو</span>
+
+<span class="news-basis">الصلة: “الربو” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMiyANBVV95cUxPZk14dkZsRTVwcDNLaC1rR3E2UldjYlYtZG9BZnRERnYxM0VYSTgweUZKRUhLNEtJbXNNS3pjdzlYLWdkQkRoeWdUX0JFT3VFVUFZRWQ4YkNPTGFUOGRoNnQyNjdBTzQ3NHZhc29wbWNfQ0lIaGF3YnJGUEt6bXdSakRDNWJtamUtYWdZRmlUYTJ2Q3hIYkdjdENoYnpFZXZLeWd4cHdjcERrWHZQSXN2d2YyMHJOUGFFX3FJdTVjMXBCTlRMWjJNTkk3SWpEZGxrMUpoOEdBdkRxRVJ0SlVTSFlldzhSSTdpRzdpY2IwZDBuM3c5c0JUb2N0em15RGtGcm5VTnZLbkU0a3ZsZEZlWDM0UnAycC1DOGhSVTdGZy1qQVJ1QmJDSFlPZUtobkY0blRWN2x6WFNvSEpjT1NFX1diLV9mLXBJbzQ5TUQ5eTZuVnRPQU1BMm83YXJLckc2d29lTGNDM2N3YlhsR1NUZnVVaG1HMFhTU0pOTlA2azU5SHFGcHYxck1HQ2VUMEdHY0ZtUWRGMUhsVG5QTnZXUVVkRmh4OGEyLVlrY1d2TlpoWmgzVnZJU3FWZm9jZXVUcGxxak9qX1LSAcMDQVVfeXFMTXVZaGkxWmhCQXhWX1ZxN1NlWnBvRmtSY2NISnpxSWNaMU91WFRGTFhEQ0t2emQxZ0QzTnJlcU9vZzhMUGNZOVNYcnNQY2cwZi1NdTR0ZzBNRVR3TlZTaThraGdOYUQ2UTFQaWloazMxb1RnV0dHMy1NWmVzYlJMbC1uTmdEYUJsSzhQX3EtQW5ldzk0U0JEaE5PX2tLXzM3NjRhOGpDdHo0azdIMnd2NmEtZm1mSlVWXzI2elZqX296WENSbTdMdVJrYjVlenBVY0Z5SE0tMVZ3ODZHU2dHNVJYQ196VzFJeFBnZVAzeGhCdEc0RnJJNlA1V0hva3BYZ01ETE96eklZUnZEOUtaRlFWX2JkR29qOXhoSXhZXzMwRHpCaEdHS1BjeUVjWk1SOGJTYWJuY19uMGgySkVSUENXTVQ2dlJhUjEtLWNhQmpTUWFpMjNlak9LQkcyWWRFQkgwWU5jWEF5bWM0UzBoZVM2Qks4ZTFldURnLUZUZTBXOXpIVjVnVkxVTjNfQmlOMWtlOUlyeEdCTFlUWlB6a005djJibFZ1QVg0WUk1VGVmZ2FmMmozbm0ta2R6VUhxWXhtQQ?oc=5)
+
+---
+
+### [سوق أجهزة البخاخات محددة الجرعة حتى 2035: عبء الربو والانسداد الرئوي يدعم النمو - الأخبار والإحصاءات](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3lDcVNxblpSejFrSkJTSHc4aGFxQkh4cXRQVjVNcG43eUttTEs3b09teUJuOVBaZDZtNmtHb3hBU0hZRWJRTUFwOTNFV1V5NlpSVkktQlpUaU5ydUJGMDBIaWhEdmc3MkhVZWJkMS1JNF9GZEZxRzdyMGFEX0o5dzNUeG83SW5QdmJjcWVRaGtWd1VtbDNqYm95YXhIeXdWTzE4NlJlaXluU3BuQ09UMkVPX2tBQjFtSmF6VXZoZDNLX0hDVTBoZA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">الربو</span>
+
+<span class="news-basis">الصلة: “الربو” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3lDcVNxblpSejFrSkJTSHc4aGFxQkh4cXRQVjVNcG43eUttTEs3b09teUJuOVBaZDZtNmtHb3hBU0hZRWJRTUFwOTNFV1V5NlpSVkktQlpUaU5ydUJGMDBIaWhEdmc3MkhVZWJkMS1JNF9GZEZxRzdyMGFEX0o5dzNUeG83SW5QdmJjcWVRaGtWd1VtbDNqYm95YXhIeXdWTzE4NlJlaXluU3BuQ09UMkVPX2tBQjFtSmF6VXZoZDNLX0hDVTBoZA?oc=5)
+
+---
 
 ### [التقدم الذي أحرزته فيتنام في مجال سياسات وإدارة علاج الربو.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUEh6MHM1c1d5c1kxRHZnYnRHYndfcmFvd3kzVHNTZTVQdkFZekJ6VDZnMnVCTlZGUlFUOU1tQlpBRzNQd3lzTHpEdTZYMDBUZm55Wm1OXzFVOGY1ZnJMTEVUNWlGbEJ2X2YwQ2RkZndSZXN1RFZGTk45R2JWMkxHQWh5Sm5Pd256bW5TcUl3NXJBVElNQkhiMjBSTDZpTkVob2NRRkpXbjVpUQ?oc=5)
 

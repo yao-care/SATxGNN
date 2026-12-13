@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الانسداد الرئوي (obstructive lung disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الانسداد الرئوي (obstructive lung disease). 7 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الانسداد الرئوي (obstructive lung disease). 9 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن الانسداد الرئوي (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الانسداد الرئوي (obstructive lung disease)؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>الانسداد الرئوي (obstructive lung disease)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>الانسداد الرئوي (obstructive lung disease)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (9)
+
+### [تعزيز السياسات للاستجابة لمرض الانسداد الرئوي المزمن.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3dxRDdQOWRkZkRHZEp0eUJ2SXVxRURQc2pXX05uaVo1dEZyUUs1X0xxSTRHZXptd0dMRTFoMl9kQ2dwaW51T0JrZnNYT0FyTXpldkJsMFNWYnVyTUM4dGtSZEJrQlY3Y2NXcFQ4bzFYUmVaM2VPcVJWek96UHFhUkNndVJxaUY1YTc5TnFBWQ?oc=5)
+
+2026-12-11
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3dxRDdQOWRkZkRHZEp0eUJ2SXVxRURQc2pXX05uaVo1dEZyUUs1X0xxSTRHZXptd0dMRTFoMl9kQ2dwaW51T0JrZnNYT0FyTXpldkJsMFNWYnVyTUM4dGtSZEJrQlY3Y2NXcFQ4bzFYUmVaM2VPcVJWek96UHFhUkNndVJxaUY1YTc5TnFBWQ?oc=5)
+
+---
+
+### [التدخين يسرّع تدهور مرضى الانسداد الرئوي المزمن - أخبار 24](https://news.google.com/rss/articles/CBMiogNBVV95cUxOTWRkcHJqNFVRTTZ0UXlLcldoSmxTb01yRWpnY1pVc3BTYXdUYW9xd2tOMFBsMmtqU1B0Yk04UHNlM3Rlb0c1OUZ3QThWT3dRSEJGb3hsQ2VxUU1lTGRJamxldk1FRzBLbDVsSFpZVXdsZTFDNkVmRi1PelY0TjV4OEpvc0pVdnZ5T0NxaWNNWEFBMTI0VmlUX0lBZFUyaXJ4UFc3SU4tWk0yUTlJTExoLXU1TzVROXpfZ25DZjhqc0tBTXBUS29zTHN3SnVEYnpzOXItZ1o1SGdnVzQ1NmNEZTE3NjJYbmR0c3VNQjlaVEpsczBxM3dXNE1HeHIzZU5oOERJX0wzejFlOXdhUnFHMnhmU1RibkdjczkxQjFRcFd0TzYtRmxmQlRzYlluTXh4SGhvcXV2Z0JiaFVWSlducVNCT3FDRTNrWjQzSjZraVFzZVlkbTBjVkUwX3VaWWdTWEtGZVpENlM5bUZpTnBUQjE3eDBlSkF4b2dTb2FqdGhUSlMweVpGMENycUpFX0lPVFd2Y21KeVY3SDMtY3VWWExn?oc=5)
+
+2026-12-11
+
+المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMiogNBVV95cUxOTWRkcHJqNFVRTTZ0UXlLcldoSmxTb01yRWpnY1pVc3BTYXdUYW9xd2tOMFBsMmtqU1B0Yk04UHNlM3Rlb0c1OUZ3QThWT3dRSEJGb3hsQ2VxUU1lTGRJamxldk1FRzBLbDVsSFpZVXdsZTFDNkVmRi1PelY0TjV4OEpvc0pVdnZ5T0NxaWNNWEFBMTI0VmlUX0lBZFUyaXJ4UFc3SU4tWk0yUTlJTExoLXU1TzVROXpfZ25DZjhqc0tBTXBUS29zTHN3SnVEYnpzOXItZ1o1SGdnVzQ1NmNEZTE3NjJYbmR0c3VNQjlaVEpsczBxM3dXNE1HeHIzZU5oOERJX0wzejFlOXdhUnFHMnhmU1RibkdjczkxQjFRcFd0TzYtRmxmQlRzYlluTXh4SGhvcXV2Z0JiaFVWSlducVNCT3FDRTNrWjQzSjZraVFzZVlkbTBjVkUwX3VaWWdTWEtGZVpENlM5bUZpTnBUQjE3eDBlSkF4b2dTb2FqdGhUSlMweVpGMENycUpFX0lPVFd2Y21KeVY3SDMtY3VWWExn?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1YVzU5VWFxLWl5aU1USmt6M1E3QldIbjVMRTI0LXByRFB0M0dYOEc4V0NRN0xuQkIzOVFn?oc=5)
+
+---
 
 ### [نابل ... قافلة صحية للتقصي المبكر عن مرض الانسداد الرئوي المزمن ومرض الربو يوم 11 ديسمبر 2026 بالمركز الوسيط بوعرقوب](https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYc1hlTVJvWmFDRW5LTHFkMTZxMEV1SnlQY0U0dDJVS2ZnQkFSS1VsLTB5OGo2M25MQ2NJaEREOTVIZ0JEX1dxQnlwZWxLRXpLOThlR1pjWHk?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن التصلب اللويحي (multiple sclerosis)"
+title: "أخبار عن التصلب المتعدد (multiple sclerosis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التصلب اللويحي (multiple sclerosis). 7 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التصلب المتعدد (multiple sclerosis). 8 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
-# أخبار عن التصلب اللويحي (multiple sclerosis)
+# أخبار عن التصلب المتعدد (multiple sclerosis)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ التصلب اللويحي (multiple sclerosis)؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>التصلب اللويحي (multiple sclerosis)</strong> و2 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ التصلب المتعدد (multiple sclerosis)؟">
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>التصلب المتعدد (multiple sclerosis)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «التصلب اللويحي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «التصلب المتعدد» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### [صحة الدقهلية تعلن تشغيل وحدتي التصلب المتعدد بمستشفيي السنبلاوين وأجا وصرف الأدوية للمرضى - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WmU4LW8yMllyZUFsOXY2ZUc5d00zeFJyVWhuYjkzazVydHRNclNSVHBXWXhkdm45dmh3cDI1VTRmbVQwNVptUlhJR2ZhUVhFTGRJZ2F3?oc=5)
+
+2026-12-13
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WmU4LW8yMllyZUFsOXY2ZUc5d00zeFJyVWhuYjkzazVydHRNclNSVHBXWXhkdm45dmh3cDI1VTRmbVQwNVptUlhJR2ZhUVhFTGRJZ2F3?oc=5)
+
+---
 
 ### [دراسة: ممارسة الرياضة قد تقلل خطر الانتكاس لدى مرضى التصلب اللويحي](https://news.google.com/rss/articles/CBMiugFBVV95cUxPV0pEZTNpTWNaT01RN1p0cjhkWS1mc1o4aDdhbmZzU0F1MXFobVVJUVJ0ZnFpZGRrUDJ2dkpkanJQNXJ0M3ViU0taMUZvQnN6VE5rMDNyNWVRRzJiZ1JrX21TY3JyQ3hTa1pmRV9DUjVIaXZWTFdXVXU4WXpuUTlqM1NmRmp5NmZoVVhFcnVPOTdMUUdsc3ZkemxUTXctQzNWaEpCYlJZYUJUN3EyUXp4aFNhdmRKUmNiNGc?oc=5)
 

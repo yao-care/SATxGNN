@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن زيادة الوزن (obesity)"
+title: "أخبار عن السمنة (obesity)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن زيادة الوزن (obesity). 7 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السمنة (obesity). 9 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/obesity/
 last_modified_at: 2026-12-13
 ---
 
-# أخبار عن زيادة الوزن (obesity)
+# أخبار عن السمنة (obesity)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ زيادة الوزن (obesity)؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>زيادة الوزن (obesity)</strong> و1 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ السمنة (obesity)؟">
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>السمنة (obesity)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «زيادة الوزن» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «السمنة» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,29 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (9)
+
+### [صحيفة: أسترازينيكا تقترب من شراء ريذم المنتجة لأدوية السمنة - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoNjJINHRvT21GZjFvdmtuR0JULVd1NjJkOWllemxaUnVMOVJQS0V3SlVJQUk3VUprbFFfbUFidWw3MUpMUy1yOVpHWFZKRm1XTGJNSFNn?oc=5)
+
+2026-12-13
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoNjJINHRvT21GZjFvdmtuR0JULVd1NjJkOWllemxaUnVMOVJQS0V3SlVJQUk3VUprbFFfbUFidWw3MUpMUy1yOVpHWFZKRm1XTGJNSFNn?oc=5)
+
+---
 
 ### [فاكهة الفيجوا تخفض ضغط الدم لدى الأشخاص الذين يعانون من زيادة الوزن | إضآءات](https://news.google.com/rss/articles/CBMijwRBVV95cUxPWWlZTHpFamVwbF9tQTdmR2paSVQtMkRjN3RHaU1JcGF5eTBsUkt1cl8xNkZTY25pbjRpUHU0czBrTVBvQ0Zqa0FobTE3bm5wNkgtV2NobC1FcjVKUHBJYzhHbGZmZHJPYXoyUjZiNVFDWHJUendlS1p6cEp1bDhQbUJuME81ZVRPbkxqaUZCdkxIb2tUTTVWSWI3Z3NkUzJtbU1KZFgxa0VxZ0VoLXJoNHRFQ0c3RVZLT0l4ajBwWWZQM1B2ZTU5YTZfMkRsWVRuSF9CYWYwdHd3dVU1Wm9fWlNGUXlrX08zTDZKbi00N3NPRGdyVDhpYlJHd3czeHZjTHRSQ3B4aEdHY3BnQ2NWZ0ZUNHFQUXRfQVl4V3hVWl9jVS04STEteWVBNXhrcGlobGtrRzM5bnRfM2pDUXdlZnFaRFhwSmxtbk5Lb3FhbHljQW9kelltNTVCal9kRGdCZ2VFQ2E2ell1c3FfVmQ4SDByU1BEckhkSXBzbkUzQmgwMmpfd190b016Tm12cV9PSWpGN2M5RkFxM3lzeFA1dzE3azF2OE9wY0hrLUhzVG5YVUxDMXhBdlk4OERnVWI0R1FPZ21wU2ptVjdLbDNSblYxNU02UkEwZVowRzVORTl2dHcxSDVyZGtmX3h1ZGRuQjVjcWMzY1l2ZU93QVNjVUF0NmVoSTlqdjdKd05VOA?oc=5)
 
 2026-12-11
 
 المصدر: [ida2at.org](https://news.google.com/rss/articles/CBMijwRBVV95cUxPWWlZTHpFamVwbF9tQTdmR2paSVQtMkRjN3RHaU1JcGF5eTBsUkt1cl8xNkZTY25pbjRpUHU0czBrTVBvQ0Zqa0FobTE3bm5wNkgtV2NobC1FcjVKUHBJYzhHbGZmZHJPYXoyUjZiNVFDWHJUendlS1p6cEp1bDhQbUJuME81ZVRPbkxqaUZCdkxIb2tUTTVWSWI3Z3NkUzJtbU1KZFgxa0VxZ0VoLXJoNHRFQ0c3RVZLT0l4ajBwWWZQM1B2ZTU5YTZfMkRsWVRuSF9CYWYwdHd3dVU1Wm9fWlNGUXlrX08zTDZKbi00N3NPRGdyVDhpYlJHd3czeHZjTHRSQ3B4aEdHY3BnQ2NWZ0ZUNHFQUXRfQVl4V3hVWl9jVS04STEteWVBNXhrcGlobGtrRzM5bnRfM2pDUXdlZnFaRFhwSmxtbk5Lb3FhbHljQW9kelltNTVCal9kRGdCZ2VFQ2E2ell1c3FfVmQ4SDByU1BEckhkSXBzbkUzQmgwMmpfd190b016Tm12cV9PSWpGN2M5RkFxM3lzeFA1dzE3azF2OE9wY0hrLUhzVG5YVUxDMXhBdlk4OERnVWI0R1FPZ21wU2ptVjdLbDNSblYxNU02UkEwZVowRzVORTl2dHcxSDVyZGtmX3h1ZGRuQjVjcWMzY1l2ZU93QVNjVUF0NmVoSTlqdjdKd05VOA?oc=5)
+
+---
+
+### [العالم المصرى الدكتور محمود سلامة: تطوير علاجات لتجديد خلايا القلب ومواجهة السمنة دون خسارة العضلات - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTFBzX1JXR0tJQVJ3VHN2c3MtQl9LZzlMSzdHVlNybjAxcnY0dmJIemlpQ1phM3A4YWEyV1VRS0lxYUhvc2F6?oc=5)
+
+2026-12-10
+
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTFBzX1JXR0tJQVJ3VHN2c3MtQl9LZzlMSzdHVlNybjAxcnY0dmJIemlpQ1phM3A4YWEyV1VRS0lxYUhvc2F6?oc=5)
 
 ---
 

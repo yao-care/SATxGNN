@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Epinephrine. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Epinephrine؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (15)
+
+### [الصحة تقدم روشتة شتوية لمرضى الربو.. 4 نصائح لتجنب نوبات ضيق التنفس - اليوم السابع](https://news.google.com/rss/articles/CBMiyANBVV95cUxPZk14dkZsRTVwcDNLaC1rR3E2UldjYlYtZG9BZnRERnYxM0VYSTgweUZKRUhLNEtJbXNNS3pjdzlYLWdkQkRoeWdUX0JFT3VFVUFZRWQ4YkNPTGFUOGRoNnQyNjdBTzQ3NHZhc29wbWNfQ0lIaGF3YnJGUEt6bXdSakRDNWJtamUtYWdZRmlUYTJ2Q3hIYkdjdENoYnpFZXZLeWd4cHdjcERrWHZQSXN2d2YyMHJOUGFFX3FJdTVjMXBCTlRMWjJNTkk3SWpEZGxrMUpoOEdBdkRxRVJ0SlVTSFlldzhSSTdpRzdpY2IwZDBuM3c5c0JUb2N0em15RGtGcm5VTnZLbkU0a3ZsZEZlWDM0UnAycC1DOGhSVTdGZy1qQVJ1QmJDSFlPZUtobkY0blRWN2x6WFNvSEpjT1NFX1diLV9mLXBJbzQ5TUQ5eTZuVnRPQU1BMm83YXJLckc2d29lTGNDM2N3YlhsR1NUZnVVaG1HMFhTU0pOTlA2azU5SHFGcHYxck1HQ2VUMEdHY0ZtUWRGMUhsVG5QTnZXUVVkRmh4OGEyLVlrY1d2TlpoWmgzVnZJU3FWZm9jZXVUcGxxak9qX1LSAcMDQVVfeXFMTXVZaGkxWmhCQXhWX1ZxN1NlWnBvRmtSY2NISnpxSWNaMU91WFRGTFhEQ0t2emQxZ0QzTnJlcU9vZzhMUGNZOVNYcnNQY2cwZi1NdTR0ZzBNRVR3TlZTaThraGdOYUQ2UTFQaWloazMxb1RnV0dHMy1NWmVzYlJMbC1uTmdEYUJsSzhQX3EtQW5ldzk0U0JEaE5PX2tLXzM3NjRhOGpDdHo0azdIMnd2NmEtZm1mSlVWXzI2elZqX296WENSbTdMdVJrYjVlenBVY0Z5SE0tMVZ3ODZHU2dHNVJYQ196VzFJeFBnZVAzeGhCdEc0RnJJNlA1V0hva3BYZ01ETE96eklZUnZEOUtaRlFWX2JkR29qOXhoSXhZXzMwRHpCaEdHS1BjeUVjWk1SOGJTYWJuY19uMGgySkVSUENXTVQ2dlJhUjEtLWNhQmpTUWFpMjNlak9LQkcyWWRFQkgwWU5jWEF5bWM0UzBoZVM2Qks4ZTFldURnLUZUZTBXOXpIVjVnVkxVTjNfQmlOMWtlOUlyeEdCTFlUWlB6a005djJibFZ1QVg0WUk1VGVmZ2FmMmozbm0ta2R6VUhxWXhtQQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">الربو</span>
+
+<span class="news-basis">الصلة: “الربو” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMiyANBVV95cUxPZk14dkZsRTVwcDNLaC1rR3E2UldjYlYtZG9BZnRERnYxM0VYSTgweUZKRUhLNEtJbXNNS3pjdzlYLWdkQkRoeWdUX0JFT3VFVUFZRWQ4YkNPTGFUOGRoNnQyNjdBTzQ3NHZhc29wbWNfQ0lIaGF3YnJGUEt6bXdSakRDNWJtamUtYWdZRmlUYTJ2Q3hIYkdjdENoYnpFZXZLeWd4cHdjcERrWHZQSXN2d2YyMHJOUGFFX3FJdTVjMXBCTlRMWjJNTkk3SWpEZGxrMUpoOEdBdkRxRVJ0SlVTSFlldzhSSTdpRzdpY2IwZDBuM3c5c0JUb2N0em15RGtGcm5VTnZLbkU0a3ZsZEZlWDM0UnAycC1DOGhSVTdGZy1qQVJ1QmJDSFlPZUtobkY0blRWN2x6WFNvSEpjT1NFX1diLV9mLXBJbzQ5TUQ5eTZuVnRPQU1BMm83YXJLckc2d29lTGNDM2N3YlhsR1NUZnVVaG1HMFhTU0pOTlA2azU5SHFGcHYxck1HQ2VUMEdHY0ZtUWRGMUhsVG5QTnZXUVVkRmh4OGEyLVlrY1d2TlpoWmgzVnZJU3FWZm9jZXVUcGxxak9qX1LSAcMDQVVfeXFMTXVZaGkxWmhCQXhWX1ZxN1NlWnBvRmtSY2NISnpxSWNaMU91WFRGTFhEQ0t2emQxZ0QzTnJlcU9vZzhMUGNZOVNYcnNQY2cwZi1NdTR0ZzBNRVR3TlZTaThraGdOYUQ2UTFQaWloazMxb1RnV0dHMy1NWmVzYlJMbC1uTmdEYUJsSzhQX3EtQW5ldzk0U0JEaE5PX2tLXzM3NjRhOGpDdHo0azdIMnd2NmEtZm1mSlVWXzI2elZqX296WENSbTdMdVJrYjVlenBVY0Z5SE0tMVZ3ODZHU2dHNVJYQ196VzFJeFBnZVAzeGhCdEc0RnJJNlA1V0hva3BYZ01ETE96eklZUnZEOUtaRlFWX2JkR29qOXhoSXhZXzMwRHpCaEdHS1BjeUVjWk1SOGJTYWJuY19uMGgySkVSUENXTVQ2dlJhUjEtLWNhQmpTUWFpMjNlak9LQkcyWWRFQkgwWU5jWEF5bWM0UzBoZVM2Qks4ZTFldURnLUZUZTBXOXpIVjVnVkxVTjNfQmlOMWtlOUlyeEdCTFlUWlB6a005djJibFZ1QVg0WUk1VGVmZ2FmMmozbm0ta2R6VUhxWXhtQQ?oc=5)
+
+---
+
+### [سوق أجهزة البخاخات محددة الجرعة حتى 2035: عبء الربو والانسداد الرئوي يدعم النمو - الأخبار والإحصاءات](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3lDcVNxblpSejFrSkJTSHc4aGFxQkh4cXRQVjVNcG43eUttTEs3b09teUJuOVBaZDZtNmtHb3hBU0hZRWJRTUFwOTNFV1V5NlpSVkktQlpUaU5ydUJGMDBIaWhEdmc3MkhVZWJkMS1JNF9GZEZxRzdyMGFEX0o5dzNUeG83SW5QdmJjcWVRaGtWd1VtbDNqYm95YXhIeXdWTzE4NlJlaXluU3BuQ09UMkVPX2tBQjFtSmF6VXZoZDNLX0hDVTBoZA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">الربو</span>
+
+<span class="news-basis">الصلة: “الربو” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [IndexBox](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZ3lDcVNxblpSejFrSkJTSHc4aGFxQkh4cXRQVjVNcG43eUttTEs3b09teUJuOVBaZDZtNmtHb3hBU0hZRWJRTUFwOTNFV1V5NlpSVkktQlpUaU5ydUJGMDBIaWhEdmc3MkhVZWJkMS1JNF9GZEZxRzdyMGFEX0o5dzNUeG83SW5QdmJjcWVRaGtWd1VtbDNqYm95YXhIeXdWTzE4NlJlaXluU3BuQ09UMkVPX2tBQjFtSmF6VXZoZDNLX0hDVTBoZA?oc=5)
+
+---
+
+### [تعزيز السياسات للاستجابة لمرض الانسداد الرئوي المزمن.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3dxRDdQOWRkZkRHZEp0eUJ2SXVxRURQc2pXX05uaVo1dEZyUUs1X0xxSTRHZXptd0dMRTFoMl9kQ2dwaW51T0JrZnNYT0FyTXpldkJsMFNWYnVyTUM4dGtSZEJrQlY3Y2NXcFQ4bzFYUmVaM2VPcVJWek96UHFhUkNndVJxaUY1YTc5TnFBWQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3dxRDdQOWRkZkRHZEp0eUJ2SXVxRURQc2pXX05uaVo1dEZyUUs1X0xxSTRHZXptd0dMRTFoMl9kQ2dwaW51T0JrZnNYT0FyTXpldkJsMFNWYnVyTUM4dGtSZEJrQlY3Y2NXcFQ4bzFYUmVaM2VPcVJWek96UHFhUkNndVJxaUY1YTc5TnFBWQ?oc=5)
+
+---
+
+### [التدخين يسرّع تدهور مرضى الانسداد الرئوي المزمن - أخبار 24](https://news.google.com/rss/articles/CBMiogNBVV95cUxOTWRkcHJqNFVRTTZ0UXlLcldoSmxTb01yRWpnY1pVc3BTYXdUYW9xd2tOMFBsMmtqU1B0Yk04UHNlM3Rlb0c1OUZ3QThWT3dRSEJGb3hsQ2VxUU1lTGRJamxldk1FRzBLbDVsSFpZVXdsZTFDNkVmRi1PelY0TjV4OEpvc0pVdnZ5T0NxaWNNWEFBMTI0VmlUX0lBZFUyaXJ4UFc3SU4tWk0yUTlJTExoLXU1TzVROXpfZ25DZjhqc0tBTXBUS29zTHN3SnVEYnpzOXItZ1o1SGdnVzQ1NmNEZTE3NjJYbmR0c3VNQjlaVEpsczBxM3dXNE1HeHIzZU5oOERJX0wzejFlOXdhUnFHMnhmU1RibkdjczkxQjFRcFd0TzYtRmxmQlRzYlluTXh4SGhvcXV2Z0JiaFVWSlducVNCT3FDRTNrWjQzSjZraVFzZVlkbTBjVkUwX3VaWWdTWEtGZVpENlM5bUZpTnBUQjE3eDBlSkF4b2dTb2FqdGhUSlMweVpGMENycUpFX0lPVFd2Y21KeVY3SDMtY3VWWExn?oc=5)
+
+2026-12-11 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
+
+المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMiogNBVV95cUxOTWRkcHJqNFVRTTZ0UXlLcldoSmxTb01yRWpnY1pVc3BTYXdUYW9xd2tOMFBsMmtqU1B0Yk04UHNlM3Rlb0c1OUZ3QThWT3dRSEJGb3hsQ2VxUU1lTGRJamxldk1FRzBLbDVsSFpZVXdsZTFDNkVmRi1PelY0TjV4OEpvc0pVdnZ5T0NxaWNNWEFBMTI0VmlUX0lBZFUyaXJ4UFc3SU4tWk0yUTlJTExoLXU1TzVROXpfZ25DZjhqc0tBTXBUS29zTHN3SnVEYnpzOXItZ1o1SGdnVzQ1NmNEZTE3NjJYbmR0c3VNQjlaVEpsczBxM3dXNE1HeHIzZU5oOERJX0wzejFlOXdhUnFHMnhmU1RibkdjczkxQjFRcFd0TzYtRmxmQlRzYlluTXh4SGhvcXV2Z0JiaFVWSlducVNCT3FDRTNrWjQzSjZraVFzZVlkbTBjVkUwX3VaWWdTWEtGZVpENlM5bUZpTnBUQjE3eDBlSkF4b2dTb2FqdGhUSlMweVpGMENycUpFX0lPVFd2Y21KeVY3SDMtY3VWWExn?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1YVzU5VWFxLWl5aU1USmt6M1E3QldIbjVMRTI0LXByRFB0M0dYOEc4V0NRN0xuQkIzOVFn?oc=5)
+
+---
 
 ### [التقدم الذي أحرزته فيتنام في مجال سياسات وإدارة علاج الربو.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUEh6MHM1c1d5c1kxRHZnYnRHYndfcmFvd3kzVHNTZTVQdkFZekJ6VDZnMnVCTlZGUlFUOU1tQlpBRzNQd3lzTHpEdTZYMDBUZm55Wm1OXzFVOGY1ZnJMTEVUNWlGbEJ2X2YwQ2RkZndSZXN1RFZGTk45R2JWMkxHQWh5Sm5Pd256bW5TcUl3NXJBVElNQkhiMjBSTDZpTkVob2NRRkpXbjVpUQ?oc=5)
 

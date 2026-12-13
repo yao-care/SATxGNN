@@ -213,6 +213,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [بتقنية الحمض النووي الريبي.. روسيا تستهدف سرطان البنكرياس - اخبارك نت](https://news.google.com/rss/articles/CBMi4wNBVV95cUxQTTdCN0t3Sk43QUZSdHFZMG00V3ppT1FWQXRYRmJTLTVkTjl3Ym1BTThFVlh1TGQwYmJFV0dxQURIaHNQZjdPNTlOb2d4R1N1QW1tSl9YTTZHYnB4SjA1M2swZ251QnFEU2lFM01IS2V6TG40MVhjVDVVVFZ0dW1uWk9fTVVfZ196NENvdzF3MmxtOTcxYW02al9VbEdYRmdMajZtVzRYX09mR1gxOW1KcGs0VDZQZW1OUTk2ZldpM3ROSlY3amxRY3JKcnRiSE1qdXVXRXhKVHJxa2UxU0lDRjJVZ3N5bzNJQl82a1VFaTAtUnpCMTFRR0RuaHFDVFlqclhfeXhUY3JxOExWb0RHWEFpdVVrb3RpRFZKVmpvV1dKd09SVDdoSC1ZVGpsNnFRZzhVWkNYdVRxWTJvRVhuRm51QW9ubEZEdVJ2Mk1aUkZCN1hCVDJyaGwyWHN0VDNvTEJFLUNYSHpqNjROYUlfbGFlMWFHc2gzYTZfNzZUX0V4d1ViS2U1YUc0bkJ0WGtDOFJldkVrU0ptZlQ1TTV5SGxIVk92bDhnOHR5MjhKTVpGVGtFeVRfQ2hQX245a3ZCMElMSTh4ZEpkNDl3N1ZGTlQ0TmRaMFpjUjV1VzJ1QXZHRWM?oc=5)
+
+2026-12-09 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L3)</span>
+
+المصدر: [اخبارك نت](https://news.google.com/rss/articles/CBMi4wNBVV95cUxQTTdCN0t3Sk43QUZSdHFZMG00V3ppT1FWQXRYRmJTLTVkTjl3Ym1BTThFVlh1TGQwYmJFV0dxQURIaHNQZjdPNTlOb2d4R1N1QW1tSl9YTTZHYnB4SjA1M2swZ251QnFEU2lFM01IS2V6TG40MVhjVDVVVFZ0dW1uWk9fTVVfZ196NENvdzF3MmxtOTcxYW02al9VbEdYRmdMajZtVzRYX09mR1gxOW1KcGs0VDZQZW1OUTk2ZldpM3ROSlY3amxRY3JKcnRiSE1qdXVXRXhKVHJxa2UxU0lDRjJVZ3N5bzNJQl82a1VFaTAtUnpCMTFRR0RuaHFDVFlqclhfeXhUY3JxOExWb0RHWEFpdVVrb3RpRFZKVmpvV1dKd09SVDdoSC1ZVGpsNnFRZzhVWkNYdVRxWTJvRVhuRm51QW9ubEZEdVJ2Mk1aUkZCN1hCVDJyaGwyWHN0VDNvTEJFLUNYSHpqNjROYUlfbGFlMWFHc2gzYTZfNzZUX0V4d1ViS2U1YUc0bkJ0WGtDOFJldkVrU0ptZlQ1TTV5SGxIVk92bDhnOHR5MjhKTVpGVGtFeVRfQ2hQX245a3ZCMElMSTh4ZEpkNDl3N1ZGTlQ0TmRaMFpjUjV1VzJ1QXZHRWM?oc=5)
+
+---
+
 ### [يجيب الأطباء على أسئلة حول ما إذا كان صبغ الشعر والسهر يسببان سرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlkeHZ4NGpBYmZyN1dCWWlpU2o1dXdCd3ppTm0zWE9FUjZxYWxMOVUzV1BiU3poVGU3ZTRzR2dTMlUyemplVE9UZS1rQk5CS0x2aEVEYksxOWxrcDdqYkdPWmtBS2tXOG1wSGJHc0tzVUN2VmkzUmRGdDNvRjBQNElXazI0UC1VWkRKZWxCLWw?oc=5)
 
 2026-12-09 <span class="news-indication-tag">سرطان</span>
@@ -413,6 +423,16 @@ last_modified_at: 2026-12-13
 
 ---
 
+### [د عز العرب : العلاج المناعي يفتح أملا جديدا لمرضى سرطان الكبد - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MWms4T19NZHhULUlSWHJqelpHdHA5eUhGczZhTklwRmRFU192RC1pUmpEUVJHZy1teF9ZRm04Z2p6YjY2ZW1tRl83RlY5QzhtVkZr?oc=5)
+
+2026-12-07 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L3)</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MWms4T19NZHhULUlSWHJqelpHdHA5eUhGczZhTklwRmRFU192RC1pUmpEUVJHZy1teF9ZRm04Z2p6YjY2ZW1tRl83RlY5QzhtVkZr?oc=5)
+
+---
+
 ### [تبين أن بقعة أرجوانية صغيرة عند قاعدة الظفر كانت سرطان الجلد.](https://news.google.com/rss/articles/CBMieEFVX3lxTFB6WVNXYk9WWHJyWFFrSURyU1R1X3NYQlBDVjVrX2hMUENmVXNLUl92bUFYajc0alU0NTEzak1BUVJfajVJNUJRMTNBRllnZm5FQWlSN0M0bFAwclNNS1VtakNFcVcwMlJJeGx6OS1UUkgxTzlmcjhTbg?oc=5)
 
 2026-12-07 <span class="news-indication-tag">سرطان</span>
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L3)</span>
 
 المصدر: [الكونسلتو](https://news.google.com/rss/articles/CBMi4wNBVV95cUxNb3pzRVo4YkE1U0pjVUVPZ0R0dFFDN2k2Z3NQSkhDZFBRSGEyX3d5TGp3Z1F4SHUzSTVVWFc2NVFfY2JORm5QUEg1VVROVTV3bkt6YlE0VEhwQTRNYkFQY05fWXlNUDU3SmNZTExXQkROWjdrT1NScFBMZ3J4MW9ITUhMbEotbXYtSmJYakYwWk1RN0RJNnl1bDVWVjlLOUpxcUhKU1lYYUl0TUNIemJXb1Q3Sy1Uak4tZzlWZnNoUmotelNwQmVSTE1IcnlfcVFqcFpvSmFjVjFVRElFTklBY3l3UnZBRWthdXBKUDg0SThRN3YyMm5QYXI3VXFraG5oaWR6amRIZ2ZHYkR3ZnBTc1BZLVlWcUtmZFBxbHQxbFNFYThmUGEtMDh5TDlrV1F3OEh1N2JIYjR1dEl2MUo2aVdRRC16cjliNldBQnJoUm9WY29VQVhqVklob3MtdjlodHk4SVh6MmxYU180N2RJYkNpSk9NZzRWNFVvanNyQ19TYlJHTHpFNzVqM2pEZVBWZk1yTkpiZVVRYjhNVmM1LVdmbGJyMTB6cy1KODd2QTZ3aHpWQWZmMldiTjBXZl9lYnpMQlc3RlBYRkxBWHJCaDY2VUJsZ25fR3Q1eUJOcEVReFnSAegDQVVfeXFMUFF0Y1YwV25iMk4wQkJkUERsQVdxSG82aldkbENwM3ZTQUpINmFqa1p4WTZaX3BqbGVJdHphbXhOdjhWd1BZbFNyUHlYV29pZGxyOEgxUnZibzhqRUw4cDR5OXl4cHpHSVE1dU9vczhOODZhOS1uMkdyWUNoRnFNRnlMcXhNcVA2anZsdHhleGpnUVV4N0tuQWg4S1o0OVAxZXpZY0VMVHdkZTZLUFhjSmtfb1o4NHVCT0xEbXluRENXNmtqZGRFRWh1MEQ3WGFUTU5ZanZ4TGFQbTEyQUF3SllmX0VUS0ZBV1Z2MzFQaXJLb1VLUmszd1JCMFhOVFdNVEgteXNyZmkyMWdnemJOZUtUd0RabjhlM3JhNUNobC1iQ1gtcnczRXJtdVk0bk52Nk1KLVR6SGE0N0otVkwtRFd4UXlRWVZzNUVBT0FKMUJHcklGbTVlZ1RMdEpCaFF0OTRPWVhRWG5Ra2UzNFRjNGVtVXpkSUZCTzRzZjBpbUwzcnBmbm5LZDJ1Szg1VjgwbmZJVG1qYkVYVGJlWVlNd25wanpWalliTXI1Z2xiaVlzTVhaSXd2UkdkM1B4bGZ3U1FBRjZfamZUNThYazljY1VRdWJYeThIcFJ3MzVmX1VnNU41LW1id3o?oc=5)
-
----
-
-### [تقنية جديدة تكشف أورام الكلى الخفية قبل ظهور أعراضها - بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mQVNMMWROLUZxWl84YlpTMi1vZ3VzZTZMYk03eW5XNkI5UENFeHhyTXpvNm9vSk9UZHhma1dndkdjZU85UldFNlB4Tkd0REU?oc=5)
-
-2026-12-05 <span class="news-indication-tag">أورام</span>
-
-<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L3)</span>
-
-المصدر: [بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mQVNMMWROLUZxWl84YlpTMi1vZ3VzZTZMYk03eW5XNkI5UENFeHhyTXpvNm9vSk9UZHhma1dndkdjZU85UldFNlB4Tkd0REU?oc=5)
-
----
-
-### [الحبوب الهرمونية لا تسبب سرطان الكبد عند النساء](https://news.google.com/rss/articles/CBMiREFVX3lxTFB2MnRPSk5lWmxMNEpoY1U4NGcyWFd5aEJWalVlREtnN1pGalJIRUQwbUNENVlfZkJ3ZUpybGRNXzFmblFh?oc=5)
-
-2026-12-05 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L3)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTFB2MnRPSk5lWmxMNEpoY1U4NGcyWFd5aEJWalVlREtnN1pGalJIRUQwbUNENVlfZkJ3ZUpybGRNXzFmblFh?oc=5)
 
 ---
 
