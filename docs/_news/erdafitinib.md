@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Erdafitinib. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Erdafitinib؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (7)
+
+### [انقطاع الطمث.. كيف تسد التكنولوجيا فجوة الرعاية الصحية للنساء؟ | CNN Arabic | CNN - CNN Arabic](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHJjSnphLXVkbHZjdjBJRGk4bFp5a1owS1gwSndmRUxnX2lIcTZkNF9kQUhxOUt2c0pMMXR5alI5SFB4UTlyZnNWdThRQU9ydy1xTUZOS1lvREdnbXV0TzIySlBBR3VfTjN1eFoyXzQxREFCeEZ0OXBDUExYTnptZWxCS0o5RmlwZ2lSLU1LaVRvN3VJSGc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [CNN Arabic](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHJjSnphLXVkbHZjdjBJRGk4bFp5a1owS1gwSndmRUxnX2lIcTZkNF9kQUhxOUt2c0pMMXR5alI5SFB4UTlyZnNWdThRQU9ydy1xTUZOS1lvREdnbXV0TzIySlBBR3VfTjN1eFoyXzQxREFCeEZ0OXBDUExYTnptZWxCS0o5RmlwZ2lSLU1LaVRvN3VJSGc?oc=5)
+
+---
+
+### [انقطاع الطمث.. كيف تسد التكنولوجيا فجوة الرعاية الصحية للنساء؟ - عرب فايف](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPMEtOVlBrVHRMM2JFTlMwbzZ4cWYxbEpjd0JQWWtYLUtvREhxUlNLb0FNd0YyR1RaRUNrbFQ3S0Y3VmdWamFBdUJUbVhtQnhtMWNfTHRRWU44Y09xMkU1T1pZT1Q4b0JCS0xXdm55V191OTRvRlNvak5IdzBxUmVxbzZGczVBbUVjdVQzS05lTVNkWDVJbl9IekRhX0FCM2dpVUxJWl9Gdzh0Q0Fxd3J3MHQ3NmdqWDUtWFM1SkFwd2RGeXJpRGV0MXVTR0RDUXQ0cDZLSmdvSlBzVWtGb05Qd1FISGl1bWxFZGdXYUJJREhTbXZTb29FOGRjb1RVbDZ4bk1IY3RCb0pfQlRDZDlaM0ZEV21DZ0l6WFk5N0NIbldKQzFrSk40YzRtalVGeTRDY0JoaGRmRTdLNVNma2JyUVE3NGx5S2plSHpndnZtME1YVWRRckxTUGhSNmRuRGpYbExKS21fbEo4VkVGYjB5czBHXy14OHplLURxeGlRMTBrWlE2ZWJLcm45RjlSR0ZWTTRHcHV0ZS1YbmNaM0YzajlTY1FrbUJzR3dXLVlBcnBWMDFINTU3cWZUZndNSkVrdVdCSFpiM2xzTnhoUHlZN1pxd0dscnpLakJxX1RpeTZxZVQ2UndUd3NyeldlYy1T?oc=5)
+
+2026-12-10 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [عرب فايف](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPMEtOVlBrVHRMM2JFTlMwbzZ4cWYxbEpjd0JQWWtYLUtvREhxUlNLb0FNd0YyR1RaRUNrbFQ3S0Y3VmdWamFBdUJUbVhtQnhtMWNfTHRRWU44Y09xMkU1T1pZT1Q4b0JCS0xXdm55V191OTRvRlNvak5IdzBxUmVxbzZGczVBbUVjdVQzS05lTVNkWDVJbl9IekRhX0FCM2dpVUxJWl9Gdzh0Q0Fxd3J3MHQ3NmdqWDUtWFM1SkFwd2RGeXJpRGV0MXVTR0RDUXQ0cDZLSmdvSlBzVWtGb05Qd1FISGl1bWxFZGdXYUJJREhTbXZTb29FOGRjb1RVbDZ4bk1IY3RCb0pfQlRDZDlaM0ZEV21DZ0l6WFk5N0NIbldKQzFrSk40YzRtalVGeTRDY0JoaGRmRTdLNVNma2JyUVE3NGx5S2plSHpndnZtME1YVWRRckxTUGhSNmRuRGpYbExKS21fbEo4VkVGYjB5czBHXy14OHplLURxeGlRMTBrWlE2ZWJLcm45RjlSR0ZWTTRHcHV0ZS1YbmNaM0YzajlTY1FrbUJzR3dXLVlBcnBWMDFINTU3cWZUZndNSkVrdVdCSFpiM2xzTnhoUHlZN1pxd0dscnpLakJxX1RpeTZxZVQ2UndUd3NyeldlYy1T?oc=5)
+
+---
 
 ### [أبحاث التصلب الجانبي الضموري في تركيا تنتقل من التصميم الحاسوبي إلى المختبر - تركيا عاجل](https://news.google.com/rss/articles/CBMilAJBVV95cUxQWFlraEhGdTYwNDFqZWRiUWs0Vk1aTnBiV3EyWDdVWFdpZ29xOUtialcycGlrNzJjUDhpbGJ4X09fYVB2bGt1MU9WdUdIbl9iaWtBcDJZNWk3ck0zZk9ZeGhCOU90WlJ3ZWNzcXNkMjFYWW1zSXJoOVBTUmVDU2NIWEtUU2dPYVNWLWt4NzE5azU1MjJjMDU1ODE4LVNZYTFtaHhKMDdnb0FKWUdTNkMydGEzdmNCSVJoVVI4NEIzaVZJVl8xaVRMR0ZuamE5NHhRNmkwRUt3eWJpa2lOdDhiMnI3b1FfdGpTcTM3cFR1U1pQR2gtMHlibnFDejRXaWRHQVpOckRfb3pNcWFpb0dwRTZFVnk?oc=5)
 

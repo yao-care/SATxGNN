@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Lisinopril. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Lisinopril
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Lisinopril؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Lisinopril</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Lisinopril</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (14)
+
+### [من ضعف الانتصاب إلى تسمم الحمل.. مشكلات جنسية وإنجابية قد تنذر بخطر أمراض القلب والسكتة الدماغية - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
+
+2026-12-12 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
+
+---
 
 ### [دراستان فرنسيتان تربطان ملوّنات الأغذية وملوّثاتها بزيادة مخاطر أمراض القلب والضغط والسكري](https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkVPQ1M1X3BxRjc2RUVaZUZ6NzBwTGFQQjdCWXFpVXd4bVpYWGhJaWtnWjI2QmhPSEd0QzUxeHMwdXp2ZFNIVkE0RFY5MmxsREhLZDlHWG5FeU1mTS1fM0VYaTlWcGxHVUszazh5Z2M4TU5NREZBbjBaMFFHR3dOR3FoeXVxTEgxLVcwYmZsY1EzeVBOV0lkMEdZeFdaOC1fdGZ5dFJtaTFIanRJSkt0QmNHV3k4ck9rR0N4YTRXTlZQM0JEZTdZ?oc=5)
 

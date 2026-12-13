@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Raloxifene. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/raloxifene/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Raloxifene
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Raloxifene؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Raloxifene</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Raloxifene</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/raloxifene/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (5)
+
+### [انقطاع الطمث.. كيف تسد التكنولوجيا فجوة الرعاية الصحية للنساء؟ | CNN Arabic | CNN - CNN Arabic](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHJjSnphLXVkbHZjdjBJRGk4bFp5a1owS1gwSndmRUxnX2lIcTZkNF9kQUhxOUt2c0pMMXR5alI5SFB4UTlyZnNWdThRQU9ydy1xTUZOS1lvREdnbXV0TzIySlBBR3VfTjN1eFoyXzQxREFCeEZ0OXBDUExYTnptZWxCS0o5RmlwZ2lSLU1LaVRvN3VJSGc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [CNN Arabic](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHJjSnphLXVkbHZjdjBJRGk4bFp5a1owS1gwSndmRUxnX2lIcTZkNF9kQUhxOUt2c0pMMXR5alI5SFB4UTlyZnNWdThRQU9ydy1xTUZOS1lvREdnbXV0TzIySlBBR3VfTjN1eFoyXzQxREFCeEZ0OXBDUExYTnptZWxCS0o5RmlwZ2lSLU1LaVRvN3VJSGc?oc=5)
+
+---
+
+### [انقطاع الطمث.. كيف تسد التكنولوجيا فجوة الرعاية الصحية للنساء؟ - عرب فايف](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPMEtOVlBrVHRMM2JFTlMwbzZ4cWYxbEpjd0JQWWtYLUtvREhxUlNLb0FNd0YyR1RaRUNrbFQ3S0Y3VmdWamFBdUJUbVhtQnhtMWNfTHRRWU44Y09xMkU1T1pZT1Q4b0JCS0xXdm55V191OTRvRlNvak5IdzBxUmVxbzZGczVBbUVjdVQzS05lTVNkWDVJbl9IekRhX0FCM2dpVUxJWl9Gdzh0Q0Fxd3J3MHQ3NmdqWDUtWFM1SkFwd2RGeXJpRGV0MXVTR0RDUXQ0cDZLSmdvSlBzVWtGb05Qd1FISGl1bWxFZGdXYUJJREhTbXZTb29FOGRjb1RVbDZ4bk1IY3RCb0pfQlRDZDlaM0ZEV21DZ0l6WFk5N0NIbldKQzFrSk40YzRtalVGeTRDY0JoaGRmRTdLNVNma2JyUVE3NGx5S2plSHpndnZtME1YVWRRckxTUGhSNmRuRGpYbExKS21fbEo4VkVGYjB5czBHXy14OHplLURxeGlRMTBrWlE2ZWJLcm45RjlSR0ZWTTRHcHV0ZS1YbmNaM0YzajlTY1FrbUJzR3dXLVlBcnBWMDFINTU3cWZUZndNSkVrdVdCSFpiM2xzTnhoUHlZN1pxd0dscnpLakJxX1RpeTZxZVQ2UndUd3NyeldlYy1T?oc=5)
+
+2026-12-10 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [عرب فايف](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPMEtOVlBrVHRMM2JFTlMwbzZ4cWYxbEpjd0JQWWtYLUtvREhxUlNLb0FNd0YyR1RaRUNrbFQ3S0Y3VmdWamFBdUJUbVhtQnhtMWNfTHRRWU44Y09xMkU1T1pZT1Q4b0JCS0xXdm55V191OTRvRlNvak5IdzBxUmVxbzZGczVBbUVjdVQzS05lTVNkWDVJbl9IekRhX0FCM2dpVUxJWl9Gdzh0Q0Fxd3J3MHQ3NmdqWDUtWFM1SkFwd2RGeXJpRGV0MXVTR0RDUXQ0cDZLSmdvSlBzVWtGb05Qd1FISGl1bWxFZGdXYUJJREhTbXZTb29FOGRjb1RVbDZ4bk1IY3RCb0pfQlRDZDlaM0ZEV21DZ0l6WFk5N0NIbldKQzFrSk40YzRtalVGeTRDY0JoaGRmRTdLNVNma2JyUVE3NGx5S2plSHpndnZtME1YVWRRckxTUGhSNmRuRGpYbExKS21fbEo4VkVGYjB5czBHXy14OHplLURxeGlRMTBrWlE2ZWJLcm45RjlSR0ZWTTRHcHV0ZS1YbmNaM0YzajlTY1FrbUJzR3dXLVlBcnBWMDFINTU3cWZUZndNSkVrdVdCSFpiM2xzTnhoUHlZN1pxd0dscnpLakJxX1RpeTZxZVQ2UndUd3NyeldlYy1T?oc=5)
+
+---
 
 ### [قلة النوم تعزز الهبات الساخنة لدى النساء بعد انقطاع الطمث - مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNWTUxWUtES2xQQTlmM2ZKTDN3TURJSE1SQUQxUnhocjRmVUMxZmVBWXM1WUN6X3FYQzB5NWc2MDJYbDJVR2NGMUllcTRXUk5lTUJsMjAwSGR5N0c3Q25kYWw1MjhTSFI5Q3lCWExiaUhrbXpQZjFJd01KUW5mX2lwU0RPTkFHemQ0NGZ5d0pOUmtwMjZnS3c2YnVHSU9wUW9Wc1BDSDB1MW5LSVgtOHdoTl9MSjFndkdDWFRMVW1EanhGdmhwTEI5aE5rRVNKSUdDZllfN0ZXZEFMUHpXSzViQWw0T2U3VHBkU3Y5QmpvUnhFOHlPSEZ2ZWV0bXlRUHJORW14NjEzVEJ5TDRfM3o3S3ZzOHk3MFQwUzlKRm9mclJGa0xIZFlYaGlEeEY4SFd3MXVDTDk1dXU4TU9udXAtcg?oc=5)
 

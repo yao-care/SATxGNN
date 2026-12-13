@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Orlistat. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Orlistat؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [فاكهة الفيجوا تخفض ضغط الدم لدى الأشخاص الذين يعانون من زيادة الوزن | إضآءات](https://news.google.com/rss/articles/CBMijwRBVV95cUxPWWlZTHpFamVwbF9tQTdmR2paSVQtMkRjN3RHaU1JcGF5eTBsUkt1cl8xNkZTY25pbjRpUHU0czBrTVBvQ0Zqa0FobTE3bm5wNkgtV2NobC1FcjVKUHBJYzhHbGZmZHJPYXoyUjZiNVFDWHJUendlS1p6cEp1bDhQbUJuME81ZVRPbkxqaUZCdkxIb2tUTTVWSWI3Z3NkUzJtbU1KZFgxa0VxZ0VoLXJoNHRFQ0c3RVZLT0l4ajBwWWZQM1B2ZTU5YTZfMkRsWVRuSF9CYWYwdHd3dVU1Wm9fWlNGUXlrX08zTDZKbi00N3NPRGdyVDhpYlJHd3czeHZjTHRSQ3B4aEdHY3BnQ2NWZ0ZUNHFQUXRfQVl4V3hVWl9jVS04STEteWVBNXhrcGlobGtrRzM5bnRfM2pDUXdlZnFaRFhwSmxtbk5Lb3FhbHljQW9kelltNTVCal9kRGdCZ2VFQ2E2ell1c3FfVmQ4SDByU1BEckhkSXBzbkUzQmgwMmpfd190b016Tm12cV9PSWpGN2M5RkFxM3lzeFA1dzE3azF2OE9wY0hrLUhzVG5YVUxDMXhBdlk4OERnVWI0R1FPZ21wU2ptVjdLbDNSblYxNU02UkEwZVowRzVORTl2dHcxSDVyZGtmX3h1ZGRuQjVjcWMzY1l2ZU93QVNjVUF0NmVoSTlqdjdKd05VOA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">زيادة الوزن</span>
+
+<span class="news-basis">الصلة: “زيادة الوزن” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [ida2at.org](https://news.google.com/rss/articles/CBMijwRBVV95cUxPWWlZTHpFamVwbF9tQTdmR2paSVQtMkRjN3RHaU1JcGF5eTBsUkt1cl8xNkZTY25pbjRpUHU0czBrTVBvQ0Zqa0FobTE3bm5wNkgtV2NobC1FcjVKUHBJYzhHbGZmZHJPYXoyUjZiNVFDWHJUendlS1p6cEp1bDhQbUJuME81ZVRPbkxqaUZCdkxIb2tUTTVWSWI3Z3NkUzJtbU1KZFgxa0VxZ0VoLXJoNHRFQ0c3RVZLT0l4ajBwWWZQM1B2ZTU5YTZfMkRsWVRuSF9CYWYwdHd3dVU1Wm9fWlNGUXlrX08zTDZKbi00N3NPRGdyVDhpYlJHd3czeHZjTHRSQ3B4aEdHY3BnQ2NWZ0ZUNHFQUXRfQVl4V3hVWl9jVS04STEteWVBNXhrcGlobGtrRzM5bnRfM2pDUXdlZnFaRFhwSmxtbk5Lb3FhbHljQW9kelltNTVCal9kRGdCZ2VFQ2E2ell1c3FfVmQ4SDByU1BEckhkSXBzbkUzQmgwMmpfd190b016Tm12cV9PSWpGN2M5RkFxM3lzeFA1dzE3azF2OE9wY0hrLUhzVG5YVUxDMXhBdlk4OERnVWI0R1FPZ21wU2ptVjdLbDNSblYxNU02UkEwZVowRzVORTl2dHcxSDVyZGtmX3h1ZGRuQjVjcWMzY1l2ZU93QVNjVUF0NmVoSTlqdjdKd05VOA?oc=5)
+
+---
 
 ### [أدوية السمنة الحديثة تتفوق على الميتفورمين في الوقاية من السكري - الرسالة نت](https://news.google.com/rss/articles/CBMihwRBVV95cUxQZkZJOFpMVm9fVThxWGlLaXpfSGNPNXZ5aDU5MmJLOVNVS2pjU2JhUGpqT0U2QVhPU3hkNFoxQ0t3NDF0Q1d6MTBlaWFfcDhIV3cyNWNEVm5Xbk84dkZLYjlaUlZBQlpQS2UxNjFnVEhpekhOcnFnUGoyQm9RYnoxTmtvVVFNVUhyd3YyTU5SNlJBdlZWSDlFeWRsZDdXRTAxdi1MWXE4Qlc1bVEzSnQxcGMtOTA2YVpiWjZYVlBaVVpoaVZvaDlvYkg3ZVFXZi1FMjJIckpqbTdlX0xybG4wdl95UzFmZkZPYkFzVE84VElzQXZvZUNCQ3ZLZGRqXzE1MmZUVTBDeDdUcUFUbWJFTURFWlRXZUowU2RoUkVoZFoydTNxaG5jNDNjeXNMLUVJZjV0NkljblQzUXotTDJHMUxpM1J6V0xBeHVBOGEzM0Vlb2w5eXlES2xxOHEwSEIyMWt0aXNUX3FVTVlPdGVjbHRPRHItdlRpMHRJbTFqNW92VHUtV0tXZnJPQmhiYXdVZWdYZnhscmVWYVJrLUU4MDhfTGVmU3pzMHZicEdGVHl3bUcwTGtvYWhVVHFYaVIyVUdCOVRSSXN3bjF4VGM5U1p4Q1o0VDE3REFQUFJCbTFESlBWb0FOcC1XdjNnZVNWVkE5TjlMc3MybWJNOU9JZF9ncDBnT00?oc=5)
 

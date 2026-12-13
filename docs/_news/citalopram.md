@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Citalopram. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/citalopram/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Citalopram
@@ -45,7 +45,7 @@ last_modified_at: 2026-12-08
 
 <span class="news-basis">الصلة: “الوسواس القهري” → داعي الاستعمال المتوقع «اضطراب الوسواس القهري (obsessive-compulsive disorder)» (L2)</span>
 
-المصدر: [أضواء الوطن](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBYTlSb3Q1aTRuVzZmaU5xdW5ydzFHUjhrdmhKMzZVV28zbk5vTWRLZXNPaFdwV3BBYzZVaWRUQjU5TzQtUHo4?oc=5) · [صحيفة عاجل](https://news.google.com/rss/articles/CBMiREFVX3lxTFBPMHBaU1cxbjczLXdHZ19nc0NLOW0tSXhNZTlCSzRoX3ZQdFFuS2t0ekN0MGtaNFg2ejg3eTR2ZGgzV3hq?oc=5)
+المصدر: [أضواء الوطن](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBYTlSb3Q1aTRuVzZmaU5xdW5ydzFHUjhrdmhKMzZVV28zbk5vTWRLZXNPaFdwV3BBYzZVaWRUQjU5TzQtUHo4?oc=5)
 
 ---
 

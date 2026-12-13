@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن أمراض القلب (heart disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن أمراض القلب (heart disease). 13 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن أمراض القلب (heart disease). 14 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن أمراض القلب (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ أمراض القلب (heart disease)؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (14)
+
+### [من ضعف الانتصاب إلى تسمم الحمل.. مشكلات جنسية وإنجابية قد تنذر بخطر أمراض القلب والسكتة الدماغية - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
+
+2026-12-12
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
+
+---
 
 ### [دراستان فرنسيتان تربطان ملوّنات الأغذية وملوّثاتها بزيادة مخاطر أمراض القلب والضغط والسكري](https://news.google.com/rss/articles/CBMixwFBVV95cUxPdkVPQ1M1X3BxRjc2RUVaZUZ6NzBwTGFQQjdCWXFpVXd4bVpYWGhJaWtnWjI2QmhPSEd0QzUxeHMwdXp2ZFNIVkE0RFY5MmxsREhLZDlHWG5FeU1mTS1fM0VYaTlWcGxHVUszazh5Z2M4TU5NREZBbjBaMFFHR3dOR3FoeXVxTEgxLVcwYmZsY1EzeVBOV0lkMEdZeFdaOC1fdGZ5dFJtaTFIanRJSkt0QmNHV3k4ck9rR0N4YTRXTlZQM0JEZTdZ?oc=5)
 

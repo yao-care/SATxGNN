@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Exemestane. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/exemestane/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # أخبار عن Exemestane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Exemestane؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Exemestane</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Exemestane</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/exemestane/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (19)
+
+### [انقطاع الطمث.. كيف تسد التكنولوجيا فجوة الرعاية الصحية للنساء؟ | CNN Arabic | CNN - CNN Arabic](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHJjSnphLXVkbHZjdjBJRGk4bFp5a1owS1gwSndmRUxnX2lIcTZkNF9kQUhxOUt2c0pMMXR5alI5SFB4UTlyZnNWdThRQU9ydy1xTUZOS1lvREdnbXV0TzIySlBBR3VfTjN1eFoyXzQxREFCeEZ0OXBDUExYTnptZWxCS0o5RmlwZ2lSLU1LaVRvN3VJSGc?oc=5)
+
+2026-12-10 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [CNN Arabic](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHJjSnphLXVkbHZjdjBJRGk4bFp5a1owS1gwSndmRUxnX2lIcTZkNF9kQUhxOUt2c0pMMXR5alI5SFB4UTlyZnNWdThRQU9ydy1xTUZOS1lvREdnbXV0TzIySlBBR3VfTjN1eFoyXzQxREFCeEZ0OXBDUExYTnptZWxCS0o5RmlwZ2lSLU1LaVRvN3VJSGc?oc=5)
+
+---
+
+### [انقطاع الطمث.. كيف تسد التكنولوجيا فجوة الرعاية الصحية للنساء؟ - عرب فايف](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPMEtOVlBrVHRMM2JFTlMwbzZ4cWYxbEpjd0JQWWtYLUtvREhxUlNLb0FNd0YyR1RaRUNrbFQ3S0Y3VmdWamFBdUJUbVhtQnhtMWNfTHRRWU44Y09xMkU1T1pZT1Q4b0JCS0xXdm55V191OTRvRlNvak5IdzBxUmVxbzZGczVBbUVjdVQzS05lTVNkWDVJbl9IekRhX0FCM2dpVUxJWl9Gdzh0Q0Fxd3J3MHQ3NmdqWDUtWFM1SkFwd2RGeXJpRGV0MXVTR0RDUXQ0cDZLSmdvSlBzVWtGb05Qd1FISGl1bWxFZGdXYUJJREhTbXZTb29FOGRjb1RVbDZ4bk1IY3RCb0pfQlRDZDlaM0ZEV21DZ0l6WFk5N0NIbldKQzFrSk40YzRtalVGeTRDY0JoaGRmRTdLNVNma2JyUVE3NGx5S2plSHpndnZtME1YVWRRckxTUGhSNmRuRGpYbExKS21fbEo4VkVGYjB5czBHXy14OHplLURxeGlRMTBrWlE2ZWJLcm45RjlSR0ZWTTRHcHV0ZS1YbmNaM0YzajlTY1FrbUJzR3dXLVlBcnBWMDFINTU3cWZUZndNSkVrdVdCSFpiM2xzTnhoUHlZN1pxd0dscnpLakJxX1RpeTZxZVQ2UndUd3NyeldlYy1T?oc=5)
+
+2026-12-10 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [عرب فايف](https://news.google.com/rss/articles/CBMi8ANBVV95cUxPMEtOVlBrVHRMM2JFTlMwbzZ4cWYxbEpjd0JQWWtYLUtvREhxUlNLb0FNd0YyR1RaRUNrbFQ3S0Y3VmdWamFBdUJUbVhtQnhtMWNfTHRRWU44Y09xMkU1T1pZT1Q4b0JCS0xXdm55V191OTRvRlNvak5IdzBxUmVxbzZGczVBbUVjdVQzS05lTVNkWDVJbl9IekRhX0FCM2dpVUxJWl9Gdzh0Q0Fxd3J3MHQ3NmdqWDUtWFM1SkFwd2RGeXJpRGV0MXVTR0RDUXQ0cDZLSmdvSlBzVWtGb05Qd1FISGl1bWxFZGdXYUJJREhTbXZTb29FOGRjb1RVbDZ4bk1IY3RCb0pfQlRDZDlaM0ZEV21DZ0l6WFk5N0NIbldKQzFrSk40YzRtalVGeTRDY0JoaGRmRTdLNVNma2JyUVE3NGx5S2plSHpndnZtME1YVWRRckxTUGhSNmRuRGpYbExKS21fbEo4VkVGYjB5czBHXy14OHplLURxeGlRMTBrWlE2ZWJLcm45RjlSR0ZWTTRHcHV0ZS1YbmNaM0YzajlTY1FrbUJzR3dXLVlBcnBWMDFINTU3cWZUZndNSkVrdVdCSFpiM2xzTnhoUHlZN1pxd0dscnpLakJxX1RpeTZxZVQ2UndUd3NyeldlYy1T?oc=5)
+
+---
 
 ### [محافظ الدرعية يستقبل سفير مملكة البحرين لدى المملكة العربية السعودية الشقيقة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
 
