@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن التصلب المتعدد (multiple sclerosis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التصلب المتعدد (multiple sclerosis). 8 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التصلب المتعدد (multiple sclerosis). 9 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # أخبار عن التصلب المتعدد (multiple sclerosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التصلب المتعدد (multiple sclerosis)؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>التصلب المتعدد (multiple sclerosis)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>التصلب المتعدد (multiple sclerosis)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (9)
+
+### [صحة الدقهلية تعلن تشغيل وحدتي التصلب المتعدد بمستشفى السنبلاوين العام ومستشفى أجا النموذجي وصرف الأدوية المخصصة للمرضى - جريدة الديار](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94WXlwU19Tbm42R05mVWk5eU9Uam05MFBROW92S3dFSS1rNkpNeWkyYzh2ZEthNjhHV2FfVFZWbVJuazA?oc=5)
+
+2026-12-13
+
+المصدر: [جريدة الديار](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94WXlwU19Tbm42R05mVWk5eU9Uam05MFBROW92S3dFSS1rNkpNeWkyYzh2ZEthNjhHV2FfVFZWbVJuazA?oc=5)
+
+---
 
 ### [صحة الدقهلية تعلن تشغيل وحدتي التصلب المتعدد بمستشفيي السنبلاوين وأجا وصرف الأدوية للمرضى - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WmU4LW8yMllyZUFsOXY2ZUc5d00zeFJyVWhuYjkzazVydHRNclNSVHBXWXhkdm45dmh3cDI1VTRmbVQwNVptUlhJR2ZhUVhFTGRJZ2F3?oc=5)
 

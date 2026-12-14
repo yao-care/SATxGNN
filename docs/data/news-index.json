@@ -1,7 +1,105 @@
 {
-  "generated": "2026-12-13T16:13:55.370861+00:00",
-  "count": 378,
+  "generated": "2026-12-14T05:21:47.659370+00:00",
+  "count": 389,
   "news": [
+    {
+      "id": "f82ed21a2e9b",
+      "title": "نوفو نورديسك تختبر عقار «أوزمبيك» لعلاج أعراض كوفيد طويل الأمد - شبكة تواصل الإخبارية",
+      "published": "2026-12-13T22:52:36+00:00",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02VGE3Qk1nRTRiU3gzenBxVkJMWDBzczc3SFF1MkZERTRJN1Bmb0hOVTcySTZUOGdBRlBtbnVlbVREejhaam52dDFyNi1NbEh4MGc0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "كوفيد طويل الأمد",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b861731b1856",
+      "title": "رغم ارتفاع أسعارها.. مراجعة لـ142 دراسة تكشف الجدوى الاقتصادية لأدوية السكري الحديثة - إسراء الحرف",
+      "published": "2026-12-13T22:41:56+00:00",
+      "sources": [
+        {
+          "name": "إسراء الحرف",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zSW5iT2NkUmxBNV9YLW03dnlOT1R2czdYQnhaVzBoV1pJZ1dIcldydlA3TTV6VDJISlN2N3hoUm4zUXZsYVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3463c76fb621",
+      "title": "دراسة أميركية لاختبار فاعلية \"سيماغلوتايد\" في علاج كوفيد طويل الأمد - جريدة الغد",
+      "published": "2026-12-13T22:35:17+00:00",
+      "sources": [
+        {
+          "name": "جريدة الغد",
+          "link": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxNenJRUHU2RTdhSGExa1l3WmJGdDVjSnhISHJpOXZoeVhabUhSd2FwQWxmVTFrbk5nemNzcDdGcFpxcHQyWjRPejEwX1dXRHNCYm5MNnlGckxNOEptTUlxZzJlRFdkT0dfZnFrSVhFNnlTOTY5d2FEZzYwZkRHR3daS05VQ29EUWFhZHA2WFZKbGp1SDZwRWxwYU9hd2xLOUc0bHBUMWFuUEt5Um42Wk1tMlFpMnRCLTd3WmZzOHRxWG9HNFlhVFhuakVOZl9UTUdqWTFFQjNFalBqLWVFZzhZTVh1TFZtMzVMVi1KaXM1TkQxbUt0bV9pYTFQeE1UNTl6RFBGQVBmWnVQTEtTTW5tOGpXNjRQSENVaUtJQUZnWDVRZFczWnpWcGI4RjdVSE1NTGdpYU1fM0ROT0hWR0txdzM2WThkVFl5ZDByUXN0eU1OVnhQX1l1VmlUbHNOUHVmcVdjRjUySEtVekllS09lZE9NbnRpYy1fXzBpWEllM1pQdWVERFBscC1jLWEzWEJVQW13SnNPTXlmZ3JaSGs4RW90NW1WMHBLS0pNSWpyY1Z5RjdBTGJoaHJTWWxvREQ2QlpMZkhvWHNMVmE5OXQ1SXhjMk4zT01qcUxNbjIyNUZsM0ttM1YySmlmamFYZzh5aHBfd3VvckNyMTBHTHV0Y0hfa0RNX2dPVUZ3X0ZEX1dsd0xuNEVETTJUUmV3LUhzRUtQa2tHU2ZyZmxrWUlwdEcteHdsUW9UazE5YnVGZ2xJenNEazFoNzRXcGZlNmwzc0F1TFgwVE04TlM3UHlsOUh6dTFSMFJIM1ZNSFAzUTItU3YwVGFUdk1HWGNNQlk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "كوفيد طويل الأمد",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1768a5c4ca4d",
+      "title": "صحة الدقهلية تعلن تشغيل وحدتي التصلب المتعدد بمستشفى السنبلاوين العام ومستشفى أجا النموذجي وصرف الأدوية المخصصة للمرضى - جريدة الديار",
+      "published": "2026-12-13T17:09:39+00:00",
+      "sources": [
+        {
+          "name": "جريدة الديار",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94WXlwU19Tbm42R05mVWk5eU9Uam05MFBROW92S3dFSS1rNkpNeWkyYzh2ZEthNjhHV2FfVFZWbVJuazA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "التصلب المتعدد",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "cf44a4f5a059",
       "title": "«فاينانشال تايمز»: «أسترازينيكا» تسعى بقوة إلى شراء «ريذم» المتخصصة في أدوية السمنة - بوابة الوسط",
@@ -18,6 +116,260 @@
           "name": "obesity",
           "keyword": "السمنة",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d53a5ea2aab6",
+      "title": "نزيف المخ يهدد صحة مادلين طبر.. ونجاح جراحتها بالقاهرة - تركيا عاجل",
+      "published": "2026-12-13T13:11:07+00:00",
+      "sources": [
+        {
+          "name": "تركيا عاجل",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbTM5ekpxSm5FaHpMeDdPVm1vTUhOX2JENjZnWUtpU3ZpWktmM0ZuRWdya2JubWpxSE13dVNTcjJEN0ZUOWdCenh2cGkwUFZrY3JnOF9vZmlwM2dVXzFYWkIxSGUwSFdKTmRUbklxYXZJRUp1c0VqMnpDUGRyRWdyVVQ0bF9xRFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "نزيف المخ",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f3b3f4bab56",
+      "title": "أول تعليق لمادلين طبر بعد جراحة نزيف المخ - منصة كوليس",
+      "published": "2026-12-13T10:35:10+00:00",
+      "sources": [
+        {
+          "name": "منصة كوليس",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOamYwZEJ0dUtaMm0wb01fYkI1WlRURmowRDZ2eFp0MWk4UVdaSjNLNW8zX2paUFBTVmsyU3lBOFB4dnNPQ2thSHZodnZBcHFGZTVmWmJqclYzX0JuSHBYMEdyb3pud29uLWpMM0hFMkw2Y3pjaEhlcFhQZ2tWaXVOeXZEUHpsOW92aVE1bjBkT3Vjekg5MnhCdnlVT2RzNm9RcmEyQ0Qyc3hDWnBZSEpiaFgzMW5uWXRZXzRNck1jOXZjOUhoS2p2eVhUazFhVnFJNDR4c19fbVpENXFPRXNXYTJHa3JhSkkyRGo1eDhxT21KcllFUk1HZVdCLXJkQzhsdjNMSl9adElxNnFYcEx0MmlMRHM2R3NxU3FuX3lPNlo1SjFKaTVZRGpOVTA1RmNVVUR3RnczS3B4YmVCRWdsTDlXT1lOdjQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "نزيف المخ",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b4404120289",
+      "title": "بعد نزيف المخ.. أول ظهور لمادلين طبر يكشف تطورات حالتها",
+      "published": "2026-12-13T07:34:00+00:00",
+      "sources": [
+        {
+          "name": "عكاظ",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VWUZJX095cFg0bHdtMGpVc2FsRTMyamNsR1lnOWRLVXBjOExjYTF1X0VSTWdUbEN0bUV5LVFLdWFGdWRNeTd0UWE5M0hGcURJWkhhMklR0gFUQVVfeXFMT2xUVERnLThmVy1HZ21oT2JzTDR4WEc0NnVtNUY5VER1QzI4cndMSXIwQlVyWDBLemMwVlcxU05IN01Uc3daVzdKY1NkWk4tZmhuOVRo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "نزيف المخ",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7dccf200b4f0",
+      "title": "مادلين طبر ترد على قلق جمهورها بعد نزيف المخ برسالة مطمئنة - الخلاصة نت",
+      "published": "2026-12-13T06:56:29+00:00",
+      "sources": [
+        {
+          "name": "الخلاصة نت",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE95V0RvdW16YTYxOFNMV3doaTY5dE1lOU5aLUY2LTFXbjF0cHJJMGlXbl9yNWg4MjlWMV8zbkJSeGxIX0hNQ3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "نزيف المخ",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "388946229ccc",
+      "title": "انخفاض الخلايا اللمفاوية: الأسباب، مؤشرات تحليل الدم الشامل، ومتى يجب القلق - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-12T11:18:34+00:00",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPRkxUQlBEUjVfaWJ5ZnFGYUEyUXJIZzhKRHI0QUMyYWlZMGhnbU12amZrM19fTVVoeEpVbnhNNFNjcElTRW9hR3o0RzJJTWIxTnRMU1V0bzYyQmEyTFgxRlhBWl9PekNVZXpOWnplTGU4VUgzZlJKSThITzVOMEVhRk1XRWl0dmNDSW1JeW9MbkthM040SExtMElMcUdmVWMyRkc4MG1ZZ2hFX3luV2xWU3EtdDBkN1Y2V21LZXpXdWVnZzlJaTV5a1FiZzc1N1VtQ3FlVWhuVnYwQi0zdnZJQkxZSVFTZXZzQm1MeTFuRTRsVVZEUHhucEZUT19FbXR1TjdWN0U0aUxHaEpZZkc2MGRuV0djcUN6T29FOG54N2xjdDhrTnpCZnBBdzZmZnlEb21jSV9WRGMwRDBTV0RNNlctUU9PbFVhMUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba99c3afa0e0",
+      "title": "فيروس الأنف يسبب نزلات البرد الشائعة: حتى الأطفال الأصحاء ليسوا بمنأى عن خطر الإصابة بالمرض.",
+      "published": "2026-12-12T01:03:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNblRKY1MycnRfTVlCaDdPNlJCUUR0bjlEWjVVMVRoSnNYLXNVcjhHNGd3OXlRUXpJWmlWcnFodndxbndBSUsxN1QwaFh2Z2hXRWNNdkEyTk9HLW9TdnpXUjMyWGhXam9RVzc4N3pHeXFiRWxnWUVMMGFGS05HVTluTERfa1FQT0VmcjIybnNHYWh1blA3b0c1c0dSNmh1NkozNW40Tg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f3afa36659e9",
+      "title": "خطر صامت يهدد النساء في الشتاء.. دليلك الشامل لمواجهة نقص فيتامين د - الوقائع الإخبارية",
+      "published": "2026-12-08T09:05:05+00:00",
+      "sources": [
+        {
+          "name": "الوقائع الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqZG9CU0ZuTzdrTjh2dVlNLTZWMkYzVmlZSVB5LVBPeDJsc0pOZXFrSk84VEhzSUNkZElBRmxGU1lCRDQzZTk4ejlSQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obsolete vitamin d deficiency",
+          "keyword": "نقص فيتامين د",
+          "related_drugs": [
+            {
+              "slug": "calcitriol",
+              "name": "Calcitriol",
+              "url": "/drugs/calcitriol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5d96eb6a7a26",
+      "title": "زامبيا تستقبل أول شحنة من حقن وقاية جنيسة من فيروس نقص المناعة البشرية منخفضة التكلفة",
+      "published": "2026-11-26T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGgxR3FWQWNwS0gzMENMYWJvYVd6aU1oMHFqUUg5THlFTDRnYkNQcG1QdUFmWmxvV1p6ckgyUHpqdzlaQWNuRTZtYTlZZm5zdUlzclFwb1pGLTFaaDBWZjVyWlg3QlVIdVJ6NlkyQmRmNUFJNVRWc3RQWEE3ZmpjY2tFcDhkY1JwRHlwYi02a0dpamExVDkw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "فيروس نقص المناعة البشرية",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            }
+          ]
         }
       ]
     },
@@ -543,51 +895,6 @@
               "slug": "ampicillin",
               "name": "Ampicillin",
               "url": "/drugs/ampicillin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5d96eb6a7a26",
-      "title": "زامبيا تستقبل أول شحنة من حقن وقاية جنيسة من فيروس نقص المناعة البشرية منخفضة التكلفة",
-      "published": "2026-11-26T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGgxR3FWQWNwS0gzMENMYWJvYVd6aU1oMHFqUUg5THlFTDRnYkNQcG1QdUFmWmxvV1p6ckgyUHpqdzlaQWNuRTZtYTlZZm5zdUlzclFwb1pGLTFaaDBWZjVyWlg3QlVIdVJ6NlkyQmRmNUFJNVRWc3RQWEE3ZmpjY2tFcDhkY1JwRHlwYi02a0dpamExVDkw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hiv infectious disease",
-          "keyword": "فيروس نقص المناعة البشرية",
-          "related_drugs": [
-            {
-              "slug": "atorvastatin",
-              "name": "Atorvastatin",
-              "url": "/drugs/atorvastatin/"
-            },
-            {
-              "slug": "deferasirox",
-              "name": "Deferasirox",
-              "url": "/drugs/deferasirox/"
-            },
-            {
-              "slug": "gemfibrozil",
-              "name": "Gemfibrozil",
-              "url": "/drugs/gemfibrozil/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "pravastatin",
-              "name": "Pravastatin",
-              "url": "/drugs/pravastatin/"
             }
           ]
         }

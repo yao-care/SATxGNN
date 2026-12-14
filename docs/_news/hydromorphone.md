@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Hydromorphone. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/hydromorphone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # أخبار عن Hydromorphone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hydromorphone؟">
-يوجد حاليًا <strong>40 خبرًا</strong> عن <strong>Hydromorphone</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>41 خبرًا</strong> عن <strong>Hydromorphone</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/hydromorphone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (40)
+## أخبار ذات صلة (41)
 
 ### [التأمين الصحي يقدم 6 نصائح لحماية كبار السن من مضاعفات البرد الشديد - اليوم السابع](https://news.google.com/rss/articles/CBMiyANBVV95cUxPMG5BOTZxU3cyTXdCb0VLSlRqRmhzeTBfYWNZUFN1cEtLSjB4aTdfdFRtR05FQ1JOOGh0aFRVQllVQ1hyVGRCcEZIY3JCcWZXU1J5eVg1ODZvM0xaSVlRdGNnLVpuVjJFR281aHpPM0JlSF9MWVpORDRsVi1VX0F1YXBUN3Fndm1kMlQ3R2pMSkQybDkxaC1vbzdiRDJmUFk1dlN0ZWVrQ191UUFMUUR2Sm9IbF95M1FtYmFRejJjVmtqQWlxazVjNWIzVWxBYndYam1TZnhuVnhBZ2ZsblNKVHpTdzNXYVFkRVZWLXhJQ0YxOFljTXJVWkpWQ0RESG5wYkhTY1JsQ1hUWEd0ck9hcUtaLWhab2lwRXRrTlhibHBiTjEtcGRQOHRYQUNMZ09OUHZDbmIzN2lYdDZQbUVSWndXZGxaVXJYbWl3MmxtNlJ0RjVHZEc0ZzN0MnVLRGhmdjBqU0xqSVk1OWpwbHVxdWRUOXRuZDl5NUxhSDJSX09HTDQtQjZHY3UwYVJEYkV2dW5CUmNEZFgyU0IzRDZjMEgwRk5lS1ZMYlJ3VkVGeVVYOFR0V29mNWlYczdrUnFrQ1ZKdkM5ZG_SAcMDQVVfeXFMTzFxakd6OWk4NmZuaTJjcjZJSmE1ckFFRTczV2pURFMwX3JOX1Q2WXJ1Wk9ELXRwQ0RYVHBiWnZFcTlTRFRXTVFubHJjMnZUcDBTaG5DdXVENFNCdGhhbGN3elBxSUVEU0JCdUJGaFozSXhyYUZzQ0pYb3ZlNzlyZzZoV3JjLVc0X2gyblR0QkI4UTgyR0tNRHhSRG8zeldxTVdCN0VEV19sRGtnVlljY3kyLVd6cUM4WmRxUDB3VkNIREJWb1hYVnc1OHc0bm1TTktzNl9INHNNdmtuWlducmF4TDY5Z0YxVTk0alVlekpRMFJqNzVsMDFxTkhOZ0xpeHh4U1oweWQ4bUtEcDBLT0x1RE5hQ1dZTU1WNXVyTldza3JjNmhKU3lQSHVoWU5WS3lMbWFnN0lMUjVWaFgyYnlhXy1mY0hNZldsbXpza1FURFJTSmNIS0tQM3lnTkhKWXJNOEh0dXR4Z2cxSFNxdTFaNVpzWlJFeWlfTGtzcU1HNDg3ZXQ1eEZzUnhzQVRXTzhOVWFjejRsV3NoZ25jbUlQLS1ZeXAxeHA1VlF5YWxBRnpPbGQ0anBGUUdrcFFUTEV2SQ?oc=5)
 
@@ -117,6 +117,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [المرصد السوري لحقوق الإنسان](https://news.google.com/rss/articles/CBMixAJBVV95cUxQV1NGZXdLVHJ4RXlmdGl0dVNXUm9TN1RzdGdoVnltZFliZWEwdFBXQ0pLcnFWamFZVDNINmp3b3dvdjM5OGhuYkVUdXE0aHB4Vkl5MllvcUFpTFBlTXNVSWdaV1IwX3hqUFlBNnN4cGZkZVBZbnFTczVuUVI4aHF3NGNnR1JMdWFSbDdhWVk0VGJta0hVVXQyR0c5aGpwOGNWMl94R3lUYWVuQXhoM1JPdUlwTS1uNTctMW5QcWJORkpDUWV3SEpyYXlINXh3c2FuclpTeHBIeU1qUUtKUzhycEFQdGNIWEtmVS1WSlozUmozTjkyS3JUR05lNjNUUV9EV2J5c1VBNzRZdGwtV095SmprTC1VZFZCcS1EN2FIUnN0WXlVQWZZSzVrdWFlQnZRMGZXaVkzRzQ1LXBHSVU1VEE2XzE?oc=5)
+
+---
+
+### [فيروس الأنف يسبب نزلات البرد الشائعة: حتى الأطفال الأصحاء ليسوا بمنأى عن خطر الإصابة بالمرض.](https://news.google.com/rss/articles/CBMipAFBVV95cUxNblRKY1MycnRfTVlCaDdPNlJCUUR0bjlEWjVVMVRoSnNYLXNVcjhHNGd3OXlRUXpJWmlWcnFodndxbndBSUsxN1QwaFh2Z2hXRWNNdkEyTk9HLW9TdnpXUjMyWGhXam9RVzc4N3pHeXFiRWxnWUVMMGFGS05HVTluTERfa1FQT0VmcjIybnNHYWh1blA3b0c1c0dSNmh1NkozNW40Tg?oc=5)
+
+2026-12-12 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNblRKY1MycnRfTVlCaDdPNlJCUUR0bjlEWjVVMVRoSnNYLXNVcjhHNGd3OXlRUXpJWmlWcnFodndxbndBSUsxN1QwaFh2Z2hXRWNNdkEyTk9HLW9TdnpXUjMyWGhXam9RVzc4N3pHeXFiRWxnWUVMMGFGS05HVTluTERfa1FQT0VmcjIybnNHYWh1blA3b0c1c0dSNmh1NkozNW40Tg?oc=5)
 
 ---
 

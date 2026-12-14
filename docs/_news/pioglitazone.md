@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Pioglitazone. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # أخبار عن Pioglitazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Pioglitazone؟">
-يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Pioglitazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>27 خبرًا</strong> عن <strong>Pioglitazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (26)
+## أخبار ذات صلة (27)
+
+### [رغم ارتفاع أسعارها.. مراجعة لـ142 دراسة تكشف الجدوى الاقتصادية لأدوية السكري الحديثة - إسراء الحرف](https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zSW5iT2NkUmxBNV9YLW03dnlOT1R2czdYQnhaVzBoV1pJZ1dIcldydlA3TTV6VDJISlN2N3hoUm4zUXZsYVE?oc=5)
+
+2026-12-13 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [إسراء الحرف](https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zSW5iT2NkUmxBNV9YLW03dnlOT1R2czdYQnhaVzBoV1pJZ1dIcldydlA3TTV6VDJISlN2N3hoUm4zUXZsYVE?oc=5)
+
+---
 
 ### [مفاجأة بشأن السكري.. جوافة الأناناس قد تخفض ضغط الدم](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZMmtWMXpLdml0QlVDNEw0eGs4bmtaOHBzWnhBOUxXdW03N3ItcnpVRWlscjd4V1Z6UzM4MmVjNTgtV2dXUmZMQU1DR05pNENVN1M5SdIBVEFVX3lxTE5yUU8wYk5ibGR1RllRTHFfbHBBN3RCS1gyUmIyVW15VGNabk9ER1k3YVVhLUtrUWg0blB0ZFVsRFVIbXN4YkNUOTZVZ0x6T3ZDaVlyNw?oc=5)
 

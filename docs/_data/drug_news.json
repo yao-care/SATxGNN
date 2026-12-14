@@ -10,12 +10,12 @@
     {
       "url": "/news/acarbose/",
       "title": "أخبار عن Acarbose",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/acetazolamide/": [
@@ -42,16 +42,28 @@
       "count": 1
     }
   ],
+  "/drugs/acyclovir/": [
+    {
+      "url": "/news/acyclovir/",
+      "title": "أخبار عن Acyclovir",
+      "count": 2
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "أخبار عن كوفيد طويل الأمد (sequela of covid-19)",
+      "count": 2
+    }
+  ],
   "/drugs/aflibercept/": [
     {
       "url": "/news/aflibercept/",
       "title": "أخبار عن Aflibercept",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/agomelatine/": [
@@ -140,7 +152,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "أخبار عن Amlodipine",
-      "count": 2
+      "count": 6
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "أخبار عن نزيف المخ (intracerebral hemorrhage)",
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
@@ -585,12 +602,12 @@
     {
       "url": "/news/calcitriol/",
       "title": "أخبار عن Calcitriol",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/obsolete-vitamin-d-deficiency/",
       "title": "أخبار عن نقص فيتامين د (obsolete vitamin d deficiency)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/camphor/": [
@@ -756,12 +773,12 @@
     {
       "url": "/news/chlordiazepoxide/",
       "title": "أخبار عن Chlordiazepoxide",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/chloroquine/": [
@@ -1424,7 +1441,7 @@
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/droperidol/",
@@ -1595,12 +1612,12 @@
     {
       "url": "/news/esketamine/",
       "title": "أخبار عن Esketamine",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/etelcalcetide/": [
@@ -1696,6 +1713,11 @@
     {
       "url": "/news/famciclovir/",
       "title": "أخبار عن Famciclovir",
+      "count": 4
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "أخبار عن كوفيد طويل الأمد (sequela of covid-19)",
       "count": 2
     },
     {
@@ -1915,12 +1937,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "أخبار عن Glimepiride",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/glucagon/": [
@@ -2084,12 +2106,12 @@
     {
       "url": "/news/hydromorphone/",
       "title": "أخبار عن Hydromorphone",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 40
+      "count": 41
     }
   ],
   "/drugs/hymecromone/": [
@@ -2171,12 +2193,12 @@
     {
       "url": "/news/imipramine/",
       "title": "أخبار عن Imipramine",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2217,12 +2239,12 @@
     {
       "url": "/news/iohexol/",
       "title": "أخبار عن Iohexol",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/iopromide/": [
@@ -2311,12 +2333,12 @@
     {
       "url": "/news/isoprenaline/",
       "title": "أخبار عن Isoprenaline",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 40
+      "count": 41
     }
   ],
   "/drugs/ketamine/": [
@@ -2499,12 +2521,12 @@
     {
       "url": "/news/lorazepam/",
       "title": "أخبار عن Lorazepam",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/lornoxicam/": [
@@ -2557,7 +2579,7 @@
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/meclizine/",
@@ -2610,7 +2632,7 @@
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/methadone/",
@@ -2675,12 +2697,12 @@
     {
       "url": "/news/midazolam/",
       "title": "أخبار عن Midazolam",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/midodrine/": [
@@ -2767,12 +2789,12 @@
     {
       "url": "/news/moclobemide/",
       "title": "أخبار عن Moclobemide",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 17
+      "count": 18
     }
   ],
   "/drugs/morphine/": [
@@ -2979,12 +3001,12 @@
     {
       "url": "/news/nortriptyline/",
       "title": "أخبار عن Nortriptyline",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2996,12 +3018,12 @@
     {
       "url": "/news/ocrelizumab/",
       "title": "أخبار عن Ocrelizumab",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "أخبار عن التصلب المتعدد (multiple sclerosis)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/orlistat/": [
@@ -3039,12 +3061,12 @@
     {
       "url": "/news/oxymetazoline/",
       "title": "أخبار عن Oxymetazoline",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 40
+      "count": 41
     }
   ],
   "/drugs/palbociclib/": [
@@ -3087,12 +3109,12 @@
     {
       "url": "/news/paroxetine/",
       "title": "أخبار عن Paroxetine",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/depression/",
@@ -3152,12 +3174,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "أخبار عن Pioglitazone",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/piperacillin/": [
@@ -3400,6 +3422,18 @@
       "count": 9
     }
   ],
+  "/drugs/ramipril/": [
+    {
+      "url": "/news/ramipril/",
+      "title": "أخبار عن Ramipril",
+      "count": 4
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "أخبار عن نزيف المخ (intracerebral hemorrhage)",
+      "count": 4
+    }
+  ],
   "/drugs/regorafenib/": [
     {
       "url": "/news/regorafenib/",
@@ -3638,7 +3672,7 @@
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/salbutamol/",
@@ -3867,6 +3901,18 @@
       "count": 7
     }
   ],
+  "/drugs/telmisartan/": [
+    {
+      "url": "/news/telmisartan/",
+      "title": "أخبار عن Telmisartan",
+      "count": 4
+    },
+    {
+      "url": "/news/intracerebral-hemorrhage/",
+      "title": "أخبار عن نزيف المخ (intracerebral hemorrhage)",
+      "count": 4
+    }
+  ],
   "/drugs/tenoxicam/": [
     {
       "url": "/news/tenoxicam/",
@@ -4083,12 +4129,12 @@
     {
       "url": "/news/trifluoperazine/",
       "title": "أخبار عن Trifluoperazine",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 17
+      "count": 18
     },
     {
       "url": "/news/schizophrenia/",
@@ -4254,12 +4300,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "أخبار عن Vildagliptin",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 26
+      "count": 27
     }
   ],
   "/drugs/vinblastine/": [
@@ -4326,12 +4372,12 @@
     {
       "url": "/news/xylometazoline/",
       "title": "أخبار عن Xylometazoline",
-      "count": 40
+      "count": 41
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 40
+      "count": 41
     }
   ],
   "/drugs/zalcitabine/": [

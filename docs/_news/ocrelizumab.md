@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ocrelizumab. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # أخبار عن Ocrelizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ocrelizumab؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (9)
+
+### [صحة الدقهلية تعلن تشغيل وحدتي التصلب المتعدد بمستشفى السنبلاوين العام ومستشفى أجا النموذجي وصرف الأدوية المخصصة للمرضى - جريدة الديار](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94WXlwU19Tbm42R05mVWk5eU9Uam05MFBROW92S3dFSS1rNkpNeWkyYzh2ZEthNjhHV2FfVFZWbVJuazA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">التصلب المتعدد</span>
+
+<span class="news-basis">الصلة: “التصلب المتعدد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الديار](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE94WXlwU19Tbm42R05mVWk5eU9Uam05MFBROW92S3dFSS1rNkpNeWkyYzh2ZEthNjhHV2FfVFZWbVJuazA?oc=5)
+
+---
 
 ### [صحة الدقهلية تعلن تشغيل وحدتي التصلب المتعدد بمستشفيي السنبلاوين وأجا وصرف الأدوية للمرضى - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE41WmU4LW8yMllyZUFsOXY2ZUc5d00zeFJyVWhuYjkzazVydHRNclNSVHBXWXhkdm45dmh3cDI1VTRmbVQwNVptUlhJR2ZhUVhFTGRJZ2F3?oc=5)
 

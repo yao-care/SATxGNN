@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن القلق (anxiety)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن القلق (anxiety). 17 خبرًا، 11 من الأدوية ذات الصلة."
+description: "أخبار صحية عن القلق (anxiety). 18 خبرًا، 11 من الأدوية ذات الصلة."
 permalink: /news/anxiety/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-14
 ---
 
 # أخبار عن القلق (anxiety)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ القلق (anxiety)؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>القلق (anxiety)</strong> و11 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>القلق (anxiety)</strong> و11 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,13 +46,21 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (18)
 
 ### [ليس كورونا ولا الإنفلونزا.. فيروس يثير القلق في بريطانيا - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BNVlQdDBhY0RLdVZSa2pMenJ2VE0wakFrdEpidWxuUGQ1WlY5ZlZqSFoyZnQ3bFh6RElScmJQUDY4WklvR1RvSWF5ai1CYUdWcHNR?oc=5)
 
 2026-12-13
 
 المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BNVlQdDBhY0RLdVZSa2pMenJ2VE0wakFrdEpidWxuUGQ1WlY5ZlZqSFoyZnQ3bFh6RElScmJQUDY4WklvR1RvSWF5ai1CYUdWcHNR?oc=5)
+
+---
+
+### [انخفاض الخلايا اللمفاوية: الأسباب، مؤشرات تحليل الدم الشامل، ومتى يجب القلق - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiygJBVV95cUxPRkxUQlBEUjVfaWJ5ZnFGYUEyUXJIZzhKRHI0QUMyYWlZMGhnbU12amZrM19fTVVoeEpVbnhNNFNjcElTRW9hR3o0RzJJTWIxTnRMU1V0bzYyQmEyTFgxRlhBWl9PekNVZXpOWnplTGU4VUgzZlJKSThITzVOMEVhRk1XRWl0dmNDSW1JeW9MbkthM040SExtMElMcUdmVWMyRkc4MG1ZZ2hFX3luV2xWU3EtdDBkN1Y2V21LZXpXdWVnZzlJaTV5a1FiZzc1N1VtQ3FlVWhuVnYwQi0zdnZJQkxZSVFTZXZzQm1MeTFuRTRsVVZEUHhucEZUT19FbXR1TjdWN0U0aUxHaEpZZkc2MGRuV0djcUN6T29FOG54N2xjdDhrTnpCZnBBdzZmZnlEb21jSV9WRGMwRDBTV0RNNlctUU9PbFVhMUE?oc=5)
+
+2026-12-12
+
+المصدر: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiygJBVV95cUxPRkxUQlBEUjVfaWJ5ZnFGYUEyUXJIZzhKRHI0QUMyYWlZMGhnbU12amZrM19fTVVoeEpVbnhNNFNjcElTRW9hR3o0RzJJTWIxTnRMU1V0bzYyQmEyTFgxRlhBWl9PekNVZXpOWnplTGU4VUgzZlJKSThITzVOMEVhRk1XRWl0dmNDSW1JeW9MbkthM040SExtMElMcUdmVWMyRkc4MG1ZZ2hFX3luV2xWU3EtdDBkN1Y2V21LZXpXdWVnZzlJaTV5a1FiZzc1N1VtQ3FlVWhuVnYwQi0zdnZJQkxZSVFTZXZzQm1MeTFuRTRsVVZEUHhucEZUT19FbXR1TjdWN0U0aUxHaEpZZkc2MGRuV0djcUN6T29FOG54N2xjdDhrTnpCZnBBdzZmZnlEb21jSV9WRGMwRDBTV0RNNlctUU9PbFVhMUE?oc=5)
 
 ---
 
