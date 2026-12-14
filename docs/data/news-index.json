@@ -1,37 +1,7 @@
 {
-  "generated": "2026-12-14T05:21:47.659370+00:00",
+  "generated": "2026-12-14T06:34:09.447380+00:00",
   "count": 389,
   "news": [
-    {
-      "id": "f82ed21a2e9b",
-      "title": "نوفو نورديسك تختبر عقار «أوزمبيك» لعلاج أعراض كوفيد طويل الأمد - شبكة تواصل الإخبارية",
-      "published": "2026-12-13T22:52:36+00:00",
-      "sources": [
-        {
-          "name": "شبكة تواصل الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02VGE3Qk1nRTRiU3gzenBxVkJMWDBzczc3SFF1MkZERTRJN1Bmb0hOVTcySTZUOGdBRlBtbnVlbVREejhaam52dDFyNi1NbEh4MGc0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "كوفيد طويل الأمد",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "b861731b1856",
       "title": "رغم ارتفاع أسعارها.. مراجعة لـ142 دراسة تكشف الجدوى الاقتصادية لأدوية السكري الحديثة - إسراء الحرف",
@@ -116,6 +86,119 @@
           "name": "obesity",
           "keyword": "السمنة",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3a4db033c017",
+      "title": "دراسات فرنسية تحذر من مواد كيميائية في الأغذية ترفع مخاطر السكري وأمراض القلب - جريدة القدس",
+      "published": "2026-12-08T15:29:23+00:00",
+      "sources": [
+        {
+          "name": "جريدة القدس",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHJPZ1ZETjZPWE1HT1hHaHJWV3VhcFlmTUZNS2N1c1FEc3hKN29uN0xad1J6R3VXOTdveDM2MTdXeEVtZi1JUzZsbm5oWFc2QW1NWkQzQk51alRvM3cwQ0V4ZDBWRTI3eVpfQXJWb0VSRWpnbllXMkpsSzIzNFcxTjdIN0JrVS1PVng0ektB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "5d96eb6a7a26",
+      "title": "زامبيا تستقبل أول شحنة من حقن وقاية جنيسة من فيروس نقص المناعة البشرية منخفضة التكلفة",
+      "published": "2026-11-26T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGgxR3FWQWNwS0gzMENMYWJvYVd6aU1oMHFqUUg5THlFTDRnYkNQcG1QdUFmWmxvV1p6ckgyUHpqdzlaQWNuRTZtYTlZZm5zdUlzclFwb1pGLTFaaDBWZjVyWlg3QlVIdVJ6NlkyQmRmNUFJNVRWc3RQWEE3ZmpjY2tFcDhkY1JwRHlwYi02a0dpamExVDkw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "فيروس نقص المناعة البشرية",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "642a85824828",
+      "title": "سباق أدوية السمنة... \"ليلي\" تعزز تفوقها بنتائج واعدة - اندبندنت عربية",
+      "published": "2026-11-15T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "اندبندنت عربية",
+          "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxOLUNocUxhdjdvTFZ0LUJFNWIxSnpyTEdlTkE0VTYxd0pXcDZnMWo1a2d1NVlfN1RWS0Q1UU1sUXhjZmNFZXFYSXMzdl9zcXVsTkx1SlBycGs5dEZySlZsUzV3eE1wbGllNGtXVU54U2VoUUtoYjlwR05FM0lfcVlzVlVEUUJMd0dwZjUwWXRFRlhNWkQ0bHlEam9MaUN4cWp2blZpSGhidXpnb2Y5Y1hic1I4R3RuQVY1WGE2bUIweVhQY2pqNTFxaUNIUUtsMXVvVkJqTVpNRW83bzZFbng4MzV6UkI4YVZzM3JST1VGeFFqWWhBUHQ1WFR0ZzNMQmo0bkxXQkh5SU1wUkxKS3Y2ZlNDZ0RkQWxJM2JGQkljS3VLV0ZwWmxmMk5EalpDckVSWWtxb25hNmh0QXg2SXA4TjVFcWxsUmY3SVEwV3FnTTlSQ2Ftak1qOE1veFN2bHFjaENZY3JSOWtoc2hHX0pWMUZFQnVDd1FnNUNvem1sZEE4XzVvODlWXzZNTXEzUnRnZjhHemgwSkJFZjJHc25kY2tCdnU3YTRmSWVYZUNOTHY4dHduSk96NFZNSVk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f82ed21a2e9b",
+      "title": "نوفو نورديسك تختبر عقار «أوزمبيك» لعلاج أعراض كوفيد طويل الأمد - شبكة تواصل الإخبارية",
+      "published": "2026-12-13T22:52:36+00:00",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02VGE3Qk1nRTRiU3gzenBxVkJMWDBzczc3SFF1MkZERTRJN1Bmb0hOVTcySTZUOGdBRlBtbnVlbVREejhaam52dDFyNi1NbEh4MGc0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "كوفيد طويل الأمد",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
         }
       ]
     },
@@ -323,51 +406,6 @@
               "slug": "calcitriol",
               "name": "Calcitriol",
               "url": "/drugs/calcitriol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5d96eb6a7a26",
-      "title": "زامبيا تستقبل أول شحنة من حقن وقاية جنيسة من فيروس نقص المناعة البشرية منخفضة التكلفة",
-      "published": "2026-11-26T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGgxR3FWQWNwS0gzMENMYWJvYVd6aU1oMHFqUUg5THlFTDRnYkNQcG1QdUFmWmxvV1p6ckgyUHpqdzlaQWNuRTZtYTlZZm5zdUlzclFwb1pGLTFaaDBWZjVyWlg3QlVIdVJ6NlkyQmRmNUFJNVRWc3RQWEE3ZmpjY2tFcDhkY1JwRHlwYi02a0dpamExVDkw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hiv infectious disease",
-          "keyword": "فيروس نقص المناعة البشرية",
-          "related_drugs": [
-            {
-              "slug": "atorvastatin",
-              "name": "Atorvastatin",
-              "url": "/drugs/atorvastatin/"
-            },
-            {
-              "slug": "deferasirox",
-              "name": "Deferasirox",
-              "url": "/drugs/deferasirox/"
-            },
-            {
-              "slug": "gemfibrozil",
-              "name": "Gemfibrozil",
-              "url": "/drugs/gemfibrozil/"
-            },
-            {
-              "slug": "grazoprevir",
-              "name": "Grazoprevir",
-              "url": "/drugs/grazoprevir/"
-            },
-            {
-              "slug": "pravastatin",
-              "name": "Pravastatin",
-              "url": "/drugs/pravastatin/"
             }
           ]
         }
@@ -4502,25 +4540,6 @@
               "url": "/drugs/iohexol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "3a4db033c017",
-      "title": "دراسات فرنسية تحذر من مواد كيميائية في الأغذية ترفع مخاطر السكري وأمراض القلب - جريدة القدس",
-      "published": "2026-12-08T15:29:23+00:00",
-      "sources": [
-        {
-          "name": "جريدة القدس",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHJPZ1ZETjZPWE1HT1hHaHJWV3VhcFlmTUZNS2N1c1FEc3hKN29uN0xad1J6R3VXOTdveDM2MTdXeEVtZi1JUzZsbm5oWFc2QW1NWkQzQk51alRvM3cwQ0V4ZDBWRTI3eVpfQXJWb0VSRWpnbllXMkpsSzIzNFcxTjdIN0JrVS1PVng0ektB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
         }
       ]
     },
@@ -11053,25 +11072,6 @@
               "url": "/drugs/micafungin/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "642a85824828",
-      "title": "سباق أدوية السمنة... \"ليلي\" تعزز تفوقها بنتائج واعدة - اندبندنت عربية",
-      "published": "2026-11-15T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "اندبندنت عربية",
-          "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxOLUNocUxhdjdvTFZ0LUJFNWIxSnpyTEdlTkE0VTYxd0pXcDZnMWo1a2d1NVlfN1RWS0Q1UU1sUXhjZmNFZXFYSXMzdl9zcXVsTkx1SlBycGs5dEZySlZsUzV3eE1wbGllNGtXVU54U2VoUUtoYjlwR05FM0lfcVlzVlVEUUJMd0dwZjUwWXRFRlhNWkQ0bHlEam9MaUN4cWp2blZpSGhidXpnb2Y5Y1hic1I4R3RuQVY1WGE2bUIweVhQY2pqNTFxaUNIUUtsMXVvVkJqTVpNRW83bzZFbng4MzV6UkI4YVZzM3JST1VGeFFqWWhBUHQ1WFR0ZzNMQmo0bkxXQkh5SU1wUkxKS3Y2ZlNDZ0RkQWxJM2JGQkljS3VLV0ZwWmxmMk5EalpDckVSWWtxb25hNmh0QXg2SXA4TjVFcWxsUmY3SVEwV3FnTTlSQ2Ftak1qOE1veFN2bHFjaENZY3JSOWtoc2hHX0pWMUZFQnVDd1FnNUNvem1sZEE4XzVvODlWXzZNTXEzUnRnZjhHemgwSkJFZjJHc25kY2tCdnU3YTRmSWVYZUNOTHY4dHduSk96NFZNSVk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
         }
       ]
     },
