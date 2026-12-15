@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Amlodipine. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Amlodipine؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Amlodipine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Amlodipine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [ارتفاع ضغط الدم يهدد بأمراض القلب... حتى بعد ضبطه!](https://news.google.com/rss/articles/CBMijgRBVV95cUxOTzRwbDhlVzBWTlNyNFJCdVZIR2FKSEdpaGZlY0UwVW9FYTRZUElZdnpFMzNXcEk0SndDUVRRMjlvdFdTTXBBZFZXZkFWeExxZEpHUXBSX3llVGdfMUpvUWctSlkxSGF2MXhZcFBIYTVTMFM3RDgzQzZ4QjNLNThvNF81RklDaEFXSjhINUw3Z2hDZ2V4aExKajNSRVRIcWVtMElvcWxBZFI3TURUTlYteVR1OXBNbkxNS3loUzdndTktX1J2UXByVWVqNF9wajRvTzdKTzBrQWt1SERNQkJDbFhWczc2Vy1rZEwxajhXYzJxRW5wVEdfbXpkZ3hzZmkyZEZ6MnhRRnFYbkRjc09mcG9WNm55RFFuZjZBeV9OWGptNHFDWlRrcXBDZU0wZGx2OUJvQjlfQTZadlNrcmF0Y2RIQnVDazRsTDNVbFN5OGoxYmoyYW9HUzVjSjk1Vi1Gc2U1eWYzWTEtYVNzTUxGUG9MMlJlNEhkdV85eW9fcWw4NXl1UWEtek1hbllmODlCc25KSWtBLXR1VXlnYmg1aUREVm0xQ3JWZjVJLUV0X1Y1ckhBNWpyRXNXX3FpQTd2VU5sN29TMk9QTEU0UUdlRXRUSmUwbVdWU2tQUXZOWGVNRG9wazh3NElJWTY3UDRNeUFmcklpQmQ1V3p5d2QzV3dZLUdZT1lOeElNSWtR0gFaQVVfeXFMTzdwOV90LXJKUFVTUExodnRMdnBkOHR4TmJBZFg2VU1xS0J1OVZxZHNxVkphZEV1S2FLWUJtaVlERlVxOXFlUXRZTWQyVUZUaUtlbWZyV3RtOUFR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الراي](https://news.google.com/rss/articles/CBMijgRBVV95cUxOTzRwbDhlVzBWTlNyNFJCdVZIR2FKSEdpaGZlY0UwVW9FYTRZUElZdnpFMzNXcEk0SndDUVRRMjlvdFdTTXBBZFZXZkFWeExxZEpHUXBSX3llVGdfMUpvUWctSlkxSGF2MXhZcFBIYTVTMFM3RDgzQzZ4QjNLNThvNF81RklDaEFXSjhINUw3Z2hDZ2V4aExKajNSRVRIcWVtMElvcWxBZFI3TURUTlYteVR1OXBNbkxNS3loUzdndTktX1J2UXByVWVqNF9wajRvTzdKTzBrQWt1SERNQkJDbFhWczc2Vy1rZEwxajhXYzJxRW5wVEdfbXpkZ3hzZmkyZEZ6MnhRRnFYbkRjc09mcG9WNm55RFFuZjZBeV9OWGptNHFDWlRrcXBDZU0wZGx2OUJvQjlfQTZadlNrcmF0Y2RIQnVDazRsTDNVbFN5OGoxYmoyYW9HUzVjSjk1Vi1Gc2U1eWYzWTEtYVNzTUxGUG9MMlJlNEhkdV85eW9fcWw4NXl1UWEtek1hbllmODlCc25KSWtBLXR1VXlnYmg1aUREVm0xQ3JWZjVJLUV0X1Y1ckhBNWpyRXNXX3FpQTd2VU5sN29TMk9QTEU0UUdlRXRUSmUwbVdWU2tQUXZOWGVNRG9wazh3NElJWTY3UDRNeUFmcklpQmQ1V3p5d2QzV3dZLUdZT1lOeElNSWtR0gFaQVVfeXFMTzdwOV90LXJKUFVTUExodnRMdnBkOHR4TmJBZFg2VU1xS0J1OVZxZHNxVkphZEV1S2FLWUJtaVlERlVxOXFlUXRZTWQyVUZUaUtlbWZyV3RtOUFR?oc=5)
+
+---
 
 ### [نزيف المخ يهدد صحة مادلين طبر.. ونجاح جراحتها بالقاهرة - تركيا عاجل](https://news.google.com/rss/articles/CBMihwFBVV95cUxQbTM5ekpxSm5FaHpMeDdPVm1vTUhOX2JENjZnWUtpU3ZpWktmM0ZuRWdya2JubWpxSE13dVNTcjJEN0ZUOWdCenh2cGkwUFZrY3JnOF9vZmlwM2dVXzFYWkIxSGUwSFdKTmRUbklxYXZJRUp1c0VqMnpDUGRyRWdyVVQ0bF9xRFk?oc=5)
 

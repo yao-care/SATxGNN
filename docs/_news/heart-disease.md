@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن أمراض القلب (heart disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن أمراض القلب (heart disease). 14 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن أمراض القلب (heart disease). 18 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن أمراض القلب (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ أمراض القلب (heart disease)؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,31 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (18)
+
+### [دراسة: النظام الغذائي النباتي الصحي يقلل مخاطر أمراض القلب والسكري والوفاة المبكرة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE11dzdpWHRQYXFtLUVsR24yR3FrYzZvWmlEcFhfTl9CeURjSzV2cm00ZXAzUmFVTU5oR2xWVjVJMFNxZTJkSXdJWVFZa1FLdVZZdlZn?oc=5)
+
+2026-12-14
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE11dzdpWHRQYXFtLUVsR24yR3FrYzZvWmlEcFhfTl9CeURjSzV2cm00ZXAzUmFVTU5oR2xWVjVJMFNxZTJkSXdJWVFZa1FLdVZZdlZn?oc=5)
+
+---
+
+### [جودة الغذاء تحد من مخاطر أمراض القلب والأيض - أخبار 24](https://news.google.com/rss/articles/CBMigwNBVV95cUxOZnJ1bjBnXzZsR18tSzVRcTlwbUZjdTBsTDZtQTJkaTlHSmNBYnd3SFZQM1hkTURsV1VOS3VPVTRxYlJ5ZXNWdlFiaUcxengxa09jQVJZZHBuZTFzUUR0TFpMRWw0eDlKdnQtdmhhYmF4WV8wZmZWbGxWcnl0SHN4eVJ5ZTF0dk9DVG9zbGREMlJDSTlQOHFmMmlQdUdUdW9aQW1tcUlONlFfdXYwclRtMlhNblpkeDBNWVA1UFdZaTZKN29LSmxoREJqZFkxdFN6ZFZhRnkzdVIyVTFVZnFJZkhhaWtLWjdsNFBJRXdDSEtWVWVJSW4zYmpNZ0dNWXJUSng3RmhST3prdGtwYjMyaGY5UVRSM1dYVlgxUXd2aW1ndDlRbEJwT0tKZGpIalVId1ZqSDBQZHNjcjlwS2ZtbW9SNGdwcHBxWW13WXFFVEdTMHVFaU5oT1hOTkVhTllpQXhoVlU4eHd1SUZmZjd5NHpDSXZHb1Q2S2g1SjdrbDFLdWs?oc=5)
+
+2026-12-14
+
+المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMigwNBVV95cUxOZnJ1bjBnXzZsR18tSzVRcTlwbUZjdTBsTDZtQTJkaTlHSmNBYnd3SFZQM1hkTURsV1VOS3VPVTRxYlJ5ZXNWdlFiaUcxengxa09jQVJZZHBuZTFzUUR0TFpMRWw0eDlKdnQtdmhhYmF4WV8wZmZWbGxWcnl0SHN4eVJ5ZTF0dk9DVG9zbGREMlJDSTlQOHFmMmlQdUdUdW9aQW1tcUlONlFfdXYwclRtMlhNblpkeDBNWVA1UFdZaTZKN29LSmxoREJqZFkxdFN6ZFZhRnkzdVIyVTFVZnFJZkhhaWtLWjdsNFBJRXdDSEtWVWVJSW4zYmpNZ0dNWXJUSng3RmhST3prdGtwYjMyaGY5UVRSM1dYVlgxUXd2aW1ndDlRbEJwT0tKZGpIalVId1ZqSDBQZHNjcjlwS2ZtbW9SNGdwcHBxWW13WXFFVEdTMHVFaU5oT1hOTkVhTllpQXhoVlU4eHd1SUZmZjd5NHpDSXZHb1Q2S2g1SjdrbDFLdWs?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uSWFpN1FqWU5oRmMzU3NwblE3WWdxZGp6RDJheXlvQlhDTUVJR2dBeG1YWDRCb2xucjJ3?oc=5)
+
+---
+
+### [وزيرة صحة إقليم العاصمة الأسترالية تطالب بجلسة استماع حول أمراض القلب قبل عيد الميلاد - Oz Arab Media](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQUXRTRzEzVDg0MUNxOGxoMW9Vb2NnS2luRU90bU1oS21pYWJVM0JCaDZnWGNBdXRsTGIzcFNLUXV3WkpZV04wMXlOVWxlUmVoLVhKckprTnhNU0Nkak43T0FISVFDbHlidE5OX3B2cGx4QkszUWZ1Ty1wOXp0NTFjYjlGcHlFYWJhRU5hTjRVakdmT1A2WHlHMDljZUVtQUF3ZlQtb2dnOWpIcS1zM0pDNG5FckFMUkd2R0RrZ1lRLVhOZTFqWkRQaV9UeWNOZUUxVjBrQ3poMmdrWjVYOW4zUWU1LTNEVWdqTUpWRC00ODdKTmxmQkZuRl9MY2dzVTl1bXZ3ZHVzanN0UU5SMnd0aVljaEp3NHFMS3llQjA4dVlvMHZZVFdORFUzYWRTWjgzVVRVSUVnZmpxR21MUHVYdw?oc=5)
+
+2026-12-14
+
+المصدر: [Oz Arab Media](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQUXRTRzEzVDg0MUNxOGxoMW9Vb2NnS2luRU90bU1oS21pYWJVM0JCaDZnWGNBdXRsTGIzcFNLUXV3WkpZV04wMXlOVWxlUmVoLVhKckprTnhNU0Nkak43T0FISVFDbHlidE5OX3B2cGx4QkszUWZ1Ty1wOXp0NTFjYjlGcHlFYWJhRU5hTjRVakdmT1A2WHlHMDljZUVtQUF3ZlQtb2dnOWpIcS1zM0pDNG5FckFMUkd2R0RrZ1lRLVhOZTFqWkRQaV9UeWNOZUUxVjBrQ3poMmdrWjVYOW4zUWU1LTNEVWdqTUpWRC00ODdKTmxmQkZuRl9MY2dzVTl1bXZ3ZHVzanN0UU5SMnd0aVljaEp3NHFMS3llQjA4dVlvMHZZVFdORFUzYWRTWjgzVVRVSUVnZmpxR21MUHVYdw?oc=5)
+
+---
 
 ### [من ضعف الانتصاب إلى تسمم الحمل.. مشكلات جنسية وإنجابية قد تنذر بخطر أمراض القلب والسكتة الدماغية - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
 
@@ -55,6 +79,14 @@ last_modified_at: 2026-12-13
 2026-12-10
 
 المصدر: [https://inews.ma/](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBHODhxUjJjdnlkOTVBMlA1Y21DSzk5TTJteUp2UU1vbGtjLUc2TWFKUFVwTWFKeUxqelVpT3hpUXI0am8?oc=5) · [مدار21](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5rRFJWM2pFUmg3NnJ2V1p5RHZYRUNnUkdQTmp5Vml1dERORk1iY0JiVEEwajJZdFh4aDBQakJqS2pvQlZkNkE?oc=5)
+
+---
+
+### [CAMEC توقع اتفاقية لتزويد موريتانيا بأدوية أمراض القلب والسكري والأعصاب](https://news.google.com/rss/articles/CBMivAJBVV95cUxOa0ROYmQ3WVZFZUx4WHhueGc1WXJZQ2RoU3lOYXBNUkRBZFlkWElDeEJ0dXZvN2NZR2U3N0dnNHhjaDV2bGdiS21zcHdJazJISGFfTXVCdXc0bzVLMk5oai1KSU5WS2VnOEd6czE0V2xvMlc5Y3hGSzZJeG8xOUt6V0E5bVNIT2NIVkZqdWc1WkdjWWFzOG1CVnd2S2lTZ1ZULV94MGFOb1d3elhpRHdzbjQ3UzlVQ0cwTVN4aklzeWdhQm94VUh6SzgzZ0JGc2NMYkc5eEhQWnMxRjhGWEFEWGxkc29VSzZsRHZjRU5ZekZvSWYzOVRpbktMZ1JPU193MWhLNTZfM1pvVGMwSTdxNkVYeGlfRW5ZZmIzQVFTWEFYU29nZEsxc2c1ay03UHQ0SndzMlR0bE5tVUFC?oc=5)
+
+2026-12-10
+
+المصدر: [mithak.com](https://news.google.com/rss/articles/CBMivAJBVV95cUxOa0ROYmQ3WVZFZUx4WHhueGc1WXJZQ2RoU3lOYXBNUkRBZFlkWElDeEJ0dXZvN2NZR2U3N0dnNHhjaDV2bGdiS21zcHdJazJISGFfTXVCdXc0bzVLMk5oai1KSU5WS2VnOEd6czE0V2xvMlc5Y3hGSzZJeG8xOUt6V0E5bVNIT2NIVkZqdWc1WkdjWWFzOG1CVnd2S2lTZ1ZULV94MGFOb1d3elhpRHdzbjQ3UzlVQ0cwTVN4aklzeWdhQm94VUh6SzgzZ0JGc2NMYkc5eEhQWnMxRjhGWEFEWGxkc29VSzZsRHZjRU5ZekZvSWYzOVRpbktMZ1JPU193MWhLNTZfM1pvVGMwSTdxNkVYeGlfRW5ZZmIzQVFTWEFYU29nZEsxc2c1ay03UHQ0SndzMlR0bE5tVUFC?oc=5)
 
 ---
 

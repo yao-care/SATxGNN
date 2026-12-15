@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Baclofen. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Baclofen؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Baclofen</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Baclofen</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [محمد الطويل للمال: الإقلاع عن التدخين يتطلب تكامل التخصصات الطبية وخفض المخاطر خيار لمواجهة إدمان النيكوتين - جريدة المال](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNdVpTemZlalFtcUZFaF8yVi02cFkzUWI0YS05MjNoY0dRZllHZEVqYmR2SkpsUy0wa2lVV1VzWEh3blFZdmJZQllLWC16Sy1UczVfZGNudEUwcU1FVVdYbVUtSnlSWHBvUllPbXJZNzVwS296eHpjT05kbFFwajlQYlQtZG9GZE9YZHJiMW9mS2NfbEM3Z3NfQzU1OExBS3BnaG1tMjVDYVN5NWV3b25ia3Vkb1Z6cVlfcnZzTGE1M3ZSZEQ3ak9lSGxON3hFSlJHeW5hWHB0TU90aFUzZ0ItWEJQa0tJaGxHQTE3VXpPSzR0aUpBWjRyNnNwWThQdEdCMXdxSGZHNDZGdmhmZ3BmSUFjWmI2WHYxR0ExbmpIZDJLUVVDajFrTVBKU1Y5Zmc4c0RmVmlCRmdtRDR0VlZPTWFtVFd4UXczWllrWWZ1NWpGcmJmN1ZJMjZkdGl2WUZFN0k4YUptQWg5ZjIzWFE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">إدمان النيكوتين</span>
+
+<span class="news-basis">الصلة: “إدمان النيكوتين” → داعي الاستعمال المتوقع «nicotine dependence» (L5)</span>
+
+المصدر: [جريدة المال](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNdVpTemZlalFtcUZFaF8yVi02cFkzUWI0YS05MjNoY0dRZllHZEVqYmR2SkpsUy0wa2lVV1VzWEh3blFZdmJZQllLWC16Sy1UczVfZGNudEUwcU1FVVdYbVUtSnlSWHBvUllPbXJZNzVwS296eHpjT05kbFFwajlQYlQtZG9GZE9YZHJiMW9mS2NfbEM3Z3NfQzU1OExBS3BnaG1tMjVDYVN5NWV3b25ia3Vkb1Z6cVlfcnZzTGE1M3ZSZEQ3ak9lSGxON3hFSlJHeW5hWHB0TU90aFUzZ0ItWEJQa0tJaGxHQTE3VXpPSzR0aUpBWjRyNnNwWThQdEdCMXdxSGZHNDZGdmhmZ3BmSUFjWmI2WHYxR0ExbmpIZDJLUVVDajFrTVBKU1Y5Zmc4c0RmVmlCRmdtRDR0VlZPTWFtVFd4UXczWllrWWZ1NWpGcmJmN1ZJMjZkdGl2WUZFN0k4YUptQWg5ZjIzWFE?oc=5)
+
+---
 
 ### [التدخين البديل والطب المتداخل يفتحان مسارات جديدة للتعامل مع إدمان النيكوتين مع إبراز دور التوعية والإعلام في حماية الشباب](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBaS2t3NTViNldTYzBUSlhWbWtxdktPdkFxUzExRXZIQ2lUeWw2U2h0VjBXcEJNMFpvam5qNzRyRm9qanM?oc=5)
 

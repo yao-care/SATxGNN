@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Prilocaine. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Prilocaine؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Prilocaine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Prilocaine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
+
+### [إيفا فارما تطلق ميروجيسيا في مصر لعلاج الألم العصبي بـ4 تركيزات من الميروجابالين - Dawaa News MENA](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTVtSWY3U1Fjd0pXa2VBTUNZamJ4ZHBKcnhQSFpIWnZsVnFZaEh1ZjN4dU9KZ2llYWJ3VXJlZmFrbzlsUWd1YnRrMWFiOGJMcnRvZTRrcmlRd1c4d1lsWWR2a0hUQ1dKUVVSa09GSWZvSUR5LWlKRFlhNVVjMGd6V2NiVDhhUEh3ZlJiN2VBWHM?oc=5)
+
+2026-12-14 <span class="news-indication-tag">الألم العصبي</span>
+
+<span class="news-basis">الصلة: “الألم العصبي” → داعي الاستعمال المتوقع «الألم العصبي (neuralgia)» (L5)</span>
+
+المصدر: [Dawaa News MENA](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTVtSWY3U1Fjd0pXa2VBTUNZamJ4ZHBKcnhQSFpIWnZsVnFZaEh1ZjN4dU9KZ2llYWJ3VXJlZmFrbzlsUWd1YnRrMWFiOGJMcnRvZTRrcmlRd1c4d1lsWWR2a0hUQ1dKUVVSa09GSWZvSUR5LWlKRFlhNVVjMGd6V2NiVDhhUEh3ZlJiN2VBWHM?oc=5)
+
+---
 
 ### [محافظ الدرعية يستقبل سفير مملكة البحرين لدى المملكة العربية السعودية الشقيقة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
 

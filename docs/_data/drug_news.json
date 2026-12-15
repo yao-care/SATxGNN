@@ -152,7 +152,7 @@
     {
       "url": "/news/amlodipine/",
       "title": "أخبار عن Amlodipine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -162,7 +162,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/amodiaquine/": [
@@ -342,12 +342,12 @@
     {
       "url": "/news/baclofen/",
       "title": "أخبار عن Baclofen",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/nicotine-dependence/",
       "title": "أخبار عن إدمان النيكوتين (nicotine dependence)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/baricitinib/": [
@@ -375,7 +375,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     }
   ],
@@ -578,12 +578,12 @@
     {
       "url": "/news/cabergoline/",
       "title": "أخبار عن Cabergoline",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/glaucoma/",
-      "title": "أخبار عن المياه الزرقاء (glaucoma)",
-      "count": 2
+      "title": "أخبار عن الجلوكوما (glaucoma)",
+      "count": 4
     }
   ],
   "/drugs/cabozantinib/": [
@@ -595,6 +595,18 @@
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "أخبار عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis)",
+      "count": 1
+    }
+  ],
+  "/drugs/caffeine/": [
+    {
+      "url": "/news/caffeine/",
+      "title": "أخبار عن Caffeine",
+      "count": 1
+    },
+    {
+      "url": "/news/neuralgia/",
+      "title": "أخبار عن الألم العصبي (neuralgia)",
       "count": 1
     }
   ],
@@ -662,12 +674,12 @@
     {
       "url": "/news/carvedilol/",
       "title": "أخبار عن Carvedilol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/cefazolin/": [
@@ -753,7 +765,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     }
   ],
@@ -802,12 +814,12 @@
     {
       "url": "/news/chlorthalidone/",
       "title": "أخبار عن Chlorthalidone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/chlorzoxazone/": [
@@ -1038,7 +1050,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     },
     {
@@ -1132,7 +1144,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     }
   ],
@@ -1144,7 +1156,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     },
     {
@@ -1309,12 +1321,12 @@
     {
       "url": "/news/dihydralazine/",
       "title": "أخبار عن Dihydralazine",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 14
+      "count": 18
     }
   ],
   "/drugs/diosmin/": [
@@ -1354,7 +1366,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     }
   ],
@@ -1412,7 +1424,7 @@
     {
       "url": "/news/doxazosin/",
       "title": "أخبار عن Doxazosin",
-      "count": 16
+      "count": 17
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1422,7 +1434,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/doxycycline/": [
@@ -1688,7 +1700,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     }
   ],
@@ -2024,7 +2036,7 @@
     {
       "url": "/news/guanfacine/",
       "title": "أخبار عن Guanfacine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2034,7 +2046,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/guselkumab/": [
@@ -2152,12 +2164,12 @@
     {
       "url": "/news/iloprost/",
       "title": "أخبار عن Iloprost",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/imatinib/": [
@@ -2385,7 +2397,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     }
   ],
@@ -2443,7 +2455,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     },
     {
@@ -2460,7 +2472,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     }
   ],
@@ -2497,12 +2509,12 @@
     {
       "url": "/news/lisinopril/",
       "title": "أخبار عن Lisinopril",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 14
+      "count": 18
     }
   ],
   "/drugs/lomefloxacin/": [
@@ -2660,7 +2672,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     },
     {
@@ -2743,7 +2755,7 @@
     {
       "url": "/news/minoxidil/",
       "title": "أخبار عن Minoxidil",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
@@ -2753,7 +2765,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/pulmonary-arterial-hypertension/",
@@ -2825,7 +2837,7 @@
     {
       "url": "/news/moxonidine/",
       "title": "أخبار عن Moxonidine",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/alopecia/",
@@ -2835,7 +2847,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/naproxen/": [
@@ -2871,12 +2883,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "أخبار عن Nepafenac",
-      "count": 3
+      "count": 6
     },
     {
       "url": "/news/eye-disease/",
       "title": "أخبار عن أمراض العيون (eye disease)",
-      "count": 3
+      "count": 6
     }
   ],
   "/drugs/nicergoline/": [
@@ -2895,12 +2907,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "أخبار عن Niclosamide",
-      "count": 14
+      "count": 18
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن أمراض القلب (heart disease)",
-      "count": 14
+      "count": 18
     }
   ],
   "/drugs/nicorandil/": [
@@ -3053,7 +3065,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     }
   ],
@@ -3130,7 +3142,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     }
   ],
@@ -3316,12 +3328,17 @@
     {
       "url": "/news/prilocaine/",
       "title": "أخبار عن Prilocaine",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 14
+    },
+    {
+      "url": "/news/neuralgia/",
+      "title": "أخبار عن الألم العصبي (neuralgia)",
+      "count": 1
     }
   ],
   "/drugs/procyclidine/": [
@@ -3364,12 +3381,12 @@
     {
       "url": "/news/propranolol/",
       "title": "أخبار عن Propranolol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/prucalopride/": [
@@ -3383,12 +3400,12 @@
     {
       "url": "/news/quinapril/",
       "title": "أخبار عن Quinapril",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/quinidine/": [
@@ -3442,7 +3459,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     }
   ],
@@ -3473,7 +3490,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     },
     {
@@ -3566,16 +3583,16 @@
     {
       "url": "/news/rivastigmine/",
       "title": "أخبار عن Rivastigmine",
+      "count": 6
+    },
+    {
+      "url": "/news/glaucoma/",
+      "title": "أخبار عن الجلوكوما (glaucoma)",
       "count": 4
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "أخبار عن الخرف (alzheimer disease)",
-      "count": 2
-    },
-    {
-      "url": "/news/glaucoma/",
-      "title": "أخبار عن المياه الزرقاء (glaucoma)",
       "count": 2
     }
   ],
@@ -3725,12 +3742,12 @@
     {
       "url": "/news/serine/",
       "title": "أخبار عن Serine",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/glaucoma/",
-      "title": "أخبار عن المياه الزرقاء (glaucoma)",
-      "count": 2
+      "title": "أخبار عن الجلوكوما (glaucoma)",
+      "count": 4
     }
   ],
   "/drugs/sevoflurane/": [
@@ -3814,12 +3831,12 @@
     {
       "url": "/news/spironolactone/",
       "title": "أخبار عن Spironolactone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/sulpiride/": [
@@ -3929,7 +3946,7 @@
     {
       "url": "/news/terazosin/",
       "title": "أخبار عن Terazosin",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3944,7 +3961,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/teriparatide/": [
@@ -3999,7 +4016,7 @@
     {
       "url": "/news/thiopental/",
       "title": "أخبار عن Thiopental",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4008,8 +4025,8 @@
     },
     {
       "url": "/news/substance-abusedependence/",
-      "title": "أخبار عن إدمان المخدرات (substance abuse/dependence)",
-      "count": 1
+      "title": "أخبار عن تعاطي المخدرات (substance abuse/dependence)",
+      "count": 3
     }
   ],
   "/drugs/tiapride/": [
@@ -4105,12 +4122,12 @@
     {
       "url": "/news/triamterene/",
       "title": "أخبار عن Triamterene",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/triclocarban/": [
@@ -4340,7 +4357,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن سرطان (cancer)",
+      "title": "أخبار عن أورام (cancer)",
       "count": 50
     }
   ],

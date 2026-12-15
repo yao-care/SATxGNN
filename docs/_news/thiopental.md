@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Thiopental. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Thiopental؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (17)
+
+### [آن جيانغ: بناء "قاعدة دعم شعبي" قوية لمكافحة تعاطي المخدرات وصدّه.](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVyNFFCbFhscmoydUc5bVM1ZDVORXVkZmk1Njdoc196UFZmOTdITFZ1N1EwdVRkQVpDMDNpbzlYRmlSUzkzc3BSQlZsRVhpcDhacHpzVV9NcVlSVVRrOUFObEg5Y01IaVh6azRHbkJDUkR4bHNjRnl4RDVjT3VOZE1wOUtZZmxsaTBhVDFXODZsT3d6WnJkT2haOXFqV05GVmZBNU13?oc=5)
+
+2026-12-13 <span class="news-indication-tag">تعاطي المخدرات</span>
+
+<span class="news-basis">الصلة: “تعاطي المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVyNFFCbFhscmoydUc5bVM1ZDVORXVkZmk1Njdoc196UFZmOTdITFZ1N1EwdVRkQVpDMDNpbzlYRmlSUzkzc3BSQlZsRVhpcDhacHpzVV9NcVlSVVRrOUFObEg5Y01IaVh6azRHbkJDUkR4bHNjRnl4RDVjT3VOZE1wOUtZZmxsaTBhVDFXODZsT3d6WnJkT2haOXFqV05GVmZBNU13?oc=5)
+
+---
+
+### ["يوم العودة" - مرافقة المتعافين من إدمان المخدرات.](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZFBvcUZiZEpIVGVPelZjOHFtWXVSMTZmdzRaUDVtY0dXdHc3Qm1WYmxTNXNocC15ZlRVcklzZ1V4aUVTM0lfQUYyVjd4X2d3bzVrSTVPdWlTLS1RbC01eDFWUkxlSzdNOUNwVWZqTjN5UGowY1p5ZVB6NUw5SkNLcy03NjNBUGs?oc=5)
+
+2026-12-11 <span class="news-indication-tag">إدمان المخدرات</span>
+
+<span class="news-basis">الصلة: “إدمان المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZFBvcUZiZEpIVGVPelZjOHFtWXVSMTZmdzRaUDVtY0dXdHc3Qm1WYmxTNXNocC15ZlRVcklzZ1V4aUVTM0lfQUYyVjd4X2d3bzVrSTVPdWlTLS1RbC01eDFWUkxlSzdNOUNwVWZqTjN5UGowY1p5ZVB6NUw5SkNLcy03NjNBUGs?oc=5)
+
+---
 
 ### [تقوم سا لي بتطبيق سياسة ائتمانية للأشخاص الذين تعافوا من إدمان المخدرات.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQNjBDWHpjR2VoZENYY0VuZEVyRk5pXzdxN3JVN1NiX25EeUQ5WWxjYWd6QmczcW9CbWJZaEtUODloSGhJYmFEZkpyamhxSE85ZzVQWDByUndOaDdNMHJPSFpNMTk0VXVRU1NTSWh0NmlTSEJHQXh5SEVEMlY4Z2syVkRyb210SzQxRWR0dFBrZEx2aS1kb1lDaS1R?oc=5)
 

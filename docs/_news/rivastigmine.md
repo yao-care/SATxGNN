@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivastigmine؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (6)
 
 ### [هل يحمي النوم الجيد من الخرف لدى مرضى السكري والقلب؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMixgNBVV95cUxNb2d4M1IxWXZBZUZjUnNvVFJObFhsWTZTWEVraHBPaWU0cFZuak5VUkcxendRemFSazVObmxOcHZfN0lRTUt1SFRZTW9ub3R4bHp6OTRnenU5bU5kSFZzT3YxaXF3akhSNm1zVDBVMlh1YWRmWlpLNkRVdHpjSlBfX29mR2xGTU1EX0RZbVlwd0c2VGNwNkI5NjNJV1lJQ1M4OUUwU1UtZS11VEZMRC12YzNKNUhCMy0yNHBDOVl2MW9lc0EwMnp3OVJ5QVdIcXlNdVBGa19uWDRDVVdycFpfX2RnS0xXSXE0UXBQRHlpMnpSdm1vOFR2dG4tdnJXZjhHVDFRQTJFSGVhZ1RGNDZwbncxSFJVVnoyVkpGUGFudHNCQTJrVG9YMURkQ2Rrc1VuczZjbVhKZWtObzV2UEhPWWFqTlVpcXRHYXMzem50TEo3bkhucWprQU5RUS1GUzdSbVJnTVBqQUw3RjZmMFh1QkZ3aF9pTmtWQjVDVVpuQmpKUmNrRHVjbnlaSlNrSUJqRy1QcERYa0JuNWJjWnczRDhYS3lmeGlZSEhWeVlabWFOZm9qM2ZlRjNWOVFiVE1mZ0pxZzVn?oc=5)
 
@@ -42,6 +42,26 @@ last_modified_at: 2026-12-15
 <span class="news-basis">الصلة: “الخرف” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMixgNBVV95cUxNb2d4M1IxWXZBZUZjUnNvVFJObFhsWTZTWEVraHBPaWU0cFZuak5VUkcxendRemFSazVObmxOcHZfN0lRTUt1SFRZTW9ub3R4bHp6OTRnenU5bU5kSFZzT3YxaXF3akhSNm1zVDBVMlh1YWRmWlpLNkRVdHpjSlBfX29mR2xGTU1EX0RZbVlwd0c2VGNwNkI5NjNJV1lJQ1M4OUUwU1UtZS11VEZMRC12YzNKNUhCMy0yNHBDOVl2MW9lc0EwMnp3OVJ5QVdIcXlNdVBGa19uWDRDVVdycFpfX2RnS0xXSXE0UXBQRHlpMnpSdm1vOFR2dG4tdnJXZjhHVDFRQTJFSGVhZ1RGNDZwbncxSFJVVnoyVkpGUGFudHNCQTJrVG9YMURkQ2Rrc1VuczZjbVhKZWtObzV2UEhPWWFqTlVpcXRHYXMzem50TEo3bkhucWprQU5RUS1GUzdSbVJnTVBqQUw3RjZmMFh1QkZ3aF9pTmtWQjVDVVpuQmpKUmNrRHVjbnlaSlNrSUJqRy1QcERYa0JuNWJjWnczRDhYS3lmeGlZSEhWeVlabWFOZm9qM2ZlRjNWOVFiVE1mZ0pxZzVn?oc=5)
+
+---
+
+### [حازم حلمي: الجلوكوما لا تعني العمى وأحدث الجراحات تحمي البصر - بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EQkJ3ZXhQS1R4bWxMcmxpQmJ6cWFfdV9aY3ByS1NaVThSaGVVTDlJcG9pNml4Q0hvMFZJWkdyS051QTRrdjJocnln?oc=5)
+
+2026-12-12 <span class="news-indication-tag">الجلوكوما</span>
+
+<span class="news-basis">الصلة: “الجلوكوما” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EQkJ3ZXhQS1R4bWxMcmxpQmJ6cWFfdV9aY3ByS1NaVThSaGVVTDlJcG9pNml4Q0hvMFZJWkdyS051QTRrdjJocnln?oc=5)
+
+---
+
+### [المياه الزرقاء ليست نهاية البصر.. د. حازم حلمي يكشف أحدث طرق علاج الجلوكوما وجراحاتها - إقرأ نيوز](https://news.google.com/rss/articles/CBMixgJBVV95cUxQRVpDT3RFOHZDU1FKTEtIZGd6M25qTFlYTElUQ2NNdDF0eEYtcjR6TEFIM2w2VmFEdVlKQjFfQmtER0sxR3Q1S1pmUVExSURiMlRfNUgtVEljZzBsYTd6amlsaHRDZy1BQkRFOFpjM2s5dUZKd0lYVWNpM2plOEEwQThOTXkyT01RREV5Ylhfc3VUb1lTYzh3NDkyMno1QkRXWks2XzhlY2JZZ3k4R1E2OU9UaGYwakJTMmIxM19uNkJfcU5GT3BXX0RmNVNqOVU2NVRfdHJJQUkxTDhhRnZ0M1JfNHZTa0RjNVlPaTcxV0hDMF9OSTNBLUMxWXMxeXNqOVdubHFzc3prUFVwWHdiZGhWbDdlRWxhZmQxZFBtM0hRcklVcUhsNmpaNGdRbGdxQWhvZTlJa1lZdjZHaGlLVXVxMHNLZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">الجلوكوما</span>
+
+<span class="news-basis">الصلة: “الجلوكوما” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMixgJBVV95cUxQRVpDT3RFOHZDU1FKTEtIZGd6M25qTFlYTElUQ2NNdDF0eEYtcjR6TEFIM2w2VmFEdVlKQjFfQmtER0sxR3Q1S1pmUVExSURiMlRfNUgtVEljZzBsYTd6amlsaHRDZy1BQkRFOFpjM2s5dUZKd0lYVWNpM2plOEEwQThOTXkyT01RREV5Ylhfc3VUb1lTYzh3NDkyMno1QkRXWks2XzhlY2JZZ3k4R1E2OU9UaGYwakJTMmIxM19uNkJfcU5GT3BXX0RmNVNqOVU2NVRfdHJJQUkxTDhhRnZ0M1JfNHZTa0RjNVlPaTcxV0hDMF9OSTNBLUMxWXMxeXNqOVdubHFzc3prUFVwWHdiZGhWbDdlRWxhZmQxZFBtM0hRcklVcUhsNmpaNGdRbGdxQWhvZTlJa1lZdjZHaGlLVXVxMHNLZw?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن المياه الزرقاء (glaucoma)"
+title: "أخبار عن الجلوكوما (glaucoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن المياه الزرقاء (glaucoma). 2 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الجلوكوما (glaucoma). 4 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-15
 ---
 
-# أخبار عن المياه الزرقاء (glaucoma)
+# أخبار عن الجلوكوما (glaucoma)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ المياه الزرقاء (glaucoma)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>المياه الزرقاء (glaucoma)</strong> و3 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الجلوكوما (glaucoma)؟">
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الجلوكوما (glaucoma)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «المياه الزرقاء» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الجلوكوما» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,23 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (4)
+
+### [حازم حلمي: الجلوكوما لا تعني العمى وأحدث الجراحات تحمي البصر - بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EQkJ3ZXhQS1R4bWxMcmxpQmJ6cWFfdV9aY3ByS1NaVThSaGVVTDlJcG9pNml4Q0hvMFZJWkdyS051QTRrdjJocnln?oc=5)
+
+2026-12-12
+
+المصدر: [بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EQkJ3ZXhQS1R4bWxMcmxpQmJ6cWFfdV9aY3ByS1NaVThSaGVVTDlJcG9pNml4Q0hvMFZJWkdyS051QTRrdjJocnln?oc=5)
+
+---
+
+### [المياه الزرقاء ليست نهاية البصر.. د. حازم حلمي يكشف أحدث طرق علاج الجلوكوما وجراحاتها - إقرأ نيوز](https://news.google.com/rss/articles/CBMixgJBVV95cUxQRVpDT3RFOHZDU1FKTEtIZGd6M25qTFlYTElUQ2NNdDF0eEYtcjR6TEFIM2w2VmFEdVlKQjFfQmtER0sxR3Q1S1pmUVExSURiMlRfNUgtVEljZzBsYTd6amlsaHRDZy1BQkRFOFpjM2s5dUZKd0lYVWNpM2plOEEwQThOTXkyT01RREV5Ylhfc3VUb1lTYzh3NDkyMno1QkRXWks2XzhlY2JZZ3k4R1E2OU9UaGYwakJTMmIxM19uNkJfcU5GT3BXX0RmNVNqOVU2NVRfdHJJQUkxTDhhRnZ0M1JfNHZTa0RjNVlPaTcxV0hDMF9OSTNBLUMxWXMxeXNqOVdubHFzc3prUFVwWHdiZGhWbDdlRWxhZmQxZFBtM0hRcklVcUhsNmpaNGdRbGdxQWhvZTlJa1lZdjZHaGlLVXVxMHNLZw?oc=5)
+
+2026-12-12
+
+المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMixgJBVV95cUxQRVpDT3RFOHZDU1FKTEtIZGd6M25qTFlYTElUQ2NNdDF0eEYtcjR6TEFIM2w2VmFEdVlKQjFfQmtER0sxR3Q1S1pmUVExSURiMlRfNUgtVEljZzBsYTd6amlsaHRDZy1BQkRFOFpjM2s5dUZKd0lYVWNpM2plOEEwQThOTXkyT01RREV5Ylhfc3VUb1lTYzh3NDkyMno1QkRXWks2XzhlY2JZZ3k4R1E2OU9UaGYwakJTMmIxM19uNkJfcU5GT3BXX0RmNVNqOVU2NVRfdHJJQUkxTDhhRnZ0M1JfNHZTa0RjNVlPaTcxV0hDMF9OSTNBLUMxWXMxeXNqOVdubHFzc3prUFVwWHdiZGhWbDdlRWxhZmQxZFBtM0hRcklVcUhsNmpaNGdRbGdxQWhvZTlJa1lZdjZHaGlLVXVxMHNLZw?oc=5)
+
+---
 
 ### [لماذا يكتشف مرضى المياه الزرقاء إصابتهم متأخرًا؟ استشاري يوضح لـ'اليوم'](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FYmhCcmYyX3V2MmtQMFJwZ1I4X0NUS3Nrd3FMeXkwa0ZndU5RaHA0Q0dWRVJyTFNVV0c2VV9xQmVUU2RYbEY3MXlJUXVEZVpIRV840gFTQVVfeXFMTkViaEJyZjJfdXYya1AwUnBnUjhfQ1RLc2t3cUx5eTBrRmd1TlFocDRDR1ZFUnJMU1VXRzZVX3FCZVRTZFhsRjcxeUlRdURlWkhFXzg?oc=5)
 

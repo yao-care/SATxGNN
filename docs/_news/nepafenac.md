@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Nepafenac. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن Nepafenac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Nepafenac؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Nepafenac</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Nepafenac</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (6)
+
+### [محافظة الوادي الجديد تختتم المرحلة الثانية من مبادرة «نور الوادي» للكشف على أمراض العيون - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE14U29BSzN2TFctd0lDbEZXc1hkQkw4OFE1bUw0cEUtMGZpVHljQUxBaG5iRFIxbUJRNG5WaU93RWpESWRyY1hBdmR5RXZUWHUxWmg0?oc=5)
+
+2026-12-13 <span class="news-indication-tag">أمراض العيون</span>
+
+<span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE14U29BSzN2TFctd0lDbEZXc1hkQkw4OFE1bUw0cEUtMGZpVHljQUxBaG5iRFIxbUJRNG5WaU93RWpESWRyY1hBdmR5RXZUWHUxWmg0?oc=5)
+
+---
+
+### [كشف وعلاج أمراض العيون وامتحانات فورية لمحو الأمية في قافلة بالأربعين](https://news.google.com/rss/articles/CBMiREFVX3lxTE1peFpDcHlfY3pqUGFlR3pxVmlxTFVkajl3Q19zZFdYSDJrM3Faak9zRDZoMmVucGtIYmlQUjQxQmQ0aUEy?oc=5)
+
+2026-12-12 <span class="news-indication-tag">أمراض العيون</span>
+
+<span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
+
+المصدر: [https://www.youlyou.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1peFpDcHlfY3pqUGFlR3pxVmlxTFVkajl3Q19zZFdYSDJrM3Faak9zRDZoMmVucGtIYmlQUjQxQmQ0aUEy?oc=5)
+
+---
+
+### [محافظ السويس يطلق قافلة طبية مجانية للكشف على أمراض العيون وإجراء امتحانات فورية لمحو الأمية بالأربعين - إقرأ نيوز](https://news.google.com/rss/articles/CBMizgJBVV95cUxOQ2pJQlVpREFZRW05aU1GY19MOFBnVHZFZkVkS3VDdWtZYlg1VVo1ZzBZSmloXzZndDNqWlB2NUM4cVhFLXlnQ1Z4akwtU3hiMmRNQUNVNVJ4RDRkTWRsOFZIWXhFdzVQOXF6MC15dUxKZ3F5Tmc3U19ZWEstemdfYlRSckRxdDFCclVvcWJPRnY2MEd3S2dGXzE1TFd6UDhGY3NWeWo2amtGb3ZhVFFjV0hDbVlKWXJMTHZSU1BKaGtQdzVDSEpzR0x2LXN1VC02elotdk5IeE5PZ29BZDZENDFzUjBBTTd0YTZPeElNakdDczI4NmhfMWhZVmtIa2lmR3JETUZWUEpRU3RQNk5ueDhIWEZpejd0ajAyaDJYVTlFcXJTRXFLbFhBMzRiRVpLMXlXRk5qOHFTSGk5djMtdHRLTGF4a0VHZDk3ejZn?oc=5)
+
+2026-12-12 <span class="news-indication-tag">أمراض العيون</span>
+
+<span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
+
+المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMizgJBVV95cUxOQ2pJQlVpREFZRW05aU1GY19MOFBnVHZFZkVkS3VDdWtZYlg1VVo1ZzBZSmloXzZndDNqWlB2NUM4cVhFLXlnQ1Z4akwtU3hiMmRNQUNVNVJ4RDRkTWRsOFZIWXhFdzVQOXF6MC15dUxKZ3F5Tmc3U19ZWEstemdfYlRSckRxdDFCclVvcWJPRnY2MEd3S2dGXzE1TFd6UDhGY3NWeWo2amtGb3ZhVFFjV0hDbVlKWXJMTHZSU1BKaGtQdzVDSEpzR0x2LXN1VC02elotdk5IeE5PZ29BZDZENDFzUjBBTTd0YTZPeElNakdDczI4NmhfMWhZVmtIa2lmR3JETUZWUEpRU3RQNk5ueDhIWEZpejd0ajAyaDJYVTlFcXJTRXFLbFhBMzRiRVpLMXlXRk5qOHFTSGk5djMtdHRLTGF4a0VHZDk3ejZn?oc=5)
+
+---
 
 ### [أوكيوجين تراهن على منصتها الجينية لعلاج أمراض العيون الكبرى](https://news.google.com/rss/articles/CBMib0FVX3lxTFBVWHFNNFBGa3RUYlN1LTRUWVV5OTRXQmVZVDVEOW0xbnVTRnFfX1hNTkZISE95R2lqbHBxZS1idy1USlR2b0ozb1pwUE10SGwtQ1pEZk5rdkI3MFF5R2RJdXRQQ0FkWnJYajgybko1aw?oc=5)
 

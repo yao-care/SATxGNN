@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Methotrexate. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن Methotrexate
@@ -40,6 +40,56 @@ last_modified_at: 2026-12-13
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [صحة النجف تستحّدث عيادتين للكشف المبكّر عن أورام الثدي](https://news.google.com/rss/articles/CBMixAJBVV95cUxPVGNrbUV6UklqMmQweG9pNUROTGFwdWJPTkZCSFBJNDVNejk4STRvZDVhcHg0UUJFOUl3SVlNV3NKZTlNWElqaFczSnRVdm1yVXR1WXZQMUNCQXB3ZEVReFZONlZGblo3VDB3LWxXMmE1SkR1OWR6VlIxUERfRVlCbjY2MTBkX2F6TFFYZVlWRWtHQnJSWGRPR0NQdTRCNEVjZ3VWT0xYSGRjVzRtYmNXaEZrd2RCendBWmxHd01IeFFadjFBYVgyYy1NMXA3MjZuWHN0X1FHSi1aZHdmdDhoSmQ3UXRSOWswQVRramFXdXpmcDJGU25BbkFzM1FvUHVraUdQcWw4SzMtRHlwMmN2QndIRGRaa0d6dElRTXJzZm9jNnZReGZBbVV0aC1ZdHY3cTIwR1ZVUHlhR1VRVkF6Rk9ZaEk?oc=5)
+
+2026-12-14 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [Azzaman](https://news.google.com/rss/articles/CBMixAJBVV95cUxPVGNrbUV6UklqMmQweG9pNUROTGFwdWJPTkZCSFBJNDVNejk4STRvZDVhcHg0UUJFOUl3SVlNV3NKZTlNWElqaFczSnRVdm1yVXR1WXZQMUNCQXB3ZEVReFZONlZGblo3VDB3LWxXMmE1SkR1OWR6VlIxUERfRVlCbjY2MTBkX2F6TFFYZVlWRWtHQnJSWGRPR0NQdTRCNEVjZ3VWT0xYSGRjVzRtYmNXaEZrd2RCendBWmxHd01IeFFadjFBYVgyYy1NMXA3MjZuWHN0X1FHSi1aZHdmdDhoSmQ3UXRSOWswQVRramFXdXpmcDJGU25BbkFzM1FvUHVraUdQcWw4SzMtRHlwMmN2QndIRGRaa0d6dElRTXJzZm9jNnZReGZBbVV0aC1ZdHY3cTIwR1ZVUHlhR1VRVkF6Rk9ZaEk?oc=5)
+
+---
+
+### [محمود الخطيب إلى ألمانيا لإجراء جراحة أورام - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxPZXVxQ0c3VllsUGFxSTFKeGo2c0xSVkVKZE44c0RuZFZfZElKVDVFYmFuUlhodUVaOG9xRlpDZnZfalo0TjYzZWxzWHh1QTd2YV9nREVZQ0FyaXZ5UXRPenNCTzNXQVdFZGk3Z21PY0RDZjJmcjFzWjlGcWkxZ3FJWU11WG4tRExiZHlZckpfWHNTU1dUNlpoZGdLVFoyZFprbkEwWVV5WjBnLVkwckk0YUxNaTcyRjVYR1M2ZTRETDhpWXhXOVhqR1llWWRTTy1BZE9KQkp6MVoweXZoaTZzUEg1QVJpR2dwQkRZZ25YTDlYNjdhdHc2cEFlWmt5RkFHYXpnWEtSZDVvTjVsdkZiZ0xqNE1OU1VJMF9mNGRQYVF5ZmloMHlyNDV4Y3ZEaENGV2ZFMFNRQWxYSUlQS0ZIM3VsOGlhd3FtYzBkdk1NYl9iamZYOTdJVzFMZFZYeGNlT2JZUEhTV0lTWEFrRVFUNDdDVU9DMVBLR2pTT0JnRHFOS2JzYVJyNkNjTGZ2NEh2b3k1bGtBUkRYQTA1YU5UamhPZDJwZ25hQ1FibF9JbXZNQy1QWDBhMk1fcFdETjV5M19rRjU0MVFJLV94ZlZCdHB1UTNGdWswZ0w4alpZZXpGWElqYmVRNjF6QXFzdVBrX1BKQ1gxdk8xYmU1?oc=5)
+
+2026-12-14 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxPZXVxQ0c3VllsUGFxSTFKeGo2c0xSVkVKZE44c0RuZFZfZElKVDVFYmFuUlhodUVaOG9xRlpDZnZfalo0TjYzZWxzWHh1QTd2YV9nREVZQ0FyaXZ5UXRPenNCTzNXQVdFZGk3Z21PY0RDZjJmcjFzWjlGcWkxZ3FJWU11WG4tRExiZHlZckpfWHNTU1dUNlpoZGdLVFoyZFprbkEwWVV5WjBnLVkwckk0YUxNaTcyRjVYR1M2ZTRETDhpWXhXOVhqR1llWWRTTy1BZE9KQkp6MVoweXZoaTZzUEg1QVJpR2dwQkRZZ25YTDlYNjdhdHc2cEFlWmt5RkFHYXpnWEtSZDVvTjVsdkZiZ0xqNE1OU1VJMF9mNGRQYVF5ZmloMHlyNDV4Y3ZEaENGV2ZFMFNRQWxYSUlQS0ZIM3VsOGlhd3FtYzBkdk1NYl9iamZYOTdJVzFMZFZYeGNlT2JZUEhTV0lTWEFrRVFUNDdDVU9DMVBLR2pTT0JnRHFOS2JzYVJyNkNjTGZ2NEh2b3k1bGtBUkRYQTA1YU5UamhPZDJwZ25hQ1FibF9JbXZNQy1QWDBhMk1fcFdETjV5M19rRjU0MVFJLV94ZlZCdHB1UTNGdWswZ0w4alpZZXpGWElqYmVRNjF6QXFzdVBrX1BKQ1gxdk8xYmU1?oc=5)
+
+---
+
+### [مستشفى بولاق الدكرور النموذجي ينظم يوما علميا حول جراحات أورام الثدي - بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxORmxlZEVxTWNUeUNJX0FuSDlTTVhIYTJtOVUwX0o1WTNPRHhxb01iYktrOVpNYzYwTkx3ZTV1U0VvQ2RCYTlnRVV3bU9YdGp3Y2ZzYmg1bWwxS2xaZUhnX2lLdmtLUDRrYTQ0QzRic1FqUm9FN3RnUjBEUVBRbkZyRUtWZ1dxd0dwaHk1NTdaX0x2MWVLM0lpN0FfZk1wUlE0b01pMGI5WQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxORmxlZEVxTWNUeUNJX0FuSDlTTVhIYTJtOVUwX0o1WTNPRHhxb01iYktrOVpNYzYwTkx3ZTV1U0VvQ2RCYTlnRVV3bU9YdGp3Y2ZzYmg1bWwxS2xaZUhnX2lLdmtLUDRrYTQ0QzRic1FqUm9FN3RnUjBEUVBRbkZyRUtWZ1dxd0dwaHk1NTdaX0x2MWVLM0lpN0FfZk1wUlE0b01pMGI5WQ?oc=5)
+
+---
+
+### [دراسة تكشف كيف تُضعف أورام الدماغ قدرة الجهاز المناعي على مهاجمتها - عرب 48](https://news.google.com/rss/articles/CBMiwgRBVV95cUxOYlc5RTZQSkFKRzlhNkYwZXBscmVEMmpzS2Y2b2dEN01hR1A1TzFRNWIyTU43UWVvR1Q1eEk0WXlta1FUVU5yUDlKVXNFMXVqSllaSWllMFppdGJHd2o1N2VPQnI0TnJHdEJ0Nk9ic2RZcEJlSVNJVU1mV2xSc1VCbnl3VVFiUTJVOVRfRkFhMjdHN21USE8wTmlRa1dJTDg1dzJHQ2JFa214a0hlMkU0N1AzUkptZ1dOOVJweXV3SWMzaFlZbVRUb3dwX2VBLVl6Y01wNHdvVDBkdXJFZkZobDVuZkkwZ2R1MEppMFBCQTYxY3Fkd3NtVl9zUnRoMXJJQ2hCN1pfXzlyUFhPMHg4dV9vVnhmUGkyaEN4Q2JvUm0xSkMtWlRkZjRGNW5ZVTZ4SjAwbG5wT212VE5oQ0xOcWh0Skg3YWo2elhhSGRLMm1WdEhIbDRCWUQ4TVpNemlYYjlJMENlNExPdG9ZbmFNeUxnekE0bktxUElBS2RUUTRSZmU4N2pUSVp2VDdpbk1IYk9DSHRiTmpuWVZtcnZlUlB5U1NxMUVPM29Lc21nWXZveE5rdzVLcVVscUtTTjNxUjNqRk01b2Z1M0Z6Qm9sb2NpSThORU5vaVM1S2RFLVFlMWNNa1RGVG53TWkwdkgteTl3MTBPNFlBYW5fd1h4YU5lSDBwZ2hUX2VCWGhBSTBMSE13RVlweXJmal82a1k5QW1vcEY0QkVMeE9TWm52ekNiYzdJMjlCaERoOUQxLUNuQdIBxwRBVV95cUxNRGJ3N0F2YkZwVmhqVTMxVXF4dktYd1l6Q3lXd2FISF93RXd0RXQ2RTBtUUYyZDIwOTFWcXE5bkhOempiUnNXelRvNzNvYVR3Vlpva3VRVEY1bFZlQXFTeENnMjV0SzBuUTlOOVVyTEV2Rjljci1wbnJ2ZlhCNlpnemVSNHdRMUZGVlRNQWVZeUxYUUd3OUdCaDZQVUFzTlFXQnZTY2EwWEhJLTMzeWMwbHl1RVlQdVZ0aU42aU1WNVFqWmF4MjBOQmlHTWM4YTQwa1hkNTMydHFZLXZhM3VlVWRNWXJVX09jRk1KeF91MGE3OEp4ZHlHQ1ZwUFRnMDdPS0trSkd6bEViZ3FaRi13cFplY0ZTS3FPT3NFMVBNUjVSQi1kNS1IcTVGOW9FTmRxRkppVUt3bVE1OHlTb0lDeFFXMXFaMmxyTDJoenhsVWFweXZhTXlKemdMV0xnNElFQVlPclJBSnN4Z25HT09KV3VRQ3JrUmt6RVdKN1RtVk5TQlU3b2N0TjdpUnRkRWZLNmJMVVNTcTBDZG81cW1fS2dXWkZ4UDJpMHhlYmpWc0xrRklqVnRsYnhfbEl2UnkxTE5fN1hpWE5rZlYwa1p2c0dfY3Q2UEd2aGtMa2FsQ19RTVVveUwyTXpZVE1kUlpZcmpPZTNGTW5jZW5EQkdsUnVMT2RLazB0TmE1aGxZR3NZMlNYRkJud3IwNUhHVjFWTWNOcDhiNWFPWHRVQUlUbFpQY2c0X1VqX3ZZYmVBX3VuRG5Ibkhv?oc=5)
+
+2026-12-14 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [عرب 48](https://news.google.com/rss/articles/CBMiwgRBVV95cUxOYlc5RTZQSkFKRzlhNkYwZXBscmVEMmpzS2Y2b2dEN01hR1A1TzFRNWIyTU43UWVvR1Q1eEk0WXlta1FUVU5yUDlKVXNFMXVqSllaSWllMFppdGJHd2o1N2VPQnI0TnJHdEJ0Nk9ic2RZcEJlSVNJVU1mV2xSc1VCbnl3VVFiUTJVOVRfRkFhMjdHN21USE8wTmlRa1dJTDg1dzJHQ2JFa214a0hlMkU0N1AzUkptZ1dOOVJweXV3SWMzaFlZbVRUb3dwX2VBLVl6Y01wNHdvVDBkdXJFZkZobDVuZkkwZ2R1MEppMFBCQTYxY3Fkd3NtVl9zUnRoMXJJQ2hCN1pfXzlyUFhPMHg4dV9vVnhmUGkyaEN4Q2JvUm0xSkMtWlRkZjRGNW5ZVTZ4SjAwbG5wT212VE5oQ0xOcWh0Skg3YWo2elhhSGRLMm1WdEhIbDRCWUQ4TVpNemlYYjlJMENlNExPdG9ZbmFNeUxnekE0bktxUElBS2RUUTRSZmU4N2pUSVp2VDdpbk1IYk9DSHRiTmpuWVZtcnZlUlB5U1NxMUVPM29Lc21nWXZveE5rdzVLcVVscUtTTjNxUjNqRk01b2Z1M0Z6Qm9sb2NpSThORU5vaVM1S2RFLVFlMWNNa1RGVG53TWkwdkgteTl3MTBPNFlBYW5fd1h4YU5lSDBwZ2hUX2VCWGhBSTBMSE13RVlweXJmal82a1k5QW1vcEY0QkVMeE9TWm52ekNiYzdJMjlCaERoOUQxLUNuQdIBxwRBVV95cUxNRGJ3N0F2YkZwVmhqVTMxVXF4dktYd1l6Q3lXd2FISF93RXd0RXQ2RTBtUUYyZDIwOTFWcXE5bkhOempiUnNXelRvNzNvYVR3Vlpva3VRVEY1bFZlQXFTeENnMjV0SzBuUTlOOVVyTEV2Rjljci1wbnJ2ZlhCNlpnemVSNHdRMUZGVlRNQWVZeUxYUUd3OUdCaDZQVUFzTlFXQnZTY2EwWEhJLTMzeWMwbHl1RVlQdVZ0aU42aU1WNVFqWmF4MjBOQmlHTWM4YTQwa1hkNTMydHFZLXZhM3VlVWRNWXJVX09jRk1KeF91MGE3OEp4ZHlHQ1ZwUFRnMDdPS0trSkd6bEViZ3FaRi13cFplY0ZTS3FPT3NFMVBNUjVSQi1kNS1IcTVGOW9FTmRxRkppVUt3bVE1OHlTb0lDeFFXMXFaMmxyTDJoenhsVWFweXZhTXlKemdMV0xnNElFQVlPclJBSnN4Z25HT09KV3VRQ3JrUmt6RVdKN1RtVk5TQlU3b2N0TjdpUnRkRWZLNmJMVVNTcTBDZG81cW1fS2dXWkZ4UDJpMHhlYmpWc0xrRklqVnRsYnhfbEl2UnkxTE5fN1hpWE5rZlYwa1p2c0dfY3Q2UEd2aGtMa2FsQ19RTVVveUwyTXpZVE1kUlpZcmpPZTNGTW5jZW5EQkdsUnVMT2RLazB0TmE1aGxZR3NZMlNYRkJud3IwNUhHVjFWTWNOcDhiNWFPWHRVQUlUbFpQY2c0X1VqX3ZZYmVBX3VuRG5Ibkhv?oc=5)
+
+---
+
+### [ضربة كرة في البطن تقود طفلاً أسترالياً إلى اكتشاف أورام في ثلاثة أعضاء - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uSFZyVldyTTJDLS00cWQxZTJETVAyQWlmV1plUkZuUnh0Y0hNdjBucUZXWDUxZkRVZlZEYzdOVGtPV1RWaW84NVZVcHY2bjVORHlj?oc=5)
+
+2026-12-14 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uSFZyVldyTTJDLS00cWQxZTJETVAyQWlmV1plUkZuUnh0Y0hNdjBucUZXWDUxZkRVZlZEYzdOVGtPV1RWaW84NVZVcHY2bjVORHlj?oc=5)
+
+---
 
 ### [6 خطوات قد تساعدكِ على الحد من خطر عودة سرطان الثدي - الشرق الأوسط](https://news.google.com/rss/articles/CBMisANBVV95cUxQRmdNZXY3eUNEVG4yWUR6eWJKSXgzX2N1T2I1Yl82dm9jU2FGcW5TU2VSQjRiRlNGaGtrcHBTU0JWQXZaYWpTNGZianp5enJ3WWdyd0swQk9qUGlSaWFQRW1zMFN6S3BVV2xPbWpKWXI5azlndTh3UkZud1MwR3hsTDNCdVQyYldwQUtlZXVkaVZ5dkwwQ244anQwZjNuWkxMQno1NGVJcVkyWnBXX0dBUWdYV3gtNEl4aFBIU2ZyNk0wZTZnTDZKbEVYMUpKXzVEZ1FQTEU2MzVvQnJQamc1b214XzlJVTlDdUl1SWxGWFJpNENrQ2diamtMbUZ6LVRqdlluTmo5ZWlvLXV6VVNlekVpb01qVWkyWWFvbXFWczFseDBmZldXYWtJeG1uZG5jV1dmRkVBSEdyUzQ5aDV1WVdKenQ2TXNObWFXbUVuQUQ4ZjF2ckdkT2J6UmhLRGs3cjhOUGpMR1hndkk4RVB3MFktOUNtZmZrcEJsNmFSUTRIcnJCMEpvZHQ0SzdnenF2dHBMQk95eW9iRW1oSzcycXVfZWFNYXZkUG1XSV9wcWQ?oc=5)
 
@@ -488,56 +538,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [صحيفة الوطن العدنية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wN3VwWHVXb2NVWVpDVmZHNGowWXdNQ3YyczBuUGVlSGtqdlJhX0RaMElaZm5rZFNldGVCUElXOVQ0WGpuSWd6NA?oc=5)
-
----
-
-### [أستاذ علاج أورام: تطور العلاجات أحدث طفرة في نسب الشفاء.. والعلاج المناعي قد يغني عن الكيماوي في حالات محددة - إقرأ نيوز](https://news.google.com/rss/articles/CBMizgJBVV95cUxPNkw4SmpEZGVRbWZtZERLRzhVbUxTdkZfWklodDFDNGFMTFduX1dMNFVfb0doWEJHWTJzczVYaTZkbjJaUlI5MWdxekdmbnpPMUdWOV9tbWRMQm5lejlPYy1TcDhva2ZPNGc0OGFBbDVYS201Q1BNVk4xVXdTZXNmeFVnRkpsd2pJcUtZZXJSZ20yRGwwUk5hdkg3R1RkaHkzSmRKU1ptLXZCbUw3VExFUFZJNFpORllxa3pTM0RqbzRySGM3azY5ejdtLWxGNV80OG5nRklPRWVNOVBRNm9HcndqUW5zS1Y2SThGR0UzT3dNNjlMNkRlUlg0ZXNmbXhzM190MGlUY0V1T3ViNzJKbGo1MmVtSXE2SUN6TWwwUE1NTW1QV3BEa2RodmRFVmVVUzAyUm9janIzdmJraUYwM29WMERBZ1BUcXdHdm13?oc=5)
-
-2026-12-06 <span class="news-indication-tag">أورام</span>
-
-<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMizgJBVV95cUxPNkw4SmpEZGVRbWZtZERLRzhVbUxTdkZfWklodDFDNGFMTFduX1dMNFVfb0doWEJHWTJzczVYaTZkbjJaUlI5MWdxekdmbnpPMUdWOV9tbWRMQm5lejlPYy1TcDhva2ZPNGc0OGFBbDVYS201Q1BNVk4xVXdTZXNmeFVnRkpsd2pJcUtZZXJSZ20yRGwwUk5hdkg3R1RkaHkzSmRKU1ptLXZCbUw3VExFUFZJNFpORllxa3pTM0RqbzRySGM3azY5ejdtLWxGNV80OG5nRklPRWVNOVBRNm9HcndqUW5zS1Y2SThGR0UzT3dNNjlMNkRlUlg0ZXNmbXhzM190MGlUY0V1T3ViNzJKbGo1MmVtSXE2SUN6TWwwUE1NTW1QV3BEa2RodmRFVmVVUzAyUm9janIzdmJraUYwM29WMERBZ1BUcXdHdm13?oc=5)
-
----
-
-### [فحص عين روتيني يكشف سرطانًا نادرًا لرجل أمريكي وينقذ بصره - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE50UUpSa3UxYzlib3MtcktIWVNpM3hQMVZRN1lENDdLS0xhd3dxRmU3d2thRkhiV3JGRkVlWEgzTzh1end6MG5xRmpvTDBzbFhjelNF?oc=5)
-
-2026-12-06 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE50UUpSa3UxYzlib3MtcktIWVNpM3hQMVZRN1lENDdLS0xhd3dxRmU3d2thRkhiV3JGRkVlWEgzTzh1end6MG5xRmpvTDBzbFhjelNF?oc=5)
-
----
-
-### [مادتان كيميائيتان شائعتان قد ترتبطان بزيادة خطر سرطان الثدي - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NFljc3YwWlB3MFpUbnZLeGo4Nm5QZ2hlOC1QemFaVHpVUUhZWUtvd20zUFdSM3RVaDBmRi1uQ0R1cFJJY1hyeVhTWW1LUHJY?oc=5)
-
-2026-12-06 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NFljc3YwWlB3MFpUbnZLeGo4Nm5QZ2hlOC1QemFaVHpVUUhZWUtvd20zUFdSM3RVaDBmRi1uQ0R1cFJJY1hyeVhTWW1LUHJY?oc=5)
-
----
-
-### [بمساعدة روبوت.. تقنية حديثة تكشف سرطان الرئة عبر الخزعة - CNN Arabic](https://news.google.com/rss/articles/CBMimAFBVV95cUxORWZ3cUpfX3Npd1ZOOFBJajlBbFZEM2pfNnRCZ01ZUFJXMENzUHByOVd1VUk0Y0lYZ1ZjbmNCSWgxRjdoYXZWT0RlLUlXWEh5WDc1MWNvMnZGMzl0TU9aazA0ekNrTDhLb19yQTdpU1gzWnJWYTMteUtJMUNfNUhUVEZxRWVja2Vpd3RyYzBOZy1wZlFBRmRrVA?oc=5)
-
-2026-12-06 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [CNN Arabic](https://news.google.com/rss/articles/CBMimAFBVV95cUxORWZ3cUpfX3Npd1ZOOFBJajlBbFZEM2pfNnRCZ01ZUFJXMENzUHByOVd1VUk0Y0lYZ1ZjbmNCSWgxRjdoYXZWT0RlLUlXWEh5WDc1MWNvMnZGMzl0TU9aazA0ekNrTDhLb19yQTdpU1gzWnJWYTMteUtJMUNfNUhUVEZxRWVja2Vpd3RyYzBOZy1wZlFBRmRrVA?oc=5)
-
----
-
-### [750 ألف مستوطن.. سرطان الاستيطان ينهش الأراضي الفلسطينية - Anadolu Ajansı](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVNSb0NPU1ZaUkZSLVlha01zOFlHeEpweDAzcTFwd2NmcnliSTJZRG51TWI4OTJuZktQTEpKdUpvVTVCbVFkUE5RejdnQmJGbnhvZko5dnk3b1ZRT3YwM3VxMmp4WE5wc2tiRjN4Vk81V0k0TGxLUUcyOVZnN1N5TWdsUV9sLWRtWU5raWdUSmdQSVpoLVRN?oc=5)
-
-2026-12-06 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [Anadolu Ajansı](https://news.google.com/rss/articles/CBMilwFBVV95cUxQTVNSb0NPU1ZaUkZSLVlha01zOFlHeEpweDAzcTFwd2NmcnliSTJZRG51TWI4OTJuZktQTEpKdUpvVTVCbVFkUE5RejdnQmJGbnhvZko5dnk3b1ZRT3YwM3VxMmp4WE5wc2tiRjN4Vk81V0k0TGxLUUcyOVZnN1N5TWdsUV9sLWRtWU5raWdUSmdQSVpoLVRN?oc=5)
 
 ---
 
