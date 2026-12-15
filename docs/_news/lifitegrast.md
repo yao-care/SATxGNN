@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Lifitegrast. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/lifitegrast/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن Lifitegrast
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Lifitegrast؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Lifitegrast</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Lifitegrast</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/lifitegrast/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [إيفا فارما تطلق لاكريليفت في مصر لعلاج جفاف العين بتركيز 5% من ليفيتيجراست - Dawaa News MENA](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTC1wbk1kOWVQYmRKck1lbmc2eG10bkdFY0tlSFpqXzQ4bFQ5NC1FU3FpNG1fS3FtUDlVLXlWMWFHMmJxVHlRYTBTMEZTNURYTFlMd1lMZzJ5OW96c2VoV2VIOUdGY0Zick5sQV9DVDQ5QXYyaGZEa2kxWXJnYU1ZRmdRdXpQUlYyMFNF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">جفاف العين</span>
+
+<span class="news-basis">الصلة: “جفاف العين” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Dawaa News MENA](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTC1wbk1kOWVQYmRKck1lbmc2eG10bkdFY0tlSFpqXzQ4bFQ5NC1FU3FpNG1fS3FtUDlVLXlWMWFHMmJxVHlRYTBTMEZTNURYTFlMd1lMZzJ5OW96c2VoV2VIOUdGY0Zick5sQV9DVDQ5QXYyaGZEa2kxWXJnYU1ZRmdRdXpQUlYyMFNF?oc=5)
+
+---
 
 ### [حملة مجانية للكشف المبكر عن اعتلال الشبكية السكري في مركز الروضة بدمشق](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FZ21qOXRaNzhfN3JDQ1ZaeFdjWkRlcUxrOHIxU2NaTnViT0hxdUZGZjJtT0lfZjY5em1MM0xERlptRGU4eHc?oc=5)
 

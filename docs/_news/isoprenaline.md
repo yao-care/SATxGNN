@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Isoprenaline. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/isoprenaline/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن Isoprenaline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Isoprenaline؟">
-يوجد حاليًا <strong>41 خبرًا</strong> عن <strong>Isoprenaline</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>42 خبرًا</strong> عن <strong>Isoprenaline</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/isoprenaline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (41)
+## أخبار ذات صلة (42)
+
+### [البروفيسور خالد النمر: 7 إجراءات تحمي القلب خلال موجات البرد - جريدة القبس](https://news.google.com/rss/articles/CBMi6ANBVV95cUxNVVduTHJPZi1GUVVBX2JHcVV5SGVDcEloUExSQk9GbHNRcFo5WXRVaHFzbEN4TEdsZ2dNQ1NySmhPZkYydkZPLVhkVmZMVTlTNWpweUZWLS05Yy1LS05jWXpWbzJLM3duWUZSVUdBRVg5UURKYXdlSXc5eEVydGEtcWo3ZHZySFZoM1VCOVF0MTJZemZpWDJ3emJvMG1DYWE2azZfdEVYTWoxVzFxVVhZcm1CS3hqeWM1dVpQc25jNmxqNFNWY1FFVURDb0dyRHAzRHFFb0ZRSE8wNGpZSVFiMFdvTkV2T1AyZkM2TU1Md0RlLWdkQkpBSDRLTmVUMVRMQVUtN3pqTWpLSlR3azJUT3lDbUNFRHJVRHhqbTVoVG53MWJSTVZjcW5TNl8wLTdkcTdWY21nWEJwT3I5Qjh0T1hLcjNvZFpHWjNTSUhvVE1pU1pKZ215WERicmNYM3B2R1lpOERzaWg1VnVsNHVYZGdSRG1uRTdzVUZKT1dINk1zcDN5b2RCNWsyZF83aE5hUDI1SFl3VVlHOFd3a244Q1RlaHdpS3BDcFVwakEzREV1aHZPWHhid1Q0Qkl4VjZaTi1NVnhtYXNWank1TGJHN3UxWjdWd3V5YmZXbF9HczhCUGMxREotMQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة القبس](https://news.google.com/rss/articles/CBMi6ANBVV95cUxNVVduTHJPZi1GUVVBX2JHcVV5SGVDcEloUExSQk9GbHNRcFo5WXRVaHFzbEN4TEdsZ2dNQ1NySmhPZkYydkZPLVhkVmZMVTlTNWpweUZWLS05Yy1LS05jWXpWbzJLM3duWUZSVUdBRVg5UURKYXdlSXc5eEVydGEtcWo3ZHZySFZoM1VCOVF0MTJZemZpWDJ3emJvMG1DYWE2azZfdEVYTWoxVzFxVVhZcm1CS3hqeWM1dVpQc25jNmxqNFNWY1FFVURDb0dyRHAzRHFFb0ZRSE8wNGpZSVFiMFdvTkV2T1AyZkM2TU1Md0RlLWdkQkpBSDRLTmVUMVRMQVUtN3pqTWpLSlR3azJUT3lDbUNFRHJVRHhqbTVoVG53MWJSTVZjcW5TNl8wLTdkcTdWY21nWEJwT3I5Qjh0T1hLcjNvZFpHWjNTSUhvVE1pU1pKZ215WERicmNYM3B2R1lpOERzaWg1VnVsNHVYZGdSRG1uRTdzVUZKT1dINk1zcDN5b2RCNWsyZF83aE5hUDI1SFl3VVlHOFd3a244Q1RlaHdpS3BDcFVwakEzREV1aHZPWHhid1Q0Qkl4VjZaTi1NVnhtYXNWank1TGJHN3UxWjdWd3V5YmZXbF9HczhCUGMxREotMQ?oc=5)
+
+---
 
 ### [التأمين الصحي يقدم 6 نصائح لحماية كبار السن من مضاعفات البرد الشديد - اليوم السابع](https://news.google.com/rss/articles/CBMiyANBVV95cUxPMG5BOTZxU3cyTXdCb0VLSlRqRmhzeTBfYWNZUFN1cEtLSjB4aTdfdFRtR05FQ1JOOGh0aFRVQllVQ1hyVGRCcEZIY3JCcWZXU1J5eVg1ODZvM0xaSVlRdGNnLVpuVjJFR281aHpPM0JlSF9MWVpORDRsVi1VX0F1YXBUN3Fndm1kMlQ3R2pMSkQybDkxaC1vbzdiRDJmUFk1dlN0ZWVrQ191UUFMUUR2Sm9IbF95M1FtYmFRejJjVmtqQWlxazVjNWIzVWxBYndYam1TZnhuVnhBZ2ZsblNKVHpTdzNXYVFkRVZWLXhJQ0YxOFljTXJVWkpWQ0RESG5wYkhTY1JsQ1hUWEd0ck9hcUtaLWhab2lwRXRrTlhibHBiTjEtcGRQOHRYQUNMZ09OUHZDbmIzN2lYdDZQbUVSWndXZGxaVXJYbWl3MmxtNlJ0RjVHZEc0ZzN0MnVLRGhmdjBqU0xqSVk1OWpwbHVxdWRUOXRuZDl5NUxhSDJSX09HTDQtQjZHY3UwYVJEYkV2dW5CUmNEZFgyU0IzRDZjMEgwRk5lS1ZMYlJ3VkVGeVVYOFR0V29mNWlYczdrUnFrQ1ZKdkM5ZG_SAcMDQVVfeXFMTzFxakd6OWk4NmZuaTJjcjZJSmE1ckFFRTczV2pURFMwX3JOX1Q2WXJ1Wk9ELXRwQ0RYVHBiWnZFcTlTRFRXTVFubHJjMnZUcDBTaG5DdXVENFNCdGhhbGN3elBxSUVEU0JCdUJGaFozSXhyYUZzQ0pYb3ZlNzlyZzZoV3JjLVc0X2gyblR0QkI4UTgyR0tNRHhSRG8zeldxTVdCN0VEV19sRGtnVlljY3kyLVd6cUM4WmRxUDB3VkNIREJWb1hYVnc1OHc0bm1TTktzNl9INHNNdmtuWlducmF4TDY5Z0YxVTk0alVlekpRMFJqNzVsMDFxTkhOZ0xpeHh4U1oweWQ4bUtEcDBLT0x1RE5hQ1dZTU1WNXVyTldza3JjNmhKU3lQSHVoWU5WS3lMbWFnN0lMUjVWaFgyYnlhXy1mY0hNZldsbXpza1FURFJTSmNIS0tQM3lnTkhKWXJNOEh0dXR4Z2cxSFNxdTFaNVpzWlJFeWlfTGtzcU1HNDg3ZXQ1eEZzUnhzQVRXTzhOVWFjejRsV3NoZ25jbUlQLS1ZeXAxeHA1VlF5YWxBRnpPbGQ0anBGUUdrcFFUTEV2SQ?oc=5)
 

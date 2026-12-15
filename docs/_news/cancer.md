@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن أورام (cancer)"
+title: "أخبار عن سرطان (cancer)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن أورام (cancer). 50 خبرًا، 17 من الأدوية ذات الصلة."
+description: "أخبار صحية عن سرطان (cancer). 50 خبرًا، 17 من الأدوية ذات الصلة."
 permalink: /news/cancer/
 last_modified_at: 2026-12-15
 ---
 
-# أخبار عن أورام (cancer)
+# أخبار عن سرطان (cancer)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ أورام (cancer)؟">
-يوجد حاليًا <strong>50 خبرًا</strong> عن <strong>أورام (cancer)</strong> و17 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان (cancer)؟">
+يوجد حاليًا <strong>50 خبرًا</strong> عن <strong>سرطان (cancer)</strong> و17 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «أورام» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «سرطان» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -46,6 +46,14 @@ last_modified_at: 2026-12-15
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [اختبار على أول مريض.. بريطانيا تطلق تجربة لقاح جديد ضد سرطان الجلد - اليوم السابع](https://news.google.com/rss/articles/CBMivwNBVV95cUxQMG9uNDBMNS11YlFiUmJzNzBsX0hwQm9valQ0bkVFeTlPZzNjWkQwQ1d1ZnVHaTVQcV9kUzRDNEVpdUpMZ0pDcTJIQVZRblFaMzU5dWNoWE5hT2hXNGxiSkNxWE1OX2lQMW56V2xYdU9TWHhpWFlnLWpGZEI2QzB1MGNDejYtLVNkWG4tZXEySXpRaXBMb0F4REdKN1JwbDdUTWQ5b1I4TmtHYlVDd3dxeGlEQnJ1M1UxTVJLOUZfZkFDUHZCb1REZ2tNTHIzUTNsbWFZNWlUSTJqTmRmMWE0bEpUYzRrTlppSWNLZ1dKYmgwZW1Rd19UY2I0V3M1MC1DcW5rV3NieXBFeUNwWDl5Q01QR2JHWDJoa0todWxJY09wak9mODlzOFNRX1VCSVdaTWdyVTRocmhqZjNQbmZja2VkZ0Q5NldHbnNmdTl4TUJXQXpkRUU4RjVkMEFJQjgwTzNNT3JROXIxQUozenhlOF9xdlVRVVpGRDRfWnBIQlRZRTc2V3FjWUNJVmFISXQxeGhqNm5QYjZrc21mbWpXLWVKZ2VfZGNIWWtHb0k0ZFR1SEpYVjFXTzEwd2pwYUXSAboDQVVfeXFMUDluODdKcERxSFh5ZFd1Wkc3V2ZHa1FDaDdWRUtUQjZnbHZ1MFZ6MmUtd0prRW05bHQ1cDdKYWtpNm5SUGhuVUw5enFTeE1vN0R2eTQ3VFNzZ0NFdWMxWXlsMDBNMTB0T2RPZjNLY3hKRy1GbkQ0VzI5UTBZUTh3VlZVRXUwVlRqZE9QVWNkYVA0RFpaUG9LUjFpa01mWTBkMklteE1odzJKdDJFbWFOb1JTQWdONXRIZ1JmS3ZIQXJLbGZ0TExGWFd0TFZtVV84T3NWVFVLTGVwcHE4SXFQVjg0X29sZ1BrOFBfQ05wWmljNTg4cHR6M0wwZU5hZDNoSmxIWnJjWHFrRm9WNEJXOURaV0RRWWMwRmFHQW1ncUdXT3pTMC01Ui00QndoYk0yQ0ZBdWlHcE1TbUd3LXZIM1lhWFdSX01GMC05MXNnTjFVTkF4R1RKaVhzNmpZWnltM0JsdFN0M09JMFowbkY4Nllxa0ZvNTRxeHd1ODNXRTUyb09VYkowWnpIbDJKT2dpMmJkUDBzaHNoR0t2SVdfU3ZJOHMtQUpsajF0N3JLTXp1VHFyWlppTHdyUQ?oc=5)
+
+2026-12-15
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMivwNBVV95cUxQMG9uNDBMNS11YlFiUmJzNzBsX0hwQm9valQ0bkVFeTlPZzNjWkQwQ1d1ZnVHaTVQcV9kUzRDNEVpdUpMZ0pDcTJIQVZRblFaMzU5dWNoWE5hT2hXNGxiSkNxWE1OX2lQMW56V2xYdU9TWHhpWFlnLWpGZEI2QzB1MGNDejYtLVNkWG4tZXEySXpRaXBMb0F4REdKN1JwbDdUTWQ5b1I4TmtHYlVDd3dxeGlEQnJ1M1UxTVJLOUZfZkFDUHZCb1REZ2tNTHIzUTNsbWFZNWlUSTJqTmRmMWE0bEpUYzRrTlppSWNLZ1dKYmgwZW1Rd19UY2I0V3M1MC1DcW5rV3NieXBFeUNwWDl5Q01QR2JHWDJoa0todWxJY09wak9mODlzOFNRX1VCSVdaTWdyVTRocmhqZjNQbmZja2VkZ0Q5NldHbnNmdTl4TUJXQXpkRUU4RjVkMEFJQjgwTzNNT3JROXIxQUozenhlOF9xdlVRVVpGRDRfWnBIQlRZRTc2V3FjWUNJVmFISXQxeGhqNm5QYjZrc21mbWpXLWVKZ2VfZGNIWWtHb0k0ZFR1SEpYVjFXTzEwd2pwYUXSAboDQVVfeXFMUDluODdKcERxSFh5ZFd1Wkc3V2ZHa1FDaDdWRUtUQjZnbHZ1MFZ6MmUtd0prRW05bHQ1cDdKYWtpNm5SUGhuVUw5enFTeE1vN0R2eTQ3VFNzZ0NFdWMxWXlsMDBNMTB0T2RPZjNLY3hKRy1GbkQ0VzI5UTBZUTh3VlZVRXUwVlRqZE9QVWNkYVA0RFpaUG9LUjFpa01mWTBkMklteE1odzJKdDJFbWFOb1JTQWdONXRIZ1JmS3ZIQXJLbGZ0TExGWFd0TFZtVV84T3NWVFVLTGVwcHE4SXFQVjg0X29sZ1BrOFBfQ05wWmljNTg4cHR6M0wwZU5hZDNoSmxIWnJjWHFrRm9WNEJXOURaV0RRWWMwRmFHQW1ncUdXT3pTMC01Ui00QndoYk0yQ0ZBdWlHcE1TbUd3LXZIM1lhWFdSX01GMC05MXNnTjFVTkF4R1RKaVhzNmpZWnltM0JsdFN0M09JMFowbkY4Nllxa0ZvNTRxeHd1ODNXRTUyb09VYkowWnpIbDJKT2dpMmJkUDBzaHNoR0t2SVdfU3ZJOHMtQUpsajF0N3JLTXp1VHFyWlppTHdyUQ?oc=5)
+
+---
 
 ### [صحة النجف تستحّدث عيادتين للكشف المبكّر عن أورام الثدي](https://news.google.com/rss/articles/CBMixAJBVV95cUxPVGNrbUV6UklqMmQweG9pNUROTGFwdWJPTkZCSFBJNDVNejk4STRvZDVhcHg0UUJFOUl3SVlNV3NKZTlNWElqaFczSnRVdm1yVXR1WXZQMUNCQXB3ZEVReFZONlZGblo3VDB3LWxXMmE1SkR1OWR6VlIxUERfRVlCbjY2MTBkX2F6TFFYZVlWRWtHQnJSWGRPR0NQdTRCNEVjZ3VWT0xYSGRjVzRtYmNXaEZrd2RCendBWmxHd01IeFFadjFBYVgyYy1NMXA3MjZuWHN0X1FHSi1aZHdmdDhoSmQ3UXRSOWswQVRramFXdXpmcDJGU25BbkFzM1FvUHVraUdQcWw4SzMtRHlwMmN2QndIRGRaa0d6dElRTXJzZm9jNnZReGZBbVV0aC1ZdHY3cTIwR1ZVUHlhR1VRVkF6Rk9ZaEk?oc=5)
 
@@ -436,14 +444,6 @@ last_modified_at: 2026-12-15
 2026-12-06
 
 المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMizgJBVV95cUxPNkw4SmpEZGVRbWZtZERLRzhVbUxTdkZfWklodDFDNGFMTFduX1dMNFVfb0doWEJHWTJzczVYaTZkbjJaUlI5MWdxekdmbnpPMUdWOV9tbWRMQm5lejlPYy1TcDhva2ZPNGc0OGFBbDVYS201Q1BNVk4xVXdTZXNmeFVnRkpsd2pJcUtZZXJSZ20yRGwwUk5hdkg3R1RkaHkzSmRKU1ptLXZCbUw3VExFUFZJNFpORllxa3pTM0RqbzRySGM3azY5ejdtLWxGNV80OG5nRklPRWVNOVBRNm9HcndqUW5zS1Y2SThGR0UzT3dNNjlMNkRlUlg0ZXNmbXhzM190MGlUY0V1T3ViNzJKbGo1MmVtSXE2SUN6TWwwUE1NTW1QV3BEa2RodmRFVmVVUzAyUm9janIzdmJraUYwM29WMERBZ1BUcXdHdm13?oc=5)
-
----
-
-### [فحص عين روتيني يكشف سرطانًا نادرًا لرجل أمريكي وينقذ بصره - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE50UUpSa3UxYzlib3MtcktIWVNpM3hQMVZRN1lENDdLS0xhd3dxRmU3d2thRkhiV3JGRkVlWEgzTzh1end6MG5xRmpvTDBzbFhjelNF?oc=5)
-
-2026-12-06
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE50UUpSa3UxYzlib3MtcktIWVNpM3hQMVZRN1lENDdLS0xhd3dxRmU3d2thRkhiV3JGRkVlWEgzTzh1end6MG5xRmpvTDBzbFhjelNF?oc=5)
 
 ---
 

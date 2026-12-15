@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Nepafenac؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Nepafenac</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Nepafenac</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [ماطر.. نظمته جمعية قدماء مدرسة 19 جانفي ..يوم صحي لفائدة 200 منتفع لتقصي أمراض العيون - | جريدة الشروق التونسية](https://news.google.com/rss/articles/CBMi1ARBVV95cUxQV3IyUVJ1QTEtcFVtZEJSWEUtaHF6eDJ5dnlOY0p5QThMQl9DdjJNTUNzdkVBUl93akNaVnYyNTR2ZXlzcEVpeENlNDJhZ0Q3RkxMakc1MFUtcXZMOXhyVHRtRmhRa2pXR3k5TTRqNVVQUlB3OF9LbnJ1b1FBa25QcnVrTVFpRWlpY0JMRlE3cXpUbGlFY1ZzQzdpZGxGNEo1WGt2S2Zuc3czd2xmRG5TWHFVelhxZTY5Wk1HNWQtX0ppTHloU1ZLSWx1YVQ0X3lMREpNRzNMN2wyOEJzRlpqTFAzNTNNOVRpdjRKbThiSXBTZFhfMjNEbnBfb3lKNUFVclpwZlZRREYwV25ZRXljMEFGVU1zOHZkcGNlZWEtbUpEWGwwSDNWYzJrQVZaODIzU1BhN2UyRWVucGhYaUNCdTlFMk5wN3dFZ2lubHRSeWJIUlBUbEhSWjFUZVZycTRwRUt5R2RFUV83ZHd4M0FLalg3SHRaUDFSVlNTcVlFcHZGeFg0bW9MTnF5aGlVeldoVTdkRkpfV0VYdzlUbXVlZ1piUXltTXZCUHR2RTJ3dV9ud3FySEF6bE1veW00WktmNjVyNTRXSWw3ck5QM3ZnT2dhQ0FCWjRTV1lkV25hOXNNV0xDQWtxWmFaRUJhOEtYd1R2QzRLbUJBclR6WkRHZTVMWDhDeDM4eVlseXY3dTc0X0VkRWswUmpFZ3h6Tl8tMm52WHBCWS1Ea1dmV0VZcDBSc2I4Rnp2elZFSGIxdTNmYklVN0E1T1QxMldfSWRhUGx5Nw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">أمراض العيون</span>
+
+<span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
+
+المصدر: [| جريدة الشروق التونسية](https://news.google.com/rss/articles/CBMi1ARBVV95cUxQV3IyUVJ1QTEtcFVtZEJSWEUtaHF6eDJ5dnlOY0p5QThMQl9DdjJNTUNzdkVBUl93akNaVnYyNTR2ZXlzcEVpeENlNDJhZ0Q3RkxMakc1MFUtcXZMOXhyVHRtRmhRa2pXR3k5TTRqNVVQUlB3OF9LbnJ1b1FBa25QcnVrTVFpRWlpY0JMRlE3cXpUbGlFY1ZzQzdpZGxGNEo1WGt2S2Zuc3czd2xmRG5TWHFVelhxZTY5Wk1HNWQtX0ppTHloU1ZLSWx1YVQ0X3lMREpNRzNMN2wyOEJzRlpqTFAzNTNNOVRpdjRKbThiSXBTZFhfMjNEbnBfb3lKNUFVclpwZlZRREYwV25ZRXljMEFGVU1zOHZkcGNlZWEtbUpEWGwwSDNWYzJrQVZaODIzU1BhN2UyRWVucGhYaUNCdTlFMk5wN3dFZ2lubHRSeWJIUlBUbEhSWjFUZVZycTRwRUt5R2RFUV83ZHd4M0FLalg3SHRaUDFSVlNTcVlFcHZGeFg0bW9MTnF5aGlVeldoVTdkRkpfV0VYdzlUbXVlZ1piUXltTXZCUHR2RTJ3dV9ud3FySEF6bE1veW00WktmNjVyNTRXSWw3ck5QM3ZnT2dhQ0FCWjRTV1lkV25hOXNNV0xDQWtxWmFaRUJhOEtYd1R2QzRLbUJBclR6WkRHZTVMWDhDeDM4eVlseXY3dTc0X0VkRWswUmpFZ3h6Tl8tMm52WHBCWS1Ea1dmV0VZcDBSc2I4Rnp2elZFSGIxdTNmYklVN0E1T1QxMldfSWRhUGx5Nw?oc=5)
+
+---
 
 ### [محافظة الوادي الجديد تختتم المرحلة الثانية من مبادرة «نور الوادي» للكشف على أمراض العيون - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE14U29BSzN2TFctd0lDbEZXc1hkQkw4OFE1bUw0cEUtMGZpVHljQUxBaG5iRFIxbUJRNG5WaU93RWpESWRyY1hBdmR5RXZUWHUxWmg0?oc=5)
 

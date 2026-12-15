@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Pioglitazone؟">
-يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>Pioglitazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>Pioglitazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/pioglitazone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (29)
+## أخبار ذات صلة (32)
+
+### [الصحة العالمية تصنف سيماغلوتيد لعلاج السكري النوع الثاني](https://news.google.com/rss/articles/CBMiREFVX3lxTE43RURKXzdWem1oTF9fNHQySkNLbW85aXd4d2FDWHVBR3pETkNmQ1FLTjN5T1ZRZ3NNLWozamJhd0hyZzlP?oc=5)
+
+2026-12-15 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE43RURKXzdWem1oTF9fNHQySkNLbW85aXd4d2FDWHVBR3pETkNmQ1FLTjN5T1ZRZ3NNLWozamJhd0hyZzlP?oc=5)
+
+---
+
+### [دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtUDhSX1pUcUUxWDE3S0NGR21XMjhyZThyMnlRSVFDaS1BRXotWXI0Ymd6a2VpYW40dHJV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtUDhSX1pUcUUxWDE3S0NGR21XMjhyZThyMnlRSVFDaS1BRXotWXI0Ymd6a2VpYW40dHJV?oc=5) · [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5)
+
+---
+
+### [الصحة العالمية تعتمد مادة حقن التخسيس من نوفو نورديسك لعلاج السكري ضمن النوع الثاني - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRjA5Tnh1TGx5MkpzZ043Y2trWFN3dl9DMUdLZHNsZWtlT1RtcHlwajVNbDQ2cnZZYjBWeW9udHNFcTMxLUFUdnR2VU9EeTg0S2RV?oc=5)
+
+2026-12-15 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRjA5Tnh1TGx5MkpzZ043Y2trWFN3dl9DMUdLZHNsZWtlT1RtcHlwajVNbDQ2cnZZYjBWeW9udHNFcTMxLUFUdnR2VU9EeTg0S2RV?oc=5)
+
+---
 
 ### [عقار لعلاج السكري يخفض مؤشرات الالتهاب المرتبطة بأمراض القلب خلال أسبوعين - قناة المملكة](https://news.google.com/rss/articles/CBMizARBVV95cUxOSVBDQk5XOHZwczJwdm1FbHl3anplUlRfNlkybW54ejVvQ0xSR0RsXzAxN0wxMlBET0JzM1QwLW1YUk9rQW02Yl8zU2JPRF9kY1MwTURKUGF1UEJJVHNnTTFkZDIxT2RLZkhIS1BVRTNOUm5yTnZITG0xX2lLb3VVa1BDNHlVUDFvdHJMMGxjMVhWdjVCZ1lNQmZmZ0hYeVhWenU5YllZeE5rU0xxdEl5RmFqMXhDMEtNTy1tNjBfbUVROVBNTnR4ZFBxRzR6c1c3d0JlUDNkUW9FWHBXdFBPRC1OX2Z1bnRlNkV5blNtR2tsVFNmTVJfdzJzYWUxblM1ZTRHajVVQVVEV0dQR3RBVk9FY1E2cnprakV1aktRRFJsZGZMVzJsb1lMSjQ1ZzBMNHkyRjZQOHdMYzZJOG1nYTh6VFluZlFQQi1mWEFGOFJJN2djUnhsOEFyWGlGS1l5MG1XdkpqOC1ZTFJRTXZMN015a3pwRjZSZC1yTmV5SjN5YjQyWlZUbklSeS05SVcxdkFBamw0VUU3UzBmcFBDcFhyQWVTemVWeFJ6T0RfNEFzUjNxb1gyVW9jZFBOdjBncF9PdEl1UXplRFRNVVI3OEM3Yk93MUVIdFpZSjQzNkdKS0hOV2R4bU9idGZ1QXZDTUZBQ0ZYYVh6STJtZmJKZlMxZ0duNkRsRkt1SnluNEdUcmZYWTlRN09WZ215QjYwNm5JcnFOSWZsSEk2blI4SW4zZEZGaHNRa3ZOdVFKUHVzd1d3YlpFX2JUNU0?oc=5)
 

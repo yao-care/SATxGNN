@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن جفاف العين (dry eye syndrome)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن جفاف العين (dry eye syndrome). 1 خبرًا، 10 من الأدوية ذات الصلة."
+description: "أخبار صحية عن جفاف العين (dry eye syndrome). 2 خبرًا، 10 من الأدوية ذات الصلة."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن جفاف العين (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ جفاف العين (dry eye syndrome)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>جفاف العين (dry eye syndrome)</strong> و10 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>جفاف العين (dry eye syndrome)</strong> و10 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-05
 </ul>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [إيفا فارما تطلق لاكريليفت في مصر لعلاج جفاف العين بتركيز 5% من ليفيتيجراست - Dawaa News MENA](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTC1wbk1kOWVQYmRKck1lbmc2eG10bkdFY0tlSFpqXzQ4bFQ5NC1FU3FpNG1fS3FtUDlVLXlWMWFHMmJxVHlRYTBTMEZTNURYTFlMd1lMZzJ5OW96c2VoV2VIOUdGY0Zick5sQV9DVDQ5QXYyaGZEa2kxWXJnYU1ZRmdRdXpQUlYyMFNF?oc=5)
+
+2026-12-15
+
+المصدر: [Dawaa News MENA](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTC1wbk1kOWVQYmRKck1lbmc2eG10bkdFY0tlSFpqXzQ4bFQ5NC1FU3FpNG1fS3FtUDlVLXlWMWFHMmJxVHlRYTBTMEZTNURYTFlMd1lMZzJ5OW96c2VoV2VIOUdGY0Zick5sQV9DVDQ5QXYyaGZEa2kxWXJnYU1ZRmdRdXpQUlYyMFNF?oc=5)
+
+---
 
 ### [غشاء بيولوجي تحت عدسة لاصقة يقلص أعراض جفاف العين بنسبة 36% خلال ستة أيام](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOGl0MjItMlAwX3dNX1dlcG95VTBhY3ZZVjVTLVVkMmJMaVBfV1M0a3lycW1IM2NvRk8zTF9DOXVyemNr?oc=5)
 

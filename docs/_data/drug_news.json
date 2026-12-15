@@ -10,12 +10,12 @@
     {
       "url": "/news/acarbose/",
       "title": "أخبار عن Acarbose",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 29
+      "count": 32
     }
   ],
   "/drugs/acetazolamide/": [
@@ -34,12 +34,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "أخبار عن Acetylcysteine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "أخبار عن جفاف العين (dry eye syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/acyclovir/": [
@@ -58,24 +58,24 @@
     {
       "url": "/news/aflibercept/",
       "title": "أخبار عن Aflibercept",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 29
+      "count": 32
     }
   ],
   "/drugs/agomelatine/": [
     {
       "url": "/news/agomelatine/",
       "title": "أخبار عن Agomelatine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/allantoin/": [
@@ -375,7 +375,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -765,7 +765,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -1024,7 +1024,7 @@
     {
       "url": "/news/cyclosporine/",
       "title": "أخبار عن Cyclosporine",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/arthritis/",
@@ -1032,14 +1032,14 @@
       "count": 3
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "url": "/news/dry-eye-syndrome/",
+      "title": "أخبار عن جفاف العين (dry eye syndrome)",
       "count": 2
     },
     {
-      "url": "/news/dry-eye-syndrome/",
-      "title": "أخبار عن جفاف العين (dry eye syndrome)",
-      "count": 1
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
+      "count": 2
     }
   ],
   "/drugs/cytarabine/": [
@@ -1050,7 +1050,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -1144,7 +1144,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -1156,7 +1156,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -1210,12 +1210,12 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "أخبار عن Desvenlafaxine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
@@ -1366,7 +1366,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -1453,7 +1453,7 @@
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/droperidol/",
@@ -1700,7 +1700,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -1949,12 +1949,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "أخبار عن Glimepiride",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 29
+      "count": 32
     }
   ],
   "/drugs/glucagon/": [
@@ -2118,12 +2118,12 @@
     {
       "url": "/news/hydromorphone/",
       "title": "أخبار عن Hydromorphone",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 41
+      "count": 42
     }
   ],
   "/drugs/hymecromone/": [
@@ -2345,12 +2345,12 @@
     {
       "url": "/news/isoprenaline/",
       "title": "أخبار عن Isoprenaline",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 41
+      "count": 42
     }
   ],
   "/drugs/ketamine/": [
@@ -2397,7 +2397,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -2455,7 +2455,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -2472,7 +2472,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -2480,16 +2480,16 @@
     {
       "url": "/news/lifitegrast/",
       "title": "أخبار عن Lifitegrast",
+      "count": 3
+    },
+    {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "أخبار عن جفاف العين (dry eye syndrome)",
       "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
-      "count": 1
-    },
-    {
-      "url": "/news/dry-eye-syndrome/",
-      "title": "أخبار عن جفاف العين (dry eye syndrome)",
       "count": 1
     }
   ],
@@ -2591,7 +2591,7 @@
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/meclizine/",
@@ -2644,7 +2644,7 @@
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/methadone/",
@@ -2672,7 +2672,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -2777,12 +2777,12 @@
     {
       "url": "/news/mirtazapine/",
       "title": "أخبار عن Mirtazapine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/mitoxantrone/": [
@@ -2883,12 +2883,12 @@
     {
       "url": "/news/nepafenac/",
       "title": "أخبار عن Nepafenac",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/eye-disease/",
       "title": "أخبار عن أمراض العيون (eye disease)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/nicergoline/": [
@@ -3042,12 +3042,12 @@
     {
       "url": "/news/orlistat/",
       "title": "أخبار عن Orlistat",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/obesity/",
       "title": "أخبار عن السمنة (obesity)",
-      "count": 11
+      "count": 13
     }
   ],
   "/drugs/orphenadrine/": [
@@ -3065,7 +3065,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -3073,12 +3073,12 @@
     {
       "url": "/news/oxymetazoline/",
       "title": "أخبار عن Oxymetazoline",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 41
+      "count": 42
     }
   ],
   "/drugs/palbociclib/": [
@@ -3121,7 +3121,7 @@
     {
       "url": "/news/paroxetine/",
       "title": "أخبار عن Paroxetine",
-      "count": 24
+      "count": 25
     },
     {
       "url": "/news/anxiety/",
@@ -3131,7 +3131,7 @@
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/pazopanib/": [
@@ -3142,7 +3142,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -3186,12 +3186,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "أخبار عن Pioglitazone",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 29
+      "count": 32
     }
   ],
   "/drugs/piperacillin/": [
@@ -3229,12 +3229,12 @@
     {
       "url": "/news/povidone/",
       "title": "أخبار عن Povidone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "أخبار عن جفاف العين (dry eye syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/pramipexole/": [
@@ -3459,7 +3459,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -3490,7 +3490,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -3653,12 +3653,12 @@
     {
       "url": "/news/roxadustat/",
       "title": "أخبار عن Roxadustat",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "أخبار عن جفاف العين (dry eye syndrome)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/roxithromycin/": [
@@ -3689,7 +3689,7 @@
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/salbutamol/",
@@ -4317,12 +4317,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "أخبار عن Vildagliptin",
-      "count": 29
+      "count": 32
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 29
+      "count": 32
     }
   ],
   "/drugs/vinblastine/": [
@@ -4357,7 +4357,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -4389,12 +4389,12 @@
     {
       "url": "/news/xylometazoline/",
       "title": "أخبار عن Xylometazoline",
-      "count": 41
+      "count": 42
     },
     {
       "url": "/news/common-cold/",
       "title": "أخبار عن البرد (common cold)",
-      "count": 41
+      "count": 42
     }
   ],
   "/drugs/zalcitabine/": [
