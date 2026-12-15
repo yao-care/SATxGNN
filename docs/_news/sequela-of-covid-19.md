@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن كوفيد طويل الأمد (sequela of covid-19)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن كوفيد طويل الأمد (sequela of covid-19). 2 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن كوفيد طويل الأمد (sequela of covid-19). 3 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن كوفيد طويل الأمد (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ كوفيد طويل الأمد (sequela of covid-19)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>كوفيد طويل الأمد (sequela of covid-19)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>كوفيد طويل الأمد (sequela of covid-19)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [دراسة أميركية لاختبار فاعلية "سيماغلوتايد" في علاج كوفيد طويل الأمد](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yQ1pzZ2ZyWTN5dHFUMU5kLV9qWUhNeGlFMDFubjQtcUlURnVPQjZadlp6dHlkb2tsUUNYMjJ1d3A5SWRQZlE?oc=5)
+
+2026-12-14
+
+المصدر: [JO24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yQ1pzZ2ZyWTN5dHFUMU5kLV9qWUhNeGlFMDFubjQtcUlURnVPQjZadlp6dHlkb2tsUUNYMjJ1d3A5SWRQZlE?oc=5)
+
+---
 
 ### [نوفو نورديسك تختبر عقار «أوزمبيك» لعلاج أعراض كوفيد طويل الأمد - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE02VGE3Qk1nRTRiU3gzenBxVkJMWDBzczc3SFF1MkZERTRJN1Bmb0hOVTcySTZUOGdBRlBtbnVlbVREejhaam52dDFyNi1NbEh4MGc0?oc=5)
 

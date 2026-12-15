@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Vildagliptin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن Vildagliptin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Vildagliptin؟">
-يوجد حاليًا <strong>27 خبرًا</strong> عن <strong>Vildagliptin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>Vildagliptin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/vildagliptin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (27)
+## أخبار ذات صلة (29)
+
+### [عقار لعلاج السكري يخفض مؤشرات الالتهاب المرتبطة بأمراض القلب خلال أسبوعين - قناة المملكة](https://news.google.com/rss/articles/CBMizARBVV95cUxOSVBDQk5XOHZwczJwdm1FbHl3anplUlRfNlkybW54ejVvQ0xSR0RsXzAxN0wxMlBET0JzM1QwLW1YUk9rQW02Yl8zU2JPRF9kY1MwTURKUGF1UEJJVHNnTTFkZDIxT2RLZkhIS1BVRTNOUm5yTnZITG0xX2lLb3VVa1BDNHlVUDFvdHJMMGxjMVhWdjVCZ1lNQmZmZ0hYeVhWenU5YllZeE5rU0xxdEl5RmFqMXhDMEtNTy1tNjBfbUVROVBNTnR4ZFBxRzR6c1c3d0JlUDNkUW9FWHBXdFBPRC1OX2Z1bnRlNkV5blNtR2tsVFNmTVJfdzJzYWUxblM1ZTRHajVVQVVEV0dQR3RBVk9FY1E2cnprakV1aktRRFJsZGZMVzJsb1lMSjQ1ZzBMNHkyRjZQOHdMYzZJOG1nYTh6VFluZlFQQi1mWEFGOFJJN2djUnhsOEFyWGlGS1l5MG1XdkpqOC1ZTFJRTXZMN015a3pwRjZSZC1yTmV5SjN5YjQyWlZUbklSeS05SVcxdkFBamw0VUU3UzBmcFBDcFhyQWVTemVWeFJ6T0RfNEFzUjNxb1gyVW9jZFBOdjBncF9PdEl1UXplRFRNVVI3OEM3Yk93MUVIdFpZSjQzNkdKS0hOV2R4bU9idGZ1QXZDTUZBQ0ZYYVh6STJtZmJKZlMxZ0duNkRsRkt1SnluNEdUcmZYWTlRN09WZ215QjYwNm5JcnFOSWZsSEk2blI4SW4zZEZGaHNRa3ZOdVFKUHVzd1d3YlpFX2JUNU0?oc=5)
+
+2026-12-14 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [قناة المملكة](https://news.google.com/rss/articles/CBMizARBVV95cUxOSVBDQk5XOHZwczJwdm1FbHl3anplUlRfNlkybW54ejVvQ0xSR0RsXzAxN0wxMlBET0JzM1QwLW1YUk9rQW02Yl8zU2JPRF9kY1MwTURKUGF1UEJJVHNnTTFkZDIxT2RLZkhIS1BVRTNOUm5yTnZITG0xX2lLb3VVa1BDNHlVUDFvdHJMMGxjMVhWdjVCZ1lNQmZmZ0hYeVhWenU5YllZeE5rU0xxdEl5RmFqMXhDMEtNTy1tNjBfbUVROVBNTnR4ZFBxRzR6c1c3d0JlUDNkUW9FWHBXdFBPRC1OX2Z1bnRlNkV5blNtR2tsVFNmTVJfdzJzYWUxblM1ZTRHajVVQVVEV0dQR3RBVk9FY1E2cnprakV1aktRRFJsZGZMVzJsb1lMSjQ1ZzBMNHkyRjZQOHdMYzZJOG1nYTh6VFluZlFQQi1mWEFGOFJJN2djUnhsOEFyWGlGS1l5MG1XdkpqOC1ZTFJRTXZMN015a3pwRjZSZC1yTmV5SjN5YjQyWlZUbklSeS05SVcxdkFBamw0VUU3UzBmcFBDcFhyQWVTemVWeFJ6T0RfNEFzUjNxb1gyVW9jZFBOdjBncF9PdEl1UXplRFRNVVI3OEM3Yk93MUVIdFpZSjQzNkdKS0hOV2R4bU9idGZ1QXZDTUZBQ0ZYYVh6STJtZmJKZlMxZ0duNkRsRkt1SnluNEdUcmZYWTlRN09WZ215QjYwNm5JcnFOSWZsSEk2blI4SW4zZEZGaHNRa3ZOdVFKUHVzd1d3YlpFX2JUNU0?oc=5)
+
+---
+
+### [هل يحمي النوم الجيد من الخرف لدى مرضى السكري والقلب؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMixgNBVV95cUxNb2d4M1IxWXZBZUZjUnNvVFJObFhsWTZTWEVraHBPaWU0cFZuak5VUkcxendRemFSazVObmxOcHZfN0lRTUt1SFRZTW9ub3R4bHp6OTRnenU5bU5kSFZzT3YxaXF3akhSNm1zVDBVMlh1YWRmWlpLNkRVdHpjSlBfX29mR2xGTU1EX0RZbVlwd0c2VGNwNkI5NjNJV1lJQ1M4OUUwU1UtZS11VEZMRC12YzNKNUhCMy0yNHBDOVl2MW9lc0EwMnp3OVJ5QVdIcXlNdVBGa19uWDRDVVdycFpfX2RnS0xXSXE0UXBQRHlpMnpSdm1vOFR2dG4tdnJXZjhHVDFRQTJFSGVhZ1RGNDZwbncxSFJVVnoyVkpGUGFudHNCQTJrVG9YMURkQ2Rrc1VuczZjbVhKZWtObzV2UEhPWWFqTlVpcXRHYXMzem50TEo3bkhucWprQU5RUS1GUzdSbVJnTVBqQUw3RjZmMFh1QkZ3aF9pTmtWQjVDVVpuQmpKUmNrRHVjbnlaSlNrSUJqRy1QcERYa0JuNWJjWnczRDhYS3lmeGlZSEhWeVlabWFOZm9qM2ZlRjNWOVFiVE1mZ0pxZzVn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">الخرف</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMixgNBVV95cUxNb2d4M1IxWXZBZUZjUnNvVFJObFhsWTZTWEVraHBPaWU0cFZuak5VUkcxendRemFSazVObmxOcHZfN0lRTUt1SFRZTW9ub3R4bHp6OTRnenU5bU5kSFZzT3YxaXF3akhSNm1zVDBVMlh1YWRmWlpLNkRVdHpjSlBfX29mR2xGTU1EX0RZbVlwd0c2VGNwNkI5NjNJV1lJQ1M4OUUwU1UtZS11VEZMRC12YzNKNUhCMy0yNHBDOVl2MW9lc0EwMnp3OVJ5QVdIcXlNdVBGa19uWDRDVVdycFpfX2RnS0xXSXE0UXBQRHlpMnpSdm1vOFR2dG4tdnJXZjhHVDFRQTJFSGVhZ1RGNDZwbncxSFJVVnoyVkpGUGFudHNCQTJrVG9YMURkQ2Rrc1VuczZjbVhKZWtObzV2UEhPWWFqTlVpcXRHYXMzem50TEo3bkhucWprQU5RUS1GUzdSbVJnTVBqQUw3RjZmMFh1QkZ3aF9pTmtWQjVDVVpuQmpKUmNrRHVjbnlaSlNrSUJqRy1QcERYa0JuNWJjWnczRDhYS3lmeGlZSEhWeVlabWFOZm9qM2ZlRjNWOVFiVE1mZ0pxZzVn?oc=5)
+
+---
 
 ### [رغم ارتفاع أسعارها.. مراجعة لـ142 دراسة تكشف الجدوى الاقتصادية لأدوية السكري الحديثة - إسراء الحرف](https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zSW5iT2NkUmxBNV9YLW03dnlOT1R2czdYQnhaVzBoV1pJZ1dIcldydlA3TTV6VDJISlN2N3hoUm4zUXZsYVE?oc=5)
 

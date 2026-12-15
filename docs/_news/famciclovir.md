@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Famciclovir. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-15
 ---
 
 # أخبار عن Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Famciclovir؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [دراسة أميركية لاختبار فاعلية "سيماغلوتايد" في علاج كوفيد طويل الأمد](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yQ1pzZ2ZyWTN5dHFUMU5kLV9qWUhNeGlFMDFubjQtcUlURnVPQjZadlp6dHlkb2tsUUNYMjJ1d3A5SWRQZlE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">كوفيد طويل الأمد</span>
+
+<span class="news-basis">الصلة: “كوفيد طويل الأمد” → داعي الاستعمال المتوقع «sequela of COVID-19» (L5)</span>
+
+المصدر: [JO24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yQ1pzZ2ZyWTN5dHFUMU5kLV9qWUhNeGlFMDFubjQtcUlURnVPQjZadlp6dHlkb2tsUUNYMjJ1d3A5SWRQZlE?oc=5)
+
+---
 
 ### [نوفو نورديسك تختبر عقار «أوزمبيك» لعلاج أعراض كوفيد طويل الأمد - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE02VGE3Qk1nRTRiU3gzenBxVkJMWDBzczc3SFF1MkZERTRJN1Bmb0hOVTcySTZUOGdBRlBtbnVlbVREejhaam52dDFyNi1NbEh4MGc0?oc=5)
 

@@ -10,12 +10,12 @@
     {
       "url": "/news/acarbose/",
       "title": "أخبار عن Acarbose",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 27
+      "count": 29
     }
   ],
   "/drugs/acetazolamide/": [
@@ -46,24 +46,24 @@
     {
       "url": "/news/acyclovir/",
       "title": "أخبار عن Acyclovir",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "أخبار عن كوفيد طويل الأمد (sequela of covid-19)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/aflibercept/": [
     {
       "url": "/news/aflibercept/",
       "title": "أخبار عن Aflibercept",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 27
+      "count": 29
     }
   ],
   "/drugs/agomelatine/": [
@@ -1713,12 +1713,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "أخبار عن Famciclovir",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "أخبار عن كوفيد طويل الأمد (sequela of covid-19)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/chickenpox/",
@@ -1862,17 +1862,17 @@
     {
       "url": "/news/galantamine/",
       "title": "أخبار عن Galantamine",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "أخبار عن الخرف (alzheimer disease)",
+      "count": 2
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
       "title": "أخبار عن اضطرابات الحركة (extrapyramidal and movement disease)",
       "count": 2
-    },
-    {
-      "url": "/news/alzheimer-disease/",
-      "title": "أخبار عن الخرف (alzheimer disease)",
-      "count": 1
     }
   ],
   "/drugs/gemfibrozil/": [
@@ -1937,12 +1937,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "أخبار عن Glimepiride",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 27
+      "count": 29
     }
   ],
   "/drugs/glucagon/": [
@@ -3174,12 +3174,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "أخبار عن Pioglitazone",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 27
+      "count": 29
     }
   ],
   "/drugs/piperacillin/": [
@@ -3566,17 +3566,17 @@
     {
       "url": "/news/rivastigmine/",
       "title": "أخبار عن Rivastigmine",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "أخبار عن الخرف (alzheimer disease)",
+      "count": 2
     },
     {
       "url": "/news/glaucoma/",
       "title": "أخبار عن المياه الزرقاء (glaucoma)",
       "count": 2
-    },
-    {
-      "url": "/news/alzheimer-disease/",
-      "title": "أخبار عن الخرف (alzheimer disease)",
-      "count": 1
     }
   ],
   "/drugs/ropinirole/": [
@@ -4300,12 +4300,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "أخبار عن Vildagliptin",
-      "count": 27
+      "count": 29
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 27
+      "count": 29
     }
   ],
   "/drugs/vinblastine/": [

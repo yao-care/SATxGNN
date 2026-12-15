@@ -1,15 +1,8 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-14T06:31:42.994795+00:00",
-  "count": 15,
+  "fetched_at": "2026-12-15T02:38:58.453608+00:00",
+  "count": 31,
   "queries": [
-    "نقص حمض المعدة",
-    "نقص حمض اليوريك الكلوي",
-    "نقص فيتامين د",
-    "نقص فيتامين دال",
-    "نقص فيتامين ك عند المواليد",
-    "نقص مثبط C1",
-    "نقص هرمون النمو المعزول",
     "نوبة الهوس",
     "هبوط القلب الاحتقاني",
     "هبوط ضغط الدم",
@@ -62,19 +55,39 @@
     "أمراض الأوعية الدموية الدماغية",
     "أمراض الأوعية الطرفية",
     "أمراض الإحليل",
-    "أمراض التامور"
+    "أمراض التامور",
+    "أمراض التهاب الرحم",
+    "أمراض الجهاز الصفراوي",
+    "أمراض الخثار",
+    "أمراض الشرايين التاجية",
+    "أمراض الصمام الرئوي",
+    "أمراض العمود الفقري",
+    "أمراض العين"
   ],
-  "failed": 11,
+  "failed": 2,
   "news": [
     {
-      "id": "1a6a6e632b50",
+      "id": "d4fb31d757e7",
+      "title": "​\"دقيقة واحدة تصنع الفارق\"إعلام المنوفية يطلق جرس الإنذار لإنقاذ الأرواح بالإسعافات الأولية. - بوابة روز اليوسف",
+      "published": "2026-12-14T13:30:27+00:00",
+      "summary": "​\"دقيقة واحدة تصنع الفارق\"إعلام المنوفية يطلق جرس الإنذار لإنقاذ الأرواح بالإسعافات الأولية.&nbsp;&nbsp;بوابة روز اليوسف",
+      "sources": [
+        {
+          "name": "بوابة روز اليوسف",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1neFQ3OWQ1cEZMakphLXBWMUEyQlBScmRHU1VFOTRLX3hYOHFfT2s1aU11NXljOFRNUEFsbmZ6ZTY0eVEzdGJjS3N0WVBhQQ?oc=5"
+        }
+      ],
+      "query": "هبوط ضغط الدم"
+    },
+    {
+      "id": "d948fbe3f1a8",
       "title": "استشاري: تدليك أطراف المسن يهدده بهبوط ضغط الدم - جهات الإخبارية",
       "published": "2026-12-12T14:04:39+00:00",
       "summary": "استشاري: تدليك أطراف المسن يهدده بهبوط ضغط الدم&nbsp;&nbsp;جهات الإخبارية",
       "sources": [
         {
           "name": "جهات الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oMC1XOVZrYl9DdWNjQjltR3R0REgwWjFETExWbmp5U0UxSHpFbS1hMUJ0cm41QnR4Z05NQ2doSTkwdTVpSjByOTFtVXp0UQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZbFg5VTBtVmZmMzk1WFVZQzVyNEIyTzVkY0VuTnBtaml0S2V4bkdJUU1mNG1FWmVfbkpyMlUyT3lLQVlWVUJfU1BrY1RROFNVc0E0?oc=5"
         }
       ],
       "query": "هبوط ضغط الدم"
@@ -93,27 +106,40 @@
       "query": "هبوط ضغط الدم"
     },
     {
-      "id": "fdf18028461d",
-      "title": "تركز المستشفيات على مؤشرات الأداء الرئيسية، ويعمل الأطباء كبائعين لتحقيق الأهداف، ولكن من المسؤول عن جودة العلاج المقدم للمرضى؟ - Vietnam.vn",
-      "published": "2026-12-08T03:28:58+00:00",
-      "summary": "تركز المستشفيات على مؤشرات الأداء الرئيسية، ويعمل الأطباء كبائعين لتحقيق الأهداف، ولكن من المسؤول عن جودة العلاج المقدم للمرضى؟&nbsp;&nbsp;Vietnam.vn",
+      "id": "309354a088f8",
+      "title": "خالد السراج الأندلسي من عمادة طب وجدة إلى إدارة المجموعة الصحية الترابية للشرق - Almaghribi",
+      "published": "2026-12-14T20:33:48+00:00",
+      "summary": "خالد السراج الأندلسي من عمادة طب وجدة إلى إدارة المجموعة الصحية الترابية للشرق&nbsp;&nbsp;Almaghribi",
+      "sources": [
+        {
+          "name": "Almaghribi",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xN3VLWEIxNFNlVHZmQTdLeGxOZlZSRFpweUxWTkRsaS1OY2hwdkRUREJYZzJtVzJHLUd5VEM1cWdNQQ?oc=5"
+        }
+      ],
+      "query": "أمراض الأوعية الدموية"
+    },
+    {
+      "id": "89f1356e45ca",
+      "title": "تحديث الأخبار الطبية بتاريخ 13 ديسمبر: تضييق فجوة علاج السكتة الدماغية، وتعزيز الوقاية المبكرة. - Vietnam.vn",
+      "published": "2026-12-13T04:24:59+00:00",
+      "summary": "تحديث الأخبار الطبية بتاريخ 13 ديسمبر: تضييق فجوة علاج السكتة الدماغية، وتعزيز الوقاية المبكرة.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVoyQTA4MGJVSlNLanNYY0ZfXzJGdnRDMDhodlJ3amFSeW5NYkswRHRnbkcxbWFFNWNxSWU0SkFRXy02RlFsek5LTV9VenpfcWVZM3FyQ0lmYUFOTE9sOHNIMnI4UGptOERFdjlBQnJfaGFZUzNSWW5RSEloM0d3dEJRb0tQMjB4alhLNF9nY2w3T2pjV2JXakRONVFEbGlsVjZKRlVaelNTd1M2ZTdXZ2Vn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdmI1RkpMYi04T0hYUWZmVk5kSGI5b2pWQWNjeUxvQnhUeXZfMlBQeldEMFBPTC1iM1BwNUtZV3VwMXZxT3N5NmMwX3NFWlpjcnFtQ0ZkcHhaS0tZdDZaLVI5QzdQM01taTA3dUNhNGR6TlA0Qk5WZ21lSk5VdEtQc2lZdUg4ZTA4a3VEUTN4RDFEUDBQVEFHVHJkZVVZeXlhZFNENUdZakxmTWRielY3bHlpUQ?oc=5"
         }
       ],
-      "query": "أمراض الأوردة"
+      "query": "أمراض الأوعية الدموية"
     },
     {
-      "id": "3eb8cdf6e1c8",
-      "title": "وليد الدالي: الوقاية المبكرة من الجلطات تحمي المرضى.. والعناية بوصلة الغسيل الكلوي ضرورة - صدى الأمة",
-      "published": "2026-12-12T18:29:00+00:00",
-      "summary": "وليد الدالي: الوقاية المبكرة من الجلطات تحمي المرضى.. والعناية بوصلة الغسيل الكلوي ضرورة&nbsp;&nbsp;صدى الأمة",
+      "id": "d16110dbb480",
+      "title": "وليد الدالي: الوقاية المبكرة من الجلطات تحمي المرضى.. والعناية بوصلة الغسيل الكلوي ضرورة - شبكة تواصل الإخبارية",
+      "published": "2026-12-12T18:29:59+00:00",
+      "summary": "وليد الدالي: الوقاية المبكرة من الجلطات تحمي المرضى.. والعناية بوصلة الغسيل الكلوي ضرورة&nbsp;&nbsp;شبكة تواصل الإخبارية",
       "sources": [
         {
-          "name": "صدى الأمة",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXUWE4YkRYVGZDcDdlUFYzUmd6cGlrNWlmT1NtZUZEWG13bnZQMU9GV3dfY3VaWU5SUlVEVmpHUk5uQ3J2TkNuRmN1MmtheFkxV0ItdWdqczN2blNSc0cwaXh3?oc=5"
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxa3dkdGs3Rkd2T1BlN1UxSjk2RFVoQnFwN0JDNDBwMDBkTmhoVjJ4bXpnYTZJdGozTGt4dl9NZkhaWWdodlc4bk5abDNIR0ltcnpz?oc=5"
         }
       ],
       "query": "أمراض الأوعية الدموية"
@@ -132,14 +158,14 @@
       "query": "أمراض الأوعية الدموية"
     },
     {
-      "id": "a38ce4fb6fb9",
-      "title": "التدخل لعلاج تشوه وعائي دماغي نادر لدى طفل يبلغ من العمر 17 شهرًا باستخدام تقنية القسطرة المزدوجة. - Vietnam.vn",
-      "published": "2026-12-09T12:11:40+00:00",
-      "summary": "التدخل لعلاج تشوه وعائي دماغي نادر لدى طفل يبلغ من العمر 17 شهرًا باستخدام تقنية القسطرة المزدوجة.&nbsp;&nbsp;Vietnam.vn",
+      "id": "579a37f67555",
+      "title": "دوالي الساقين..هذه أسبابها ومضاعفاتها - بوابة دار الهلال",
+      "published": "2026-12-11T09:54:33+00:00",
+      "summary": "دوالي الساقين..هذه أسبابها ومضاعفاتها&nbsp;&nbsp;بوابة دار الهلال",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0tMUGU4c2xReF8zQ2l1U1U3RDBVdlo2aGY5SGdKOXU3enU4d0tIek45UTJQSEtiUzdLazgxSmdoUklYQ21lWXgta3JHUmZ6WHpuYjJnemtHNGhrSUYzRDByeDFVSlo4V0ZSM3VUMHV0SFprNWp5TEk3eU1VdHZZV2xjdGswR2NTRVQ4cTFBd3YtQUpjX2NhY1NzZ3lCR3l1Y1FYbXNtS0dLQWE4QU50R0g1cw?oc=5"
+          "name": "بوابة دار الهلال",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Wa2tRbHNHZV92UTFuck9KdFhORGRsakdrZS03UmdCbnkyeVEweVdBN2x5R2tSdllSRFB6Vmk1WjZ1VUhiWlhDWHZpd1phcHhkd1hYa0ZwTUhyWjBubENvZG16Mno?oc=5"
         }
       ],
       "query": "أمراض الأوعية الدموية"
@@ -158,14 +184,14 @@
       "query": "أمراض الأوعية الدموية"
     },
     {
-      "id": "1fece079831d",
-      "title": "ولد طفل يبلغ من العمر 17 شهراً مصاباً بتشوه وعائي دماغي نادر. - Vietnam.vn",
-      "published": "2026-12-09T05:41:44+00:00",
-      "summary": "ولد طفل يبلغ من العمر 17 شهراً مصاباً بتشوه وعائي دماغي نادر.&nbsp;&nbsp;Vietnam.vn",
+      "id": "10202b5672f0",
+      "title": "تم إنفاق ما يقرب من 51 مليار دونغ فيتنامي على شراء المعدات لأكبر مستشفيين في كوانغ نغاي. - Vietnam.vn",
+      "published": "2026-12-09T02:05:16+00:00",
+      "summary": "تم إنفاق ما يقرب من 51 مليار دونغ فيتنامي على شراء المعدات لأكبر مستشفيين في كوانغ نغاي.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY0wwSEpQYmI1cFBMSEQ1dUtzUU5fZDNva3VwaFhvREtRUkNFOGNSQUx1aWtpandsbjFxenY2MnVyRllJZUl5dlduVUZob1FzSnNfNmlSWEhjbUpHSEZVNV9XUDJsdnpXMkIwQ29qcVhSVFpud2NGRm1OeEhEaFNLNkl0WXNMemZIc210TUFlZVVudmFzU3J4TEk3bURPUEk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ1FFMG00STlYaXVveWhlaWJUMlNNZHFVSE5pMWh2WE5IdHh0V1JxMHRJTkhEWlRZREc0TktxaW9ra1BnU1c4VW9sTzlFWDdnV1Z0djhtdHQ0U2tfbGxLdDVIQU9CWndSN0t6ZWxoQU9KRllIZ1lrNzQta1FMNEtIUWktOXVQYnY3d19CaVZoOFR1Y1Blb0U3b1lqcw?oc=5"
         }
       ],
       "query": "أمراض الأوعية الدموية"
@@ -184,22 +210,22 @@
       "query": "أمراض الأوعية الدموية"
     },
     {
-      "id": "f659ac1454ac",
-      "title": "هل تكشف الموجات فوق الصوتية تلف الكلى قبل تراجع وظائفها؟ - البيان",
-      "published": "2026-12-07T10:48:00+00:00",
-      "summary": "هل تكشف الموجات فوق الصوتية تلف الكلى قبل تراجع وظائفها؟&nbsp;&nbsp;البيان",
+      "id": "7205db1e4142",
+      "title": "هل يحمي النوم الجيد من الخرف لدى مرضى السكري والقلب؟ - الشرق الأوسط",
+      "published": "2026-12-14T15:34:57+00:00",
+      "summary": "هل يحمي النوم الجيد من الخرف لدى مرضى السكري والقلب؟&nbsp;&nbsp;الشرق الأوسط",
       "sources": [
         {
-          "name": "البيان",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wS3RxS0tpbkQtVFFmekJjYTgyMEVhNlVFUXdEQURadXNGY2gxMU5wTGsyNVFjU2VmdEZjcmtiT0ZRampzMENMclJLWW9mc0ZQOWU1d0RoRmZFei1qTjZOS3NUZ0RKZTJJUFE?oc=5"
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMixgNBVV95cUxNb2d4M1IxWXZBZUZjUnNvVFJObFhsWTZTWEVraHBPaWU0cFZuak5VUkcxendRemFSazVObmxOcHZfN0lRTUt1SFRZTW9ub3R4bHp6OTRnenU5bU5kSFZzT3YxaXF3akhSNm1zVDBVMlh1YWRmWlpLNkRVdHpjSlBfX29mR2xGTU1EX0RZbVlwd0c2VGNwNkI5NjNJV1lJQ1M4OUUwU1UtZS11VEZMRC12YzNKNUhCMy0yNHBDOVl2MW9lc0EwMnp3OVJ5QVdIcXlNdVBGa19uWDRDVVdycFpfX2RnS0xXSXE0UXBQRHlpMnpSdm1vOFR2dG4tdnJXZjhHVDFRQTJFSGVhZ1RGNDZwbncxSFJVVnoyVkpGUGFudHNCQTJrVG9YMURkQ2Rrc1VuczZjbVhKZWtObzV2UEhPWWFqTlVpcXRHYXMzem50TEo3bkhucWprQU5RUS1GUzdSbVJnTVBqQUw3RjZmMFh1QkZ3aF9pTmtWQjVDVVpuQmpKUmNrRHVjbnlaSlNrSUJqRy1QcERYa0JuNWJjWnczRDhYS3lmeGlZSEhWeVlabWFOZm9qM2ZlRjNWOVFiVE1mZ0pxZzVn?oc=5"
         }
       ],
-      "query": "أمراض الأوعية الدموية"
+      "query": "أمراض الأوعية الدموية الدماغية"
     },
     {
       "id": "79acd5e49a91",
       "title": "كفاءات أردنية تنجح في جراحة دماغية معقدة لطفلة - جفرا نيوز",
-      "published": "2026-12-12T05:50:01+00:00",
+      "published": "2026-12-13T16:27:23+00:00",
       "summary": "كفاءات أردنية تنجح في جراحة دماغية معقدة لطفلة&nbsp;&nbsp;جفرا نيوز",
       "sources": [
         {
@@ -249,17 +275,199 @@
       "query": "أمراض الأوعية الدموية الدماغية"
     },
     {
-      "id": "eb1d78d2ed61",
-      "title": "تتمتع المرأة المعمرة، الملقبة بـ \"الجميلة النائمة\"، بعادة النوم لمدة 20 ساعة في اليوم. - Vietnam.vn",
-      "published": "2026-12-10T00:54:28+00:00",
-      "summary": "تتمتع المرأة المعمرة، الملقبة بـ \"الجميلة النائمة\"، بعادة النوم لمدة 20 ساعة في اليوم.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1fece079831d",
+      "title": "ولد طفل يبلغ من العمر 17 شهراً مصاباً بتشوه وعائي دماغي نادر. - Vietnam.vn",
+      "published": "2026-12-09T05:41:44+00:00",
+      "summary": "ولد طفل يبلغ من العمر 17 شهراً مصاباً بتشوه وعائي دماغي نادر.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSC02NVdUUFEtcjk3S2VfTmg4QXBkVzBYRmF3bVp0RUhrOURiQmwycE41LXdaWG9xaGFCVTRNb0pvelg3RXd1M0pkak84LXJWUnZWTVI4cFVMc2NneGxINC11bk9ILXdkWlVfQTd2eGphLTBuSm1RM2ZzMjdRUV9yUHpzdDQwMFY3N0c5ZjFpQ1EyQzZiU0VRaGV1Wmo?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY0wwSEpQYmI1cFBMSEQ1dUtzUU5fZDNva3VwaFhvREtRUkNFOGNSQUx1aWtpandsbjFxenY2MnVyRllJZUl5dlduVUZob1FzSnNfNmlSWEhjbUpHSEZVNV9XUDJsdnpXMkIwQ29qcVhSVFpud2NGRm1OeEhEaFNLNkl0WXNMemZIc210TUFlZVVudmFzU3J4TEk3bURPUEk?oc=5"
         }
       ],
       "query": "أمراض الأوعية الدموية الدماغية"
+    },
+    {
+      "id": "a97a72b3f017",
+      "title": "5 سنوات من علاج الكوليسترول.. دراسة تكشف فوائد ممتدة للقلب بعد 30 عامًا - اليوم السابع",
+      "published": "2026-12-12T06:00:00+00:00",
+      "summary": "5 سنوات من علاج الكوليسترول.. دراسة تكشف فوائد ممتدة للقلب بعد 30 عامًا&nbsp;&nbsp;اليوم السابع",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMi2ANBVV95cUxQbEI5RUk5NzFFbk5sbVBHREU0YXZFRVlUWUVUQWZFTnFIQnJFZzdRNWFrTEV6dnhxOTNHQ19YWXozSHFSbnNVQUVBcEQ1bHpNVVdiSU5KX2g1aG1nd1dZSzQwY1VoVGhFWUlPZ1JyWmF5U013N1U5MmRhZTk0eWVCU3owN2NDa0R5aHJaTUlMSUJfNEhYZk0zSkl3MzBwOFlOeE41UUVlN2hvSjlJNHFtWjlVeUN4R3RzUURtalc3LUpkclRNR21TbndNdmxESzNKcWZ2WS1Hdm9KWVVFaFlSNnJBdG9IRGZhYVBwa0lIRnZoZ0NiR3dXNUJFX1F6RHBGbE45aUM2SGFiR1lDMXh3TU9ma0N1dkxURWtseHZ4VF83aW1jX0tQbkFueGhMNDdndF91cmhRZjZOVEJBamcybmp5VXlSRmw4S3g2bmRIalo5VkZPVlowNkQ5MGNxY1RyRE9LR2JUclNLRHFPbE1vbjNib2pLYkZCSldNZ1ctT2FTTFJ1Z2N4bmFORV9JTTVXRndQR1cxQWxTcXpaSGFDMXVFYzJfeGVRVXFUTkl2SHp6NGp6SnhhVG1VZnVEOVRlb1RWS2JJV0pST1NGVDd3TnU2ZjZNT0lR0gHTA0FVX3lxTE1Wd21WZmZRRmlTVzZ5M2x2bzlhV0hBUjgzMGNvSktuY1pmbnRXTXVtTGJfWTFzbEFRR1hYaWwtSVE5XzdNcE5CQ0syVHl6ZldXRm9sbTdjWFlnbTN6cVZOQ29CdnR3dTNwdEI3Mm9URTZnODdyUHNVcXpYcEt2c2J6a1ZZOUhtNDZ3bGR4YktPVFJNZV9JcnRVMmdocVdma3RmQXVkb1RUSHJpZXhlOC1uRGktWjFtVFhqZUhQYmRQaGgwS21TYnBCajB1SUNDd0FNRWtCN05maGp4VlVaOFdSMUR2NnFLN3BUX1R4OXN5bU9vZXNDSFlVcFh4ZjJhaUxPanpfYnFfazJIaUIxOFBXV1JzcDA3MGdDeGlUT1M2cmxzOTZZM0Rqd3ZzaDdLZndmVHYtX0hmd1pDeU8tZk9ROHg3ZXJpbHdPemd1SmdtblN1TGJxOTBLajFLZ1RVYW5uelB3eS0tdHpnaDNpWmhwVVBxOTlDSldEbkRRbUx2Z2xLSC05c2xMMXhwdUtmN1o5VFVsMl9XNklMb0gtYzI0aWItX1BWRHl3c2haR0U4NnFOLWxVb2hBZ2dyUVNkdE1xaEl0T2xQSGdETzNfMWF4V2JR?oc=5"
+        }
+      ],
+      "query": "أمراض الشرايين التاجية"
+    },
+    {
+      "id": "7ec8c2960318",
+      "title": "محافظ الإسكندرية يفتتح تطوير مستشفى رأس التين ومركزا متخصصا للأمراض المزمنة وكبار السن - اخبارك نت",
+      "published": "2026-12-11T16:45:26+00:00",
+      "summary": "محافظ الإسكندرية يفتتح تطوير مستشفى رأس التين ومركزا متخصصا للأمراض المزمنة وكبار السن&nbsp;&nbsp;اخبارك نت",
+      "sources": [
+        {
+          "name": "اخبارك نت",
+          "link": "https://news.google.com/rss/articles/CBMivgVBVV95cUxQRjNGc09VdVFDNkkydmhWcHpLa3pQS0xoY1lZNE1RT3dOVEVtcGpDSWV4MjNFX1dWcHpIQ1k5Y3pIZ2xBejhyTzdzbWpDRDJCTnEyVFJTVWpFYUpPMXJabXVrNHl6Z0c4aEZaTXEyYWdJbFRzcnVKckItZnJJS2k2X21QbWNDU1BwV201SmNnQW56YVNoSzIyR0gtYktySUlOU0dCeWw1bnhlZ0stcnUwSExiUGlTRDRRTEpsaWxOYUJnSEpRWi1Ha1QzeEtSM2NBMUFfVjNuZDJxU2ZQNVFCWUY5QnE5ZVpEaTgxem1lc3VKT1lxeDI2YXhGMThaTUY3UVp4LWtsRjQzVTJRQzZWZGU1ZDVwU1VRa2JHUnlLZlYzeGwyTjhSNUgxdjk3aEdDVmJpNXN4T2Jibk04cEhfNnVtUzRSZVktUU9kV1RCV0FiNTJPY1RocC1VV1QxVUNJbDVLd0wxTG92eTN3d2NtXy1Sam5NSGFNbW1jT1BHNTN5Y0FkSHNLbHBxSU5sMVdmTlpKWHhGbVFjWVhSY29CUlNOZGY5UXNXNnBxYTd2NmdUT2s2dHFZYUtHSkFkeXA2d3BVWms3WDhRX3FMUU5ONFIydThHT042Mk5BbTIwbThuRTdEVV9yU2dpX1VhWDhrTnlEV0Q3LTZoT1Ntc3I0RUY1czhoa3I0dEJ6cjJ4bTdMdXVob2dxanlUNVdIVXdsWGoxTk1GM2ZMMkVOVFhmeUxISE9fbG1rZUJpbjk2cTNjSHRKNFlaTU1PQlBVSHcxSVRJZU1DajhCSzR3LWVjYWhmWFhhS3A0QXBhbUlXZm5PMmpUZ0tRc09OYlgzSW9uSEtqMkdROW1KY0ZSakd6cjEtczc2LUU1NUJxTVZtWGgwVTJwU1hSZ1V3ek1qZ00tV1VTZHVWSDdZamtxOGc?oc=5"
+        }
+      ],
+      "query": "أمراض الشرايين التاجية"
+    },
+    {
+      "id": "ae88104ea4e9",
+      "title": "محافظ الإسكندرية يفتتح تطوير مستشفى رأس التين ومركزًا لعلاج ومتابعة الأمراض المزمنة وكبار السن - بوابة روز اليوسف",
+      "published": "2026-12-11T14:15:01+00:00",
+      "summary": "محافظ الإسكندرية يفتتح تطوير مستشفى رأس التين ومركزًا لعلاج ومتابعة الأمراض المزمنة وكبار السن&nbsp;&nbsp;بوابة روز اليوسف",
+      "sources": [
+        {
+          "name": "بوابة روز اليوسف",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBwWUFpeURqaFJXR0VHMDh5ZU9NNUYtLUI5YllJUk9aMjZyLVo5ekRFaUFvSGgzQkF3c3hQWG5NbDNhdkx0ZWhnY01KVlFIdw?oc=5"
+        }
+      ],
+      "query": "أمراض الشرايين التاجية"
+    },
+    {
+      "id": "d17cff1913ca",
+      "title": "13 مليون جنيه لتطوير مستشفى رأس التين وإنشاء مركز طبي متخصص - جريدة المال",
+      "published": "2026-12-11T13:47:32+00:00",
+      "summary": "13 مليون جنيه لتطوير مستشفى رأس التين وإنشاء مركز طبي متخصص&nbsp;&nbsp;جريدة المال",
+      "sources": [
+        {
+          "name": "جريدة المال",
+          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQbDUxOExRemxNdGZhaDlpWm1DMEdsVTd5VVBMbUhDRzBFNFJHdnpFbkNPZHVhaGtpNXVHR1gwMjFiZ3RHb3d5Sl9JUzhsa0huSHdvblpqQmRua1BNR2V6YTBpc2NwaUNNUGh6aTRDeFBqZmZYOFJFZFZ1czlGSFlPalZpOHVGX2RlV0dHTkROc3ZSOEpWeXliQ2lYZUYzTmRqS0tXMXdaZ1EwUmFPeGVTY1lRbF95MkJ4V2M3UV9HVm5jV1lpUm84QUZPN0tvWVl4ZmtQZ3p5V24zbGNwaW81ckd2ZFB2QjJZWk83QnpwYTdjRzJ0LXc2N25SZ1hVcDhDaVZ3WXVYY2F2SkN1UFRTZWhpdGNaS0JtTmVFMlV2UW0tZDl2VjZZeU5Wd25yU0cwQzRVOFlJUlA?oc=5"
+        }
+      ],
+      "query": "أمراض الشرايين التاجية"
+    },
+    {
+      "id": "b2b6ddd1ff46",
+      "title": "محافظ الإسكندرية يفتتح تطوير مستشفى رأس التين ومركز عيادات الأمراض المزمنة - اليوم السابع",
+      "published": "2026-12-11T12:14:00+00:00",
+      "summary": "محافظ الإسكندرية يفتتح تطوير مستشفى رأس التين ومركز عيادات الأمراض المزمنة&nbsp;&nbsp;اليوم السابع",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMirwRBVV95cUxQc1d6U1NLcDZSTjdoTVFuMkd5ZVlHSUVDLWlhUGN0bzhzczNfcTJ1ZkQzNk5URnRrRi1VWGJFY0tSdV8zb3BCUVRUdm1aN1N2U0s4ck1pTEhvWWp2RDh3Q2RfVzlTSTNUNTRaUkJTT3ZsenRBb2xqdVNJWEhZbFl6d3ZPOHVxNzg4OURKWkZNeVNDR1B6MmJtLWxVVHRRWVBMMGc4WHBoaWx6cWx0MTlOUzBwc0dNUjJDVThJaXhIUGppRERrZXplSm5aQnRqeUJnbWcwZXoyMm16akdWMUEzV2FTaGNXblpNZ09oUk5fX3dpSmw3Skx3a3phczh3T0F3WTBDT01lVlpFQzVoclA3QjVXRWtncG5aWWM2U0d4eXZBdUwxNGpicWF4czdkQmtmVGVBSERxSEFHRzdBV1pUZFJLeGt3aXBxUnExYW9KS1AyTHhGOG9vRkJHelB3WmpUZlR5NE54ck5VR3B0Sktlc3g2Z2ltUndGNzlwandHWmYwUy1xb1puM3JvMGZMRS1pUmdMVnpaUTJGYmNMbkNKOThzdElrUkVCY2VFVzhMZjJqam5xTjFHMDlhYlFRMDR3WjdnNWFYVHBfTmU1dlR1TnJId2tIOUN2VTBPRkFlY3MyNGhHRENhcW5zZjJ5U3Z5WDJvVllUVTJJLVo4UXR5SWV6bjhiamdfQTVqNnQtY3hWSTlidFdBQS12b2J4SUVlLWZQZmlMd0pTWG5qMTBj0gGqBEFVX3lxTE5OOUVXNktWV0M0S1FkZ0tvMURXaDBCQU9FNHQ4eWpVV3VHV1cxY1FxMWNYLWZSTFFYQjg2SUNxUEZfQzRVbDQ5RC1aYWJvbElwYUlnblpFay1TMXhUTHItdmphRVYtN0xOQVY4ZUpXMWhsSm1saEdYMTlGMjVZdGRlTWpGUTZ6SFRqemRxeFI4MkhwY2FSZlFCX2Y2U0lqQTAyNzlJLWhRb1czVlRNcnh2djhSTElOdXIwWk42c0FXS3ZuUnU3dVo3QzBaUlhaeFlnR21JXzBYSDE2cm9jNE9nLUxPYXpmWG9kMlk3d0E1LXduZWFWamZHUk0zY3dUVVdVZEVSbWdDeW9KRm9zSjN5UW1EQk82SkE3QW5PUGlTT1pXNUllZjkxaTNTaXE1UlFGUW42dzlkV3JTVzdyd2l6YkFMRzhXX1Z6Z0hVVkhTOE5tTTZYdXRscHRiRDhmZmN5eVMwSUhZdEZZUlViSzlBUkptTUl3c0NpekJEb1QtZ3ZYa21UQVNjamZsc2RXTXotMW5ldFJGWEVKZi1ueUtJNUZkMlFSTHRQYzg3RWw3MGh0V0xzUnU3S3RRMWRDZ1ROcFVSc2RLdlVhUmRkcVZhZGZnREJ3c09ZdFZYZnZXMDJMX0dua2RhLTdSaWVsaXAyd1RMMU1xdmZSTnZmRGczOUtwOUN6M3k0U0E3Sld2R2VHZXJHREJWbEItLUllaklsOGRHTC1aeDJn?oc=5"
+        }
+      ],
+      "query": "أمراض الشرايين التاجية"
+    },
+    {
+      "id": "94fd7ba2a7e9",
+      "title": "محافظ الإسكندرية يفتتح تطوير مستشفى رأس التين ومركزًا متخصصًا للأمراض المزمنة وكبار السن - جريدة عالم النجوم",
+      "published": "2026-12-11T11:48:57+00:00",
+      "summary": "محافظ الإسكندرية يفتتح تطوير مستشفى رأس التين ومركزًا متخصصًا للأمراض المزمنة وكبار السن&nbsp;&nbsp;جريدة عالم النجوم",
+      "sources": [
+        {
+          "name": "جريدة عالم النجوم",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPcWJmQk83RHdiZ1JyS3oyamNqUHp5U3VYdjRDMHoyRF9LUDE0OG03a2ZKTWcyVmZiNzZZNW1udmQtRm5ELVEzWHh0MDY0MzI3QUM2cmVJNVNqOVVqbXAtNFdpWG9WZmhpc0lmckFiSTA4SDNPb0sza1F3YVRHOUR4NGFkVDRaV2NycW1jMnN6bDdXUzNDNUozY3l4NjlyV2VGWnNrakRLblJKbXN5RGxDVFowMWxmaXFXeDhpR0JPM2N0TE1WQjNHM2pTZGxFZ0ZfWFc0N2R1NDV1aHRyMmpfVVc0TEpENUp3M2FJbjBSQkRmZ3FKUnRvV2xyeldkTlVXTTFZUGlHYnJhYXNWRF9oc3lld0ZnMjJPMnE2QXNnaUdEZ3p6TDFla3VDdkhSek5EQmVUQUlmanEtS3lraHM4cHBtR0hWZw?oc=5"
+        }
+      ],
+      "query": "أمراض الشرايين التاجية"
+    },
+    {
+      "id": "d4b590fb3dad",
+      "title": "محافظ الإسكندرية يفتتح تطوير مستشفى رأس التين ومركزًا لعلاج الأمراض المزمنة وكبار السن - الوطن",
+      "published": "2026-12-11T11:45:46+00:00",
+      "summary": "محافظ الإسكندرية يفتتح تطوير مستشفى رأس التين ومركزًا لعلاج الأمراض المزمنة وكبار السن&nbsp;&nbsp;الوطن",
+      "sources": [
+        {
+          "name": "الوطن",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TNk8ydHEtRFYxQmRSRW5jRDRsUVFOVml0dE95SWlJQ2ZhaXVvbTNZZm9Ic3Z3T0x3VGV3SVp2dFIyQ0UwaVNNcFBKc1kyRHdreWRwYW1NaEVyXzdy?oc=5"
+        }
+      ],
+      "query": "أمراض الشرايين التاجية"
+    },
+    {
+      "id": "59cc37e0daa8",
+      "title": "كا ماو يتقن جراحة العمود الفقري القطني. - Vietnam.vn",
+      "published": "2026-12-14T06:58:16+00:00",
+      "summary": "كا ماو يتقن جراحة العمود الفقري القطني.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1aSlIzR0FnSTZnYmxPcnNWZ3diMmtGN0gtV18tYkhPcy05THBJUDdrZkU0RE1oNHhQckY1NDF4VERDb0RQQmFxaXZNR3JVVC1nYVhIRGhnV25KOHNxZmRnaE5VZTdMQTBOM0dWSDhORGZmRWEtb1FqaThn?oc=5"
+        }
+      ],
+      "query": "أمراض العمود الفقري"
+    },
+    {
+      "id": "ef4c7067867b",
+      "title": "المؤتمر العلمي لطب الشيخوخة: نحو رعاية شاملة وتحسين جودة حياة كبار السن - Vietnam.vn",
+      "published": "2026-12-11T06:46:06+00:00",
+      "summary": "المؤتمر العلمي لطب الشيخوخة: نحو رعاية شاملة وتحسين جودة حياة كبار السن&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ21QU0pZd1I3LWxsQVc5bFZzMklFSkVuN3lfM2UtRU1HYXpIMVRhX05lM1BfYVZMQ0FCZFJOb2NuUFRxUjJOWVY0SEFrblJZUXdWdEpKbWp1cW1xcXF3VVM0TFFmTGZaRUNmOWxfLUZ1RWt3V2k5TTdibllJUUdaSmNONkJYV0I1Q2RSQ0w4dFRlWkREYkhWTUttLV91ckJIR0J2cUs1YnMwb28wSXowM2paMXV0NVE4TTNTbk5R?oc=5"
+        }
+      ],
+      "query": "أمراض العمود الفقري"
+    },
+    {
+      "id": "169fe14559e6",
+      "title": "دواء لضعف الانتصاب يهدد صحة العين - الشرق الأوسط",
+      "published": "2026-12-13T12:20:48+00:00",
+      "summary": "دواء لضعف الانتصاب يهدد صحة العين&nbsp;&nbsp;الشرق الأوسط",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNZWF0TmRqNDB0SklJVGROdUpldWxfQ1ZaNS0zaGhfZEw3a3NYVW5LenFBZzZuTlIyTWJDUzA2SXg2X01pMUZnaEJIVzlpT0NMaXFLNTRQUlR5b3d4MXJCMFhZbUNNd0VJb08tZHZMQ280UktlaFM4OC1ZdGJEUTV2cGozNVpvQ281bmhUMWxzT3RiQkZ3VUJVTHdJZGlFZ3Nfa3RfcDg2NFlXbWVfUXhhTFBqYW55TDQyZUllbWZpOGVpSnNtU3psV3hTd0UyS0w1X1NlaGh2czYwc2IwSHZFMzN1Q282RVlXaDUySlBteHNKX2h4THV5bzVLYmJva3VlQ2pmWjZIUzhwRmg0WFBidUhheUFWbXJ2eU15blRTREJzLV9CWk1ZdEJkVjB4NmdXcm5fOW5aM00yVzkxOXpXMHIxYUcxVkNv?oc=5"
+        }
+      ],
+      "query": "أمراض العين"
+    },
+    {
+      "id": "0308f27f9848",
+      "title": "دراسة: تلوث الهواء يزيد خطر الإصابة بمرض السل - خليجيون",
+      "published": "2026-12-13T09:37:21+00:00",
+      "summary": "دراسة: تلوث الهواء يزيد خطر الإصابة بمرض السل&nbsp;&nbsp;خليجيون",
+      "sources": [
+        {
+          "name": "خليجيون",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE14eXd2RkVKMm8zNGdVNVlHQXI5b0t4NkVjZU9rLWwxV2hZREJBX2F3NlVQdmVYdjZuREN5cTBQdmtEb2FTMXJHcDVR?oc=5"
+        }
+      ],
+      "query": "أمراض العين"
+    },
+    {
+      "id": "0b8b49759d1c",
+      "title": "العراق يستعد لإنتاج أدوية ولقاحات عالمية داخل مصانعه الوطنية - شبكة الساعة",
+      "published": "2026-12-13T08:10:16+00:00",
+      "summary": "العراق يستعد لإنتاج أدوية ولقاحات عالمية داخل مصانعه الوطنية&nbsp;&nbsp;شبكة الساعة",
+      "sources": [
+        {
+          "name": "شبكة الساعة",
+          "link": "https://news.google.com/rss/articles/CBMi9gNBVV95cUxPaFpaWkstNERGUXJtU0xiMndqdnhNQkhtamdIMmt3T1licFJvTFlvbnpPdXZ1YVdGd01aN1lYLU9UQnl0S0FyU1hmWFlicEIwMXRkYnRaSEo1UHdlel9rWnprM3VLSnBFb28xZW5mX0pMd1NKZWNpUktNbDNZX3o4TkNYaHY1VXQ5WmxBOHFBbTdLM2RsU3BTTnp4dEVBbDQyd2FDQk1xcmxObU8weEstS3NETmM5bkpIbWhYSDdhU0d5ZlM4TTUzZE1ncEZWVXlXMXdiVjJ0b0l1Z2x6aDRsaEZZWlZuWFVMQW5hQ21RZ29LdGJObkc0djN0S0NISmpvNTRpaFFhdE1zSXpsMHNuVjJEZVUwUGVRQmNfbEVLNmtKazBSZUd4YzdkcGlITnUtLUc1d2txRzNFeWc4eHZvU2pjVG8wYkJYTHJUTUlwakUxV0cxSTFyUDYzUEVWWVRnLVhlNGFrQjBHdDBKMjRSRXI2dE5SbW9PQzBxNlRJTWZieEx2dzBlOHNfbFNQZ0g5clkzWkJNcldpWUI2U3dkejBkNGNlT21ocEpOWjlKdk5ZUDd2eXBpZEpNZWhrWGwwczVPOFNfQkoxdnZTZXM0Y2xfSjVqamdDRkNVSU5BaDdpU3VCTzFCNEtlQ2otLXZ0RW8taXFR?oc=5"
+        }
+      ],
+      "query": "أمراض العين"
+    },
+    {
+      "id": "25f5aeadbef1",
+      "title": "دراسة: تلوث الهواء يزيد خطر الإصابة بمرض السل بنسبة تصل إلى 82% - شبكة الساعة",
+      "published": "2026-12-13T07:09:29+00:00",
+      "summary": "دراسة: تلوث الهواء يزيد خطر الإصابة بمرض السل بنسبة تصل إلى 82%&nbsp;&nbsp;شبكة الساعة",
+      "sources": [
+        {
+          "name": "شبكة الساعة",
+          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxOWmc1WUM2X19zS2thOVZnSkZPMHdKbC1kcFZUelhId08zVFhWcEhwZTMtaWcwSHZvend4LWdOeHp0bm9jNWlVcHdNREl6N1pORDBldlJvZXUtU2p0ek5ReFJZTFZSRDhsV0lSVnhDd1NlOGJmYWdqOGZsNFlydWRodTlhNlluOUhrczNtRXJ4MFRRMlBrbk0zb3ZJdjdDWG9lSHNrc3JLR0lIdHduTXFNeTBJM2NmTjZVYmdrVUM1Zm9EWVZfblRIeGFLdGRQN1liV2xqeHNEd1MyUFlZMzZxZ0R4XzJYQVFiZFA4Z2FRUkhjSnBaQTFvRzV2cU41SUZRZ1F1QUxDcVd5VmtGaUktbXZqMndsaDBxekcxeG9kR3dwNE1FWGNmYmV4dU1fcXVFRnNYcE1VUjdPUC1KZk9wMVJ2dFJKdElPRVVTNk1xc3BNcGVSVExkQkhHdEh2RHd4UG04NTI4NWZHNUFndThreGw1Sm1KS0RoUC0yTnNFcHNmS3FfZnhIRElHYXVVd1lSbG81TkVYOEdKRWtVUnQ5Nzd5T0JsZE5DakFHNmxZdy1LV1lzQkRNeEpmVTBQUEYtM0VaRDlub2FvUVhzQWtuSkNjc1hqOVJ0Z1IxVQ?oc=5"
+        }
+      ],
+      "query": "أمراض العين"
+    },
+    {
+      "id": "fb992ae0c3af",
+      "title": "دراسة: ارتفاع خطر الإصابة بمرض السل مرتبط بتلوث الهواء - آخر خبر",
+      "published": "2026-12-13T02:43:37+00:00",
+      "summary": "دراسة: ارتفاع خطر الإصابة بمرض السل مرتبط بتلوث الهواء&nbsp;&nbsp;آخر خبر",
+      "sources": [
+        {
+          "name": "آخر خبر",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FUDFDdGpGS2FpM0s4Yi1ORXlNbEhpekhlUG8xLUtqWlJsUmFTWFFEVzlETldha2hsV2dCa2ZyeExXNjFXS0VBR2V3?oc=5"
+        }
+      ],
+      "query": "أمراض العين"
     }
   ]
 }
