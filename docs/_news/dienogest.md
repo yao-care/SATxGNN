@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Dienogest. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/dienogest/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Dienogest
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Dienogest؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Dienogest</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Dienogest</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/dienogest/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (7)
+
+### [المشي البطيء والمنتظم يتفوق في حرق دهون البطن بعد انقطاع الطمث](https://news.google.com/rss/articles/CBMiREFVX3lxTE50VGljRFp0Q2JBc1c4YU9DQlE0dkhkRHZTUTdscDBHSjZKeHRsRE56eFlWUzF3a090RmZMUTljUmxaeVZw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE50VGljRFp0Q2JBc1c4YU9DQlE0dkhkRHZTUTdscDBHSjZKeHRsRE56eFlWUzF3a090RmZMUTljUmxaeVZw?oc=5)
+
+---
+
+### [نقص أدوية انقطاع الطمث في كندا يثير قلق المريضات مع تراجع إمدادات اللصقات](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXJuMkFRbXBlX3ZTWFB1RjJHT0VOa1BJMlZVWU52OUQ3NmdCN0xaTnl4bElUdW9COFNQNUxPdGFWdTBMSlJVR01MZFQtVFZHeXdJcnNNZnFKRG1PdVNHX1hld3FSMnBTR256eG5VZUdETkNOMHJzMmNUdlcteEdvTExpVGJ1bmJ2VXE2ZTBMM1Y3eUFQaFJ5ci1jNEl0dU1ZcUs1Nm1FcjB4eHN5S2tQcw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXJuMkFRbXBlX3ZTWFB1RjJHT0VOa1BJMlZVWU52OUQ3NmdCN0xaTnl4bElUdW9COFNQNUxPdGFWdTBMSlJVR01MZFQtVFZHeXdJcnNNZnFKRG1PdVNHX1hld3FSMnBTR256eG5VZUdETkNOMHJzMmNUdlcteEdvTExpVGJ1bmJ2VXE2ZTBMM1Y3eUFQaFJ5ci1jNEl0dU1ZcUs1Nm1FcjB4eHN5S2tQcw?oc=5)
+
+---
 
 ### [انقطاع الطمث.. كيف تسد التكنولوجيا فجوة الرعاية الصحية للنساء؟ | CNN Arabic | CNN - CNN Arabic](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHJjSnphLXVkbHZjdjBJRGk4bFp5a1owS1gwSndmRUxnX2lIcTZkNF9kQUhxOUt2c0pMMXR5alI5SFB4UTlyZnNWdThRQU9ydy1xTUZOS1lvREdnbXV0TzIySlBBR3VfTjN1eFoyXzQxREFCeEZ0OXBDUExYTnptZWxCS0o5RmlwZ2lSLU1LaVRvN3VJSGc?oc=5)
 

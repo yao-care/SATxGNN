@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن انقطاع الطمث (amenorrhea)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن انقطاع الطمث (amenorrhea). 5 خبرًا، 18 من الأدوية ذات الصلة."
+description: "أخبار صحية عن انقطاع الطمث (amenorrhea). 7 خبرًا، 18 من الأدوية ذات الصلة."
 permalink: /news/amenorrhea/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن انقطاع الطمث (amenorrhea)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ انقطاع الطمث (amenorrhea)؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>انقطاع الطمث (amenorrhea)</strong> و18 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>انقطاع الطمث (amenorrhea)</strong> و18 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,23 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (7)
+
+### [المشي البطيء والمنتظم يتفوق في حرق دهون البطن بعد انقطاع الطمث](https://news.google.com/rss/articles/CBMiREFVX3lxTE50VGljRFp0Q2JBc1c4YU9DQlE0dkhkRHZTUTdscDBHSjZKeHRsRE56eFlWUzF3a090RmZMUTljUmxaeVZw?oc=5)
+
+2026-12-14
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE50VGljRFp0Q2JBc1c4YU9DQlE0dkhkRHZTUTdscDBHSjZKeHRsRE56eFlWUzF3a090RmZMUTljUmxaeVZw?oc=5)
+
+---
+
+### [نقص أدوية انقطاع الطمث في كندا يثير قلق المريضات مع تراجع إمدادات اللصقات](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXJuMkFRbXBlX3ZTWFB1RjJHT0VOa1BJMlZVWU52OUQ3NmdCN0xaTnl4bElUdW9COFNQNUxPdGFWdTBMSlJVR01MZFQtVFZHeXdJcnNNZnFKRG1PdVNHX1hld3FSMnBTR256eG5VZUdETkNOMHJzMmNUdlcteEdvTExpVGJ1bmJ2VXE2ZTBMM1Y3eUFQaFJ5ci1jNEl0dU1ZcUs1Nm1FcjB4eHN5S2tQcw?oc=5)
+
+2026-12-13
+
+المصدر: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXJuMkFRbXBlX3ZTWFB1RjJHT0VOa1BJMlZVWU52OUQ3NmdCN0xaTnl4bElUdW9COFNQNUxPdGFWdTBMSlJVR01MZFQtVFZHeXdJcnNNZnFKRG1PdVNHX1hld3FSMnBTR256eG5VZUdETkNOMHJzMmNUdlcteEdvTExpVGJ1bmJ2VXE2ZTBMM1Y3eUFQaFJ5ci1jNEl0dU1ZcUs1Nm1FcjB4eHN5S2tQcw?oc=5)
+
+---
 
 ### [انقطاع الطمث.. كيف تسد التكنولوجيا فجوة الرعاية الصحية للنساء؟ | CNN Arabic | CNN - CNN Arabic](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVHJjSnphLXVkbHZjdjBJRGk4bFp5a1owS1gwSndmRUxnX2lIcTZkNF9kQUhxOUt2c0pMMXR5alI5SFB4UTlyZnNWdThRQU9ydy1xTUZOS1lvREdnbXV0TzIySlBBR3VfTjN1eFoyXzQxREFCeEZ0OXBDUExYTnptZWxCS0o5RmlwZ2lSLU1LaVRvN3VJSGc?oc=5)
 

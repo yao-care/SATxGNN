@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Etoricoxib. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/etoricoxib/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Etoricoxib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Etoricoxib؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Etoricoxib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Etoricoxib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/etoricoxib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
+
+### [مستشفى الطاهر صفر بالمهدية: إجراء أول عملية إزالة تضخم البروستاتا الحميد بتقنية الليزر في تونس](https://news.google.com/rss/articles/CBMi9gVBVV95cUxPUHgtZXJLbVQ5X3AzVHZyVGJSMmNQTS13b191dE9RT2xBUGZHd2xfUmpmN0xFeDI1cGVRY0F0VFZVR0ZOQ3QxU3czaWo0b0lEWW1Ed2xSWmFvMlNxZS1teTNiVWxURlM5U0pKcEhmZHpBNnZLcG1hNzMwVWFzNkQwbUkya2xFelJvRG0ta1djRl9vX1g0Vm8wU3hjTVJDZmtqRHBEU1JWTFVTejdrTjVNM0NmX0pJajV4UHE3SE5BWWNOMDAyOGtUNmxMc0FHQV9nQk14NmFTRlM5UWk1RzVIVkR4VU1oNk1iRTViaEpVekY5dDhfc2cwbUNtV3dIQ0lfQURxSEh2bmV1SnFMRUZnU0NmWG5KLWVuYmJ0M1Y5d3o4STNkSHVybHZmbnhEcUhNS3BROHZWOVZtR0IxblpSYjdZakhnWUJ1WkNVX2NZNDhVWU0wQVVKWjh4QXEtajZCMmlqR2JOYjZOalR2a0tsVXVuRUp3b0RRaEdnR1V0MkVsMmt2YXlHWk15enZDdUNOTmN5X0R1WEtCVm5kbHZwN2p6alFIUDNlYUVpMU9YbzNhSG80TzY5bXA3VHlhVVN6aTdJRHhqUVlyWTJkS0VQdmRtQXViU0R4bFB4UURPTU9Ic2xrTjh5TVJtYzNOLUFhNG1LSzVUWThOSFZCR1FZenFKSWU2MjRkVDRBdXhCb0l0cmJRVUNRUV9PeHV3a01uZW8zODIwZk9ab0UzNDNqTHFKaWt0akZVN05TN2U2bWxyS3pFSHYzZHJIUlp6VWJwVFV2MWkxSEdzR25hMHdFa3lVMWZ4UHJvOFFRSHlLelJkWklGRlpkTFN1QlAtTGhTUjVjWVE4Y2RwSVdGa2NJQzhIQmNjZDJHSzd2QWxHekpGb0lackNFeEhyZGk0N2M4bVROSGR1RkotU0g4VTN5ek04bzIzSDlsMUJPbVY4a2c3VTljdHFEN1k3NTBnTjd5TmpKWnE1TWU4ZEFlQ3FQcEVfTTEydw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">تضخم البروستاتا الحميد</span>
+
+<span class="news-basis">الصلة: “تضخم البروستاتا الحميد” → داعي الاستعمال المتوقع «تضخم البروستاتا الحميد (benign prostatic hyperplasia (disease))» (L5)</span>
+
+المصدر: [diwanfm.net](https://news.google.com/rss/articles/CBMi9gVBVV95cUxPUHgtZXJLbVQ5X3AzVHZyVGJSMmNQTS13b191dE9RT2xBUGZHd2xfUmpmN0xFeDI1cGVRY0F0VFZVR0ZOQ3QxU3czaWo0b0lEWW1Ed2xSWmFvMlNxZS1teTNiVWxURlM5U0pKcEhmZHpBNnZLcG1hNzMwVWFzNkQwbUkya2xFelJvRG0ta1djRl9vX1g0Vm8wU3hjTVJDZmtqRHBEU1JWTFVTejdrTjVNM0NmX0pJajV4UHE3SE5BWWNOMDAyOGtUNmxMc0FHQV9nQk14NmFTRlM5UWk1RzVIVkR4VU1oNk1iRTViaEpVekY5dDhfc2cwbUNtV3dIQ0lfQURxSEh2bmV1SnFMRUZnU0NmWG5KLWVuYmJ0M1Y5d3o4STNkSHVybHZmbnhEcUhNS3BROHZWOVZtR0IxblpSYjdZakhnWUJ1WkNVX2NZNDhVWU0wQVVKWjh4QXEtajZCMmlqR2JOYjZOalR2a0tsVXVuRUp3b0RRaEdnR1V0MkVsMmt2YXlHWk15enZDdUNOTmN5X0R1WEtCVm5kbHZwN2p6alFIUDNlYUVpMU9YbzNhSG80TzY5bXA3VHlhVVN6aTdJRHhqUVlyWTJkS0VQdmRtQXViU0R4bFB4UURPTU9Ic2xrTjh5TVJtYzNOLUFhNG1LSzVUWThOSFZCR1FZenFKSWU2MjRkVDRBdXhCb0l0cmJRVUNRUV9PeHV3a01uZW8zODIwZk9ab0UzNDNqTHFKaWt0akZVN05TN2U2bWxyS3pFSHYzZHJIUlp6VWJwVFV2MWkxSEdzR25hMHdFa3lVMWZ4UHJvOFFRSHlLelJkWklGRlpkTFN1QlAtTGhTUjVjWVE4Y2RwSVdGa2NJQzhIQmNjZDJHSzd2QWxHekpGb0lackNFeEhyZGk0N2M4bVROSGR1RkotU0g4VTN5ek04bzIzSDlsMUJPbVY4a2c3VTljdHFEN1k3NTBnTjd5TmpKWnE1TWU4ZEFlQ3FQcEVfTTEydw?oc=5)
+
+---
 
 ### [محافظ الدرعية يستقبل سفير مملكة البحرين لدى المملكة العربية السعودية الشقيقة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Imipramine؟">
-يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Imipramine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>24 خبرًا</strong> عن <strong>Imipramine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/imipramine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (23)
+## أخبار ذات صلة (24)
 
 ### [استمرار الخوف بعد زوال الخطر.. دراسة تكشف اختلافات في النشاط العصبي للدماغ لدى مرضى القلق](https://news.google.com/rss/articles/CBMiREFVX3lxTFBuLWFsdElqUWpNcWN2Yi1FVmM5WmpIQ091QjhxZU82YTBYQzBoaEdYdVF5VUxmOW9lT2l5WmV0R1pPeWFm?oc=5)
 
@@ -88,6 +88,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
+
+---
+
+### [سر تشتت الانتباه ... الدماغ ينحاز إلى الهدف الأكثر جاذبية | إضآءات](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOT0pROU9FYkJLWmZ4dHdNMF9UcGE0U05pc3VkQV9ZN1JlSDQwd3BxTDNubnhzakF6MF85V1hMeHZtSVI1emVDNV9NaTNfRjNyTUc5OVppM0hSU3N3QmUzdEhLTlNodjVVdUU5UUNBR1ZYNS0tRUcwaDNLblF3ektEOHpybm1sQS1aeFdVVVBDazRrUWtvVzdZb0daMHpMX1hPYndHbVYtQ2xWdlEwZExFenJuMkpWZHlyeWYxcmVNR0FXcHdzQV85TGhRTFlFUGJhSnh6UTVRZ3NHUXFTS255N0pRTTN4TUEyeUFFXzl6dXRhakVGRmltN2RlQ085Tnl5bUFRREJaN3FQQTAzSDd4VVZnbnYwQndyN3hyd21GVGNNRHlRZy1kbUctc0FlU1o5clZqd0g4VVdfS29fUFY4Q3lkd213bDBHSERSb1Rfc3hJaHc3a0JpQzEyeHdvZHlGdkFfODd3NHlhb0d4aHp1MWVpOWtRN0hTWEtqdWpkZXgxd1FCbzZ0dk5ydkFBd1g0V3dqREpGMk12WTlpLVdjRjZ5Umh5YkIyNUhn?oc=5)
+
+2026-12-09 <span class="news-indication-tag">تشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “تشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L5)</span>
+
+المصدر: [ida2at.org](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOT0pROU9FYkJLWmZ4dHdNMF9UcGE0U05pc3VkQV9ZN1JlSDQwd3BxTDNubnhzakF6MF85V1hMeHZtSVI1emVDNV9NaTNfRjNyTUc5OVppM0hSU3N3QmUzdEhLTlNodjVVdUU5UUNBR1ZYNS0tRUcwaDNLblF3ektEOHpybm1sQS1aeFdVVVBDazRrUWtvVzdZb0daMHpMX1hPYndHbVYtQ2xWdlEwZExFenJuMkpWZHlyeWYxcmVNR0FXcHdzQV85TGhRTFlFUGJhSnh6UTVRZ3NHUXFTS255N0pRTTN4TUEyeUFFXzl6dXRhakVGRmltN2RlQ085Tnl5bUFRREJaN3FQQTAzSDd4VVZnbnYwQndyN3hyd21GVGNNRHlRZy1kbUctc0FlU1o5clZqd0g4VVdfS29fUFY4Q3lkd213bDBHSERSb1Rfc3hJaHc3a0JpQzEyeHdvZHlGdkFfODd3NHlhb0d4aHp1MWVpOWtRN0hTWEtqdWpkZXgxd1FCbzZ0dk5ydkFBd1g0V3dqREpGMk12WTlpLVdjRjZ5Umh5YkIyNUhn?oc=5)
 
 ---
 

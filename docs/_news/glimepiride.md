@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Glimepiride. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Glimepiride؟">
-يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>Glimepiride</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>34 خبرًا</strong> عن <strong>Glimepiride</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (32)
+## أخبار ذات صلة (34)
+
+### [بالفيديو.. أول تعليق من طبيب متخصص على دواء "فاوندايو" الجديد لعلاج السكري والسمنة - صحيفة المرصد](https://news.google.com/rss/articles/CBMihgVBVV95cUxPdmUwbVBYLWFLWXZKUzlKOVBMT2xDa1hHN3lNU0Z6OW1wS3hvNXdlUDVodDJaNTlsVFNXeUctU1hrMmpIZkg2T2txdTFTeGVib0xpNEEtaGJteDAzM2RrbE16ZktZWm03RXBSVDd2TUtIWHZSTWVVbUJOSHJUenQ3N1ltRTVIX2c2c2pxRjlWR1lkZGZuZjNiUlZRMGpYeGlLQnczYUpnaVh4RTdzbzRkUUkycGdwZVIzZzJmdzhCZDVxcHZtNU5UdDNfZVBmRFNneXdtbXFWWm9sNkpxa3c0ZGxSR1pleTg0SnpWZ3VXb3RHZGlRbTRoWWJibjgyZ2ZIZHhVSFMxMXNHZndISF9fbXdzQm5ST0xTMmxMZnZsNmhCUzNIRGQ4MkhPTkI3bGQteUNIMzh3TExuNVAyaERtOVpIbHlfeHdzcWJDRlFkbnpxQUg4SVR0QkVPWkVPTWxzQ3RxeGp3d0RVR1oxOFhMRXpnQnFwblN3ZGk2dWkzenZndjBKM1pkWmtaYWlrZzBBZHdwX0JkZTNjVGVrYldvN1pFYTJ3UUwybHRVcjI1eDNadkxSUjc1R0RTMWxzeHNoM2FyLWlsS2pLaU8yQ2JVWFYzaUx5Yy02Tm40eEEyYUIxVW4tSl8xNGI4M2NnWVhxekhCNzBZM1Z0NnJLdnNQaGZ1VDBsaVJqSzhuWmF0WFlqNDhHYlRteGlwcXdJczFoTC1KUTZOVmRGR0ZaamJZV0tmcWl2aHRRaVoxb0I3Q3BETUlmNkxuUk9hd1BjNDZPMmtDeVhGN3g0clA0NGZzYldycTR6SFE3b1VQcjVIVC14enl6WG55b3RvXzc1RjZ0RkhFZXpn?oc=5)
+
+2026-12-16 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMihgVBVV95cUxPdmUwbVBYLWFLWXZKUzlKOVBMT2xDa1hHN3lNU0Z6OW1wS3hvNXdlUDVodDJaNTlsVFNXeUctU1hrMmpIZkg2T2txdTFTeGVib0xpNEEtaGJteDAzM2RrbE16ZktZWm03RXBSVDd2TUtIWHZSTWVVbUJOSHJUenQ3N1ltRTVIX2c2c2pxRjlWR1lkZGZuZjNiUlZRMGpYeGlLQnczYUpnaVh4RTdzbzRkUUkycGdwZVIzZzJmdzhCZDVxcHZtNU5UdDNfZVBmRFNneXdtbXFWWm9sNkpxa3c0ZGxSR1pleTg0SnpWZ3VXb3RHZGlRbTRoWWJibjgyZ2ZIZHhVSFMxMXNHZndISF9fbXdzQm5ST0xTMmxMZnZsNmhCUzNIRGQ4MkhPTkI3bGQteUNIMzh3TExuNVAyaERtOVpIbHlfeHdzcWJDRlFkbnpxQUg4SVR0QkVPWkVPTWxzQ3RxeGp3d0RVR1oxOFhMRXpnQnFwblN3ZGk2dWkzenZndjBKM1pkWmtaYWlrZzBBZHdwX0JkZTNjVGVrYldvN1pFYTJ3UUwybHRVcjI1eDNadkxSUjc1R0RTMWxzeHNoM2FyLWlsS2pLaU8yQ2JVWFYzaUx5Yy02Tm40eEEyYUIxVW4tSl8xNGI4M2NnWVhxekhCNzBZM1Z0NnJLdnNQaGZ1VDBsaVJqSzhuWmF0WFlqNDhHYlRteGlwcXdJczFoTC1KUTZOVmRGR0ZaamJZV0tmcWl2aHRRaVoxb0I3Q3BETUlmNkxuUk9hd1BjNDZPMmtDeVhGN3g0clA0NGZzYldycTR6SFE3b1VQcjVIVC14enl6WG55b3RvXzc1RjZ0RkhFZXpn?oc=5)
+
+---
 
 ### [الصحة العالمية تصنف سيماغلوتيد لعلاج السكري النوع الثاني](https://news.google.com/rss/articles/CBMiREFVX3lxTE43RURKXzdWem1oTF9fNHQySkNLbW85aXd4d2FDWHVBR3pETkNmQ1FLTjN5T1ZRZ3NNLWozamJhd0hyZzlP?oc=5)
 
@@ -53,13 +63,13 @@ last_modified_at: 2026-12-15
 
 ---
 
-### [دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtUDhSX1pUcUUxWDE3S0NGR21XMjhyZThyMnlRSVFDaS1BRXotWXI0Ymd6a2VpYW40dHJV?oc=5)
+### [دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5)
 
 2026-12-15 <span class="news-indication-tag">السكري</span>
 
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
-المصدر: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtUDhSX1pUcUUxWDE3S0NGR21XMjhyZThyMnlRSVFDaS1BRXotWXI0Ymd6a2VpYW40dHJV?oc=5) · [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5)
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5)
 
 ---
 
@@ -120,6 +130,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnN5aTJWdkd5TTYySDA1S3ROY1ItOVVqaW00X25ORk96WjVwMlNYZko4LW1idUhfYzVtX2pzdUpqcHVWQmluT3B2ME9IZzBIWWNTcHVTQlpPLUM2MWJZTUJidjM4S0w1U2xyVkd5VTNVazA5NzBsVXBTWGRnOC1ya2h3cDJlN0NrejZvSjVRRkNnZmREZ18wcnVvWU1uZEtjeEhpRENWZGE?oc=5)
+
+---
+
+### [فاكهة استوائية تساعد على خفض ضغط الدم لدى المصابين بمقدمات السكري - النهضة نيوز](https://news.google.com/rss/articles/CBMinwRBVV95cUxPcXItTjNUSVNWOTg2eVBrQjh0TEVWSHRId2lCWFVIQ1NtZlVXME01MUVPS0NXRVM3ZDJxMEg4QXVJUFJONUZWX21PYXB3Q0JuU2FuamxFSlNtUkVWTzZFbm1CbHRTalJzYk5qRTFfQ3RTckVyUFIyWExmdTVUcnh6MzVGVU1KT1N2YnFyQVVvSHpXQ3VJekhwX0wzMVZmQ2tQQkh3V19aUkpQQTktcmI0clIzNXEwU1VmbHlqaVpCRnJzcXhKbWw1OTZ0eE9mbVZ6VnIydGFpMkg2dV9SclBYLXhPSjJkd2tzdGJXSTcyWWZOUm9VbUhZSHB4WThsMnh1Mkh3eUZEMXpqWmN1UHVrZlR4NFlyclRVeWxRTmlOa200ZDkzTVRaSE55NUJhT0RmMXpMaFBxTGxGTGN2cC01S2xjQzZZd04teDdERzFobF8wc2VPY19tUWIzbTJhbzMyMG5SbU1MdlRmRWxxSV9CS2xDTVBILWhVX3hPalM5RXljZ3l0TUE2VlVsaWhDSG5tWmlEU25CNE44eDJyOEFybkFOQUx0Q0lMMm51NEtQb2hsTDNaR0M0ZzBvZW1SenZPa21Yd19Yak9yQmN2QVV5SVVwUE5GSW9WbFBOOUlGcVpHQ2s3R2pDZE5sTWlmMmlpczk0VHRFa09aZHp5c0ZQTFlzSFVyTnVmMl9XdVJucEc5S1BWVGRneTc0S2V3Q2M?oc=5)
+
+2026-12-11 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [النهضة نيوز](https://news.google.com/rss/articles/CBMinwRBVV95cUxPcXItTjNUSVNWOTg2eVBrQjh0TEVWSHRId2lCWFVIQ1NtZlVXME01MUVPS0NXRVM3ZDJxMEg4QXVJUFJONUZWX21PYXB3Q0JuU2FuamxFSlNtUkVWTzZFbm1CbHRTalJzYk5qRTFfQ3RTckVyUFIyWExmdTVUcnh6MzVGVU1KT1N2YnFyQVVvSHpXQ3VJekhwX0wzMVZmQ2tQQkh3V19aUkpQQTktcmI0clIzNXEwU1VmbHlqaVpCRnJzcXhKbWw1OTZ0eE9mbVZ6VnIydGFpMkg2dV9SclBYLXhPSjJkd2tzdGJXSTcyWWZOUm9VbUhZSHB4WThsMnh1Mkh3eUZEMXpqWmN1UHVrZlR4NFlyclRVeWxRTmlOa200ZDkzTVRaSE55NUJhT0RmMXpMaFBxTGxGTGN2cC01S2xjQzZZd04teDdERzFobF8wc2VPY19tUWIzbTJhbzMyMG5SbU1MdlRmRWxxSV9CS2xDTVBILWhVX3hPalM5RXljZ3l0TUE2VlVsaWhDSG5tWmlEU25CNE44eDJyOEFybkFOQUx0Q0lMMm51NEtQb2hsTDNaR0M0ZzBvZW1SenZPa21Yd19Yak9yQmN2QVV5SVVwUE5GSW9WbFBOOUlGcVpHQ2s3R2pDZE5sTWlmMmlpczk0VHRFa09aZHp5c0ZQTFlzSFVyTnVmMl9XdVJucEc5S1BWVGRneTc0S2V3Q2M?oc=5)
 
 ---
 
