@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Vandetanib. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Vandetanib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Vandetanib؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Vandetanib</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Vandetanib</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (16)
+
+### [بحث: أداة جديدة للذكاء الاصطناعي تساعد في الكشف عن سرطان الكلى من خلال فحوصات التصوير المقطعي المحوسب.](https://news.google.com/rss/articles/CBMingFBVV95cUxPX1paZ215MGNLRFhoMHlrdHB3MkFHOVg4MFg0dkVpVl9wUUNFNF9YTHltYmJ5QXowUFZVSnowZmk3bkx6MjJIMFpJZFhJRzJ6dTNVWEZlcWJxYS0zLXdVcWhxNDBPX0xsbHEzbWZwVjhtQklTWEVkTXdoYmhnVzQ5dmhlTkNRQzBQQjJpZ1NFY1Fmcm1fNkhxWG9rUDQydw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
+
+<span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPX1paZ215MGNLRFhoMHlrdHB3MkFHOVg4MFg0dkVpVl9wUUNFNF9YTHltYmJ5QXowUFZVSnowZmk3bkx6MjJIMFpJZFhJRzJ6dTNVWEZlcWJxYS0zLXdVcWhxNDBPX0xsbHEzbWZwVjhtQklTWEVkTXdoYmhnVzQ5dmhlTkNRQzBQQjJpZ1NFY1Fmcm1fNkhxWG9rUDQydw?oc=5)
+
+---
 
 ### [ذكاء اصطناعي يكتشف جميع حالات سرطان الكلى بين 4 آلاف شخص.. ماذا حدث في التجربة؟ - تليجراف مصر](https://news.google.com/rss/articles/CBMi-gJBVV95cUxQMlZ5Y0M0ZHNpX2RvU19pWlJNeks0a2Nta3dRLWJXZy12RjJ5MjVwM0RMdjJraGY5eXQzRGFzSUJuYVU4aDhvbDdvbjdXQUZSTjNLR0RNRU5POW5iQU9qQkxoNW1ZZHo3MXpIYXpzVkUtb04wajQxWnhxSXNGdE9nWVE4c1dzNDc2QTZ1Y0xXNTc1RURPaXplY1F5TUxadHlvazF1N3MtaW1mbkMyQnZycFMzcUx0ZXlVb2pPVFhwcWJHTW5rUTdaZ2NINGliajZfaHBoWXdZTlJLMVhiOXJmNk1fVHY5T3c4RzlqR1JlbTJwTjFGMklmMlNNeG10Sk13cFoyN1AzR25Dblk4RWtyM3U2eXdwcllRZ0xwaWk0Y1gwVEFrcmU3MVR4Y3JELWh6akt5dWlvRFc2V3ZMNGJNRGxkdjZLcnJOUUpGNnVUelVpcXJCT0ZkNUpOOVBseWU2cWo1RUgxRWlPSmVzSE4yUWNaaUhBdFlWdkE?oc=5)
 
