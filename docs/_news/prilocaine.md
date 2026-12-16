@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Prilocaine. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Prilocaine؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Prilocaine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Prilocaine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (16)
+
+### [إيفا فارما تطلق «ميروجيسيا» لعلاج الألم العصبي - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdklrU3FoRHo4Y1R0VXpRWkRheWhnYXdVd283dmhnRC1qeGFpNEVMc2pKcXNJRDZObTdxaGotYnNBVnZnV211SkRQNmFxd2N0aXdUMVJSSFc1dVZLckJwdmN6elNlZXdFdlJLZG9TeVRQdnl5X0RFcVZyNzVLMUpIZkhQZm5IeTJlRnE2Sk5KOGVVelNFQTRXcFhkcm9QTVd6b0NPMlBhaVlUTk0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الألم العصبي</span>
+
+<span class="news-basis">الصلة: “الألم العصبي” → داعي الاستعمال المتوقع «الألم العصبي (neuralgia)» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdklrU3FoRHo4Y1R0VXpRWkRheWhnYXdVd283dmhnRC1qeGFpNEVMc2pKcXNJRDZObTdxaGotYnNBVnZnV211SkRQNmFxd2N0aXdUMVJSSFc1dVZLckJwdmN6elNlZXdFdlJLZG9TeVRQdnl5X0RFcVZyNzVLMUpIZkhQZm5IeTJlRnE2Sk5KOGVVelNFQTRXcFhkcm9QTVd6b0NPMlBhaVlUTk0?oc=5)
+
+---
 
 ### [إيفا فارما تطلق ميروجيسيا في مصر لعلاج الألم العصبي بـ4 تركيزات من الميروجابالين - Dawaa News MENA](https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTVtSWY3U1Fjd0pXa2VBTUNZamJ4ZHBKcnhQSFpIWnZsVnFZaEh1ZjN4dU9KZ2llYWJ3VXJlZmFrbzlsUWd1YnRrMWFiOGJMcnRvZTRrcmlRd1c4d1lsWWR2a0hUQ1dKUVVSa09GSWZvSUR5LWlKRFlhNVVjMGd6V2NiVDhhUEh3ZlJiN2VBWHM?oc=5)
 

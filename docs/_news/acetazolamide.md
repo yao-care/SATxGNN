@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Acetazolamide. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Acetazolamide؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Acetazolamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Acetazolamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [المدينة الطبية للأجهزة العسكرية والأمنية تنجح في زراعة جهاز متقدم لعلاج اعتلال عضلة القلب](https://news.google.com/rss/articles/CBMiQkFVX3lxTE53YmtYbm1CV041ZnYzakpMcW95VkVTWGEzTFRHWUNzWHZQUzl4UFFycnRaVXBZak8zUjFmREE3endKdw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">اعتلال عضلة القلب</span>
+
+<span class="news-basis">الصلة: “اعتلال عضلة القلب” → داعي الاستعمال المتوقع «cardiomyopathy» (L5)</span>
+
+المصدر: [Shabiba](https://news.google.com/rss/articles/CBMiQkFVX3lxTE53YmtYbm1CV041ZnYzakpMcW95VkVTWGEzTFRHWUNzWHZQUzl4UFFycnRaVXBZak8zUjFmREE3endKdw?oc=5)
+
+---
 
 ### [اعتلال عضلة القلب التضخمي..هذه أسبابه - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sSmhXdEVFdElEcTRXMURFcHpHSmg2bHIwZEh5OElHUUlMenA1RGhsb05UTXNLcnNjaWFyRms5S3dIbnd0dWJfWHNSQldpQmNlUXFnam13eDlxSkFoanctaGJSdlM?oc=5)
 

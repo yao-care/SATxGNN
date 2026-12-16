@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ginseng؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Ginseng</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Ginseng</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/ginseng/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (9)
 
 ### [المشي البطيء والمنتظم يتفوق في حرق دهون البطن بعد انقطاع الطمث](https://news.google.com/rss/articles/CBMiREFVX3lxTE50VGljRFp0Q2JBc1c4YU9DQlE0dkhkRHZTUTdscDBHSjZKeHRsRE56eFlWUzF3a090RmZMUTljUmxaeVZw?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
 
 المصدر: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXJuMkFRbXBlX3ZTWFB1RjJHT0VOa1BJMlZVWU52OUQ3NmdCN0xaTnl4bElUdW9COFNQNUxPdGFWdTBMSlJVR01MZFQtVFZHeXdJcnNNZnFKRG1PdVNHX1hld3FSMnBTR256eG5VZUdETkNOMHJzMmNUdlcteEdvTExpVGJ1bmJ2VXE2ZTBMM1Y3eUFQaFJ5ci1jNEl0dU1ZcUs1Nm1FcjB4eHN5S2tQcw?oc=5)
+
+---
+
+### [جمعية أطباء العيون الشباب تنظم يومها العلمي الثاني حول اعتلال الشبكية السكري - وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">اعتلال الشبكية السكري</span>
+
+<span class="news-basis">الصلة: “اعتلال الشبكية السكري” → داعي الاستعمال المتوقع «اعتلال الشبكية السكري (diabetic retinopathy)» (L5)</span>
+
+المصدر: [وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
 
 ---
 

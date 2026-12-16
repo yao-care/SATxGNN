@@ -10,24 +10,24 @@
     {
       "url": "/news/acarbose/",
       "title": "أخبار عن Acarbose",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 36
+      "count": 47
     }
   ],
   "/drugs/acetazolamide/": [
     {
       "url": "/news/acetazolamide/",
       "title": "أخبار عن Acetazolamide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cardiomyopathy/",
       "title": "أخبار عن اعتلال عضلة القلب (cardiomyopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/acetylcysteine/": [
@@ -58,12 +58,12 @@
     {
       "url": "/news/aflibercept/",
       "title": "أخبار عن Aflibercept",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 36
+      "count": 47
     }
   ],
   "/drugs/agomelatine/": [
@@ -614,12 +614,12 @@
     {
       "url": "/news/caffeine/",
       "title": "أخبار عن Caffeine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/neuralgia/",
       "title": "أخبار عن الألم العصبي (neuralgia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/calcitriol/": [
@@ -1198,12 +1198,12 @@
     {
       "url": "/news/denosumab/",
       "title": "أخبار عن Denosumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/desogestrel/": [
@@ -1783,12 +1783,12 @@
     {
       "url": "/news/felypressin/",
       "title": "أخبار عن Felypressin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/filgrastim/": [
@@ -1949,7 +1949,7 @@
     {
       "url": "/news/ginseng/",
       "title": "أخبار عن Ginseng",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/amenorrhea/",
@@ -1959,7 +1959,7 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/glecaprevir/": [
@@ -1978,12 +1978,12 @@
     {
       "url": "/news/glimepiride/",
       "title": "أخبار عن Glimepiride",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 36
+      "count": 47
     }
   ],
   "/drugs/glucagon/": [
@@ -2082,12 +2082,12 @@
     {
       "url": "/news/guselkumab/",
       "title": "أخبار عن Guselkumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/heparin/": [
@@ -2118,7 +2118,7 @@
     {
       "url": "/news/hyaluronidase/",
       "title": "أخبار عن Hyaluronidase",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/amenorrhea/",
@@ -2128,7 +2128,7 @@
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/hydrocortisone/": [
@@ -2514,17 +2514,17 @@
     {
       "url": "/news/lifitegrast/",
       "title": "أخبار عن Lifitegrast",
-      "count": 3
+      "count": 4
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
+      "count": 2
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "أخبار عن جفاف العين (dry eye syndrome)",
       "count": 2
-    },
-    {
-      "url": "/news/diabetic-retinopathy/",
-      "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
-      "count": 1
     }
   ],
   "/drugs/linaclotide/": [
@@ -3091,12 +3091,12 @@
     {
       "url": "/news/orlistat/",
       "title": "أخبار عن Orlistat",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/obesity/",
       "title": "أخبار عن السمنة (obesity)",
-      "count": 14
+      "count": 15
     }
   ],
   "/drugs/orphenadrine/": [
@@ -3199,12 +3199,12 @@
     {
       "url": "/news/pegfilgrastim/",
       "title": "أخبار عن Pegfilgrastim",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/pibrentasvir/": [
@@ -3235,12 +3235,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "أخبار عن Pioglitazone",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 36
+      "count": 47
     }
   ],
   "/drugs/piperacillin/": [
@@ -3387,7 +3387,7 @@
     {
       "url": "/news/prilocaine/",
       "title": "أخبار عن Prilocaine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/migraine-disorder/",
@@ -3397,7 +3397,7 @@
     {
       "url": "/news/neuralgia/",
       "title": "أخبار عن الألم العصبي (neuralgia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/procyclidine/": [
@@ -4104,12 +4104,12 @@
     {
       "url": "/news/tildrakizumab/",
       "title": "أخبار عن Tildrakizumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
       "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/tizanidine/": [
@@ -4376,12 +4376,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "أخبار عن Vildagliptin",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "أخبار عن السكري (diabetes mellitus)",
-      "count": 36
+      "count": 47
     }
   ],
   "/drugs/vinblastine/": [

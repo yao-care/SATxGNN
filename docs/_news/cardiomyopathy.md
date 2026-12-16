@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن اعتلال عضلة القلب (cardiomyopathy)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن اعتلال عضلة القلب (cardiomyopathy). 1 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن اعتلال عضلة القلب (cardiomyopathy). 2 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/cardiomyopathy/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن اعتلال عضلة القلب (cardiomyopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ اعتلال عضلة القلب (cardiomyopathy)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>اعتلال عضلة القلب (cardiomyopathy)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>اعتلال عضلة القلب (cardiomyopathy)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [المدينة الطبية للأجهزة العسكرية والأمنية تنجح في زراعة جهاز متقدم لعلاج اعتلال عضلة القلب](https://news.google.com/rss/articles/CBMiQkFVX3lxTE53YmtYbm1CV041ZnYzakpMcW95VkVTWGEzTFRHWUNzWHZQUzl4UFFycnRaVXBZak8zUjFmREE3endKdw?oc=5)
+
+2026-12-10
+
+المصدر: [Shabiba](https://news.google.com/rss/articles/CBMiQkFVX3lxTE53YmtYbm1CV041ZnYzakpMcW95VkVTWGEzTFRHWUNzWHZQUzl4UFFycnRaVXBZak8zUjFmREE3endKdw?oc=5)
+
+---
 
 ### [اعتلال عضلة القلب التضخمي..هذه أسبابه - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sSmhXdEVFdElEcTRXMURFcHpHSmg2bHIwZEh5OElHUUlMenA1RGhsb05UTXNLcnNjaWFyRms5S3dIbnd0dWJfWHNSQldpQmNlUXFnam13eDlxSkFoanctaGJSdlM?oc=5)
 

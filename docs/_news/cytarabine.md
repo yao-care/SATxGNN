@@ -93,6 +93,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [بحة الصوت وصعوبة البلع قد تشير إلى سرطان الغدة الدرقية](https://news.google.com/rss/articles/CBMiREFVX3lxTE1WanZzX1hkRVU0QUNDdVA2RGJsWHVKY3lVZW94RmZFZV9GYS1xWk13OVRpZjk4MWNpekVraVBGYjF0bGUz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1WanZzX1hkRVU0QUNDdVA2RGJsWHVKY3lVZW94RmZFZV9GYS1xWk13OVRpZjk4MWNpekVraVBGYjF0bGUz?oc=5)
+
+---
+
 ### [صحة النجف تستحّدث عيادتين للكشف المبكّر عن أورام الثدي](https://news.google.com/rss/articles/CBMixAJBVV95cUxPVGNrbUV6UklqMmQweG9pNUROTGFwdWJPTkZCSFBJNDVNejk4STRvZDVhcHg0UUJFOUl3SVlNV3NKZTlNWElqaFczSnRVdm1yVXR1WXZQMUNCQXB3ZEVReFZONlZGblo3VDB3LWxXMmE1SkR1OWR6VlIxUERfRVlCbjY2MTBkX2F6TFFYZVlWRWtHQnJSWGRPR0NQdTRCNEVjZ3VWT0xYSGRjVzRtYmNXaEZrd2RCendBWmxHd01IeFFadjFBYVgyYy1NMXA3MjZuWHN0X1FHSi1aZHdmdDhoSmQ3UXRSOWswQVRramFXdXpmcDJGU25BbkFzM1FvUHVraUdQcWw4SzMtRHlwMmN2QndIRGRaa0d6dElRTXJzZm9jNnZReGZBbVV0aC1ZdHY3cTIwR1ZVUHlhR1VRVkF6Rk9ZaEk?oc=5)
 
 2026-12-14 <span class="news-indication-tag">أورام</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxONGs4VDBzNnE1cm84eUx1elFlMFQ4RUZWSENUbjRNV0RWZXktNHpBdXJqZkJuOVdlS3pMaC1mT0k5bFlwNUN6eENqdDJVdkg1ajhXTm10STFlUVhueFdMV0tvMVZ6eHNWZVdORHlLNE5SVlQ3MFlFaWd6ZXN6MFZZajY5UU5BUjJvTU9GS0pGMTl1dEk2T2hHbDQ2bm1nRXh0dk5oNC1SQklVM1hEb1lMX1JFazJRSV81WlREbk8xdTNtTnJRclVwRGJEcFo1RDd2aHI1bHMzbGFjemlVUlprdHUyUzVBMThJcTh4dHYxV3JBOXBucU9IOFk0b2MySlVkbVdUSDhXZk9PY185UnR4dFhHWllCWmp1X3Q2X3BfWHJvbUVmMHBHRVlKa0RTaXk4ZTdEbHhqb3ZvaXZsellfdEtSbWRfX2xnZDlRb0RGX2NKVktnSTNTNWVmblhuaTIwS0lLRFpCVnhDUFl0VnZjak9VVVkwcTVUU0tvNGQ5LWRtVjlMTFh3VWJaMEYxRTRqejVXd3lDeWFEQUJjcEJ4T0Z5OVIyUzJnVHNVUklObTNrNWh0Z254M2xwak9tbnJrUGdQbzNORWdaXzRSbnN4MUh1S0dCcDk3U2dLWU5CWWJham5mQ1HSAeADQVVfeXFMTTZEN2lqQUdyUXpVLXFycjlla0JsSGpsTWdVMjVtTXNQdFlDM3NnNnBjZE9UWmNramlhQl9OOWJ4RFhBMHJXNDl5S2hEa21Xbk9KT1BRY3YyX1Q2Vkw0Mlk2UWFjZVpObGFvYTNmQU5kMWFTX2VYU09aMGM5ajNkNV9LaGNKTm9faEJISExKdkI2cXZZQy1RbTZTcWo3NzlxUGFHNG04NFRzN29wMlpTNk1wbkl1TnpHTEUtTWZlaG1lOHVVTURmYVljS01NQUNBbS1CZGFkSVd5Q1R4VGcwTnR0YlNETTZXM1YzTHlra1BSZE9Yb2RZZjBycmU2ZlNLS1dKTEp3aFYzQmVxaWhqRi0xZXAtUE9qV0NTTVZmVGNLX2VSWWpzOWtJamNVdks1NkVKeVFyUDFKMjhpU01KWHI0Vk42X0psR0NDQTV2al9DY0JXZVRjR3dOOWpYOXU1QVJSbHNpblNMNktHOFRGM1ZoVC1uRWRqZHFJS0VsMTVBQlQtaVFkejc4OE9UaVd5QTVjWkZzZ19lb1psdkNkTUhnalY0TXhXX0tvZWRBTVhDQnpmYjNJRDY2RTRlRnNYd1loblhBbElUelJsMzRReTRlRGFQQjJKRmJ1cWx3M3M2?oc=5)
-
----
-
-### [أداة ذكاء اصطناعي من كامبريدج تكتشف كل حالات سرطان الكلى في تجربة](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3dktLclBKaE93YVBPY2dNR3FIdFZ2ZURYM2VINk1HUDJPV05BejUzQk5HTWVXTFp0eGhpUDNGWTYya2p1bkkxTWN1YzVnWFY0eUVhVG85aVFfVW45?oc=5)
-
-2026-12-07 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
-
-المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3dktLclBKaE93YVBPY2dNR3FIdFZ2ZURYM2VINk1HUDJPV05BejUzQk5HTWVXTFp0eGhpUDNGWTYya2p1bkkxTWN1YzVnWFY0eUVhVG85aVFfVW45?oc=5)
 
 ---
 

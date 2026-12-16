@@ -92,6 +92,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [بحة الصوت وصعوبة البلع قد تشير إلى سرطان الغدة الدرقية](https://news.google.com/rss/articles/CBMiREFVX3lxTE1WanZzX1hkRVU0QUNDdVA2RGJsWHVKY3lVZW94RmZFZV9GYS1xWk13OVRpZjk4MWNpekVraVBGYjF0bGUz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1WanZzX1hkRVU0QUNDdVA2RGJsWHVKY3lVZW94RmZFZV9GYS1xWk13OVRpZjk4MWNpekVraVBGYjF0bGUz?oc=5)
+
+---
+
 ### [صحة النجف تستحّدث عيادتين للكشف المبكّر عن أورام الثدي](https://news.google.com/rss/articles/CBMixAJBVV95cUxPVGNrbUV6UklqMmQweG9pNUROTGFwdWJPTkZCSFBJNDVNejk4STRvZDVhcHg0UUJFOUl3SVlNV3NKZTlNWElqaFczSnRVdm1yVXR1WXZQMUNCQXB3ZEVReFZONlZGblo3VDB3LWxXMmE1SkR1OWR6VlIxUERfRVlCbjY2MTBkX2F6TFFYZVlWRWtHQnJSWGRPR0NQdTRCNEVjZ3VWT0xYSGRjVzRtYmNXaEZrd2RCendBWmxHd01IeFFadjFBYVgyYy1NMXA3MjZuWHN0X1FHSi1aZHdmdDhoSmQ3UXRSOWswQVRramFXdXpmcDJGU25BbkFzM1FvUHVraUdQcWw4SzMtRHlwMmN2QndIRGRaa0d6dElRTXJzZm9jNnZReGZBbVV0aC1ZdHY3cTIwR1ZVUHlhR1VRVkF6Rk9ZaEk?oc=5)
 
 2026-12-14 <span class="news-indication-tag">أورام</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
 
 المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3dktLclBKaE93YVBPY2dNR3FIdFZ2ZURYM2VINk1HUDJPV05BejUzQk5HTWVXTFp0eGhpUDNGWTYya2p1bkkxTWN1YzVnWFY0eUVhVG85aVFfVW45?oc=5)
-
----
-
-### [ذكاء اصطناعي يكتشف سرطان الكلى في تجربة بريطانية - مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNa0FTcURramhjbk5rcGFzYzkzYkJ0Q0NpNVRBZGNKUVY5WVhPZkNLV0ZEdGtDSDBWNjBPUm92S0FPYS10dUNqMy00V3puUmxRamxOenNhTk54STdnSmt6Qk1TakdGbGh3LTM5SFZNbmhaYXFYell4aExGUUNoSWIwenJGeFJ2N0REcko1eUhGVmRsem5KU3l1Wm1mbnlfMHI5bDVBa0x1VjVxc09mQzdVUElEMWZqOFVYNXJ5dGpGNmhkbEhRUGhNRlZucy00NXhpclBydm1CRFZzVW9reUg2N3VhY3VQdGw2TkhqSmpzMGhnR3ZDTnpsNjFLVlBvcXlvbGg2ZzNRZzZHQVBaQVJ5dzF4aFE2Z3o0VDJDdGtaNkt4bDVnejZ1T05reWdleGRUZFNJal8ycXlLZ1hKUkRkSQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «ساركوما إوينغ (Ewing sarcoma)» (L2)</span>
-
-المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNa0FTcURramhjbk5rcGFzYzkzYkJ0Q0NpNVRBZGNKUVY5WVhPZkNLV0ZEdGtDSDBWNjBPUm92S0FPYS10dUNqMy00V3puUmxRamxOenNhTk54STdnSmt6Qk1TakdGbGh3LTM5SFZNbmhaYXFYell4aExGUUNoSWIwenJGeFJ2N0REcko1eUhGVmRsem5KU3l1Wm1mbnlfMHI5bDVBa0x1VjVxc09mQzdVUElEMWZqOFVYNXJ5dGpGNmhkbEhRUGhNRlZucy00NXhpclBydm1CRFZzVW9reUg2N3VhY3VQdGw2TkhqSmpzMGhnR3ZDTnpsNjFLVlBvcXlvbGg2ZzNRZzZHQVBaQVJ5dzF4aFE2Z3o0VDJDdGtaNkt4bDVnejZ1T05reWdleGRUZFNJal8ycXlLZ1hKUkRkSQ?oc=5)
 
 ---
 
