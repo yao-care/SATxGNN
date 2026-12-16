@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Paroxetine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Paroxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Paroxetine؟">
-يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>27 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (25)
+## أخبار ذات صلة (27)
+
+### [استمرار الخوف بعد زوال الخطر.. دراسة تكشف اختلافات في النشاط العصبي للدماغ لدى مرضى القلق](https://news.google.com/rss/articles/CBMiREFVX3lxTFBuLWFsdElqUWpNcWN2Yi1FVmM5WmpIQ091QjhxZU82YTBYQzBoaEdYdVF5VUxmOW9lT2l5WmV0R1pPeWFm?oc=5)
+
+2026-12-15 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTFBuLWFsdElqUWpNcWN2Yi1FVmM5WmpIQ091QjhxZU82YTBYQzBoaEdYdVF5VUxmOW9lT2l5WmV0R1pPeWFm?oc=5)
+
+---
 
 ### [سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية](https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5)
 
@@ -65,6 +75,16 @@ last_modified_at: 2026-12-15
 
 ---
 
+### [العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">الاكتئاب</span> <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية; “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
+
+---
+
 ### [بخاخ أنفي مستوحى من إفرازات الضفادع يخفف الاكتئاب لثمانية أسابيع - اندبندنت عربية](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRzFCWTJ0UWFFcHJST2hNcnU5bHl2U1JIQWJ6MFE1VHZHblY5R0NaR1Z0a2RINEwyQTd3ckU5UUJtbmdCNXA0Q0lVeGZ6MjVGajVRRTUxZVp2Qmpqc0ZTb2NlTTlPWjdUVUxhOEd0LUowU2NYelVqcndqeGlGbkVHa0pDZXhKZzIzcVNBUXB6YVVpVWpUOTZxM1pCdVV1X2Qya21rR1FDajlYbVNEakFiVGpxZTFfTmZHMzItZ0FmZV9LaFlmXzgtaTcyMU94VVZyXy1LMlVZZW1vbVF2VmlrTFZma1hsMDBvMEowSkxLRk5MX2d3T2JMbFdDMUk5QXQwMXdWTEtZWS0ySW1qOURZTkF2RUZlcFBhZy1LeGVsX1I4LWJQRGhvNmRvZVZkd0tvUUxQYVl1ZmxtSUlaU1hEbDBKQVV0RFlv?oc=5)
 
 2026-12-10 <span class="news-indication-tag">الاكتئاب</span>
@@ -72,16 +92,6 @@ last_modified_at: 2026-12-15
 <span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [اندبندنت عربية](https://news.google.com/rss/articles/CBMiyAJBVV95cUxPRzFCWTJ0UWFFcHJST2hNcnU5bHl2U1JIQWJ6MFE1VHZHblY5R0NaR1Z0a2RINEwyQTd3ckU5UUJtbmdCNXA0Q0lVeGZ6MjVGajVRRTUxZVp2Qmpqc0ZTb2NlTTlPWjdUVUxhOEd0LUowU2NYelVqcndqeGlGbkVHa0pDZXhKZzIzcVNBUXB6YVVpVWpUOTZxM1pCdVV1X2Qya21rR1FDajlYbVNEakFiVGpxZTFfTmZHMzItZ0FmZV9LaFlmXzgtaTcyMU94VVZyXy1LMlVZZW1vbVF2VmlrTFZma1hsMDBvMEowSkxLRk5MX2d3T2JMbFdDMUk5QXQwMXdWTEtZWS0ySW1qOURZTkF2RUZlcFBhZy1LeGVsX1I4LWJQRGhvNmRvZVZkd0tvUUxQYVl1ZmxtSUlaU1hEbDBKQVV0RFlv?oc=5)
-
----
-
-### [العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">الاكتئاب</span> <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية; “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
 
 ---
 
@@ -142,6 +152,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KNnhXTjJiQjk0eVlTZWEyUGU5Uk1CblQ0WWFDclRxZUhjT3N2VVBhYnp4c2tDcFBpSURkSFhhNjVESnNqb0Zj?oc=5)
+
+---
+
+### [دراسة في مستشفيين أردنيين تكشف العلاقة بين القلق والقولون العصبي.. نتائج لافتة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51X3VTbWtQN0NyMWtXX1J1TUxSdXh5S3JtbXp4QkgycEZ6TkVfVERNZXRMQlFaN0hUZW5sMXMyZkRFelVDaWlxc1czdHdvSl9WMXo4?oc=5)
+
+2026-12-09 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51X3VTbWtQN0NyMWtXX1J1TUxSdXh5S3JtbXp4QkgycEZ6TkVfVERNZXRMQlFaN0hUZW5sMXMyZkRFelVDaWlxc1czdHdvSl9WMXo4?oc=5)
 
 ---
 

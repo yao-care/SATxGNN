@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية عن ارتفاع ضغط الدم (hypertension). 3 خبرًا، 14 من الأدوية ذات الصلة."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن ارتفاع ضغط الدم (hypertension)

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Orlistat. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Orlistat؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (14)
 
 ### ["أسترازينيكا" تستحوذ على شركة متخصصة في أدوية السمنة - اندبندنت عربية](https://news.google.com/rss/articles/CBMi1ANBVV95cUxOcVpxSnVtSTN5Y180ZEhEM2Uwd1NsVHl0WWhHTUF0QlhQWmYzQjNEZmxHQkRZa3dNRFMwS2NSYkJlalQ2c1dvX1B2ejREbDI2ZThZSS14Mlpua28yOTJCYkJqWmRIOHJXSy1qZnVDRjRTTnNLMEJrUXhNYWtMeHhLTHBPaXpJdDBjMjVveVM5cDJUeVZmSU5PcDZtZ29xbnNLTEVRbGVxdmpYVjg3M0w4Mi1WS2p3Q3NOUFJILXZOZlQ5aUkxcXBYYjdraTJxcGUtd1hvNFY5VFBwSDdjOXoyRjM1RDI5Nk5GLW0tc3M1bWdKaHJOSDVPRUZIQXB4YmlJVzBWREVQYm5jSmlQcnRaWHM4OWVDSlliNE1nTm9fdW16VmRqRzBOSGo3MzM0Q2NFVXRoSXJPTnBDa1RFUGFmSUNFUTZweVJnZU5IRENpUmFrd2lsbko3SzlHN1QtcDc1SEdlUTNnMV9iLTN4U0VLbjVGS2tHVVFoWnlGRVZXMDljTzdiMk1MSHdGSW9KNXB3U01hcDI5VlJEcWpValFULTZkMnRMQnFZdm5uc05NNWRGMjFjc3RhV2M4bTFEUHlTQThIWFhGQlZaMENyaDQxTWJzdEk?oc=5)
 
@@ -62,6 +62,16 @@ last_modified_at: 2026-12-15
 <span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [موقع 24](https://news.google.com/rss/articles/CBMi1wNBVV95cUxPT0ExMm9oVDZ3dHlyQ0tKZkNnTmp5MmJhLTFaUHpYNzlxLUtyQ094bVpwVHh2Y1oyNG5jdmdNWFVMVENLZmlkRDYzV1ZBSE9qUUlpX1ZQcDhpckVBTm12bG9tMElsR18tenh6Mnd1dGhLUkxNQURDTmxYWjNqWHJ6LVVMSkEwTW13OVlYYmJvdVpQRXJBTGJuenFFQlhuTWdyUHJJdVFHYTZuWEF3Zm55Y1I4TXoxay1ZQWZ5cXNPNE1uY24tZUZmeG5IZG5GUGJkWl85bXQ5c1Jtd3RkLVMxSFBTcEJqbXZXeEFIb1RVVVpsekNtR2ZWbG13VHJ6VDU3R0staTJuQ19sMkU1X2hXZWxfanhlUHl3UDI2RVhTdDczdmpvR29WenVjSmEyZWp1b2M4U0FQMWFJUjVXQ1VjdFVrdWs2T2JzZzZiM1RkUkFaZXhNREZOWFllWUtsRU5RMkNXVk9UYlNEYlNNbnFGUUdqc1hyWkMxVmxna3hpTHlqODlKek9rMFpPdzNPLVA5bjBUVkRuUnMwNTl2N3pLdnJLRWYwVmFDbWdqcGdNdm5PYkU4aGQzdUhldDVkclVHc3EyRVpuRUdpenVETzV1akx4Z2twM1U?oc=5)
+
+---
+
+### [باحثون يؤكدون: الامتناع عن السكر لا يعالج السرطان بل يزيد خطر السمنة](https://news.google.com/rss/articles/CBMiREFVX3lxTE1sX01KaU1haGo3U0ZmNXZDQ3RmSEFfR2NWN3FhN3dpa2lQa044bThKYjRKOXA4bW56VFhySGhmSHdsenY1?oc=5)
+
+2026-12-13 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1sX01KaU1haGo3U0ZmNXZDQ3RmSEFfR2NWN3FhN3dpa2lQa044bThKYjRKOXA4bW56VFhySGhmSHdsenY1?oc=5)
 
 ---
 
