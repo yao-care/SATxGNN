@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Esketamine؟">
-يوجد حاليًا <strong>20 خبرًا</strong> عن <strong>Esketamine</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Esketamine</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (20)
+## أخبار ذات صلة (21)
+
+### [متحور كورونا الجديد «بيرجو» يثير القلق.. هل تتراجع فاعلية المناعة السابقة أمامه؟ - مقالات نيوز -](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qRXB6d195UUh4amNvMDhMZWtKOHRjQUNaY0hCUmhZOFhuTFdGVkxQOENiOElUOGRmTkhtbXNPS28?oc=5)
+
+2026-12-16 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [مقالات نيوز -](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qRXB6d195UUh4amNvMDhMZWtKOHRjQUNaY0hCUmhZOFhuTFdGVkxQOENiOElUOGRmTkhtbXNPS28?oc=5)
+
+---
 
 ### [استمرار الخوف بعد زوال الخطر.. دراسة تكشف اختلافات في النشاط العصبي للدماغ لدى مرضى القلق](https://news.google.com/rss/articles/CBMiREFVX3lxTFBuLWFsdElqUWpNcWN2Yi1FVmM5WmpIQ091QjhxZU82YTBYQzBoaEdYdVF5VUxmOW9lT2l5WmV0R1pPeWFm?oc=5)
 

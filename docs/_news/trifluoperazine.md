@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Trifluoperazine؟">
-يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Trifluoperazine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>24 خبرًا</strong> عن <strong>Trifluoperazine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/trifluoperazine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (23)
+## أخبار ذات صلة (24)
+
+### [متحور كورونا الجديد «بيرجو» يثير القلق.. هل تتراجع فاعلية المناعة السابقة أمامه؟ - مقالات نيوز -](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qRXB6d195UUh4amNvMDhMZWtKOHRjQUNaY0hCUmhZOFhuTFdGVkxQOENiOElUOGRmTkhtbXNPS28?oc=5)
+
+2026-12-16 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [مقالات نيوز -](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qRXB6d195UUh4amNvMDhMZWtKOHRjQUNaY0hCUmhZOFhuTFdGVkxQOENiOElUOGRmTkhtbXNPS28?oc=5)
+
+---
 
 ### [استمرار الخوف بعد زوال الخطر.. دراسة تكشف اختلافات في النشاط العصبي للدماغ لدى مرضى القلق](https://news.google.com/rss/articles/CBMiREFVX3lxTFBuLWFsdElqUWpNcWN2Yi1FVmM5WmpIQ091QjhxZU82YTBYQzBoaEdYdVF5VUxmOW9lT2l5WmV0R1pPeWFm?oc=5)
 

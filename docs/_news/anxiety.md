@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن القلق (anxiety)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن القلق (anxiety). 20 خبرًا، 11 من الأدوية ذات الصلة."
+description: "أخبار صحية عن القلق (anxiety). 21 خبرًا، 11 من الأدوية ذات الصلة."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ القلق (anxiety)؟">
-يوجد حاليًا <strong>20 خبرًا</strong> عن <strong>القلق (anxiety)</strong> و11 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>القلق (anxiety)</strong> و11 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## أخبار ذات صلة (20)
+## أخبار ذات صلة (21)
+
+### [متحور كورونا الجديد «بيرجو» يثير القلق.. هل تتراجع فاعلية المناعة السابقة أمامه؟ - مقالات نيوز -](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qRXB6d195UUh4amNvMDhMZWtKOHRjQUNaY0hCUmhZOFhuTFdGVkxQOENiOElUOGRmTkhtbXNPS28?oc=5)
+
+2026-12-16
+
+المصدر: [مقالات نيوز -](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qRXB6d195UUh4amNvMDhMZWtKOHRjQUNaY0hCUmhZOFhuTFdGVkxQOENiOElUOGRmTkhtbXNPS28?oc=5)
+
+---
 
 ### [استمرار الخوف بعد زوال الخطر.. دراسة تكشف اختلافات في النشاط العصبي للدماغ لدى مرضى القلق](https://news.google.com/rss/articles/CBMiREFVX3lxTFBuLWFsdElqUWpNcWN2Yi1FVmM5WmpIQ091QjhxZU82YTBYQzBoaEdYdVF5VUxmOW9lT2l5WmV0R1pPeWFm?oc=5)
 

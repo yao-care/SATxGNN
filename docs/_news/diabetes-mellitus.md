@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن السكري (diabetes mellitus)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السكري (diabetes mellitus). 47 خبرًا، 8 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السكري (diabetes mellitus). 48 خبرًا، 8 من الأدوية ذات الصلة."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-16
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السكري (diabetes mellitus)؟">
-يوجد حاليًا <strong>47 خبرًا</strong> عن <strong>السكري (diabetes mellitus)</strong> و8 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>48 خبرًا</strong> عن <strong>السكري (diabetes mellitus)</strong> و8 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## أخبار ذات صلة (47)
+## أخبار ذات صلة (48)
+
+### [أبحاث سعودية: 15.5% من مرضى السكري سجلوا سكر تراكمي أقل من 7%](https://news.google.com/rss/articles/CBMiREFVX3lxTE5kVExNd2lyVTFEYWhYVmxQa2dneFVBTXVqdEJfekVndDE5RENza2ZJT3h1OHdWTW9pNm1DMDBwZjI0d3R4?oc=5)
+
+2026-12-16
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5kVExNd2lyVTFEYWhYVmxQa2dneFVBTXVqdEJfekVndDE5RENza2ZJT3h1OHdWTW9pNm1DMDBwZjI0d3R4?oc=5)
+
+---
 
 ### [تحذير لمرضى السكري من تناول عصير القرع المر مع الأدوية - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VaGFra3VCUDUzeUc5VDNmUF9JUkdZbU1zamZzbG5OYTJUYTQ0dzdLalRXLTVGVnYwMkhxVDVjVkRocmZBbUt3Z1N1OEREa2tM?oc=5)
 

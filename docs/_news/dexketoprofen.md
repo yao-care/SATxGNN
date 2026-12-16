@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Dexketoprofen. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Dexketoprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Dexketoprofen؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Dexketoprofen</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Dexketoprofen</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
+
+### [الفيبروميالجيا...حين يبالغ الجهاز العصبي في قراءة الألم](https://news.google.com/rss/articles/CBMiygNBVV95cUxPM3JmczdtOU44emNfWTRlUFM5YTFHbTVkb0diTGFmc2QzY1ZUYjY5SF9LYW5rMEQtdG9OZkVwZnl1WWhOSUZ2U3NCRlg5UnlUMkI2WnIwNTNMdW1uVUxiUVZyMDRDUi10OWc1Mm1mV1JLTnF5UlM4R0IxcWpJbTlNckRoMl9NdjdlbnRzNFFGSndPSmhsS0QtREd2b0lvNnpxOWFFRWU2MVdiSklGcU1ZbXVCMG9EblF4TkptQTk0SFM4dVd4YjVXamhNN2dqMkc1WC1NMmxaSVBxMHFRQ2dmTUg5N1BTSjYxQkJuVFcwRHd4UXk0WWZITDlGa3JpdnBNRXRsYTlrR280by1vOTFOeW92NU41XzJCcUtpaF9HUDdjOERianJmcW9ueVVJUmRhQTNRQUZlZU1LZDAydlJQY2NxNkNFLU10WGE2Y3VKN3puOTBlTEsxRUt2M1lmQ0RudEhrWHVrcm5aYjNSZFVFQ0ZaZEFmRFRrN2JydUZMUlpPRDZ6TWhPSHdQZ0FmQm0zZm5aWTZIT0Y4U0x0eGRtMXVBZ282SmxBTU95OWFYbG9BS29oUmxEVzNVT2tSd2xDVHRlSm1ZT0tmUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الفيبروميالجيا</span>
+
+<span class="news-basis">الصلة: “الفيبروميالجيا” → داعي الاستعمال المتوقع «الألم العضلي الليفي (fibromyalgia)» (L5)</span>
+
+المصدر: [annahar.com](https://news.google.com/rss/articles/CBMiygNBVV95cUxPM3JmczdtOU44emNfWTRlUFM5YTFHbTVkb0diTGFmc2QzY1ZUYjY5SF9LYW5rMEQtdG9OZkVwZnl1WWhOSUZ2U3NCRlg5UnlUMkI2WnIwNTNMdW1uVUxiUVZyMDRDUi10OWc1Mm1mV1JLTnF5UlM4R0IxcWpJbTlNckRoMl9NdjdlbnRzNFFGSndPSmhsS0QtREd2b0lvNnpxOWFFRWU2MVdiSklGcU1ZbXVCMG9EblF4TkptQTk0SFM4dVd4YjVXamhNN2dqMkc1WC1NMmxaSVBxMHFRQ2dmTUg5N1BTSjYxQkJuVFcwRHd4UXk0WWZITDlGa3JpdnBNRXRsYTlrR280by1vOTFOeW92NU41XzJCcUtpaF9HUDdjOERianJmcW9ueVVJUmRhQTNRQUZlZU1LZDAydlJQY2NxNkNFLU10WGE2Y3VKN3puOTBlTEsxRUt2M1lmQ0RudEhrWHVrcm5aYjNSZFVFQ0ZaZEFmRFRrN2JydUZMUlpPRDZ6TWhPSHdQZ0FmQm0zZm5aWTZIT0Y4U0x0eGRtMXVBZ282SmxBTU95OWFYbG9BS29oUmxEVzNVT2tSd2xDVHRlSm1ZT0tmUQ?oc=5)
+
+---
 
 ### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
 

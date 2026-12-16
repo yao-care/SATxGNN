@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Sevoflurane. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Sevoflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Sevoflurane؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Sevoflurane</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Sevoflurane</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
+
+### [الفيبروميالجيا...حين يبالغ الجهاز العصبي في قراءة الألم](https://news.google.com/rss/articles/CBMiygNBVV95cUxPM3JmczdtOU44emNfWTRlUFM5YTFHbTVkb0diTGFmc2QzY1ZUYjY5SF9LYW5rMEQtdG9OZkVwZnl1WWhOSUZ2U3NCRlg5UnlUMkI2WnIwNTNMdW1uVUxiUVZyMDRDUi10OWc1Mm1mV1JLTnF5UlM4R0IxcWpJbTlNckRoMl9NdjdlbnRzNFFGSndPSmhsS0QtREd2b0lvNnpxOWFFRWU2MVdiSklGcU1ZbXVCMG9EblF4TkptQTk0SFM4dVd4YjVXamhNN2dqMkc1WC1NMmxaSVBxMHFRQ2dmTUg5N1BTSjYxQkJuVFcwRHd4UXk0WWZITDlGa3JpdnBNRXRsYTlrR280by1vOTFOeW92NU41XzJCcUtpaF9HUDdjOERianJmcW9ueVVJUmRhQTNRQUZlZU1LZDAydlJQY2NxNkNFLU10WGE2Y3VKN3puOTBlTEsxRUt2M1lmQ0RudEhrWHVrcm5aYjNSZFVFQ0ZaZEFmRFRrN2JydUZMUlpPRDZ6TWhPSHdQZ0FmQm0zZm5aWTZIT0Y4U0x0eGRtMXVBZ282SmxBTU95OWFYbG9BS29oUmxEVzNVT2tSd2xDVHRlSm1ZT0tmUQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الفيبروميالجيا</span>
+
+<span class="news-basis">الصلة: “الفيبروميالجيا” → داعي الاستعمال المتوقع «الألم العضلي الليفي (fibromyalgia)» (L5)</span>
+
+المصدر: [annahar.com](https://news.google.com/rss/articles/CBMiygNBVV95cUxPM3JmczdtOU44emNfWTRlUFM5YTFHbTVkb0diTGFmc2QzY1ZUYjY5SF9LYW5rMEQtdG9OZkVwZnl1WWhOSUZ2U3NCRlg5UnlUMkI2WnIwNTNMdW1uVUxiUVZyMDRDUi10OWc1Mm1mV1JLTnF5UlM4R0IxcWpJbTlNckRoMl9NdjdlbnRzNFFGSndPSmhsS0QtREd2b0lvNnpxOWFFRWU2MVdiSklGcU1ZbXVCMG9EblF4TkptQTk0SFM4dVd4YjVXamhNN2dqMkc1WC1NMmxaSVBxMHFRQ2dmTUg5N1BTSjYxQkJuVFcwRHd4UXk0WWZITDlGa3JpdnBNRXRsYTlrR280by1vOTFOeW92NU41XzJCcUtpaF9HUDdjOERianJmcW9ueVVJUmRhQTNRQUZlZU1LZDAydlJQY2NxNkNFLU10WGE2Y3VKN3puOTBlTEsxRUt2M1lmQ0RudEhrWHVrcm5aYjNSZFVFQ0ZaZEFmRFRrN2JydUZMUlpPRDZ6TWhPSHdQZ0FmQm0zZm5aWTZIT0Y4U0x0eGRtMXVBZ282SmxBTU95OWFYbG9BS29oUmxEVzNVT2tSd2xDVHRlSm1ZT0tmUQ?oc=5)
+
+---
 
 ### [محافظ الدرعية يستقبل سفير مملكة البحرين لدى المملكة العربية السعودية الشقيقة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
 
