@@ -1,7 +1,1720 @@
 {
-  "generated": "2026-12-17T02:34:00.541400+00:00",
-  "count": 515,
+  "generated": "2026-12-17T08:53:59.363384+00:00",
+  "count": 524,
   "news": [
+    {
+      "id": "a73d9b6f5a45",
+      "title": "بالفيديو: استشاري أورام يكشف عن علاج مناعي جديد لسرطان القولون والمستقيم.. ويوضح الفئات المستفيدة - صحيفة المرصد",
+      "published": "2026-12-17T05:00:07+00:00",
+      "sources": [
+        {
+          "name": "صحيفة المرصد",
+          "link": "https://news.google.com/rss/articles/CBMivwZBVV95cUxPcDJTUEIySlJNNFc4YklkeXNLa1dJWmF5eF81X1NLcTFYQlhFdHVpaXdRWFRWM2ZFTVNnZ3REdHE2SWZFdGNhUmh5NGxBUndLemJaUXRvNHpxZUVmNlBHNnpTYUp4QkNWcjNCR2F3NzBNM0cwSDVReVgyVjFwMlVWcU84SVlZcE5YRzZnWTZoanh3YkVJbzFYVDBHZ1NQWGdLRDBRUEo4OVdTT1NCTEdLZ294U2Uxd2tZRGJ4Ql9vbjNSd0lmMHpybV9Yb0RGNDc3U1lOencxQnVaX0xza05nSy1INF9USzlzejdYYWhHdS1aOHB1NzJnMHZrckxMcEp1XzFCR3FGdFpzc2dGRkdGc1J3dGZjRHJDdWlvMGRuWGs5RVdITnVyVXZxc0I3T0w5WWptY2ZocHlNNm4zZHA1Qml1OXZ0dng2bHlPR2hNbDAyV1JVME43bXJkRzJVY3lFN3ZXZFV0eWpTZjdxa1RISTFRM1dNTkFIa1JyZGRObE12X1F3VkZGdUdzZmZBVEhxVVMyS0k5SmR4dnhTOVhYb0lxam1nYW5JRWZvVnR0WU8tZ0hFWmhnZUpUOW9zaVhWOW1YYkhCUTlpSjIyRUtGWVc3WUN0eWNpZGIwWmpHdUdtTlpneS1qeUFDMGllZ3RLRUxSWUtGVUN2SXFtamNqcXRkRWlCQ255Z050bHdySjB4cWlIY3BOdUZ6ekhfR2xyT1RabnZUaEhybFFEZGdicGgtdlZNb3dJLXZuSUJLUkY0MnY2R1p0S1F5Z1JDRVFTMWl5cmNzWUk1UWhyR0FJblk3WHlUSlR1ay05MjktR3NvN2J1RkxuYnh3bWFNQTRlQzY3TWdMOTlyN2txZlBid0lTMVdyTDQwX3V6WnRuNjNqVG5vZWRmWnBuQVVac08xdGhmbFp3SzR3WlZ6cjRiOFp6TUhWRkZfVHNyZ2NQYnFWd25SNlFqT0RyQVgtR01ITmtCZFVXOHI2VVliUEo4M28yY2t5MTNoaWxldF9pc2FqZXByWktTajc0VldrM053ZVZQdHVTaU1jM1BPbDdGUTdOZVpQLWhHRkZ4NFhGcEExNlpXT2pmNGJ4cElMV3M?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "أورام",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbb379272f62",
+      "title": "جراحات السمنة تحقق فقداناً أكبر للوزن من أدوية التخسيس – واتس المملكة",
+      "published": "2026-12-17T01:35:00+00:00",
+      "sources": [
+        {
+          "name": "Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE53SnVLOUR2Y2g4WnRzQS1vTlZFem11UXhjNnN4MGtBRnZXQUJqMEo5QlhyNHlVcGhvVUpj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "eea939176532",
+      "title": "تعافي فؤاد الصحابي من سرطان البنكرياس بعد رحلة علاج طويلة",
+      "published": "2026-12-16T22:47:17+00:00",
+      "sources": [
+        {
+          "name": "Attasiaa",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNREpMN2lnUExkN0w1SnZkMi1LMzh3VFRBMGhoU0hObzk2WFFUNVFkbThZT2M2bnN5R1BaWnVuUG5RTXNCZ2pHVUExNDhfRXdtNjVvOFV3UHFFRnktUzYyR0tvS3h5a3gtSlZLS05tRnRtUEs0SGZTeTd4bjB6SkdGZmo3NlpBMUwtM2ZMOTV4VlNLbGxmVjJwbk9UbUVGZlRKOXdORzB0UmpFM3g1UkJneVJYOFNBUTNqOXlSNmd5OHdCdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea5ebcf25792",
+      "title": "الصحابي يتعافى من سرطان البنكرياس",
+      "published": "2026-12-16T22:24:59+00:00",
+      "sources": [
+        {
+          "name": "Hespress",
+          "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQT09KMkJ6SmZaUDBCR1VkM2t1REF3ZTdnRWd0OU4tM1VZMTVHM3Q4STYzbnNKRkxjQ0Q0R0prQWk2anVDNHVUUDJSeVJaNldTaE5jSW12b2h2M1JRbVVTdzZuVkswVUJvVmFpTGtFY2dySXIwUDZOYUY1LTRRRkVwakw1bkdjLUxMQTBiSy1hTzlSb2xJWXBlemxKQ1B0UXF2cW1SSEVPN0lJUktkYVRRTDBrUUt0b1JMaV9IdVFsRHRhX3hLQm1Hd1BPT1lVUDNvTVJkWl81OElJdkV6bFZBSERNTTRnUTFwSy1HeVhpUzhsdEdlWHBGUXhIeVVkaXRuSjNFQWpQWXBsYmVneFJXRzQ5WWFsVTI5THJpRTcxNWpoYmowdkREQ1E2dnNrZEJ0aXp3UzFpYnhiZlFo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "998cb7ae5c17",
+      "title": "تحذير لمرضى السكري من تناول عصير القرع المر مع الأدوية - إرم نيوز",
+      "published": "2026-12-16T18:10:02+00:00",
+      "sources": [
+        {
+          "name": "إرم نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VaGFra3VCUDUzeUc5VDNmUF9JUkdZbU1zamZzbG5OYTJUYTQ0dzdLalRXLTVGVnYwMkhxVDVjVkRocmZBbUt3Z1N1OEREa2tM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "3e2c699c1677",
+      "title": "الذكاء الاصطناعي يفتح باباً جديداً لاكتشاف سرطان الكلى من الأشعة دون صبغة",
+      "published": "2026-12-16T14:44:25+00:00",
+      "sources": [
+        {
+          "name": "Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HbDRSLWptUDhrWWdJT1V2SXFMa0hnLWlONmRWM01ieDZGcEFpeWRtWDdkRWFWUWRTS1Z3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "سرطان الكلى",
+          "related_drugs": [
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f199c9bdd7dc",
+      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
+      "published": "2026-12-16T14:41:28+00:00",
+      "sources": [
+        {
+          "name": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e360e0670c0e",
+      "title": "الذكاء الاصطناعي يكتشف سرطان الكلى من صور الأشعة دون صبغة - إرم نيوز",
+      "published": "2026-12-16T12:56:30+00:00",
+      "sources": [
+        {
+          "name": "إرم نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wcGNlUkl1M2Q3NG52S2NMelppMWhSYmVEbGQ0OTBHYVQ5bVBJc3QxYzVXZ3pHbkRDbHZ5amU4QkR6VHNZdjZYNUFOd0xJZFhxQTh6VG5FbC1kcGVSSDM0LXNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "سرطان الكلى",
+          "related_drugs": [
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0141b605c069",
+      "title": "هل يمكن رصد سرطان الدم قبل ظهوره بسنوات؟",
+      "published": "2026-12-16T09:54:16+00:00",
+      "sources": [
+        {
+          "name": "ElBilad",
+          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQVC1pS2JqR25HQ2hTNm9xRnhjVjNSRUFZa0NXLW9ySFptakZyMld5a012YlR0NjNSU0otU0Mya1V5XzVIekdxZ1dTMURJVFJpbkhJSTA4cEk2eWdyMG9IMEFITnFYLWQ4VFJqaGxJemZ4UDJnaXR2UG1NOHF5bEd1V0x3ZXlZcEpnNE9Xa1dsajI5alBlWWgzY2YxcGtZdjctREhsN0ZhalltVmg2WEJVYVpwUTNjNUF2WnltVEpBRHRFX000ZDgtb29lQmJ0YUs1TmpYT2lsZi1mS1pjUUtpUWNKQzAwM1JEcWp3Y25ONDNObFBpXzhBMkVSMDl3eS1FSnRfVEViWENxRERrTXQ0LUF0cVBRR3FRT2NsOVF4bVZ1V0hja3p3UVhmdWl4UjVEaFdXYmZfVll4MVhSX2pGV2lvdFQtWWNSMm9Nc29YVklIS3ZzSkFBaUdwVE56dEU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7242c277dc79",
+      "title": "تطبيق تقنية متقدمة لعلاج أحد أنواع سرطان الجلد في \"الملك المؤسس\" - وكالة الانباء الاردنية",
+      "published": "2026-12-16T06:27:56+00:00",
+      "sources": [
+        {
+          "name": "وكالة الانباء الاردنية",
+          "link": "https://news.google.com/rss/articles/CBMigwRBVV95cUxQM0ZKbzZrTl9VVWRJUlRxd1FwTGRLQllqYTlyd1BzdndFTnZGN3pJZEw2TmRaTFlFNldGcDlQZnVCZzFjWWdDazFhdFljZXBsRXNEaTNyQ3AxMXFha21IMFBFVFdoVkhxbE1qeGVTTWN3bEkzckpyd1MwOXREQlRXZmhrRk11SGszbUFpVVhnX3JhNC1OTlJwVVBaVVlmZk5sZ1RBakpfQVpwcThwYlR4cnBGcWZMT2x1TVZpUmY1cTBzTG1kZDNQbkx0OU8wSkdUVXo0QkltTWN2RjkzMnZZN09fMlg5Nlc2YmZIbWxKMnJTM3ZBNmg5WGlHRVpsODFnc2RISDZiclhaLUpyeTExbllrQXhqUEJFWl9DY0lQTm8zWEU2U1ZGRFp3aEVaSVNYN3JEUGhORVVnUkIxdDgtelFaWmJLYy1SbjVSMVlUaGczZXdIUzlOM3FsVGgyUlJWM2JzNm1MLW1HQlZwMmxULXJCcGJiUTNoc0x5OTdBQl9PZFFQMUNsaU5sY0lEbGNuMEQwLTY4Xzl4ZU9GTC10b1RLNm1OSTROTkRUMHAzSlNYRDRsWUFINVR5RTg3MHNNVXhaUTNsSGJBbm53cVpnTGVNLUg3SmNnQ2owa01lOUtUdVVHdzVqVUtmMHN4dUFFYjV5T3FXd1N6TzRQcGstU0l3RQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48626ee21e24",
+      "title": "لقاح جديد لعلاج سرطان الجلد يدخل المرحلة الثالثة.. نتائج التجربة في 2028 - مقالات نيوز -",
+      "published": "2026-12-15T14:08:20+00:00",
+      "sources": [
+        {
+          "name": "مقالات نيوز -",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9MY2dfSUhHelJKaTRBaUg5YXM4Rm1OblROcGc5bFZ5MUJNaFNPa1gwZFU5dnFJVWRpSmlrSGJuNHU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ba130034ac13",
+      "title": "بريطانيا تبدأ تجربة لقاح جديد ضد سرطان الجلد على أول مريض - مانكيش نت",
+      "published": "2026-12-15T12:23:38+00:00",
+      "sources": [
+        {
+          "name": "مانكيش نت",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUkRJUS1ZR1pPTmE3bnMtanJnSWtPRGJ2TFhZbEdfNjUyeWVSdmR4R1BhbFVpTnVXTGI2cTZCWWlxN1RYZkdZeDV2RDVidXczbENMWDRRUDZ6TVhYaG9XRjdyQVNlcHZlSVdUZ2pDa3NmZ0VDN0dUdTF6UXl1OXFtZVdMVTczUGNKMUFTVkt0ZjQ3ZkpoVWtFelZqLVk0OERUZENRV0NXZTctNDJhV1lTaDJuRWRRaTVQc0xnU0F2VjZDd1U1Rkg1YW5La3FvVENLNFAtLTlVbGtIMjY2OHlWVFNKdEc0b29pOS11cGJQaGtvRW12eDZDbi16QjBpRkNldnJ4SXBqYkVRcW5qMkl0Tm1iTEtfX0l2aTJFUXFRVk5JLWM3bF9zcExNclQzMlRObjJOamwwUWZ1ZVlTVDBHZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "42ecc5876581",
+      "title": "اختبار على أول مريض.. بريطانيا تطلق تجربة لقاح جديد ضد سرطان الجلد - اليوم السابع",
+      "published": "2026-12-15T12:00:00+00:00",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQMG9uNDBMNS11YlFiUmJzNzBsX0hwQm9valQ0bkVFeTlPZzNjWkQwQ1d1ZnVHaTVQcV9kUzRDNEVpdUpMZ0pDcTJIQVZRblFaMzU5dWNoWE5hT2hXNGxiSkNxWE1OX2lQMW56V2xYdU9TWHhpWFlnLWpGZEI2QzB1MGNDejYtLVNkWG4tZXEySXpRaXBMb0F4REdKN1JwbDdUTWQ5b1I4TmtHYlVDd3dxeGlEQnJ1M1UxTVJLOUZfZkFDUHZCb1REZ2tNTHIzUTNsbWFZNWlUSTJqTmRmMWE0bEpUYzRrTlppSWNLZ1dKYmgwZW1Rd19UY2I0V3M1MC1DcW5rV3NieXBFeUNwWDl5Q01QR2JHWDJoa0todWxJY09wak9mODlzOFNRX1VCSVdaTWdyVTRocmhqZjNQbmZja2VkZ0Q5NldHbnNmdTl4TUJXQXpkRUU4RjVkMEFJQjgwTzNNT3JROXIxQUozenhlOF9xdlVRVVpGRDRfWnBIQlRZRTc2V3FjWUNJVmFISXQxeGhqNm5QYjZrc21mbWpXLWVKZ2VfZGNIWWtHb0k0ZFR1SEpYVjFXTzEwd2pwYUXSAboDQVVfeXFMUDluODdKcERxSFh5ZFd1Wkc3V2ZHa1FDaDdWRUtUQjZnbHZ1MFZ6MmUtd0prRW05bHQ1cDdKYWtpNm5SUGhuVUw5enFTeE1vN0R2eTQ3VFNzZ0NFdWMxWXlsMDBNMTB0T2RPZjNLY3hKRy1GbkQ0VzI5UTBZUTh3VlZVRXUwVlRqZE9QVWNkYVA0RFpaUG9LUjFpa01mWTBkMklteE1odzJKdDJFbWFOb1JTQWdONXRIZ1JmS3ZIQXJLbGZ0TExGWFd0TFZtVV84T3NWVFVLTGVwcHE4SXFQVjg0X29sZ1BrOFBfQ05wWmljNTg4cHR6M0wwZU5hZDNoSmxIWnJjWHFrRm9WNEJXOURaV0RRWWMwRmFHQW1ncUdXT3pTMC01Ui00QndoYk0yQ0ZBdWlHcE1TbUd3LXZIM1lhWFdSX01GMC05MXNnTjFVTkF4R1RKaVhzNmpZWnltM0JsdFN0M09JMFowbkY4Nllxa0ZvNTRxeHd1ODNXRTUyb09VYkowWnpIbDJKT2dpMmJkUDBzaHNoR0t2SVdfU3ZJOHMtQUpsajF0N3JLTXp1VHFyWlppTHdyUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7c9e0c03359",
+      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
+      "published": "2026-12-15T11:34:00+00:00",
+      "sources": [
+        {
+          "name": "العربية",
+          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f9920a5be1e6",
+      "title": "\"أسترازينيكا\" تستحوذ على شركة متخصصة في أدوية السمنة - اندبندنت عربية",
+      "published": "2026-12-15T11:11:08+00:00",
+      "sources": [
+        {
+          "name": "اندبندنت عربية",
+          "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOcVpxSnVtSTN5Y180ZEhEM2Uwd1NsVHl0WWhHTUF0QlhQWmYzQjNEZmxHQkRZa3dNRFMwS2NSYkJlalQ2c1dvX1B2ejREbDI2ZThZSS14Mlpua28yOTJCYkJqWmRIOHJXSy1qZnVDRjRTTnNLMEJrUXhNYWtMeHhLTHBPaXpJdDBjMjVveVM5cDJUeVZmSU5PcDZtZ29xbnNLTEVRbGVxdmpYVjg3M0w4Mi1WS2p3Q3NOUFJILXZOZlQ5aUkxcXBYYjdraTJxcGUtd1hvNFY5VFBwSDdjOXoyRjM1RDI5Nk5GLW0tc3M1bWdKaHJOSDVPRUZIQXB4YmlJVzBWREVQYm5jSmlQcnRaWHM4OWVDSlliNE1nTm9fdW16VmRqRzBOSGo3MzM0Q2NFVXRoSXJPTnBDa1RFUGFmSUNFUTZweVJnZU5IRENpUmFrd2lsbko3SzlHN1QtcDc1SEdlUTNnMV9iLTN4U0VLbjVGS2tHVVFoWnlGRVZXMDljTzdiMk1MSHdGSW9KNXB3U01hcDI5VlJEcWpValFULTZkMnRMQnFZdm5uc05NNWRGMjFjc3RhV2M4bTFEUHlTQThIWFhGQlZaMENyaDQxTWJzdEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "076caf0fde86",
+      "title": "أسترازينيكا تبرم صفقة استحواذ ضخمة في قطاع أدوية السمنة بقيمة 11.2 مليار دولار - جريدة القدس",
+      "published": "2026-12-15T09:17:50+00:00",
+      "sources": [
+        {
+          "name": "جريدة القدس",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFctc2d1QlFOZ3FjZHVlSnJ2YjByZVVxS29lUEJCZDdtUmpVSUIyNjg4eUdNN3IwVEY4OUJVNFVhQUxYV1Y4cTZkWGxtRGtpUTBRVUMtcmJYU191Q3VHRkNySXFNRV9SVzNFTU96TVV3VWdEenRPT2xrTmtGUVQ2RWlKUUN2Y2hZUjAzcEg0Qm9WdTlINTRj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "b812f53737e2",
+      "title": "هل تزيد زيادة الوزن أو السمنة من خطر الإصابة بالسرطان؟ يشرح الطبيب ذلك.",
+      "published": "2026-12-15T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb093NmJvRDVZeHlOcEE5OVNsX3E1Z3M4c3FVMjE4TEh3ODNJNUkybzItMUQxYW1rZEQ5YXNPZW5aSTVadEFPM09GSkhtdFNleWZPOHJ4aHdndDVUMG9WUElBQTZJdXVfdTRBLURHOUQ5ZFpDUnpHUE1iMzBDLVJuWEx1UzdnZG51TFpsQ3pBbEFpVkw2Y29sQlhR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "728147d1efc6",
+      "title": "«الرضاعة الطبيعية» تحمي الأم من سرطان المبيض.. وتحديات تواجه الأمهات العاملات - جهات الإخبارية",
+      "published": "2026-12-14T17:53:48+00:00",
+      "sources": [
+        {
+          "name": "جهات الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mUmlRQTNKcEpzSjZoOWwyLTg3eUl4akpNNmd5bmw5UDB6RTNSLWxrcHVFNW85MjRhdWdyb0EyVzNEbnNZV21ud003THowUmQ2SlRj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "ovarian cancer",
+          "keyword": "سرطان المبيض",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "034e89728774",
+      "title": "بحث: أداة جديدة للذكاء الاصطناعي تساعد في الكشف عن سرطان الكلى من خلال فحوصات التصوير المقطعي المحوسب.",
+      "published": "2026-12-14T11:43:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1paZ215MGNLRFhoMHlrdHB3MkFHOVg4MFg0dkVpVl9wUUNFNF9YTHltYmJ5QXowUFZVSnowZmk3bkx6MjJIMFpJZFhJRzJ6dTNVWEZlcWJxYS0zLXdVcWhxNDBPX0xsbHEzbWZwVjhtQklTWEVkTXdoYmhnVzQ5dmhlTkNRQzBQQjJpZ1NFY1Fmcm1fNkhxWG9rUDQydw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "سرطان الكلى",
+          "related_drugs": [
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bfcde93dcb6d",
+      "title": "سعال جاف مستمر، أعقبه فحص طبي كشف عن تشخيص متزامن لنوعين من سرطان الرئة.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZF9nYXladHYxMXZUWHZxWERPVm1YTlJVYUFiOXRvSEM1Y19tbk80X2ZPSWxEVWxzV1EyNUxIazdfM1IwZUZ2bDVvZnM1TEJlS05Iblo3VWFvR0ZJQkJ5dWV0OUdpYVNaTC13dlFIT3U4dVFmUTJ3bEtoOFkxbFVkSzBweVMxYmpPMkNYOHZ3c1Jhb3pmelhF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6d9a60a367f8",
+      "title": "دراسة: لقاح كورونا بتقنية \"mRNA\" قد يحسّن فرص النجاة لدى مرضى سرطان الرئة",
+      "published": "2026-12-10T23:00:54+00:00",
+      "sources": [
+        {
+          "name": "Euronews.com",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOREh2ZVZESUthODNYZ0NxWGVoMnNxbi11Ny1kZm9GSVNIbjNSdzJLX3FxaTh2cDROc3hPQVVLVXJYcjBuS2FEWGhnMi1ZZ0RmcWt5RVlycnFLdmZpbzlfclh1Sl8zN1VjQlpRWEExQ1AyaGtIM0tlQ2pYN2pNWlFUV3BKMm1jNGxVSVctVFIxZGxnSkpFdEVERU11b29neVFpU0VzM2g1b1BuOFdZWWVDc2NkQ2JQYUNJdm54Nw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f569020a870",
+      "title": "أستاذ طب أطفال: العصبية وضعف التركيز علامة على السكري - مانكيش نت",
+      "published": "2026-12-10T19:11:57+00:00",
+      "sources": [
+        {
+          "name": "مانكيش نت",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNd3FtTlZHa2NfX0ZibnpySmFyZkVQekYwX19FbmhBNjI5T1dGcVh2Vk82RTFqQnVDNXU1WUNMdlp5MHVXd3pMRXl6S2c3T01IdUNXbmh2TVd0cm5zSzA0UmhVTHdIdjlqZGFrRTh6MlVUYnhNMXNzX0Y2VGNpczF6YURSaVpYN1d6ck5KOFFRSG5yeHNDVGJIWGZMYjdMR0xRNndiMVhfYzZERlJxMWl3SU5HS0tvTHdTVFdYZjRBNHFSaXM5a0p0OEU4X0MxX1BUNG5XOHdrS3VoYnFWQllkTi1EZHJfSnFYQ1pwQnYxOUlybTBxcXF2VnNSNjlrek1Zdm05NlFhQmdta2pVUm9hWlhsZTBxUnFQd2tjNmhiTjFyZUxlS3FKRXlYdG5RSmdGRjZMbU1yUWJBX2t2U0xqRw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0538993831ec",
+      "title": "«جيل الشاورما والدليفري».. أستاذ طب أطفال تحذر من عادات خاطئة تسبب السكري من النوع الثاني - اليوم السابع",
+      "published": "2026-12-10T18:52:00+00:00",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQX0NxWXJSTXFOY0VkWTFwcVZwREgwSzAycWZwTU8tRXRhUnNha0phU1lpYlM4UHpSU1cxX2x0NWNNSVFMUlI5RFg0dVZhTE54eFlMNVl2NndIc1VuUE5Oel9pWjVsTXNLdkNHTEdDT1dtTU9UeG5GYk9mWTE1dGszQUFsOU1SdDZBNkZaWXBHS3NRM214RE1hQlJjQ2VLT3BORmZkUGdyYnc1N0UzQi1Vb0otNlh2WWsxQWZRa0o2dnNNbk5JUHNsOWpIV0didmtSak52WS1HMlhaem1zbllfT0Q4WHZzZmZUS2ZfYTZlUklZeTdiRVgtbXhtWGtsZ0x1X1hyTThkUWI0N3U5Y0dWQ0VDTnpXV2tsVFFLZDRjN19PWXI5NEF5V3lOY2owVHVyblRHUndmSmJhdG1zdEx1T3ZuTm5tN2xFdXRlTm1iUGlsaURGMEpVUXFHUzdVY09WMDI4OFkxanNwd1ozX21rb0VTbm9GQlFIbEZhZTZnd0paeVN3aTFCejNDeGs3VXlXdHltOXFKcVZGWmtYbUJqWEFSZGlDR0YwYVg0amQzNmJxeWM4WWthSm05ZEp4RlkzdUFfYmVlaWxPMjg4TGs4amhHZ1hfNjVOX0VDVUpBS1JfNkhicUFBZm5vTDRjNmxFdURGbk1ad9IB8gNBVV95cUxQbElOMGotUldhRURTQ1hyS0JVMndJbG5qeWh5WGdNdjUzaHhxN0ZZelJMY3JWeDlIWHFZQS1tX1hnZ3I0bjhjNlRZRGxpZEw4cHFlWDhzM3BGS2s0ZzZnWU5EblFmYjI0NUpVVHlFY3E4Tjh5c0FtTl9kWkN2RUw5ejhWMFZhY2x4aGxVWG9EUUhRTWstTG5VQ3d6NlRKS2Rsa193aTg1TnIwNGNYSDVDWmw1VVBYWHVkQnN2dndNTnFUU19WRXFiT1JnclF2UWhQLXdrZUZ4NnBqVmxTOTlWV1YtdzM5aW5BaEJKS3RDMDRFQWhtRmRYRVdXWGpkU0lzV0NKUjFvMWdoY0F2ajk1QTl4eXQtdHAzbl9qb3ZoYkYyaWI4X3BmWE96SWJoQnJWdFhBOWtNNFQ5MzlMT3o1T1pZRUQ2YUFMM0VNeko3amNCZ1lmc3BVY3pmdlVLRGw5ZkE2TWd3OEU2ejA3NVBxaU9MWUNQR0l2ZnJhWkc5OWdwRnpzaUxyblhIcFNfM25wQnJtTFlRQVNZdUtfZTRPMUxEUy1zRFVkNHhCYnhzbUFuY2lFZHlBUGRuVmRDMFR3aTNWUVlON05WSmJOOWJ5VjF2c09yT25nOVZhMVJoV05iUHdTb1l6SVVibkkwR1VqMWc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d979e1962ceb",
+      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
+      "published": "2026-12-01T07:00:48+00:00",
+      "sources": [
+        {
+          "name": "الشرق",
+          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "44ec6f2e0e51",
       "title": "رئيس مجلس النواب يهنئ رئيسي مجلسي النواب والشورى بمملكة البحرين الشقيقة بمناسبة العيد الوطني للمملكة",
@@ -295,25 +2008,6 @@
       ]
     },
     {
-      "id": "998cb7ae5c17",
-      "title": "تحذير لمرضى السكري من تناول عصير القرع المر مع الأدوية - إرم نيوز",
-      "published": "2026-12-16T18:10:02+00:00",
-      "sources": [
-        {
-          "name": "إرم نيوز",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VaGFra3VCUDUzeUc5VDNmUF9JUkdZbU1zamZzbG5OYTJUYTQ0dzdLalRXLTVGVnYwMkhxVDVjVkRocmZBbUt3Z1N1OEREa2tM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "602f3bac6c5e",
       "title": "الأردن يؤكد تضامنه الكامل مع البحرين الشقيقة - وكالة عمان جو الاخبارية",
       "published": "2026-12-16T15:52:07+00:00",
@@ -550,25 +2244,6 @@
               "url": "/drugs/varenicline/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f199c9bdd7dc",
-      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
-      "published": "2026-12-16T14:41:28+00:00",
-      "sources": [
-        {
-          "name": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
         }
       ]
     },
@@ -2251,63 +3926,6 @@
       ]
     },
     {
-      "id": "c7c9e0c03359",
-      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
-      "published": "2026-12-15T11:34:00+00:00",
-      "sources": [
-        {
-          "name": "العربية",
-          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "الاكتئاب",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f9920a5be1e6",
-      "title": "\"أسترازينيكا\" تستحوذ على شركة متخصصة في أدوية السمنة - اندبندنت عربية",
-      "published": "2026-12-15T11:11:08+00:00",
-      "sources": [
-        {
-          "name": "اندبندنت عربية",
-          "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOcVpxSnVtSTN5Y180ZEhEM2Uwd1NsVHl0WWhHTUF0QlhQWmYzQjNEZmxHQkRZa3dNRFMwS2NSYkJlalQ2c1dvX1B2ejREbDI2ZThZSS14Mlpua28yOTJCYkJqWmRIOHJXSy1qZnVDRjRTTnNLMEJrUXhNYWtMeHhLTHBPaXpJdDBjMjVveVM5cDJUeVZmSU5PcDZtZ29xbnNLTEVRbGVxdmpYVjg3M0w4Mi1WS2p3Q3NOUFJILXZOZlQ5aUkxcXBYYjdraTJxcGUtd1hvNFY5VFBwSDdjOXoyRjM1RDI5Nk5GLW0tc3M1bWdKaHJOSDVPRUZIQXB4YmlJVzBWREVQYm5jSmlQcnRaWHM4OWVDSlliNE1nTm9fdW16VmRqRzBOSGo3MzM0Q2NFVXRoSXJPTnBDa1RFUGFmSUNFUTZweVJnZU5IRENpUmFrd2lsbko3SzlHN1QtcDc1SEdlUTNnMV9iLTN4U0VLbjVGS2tHVVFoWnlGRVZXMDljTzdiMk1MSHdGSW9KNXB3U01hcDI5VlJEcWpValFULTZkMnRMQnFZdm5uc05NNWRGMjFjc3RhV2M4bTFEUHlTQThIWFhGQlZaMENyaDQxTWJzdEk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "076caf0fde86",
-      "title": "أسترازينيكا تبرم صفقة استحواذ ضخمة في قطاع أدوية السمنة بقيمة 11.2 مليار دولار - جريدة القدس",
-      "published": "2026-12-15T09:17:50+00:00",
-      "sources": [
-        {
-          "name": "جريدة القدس",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFctc2d1QlFOZ3FjZHVlSnJ2YjByZVVxS29lUEJCZDdtUmpVSUIyNjg4eUdNN3IwVEY4OUJVNFVhQUxYV1Y4cTZkWGxtRGtpUTBRVUMtcmJYU191Q3VHRkNySXFNRV9SVzNFTU96TVV3VWdEenRPT2xrTmtGUVQ2RWlKUUN2Y2hZUjAzcEg0Qm9WdTlINTRj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "fdaf105507ce",
       "title": "هل اقترب علاج الصلع؟ حبة دواء جديدة تحقق نتائج واعدة - زاد الاردن الاخباري",
       "published": "2026-12-14T17:10:38+00:00",
@@ -2957,106 +4575,6 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d979e1962ceb",
-      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
-      "published": "2026-12-01T07:00:48+00:00",
-      "sources": [
-        {
-          "name": "الشرق",
-          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -4391,306 +5909,6 @@
       ]
     },
     {
-      "id": "48626ee21e24",
-      "title": "لقاح جديد لعلاج سرطان الجلد يدخل المرحلة الثالثة.. نتائج التجربة في 2028 - مقالات نيوز -",
-      "published": "2026-12-15T14:08:20+00:00",
-      "sources": [
-        {
-          "name": "مقالات نيوز -",
-          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9MY2dfSUhHelJKaTRBaUg5YXM4Rm1OblROcGc5bFZ5MUJNaFNPa1gwZFU5dnFJVWRpSmlrSGJuNHU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ba130034ac13",
-      "title": "بريطانيا تبدأ تجربة لقاح جديد ضد سرطان الجلد على أول مريض - مانكيش نت",
-      "published": "2026-12-15T12:23:38+00:00",
-      "sources": [
-        {
-          "name": "مانكيش نت",
-          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUkRJUS1ZR1pPTmE3bnMtanJnSWtPRGJ2TFhZbEdfNjUyeWVSdmR4R1BhbFVpTnVXTGI2cTZCWWlxN1RYZkdZeDV2RDVidXczbENMWDRRUDZ6TVhYaG9XRjdyQVNlcHZlSVdUZ2pDa3NmZ0VDN0dUdTF6UXl1OXFtZVdMVTczUGNKMUFTVkt0ZjQ3ZkpoVWtFelZqLVk0OERUZENRV0NXZTctNDJhV1lTaDJuRWRRaTVQc0xnU0F2VjZDd1U1Rkg1YW5La3FvVENLNFAtLTlVbGtIMjY2OHlWVFNKdEc0b29pOS11cGJQaGtvRW12eDZDbi16QjBpRkNldnJ4SXBqYkVRcW5qMkl0Tm1iTEtfX0l2aTJFUXFRVk5JLWM3bF9zcExNclQzMlRObjJOamwwUWZ1ZVlTVDBHZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "42ecc5876581",
-      "title": "اختبار على أول مريض.. بريطانيا تطلق تجربة لقاح جديد ضد سرطان الجلد - اليوم السابع",
-      "published": "2026-12-15T12:00:00+00:00",
-      "sources": [
-        {
-          "name": "اليوم السابع",
-          "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxQMG9uNDBMNS11YlFiUmJzNzBsX0hwQm9valQ0bkVFeTlPZzNjWkQwQ1d1ZnVHaTVQcV9kUzRDNEVpdUpMZ0pDcTJIQVZRblFaMzU5dWNoWE5hT2hXNGxiSkNxWE1OX2lQMW56V2xYdU9TWHhpWFlnLWpGZEI2QzB1MGNDejYtLVNkWG4tZXEySXpRaXBMb0F4REdKN1JwbDdUTWQ5b1I4TmtHYlVDd3dxeGlEQnJ1M1UxTVJLOUZfZkFDUHZCb1REZ2tNTHIzUTNsbWFZNWlUSTJqTmRmMWE0bEpUYzRrTlppSWNLZ1dKYmgwZW1Rd19UY2I0V3M1MC1DcW5rV3NieXBFeUNwWDl5Q01QR2JHWDJoa0todWxJY09wak9mODlzOFNRX1VCSVdaTWdyVTRocmhqZjNQbmZja2VkZ0Q5NldHbnNmdTl4TUJXQXpkRUU4RjVkMEFJQjgwTzNNT3JROXIxQUozenhlOF9xdlVRVVpGRDRfWnBIQlRZRTc2V3FjWUNJVmFISXQxeGhqNm5QYjZrc21mbWpXLWVKZ2VfZGNIWWtHb0k0ZFR1SEpYVjFXTzEwd2pwYUXSAboDQVVfeXFMUDluODdKcERxSFh5ZFd1Wkc3V2ZHa1FDaDdWRUtUQjZnbHZ1MFZ6MmUtd0prRW05bHQ1cDdKYWtpNm5SUGhuVUw5enFTeE1vN0R2eTQ3VFNzZ0NFdWMxWXlsMDBNMTB0T2RPZjNLY3hKRy1GbkQ0VzI5UTBZUTh3VlZVRXUwVlRqZE9QVWNkYVA0RFpaUG9LUjFpa01mWTBkMklteE1odzJKdDJFbWFOb1JTQWdONXRIZ1JmS3ZIQXJLbGZ0TExGWFd0TFZtVV84T3NWVFVLTGVwcHE4SXFQVjg0X29sZ1BrOFBfQ05wWmljNTg4cHR6M0wwZU5hZDNoSmxIWnJjWHFrRm9WNEJXOURaV0RRWWMwRmFHQW1ncUdXT3pTMC01Ui00QndoYk0yQ0ZBdWlHcE1TbUd3LXZIM1lhWFdSX01GMC05MXNnTjFVTkF4R1RKaVhzNmpZWnltM0JsdFN0M09JMFowbkY4Nllxa0ZvNTRxeHd1ODNXRTUyb09VYkowWnpIbDJKT2dpMmJkUDBzaHNoR0t2SVdfU3ZJOHMtQUpsajF0N3JLTXp1VHFyWlppTHdyUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "46cfe87503cd",
       "title": "دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية",
       "published": "2026-12-15T08:42:21+00:00",
@@ -4825,356 +6043,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "034e89728774",
-      "title": "بحث: أداة جديدة للذكاء الاصطناعي تساعد في الكشف عن سرطان الكلى من خلال فحوصات التصوير المقطعي المحوسب.",
-      "published": "2026-12-14T11:43:17+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPX1paZ215MGNLRFhoMHlrdHB3MkFHOVg4MFg0dkVpVl9wUUNFNF9YTHltYmJ5QXowUFZVSnowZmk3bkx6MjJIMFpJZFhJRzJ6dTNVWEZlcWJxYS0zLXdVcWhxNDBPX0xsbHEzbWZwVjhtQklTWEVkTXdoYmhnVzQ5dmhlTkNRQzBQQjJpZ1NFY1Fmcm1fNkhxWG9rUDQydw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "renal carcinoma",
-          "keyword": "سرطان الكلى",
-          "related_drugs": [
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bfcde93dcb6d",
-      "title": "سعال جاف مستمر، أعقبه فحص طبي كشف عن تشخيص متزامن لنوعين من سرطان الرئة.",
-      "published": "2026-12-11T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZF9nYXladHYxMXZUWHZxWERPVm1YTlJVYUFiOXRvSEM1Y19tbk80X2ZPSWxEVWxzV1EyNUxIazdfM1IwZUZ2bDVvZnM1TEJlS05Iblo3VWFvR0ZJQkJ5dWV0OUdpYVNaTC13dlFIT3U4dVFmUTJ3bEtoOFkxbFVkSzBweVMxYmpPMkNYOHZ3c1Jhb3pmelhF?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6d9a60a367f8",
-      "title": "دراسة: لقاح كورونا بتقنية \"mRNA\" قد يحسّن فرص النجاة لدى مرضى سرطان الرئة",
-      "published": "2026-12-10T23:00:54+00:00",
-      "sources": [
-        {
-          "name": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOREh2ZVZESUthODNYZ0NxWGVoMnNxbi11Ny1kZm9GSVNIbjNSdzJLX3FxaTh2cDROc3hPQVVLVXJYcjBuS2FEWGhnMi1ZZ0RmcWt5RVlycnFLdmZpbzlfclh1Sl8zN1VjQlpRWEExQ1AyaGtIM0tlQ2pYN2pNWlFUV3BKMm1jNGxVSVctVFIxZGxnSkpFdEVERU11b29neVFpU0VzM2g1b1BuOFdZWWVDc2NkQ2JQYUNJdm54Nw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4f569020a870",
-      "title": "أستاذ طب أطفال: العصبية وضعف التركيز علامة على السكري - مانكيش نت",
-      "published": "2026-12-10T19:11:57+00:00",
-      "sources": [
-        {
-          "name": "مانكيش نت",
-          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNd3FtTlZHa2NfX0ZibnpySmFyZkVQekYwX19FbmhBNjI5T1dGcVh2Vk82RTFqQnVDNXU1WUNMdlp5MHVXd3pMRXl6S2c3T01IdUNXbmh2TVd0cm5zSzA0UmhVTHdIdjlqZGFrRTh6MlVUYnhNMXNzX0Y2VGNpczF6YURSaVpYN1d6ck5KOFFRSG5yeHNDVGJIWGZMYjdMR0xRNndiMVhfYzZERlJxMWl3SU5HS0tvTHdTVFdYZjRBNHFSaXM5a0p0OEU4X0MxX1BUNG5XOHdrS3VoYnFWQllkTi1EZHJfSnFYQ1pwQnYxOUlybTBxcXF2VnNSNjlrek1Zdm05NlFhQmdta2pVUm9hWlhsZTBxUnFQd2tjNmhiTjFyZUxlS3FKRXlYdG5RSmdGRjZMbU1yUWJBX2t2U0xqRw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "0538993831ec",
-      "title": "«جيل الشاورما والدليفري».. أستاذ طب أطفال تحذر من عادات خاطئة تسبب السكري من النوع الثاني - اليوم السابع",
-      "published": "2026-12-10T18:52:00+00:00",
-      "sources": [
-        {
-          "name": "اليوم السابع",
-          "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxQX0NxWXJSTXFOY0VkWTFwcVZwREgwSzAycWZwTU8tRXRhUnNha0phU1lpYlM4UHpSU1cxX2x0NWNNSVFMUlI5RFg0dVZhTE54eFlMNVl2NndIc1VuUE5Oel9pWjVsTXNLdkNHTEdDT1dtTU9UeG5GYk9mWTE1dGszQUFsOU1SdDZBNkZaWXBHS3NRM214RE1hQlJjQ2VLT3BORmZkUGdyYnc1N0UzQi1Vb0otNlh2WWsxQWZRa0o2dnNNbk5JUHNsOWpIV0didmtSak52WS1HMlhaem1zbllfT0Q4WHZzZmZUS2ZfYTZlUklZeTdiRVgtbXhtWGtsZ0x1X1hyTThkUWI0N3U5Y0dWQ0VDTnpXV2tsVFFLZDRjN19PWXI5NEF5V3lOY2owVHVyblRHUndmSmJhdG1zdEx1T3ZuTm5tN2xFdXRlTm1iUGlsaURGMEpVUXFHUzdVY09WMDI4OFkxanNwd1ozX21rb0VTbm9GQlFIbEZhZTZnd0paeVN3aTFCejNDeGs3VXlXdHltOXFKcVZGWmtYbUJqWEFSZGlDR0YwYVg0amQzNmJxeWM4WWthSm05ZEp4RlkzdUFfYmVlaWxPMjg4TGs4amhHZ1hfNjVOX0VDVUpBS1JfNkhicUFBZm5vTDRjNmxFdURGbk1ad9IB8gNBVV95cUxQbElOMGotUldhRURTQ1hyS0JVMndJbG5qeWh5WGdNdjUzaHhxN0ZZelJMY3JWeDlIWHFZQS1tX1hnZ3I0bjhjNlRZRGxpZEw4cHFlWDhzM3BGS2s0ZzZnWU5EblFmYjI0NUpVVHlFY3E4Tjh5c0FtTl9kWkN2RUw5ejhWMFZhY2x4aGxVWG9EUUhRTWstTG5VQ3d6NlRKS2Rsa193aTg1TnIwNGNYSDVDWmw1VVBYWHVkQnN2dndNTnFUU19WRXFiT1JnclF2UWhQLXdrZUZ4NnBqVmxTOTlWV1YtdzM5aW5BaEJKS3RDMDRFQWhtRmRYRVdXWGpkU0lzV0NKUjFvMWdoY0F2ajk1QTl4eXQtdHAzbl9qb3ZoYkYyaWI4X3BmWE96SWJoQnJWdFhBOWtNNFQ5MzlMT3o1T1pZRUQ2YUFMM0VNeko3amNCZ1lmc3BVY3pmdlVLRGw5ZkE2TWd3OEU2ejA3NVBxaU9MWUNQR0l2ZnJhWkc5OWdwRnpzaUxyblhIcFNfM25wQnJtTFlRQVNZdUtfZTRPMUxEUy1zRFVkNHhCYnhzbUFuY2lFZHlBUGRuVmRDMFR3aTNWUVlON05WSmJOOWJ5VjF2c09yT25nOVZhMVJoV05iUHdTb1l6SVVibkkwR1VqMWc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
         }
       ]
     },
@@ -28180,106 +29048,6 @@
           "name": "ovarian cancer",
           "keyword": "سرطان المبيض",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "0141b605c069",
-      "title": "هل يمكن رصد سرطان الدم قبل ظهوره بسنوات؟",
-      "published": "2026-11-29T18:21:00+00:00",
-      "sources": [
-        {
-          "name": "ElBilad",
-          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQVC1pS2JqR25HQ2hTNm9xRnhjVjNSRUFZa0NXLW9ySFptakZyMld5a012YlR0NjNSU0otU0Mya1V5XzVIekdxZ1dTMURJVFJpbkhJSTA4cEk2eWdyMG9IMEFITnFYLWQ4VFJqaGxJemZ4UDJnaXR2UG1NOHF5bEd1V0x3ZXlZcEpnNE9Xa1dsajI5alBlWWgzY2YxcGtZdjctREhsN0ZhalltVmg2WEJVYVpwUTNjNUF2WnltVEpBRHRFX000ZDgtb29lQmJ0YUs1TmpYT2lsZi1mS1pjUUtpUWNKQzAwM1JEcWp3Y25ONDNObFBpXzhBMkVSMDl3eS1FSnRfVEViWENxRERrTXQ0LUF0cVBRR3FRT2NsOVF4bVZ1V0hja3p3UVhmdWl4UjVEaFdXYmZfVll4MVhSX2pGV2lvdFQtWWNSMm9Nc29YVklIS3ZzSkFBaUdwVE56dEU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
         }
       ]
     },

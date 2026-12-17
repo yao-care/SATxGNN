@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن سرطان الكلى (renal carcinoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن سرطان الكلى (renal carcinoma). 16 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن سرطان الكلى (renal carcinoma). 18 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن سرطان الكلى (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان الكلى (renal carcinoma)؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>سرطان الكلى (renal carcinoma)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>سرطان الكلى (renal carcinoma)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (18)
+
+### [الذكاء الاصطناعي يفتح باباً جديداً لاكتشاف سرطان الكلى من الأشعة دون صبغة](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HbDRSLWptUDhrWWdJT1V2SXFMa0hnLWlONmRWM01ieDZGcEFpeWRtWDdkRWFWUWRTS1Z3?oc=5)
+
+2026-12-16
+
+المصدر: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HbDRSLWptUDhrWWdJT1V2SXFMa0hnLWlONmRWM01ieDZGcEFpeWRtWDdkRWFWUWRTS1Z3?oc=5)
+
+---
+
+### [الذكاء الاصطناعي يكتشف سرطان الكلى من صور الأشعة دون صبغة - إرم نيوز](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wcGNlUkl1M2Q3NG52S2NMelppMWhSYmVEbGQ0OTBHYVQ5bVBJc3QxYzVXZ3pHbkRDbHZ5amU4QkR6VHNZdjZYNUFOd0xJZFhxQTh6VG5FbC1kcGVSSDM0LXNB?oc=5)
+
+2026-12-16
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wcGNlUkl1M2Q3NG52S2NMelppMWhSYmVEbGQ0OTBHYVQ5bVBJc3QxYzVXZ3pHbkRDbHZ5amU4QkR6VHNZdjZYNUFOd0xJZFhxQTh6VG5FbC1kcGVSSDM0LXNB?oc=5)
+
+---
 
 ### [بحث: أداة جديدة للذكاء الاصطناعي تساعد في الكشف عن سرطان الكلى من خلال فحوصات التصوير المقطعي المحوسب.](https://news.google.com/rss/articles/CBMingFBVV95cUxPX1paZ215MGNLRFhoMHlrdHB3MkFHOVg4MFg0dkVpVl9wUUNFNF9YTHltYmJ5QXowUFZVSnowZmk3bkx6MjJIMFpJZFhJRzJ6dTNVWEZlcWJxYS0zLXdVcWhxNDBPX0xsbHEzbWZwVjhtQklTWEVkTXdoYmhnVzQ5dmhlTkNRQzBQQjJpZ1NFY1Fmcm1fNkhxWG9rUDQydw?oc=5)
 

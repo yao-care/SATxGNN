@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Orlistat. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Orlistat؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (17)
+
+### [جراحات السمنة تحقق فقداناً أكبر للوزن من أدوية التخسيس – واتس المملكة](https://news.google.com/rss/articles/CBMiO0FVX3lxTE53SnVLOUR2Y2g4WnRzQS1vTlZFem11UXhjNnN4MGtBRnZXQUJqMEo5QlhyNHlVcGhvVUpj?oc=5)
+
+2026-12-17 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE53SnVLOUR2Y2g4WnRzQS1vTlZFem11UXhjNnN4MGtBRnZXQUJqMEo5QlhyNHlVcGhvVUpj?oc=5)
+
+---
 
 ### [أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24](https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5)
 
@@ -72,6 +82,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [موقع 24](https://news.google.com/rss/articles/CBMi1wNBVV95cUxPT0ExMm9oVDZ3dHlyQ0tKZkNnTmp5MmJhLTFaUHpYNzlxLUtyQ094bVpwVHh2Y1oyNG5jdmdNWFVMVENLZmlkRDYzV1ZBSE9qUUlpX1ZQcDhpckVBTm12bG9tMElsR18tenh6Mnd1dGhLUkxNQURDTmxYWjNqWHJ6LVVMSkEwTW13OVlYYmJvdVpQRXJBTGJuenFFQlhuTWdyUHJJdVFHYTZuWEF3Zm55Y1I4TXoxay1ZQWZ5cXNPNE1uY24tZUZmeG5IZG5GUGJkWl85bXQ5c1Jtd3RkLVMxSFBTcEJqbXZXeEFIb1RVVVpsekNtR2ZWbG13VHJ6VDU3R0staTJuQ19sMkU1X2hXZWxfanhlUHl3UDI2RVhTdDczdmpvR29WenVjSmEyZWp1b2M4U0FQMWFJUjVXQ1VjdFVrdWs2T2JzZzZiM1RkUkFaZXhNREZOWFllWUtsRU5RMkNXVk9UYlNEYlNNbnFGUUdqc1hyWkMxVmxna3hpTHlqODlKek9rMFpPdzNPLVA5bjBUVkRuUnMwNTl2N3pLdnJLRWYwVmFDbWdqcGdNdm5PYkU4aGQzdUhldDVkclVHc3EyRVpuRUdpenVETzV1akx4Z2twM1U?oc=5)
+
+---
+
+### [هل تزيد زيادة الوزن أو السمنة من خطر الإصابة بالسرطان؟ يشرح الطبيب ذلك.](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb093NmJvRDVZeHlOcEE5OVNsX3E1Z3M4c3FVMjE4TEh3ODNJNUkybzItMUQxYW1rZEQ5YXNPZW5aSTVadEFPM09GSkhtdFNleWZPOHJ4aHdndDVUMG9WUElBQTZJdXVfdTRBLURHOUQ5ZFpDUnpHUE1iMzBDLVJuWEx1UzdnZG51TFpsQ3pBbEFpVkw2Y29sQlhR?oc=5)
+
+2026-12-15 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxPb093NmJvRDVZeHlOcEE5OVNsX3E1Z3M4c3FVMjE4TEh3ODNJNUkybzItMUQxYW1rZEQ5YXNPZW5aSTVadEFPM09GSkhtdFNleWZPOHJ4aHdndDVUMG9WUElBQTZJdXVfdTRBLURHOUQ5ZFpDUnpHUE1iMzBDLVJuWEx1UzdnZG51TFpsQ3pBbEFpVkw2Y29sQlhR?oc=5)
 
 ---
 
