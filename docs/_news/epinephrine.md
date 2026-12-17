@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Epinephrine. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Epinephrine؟">
-يوجد حاليًا <strong>20 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (20)
+## أخبار ذات صلة (21)
 
 ### ["العلوم والتكنولوجيا" تنظم فعالية توعوية حول الانسداد الرئوي المزمن - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMipwRBVV95cUxNZHBfMm9pUVhlb0dDd0ZCdGxpZFNFbkVXYnYtSVhpVGlTamZJR1ZNaWJIWGQwUDRaWFBUR1ptbFVqaE9nQ21oQWZZZ1dOS1BSV0h3d3l1eTV4enlYNzVrY1dMMnlXdU5uSm01X2FpZm9mWW1FVEVDRTJ5bWdxNzZPUllkdHVEMnNJcTBldkpLM09PdHhxZjZTMzJHNVp5WjhGSnpnME15eW45SHh5TE1ncmI1Ni1sNTY5UjJZUjVvdXZwTi12NWh0dWdzQkxMRUstWS13ZlZPZjJ3UlB3VEN6Z2R1NmZjSmJEQ3hybFZ4dXNtVzJWOHE5dzdKR2dpZmNjSFk5VGVTLWdxemg4cHFNVlVXOU11T25mN01ST2pfZ2xEWG9HTURYbEJ2aGNiOUVqcWtFUHJLYkhKbHFGRksxTWstUzhuMENLejF1SURxeloxTEl5aTdpaUxBTFNYZlp1MDQySWc5UzNvU2pMYUlJZGNKaVpvWUVuQVdhcjRaYjRaaUM3R3hOb2VwZXppdDJkelRtVXZCOVAxa2J2UEk3SDRWMEtYTDNtVl9OX2I3eU5ubWFsTE9GNDR5eFRnYm1xbEd6dEo2bHUzRVhINDFwcXNaU1lpMlk5cmg0UU1ZaEtzMloydVc5QzliR2FKUlpZUWIwSDhFZUVGUlh0LWNEb0I4a2VFUkwzT0Q3SW45TGNNaUhCclFTTlpibnFyRy01NUI1MW1QUQ?oc=5)
 
@@ -84,6 +84,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU2dBR3dVR291dV9xYkVQTkZCZ2NfQ2I4R2d2ekhYNHhBQkNDSENpMGt4MDFnN2o5TThLa0o3QWhlaFBGTFRCdW9samhIZUhrTmZweEk1T1puRkRoTVl3cmlLeElkTkI0VlBlT084YWI2US1OVlpYWnNrTEJ1V3ZtbzBLVUhoNUhZVG1PQ3pSaGZxd1lRR0x0Qm1VTlN0djRkOEpnRURlRU95MU5OakM3SDhEQjlCb3EwTFhvdTJBNVdESXY4MElPb0VhbGRLMzdVcGxfMEpn?oc=5)
+
+---
+
+### [أخصائية أمراض رئة تحذر: إهمال علاج الربو قد يتطور إلى فشل تنفسي حاد](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsUHZzNEx1Sm5KeXBjQ0pmQVVWeUJMT1Flbmc0akkwQ3cxQzRJUjI4WWFjN1prZFNicG5F?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الربو</span> <span class="news-indication-tag">فشل تنفسي</span>
+
+<span class="news-basis">الصلة: “الربو” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsUHZzNEx1Sm5KeXBjQ0pmQVVWeUJMT1Flbmc0akkwQ3cxQzRJUjI4WWFjN1prZFNicG5F?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Risperidone. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Risperidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Risperidone؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Risperidone</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Risperidone</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (9)
+
+### [الحاكم بين الفصام والعجرفة](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjMXY3YnFvV1pXdXkxZ0RNZTZTdHp2RzhtWGZiTGFHRkN5RXZyU2dmbDRqRzNEM3hvbHpKeGJrQkZ2enF3N3lxeTcyQWxuMk9NTUR1X1htb0Y5OXg0aHd0VWN5QnE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الفصام</span>
+
+<span class="news-basis">الصلة: “الفصام” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Elaph](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjMXY3YnFvV1pXdXkxZ0RNZTZTdHp2RzhtWGZiTGFHRkN5RXZyU2dmbDRqRzNEM3hvbHpKeGJrQkZ2enF3N3lxeTcyQWxuMk9NTUR1X1htb0Y5OXg0aHd0VWN5QnE?oc=5)
+
+---
+
+### [الرياض.. 300 مختص يناقشون علاجات الفصام وتحديات الخرف والاكتئاب](https://news.google.com/rss/articles/CBMi7ARBVV95cUxPUnRLdzV5NU4tRmthQ2tEV0NQQkttd1RnR09VNVFNQ25RazJxVEpoSFVxYWExWjd1VmJ0N00wNDVUc05iU1FoZVV1YXpIbXNmLUhGdVZYM2trY1AySmxUa0hETDJSdkFyaG9QMzNZS3ZDU2NRWkhXc3NKdXJsZHRRQmpWNGVacXkxYmhueVAwN3pNdVNUeDFUYnU3ZWg1ZDhTUnNEalVtcVg3azdraGFHRXhtaDdTNjF1ZmFJaTlCc01sbFpTeXkwQ2RNbWVuMzZQRTRHUEJJdm5IVE1wV01kM1k1eEpDeXM5aWRqakZjNzAwSGcwYXZFbm9OaHRIWk1OYTc2YnUyejBGcFA0REsxNmFmQ0xBUHlxVGhsOFNDT203dmxCbUF3cW9rc2Z6eVJVejFEVk81OVNxTTBodnRzQ3lOWkpZNUpMWXR3Um5nZ2xQMzRHT0d1UThURVhFQ0VuV1N1T0RRcWpvSjgxQ2dDa1FDREpsS0gtWFdnSWpLY1U1Q25mWG1ReEhrbjFwLVNBc0FVajZmdDJpZkNWTWRuRkVDa0RGdkplRlVocXdyWUpVVlR6Vlo3NUtEUWEwT3RLMElkT0I4d1dvSmRLdEZEb3RlTHpQNFBNNnBsM0xXV2djb1hoT3h6UlRmVDYwdXVaSzVtTHN5M201YUxtZWViM1B0WHliVGN6TkJ6bFdxYVlTc2VEMlVUUTQzWWFZa3FiMDFtT3ljVnRNVTY3ZE5yUGpndkVwbkpMVTZVeXdSYlVNYzVKdTVzUUo0SXBmUlNmSkFSZzBreWNYREFGOF95TUpYcGczeUpMMDdkeNIBU0FVX3lxTE9senVWRVl6MXY2VlA2M0pQMEpNR0J3b1A3Wl9jaENsSjVLMUQ1cXZMWlAtN21jd2toZnBwMGdIUGFKcWNhT2RhWHJmbzNNSnNBWkFr?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الخرف</span> <span class="news-indication-tag">الفصام</span>
+
+<span class="news-basis">الصلة: “الفصام” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [alyaum](https://news.google.com/rss/articles/CBMi7ARBVV95cUxPUnRLdzV5NU4tRmthQ2tEV0NQQkttd1RnR09VNVFNQ25RazJxVEpoSFVxYWExWjd1VmJ0N00wNDVUc05iU1FoZVV1YXpIbXNmLUhGdVZYM2trY1AySmxUa0hETDJSdkFyaG9QMzNZS3ZDU2NRWkhXc3NKdXJsZHRRQmpWNGVacXkxYmhueVAwN3pNdVNUeDFUYnU3ZWg1ZDhTUnNEalVtcVg3azdraGFHRXhtaDdTNjF1ZmFJaTlCc01sbFpTeXkwQ2RNbWVuMzZQRTRHUEJJdm5IVE1wV01kM1k1eEpDeXM5aWRqakZjNzAwSGcwYXZFbm9OaHRIWk1OYTc2YnUyejBGcFA0REsxNmFmQ0xBUHlxVGhsOFNDT203dmxCbUF3cW9rc2Z6eVJVejFEVk81OVNxTTBodnRzQ3lOWkpZNUpMWXR3Um5nZ2xQMzRHT0d1UThURVhFQ0VuV1N1T0RRcWpvSjgxQ2dDa1FDREpsS0gtWFdnSWpLY1U1Q25mWG1ReEhrbjFwLVNBc0FVajZmdDJpZkNWTWRuRkVDa0RGdkplRlVocXdyWUpVVlR6Vlo3NUtEUWEwT3RLMElkT0I4d1dvSmRLdEZEb3RlTHpQNFBNNnBsM0xXV2djb1hoT3h6UlRmVDYwdXVaSzVtTHN5M201YUxtZWViM1B0WHliVGN6TkJ6bFdxYVlTc2VEMlVUUTQzWWFZa3FiMDFtT3ljVnRNVTY3ZE5yUGpndkVwbkpMVTZVeXdSYlVNYzVKdTVzUUo0SXBmUlNmSkFSZzBreWNYREFGOF95TUpYcGczeUpMMDdkeNIBU0FVX3lxTE9senVWRVl6MXY2VlA2M0pQMEpNR0J3b1A3Wl9jaENsSjVLMUQ1cXZMWlAtN21jd2toZnBwMGdIUGFKcWNhT2RhWHJmbzNNSnNBWkFr?oc=5)
+
+---
 
 ### [من مكمل الطاقة إلى شرارة الهوس: دراسة تكشف كيف يحرّض الكرياتين الدماغ في الاضطراب ثنائي القطب - أخبار حياة](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOTGg4SDRPWmdxdjY5MUhsVldtRlRfVGNQc0tTUWJTR0NZSG9yQk5Xa1hCMm1TaVlCeW54MWcwM0VILU5HNE5WZG05WlFuei1tLXlOeFZ4dXgyY2dYcDEzdmpIUVlnZWstanhsNFNjN0U1blRqU29LckpjQmh5YVFnMzlxUWc0UTJFYlhFYzBzdzhjamM5NnlvT1VteTZKSHIyRTUxbEdQU0dPRV8zZk1vMzZUdDR5TndHa3RaSGdteWNmYmFsNDE4eG9wbDlVWnlvaV9QdFk3dlNrbWZHLW5KdVJ0TmN6QTIyd2w4ZTZvWFBJeEh3S3VpMllVdWxSa0gzai1GdkNnUUVaVlRQWGJySGxja3QzbWNIT0tfMXZ4djVEQU1xX244OXhnX0FMVUNfZDNDdHhLTWxVZ2ZId3l5OGd5REd5V2ZIZ1VyN3dVSFU?oc=5)
 

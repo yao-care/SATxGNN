@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Dorzolamide. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Dorzolamide؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Dorzolamide</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Dorzolamide</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,13 +33,13 @@ last_modified_at: 2026-12-16
 <li>diffuse alopecia areata</li>
 <li>congestive heart failure</li>
 <li>أمراض القلب الرئوية الحادة (acute pulmonary heart disease)</li>
-<li>respiratory failure</li>
+<li class="indication-matched">respiratory failure<span class="indication-tag">📰 فشل تنفسي</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (19)
 
 ### [نور الغندور تكشف للمرّة الأولى عن معاناتها مع الثعلبة](https://news.google.com/rss/articles/CBMioARBVV95cUxQejhiNlFWREdKUWNhdWRqVUU5cDlSOG5pdHlmbzQtMnBEOHN3NDlBX1FWb2FNcmRkTF9kVlFGYUpSbG1OSGd0SWF5NEpfclRxUWpTQ1dHcTY2bUR1a182QlEzcXdqYUZ6WW1FVmVDWC1PejlhMDE5aXVSVjRwaFNSYll6QVg0RHRocHVjWnQtVFVlWG44SzlLMEY2dkVBSDc1bXhHLXc5MXJlaTNVOWVTczlndXl0OVZHUjZCcWdRQmpZODhJWWlqTHhfX0NNTnNONXAxaGZEenhHamJONUF1N3JDQmFvQ0x5bmEtb01EU3ZCTkV4WmJqbHpXZU4wM185cmtMX1VlRFhiSHJCUk1OZmg3RF9ybVhobS1xMWNZOWt3SlpqNTlNN2xZYWUyeWxNOElYdE5qd21xdm5RSkduMDZpeXYzWThBc0ViVkc3ckI4OEdwNDR6LVVIOUtPdFdqQ3R0ajF2OHRocjlROVBaZ3ZfYi15NWVNTmJ5SHJXa0hGSURiR1E3ejhVTXJuMEpuLThSTXZIZGZJQTd4ZVIwdkFTdTU1Zkl4Q01JWU9XSVhXeV81ZFdES0tBSlRyemUyaTlNMjJDbjlMckdVNldhNzFFc092X1FmNGVjMTVKTlYzQXRMaXNFVnR6QlAxWC1oQXo3V1VHdlpHUDJMV3prXzF4YjhNS01lUHg0S3plTHI3cHNoR3N4UDFlR2RFVVUy?oc=5)
 
@@ -48,6 +48,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [jamalouki.net](https://news.google.com/rss/articles/CBMioARBVV95cUxQejhiNlFWREdKUWNhdWRqVUU5cDlSOG5pdHlmbzQtMnBEOHN3NDlBX1FWb2FNcmRkTF9kVlFGYUpSbG1OSGd0SWF5NEpfclRxUWpTQ1dHcTY2bUR1a182QlEzcXdqYUZ6WW1FVmVDWC1PejlhMDE5aXVSVjRwaFNSYll6QVg0RHRocHVjWnQtVFVlWG44SzlLMEY2dkVBSDc1bXhHLXc5MXJlaTNVOWVTczlndXl0OVZHUjZCcWdRQmpZODhJWWlqTHhfX0NNTnNONXAxaGZEenhHamJONUF1N3JDQmFvQ0x5bmEtb01EU3ZCTkV4WmJqbHpXZU4wM185cmtMX1VlRFhiSHJCUk1OZmg3RF9ybVhobS1xMWNZOWt3SlpqNTlNN2xZYWUyeWxNOElYdE5qd21xdm5RSkduMDZpeXYzWThBc0ViVkc3ckI4OEdwNDR6LVVIOUtPdFdqQ3R0ajF2OHRocjlROVBaZ3ZfYi15NWVNTmJ5SHJXa0hGSURiR1E3ejhVTXJuMEpuLThSTXZIZGZJQTd4ZVIwdkFTdTU1Zkl4Q01JWU9XSVhXeV81ZFdES0tBSlRyemUyaTlNMjJDbjlMckdVNldhNzFFc092X1FmNGVjMTVKTlYzQXRMaXNFVnR6QlAxWC1oQXo3V1VHdlpHUDJMV3prXzF4YjhNS01lUHg0S3plTHI3cHNoR3N4UDFlR2RFVVUy?oc=5)
+
+---
+
+### [سجائر إلكترونية بنكهات الفاكهة: خطر يمتد إلى الرئتين وقد يبلغ الفشل التنفسي - نيو ترك بوست](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkRXcGQ4UVNXbmV4SFIxUGtQVlRoOW9HQkFLdllCeFlBSG45ZzE5SVVTNW9yWm5OampyOGxUSVo2NUlnWk5JN1lHOVFKU19CWUgxYWRzLUdEbHRuODhGdlFrcVJIZU1oa1UtSGZDeng3NkxIRmMtSXNKY1RtV2hTRHBMS1BsQzF4d0dFY19PbVpaQ0VqRmFEVW5VUmZWd21icFZFMUV5WEZQOHNMNTNyZGh6TTRieDE5?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الفشل التنفسي</span>
+
+<span class="news-basis">الصلة: “الفشل التنفسي” → داعي الاستعمال المتوقع «respiratory failure» (L5)</span>
+
+المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkRXcGQ4UVNXbmV4SFIxUGtQVlRoOW9HQkFLdllCeFlBSG45ZzE5SVVTNW9yWm5OampyOGxUSVo2NUlnWk5JN1lHOVFKU19CWUgxYWRzLUdEbHRuODhGdlFrcVJIZU1oa1UtSGZDeng3NkxIRmMtSXNKY1RtV2hTRHBMS1BsQzF4d0dFY19PbVpaQ0VqRmFEVW5VUmZWd21icFZFMUV5WEZQOHNMNTNyZGh6TTRieDE5?oc=5) · [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaS1VDUUZxcmx4d041ZnhDYmUyRUNyTGVSUUx6Rl9FMGF4MDZkQzdnY196WV82Sm1xMEFMZVJZeWlIcjZzWlkwMTNKUlpxRE9BYmVv?oc=5)
 
 ---
 
@@ -108,6 +118,46 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [موقع تاجك](https://news.google.com/rss/articles/CBMirANBVV95cUxNU1VLdHpHRTJ6WFBZNDdDT3VEaXA0OExBaWhnaVVwb1IyRnoyX2owSG8xNFdmVWd3czFUVXNYZkxob2hodklibU9ORkhmZFltdVNEd1lWLVV5Ym9tUVFJaTFXb3pqOXYyT1N6R0tBME0tS3N6MTkxTHhYZ3JfbkJFUU5aeFZxWFVadDJxN0V5dVVGSGxMcV80NUFlMXUwNzBOV2ttOFVuOXVsQkJpYU9oZnR5dnNxd1g1SkFMc29VWEtDbjRTb1Mzd2dQckQtaTROdnBHWjBOdngtb3pZWl9qQUhrTmtTX1VNeC1UNmtMRTNPRVpvbVRPVXZTM3hZeWtYWW5MNmFkb2swNjdnWWRtNENwcUUxZkFZam1STmhHMUNSMmRNUS1pQmVpNmhYVnE3M2ttQlhOU1YwY0tzNmdydkhTSHdKc3RkNFI2NmZCY0NkbS16b29RN29Hd0NTYzRmZVE2bVRfVE5BX2J0VlBrT2VnTldRMTRwUXdMSnRhNHpKaFpoYy1wQjd0TFROckYtNTVaU1JOY09DR3dQcUV2SW5JMHhXekRnS2lLSNIBsgNBVV95cUxObkFBYm4zRGtmbXpYUzIxSXZkcWlKb19kRkpVSWZUX3lGUzUtS3NlSGRkUUhLWFFNQmo4a3l1bUExc1p6OFItZzBWME5laXZNMk9keFptZlRMSEZROVFiRlIzWFB2clNDR21uNlpjZWhHRzlqU3lOSGdXQTk4R0E3X081QTF1V2kwNEdIbVpVOG5DZjhGY3VTX3ZtclVxME41Z2kxUkZhOHY2QlFaTW5OUmNVS0lsNzNhTmNaQ3lLeWxSbG9EMFRnY0VXZTdTN20wT1VXUHNvMTMtMXZUeVk5RnJOTzNBeEJ6T1F5Wm8waHZjVnVuTlhBRFJyc1I2QjhwQnZiZ0VQT1VxMTA5VE9PcEI4QlpoZWlUMlBiazdPejIxazQycVNPT3A5WlFRTEFBRmxCa0drelA1V2ZXd3dxMEp2SVllSUFlSHFyUUhSUFdoOWRNSlRuLXdwaHpFdjYwUkNZNWZtc0ZEa0tmaGJPZUlldVAwN2p0dUlQVXN2c3JnbjlWOTV2UU1SQ0ttbDdzYTFVb3lvU3htTHBjVVhWZTNOZGczREJJZXYyR090ZWsxZw?oc=5)
+
+---
+
+### [هل اقترب علاج الصلع؟ حبة دواء جديدة تحقق نتائج واعدة - زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVlQ4OEJRSXgwS241UTBfUXdVUDJueWI5VlhJNEJfOWJfTkNWc3dFelNYMVdaS2pHa05SWGptd2JZQ3pZMlZhN0Z6NzNHZTMyX3p6VFJZd1JRaXZ5N0NpRmFibU11dWNV?oc=5)
+
+2026-12-14 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVlQ4OEJRSXgwS241UTBfUXdVUDJueWI5VlhJNEJfOWJfTkNWc3dFelNYMVdaS2pHa05SWGptd2JZQ3pZMlZhN0Z6NzNHZTMyX3p6VFJZd1JRaXZ5N0NpRmFibU11dWNV?oc=5)
+
+---
+
+### [أخصائية أمراض رئة تحذر: إهمال علاج الربو قد يتطور إلى فشل تنفسي حاد](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsUHZzNEx1Sm5KeXBjQ0pmQVVWeUJMT1Flbmc0akkwQ3cxQzRJUjI4WWFjN1prZFNicG5F?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الربو</span> <span class="news-indication-tag">فشل تنفسي</span>
+
+<span class="news-basis">الصلة: “فشل تنفسي” → داعي الاستعمال المتوقع «respiratory failure» (L5)</span>
+
+المصدر: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsUHZzNEx1Sm5KeXBjQ0pmQVVWeUJMT1Flbmc0akkwQ3cxQzRJUjI4WWFjN1prZFNicG5F?oc=5)
+
+---
+
+### [هل اقتربت نهاية الصلع؟ حبة دواء تحمل نتائج واعدة - نافذة العرب](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbEN1TFFfUDBPM2N6U3dUYXBqdVlKZjlsS1dxZ2FPYm5IRG1IUnBLTmE4NnItUjM0SXZReVRGdUNMa056RUFGdGpIWWpaNU9qd3dpTjBZSXpvc3U2YW9vR2RBNU1SQnRXak9WQzhiVFhjckNtdmdnZGdGRkd6RmtfQm1WSGlZSGFlRk1nblliLWQtOVVCQlItTG1WRllJTHMyelZEcmxlMnpiZ2Jmb0tSQmRxU2ZuNFl6Tnd0bGNOOG1QczVMZVVQNThhZDVFQ3I1ZWgwaVlkTXlYekI2ZjFvZy1SUmtKU3BibXlhbjNqUlplTVAyZUFEMExtMHRrUDMyTDA5QXVMbVBzb0ozblhCai1YZVVkTG9NUWgwQUhtcF9CQXdra09yTlJ2amZzSzI0MUNGT0J6MTJzdk11MmZ3WV9ZNnZxUVM5eEt3c3dIMGpvV2NrRU82UU10dERtSTQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [نافذة العرب](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbEN1TFFfUDBPM2N6U3dUYXBqdVlKZjlsS1dxZ2FPYm5IRG1IUnBLTmE4NnItUjM0SXZReVRGdUNMa056RUFGdGpIWWpaNU9qd3dpTjBZSXpvc3U2YW9vR2RBNU1SQnRXak9WQzhiVFhjckNtdmdnZGdGRkd6RmtfQm1WSGlZSGFlRk1nblliLWQtOVVCQlItTG1WRllJTHMyelZEcmxlMnpiZ2Jmb0tSQmRxU2ZuNFl6Tnd0bGNOOG1QczVMZVVQNThhZDVFQ3I1ZWgwaVlkTXlYekI2ZjFvZy1SUmtKU3BibXlhbjNqUlplTVAyZUFEMExtMHRrUDMyTDA5QXVMbVBzb0ozblhCai1YZVVkTG9NUWgwQUhtcF9CQXdra09yTlJ2amZzSzI0MUNGT0J6MTJzdk11MmZ3WV9ZNnZxUVM5eEt3c3dIMGpvV2NrRU82UU10dERtSTQ?oc=5)
+
+---
+
+### [قنفذ يُصاب بـ«الصلع» ويفقد كل أشواكه - وكالة الرأي الفلسطينية -](https://news.google.com/rss/articles/CBMivgJBVV95cUxQdGpMRHJVR21VMUs0dXRwcUpWdWhSTnYtOFFTd3FZQUlmTjZhaDZYZTM0WmxDVGd0WVhkSjhRU2djRzRrWTYxc3ZQbzBONnZYZFl0eEJTN09JeXAtajZvQW9aRTdsazRUdm9UVVJUQWxFWGIwcFgzQWZzYnMzUnl6NDYzS2p6bVdvUkI5RGlMbHc4ak50QndDeTJtSFQzemZ5VlQ0U3BTa1U0cFJBdWh3YmNablZzLVNzWkIwbVFnb255R0lISEdEeTFVM3RrbktHandUNFB6bkhPTlhjdVdGdjU0X1dCRXBoV1g4VE14RlVxOVVzOUY0elF1ckxZSWc3ZjJwOU9XejJyUTNmZXUtVkRqT3BQOVo1WWZnOUNaUUJHY09VMHdwZnBqTUd1Z1N2Ql9yY0djRUQ2SFMyUEE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [وكالة الرأي الفلسطينية -](https://news.google.com/rss/articles/CBMivgJBVV95cUxQdGpMRHJVR21VMUs0dXRwcUpWdWhSTnYtOFFTd3FZQUlmTjZhaDZYZTM0WmxDVGd0WVhkSjhRU2djRzRrWTYxc3ZQbzBONnZYZFl0eEJTN09JeXAtajZvQW9aRTdsazRUdm9UVVJUQWxFWGIwcFgzQWZzYnMzUnl6NDYzS2p6bVdvUkI5RGlMbHc4ak50QndDeTJtSFQzemZ5VlQ0U3BTa1U0cFJBdWh3YmNablZzLVNzWkIwbVFnb255R0lISEdEeTFVM3RrbktHandUNFB6bkhPTlhjdVdGdjU0X1dCRXBoV1g4VE14RlVxOVVzOUY0elF1ckxZSWc3ZjJwOU9XejJyUTNmZXUtVkRqT3BQOVo1WWZnOUNaUUJHY09VMHdwZnBqTUd1Z1N2Ql9yY0djRUQ2SFMyUEE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Iopromide. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/iopromide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Iopromide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Iopromide؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Iopromide</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Iopromide</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/iopromide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (19)
 
 ### [نور الغندور تكشف للمرّة الأولى عن معاناتها مع الثعلبة](https://news.google.com/rss/articles/CBMioARBVV95cUxQejhiNlFWREdKUWNhdWRqVUU5cDlSOG5pdHlmbzQtMnBEOHN3NDlBX1FWb2FNcmRkTF9kVlFGYUpSbG1OSGd0SWF5NEpfclRxUWpTQ1dHcTY2bUR1a182QlEzcXdqYUZ6WW1FVmVDWC1PejlhMDE5aXVSVjRwaFNSYll6QVg0RHRocHVjWnQtVFVlWG44SzlLMEY2dkVBSDc1bXhHLXc5MXJlaTNVOWVTczlndXl0OVZHUjZCcWdRQmpZODhJWWlqTHhfX0NNTnNONXAxaGZEenhHamJONUF1N3JDQmFvQ0x5bmEtb01EU3ZCTkV4WmJqbHpXZU4wM185cmtMX1VlRFhiSHJCUk1OZmg3RF9ybVhobS1xMWNZOWt3SlpqNTlNN2xZYWUyeWxNOElYdE5qd21xdm5RSkduMDZpeXYzWThBc0ViVkc3ckI4OEdwNDR6LVVIOUtPdFdqQ3R0ajF2OHRocjlROVBaZ3ZfYi15NWVNTmJ5SHJXa0hGSURiR1E3ejhVTXJuMEpuLThSTXZIZGZJQTd4ZVIwdkFTdTU1Zkl4Q01JWU9XSVhXeV81ZFdES0tBSlRyemUyaTlNMjJDbjlMckdVNldhNzFFc092X1FmNGVjMTVKTlYzQXRMaXNFVnR6QlAxWC1oQXo3V1VHdlpHUDJMV3prXzF4YjhNS01lUHg0S3plTHI3cHNoR3N4UDFlR2RFVVUy?oc=5)
 
@@ -113,6 +113,26 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [هل اقترب علاج الصلع؟ حبة دواء جديدة تحقق نتائج واعدة - زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVlQ4OEJRSXgwS241UTBfUXdVUDJueWI5VlhJNEJfOWJfTkNWc3dFelNYMVdaS2pHa05SWGptd2JZQ3pZMlZhN0Z6NzNHZTMyX3p6VFJZd1JRaXZ5N0NpRmFibU11dWNV?oc=5)
+
+2026-12-14 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVlQ4OEJRSXgwS241UTBfUXdVUDJueWI5VlhJNEJfOWJfTkNWc3dFelNYMVdaS2pHa05SWGptd2JZQ3pZMlZhN0Z6NzNHZTMyX3p6VFJZd1JRaXZ5N0NpRmFibU11dWNV?oc=5)
+
+---
+
+### [هل اقتربت نهاية الصلع؟ حبة دواء تحمل نتائج واعدة - نافذة العرب](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbEN1TFFfUDBPM2N6U3dUYXBqdVlKZjlsS1dxZ2FPYm5IRG1IUnBLTmE4NnItUjM0SXZReVRGdUNMa056RUFGdGpIWWpaNU9qd3dpTjBZSXpvc3U2YW9vR2RBNU1SQnRXak9WQzhiVFhjckNtdmdnZGdGRkd6RmtfQm1WSGlZSGFlRk1nblliLWQtOVVCQlItTG1WRllJTHMyelZEcmxlMnpiZ2Jmb0tSQmRxU2ZuNFl6Tnd0bGNOOG1QczVMZVVQNThhZDVFQ3I1ZWgwaVlkTXlYekI2ZjFvZy1SUmtKU3BibXlhbjNqUlplTVAyZUFEMExtMHRrUDMyTDA5QXVMbVBzb0ozblhCai1YZVVkTG9NUWgwQUhtcF9CQXdra09yTlJ2amZzSzI0MUNGT0J6MTJzdk11MmZ3WV9ZNnZxUVM5eEt3c3dIMGpvV2NrRU82UU10dERtSTQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [نافذة العرب](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbEN1TFFfUDBPM2N6U3dUYXBqdVlKZjlsS1dxZ2FPYm5IRG1IUnBLTmE4NnItUjM0SXZReVRGdUNMa056RUFGdGpIWWpaNU9qd3dpTjBZSXpvc3U2YW9vR2RBNU1SQnRXak9WQzhiVFhjckNtdmdnZGdGRkd6RmtfQm1WSGlZSGFlRk1nblliLWQtOVVCQlItTG1WRllJTHMyelZEcmxlMnpiZ2Jmb0tSQmRxU2ZuNFl6Tnd0bGNOOG1QczVMZVVQNThhZDVFQ3I1ZWgwaVlkTXlYekI2ZjFvZy1SUmtKU3BibXlhbjNqUlplTVAyZUFEMExtMHRrUDMyTDA5QXVMbVBzb0ozblhCai1YZVVkTG9NUWgwQUhtcF9CQXdra09yTlJ2amZzSzI0MUNGT0J6MTJzdk11MmZ3WV9ZNnZxUVM5eEt3c3dIMGpvV2NrRU82UU10dERtSTQ?oc=5)
+
+---
+
 ### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
 
 2026-12-11 <span class="news-indication-tag">التهاب المفاصل</span> <span class="news-indication-tag">التهاب المفاصل الروماتويدي</span>
@@ -120,6 +140,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “التهاب المفاصل الروماتويدي” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
 
 المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+---
+
+### [قنفذ يُصاب بـ«الصلع» ويفقد كل أشواكه - وكالة الرأي الفلسطينية -](https://news.google.com/rss/articles/CBMivgJBVV95cUxQdGpMRHJVR21VMUs0dXRwcUpWdWhSTnYtOFFTd3FZQUlmTjZhaDZYZTM0WmxDVGd0WVhkSjhRU2djRzRrWTYxc3ZQbzBONnZYZFl0eEJTN09JeXAtajZvQW9aRTdsazRUdm9UVVJUQWxFWGIwcFgzQWZzYnMzUnl6NDYzS2p6bVdvUkI5RGlMbHc4ak50QndDeTJtSFQzemZ5VlQ0U3BTa1U0cFJBdWh3YmNablZzLVNzWkIwbVFnb255R0lISEdEeTFVM3RrbktHandUNFB6bkhPTlhjdVdGdjU0X1dCRXBoV1g4VE14RlVxOVVzOUY0elF1ckxZSWc3ZjJwOU9XejJyUTNmZXUtVkRqT3BQOVo1WWZnOUNaUUJHY09VMHdwZnBqTUd1Z1N2Ql9yY0djRUQ2SFMyUEE?oc=5)
+
+2026-12-10 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [وكالة الرأي الفلسطينية -](https://news.google.com/rss/articles/CBMivgJBVV95cUxQdGpMRHJVR21VMUs0dXRwcUpWdWhSTnYtOFFTd3FZQUlmTjZhaDZYZTM0WmxDVGd0WVhkSjhRU2djRzRrWTYxc3ZQbzBONnZYZFl0eEJTN09JeXAtajZvQW9aRTdsazRUdm9UVVJUQWxFWGIwcFgzQWZzYnMzUnl6NDYzS2p6bVdvUkI5RGlMbHc4ak50QndDeTJtSFQzemZ5VlQ0U3BTa1U0cFJBdWh3YmNablZzLVNzWkIwbVFnb255R0lISEdEeTFVM3RrbktHandUNFB6bkhPTlhjdVdGdjU0X1dCRXBoV1g4VE14RlVxOVVzOUY0elF1ckxZSWc3ZjJwOU9XejJyUTNmZXUtVkRqT3BQOVo1WWZnOUNaUUJHY09VMHdwZnBqTUd1Z1N2Ql9yY0djRUQ2SFMyUEE?oc=5)
 
 ---
 

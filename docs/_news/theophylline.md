@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Theophylline. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/theophylline/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Theophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Theophylline؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Theophylline</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Theophylline</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/theophylline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### [أخصائية أمراض رئة تحذر: إهمال علاج الربو قد يتطور إلى فشل تنفسي حاد](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsUHZzNEx1Sm5KeXBjQ0pmQVVWeUJMT1Flbmc0akkwQ3cxQzRJUjI4WWFjN1prZFNicG5F?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الربو</span> <span class="news-indication-tag">فشل تنفسي</span>
+
+<span class="news-basis">الصلة: “الربو” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsUHZzNEx1Sm5KeXBjQ0pmQVVWeUJMT1Flbmc0akkwQ3cxQzRJUjI4WWFjN1prZFNicG5F?oc=5)
+
+---
 
 ### [الصحة تقدم روشتة شتوية لمرضى الربو.. 4 نصائح لتجنب نوبات ضيق التنفس - اليوم السابع](https://news.google.com/rss/articles/CBMiyANBVV95cUxPZk14dkZsRTVwcDNLaC1rR3E2UldjYlYtZG9BZnRERnYxM0VYSTgweUZKRUhLNEtJbXNNS3pjdzlYLWdkQkRoeWdUX0JFT3VFVUFZRWQ4YkNPTGFUOGRoNnQyNjdBTzQ3NHZhc29wbWNfQ0lIaGF3YnJGUEt6bXdSakRDNWJtamUtYWdZRmlUYTJ2Q3hIYkdjdENoYnpFZXZLeWd4cHdjcERrWHZQSXN2d2YyMHJOUGFFX3FJdTVjMXBCTlRMWjJNTkk3SWpEZGxrMUpoOEdBdkRxRVJ0SlVTSFlldzhSSTdpRzdpY2IwZDBuM3c5c0JUb2N0em15RGtGcm5VTnZLbkU0a3ZsZEZlWDM0UnAycC1DOGhSVTdGZy1qQVJ1QmJDSFlPZUtobkY0blRWN2x6WFNvSEpjT1NFX1diLV9mLXBJbzQ5TUQ5eTZuVnRPQU1BMm83YXJLckc2d29lTGNDM2N3YlhsR1NUZnVVaG1HMFhTU0pOTlA2azU5SHFGcHYxck1HQ2VUMEdHY0ZtUWRGMUhsVG5QTnZXUVVkRmh4OGEyLVlrY1d2TlpoWmgzVnZJU3FWZm9jZXVUcGxxak9qX1LSAcMDQVVfeXFMTXVZaGkxWmhCQXhWX1ZxN1NlWnBvRmtSY2NISnpxSWNaMU91WFRGTFhEQ0t2emQxZ0QzTnJlcU9vZzhMUGNZOVNYcnNQY2cwZi1NdTR0ZzBNRVR3TlZTaThraGdOYUQ2UTFQaWloazMxb1RnV0dHMy1NWmVzYlJMbC1uTmdEYUJsSzhQX3EtQW5ldzk0U0JEaE5PX2tLXzM3NjRhOGpDdHo0azdIMnd2NmEtZm1mSlVWXzI2elZqX296WENSbTdMdVJrYjVlenBVY0Z5SE0tMVZ3ODZHU2dHNVJYQ196VzFJeFBnZVAzeGhCdEc0RnJJNlA1V0hva3BYZ01ETE96eklZUnZEOUtaRlFWX2JkR29qOXhoSXhZXzMwRHpCaEdHS1BjeUVjWk1SOGJTYWJuY19uMGgySkVSUENXTVQ2dlJhUjEtLWNhQmpTUWFpMjNlak9LQkcyWWRFQkgwWU5jWEF5bWM0UzBoZVM2Qks4ZTFldURnLUZUZTBXOXpIVjVnVkxVTjNfQmlOMWtlOUlyeEdCTFlUWlB6a005djJibFZ1QVg0WUk1VGVmZ2FmMmozbm0ta2R6VUhxWXhtQQ?oc=5)
 

@@ -1,0 +1,54 @@
+---
+layout: default
+title: "أخبار عن الفشل التنفسي (respiratory failure)"
+parent: أخبار صحية
+nav_exclude: true
+description: "أخبار صحية عن الفشل التنفسي (respiratory failure). 2 خبرًا، 1 من الأدوية ذات الصلة."
+permalink: /news/respiratory-failure/
+last_modified_at: 2026-12-17
+---
+
+# أخبار عن الفشل التنفسي (respiratory failure)
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الفشل التنفسي (respiratory failure)؟">
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>الفشل التنفسي (respiratory failure)</strong> و1 من الأدوية ذات الصلة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الفشل التنفسي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+</div>
+
+<div class="related-drugs-card">
+<strong>أدوية لها داعٍ متوقع ذو صلة</strong>
+<p>تشمل دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي للأدوية التالية هذا المرض. لم يتم التحقق من التنبؤات سريريًا:</p>
+<ul>
+<li><a href="{{ '/drugs/dorzolamide/' | relative_url }}">Dorzolamide</a></li>
+</ul>
+</div>
+
+## أخبار ذات صلة (2)
+
+### [سجائر إلكترونية بنكهات الفاكهة: خطر يمتد إلى الرئتين وقد يبلغ الفشل التنفسي - نيو ترك بوست](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkRXcGQ4UVNXbmV4SFIxUGtQVlRoOW9HQkFLdllCeFlBSG45ZzE5SVVTNW9yWm5OampyOGxUSVo2NUlnWk5JN1lHOVFKU19CWUgxYWRzLUdEbHRuODhGdlFrcVJIZU1oa1UtSGZDeng3NkxIRmMtSXNKY1RtV2hTRHBMS1BsQzF4d0dFY19PbVpaQ0VqRmFEVW5VUmZWd21icFZFMUV5WEZQOHNMNTNyZGh6TTRieDE5?oc=5)
+
+2026-12-16
+
+المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkRXcGQ4UVNXbmV4SFIxUGtQVlRoOW9HQkFLdllCeFlBSG45ZzE5SVVTNW9yWm5OampyOGxUSVo2NUlnWk5JN1lHOVFKU19CWUgxYWRzLUdEbHRuODhGdlFrcVJIZU1oa1UtSGZDeng3NkxIRmMtSXNKY1RtV2hTRHBMS1BsQzF4d0dFY19PbVpaQ0VqRmFEVW5VUmZWd21icFZFMUV5WEZQOHNMNTNyZGh6TTRieDE5?oc=5) · [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaS1VDUUZxcmx4d041ZnhDYmUyRUNyTGVSUUx6Rl9FMGF4MDZkQzdnY196WV82Sm1xMEFMZVJZeWlIcjZzWlkwMTNKUlpxRE9BYmVv?oc=5)
+
+---
+
+### [أخصائية أمراض رئة تحذر: إهمال علاج الربو قد يتطور إلى فشل تنفسي حاد](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsUHZzNEx1Sm5KeXBjQ0pmQVVWeUJMT1Flbmc0akkwQ3cxQzRJUjI4WWFjN1prZFNicG5F?oc=5)
+
+2026-12-13
+
+المصدر: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBsUHZzNEx1Sm5KeXBjQ0pmQVVWeUJMT1Flbmc0akkwQ3cxQzRJUjI4WWFjN1prZFNicG5F?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>

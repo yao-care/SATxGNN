@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Glimepiride. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Glimepiride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Glimepiride؟">
-يوجد حاليًا <strong>48 خبرًا</strong> عن <strong>Glimepiride</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>50 خبرًا</strong> عن <strong>Glimepiride</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/glimepiride/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (48)
+## أخبار ذات صلة (50)
 
 ### [أبحاث سعودية: 15.5% من مرضى السكري سجلوا سكر تراكمي أقل من 7%](https://news.google.com/rss/articles/CBMiREFVX3lxTE5kVExNd2lyVTFEYWhYVmxQa2dneFVBTXVqdEJfekVndDE5RENza2ZJT3h1OHdWTW9pNm1DMDBwZjI0d3R4?oc=5)
 
@@ -100,6 +100,36 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMihgVBVV95cUxPdmUwbVBYLWFLWXZKUzlKOVBMT2xDa1hHN3lNU0Z6OW1wS3hvNXdlUDVodDJaNTlsVFNXeUctU1hrMmpIZkg2T2txdTFTeGVib0xpNEEtaGJteDAzM2RrbE16ZktZWm03RXBSVDd2TUtIWHZSTWVVbUJOSHJUenQ3N1ltRTVIX2c2c2pxRjlWR1lkZGZuZjNiUlZRMGpYeGlLQnczYUpnaVh4RTdzbzRkUUkycGdwZVIzZzJmdzhCZDVxcHZtNU5UdDNfZVBmRFNneXdtbXFWWm9sNkpxa3c0ZGxSR1pleTg0SnpWZ3VXb3RHZGlRbTRoWWJibjgyZ2ZIZHhVSFMxMXNHZndISF9fbXdzQm5ST0xTMmxMZnZsNmhCUzNIRGQ4MkhPTkI3bGQteUNIMzh3TExuNVAyaERtOVpIbHlfeHdzcWJDRlFkbnpxQUg4SVR0QkVPWkVPTWxzQ3RxeGp3d0RVR1oxOFhMRXpnQnFwblN3ZGk2dWkzenZndjBKM1pkWmtaYWlrZzBBZHdwX0JkZTNjVGVrYldvN1pFYTJ3UUwybHRVcjI1eDNadkxSUjc1R0RTMWxzeHNoM2FyLWlsS2pLaU8yQ2JVWFYzaUx5Yy02Tm40eEEyYUIxVW4tSl8xNGI4M2NnWVhxekhCNzBZM1Z0NnJLdnNQaGZ1VDBsaVJqSzhuWmF0WFlqNDhHYlRteGlwcXdJczFoTC1KUTZOVmRGR0ZaamJZV0tmcWl2aHRRaVoxb0I3Q3BETUlmNkxuUk9hd1BjNDZPMmtDeVhGN3g0clA0NGZzYldycTR6SFE3b1VQcjVIVC14enl6WG55b3RvXzc1RjZ0RkhFZXpn?oc=5)
+
+---
+
+### [اكتشاف عضلي يمهد لعلاج السكري دون أنسولين - النهضة نيوز](https://news.google.com/rss/articles/CBMi0wNBVV95cUxNNWFYSFlVaVpjT1NLYkFxTmNlUXJpNnpQMlg4aFdnb3RHLVhob1JKeDRTQjlpbGU2ajkwYWV6REZqM1dEOUtXU29YOEVLb243eUhfSW0td1ZfM3dZMHRIemZmNWtLUmdPOEtrZlU1UnNiREFUT29sN1IxZUJTN19STTNoT3hnTFl1cFV4WUNISVMtVWZTcUVnWTN1TkgzRHFyQkpjZHl4cGNwVG1TWmE1ZlQ3SUNtcmVmVTNublA5Q3FtZHpNbHF0M2lObjB1RWtPNzMtck9jWEVsOW1wU1VPODRmbzdQcmV4b0VuUVBLVjRQTVl1OVcxSy1ia0JVU3BRbU5iSncyblpHTnl3SklLcGdDSjRVcllHNkxZbjk0bk5SUzBtVzFxUV9taWhaLV9rcEt2WG9IR1RpaUg3dThrVUk3OFVhbk05cWZsaGk5eWU3b3V4YTNyaDZnZXF1U0FpNFZSZVEyNFNKcFE3cTBGa1lMb0JkR250dHhuMFYxbGpMLUpqX3NUV2VrNlp3S3FYUzZBdGFaRnM5aXJlNFNmbld6d0pRNTRhVl9Mci1MOXNyUklsOTgzczNGVWx6TG04ZlVaVWdHSE45N2ktRjEwTUV2QQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [النهضة نيوز](https://news.google.com/rss/articles/CBMi0wNBVV95cUxNNWFYSFlVaVpjT1NLYkFxTmNlUXJpNnpQMlg4aFdnb3RHLVhob1JKeDRTQjlpbGU2ajkwYWV6REZqM1dEOUtXU29YOEVLb243eUhfSW0td1ZfM3dZMHRIemZmNWtLUmdPOEtrZlU1UnNiREFUT29sN1IxZUJTN19STTNoT3hnTFl1cFV4WUNISVMtVWZTcUVnWTN1TkgzRHFyQkpjZHl4cGNwVG1TWmE1ZlQ3SUNtcmVmVTNublA5Q3FtZHpNbHF0M2lObjB1RWtPNzMtck9jWEVsOW1wU1VPODRmbzdQcmV4b0VuUVBLVjRQTVl1OVcxSy1ia0JVU3BRbU5iSncyblpHTnl3SklLcGdDSjRVcllHNkxZbjk0bk5SUzBtVzFxUV9taWhaLV9rcEt2WG9IR1RpaUg3dThrVUk3OFVhbk05cWZsaGk5eWU3b3V4YTNyaDZnZXF1U0FpNFZSZVEyNFNKcFE3cTBGa1lMb0JkR250dHhuMFYxbGpMLUpqX3NUV2VrNlp3S3FYUzZBdGFaRnM5aXJlNFNmbld6d0pRNTRhVl9Mci1MOXNyUklsOTgzczNGVWx6TG04ZlVaVWdHSE45N2ktRjEwTUV2QQ?oc=5)
+
+---
+
+### [اكتشاف مسار عضلي جديد.. هل يودّع مرضى السكري حقن الإنسولين؟ | التلفزيون العربي - التلفزيون العربي](https://news.google.com/rss/articles/CBMivwNBVV95cUxPMmtxOVZLeEp5MXl6QkZTMG1ZbVkzeXhkaWE3XzZvNWIyNVZfbG5Fc1pRcks5SUFTcVYycklrXy1pQ3NLYUNpdHNxUDJnZ0RoS1YtX296RFA0VGJpWnpRa3Nua3c3aHdCaVBpRG9zYUpodm5neXByd2l5MGI0eEpMTG0wY09jcm9LMXRjdXViMGtuYmRkM2RUUGpVSWl0SDdfMzBEQ3ZqWk5Ha29xWDNlUzl6Wmdvd2t6elpfZmZBV29TYTZsR3RFemxRUXVMblhJd0RwbGlfUXIwU1hOMVpJSTc2YUJoMmNHRHlINHpseTVuSHRUUm04SlJSVTkwaWQ2blU4SHI0MEFkVXFPVVBJUnVzYkZPYzd0UHdCY3pvUG1nSzM0MGgzSkdJR2JWQnFWWFk3MzZjQnZsZjJJdldRN01HWktwbnZtdmRpcDV3SURVSGRoUzJTMHB3WkNfWU1lM2dNdlhKYTlmb3hHelBaSngtU3VOdXUwZ0xqYVlfX01ZMGtQZjNIblE4T1B6VFFTN29wbnV2VjMtWl9PT1hUbnA1MTRYbEpxZUlBd2g0eXg1ZG9DN3VpMFNHZVBsMnfSAcQDQVVfeXFMT2ZDYm5zcGh0YmJLa0UyeFRKV2hEaE1KcFpfSmc2eUhIUEp2Q3VFT1NfMzRJWDd4dWdTZ1ZISDJnN0szV1Z6VmhaQUpvOV9LdUlOLWlEYUp2cHFSdVVrQ05pOGJVOFBvdS1CZVVBWm9hbXVsdGh4OFNJbDQwUEd1SUZJdGxJaUZtdElkRmphdVhqeTdsVGpwSjRlLXE3LTdLQmo2dWw3RW1xWUNVSFBrZk1QcXREMWpFUVdTNzY5c2twU1AyRWRhbE9vQ05qemFuSmhBZDBIb3B4VUZhd1ViTVZYbkhiVmV5V21yZkZoeFd5bXMyTHBaYklhbm1ZTFJHQm1iS2JWNktKZE5ydkRqZG9MakVSNy1WVF85WEh1VElLSHQ4LXlEUjFZYWpDM3ktNUJPaWRkVnlHbGFJTEh2Nm95TmFkcXk3WVdoaUhsZTF3MTI4VFd3S0xrVjFkWkZsWGVIeGJreFRrNldCUS0yRzF1LVlnZzF4UEZSU1pOWnI5aVJmYS16LXJzSmR0RGFzckJNa3BHX2daTkRYc2VQc21Iek9hX1RpNDJiTXhzVzJOQXNTNFh0ckdsNXVVbWZEb3VMcHg?oc=5)
+
+2026-12-15 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [التلفزيون العربي](https://news.google.com/rss/articles/CBMivwNBVV95cUxPMmtxOVZLeEp5MXl6QkZTMG1ZbVkzeXhkaWE3XzZvNWIyNVZfbG5Fc1pRcks5SUFTcVYycklrXy1pQ3NLYUNpdHNxUDJnZ0RoS1YtX296RFA0VGJpWnpRa3Nua3c3aHdCaVBpRG9zYUpodm5neXByd2l5MGI0eEpMTG0wY09jcm9LMXRjdXViMGtuYmRkM2RUUGpVSWl0SDdfMzBEQ3ZqWk5Ha29xWDNlUzl6Wmdvd2t6elpfZmZBV29TYTZsR3RFemxRUXVMblhJd0RwbGlfUXIwU1hOMVpJSTc2YUJoMmNHRHlINHpseTVuSHRUUm04SlJSVTkwaWQ2blU4SHI0MEFkVXFPVVBJUnVzYkZPYzd0UHdCY3pvUG1nSzM0MGgzSkdJR2JWQnFWWFk3MzZjQnZsZjJJdldRN01HWktwbnZtdmRpcDV3SURVSGRoUzJTMHB3WkNfWU1lM2dNdlhKYTlmb3hHelBaSngtU3VOdXUwZ0xqYVlfX01ZMGtQZjNIblE4T1B6VFFTN29wbnV2VjMtWl9PT1hUbnA1MTRYbEpxZUlBd2g0eXg1ZG9DN3VpMFNHZVBsMnfSAcQDQVVfeXFMT2ZDYm5zcGh0YmJLa0UyeFRKV2hEaE1KcFpfSmc2eUhIUEp2Q3VFT1NfMzRJWDd4dWdTZ1ZISDJnN0szV1Z6VmhaQUpvOV9LdUlOLWlEYUp2cHFSdVVrQ05pOGJVOFBvdS1CZVVBWm9hbXVsdGh4OFNJbDQwUEd1SUZJdGxJaUZtdElkRmphdVhqeTdsVGpwSjRlLXE3LTdLQmo2dWw3RW1xWUNVSFBrZk1QcXREMWpFUVdTNzY5c2twU1AyRWRhbE9vQ05qemFuSmhBZDBIb3B4VUZhd1ViTVZYbkhiVmV5V21yZkZoeFd5bXMyTHBaYklhbm1ZTFJHQm1iS2JWNktKZE5ydkRqZG9MakVSNy1WVF85WEh1VElLSHQ4LXlEUjFZYWpDM3ktNUJPaWRkVnlHbGFJTEh2Nm95TmFkcXk3WVdoaUhsZTF3MTI4VFd3S0xrVjFkWkZsWGVIeGJreFRrNldCUS0yRzF1LVlnZzF4UEZSU1pOWnI5aVJmYS16LXJzSmR0RGFzckJNa3BHX2daTkRYc2VQc21Iek9hX1RpNDJiTXhzVzJOQXNTNFh0ckdsNXVVbWZEb3VMcHg?oc=5)
+
+---
+
+### [افتتاح مركز للتربية العلاجية لفائدة الأطفال المصابين بداء السكري من النوع الأول بمراكش | Page 2858 | MAP - | MapNews](https://news.google.com/rss/articles/CBMiqwVBVV95cUxONDV6UDQ4OHpCN2dKRW40endpZnpaaEFBNV9GVl9Fb01NMzFoSnVLMGhVYnVTX3hsYUNpeUJnSGJBZGM0dUg0eGM4YnNpbVlyRzFKZjhGUlpPQTBBTUhqZlRXRnh0dEV0dVlJNkt1Yk9MbmVvbzJaTmUwemtwRzJaaEhrVGlqNEpjd1NlRGdfYXVYalFsangxenc0NUVyd0FBeElTOUhFSmFSMHpQUndtc1YxSTV1aV9EazVKYU1vUTd2dld1Z19SeWJZLVZqdXEzdFp5Rk8tOTdBZFBBanZaYXZPZ1NDdmk1b2VzQ244SDdDQk5Bd1pfeWFiemZSN3dJR0ItMXhTVjJNc1NwODBTNE01R2ltTE9adWJHYlR4eEtzYWdWOUZLRzBGV2Uyc20ySjM1YXVyc3lvVUZtTS1FWXhrRHFQWlI3U0F5dnpYU0ZqWWh2aEVjT2VheG1DbW5DLTlRNTEyUHVXeUVTSGNzaWl4VGswRTA1VzIxUEgtMC1HQ1JUSjNta095MFpIQkdDUGhmZlVUSlVCNjZFM1diZ211bTJtYW9TSVIxTWhOczdRUHFsdTVOS1M3VVNXOG5QenF2anFyeHFGR2xjbzV1WE1xSmJQWTlFOUd4dFVMRTVvSV95cWhieUtPWk9yOFdTX3NkNWJoWjhlR2F5UDI5X2JFamxDX3hkZTlyWFVKNktNcm5PSVhlTXhpZHNHSDNPZjQ2TWlUMUlXUXRqcHlreWFKZEpsdjUwMG52MVpSSmlMVzRabGV5cHBEMm9zSWhPdzlMa3NRT1FDTWlPNTcyME5XZk83RFQzbUFGOHBRQWd3X1VEeGtPbl9HZ0NldVNpbUpHcXA5dGFmeUl2cHlZbzJDWU1yb01WbkpCRWNyVDJwRVZRLWRHZDNtUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [| MapNews](https://news.google.com/rss/articles/CBMiqwVBVV95cUxONDV6UDQ4OHpCN2dKRW40endpZnpaaEFBNV9GVl9Fb01NMzFoSnVLMGhVYnVTX3hsYUNpeUJnSGJBZGM0dUg0eGM4YnNpbVlyRzFKZjhGUlpPQTBBTUhqZlRXRnh0dEV0dVlJNkt1Yk9MbmVvbzJaTmUwemtwRzJaaEhrVGlqNEpjd1NlRGdfYXVYalFsangxenc0NUVyd0FBeElTOUhFSmFSMHpQUndtc1YxSTV1aV9EazVKYU1vUTd2dld1Z19SeWJZLVZqdXEzdFp5Rk8tOTdBZFBBanZaYXZPZ1NDdmk1b2VzQ244SDdDQk5Bd1pfeWFiemZSN3dJR0ItMXhTVjJNc1NwODBTNE01R2ltTE9adWJHYlR4eEtzYWdWOUZLRzBGV2Uyc20ySjM1YXVyc3lvVUZtTS1FWXhrRHFQWlI3U0F5dnpYU0ZqWWh2aEVjT2VheG1DbW5DLTlRNTEyUHVXeUVTSGNzaWl4VGswRTA1VzIxUEgtMC1HQ1JUSjNta095MFpIQkdDUGhmZlVUSlVCNjZFM1diZ211bTJtYW9TSVIxTWhOczdRUHFsdTVOS1M3VVNXOG5QenF2anFyeHFGR2xjbzV1WE1xSmJQWTlFOUd4dFVMRTVvSV95cWhieUtPWk9yOFdTX3NkNWJoWjhlR2F5UDI5X2JFamxDX3hkZTlyWFVKNktNcm5PSVhlTXhpZHNHSDNPZjQ2TWlUMUlXUXRqcHlreWFKZEpsdjUwMG52MVpSSmlMVzRabGV5cHBEMm9zSWhPdzlMa3NRT1FDTWlPNTcyME5XZk83RFQzbUFGOHBRQWd3X1VEeGtPbl9HZ0NldVNpbUpHcXA5dGFmeUl2cHlZbzJDWU1yb01WbkpCRWNyVDJwRVZRLWRHZDNtUQ?oc=5)
 
 ---
 
@@ -203,6 +233,16 @@ last_modified_at: 2026-12-16
 
 ---
 
+### [«صحة» تطوّر مركز السكري والغدد الصماء في مدينة الشيخ خليفة الطبية - الاتحاد للأخبار](https://news.google.com/rss/articles/CBMipARBVV95cUxQRll1cGl5aVJtb0lsTk9FaXlhRE81bDJ2S3VMYWxqNWRfT00xNDZDSEdoR1FYNWdqN1d3S29yT1luUExTcUpYYno5MEpWUVdwUy1OZnlFWTVEN2I1QjJBdnhCQmZiNjhTOFZIejBmdFd3UnVyLTFIVU1LaHRZeDB0X3NIcVNSSzNXZEFhZGlvOHQ4dTU0YlBrUUU0bV9DbndsUFliZWF6cWt1MzR1MmtZTTVSUTQzQlZLaDh3Rlg4el9saDJWQnNST1lCSE8xZXdCRXVOQjNKZUpZY1M5M2xQRDNyUEJSY1ZJNWJUam9XXzR0Y3FhSjZob2xhMGdzb0xzN3dUbWpHeFZvVkNPZ21fR2plLXhHSU9YSWgxNGtwNzlkSTZxQUV3YzVjZDJlbUxVT3lKcG5MZzlLMDA4NUlkd0ZLZEVwNUJ3YVEtUl9JOElET1lSZ2pZQ3dyLWR5Y1AwUzZqVHBiOXRBZktqV2ZUR3REeGt3ZDBvdnVUVkViM3h2NFFkTnN2UTBGb3JZOUhOMkJKSzRNcjFvanlEQ1FxNm96elRsWElrVW94ZzBQMEFPNVVCM3FFZEJYNGhKXzZweUlnOC1qMlJLaDdnVTNmcDhTTktvUExvQ25wWGgzWXR0TjlkV0daZE9oSDE5Z1hNSDRtakswMElENGdhZGVwUnpiUzVUVGF4RjlNUmp5YTd1Q0FrQzJDTUNHNDFQTVlEY25qSA?oc=5)
+
+2026-12-12 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الاتحاد للأخبار](https://news.google.com/rss/articles/CBMipARBVV95cUxQRll1cGl5aVJtb0lsTk9FaXlhRE81bDJ2S3VMYWxqNWRfT00xNDZDSEdoR1FYNWdqN1d3S29yT1luUExTcUpYYno5MEpWUVdwUy1OZnlFWTVEN2I1QjJBdnhCQmZiNjhTOFZIejBmdFd3UnVyLTFIVU1LaHRZeDB0X3NIcVNSSzNXZEFhZGlvOHQ4dTU0YlBrUUU0bV9DbndsUFliZWF6cWt1MzR1MmtZTTVSUTQzQlZLaDh3Rlg4el9saDJWQnNST1lCSE8xZXdCRXVOQjNKZUpZY1M5M2xQRDNyUEJSY1ZJNWJUam9XXzR0Y3FhSjZob2xhMGdzb0xzN3dUbWpHeFZvVkNPZ21fR2plLXhHSU9YSWgxNGtwNzlkSTZxQUV3YzVjZDJlbUxVT3lKcG5MZzlLMDA4NUlkd0ZLZEVwNUJ3YVEtUl9JOElET1lSZ2pZQ3dyLWR5Y1AwUzZqVHBiOXRBZktqV2ZUR3REeGt3ZDBvdnVUVkViM3h2NFFkTnN2UTBGb3JZOUhOMkJKSzRNcjFvanlEQ1FxNm96elRsWElrVW94ZzBQMEFPNVVCM3FFZEJYNGhKXzZweUlnOC1qMlJLaDdnVTNmcDhTTktvUExvQ25wWGgzWXR0TjlkV0daZE9oSDE5Z1hNSDRtakswMElENGdhZGVwUnpiUzVUVGF4RjlNUmp5YTd1Q0FrQzJDTUNHNDFQTVlEY25qSA?oc=5)
+
+---
+
 ### [مفاجأة بشأن السكري.. جوافة الأناناس قد تخفض ضغط الدم](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZMmtWMXpLdml0QlVDNEw0eGs4bmtaOHBzWnhBOUxXdW03N3ItcnpVRWlscjd4V1Z6UzM4MmVjNTgtV2dXUmZMQU1DR05pNENVN1M5SdIBVEFVX3lxTE5yUU8wYk5ibGR1RllRTHFfbHBBN3RCS1gyUmIyVW15VGNabk9ER1k3YVVhLUtrUWg0blB0ZFVsRFVIbXN4YkNUOTZVZ0x6T3ZDaVlyNw?oc=5)
 
 2026-12-12 <span class="news-indication-tag">السكري</span>
@@ -220,6 +260,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
+
+---
+
+### [الصحة العالمية تطلق إرشادات جديدة لعلاج السكري من النوع الأول](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hckpSUFhpR0JVaTh1SkRUU2NfSU1Zdkg0NE1icC1fYjB0Z0JPU0l6dkZqNmRLSnp4VU8tMWFrbm4tVnpQYXVXcw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [RojNews.News](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hckpSUFhpR0JVaTh1SkRUU2NfSU1Zdkg0NE1icC1fYjB0Z0JPU0l6dkZqNmRLSnp4VU8tMWFrbm4tVnpQYXVXcw?oc=5)
 
 ---
 
@@ -490,36 +540,6 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [www.annaharkw.com](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkhNSzg2Sy1yWHdodmVWZHd1WDFxbzRUc243ME94MXBLb28yc0FkWkx1N0pXYm96Ykp3N2xwa2lpZnVJd1ZpNm9Eb0RUTU5KVWpraDNtT2VLU1FmbHFCUTVtUXphbXo2WWRXZmhDaktoRl9nSTZ3YzJJSlUwVV8zYk5YR1k5ckljTHdnem04WFBINS03OTZjTw?oc=5)
-
----
-
-### [316 عيادة لمتابعة السكري بـ«الرعاية الأولية» - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PZzhzVDhKelVqYnF2YkFkR2N6T094eUl6TDh2MGtIb2dwTmVOVDFYVnRRODZyeU5GcUJod00xYkFTZy1LS2Q1Slh0akVuY3NNZF9z?oc=5)
-
-2026-12-01 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PZzhzVDhKelVqYnF2YkFkR2N6T094eUl6TDh2MGtIb2dwTmVOVDFYVnRRODZyeU5GcUJod00xYkFTZy1LS2Q1Slh0akVuY3NNZF9z?oc=5)
-
----
-
-### [316 عيادة لمتابعة السكري في مراكز الرعاية الصحية الأولية بالكويت - الكويت بوست](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wR1pYODkxYU1Tcy1lS1VjOXNlckpkaVg2UUhZbDhyOE8xV2I5ZkQ0NkhyQTBtXzNaQUNkWWxRU2loRlB5WDAxT2xwN3ZiU0dVdVl3?oc=5)
-
-2026-12-01 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الكويت بوست](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1wR1pYODkxYU1Tcy1lS1VjOXNlckpkaVg2UUhZbDhyOE8xV2I5ZkQ0NkhyQTBtXzNaQUNkWWxRU2loRlB5WDAxT2xwN3ZiU0dVdVl3?oc=5)
-
----
-
-### [الصحة العامة تعلن عن ندوة حول المراحل الصامتة لداء السكري من النوع الأول](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VaXBOR1ZFNU5PcjMtN0VuNUdiMS1qMVNCZHVMUXBrSDZqaG54QV9DWEZoOGctMW11d09kNWlyVVNtM2xZ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VaXBOR1ZFNU5PcjMtN0VuNUdiMS1qMVNCZHVMUXBrSDZqaG54QV9DWEZoOGctMW11d09kNWlyVVNtM2xZ?oc=5)
 
 ---
 

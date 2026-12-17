@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Trifluoperazine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/trifluoperazine/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Trifluoperazine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Trifluoperazine؟">
-يوجد حاليًا <strong>24 خبرًا</strong> عن <strong>Trifluoperazine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Trifluoperazine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/trifluoperazine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (24)
+## أخبار ذات صلة (26)
 
 ### [متحور كورونا الجديد «بيرجو» يثير القلق.. هل تتراجع فاعلية المناعة السابقة أمامه؟ - مقالات نيوز -](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qRXB6d195UUh4amNvMDhMZWtKOHRjQUNaY0hCUmhZOFhuTFdGVkxQOENiOElUOGRmTkhtbXNPS28?oc=5)
 
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [مقالات نيوز -](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qRXB6d195UUh4amNvMDhMZWtKOHRjQUNaY0hCUmhZOFhuTFdGVkxQOENiOElUOGRmTkhtbXNPS28?oc=5)
+
+---
+
+### [الحاكم بين الفصام والعجرفة](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjMXY3YnFvV1pXdXkxZ0RNZTZTdHp2RzhtWGZiTGFHRkN5RXZyU2dmbDRqRzNEM3hvbHpKeGJrQkZ2enF3N3lxeTcyQWxuMk9NTUR1X1htb0Y5OXg0aHd0VWN5QnE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الفصام</span>
+
+<span class="news-basis">الصلة: “الفصام” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Elaph](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBjMXY3YnFvV1pXdXkxZ0RNZTZTdHp2RzhtWGZiTGFHRkN5RXZyU2dmbDRqRzNEM3hvbHpKeGJrQkZ2enF3N3lxeTcyQWxuMk9NTUR1X1htb0Y5OXg0aHd0VWN5QnE?oc=5)
 
 ---
 
@@ -62,6 +72,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BNVlQdDBhY0RLdVZSa2pMenJ2VE0wakFrdEpidWxuUGQ1WlY5ZlZqSFoyZnQ3bFh6RElScmJQUDY4WklvR1RvSWF5ai1CYUdWcHNR?oc=5)
+
+---
+
+### [الرياض.. 300 مختص يناقشون علاجات الفصام وتحديات الخرف والاكتئاب](https://news.google.com/rss/articles/CBMi7ARBVV95cUxPUnRLdzV5NU4tRmthQ2tEV0NQQkttd1RnR09VNVFNQ25RazJxVEpoSFVxYWExWjd1VmJ0N00wNDVUc05iU1FoZVV1YXpIbXNmLUhGdVZYM2trY1AySmxUa0hETDJSdkFyaG9QMzNZS3ZDU2NRWkhXc3NKdXJsZHRRQmpWNGVacXkxYmhueVAwN3pNdVNUeDFUYnU3ZWg1ZDhTUnNEalVtcVg3azdraGFHRXhtaDdTNjF1ZmFJaTlCc01sbFpTeXkwQ2RNbWVuMzZQRTRHUEJJdm5IVE1wV01kM1k1eEpDeXM5aWRqakZjNzAwSGcwYXZFbm9OaHRIWk1OYTc2YnUyejBGcFA0REsxNmFmQ0xBUHlxVGhsOFNDT203dmxCbUF3cW9rc2Z6eVJVejFEVk81OVNxTTBodnRzQ3lOWkpZNUpMWXR3Um5nZ2xQMzRHT0d1UThURVhFQ0VuV1N1T0RRcWpvSjgxQ2dDa1FDREpsS0gtWFdnSWpLY1U1Q25mWG1ReEhrbjFwLVNBc0FVajZmdDJpZkNWTWRuRkVDa0RGdkplRlVocXdyWUpVVlR6Vlo3NUtEUWEwT3RLMElkT0I4d1dvSmRLdEZEb3RlTHpQNFBNNnBsM0xXV2djb1hoT3h6UlRmVDYwdXVaSzVtTHN5M201YUxtZWViM1B0WHliVGN6TkJ6bFdxYVlTc2VEMlVUUTQzWWFZa3FiMDFtT3ljVnRNVTY3ZE5yUGpndkVwbkpMVTZVeXdSYlVNYzVKdTVzUUo0SXBmUlNmSkFSZzBreWNYREFGOF95TUpYcGczeUpMMDdkeNIBU0FVX3lxTE9senVWRVl6MXY2VlA2M0pQMEpNR0J3b1A3Wl9jaENsSjVLMUQ1cXZMWlAtN21jd2toZnBwMGdIUGFKcWNhT2RhWHJmbzNNSnNBWkFr?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الخرف</span> <span class="news-indication-tag">الفصام</span>
+
+<span class="news-basis">الصلة: “الفصام” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [alyaum](https://news.google.com/rss/articles/CBMi7ARBVV95cUxPUnRLdzV5NU4tRmthQ2tEV0NQQkttd1RnR09VNVFNQ25RazJxVEpoSFVxYWExWjd1VmJ0N00wNDVUc05iU1FoZVV1YXpIbXNmLUhGdVZYM2trY1AySmxUa0hETDJSdkFyaG9QMzNZS3ZDU2NRWkhXc3NKdXJsZHRRQmpWNGVacXkxYmhueVAwN3pNdVNUeDFUYnU3ZWg1ZDhTUnNEalVtcVg3azdraGFHRXhtaDdTNjF1ZmFJaTlCc01sbFpTeXkwQ2RNbWVuMzZQRTRHUEJJdm5IVE1wV01kM1k1eEpDeXM5aWRqakZjNzAwSGcwYXZFbm9OaHRIWk1OYTc2YnUyejBGcFA0REsxNmFmQ0xBUHlxVGhsOFNDT203dmxCbUF3cW9rc2Z6eVJVejFEVk81OVNxTTBodnRzQ3lOWkpZNUpMWXR3Um5nZ2xQMzRHT0d1UThURVhFQ0VuV1N1T0RRcWpvSjgxQ2dDa1FDREpsS0gtWFdnSWpLY1U1Q25mWG1ReEhrbjFwLVNBc0FVajZmdDJpZkNWTWRuRkVDa0RGdkplRlVocXdyWUpVVlR6Vlo3NUtEUWEwT3RLMElkT0I4d1dvSmRLdEZEb3RlTHpQNFBNNnBsM0xXV2djb1hoT3h6UlRmVDYwdXVaSzVtTHN5M201YUxtZWViM1B0WHliVGN6TkJ6bFdxYVlTc2VEMlVUUTQzWWFZa3FiMDFtT3ljVnRNVTY3ZE5yUGpndkVwbkpMVTZVeXdSYlVNYzVKdTVzUUo0SXBmUlNmSkFSZzBreWNYREFGOF95TUpYcGczeUpMMDdkeNIBU0FVX3lxTE9senVWRVl6MXY2VlA2M0pQMEpNR0J3b1A3Wl9jaENsSjVLMUQ1cXZMWlAtN21jd2toZnBwMGdIUGFKcWNhT2RhWHJmbzNNSnNBWkFr?oc=5)
 
 ---
 
