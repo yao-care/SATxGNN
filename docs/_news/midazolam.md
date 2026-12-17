@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Midazolam؟">
-يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Midazolam</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Midazolam</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (21)
+## أخبار ذات صلة (23)
 
 ### [العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
 
@@ -55,6 +55,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [سلالات مقاومة للمضادات الحيوية تثير القلق في مزارع دواجن بريطانية - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3Mmdtbms5Ujh3dU4ta2NwbFQ2MTNnclRIWjVRNHhWSWhPdWc2UUlSdWd1LWRNeEpmdFlhLUY0ZFlRWmRaLXRrRC1tSWVNMjVfTU4w?oc=5)
+
+2026-12-16 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3Mmdtbms5Ujh3dU4ta2NwbFQ2MTNnclRIWjVRNHhWSWhPdWc2UUlSdWd1LWRNeEpmdFlhLUY0ZFlRWmRaLXRrRC1tSWVNMjVfTU4w?oc=5)
+
+---
+
 ### [استمرار الخوف بعد زوال الخطر.. دراسة تكشف اختلافات في النشاط العصبي للدماغ لدى مرضى القلق](https://news.google.com/rss/articles/CBMiREFVX3lxTFBuLWFsdElqUWpNcWN2Yi1FVmM5WmpIQ091QjhxZU82YTBYQzBoaEdYdVF5VUxmOW9lT2l5WmV0R1pPeWFm?oc=5)
 
 2026-12-15 <span class="news-indication-tag">القلق</span>
@@ -62,6 +72,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTFBuLWFsdElqUWpNcWN2Yi1FVmM5WmpIQ091QjhxZU82YTBYQzBoaEdYdVF5VUxmOW9lT2l5WmV0R1pPeWFm?oc=5)
+
+---
+
+### [أعراض الزكام تثير القلق.. حمضي يكشف للمغاربة أسباب انتشار الفيروسات التنفسية](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOS3hSTlh4M0djQ2RCQUltaVRVamdWZ0tzX1ItSTBnUlhrTy14QlYxMUVPY1h2ZnlwdXpCQ1BVdnBfUUlsVHdUU0VxQnh5amNwa2F3NjlnM3pqRm5VNk14SjBid3lKTmlqOVdNNGR3YlZCVTRVQjJIV0NyS2dpSkJZWE1sQ2k2Mmw4eW8yUzBuTkZyLXp5cm92azFIN2xuZm1PQUxhSUs2Sm40c3JjQ1c4NmQ2SnVzSnJjU21tQzd0bG5OMDc5UWxWLTdKcUJfRWJSdVdjRWNIN2hJaGJ6U1gxV0tTbHEwUkY2VVRWdjNZLVhseUpuc3BzTC1kUEdaWU5VSXB3TUtVSGwwN3VTMnFnck41MUctczIyTVBZYjZNX2FnX05xMHNIWnZfZ2Y4c2w4MTlFUkdYVXJIcFJVRWFNZnA5UjVMM21ka0pEY0dhMkpZa1RPYm04S05JWXgzZFV0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">القلق</span> <span class="news-indication-tag">الزكام</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [LeSiteinfo.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOS3hSTlh4M0djQ2RCQUltaVRVamdWZ0tzX1ItSTBnUlhrTy14QlYxMUVPY1h2ZnlwdXpCQ1BVdnBfUUlsVHdUU0VxQnh5amNwa2F3NjlnM3pqRm5VNk14SjBid3lKTmlqOVdNNGR3YlZCVTRVQjJIV0NyS2dpSkJZWE1sQ2k2Mmw4eW8yUzBuTkZyLXp5cm92azFIN2xuZm1PQUxhSUs2Sm40c3JjQ1c4NmQ2SnVzSnJjU21tQzd0bG5OMDc5UWxWLTdKcUJfRWJSdVdjRWNIN2hJaGJ6U1gxV0tTbHEwUkY2VVRWdjNZLVhseUpuc3BzTC1kUEdaWU5VSXB3TUtVSGwwN3VTMnFnck41MUctczIyTVBZYjZNX2FnX05xMHNIWnZfZ2Y4c2w4MTlFUkdYVXJIcFJVRWFNZnA5UjVMM21ka0pEY0dhMkpZa1RPYm04S05JWXgzZFV0?oc=5)
 
 ---
 

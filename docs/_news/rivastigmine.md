@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivastigmine؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### [تقرير أممي يكشف ما تغيّر في الجولان منذ سقوط الأسد... ماذا يراقب أصحاب القبعات الزرق؟](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xTjJKYlNPd252STVzbnpEa3d2ZndfT1hsTVFZUGs5TUpOUDBQRFZ2MzBYeFYxd1JiR1NMQU5SVjdoLWhjcFJFSXJDRVVZOEFDMUR5Mk9MeFZWUWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الزرق</span>
+
+<span class="news-basis">الصلة: “الزرق” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [Elaph](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xTjJKYlNPd252STVzbnpEa3d2ZndfT1hsTVFZUGs5TUpOUDBQRFZ2MzBYeFYxd1JiR1NMQU5SVjdoLWhjcFJFSXJDRVVZOEFDMUR5Mk9MeFZWUWM?oc=5)
+
+---
 
 ### [هل يحمي النوم الجيد من الخرف لدى مرضى السكري والقلب؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMixgNBVV95cUxNb2d4M1IxWXZBZUZjUnNvVFJObFhsWTZTWEVraHBPaWU0cFZuak5VUkcxendRemFSazVObmxOcHZfN0lRTUt1SFRZTW9ub3R4bHp6OTRnenU5bU5kSFZzT3YxaXF3akhSNm1zVDBVMlh1YWRmWlpLNkRVdHpjSlBfX29mR2xGTU1EX0RZbVlwd0c2VGNwNkI5NjNJV1lJQ1M4OUUwU1UtZS11VEZMRC12YzNKNUhCMy0yNHBDOVl2MW9lc0EwMnp3OVJ5QVdIcXlNdVBGa19uWDRDVVdycFpfX2RnS0xXSXE0UXBQRHlpMnpSdm1vOFR2dG4tdnJXZjhHVDFRQTJFSGVhZ1RGNDZwbncxSFJVVnoyVkpGUGFudHNCQTJrVG9YMURkQ2Rrc1VuczZjbVhKZWtObzV2UEhPWWFqTlVpcXRHYXMzem50TEo3bkhucWprQU5RUS1GUzdSbVJnTVBqQUw3RjZmMFh1QkZ3aF9pTmtWQjVDVVpuQmpKUmNrRHVjbnlaSlNrSUJqRy1QcERYa0JuNWJjWnczRDhYS3lmeGlZSEhWeVlabWFOZm9qM2ZlRjNWOVFiVE1mZ0pxZzVn?oc=5)
 

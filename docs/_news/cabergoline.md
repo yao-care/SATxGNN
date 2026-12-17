@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cabergoline. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Cabergoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cabergoline؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Cabergoline</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Cabergoline</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-15
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [تقرير أممي يكشف ما تغيّر في الجولان منذ سقوط الأسد... ماذا يراقب أصحاب القبعات الزرق؟](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xTjJKYlNPd252STVzbnpEa3d2ZndfT1hsTVFZUGs5TUpOUDBQRFZ2MzBYeFYxd1JiR1NMQU5SVjdoLWhjcFJFSXJDRVVZOEFDMUR5Mk9MeFZWUWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الزرق</span>
+
+<span class="news-basis">الصلة: “الزرق” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [Elaph](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xTjJKYlNPd252STVzbnpEa3d2ZndfT1hsTVFZUGs5TUpOUDBQRFZ2MzBYeFYxd1JiR1NMQU5SVjdoLWhjcFJFSXJDRVVZOEFDMUR5Mk9MeFZWUWM?oc=5)
+
+---
 
 ### [حازم حلمي: الجلوكوما لا تعني العمى وأحدث الجراحات تحمي البصر - بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EQkJ3ZXhQS1R4bWxMcmxpQmJ6cWFfdV9aY3ByS1NaVThSaGVVTDlJcG9pNml4Q0hvMFZJWkdyS051QTRrdjJocnln?oc=5)
 

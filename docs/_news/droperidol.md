@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Droperidol. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/droperidol/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Droperidol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Droperidol؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Droperidol</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Droperidol</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (9)
+
+### [تزايد حالات الزكام بالمغرب.. خبير صحي يوضح الأسباب ويقدم نصائح للوقاية](https://news.google.com/rss/articles/CBMixgJBVV95cUxPZWVVQUFwamVQd0JfdkRUeHlvazdvWF9iZ1hXLXhZVlEyWEZlLTZVdVR4T0pQd0RkelRiY19TenpBcUhfUjRrRnVvWmhUSjNhTTdqMUtsNlIxaElVYTNFa3JNRjlabXE1Nk0yY3d4c3A0UDNYYWJhNy16UGRtUlJtaFlFZHlTNVVhVTRxZUxlbWZUemVYWXJoQ3o0XzFlWklCcjZqRkR0SHNwNzBCaTllX2RiaDN5SzVnOEUteVhhQWplcmJNQnVWTy1YQXJuTlVfNXBDdE9uYVdIWE1FR0dDc0pHSjRlazFNMFNDakpIcWJMNE9VdEZicm1sVVhCQzRmeUhnOUdENjF5elNGbk42VHNzSzhiM0ludGZCd3FNNEtKR0h4TFdvQVdyaVlkZXlkc1NCVzlQMEpHU0NwdnJQbm1JU3Y2QQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الزكام</span>
+
+<span class="news-basis">الصلة: “الزكام” → داعي الاستعمال المتوقع «الزكام (common cold)» (L5)</span>
+
+المصدر: [https://daralkhabar.com/](https://news.google.com/rss/articles/CBMixgJBVV95cUxPZWVVQUFwamVQd0JfdkRUeHlvazdvWF9iZ1hXLXhZVlEyWEZlLTZVdVR4T0pQd0RkelRiY19TenpBcUhfUjRrRnVvWmhUSjNhTTdqMUtsNlIxaElVYTNFa3JNRjlabXE1Nk0yY3d4c3A0UDNYYWJhNy16UGRtUlJtaFlFZHlTNVVhVTRxZUxlbWZUemVYWXJoQ3o0XzFlWklCcjZqRkR0SHNwNzBCaTllX2RiaDN5SzVnOEUteVhhQWplcmJNQnVWTy1YQXJuTlVfNXBDdE9uYVdIWE1FR0dDc0pHSjRlazFNMFNDakpIcWJMNE9VdEZicm1sVVhCQzRmeUhnOUdENjF5elNGbk42VHNzSzhiM0ludGZCd3FNNEtKR0h4TFdvQVdyaVlkZXlkc1NCVzlQMEpHU0NwdnJQbm1JU3Y2QQ?oc=5)
+
+---
+
+### [أعراض الزكام تثير القلق.. حمضي يكشف للمغاربة أسباب انتشار الفيروسات التنفسية](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOS3hSTlh4M0djQ2RCQUltaVRVamdWZ0tzX1ItSTBnUlhrTy14QlYxMUVPY1h2ZnlwdXpCQ1BVdnBfUUlsVHdUU0VxQnh5amNwa2F3NjlnM3pqRm5VNk14SjBid3lKTmlqOVdNNGR3YlZCVTRVQjJIV0NyS2dpSkJZWE1sQ2k2Mmw4eW8yUzBuTkZyLXp5cm92azFIN2xuZm1PQUxhSUs2Sm40c3JjQ1c4NmQ2SnVzSnJjU21tQzd0bG5OMDc5UWxWLTdKcUJfRWJSdVdjRWNIN2hJaGJ6U1gxV0tTbHEwUkY2VVRWdjNZLVhseUpuc3BzTC1kUEdaWU5VSXB3TUtVSGwwN3VTMnFnck41MUctczIyTVBZYjZNX2FnX05xMHNIWnZfZ2Y4c2w4MTlFUkdYVXJIcFJVRWFNZnA5UjVMM21ka0pEY0dhMkpZa1RPYm04S05JWXgzZFV0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">القلق</span> <span class="news-indication-tag">الزكام</span>
+
+<span class="news-basis">الصلة: “الزكام” → داعي الاستعمال المتوقع «الزكام (common cold)» (L5)</span>
+
+المصدر: [LeSiteinfo.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOS3hSTlh4M0djQ2RCQUltaVRVamdWZ0tzX1ItSTBnUlhrTy14QlYxMUVPY1h2ZnlwdXpCQ1BVdnBfUUlsVHdUU0VxQnh5amNwa2F3NjlnM3pqRm5VNk14SjBid3lKTmlqOVdNNGR3YlZCVTRVQjJIV0NyS2dpSkJZWE1sQ2k2Mmw4eW8yUzBuTkZyLXp5cm92azFIN2xuZm1PQUxhSUs2Sm40c3JjQ1c4NmQ2SnVzSnJjU21tQzd0bG5OMDc5UWxWLTdKcUJfRWJSdVdjRWNIN2hJaGJ6U1gxV0tTbHEwUkY2VVRWdjNZLVhseUpuc3BzTC1kUEdaWU5VSXB3TUtVSGwwN3VTMnFnck41MUctczIyTVBZYjZNX2FnX05xMHNIWnZfZ2Y4c2w4MTlFUkdYVXJIcFJVRWFNZnA5UjVMM21ka0pEY0dhMkpZa1RPYm04S05JWXgzZFV0?oc=5)
+
+---
 
 ### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
 

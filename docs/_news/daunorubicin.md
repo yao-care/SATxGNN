@@ -134,6 +134,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [حملة توعوية حول مراحل تطور سرطان الثدي وأهمية الكشف المبكر - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم](https://news.google.com/rss/articles/CBMiQkFVX3lxTE15V2pFQ3FkVzdDQm9XRW43WTRwUVBEaVVKeUoxcFlxZHhjZ1VMQ1NUbHRPRVFUVV93Vllod1JTUVVaZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [Shabiba](https://news.google.com/rss/articles/CBMiQkFVX3lxTE15V2pFQ3FkVzdDQm9XRW43WTRwUVBEaVVKeUoxcFlxZHhjZ1VMQ1NUbHRPRVFUVV93Vllod1JTUVVaZw?oc=5)
+
+---
+
 ### [إذا عانى الأطفال من آلام مطولة في العظام والمفاصل، فيجب على الآباء أن يكونوا حذرين من علامات سرطان الدم الحاد.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdklhcUtIVkRWLUVNUFQ0aExld3dHV1dvWmdQeW05d0pCaEpzSG5QeGxzTFczazVRNDVNdENkVzc1cVFvWnB1ZUVIUVV0ZXpCa1YtLUluQWtrRndxdHBLRFZUSTk5bFhyOFlkQk4tVG5CamZnSnk5ZGM1UGdtZU14V3FPMzRqdi05dTlOSFVocHh3UnM5MWNoNWYyZ2NvN0FBcVZKVHpPYw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">سرطان</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlkeHZ4NGpBYmZyN1dCWWlpU2o1dXdCd3ppTm0zWE9FUjZxYWxMOVUzV1BiU3poVGU3ZTRzR2dTMlUyemplVE9UZS1rQk5CS0x2aEVEYksxOWxrcDdqYkdPWmtBS2tXOG1wSGJHc0tzVUN2VmkzUmRGdDNvRjBQNElXazI0UC1VWkRKZWxCLWw?oc=5)
-
----
-
-### [فحص نظر يكشف سرطان نادر في عين أمريكي ويُنقذه من فقدان البصر](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RSEhVbDYwXzU4TU51U0x2Tzl4T1g0SVdYbnc5OTYwVDlic1l3OWw1b0hrOGNYeWxMY1I5SjFpTVhHMWVw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RSEhVbDYwXzU4TU51U0x2Tzl4T1g0SVdYbnc5OTYwVDlic1l3OWw1b0hrOGNYeWxMY1I5SjFpTVhHMWVw?oc=5)
 
 ---
 

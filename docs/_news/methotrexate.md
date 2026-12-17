@@ -131,6 +131,16 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [حملة توعوية حول مراحل تطور سرطان الثدي وأهمية الكشف المبكر - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم](https://news.google.com/rss/articles/CBMiQkFVX3lxTE15V2pFQ3FkVzdDQm9XRW43WTRwUVBEaVVKeUoxcFlxZHhjZ1VMQ1NUbHRPRVFUVV93Vllod1JTUVVaZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [Shabiba](https://news.google.com/rss/articles/CBMiQkFVX3lxTE15V2pFQ3FkVzdDQm9XRW43WTRwUVBEaVVKeUoxcFlxZHhjZ1VMQ1NUbHRPRVFUVV93Vllod1JTUVVaZw?oc=5)
+
+---
+
 ### [إذا عانى الأطفال من آلام مطولة في العظام والمفاصل، فيجب على الآباء أن يكونوا حذرين من علامات سرطان الدم الحاد.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOdklhcUtIVkRWLUVNUFQ0aExld3dHV1dvWmdQeW05d0pCaEpzSG5QeGxzTFczazVRNDVNdENkVzc1cVFvWnB1ZUVIUVV0ZXpCa1YtLUluQWtrRndxdHBLRFZUSTk5bFhyOFlkQk4tVG5CamZnSnk5ZGM1UGdtZU14V3FPMzRqdi05dTlOSFVocHh3UnM5MWNoNWYyZ2NvN0FBcVZKVHpPYw?oc=5)
 
 2026-12-16 <span class="news-indication-tag">سرطان</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [اخبارك نت](https://news.google.com/rss/articles/CBMi4wNBVV95cUxQTTdCN0t3Sk43QUZSdHFZMG00V3ppT1FWQXRYRmJTLTVkTjl3Ym1BTThFVlh1TGQwYmJFV0dxQURIaHNQZjdPNTlOb2d4R1N1QW1tSl9YTTZHYnB4SjA1M2swZ251QnFEU2lFM01IS2V6TG40MVhjVDVVVFZ0dW1uWk9fTVVfZ196NENvdzF3MmxtOTcxYW02al9VbEdYRmdMajZtVzRYX09mR1gxOW1KcGs0VDZQZW1OUTk2ZldpM3ROSlY3amxRY3JKcnRiSE1qdXVXRXhKVHJxa2UxU0lDRjJVZ3N5bzNJQl82a1VFaTAtUnpCMTFRR0RuaHFDVFlqclhfeXhUY3JxOExWb0RHWEFpdVVrb3RpRFZKVmpvV1dKd09SVDdoSC1ZVGpsNnFRZzhVWkNYdVRxWTJvRVhuRm51QW9ubEZEdVJ2Mk1aUkZCN1hCVDJyaGwyWHN0VDNvTEJFLUNYSHpqNjROYUlfbGFlMWFHc2gzYTZfNzZUX0V4d1ViS2U1YUc0bkJ0WGtDOFJldkVrU0ptZlQ1TTV5SGxIVk92bDhnOHR5MjhKTVpGVGtFeVRfQ2hQX245a3ZCMElMSTh4ZEpkNDl3N1ZGTlQ0TmRaMFpjUjV1VzJ1QXZHRWM?oc=5)
-
----
-
-### [يجيب الأطباء على أسئلة حول ما إذا كان صبغ الشعر والسهر يسببان سرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlkeHZ4NGpBYmZyN1dCWWlpU2o1dXdCd3ppTm0zWE9FUjZxYWxMOVUzV1BiU3poVGU3ZTRzR2dTMlUyemplVE9UZS1rQk5CS0x2aEVEYksxOWxrcDdqYkdPWmtBS2tXOG1wSGJHc0tzVUN2VmkzUmRGdDNvRjBQNElXazI0UC1VWkRKZWxCLWw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlkeHZ4NGpBYmZyN1dCWWlpU2o1dXdCd3ppTm0zWE9FUjZxYWxMOVUzV1BiU3poVGU3ZTRzR2dTMlUyemplVE9UZS1rQk5CS0x2aEVEYksxOWxrcDdqYkdPWmtBS2tXOG1wSGJHc0tzVUN2VmkzUmRGdDNvRjBQNElXazI0UC1VWkRKZWxCLWw?oc=5)
 
 ---
 

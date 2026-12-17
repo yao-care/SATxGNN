@@ -43,6 +43,16 @@ last_modified_at: 2026-12-17
 
 ## أخبار ذات صلة (50)
 
+### [دراسة تكشف فائدة غير متوقعة لأحد أدوية السكري - آخر خبر](https://news.google.com/rss/articles/CBMiSkFVX3lxTE85YllWMk5XbDBUb1Vid0hSXy01eWRrTmp4VjBPSHl1SjlKYzJja1hGelNRMDZWMF9oSU5jYXk3RTBZbGU0b1lzZ3V3?oc=5)
+
+2026-12-17 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [آخر خبر](https://news.google.com/rss/articles/CBMiSkFVX3lxTE85YllWMk5XbDBUb1Vid0hSXy01eWRrTmp4VjBPSHl1SjlKYzJja1hGelNRMDZWMF9oSU5jYXk3RTBZbGU0b1lzZ3V3?oc=5)
+
+---
+
 ### [أبحاث سعودية: 15.5% من مرضى السكري سجلوا سكر تراكمي أقل من 7%](https://news.google.com/rss/articles/CBMiREFVX3lxTE5kVExNd2lyVTFEYWhYVmxQa2dneFVBTXVqdEJfekVndDE5RENza2ZJT3h1OHdWTW9pNm1DMDBwZjI0d3R4?oc=5)
 
 2026-12-16 <span class="news-indication-tag">السكري</span>
@@ -100,6 +110,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMihgVBVV95cUxPdmUwbVBYLWFLWXZKUzlKOVBMT2xDa1hHN3lNU0Z6OW1wS3hvNXdlUDVodDJaNTlsVFNXeUctU1hrMmpIZkg2T2txdTFTeGVib0xpNEEtaGJteDAzM2RrbE16ZktZWm03RXBSVDd2TUtIWHZSTWVVbUJOSHJUenQ3N1ltRTVIX2c2c2pxRjlWR1lkZGZuZjNiUlZRMGpYeGlLQnczYUpnaVh4RTdzbzRkUUkycGdwZVIzZzJmdzhCZDVxcHZtNU5UdDNfZVBmRFNneXdtbXFWWm9sNkpxa3c0ZGxSR1pleTg0SnpWZ3VXb3RHZGlRbTRoWWJibjgyZ2ZIZHhVSFMxMXNHZndISF9fbXdzQm5ST0xTMmxMZnZsNmhCUzNIRGQ4MkhPTkI3bGQteUNIMzh3TExuNVAyaERtOVpIbHlfeHdzcWJDRlFkbnpxQUg4SVR0QkVPWkVPTWxzQ3RxeGp3d0RVR1oxOFhMRXpnQnFwblN3ZGk2dWkzenZndjBKM1pkWmtaYWlrZzBBZHdwX0JkZTNjVGVrYldvN1pFYTJ3UUwybHRVcjI1eDNadkxSUjc1R0RTMWxzeHNoM2FyLWlsS2pLaU8yQ2JVWFYzaUx5Yy02Tm40eEEyYUIxVW4tSl8xNGI4M2NnWVhxekhCNzBZM1Z0NnJLdnNQaGZ1VDBsaVJqSzhuWmF0WFlqNDhHYlRteGlwcXdJczFoTC1KUTZOVmRGR0ZaamJZV0tmcWl2aHRRaVoxb0I3Q3BETUlmNkxuUk9hd1BjNDZPMmtDeVhGN3g0clA0NGZzYldycTR6SFE3b1VQcjVIVC14enl6WG55b3RvXzc1RjZ0RkhFZXpn?oc=5)
+
+---
+
+### [اكتشاف عضلي يمهد لعلاج السكري دون أنسولين - النهضة نيوز](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0VpbnhSakxrZnRTRG41TGJMbktuOVV0dEF0bGpmdEd1YjZjQ01PczJ3WldqTVRSclNkaFNyWWxYa0JRWDBYNTJqNlNpdDNxVnVkYlo5ZVE1dlpXSnM0aVkxcU9VUlFra25HczBmdDN2Ni0xTlBFQjNIaEZDSDFnS2c5bGFsaGdRVU94T19CVmhKVndTa2c?oc=5)
+
+2026-12-16 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [النهضة نيوز](https://news.google.com/rss/articles/CBMilgFBVV95cUxOM0VpbnhSakxrZnRTRG41TGJMbktuOVV0dEF0bGpmdEd1YjZjQ01PczJ3WldqTVRSclNkaFNyWWxYa0JRWDBYNTJqNlNpdDNxVnVkYlo5ZVE1dlpXSnM0aVkxcU9VUlFra25HczBmdDN2Ni0xTlBFQjNIaEZDSDFnS2c5bGFsaGdRVU94T19CVmhKVndTa2c?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الجريدة 24](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81X3JocS1FeVRfUVo1aE9lTDM3c1F3RmF1WnQ4aGwtUWR0OUQyMGNpMFY3ektTUjFITlhWQ0F2OENWUHNnNGRpM3pPVTFEMFdNSnMyMw?oc=5)
-
----
-
-### [تحديث الأخبار الصحية بتاريخ 4 ديسمبر: تزايد عبء مرض السكري، والوقاية المبكرة أمر بالغ الأهمية.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1ZKMHNLdjN0NUJpZzZrNUR3VmlXdDdoNDFzY3B3em05b0UwSlVXN2loUWRqMzU3VUF5NF82cWZ1dHg1NlNETE53aFZOSFlTZTBnRXRrUGhCc281ekZvd2JoLUdoam1JdTJES2lpeU9XVFJwY0xuZ1Fmd0x0ZHNDS1VjLVdpQ0ExYXJpTzJSajJlbzE1eUF5NnE2UzNrLXRueVF0MGNaQzYxV2JE?oc=5)
-
-2026-12-04 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc1ZKMHNLdjN0NUJpZzZrNUR3VmlXdDdoNDFzY3B3em05b0UwSlVXN2loUWRqMzU3VUF5NF82cWZ1dHg1NlNETE53aFZOSFlTZTBnRXRrUGhCc281ekZvd2JoLUdoam1JdTJES2lpeU9XVFJwY0xuZ1Fmd0x0ZHNDS1VjLVdpQ0ExYXJpTzJSajJlbzE1eUF5NnE2UzNrLXRueVF0MGNaQzYxV2JE?oc=5)
-
----
-
-### [اكتشاف جيني جديد يكشف ارتباطاً بين السكري وتيبس الكتف - شفق نيوز](https://news.google.com/rss/articles/CBMi3gNBVV95cUxNTlVEUFpwaUNnTm03ZkFpT0FNMXBVT0VKVVB0enJfczVadUZHSmJza0doT0JZWjhKeWpBaHh3Y1d1QS1vSk5yTW82RHpTYTV5U1V5ZGI3TjlWRklvR2NSMVJBaHFhZmZ3cEVfeHpvNFk4MEFuak1DdHVoY0RLYXZzQ1dPZm1rVnFVdzg3NUxnbG5jNVg5OEl4UDN5VkY5YUc2OTFwbTJFY1VhbEF3YXFpTG1EYzd0NF93RUc4UGp6bjVacTRQb05URzc3TzhZMV9hdDJIS3VCNDFqQWZJWjVpcHE0d3M0OTc3WHJCUGo0dG02NHdyOFhNTWNHY2x0VTMtU3JfcW9GM3RrRnpKWjdQMjBkem1DMUM3RFdMRmtmNlBZV3cxMU1qajBPVUVaWm42c2hQcXdSR0RKbjRVOTQtVUhINlcxOEg5MlQzTmJ5RVZwSFVNbno3VHpraU9JOEphcm13SUZrYUhZTE5RV1ROelZwdjdWRXZ4azRJZnpKalNXb0F0TWJqTlJWSXlOeXRLemxHR2M1NjkzNjRxWlhsb19pLU8xaXJLMzl3X0hLMW5xX2J4WGhfbWp2eWhheV9XRE9QdDZNTkd6SFhhUWotSW1xUzZpaVlHU3lhR19B?oc=5)
-
-2026-12-03 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [شفق نيوز](https://news.google.com/rss/articles/CBMi3gNBVV95cUxNTlVEUFpwaUNnTm03ZkFpT0FNMXBVT0VKVVB0enJfczVadUZHSmJza0doT0JZWjhKeWpBaHh3Y1d1QS1vSk5yTW82RHpTYTV5U1V5ZGI3TjlWRklvR2NSMVJBaHFhZmZ3cEVfeHpvNFk4MEFuak1DdHVoY0RLYXZzQ1dPZm1rVnFVdzg3NUxnbG5jNVg5OEl4UDN5VkY5YUc2OTFwbTJFY1VhbEF3YXFpTG1EYzd0NF93RUc4UGp6bjVacTRQb05URzc3TzhZMV9hdDJIS3VCNDFqQWZJWjVpcHE0d3M0OTc3WHJCUGo0dG02NHdyOFhNTWNHY2x0VTMtU3JfcW9GM3RrRnpKWjdQMjBkem1DMUM3RFdMRmtmNlBZV3cxMU1qajBPVUVaWm42c2hQcXdSR0RKbjRVOTQtVUhINlcxOEg5MlQzTmJ5RVZwSFVNbno3VHpraU9JOEphcm13SUZrYUhZTE5RV1ROelZwdjdWRXZ4azRJZnpKalNXb0F0TWJqTlJWSXlOeXRLemxHR2M1NjkzNjRxWlhsb19pLU8xaXJLMzl3X0hLMW5xX2J4WGhfbWp2eWhheV9XRE9QdDZNTkd6SFhhUWotSW1xUzZpaVlHU3lhR19B?oc=5)
 
 ---
 
