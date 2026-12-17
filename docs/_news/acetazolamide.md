@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Acetazolamide. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/acetazolamide/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Acetazolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Acetazolamide؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Acetazolamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Acetazolamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/acetazolamide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [المدينة الطبية للأجهزة العسكرية والأمنية تنجح في زراعة جهاز متقدم لعلاج اعتلال عضلة القلب](https://news.google.com/rss/articles/CBMivAVBVV95cUxNZVZBU0pGSElfX2tFcjdyY0FUN2VGeWtpcTIwUXJOQ1EyeF9CZWJFWFd1bXMtLUxzMnI0LS1zeUNCdFEtOEt1UXZiempDRDh5U0IwY1pMTy1lSFc4ckpNVkVuX2RtT2hHeVFXNXE2LWQwWGR6cGJWdlAxM3JRTzVZczE1M0Q2b09fcGRpeVNLTWQ2YWg3djhQVmN2QURFVDE1WUFSRVhNcTgwQXdjaHlYR3NmalBjc1RlQXlqVFdKQmY5QjVxNUkwZlV3QkZSZWUwN3pncEU3Y1FnWWlPazRrUlJ5b2dvcHpIWTlrbUpOZTJEVm5iSHBUZXVYUUlmVjFyYWxFdWtsamZwSnRfSWU1c2NmTTBUSHdvSFNCaVlTY1l6U3FVS1NrcUgxSndKNW9oUDBBaERJbkJ2MGFoUFNRVTJBcURjNUg4R21TNHB3UUhEVDhFN3h3V3V4a3hpSHNZcnBCa0F4RTJJMGNhak5sVjZlSV92N3c5alV5TXVrTjFXQ2o5c29GcExCeDMtanNIVVhqMVd5M2ZpV09GSnd3aWlPaUZUV09xek11dkk2SHNiUjR5OXRGM0ZvX1R3dk0wa0lZSlBTZndTbDVscHJjd19FTkNTbnF2TS1IZ1BRTWdaVUVDMGYza21PX29TT3Y5ZmRvNlg4UlpEUUl3X2FWekJaS3hEcmVGajQzLWpRX1Rycy04ZGdPakxJX0pTVndRSWtGQ0FyTjUxM0J3V0g0YklkbjlxRG9BWWxXRmR2TzBDbnA0U0JzZkFCXzlPUWV0WHBaWTRrMGNxZmhDN0NiS1J1cllWQmp3Y01TMWlUQjROd1JKWGtvY3JUekQ0ZHMyLWJNclE5U2dpTjZEZmgwVU5vdjdUUXkxTWN5Zk9HT2g1blE0allleWd0WWRhcEJ6Tk1zZXRnZU0ySDJV?oc=5)
+
+2026-12-10 <span class="news-indication-tag">اعتلال عضلة القلب</span>
+
+<span class="news-basis">الصلة: “اعتلال عضلة القلب” → داعي الاستعمال المتوقع «cardiomyopathy» (L5)</span>
+
+المصدر: [Shabiba](https://news.google.com/rss/articles/CBMivAVBVV95cUxNZVZBU0pGSElfX2tFcjdyY0FUN2VGeWtpcTIwUXJOQ1EyeF9CZWJFWFd1bXMtLUxzMnI0LS1zeUNCdFEtOEt1UXZiempDRDh5U0IwY1pMTy1lSFc4ckpNVkVuX2RtT2hHeVFXNXE2LWQwWGR6cGJWdlAxM3JRTzVZczE1M0Q2b09fcGRpeVNLTWQ2YWg3djhQVmN2QURFVDE1WUFSRVhNcTgwQXdjaHlYR3NmalBjc1RlQXlqVFdKQmY5QjVxNUkwZlV3QkZSZWUwN3pncEU3Y1FnWWlPazRrUlJ5b2dvcHpIWTlrbUpOZTJEVm5iSHBUZXVYUUlmVjFyYWxFdWtsamZwSnRfSWU1c2NmTTBUSHdvSFNCaVlTY1l6U3FVS1NrcUgxSndKNW9oUDBBaERJbkJ2MGFoUFNRVTJBcURjNUg4R21TNHB3UUhEVDhFN3h3V3V4a3hpSHNZcnBCa0F4RTJJMGNhak5sVjZlSV92N3c5alV5TXVrTjFXQ2o5c29GcExCeDMtanNIVVhqMVd5M2ZpV09GSnd3aWlPaUZUV09xek11dkk2SHNiUjR5OXRGM0ZvX1R3dk0wa0lZSlBTZndTbDVscHJjd19FTkNTbnF2TS1IZ1BRTWdaVUVDMGYza21PX29TT3Y5ZmRvNlg4UlpEUUl3X2FWekJaS3hEcmVGajQzLWpRX1Rycy04ZGdPakxJX0pTVndRSWtGQ0FyTjUxM0J3V0g0YklkbjlxRG9BWWxXRmR2TzBDbnA0U0JzZkFCXzlPUWV0WHBaWTRrMGNxZmhDN0NiS1J1cllWQmp3Y01TMWlUQjROd1JKWGtvY3JUekQ0ZHMyLWJNclE5U2dpTjZEZmgwVU5vdjdUUXkxTWN5Zk9HT2g1blE0allleWd0WWRhcEJ6Tk1zZXRnZU0ySDJV?oc=5)
+
+---
 
 ### [المدينة الطبية للأجهزة العسكرية والأمنية تنجح في زراعة جهاز متقدم لعلاج اعتلال عضلة القلب](https://news.google.com/rss/articles/CBMiQkFVX3lxTE53YmtYbm1CV041ZnYzakpMcW95VkVTWGEzTFRHWUNzWHZQUzl4UFFycnRaVXBZak8zUjFmREE3endKdw?oc=5)
 

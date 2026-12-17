@@ -1,7 +1,850 @@
 {
-  "generated": "2026-12-17T10:05:42.418425+00:00",
-  "count": 536,
+  "generated": "2026-12-17T16:43:48.824118+00:00",
+  "count": 542,
   "news": [
+    {
+      "id": "c00d13384d5c",
+      "title": "اكتشاف نقطة ضعف خفية في سرطان البنكرياس",
+      "published": "2026-12-17T15:46:00+00:00",
+      "sources": [
+        {
+          "name": "العربية",
+          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQanN6THpGa25RemlCTXRDc1hFRmJiaWJKRjR4QmptTVZTY1lqcGpTQVJwSjZWTjhpMnVtczA4eXJhcy1Od1VFNUFMZFo3R2dZbWpFLTV2ZjQ5QjhvSzc4bTZjdDkway1CdW1yTmZuNE5kUU5OQkQ0Tld6S0JYU0tNQTdFemp0OGlaZ3RHWU8yY2t2RS16eWNxa3UtNmxqZ2FjYmdfZWNRLXhtNV9lanR5MEZtcS11NmxCMTZVWVUteG94UlZ0LUhaWjJUNWlybkNHM1RxbkdyUnE2WFFLWEZucXRJQXdPTUtZVm1haWxtRTNicGRWdkp1U1hfc21lRzlMYjRkNEpLTEpDb0NZYmExeGFGUUhFM3p2WEh5UlRkdFRWdzJ0Z1lRRXp5Y1Y2QTlLX0h4U1psSlp5UmVBN3ZPQUtzWTJyLXRSV0kwVEVyOHlVVUQ0cVZRdElVWnBqRUF6em1ZZFVLbVhpR2NEN1dld2JSek0xQTFy0gH-AkFVX3lxTE1DMFVfeGZ2UUt4UlFrTnVfZ1M3M0YwOVZqenoxLU9Rd2hoejdYNXFJSnhfbVEwQjdOWF8xTm9yQ2dfTWtwZHo4YkJkSEUyeXJrQ01xNDU5ekp2M1pJQTN2VzdBX2NvN19BYWRMbmdXQ1ZoOTdiSXFuT2g0OEIyWmg1RGpzU3QzaDlwTzJiNE1DeEI5dEJMeUxuOHNfc2d4dm52MEhMajNodnJJUTJJRW1aS3QyTHRLc3o2NWRBaWFmSHU4ZzhRQkNZN1Mzand5d0dnMHFPRWVlX1VZS3dCT3FNbklTdlV6TTdVbTh3RWJRVVRYMlFmWmxuLVBYQ2NCRzJxRy1tVDY4THRfR0xHcmpFVTkwM0Nkc2E2bXVqSDRqVC1kM19vcjJzbWFQbTlTb3FPUWFCUDhIcjc2Y2RKY3NSN1M0ZFpsd1FtQXVZaDJZVWF1R3ZBN0NJWGRpeHNsV3RHcFotVG1IelhrUFc5ZXp3dUdrMVdLdnpzWHNmX0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "497c23f5a7e4",
+      "title": "العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط",
+      "published": "2026-12-17T12:36:28+00:00",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c145c531269f",
+      "title": "طريقة مبتكرة للكشف عن أورام الأمعاء - تليكسبريس",
+      "published": "2026-12-17T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "تليكسبريس",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tRU9vR1F6d1RqeWQ1bWNSYTZ2MUR2WVBES2pSYnVRMHZpUEJrU3B6Nm5hcFpkMk9iMS1vcVd2Q25vY3p2VzhCYWRzNNIBU0FVX3lxTFBOVVE4NWtRcUxuaV8wQV9NUE5VLUk5OW5WZUxSeWZqbkZ3a3NhWUpubW9NbXctaG1XbkZMRnpuT1N3MXpkc2llSTBvZ2hzTlZvYXlr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "أورام",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "998cb7ae5c17",
+      "title": "تحذير لمرضى السكري من تناول عصير القرع المر مع الأدوية - إرم نيوز",
+      "published": "2026-12-16T18:10:02+00:00",
+      "sources": [
+        {
+          "name": "إرم نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VaGFra3VCUDUzeUc5VDNmUF9JUkdZbU1zamZzbG5OYTJUYTQ0dzdLalRXLTVGVnYwMkhxVDVjVkRocmZBbUt3Z1N1OEREa2tM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "159a5b6994d8",
+      "title": "السكري وتأثيره على العيون- طبيب يجيب: هل يسبب العمى؟",
+      "published": "2026-12-16T15:30:00+00:00",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPYkJrRGxwd05nMUctQXVlMmR0VWkyTWdCRWh4MHJZOEJHVnNvSmJ6UkpSZkE1ZjdPWW1WSmFKeWxpN2pYSmthS0M5VXJKVy1sVGVTdWdZN0dzLWc0ZlA3Unlkc3ZLQTNUbGZJUkJhZE5YTjJaUHNQNTgxV3dfazcyUl85Q0ctQ1AtSXREdHNZZjJmZlFzdWhKQ3k3WnVFSHpoWmduVDliUGRBSVhlZDNxM0szTmhhM0xwQXI0ek1MY09FbDRHbU9GWnBFX0xKY0hlZWZRaXpLZ2RMWm41ckFrVVMyZ1ljOXJETEdtWGlZZXdYeHdXU2FodkJGaGU4MW5ha290bXIyNVBzenlrVkJkMnVkS1FqZ0RtdVdYVVd4N2tGa3lfTTA2bHQwdVBtTVNXMTZsZ2g4MHlXSnlJemV0YkJEVjJJUDVtd0RtcTk4UlVQYVdnRFZ2dHRCLXdIUExQdWo1c1l1RThYYVAtMTBYMmF1NHg1YW93Q3NfRnpRNWstN2laQ3dpX1Y1UnR4eDBtMXhJc3o4bGJINUkwMzd3WFdFeWowQnpQZTB5cEV0R29ZYXkxLUJZRkFUa01ueE9uZGdEdm8xdWVpLWJpX2FYdURTOHlfcEtTQ0RxVdIB4gNBVV95cUxQRFdCVlM2Yk1ESHlfQ0tmNll0cGRLMXNYVGdPcWVSNkJaNlF1clg4NUg5cFlhV1F0RXRwX1UwWWh1MWY3OUp0M0FrdlMyQU9uVHN2a2lHRWpBRGhqNUw1TXktdzlhbWR3MFBxV3J4aE02QVZEWVdvVG4wXzdfekxGclhxaGl4QjZ1bGVHbWhtVzNKYVN3R2ZmTXBPRjB6RHp0YWVXbGlRQ0o2ZW1XejY4NHpGNW1OYXVsV1VQTHBJem41M1kzWmRtZnJTWVl6Mm9mYXJ4NDFPWEM2U2Vud2hzSFc5SV8taE1EaXJfaWNFdTc5TUxMT3doeDJndzJGVzYyMV9qbkZ6UEppWVVrVlVSQUo3S0szLVNfQlk4c3JLNmpxUVpTM1EwV0x4V044NEVZYkJ3QlR5QXZMV2YtUlpRMjhqYnhPVDE4Z3lNa1lfaXNTSkpraFNzUm5QMnM4TFdMMGZJenk5VG10Y1h2bFpCUkI1T0dyUmswcTF1WE01MU1CcEZ2bnZ1eklVX1FKN1ZPN09zb2piNlJmSUJHNnZNREtnSGVjY24tanVtXzVPZXdzNFlobDhXQjY1Y0s5MEFQazFMVzB2dC1kWHpWV1kxRzJ1T0FVUXRKdE1nOG1MbE5Jdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f199c9bdd7dc",
+      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
+      "published": "2026-12-16T14:41:28+00:00",
+      "sources": [
+        {
+          "name": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "40c68761722d",
+      "title": "دواء جديد لعلاج السكري يخفض الوزن.. هل ينهي معاناة المرضى مع الحقن؟ - شبكة تواصل الإخبارية",
+      "published": "2026-12-16T06:03:52+00:00",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKWjNuTTlvV3p1WndGcDdEZXM0UVJhSjBLcExpRUFLeHViWno0d1hxUlFGTC1pVXRuQVVpU0ZTWjZWMjJGVVRPeDZpTDZzc1gzUlhB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c7c9e0c03359",
+      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
+      "published": "2026-12-15T11:34:00+00:00",
+      "sources": [
+        {
+          "name": "العربية",
+          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "175f867871fa",
+      "title": "الصحة العالمية تمنح دواء سيماجلوتيد التأهيل المسبق لعلاج مرضى السكري - شبكة تواصل الإخبارية",
+      "published": "2026-12-15T11:14:40+00:00",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lNkRQc3p3RTZiVzg4emFLdU90bDZxWFNra2ViSkNlZXl5X0lIcjhyNnJaM2NRSHFWNnhKcW1ldWJOWHRsVWRRRUpBS0lGZGk1alBB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f9920a5be1e6",
+      "title": "\"أسترازينيكا\" تستحوذ على شركة متخصصة في أدوية السمنة - اندبندنت عربية",
+      "published": "2026-12-15T11:11:08+00:00",
+      "sources": [
+        {
+          "name": "اندبندنت عربية",
+          "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOcVpxSnVtSTN5Y180ZEhEM2Uwd1NsVHl0WWhHTUF0QlhQWmYzQjNEZmxHQkRZa3dNRFMwS2NSYkJlalQ2c1dvX1B2ejREbDI2ZThZSS14Mlpua28yOTJCYkJqWmRIOHJXSy1qZnVDRjRTTnNLMEJrUXhNYWtMeHhLTHBPaXpJdDBjMjVveVM5cDJUeVZmSU5PcDZtZ29xbnNLTEVRbGVxdmpYVjg3M0w4Mi1WS2p3Q3NOUFJILXZOZlQ5aUkxcXBYYjdraTJxcGUtd1hvNFY5VFBwSDdjOXoyRjM1RDI5Nk5GLW0tc3M1bWdKaHJOSDVPRUZIQXB4YmlJVzBWREVQYm5jSmlQcnRaWHM4OWVDSlliNE1nTm9fdW16VmRqRzBOSGo3MzM0Q2NFVXRoSXJPTnBDa1RFUGFmSUNFUTZweVJnZU5IRENpUmFrd2lsbko3SzlHN1QtcDc1SEdlUTNnMV9iLTN4U0VLbjVGS2tHVVFoWnlGRVZXMDljTzdiMk1MSHdGSW9KNXB3U01hcDI5VlJEcWpValFULTZkMnRMQnFZdm5uc05NNWRGMjFjc3RhV2M4bTFEUHlTQThIWFhGQlZaMENyaDQxTWJzdEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "46cfe87503cd",
+      "title": "دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية",
+      "published": "2026-12-15T08:42:21+00:00",
+      "sources": [
+        {
+          "name": "صحيفة سبق الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c18e50a42e66",
+      "title": "إيفا فارما تطلق «ميروجيسيا» لعلاج الألم العصبي - بوابة أخبار اليوم الإلكترونية",
+      "published": "2026-12-15T07:41:15+00:00",
+      "sources": [
+        {
+          "name": "بوابة أخبار اليوم الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdklrU3FoRHo4Y1R0VXpRWkRheWhnYXdVd283dmhnRC1qeGFpNEVMc2pKcXNJRDZObTdxaGotYnNBVnZnV211SkRQNmFxd2N0aXdUMVJSSFc1dVZLckJwdmN6elNlZXdFdlJLZG9TeVRQdnl5X0RFcVZyNzVLMUpIZkhQZm5IeTJlRnE2Sk5KOGVVelNFQTRXcFhkcm9QTVd6b0NPMlBhaVlUTk0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "الألم العصبي",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "14056e022deb",
+      "title": "مادة تجريبية قد تحمي شبكية العين من أضرار السكري - البوابة نيوز",
+      "published": "2026-12-15T01:40:00+00:00",
+      "sources": [
+        {
+          "name": "البوابة نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XWTdjN2ZrZmNNbENoNDVmcFp3Y0JIM0RhTFowc3FGbWlNYVhtSUNkaTJRQnF3Rm1QRWFHZ2FNMlA2amd5T3dKS05tSFI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e307dd57b01e",
+      "title": "طبيب يوصي بتناول هذا الخضار كل يوم: صديق مريض السكري",
+      "published": "2026-12-14T16:46:00+00:00",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPV25sZTNnd3FSRTBkQW9ZbExjbnVaMG1SOXgxMU9ONWVPQWJlS200enlicmpKd05nd0tBSjJuZlZjY20tNjFhUHNMMGlWMmg4Q1pDQjZjRzBQUm9kem5vbnNvdW9xS3c2d0FySXRWcl9tMzZFNFYzc29kZHl6V1JZVVhpa05WQ25kTXdEbUJkbS11N04xWGRnXzBYNFFGV1RPYzF3eGtiby1YRV85Y2ZOWE0xb2x6OTFjbk5NZVc0SEl6enZpeUhkbEV3X0dMZ3h2NHkzSjZKeVVmam1aTnhpUTc2eUdvNnU1VWUxb3BhcVg4Tnhfb2FraGR6VHBmZXhOT093RVUwYkZhaGxLTXltYlBzM1VwdWNaYl9zSDRmRmJwYkFWQVFHSXowRDhkeUJTLTgxMWxOX1BGOWJZTy1VdjJZT3laNVJTRkFvdFk1N2kxbGhYeU8yaWY2TEFQSUc3YUtoSGtBNW8tRVpZbG1Cckx4UG9RMnFGZlRwZlNLekVMV25jUmtzR254dmg5NWVHYkQ1aU5wQ2pTMlJzY01MZjRzOC1qS3hvekotOVBJZ29hVExmcEhmZGZ1NzJ1RHk1U0RxRlFuaGtpOVNMN0RUWWlGSFdpc0x0VnlfUm00VHZjM2RCR0HSAesDQVVfeXFMTXQ2U2FFcTZqSU5SX25EdXYzN3JkZ1FwWEpwcm1pbENvQk1iWEN6S3FCX19SS1hwdXlpcVVmbUdUUGtjcmZXM0cwSEpxdVVkamQ1enk4RGJhc1NwQUNGeFVMblBEOEFEVlJoZGJmeEZTbXVyV0hjQ25UcFJka0xQWjlTdk1GN3lIUEVUdUJFZGR6d0o3ZU9heUZPQW9XS2xrR2NnYVhRcEVWY1BxdVYxTHlMbTB4aHowc0VVa1dDSkk3S0R5YlFYWU1fcTV6WFoxNFNzZ3otTkxOa1BJUThuWnY2MGVadktQTUxYUW02WGY4NU96dm5nX011LTlPdHZvXzY4aFRpT0ZHVHA5amNZakRYYV9RRDdwQzJPdFJ6cHZMZUVpdEpYZjVCeGZGSFlWYk5EdlhtOWY5Q3hEV2JNYnA2SS14TU1nTjBlWWhPQlkzZnN5Y1laZ2VobnRYZC1WcGcwM1g3MGNJQ0dIUHpxSTQ2Q0VZb0l2WWhnVk83eWExRW9LTFJFenczT2JJMzZpNDlIa1l1Y3JNTjRzVTFTSzhOTjdPYkNIV1MxLTNXbjBSMTdCQ1ZxaDhDb0wzWGpjU2FUV0lhM1ZEMXdBQ2Vwd1V3anJicW9SREVIdUpJb1BvTnBZaGtFTTA1cVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4298713a8d66",
+      "title": "محمد الطويل للمال: الإقلاع عن التدخين يتطلب تكامل التخصصات الطبية وخفض المخاطر خيار لمواجهة إدمان النيكوتين - جريدة المال",
+      "published": "2026-12-14T14:09:06+00:00",
+      "sources": [
+        {
+          "name": "جريدة المال",
+          "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNdVpTemZlalFtcUZFaF8yVi02cFkzUWI0YS05MjNoY0dRZllHZEVqYmR2SkpsUy0wa2lVV1VzWEh3blFZdmJZQllLWC16Sy1UczVfZGNudEUwcU1FVVdYbVUtSnlSWHBvUllPbXJZNzVwS296eHpjT05kbFFwajlQYlQtZG9GZE9YZHJiMW9mS2NfbEM3Z3NfQzU1OExBS3BnaG1tMjVDYVN5NWV3b25ia3Vkb1Z6cVlfcnZzTGE1M3ZSZEQ3ak9lSGxON3hFSlJHeW5hWHB0TU90aFUzZ0ItWEJQa0tJaGxHQTE3VXpPSzR0aUpBWjRyNnNwWThQdEdCMXdxSGZHNDZGdmhmZ3BmSUFjWmI2WHYxR0ExbmpIZDJLUVVDajFrTVBKU1Y5Zmc4c0RmVmlCRmdtRDR0VlZPTWFtVFd4UXczWllrWWZ1NWpGcmJmN1ZJMjZkdGl2WUZFN0k4YUptQWg5ZjIzWFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "nicotine dependence",
+          "keyword": "إدمان النيكوتين",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c977d1a24905",
+      "title": "بعد اعتماد FDA.. أسامة حمدي يوضح أسرار دواء السكري الجديد",
+      "published": "2026-12-14T09:19:59+00:00",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQSW5SRWszekV4ZEFxTVVleTNOanl2WHktbFpWbGVTNEFDbkR5cGZiR2RIUWZ0SXZQMDYxM3J1b190OHdrVzNtZ3ByeFlVQm1iSFdhUHVydFhKcFBVWWZ3UUhyeUVxaTJjRHFNWGxHZm9iclY1SDJCcUdRRExlZnd5RWtrdXFhUGFTeVJ5NGtLWnBERlNsb0s2TzI2QTBzd1ROY3V6SGlZV1o4YjloSFE4NVNzLXpwdWpGbkFPVWhiSEllLTJnRGdhN3FaS3VESlg1TlZTbFctQV9UZm9xVk5JWWxCaUpYSFMzR0JyaHYxNlVWanZ1MEFCSzRhRnR0U052MGhKSGxDMkRRQjd5eVZnbzhZZmJENHNKSWhTaFh5M1VOamRTUGNIaW9EdEpnaVkxa1VWODl5S1EzbDJSM1p0cEY4Snp6ZnJjMVRQN1pObWhYcmI3dWJhZjVGczRpcXIxZUdScHl2RGJ6ZkVVX0xlTVByMmd1RmFwUTI5cnhpNkNQeGFxWlE1VGRUeVloOUJuVTh2Q1JZNUUwaGVhNXdPVnhfOUx3Mzd3Mmx2UWF2djRnb0RXRms4QTJIWlRrdjhLanZxd3h6Z3RYdmtqU3lFUGVORVozZjJrZkVTMFJoTERtX2lUMHdVOTBvVDg4Ny01TDEtTl9tVVfSAf4DQVVfeXFMTVRpa0hmSHI2ME9jaGRKNkIzT3pYdmNsZ3N5UWhOdF9WZ1NUSTJ0ZUdXSk5xaWluUC1tUlJ6YVBxbzA4REZtWERZQ3dlbkYycVlQVUR4NDBGM3dxbXd3VUNadTRtZDk5NWdEYk9fandhaFlUenJVQ2puZl9KVjNsclotRHFkaHlKNTNzOHpVc1NwSmFSOEJTRjItQjlieEZjU053RXJYQmt4N3VMbVVSWTBub0Z2SDFQWVdLLXl6VXl3ZFBMNnNVLVN5TW55QnU0SWNwQk85NnU5Zl9WZjdVZzBvbHFlQVhkRng0ekt2UGdyVFpuNjJNMVd5b2NGOHlvOVBwVEZnWmFzWEZxYnlNdkRCcm5HbUI1aTZEVHJ2TGk0Z21GSV9XSV9FV0k0aEsyaDJTRFNDRi1aaENWMlMtWlpxa3dtMmx5emdMX3l3YUpZek5wN3cxeEVJdDdiRzZvc2RDYXlEWHJXTFZERExxWTU1MnVwbG5ORHhDZnVOX3dmRGlKUzgxTnFqMmg5U1RKVWhwaDVDdXp4QXFuYk9aZ1VFdmJuMWxPT21SNkh0Q3I0NUlnWWxheVljSm1zWkk2SW9UdEllWmNGejJxWXRhZEFmbUJjcHVnMnk4TFU1aHNfY3dBYVNuUE5kV085SWRyODg1U1hlWEh2eEhNMVNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "965373791490",
+      "title": "إيفا فارما تطلق ميروجيسيا في مصر لعلاج الألم العصبي بـ4 تركيزات من الميروجابالين - Dawaa News MENA",
+      "published": "2026-12-14T07:13:52+00:00",
+      "sources": [
+        {
+          "name": "Dawaa News MENA",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTVtSWY3U1Fjd0pXa2VBTUNZamJ4ZHBKcnhQSFpIWnZsVnFZaEh1ZjN4dU9KZ2llYWJ3VXJlZmFrbzlsUWd1YnRrMWFiOGJMcnRvZTRrcmlRd1c4d1lsWWR2a0hUQ1dKUVVSa09GSWZvSUR5LWlKRFlhNVVjMGd6V2NiVDhhUEh3ZlJiN2VBWHM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "neuralgia",
+          "keyword": "الألم العصبي",
+          "related_drugs": [
+            {
+              "slug": "caffeine",
+              "name": "Caffeine",
+              "url": "/drugs/caffeine/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "346672f59bb3",
+      "title": "هل يستطيع مريض السكري تناول العدس؟- طبيب يجيب",
+      "published": "2026-12-13T16:44:00+00:00",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPMXZHTS1OMTRQaXptY0E1N2pDcmk2cFM4OHI2enhFMFMwQmEwb1gwMGNseFl1dnRPektWOV9OaV91S3d1U2ZwN0dUNUlyZmRpQzdGdFM1cXhWYkNrX1J1NnFYWHpkRnhVOGJaUjdPbk95Y3lPSnFiWXhPendSWGxGSUNuWG1nUTNfMjFtU2U1d3pqQ1cwQlFCaUxPSGsxNjhfdWZPVU5OcXRrTXdnTWRPUmV0TG02emJRSDJYdWxjSjV3QmJkdGxnR3dOOC1FUThFeXpmYTVOMmdESERaRWtncXhGZEVZaERJLXVhcUZ3U1BBZFA4alBieS1ydHY5Yjl3aFI5TWVnalk1QTNIMThOZEVlOVVIODJCVmNOdmhsZkhDai1pbkVORlhUREdSQ1pTdG51blJmN0RORTZGS0tMN25KUmJiSmZSUEdzSjVWclUtcFVITVFUYndTMG5MS0dWNTlZUXExRmN0QmR1cVowWWg3bVdBdmx6ZExsZ3A3UjNMNUdubFhYTkVSSGZCVzEwRzUwXzRlZkRNUy1WQ3pmYWtOaVQ0cXE0X3dHaDNGUTkwdjFMSjVBMFh5NNIBwANBVV95cUxNN2lGd1R0bG5HOHJkM3hZMnhFV1pCRG5SYXE0RjlZc1d5MFlhcmJxWDBjTGdFR3FOa1RZTVVVUW5xT2NBNENDbktnRmRLWnhWUkdWTnpqRXE3SVQ0UnBLdWgyVTRVdXhfQ0tReEo3LU9abmxjM2ZsLUhIR2tyUnRuS1FGa09Ja0Vhc3dLUERLb21ueHJBMmQ1eF9HSUJLWmpPYWpHZTMyNFdKa1VFR0NPTXNfZmdhNEwzN2VNaFo3QVA0M2RUczFwRDJUZWpXZU1TWW1idWlWWlhRUUlUTElXQlc2ZFprdTNLWW9IWm1aY2o0WGk4b0JYenQxdVg4d0R0cEdiai1RQndYckUtVE1HeS1DRjVGOUVGRjlXTUk3NXBiYjRNN0lqY3UxekoyRndLZkE4TFZuRjNZdmdiVGs3RFBnUG50dlpSenpGNy1LS29FaFpPNFBFeXJIM3g1V3VxTktmZnlTTnI0d3k3Y2x1V3hMbElGRGt3NDJ4emRFa3hVa0xQVnBnNnRVQVpIUl9pSE1MOEFTcm55WWRQMmktRHpaOWpPN0l3UVpZLXktRWlabGJLR3hHRnFnWWVfTmM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e933a17faa93",
+      "title": "أعراض اعتلال الكلى السكري - صدى البلد",
+      "published": "2026-12-12T18:27:00+00:00",
+      "sources": [
+        {
+          "name": "صدى البلد",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jYmVxWU1rbEQwb0t0M3RCZTUwV3k2M3N3ZXg0aEFFZUszNHR0NU5uS1gzY1kxS2pydlVDWUFJQ2dHNm1meTBUSlZIWG10ek83cEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic nephropathy",
+          "keyword": "اعتلال الكلى السكري",
+          "related_drugs": [
+            {
+              "slug": "foscarnet",
+              "name": "Foscarnet",
+              "url": "/drugs/foscarnet/"
+            },
+            {
+              "slug": "hymecromone",
+              "name": "Hymecromone",
+              "url": "/drugs/hymecromone/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "piperacillin",
+              "name": "Piperacillin",
+              "url": "/drugs/piperacillin/"
+            },
+            {
+              "slug": "sacubitril",
+              "name": "Sacubitril",
+              "url": "/drugs/sacubitril/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39a0fcbfa003",
+      "title": "جمعية أطباء العيون الشباب تنظم يومها العلمي الثاني حول اعتلال الشبكية السكري - وكالة الوئام الوطني للأنباء الموريتانية",
+      "published": "2026-12-12T14:19:11+00:00",
+      "sources": [
+        {
+          "name": "وكالة الوئام الوطني للأنباء الموريتانية",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "diabetic retinopathy",
+          "keyword": "اعتلال الشبكية السكري",
+          "related_drugs": [
+            {
+              "slug": "denosumab",
+              "name": "Denosumab",
+              "url": "/drugs/denosumab/"
+            },
+            {
+              "slug": "felypressin",
+              "name": "Felypressin",
+              "url": "/drugs/felypressin/"
+            },
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            },
+            {
+              "slug": "guselkumab",
+              "name": "Guselkumab",
+              "url": "/drugs/guselkumab/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "lifitegrast",
+              "name": "Lifitegrast",
+              "url": "/drugs/lifitegrast/"
+            },
+            {
+              "slug": "pegfilgrastim",
+              "name": "Pegfilgrastim",
+              "url": "/drugs/pegfilgrastim/"
+            },
+            {
+              "slug": "tildrakizumab",
+              "name": "Tildrakizumab",
+              "url": "/drugs/tildrakizumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cce8dcb93044",
+      "title": "«سكرك بأمان».. فحوصات وبرامج تأهيلية لما قبل السكري بالدمام",
+      "published": "2026-12-12T11:30:00+00:00",
+      "sources": [
+        {
+          "name": "alyaum",
+          "link": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxPNXh3WWxBcElTS0RlY0RFal9hT29UdDRCZExVSTdleHNHYlQtRXl1M29SNE1NSVhtcjdpUmRpaUVQeXRJc2FvODFHMjB3dVVHMmdtRktxUlhaY01pcXRBaXdleXNnZWFZOHVubVJOUWZtYnM1MnI0Uy1WM3FFYjdQbVlkMlZhQkg2NlI1MHJFc2M4N2RxdzRxa0xjaGhZZDNKSVRSZTV6aDZSdktTN09hOFE4Qm9FNE5wREtpUmlqY2c1MkhXNTNWLTBQQ0NYQ2g4ODdRX05RaXZMZ3QteVFpTkhOVEhsQ2NCTzhPV1hJVVB1VlNBRzMwdThRdi0tdmtGVnV1STlRemg5NjJUaGF0aXlMNmVkd2tHR2Mtb0stbWJMWXhYaHcyemYxclhXSmRzVmZiTndBSDVJVzBXYWZSbUwydmUwT0FXaUdhRjVjV0RkWXNHS1pBYlZBNGhCMnYyWFhoam5jS01sNy1Ed19KaFk1WUdvVjdvbnJoU01pd1EtdEdaQUNEY3FNVlluMjlNdjlFcEFjUHB5SW9YaS15MHVNX1J5Y0ZvQmRWc2UzNS1kTUlJTDU2WnF6a0huRWlrZFBjQ2dvd3FNU3hiejBYUDR0dDk0cXVrOVlrTEloa3l0dGJqaUc3Ykoxd0J0MnlfWXFLR2Rla3QzVERhODNySHVzeVI2OXM0UFU0VW1hbmNGNEJuelItalV3cFIxamVrS2RVbGNaTy1nTWJBTjEwY2NXdGZoQ29aOVljREVLS0ZDNGxFckROODRZbE1sdXZDRTJYYlNsdkVFaVZzUC1IcFV4RlVyb1ZJQVlDUkxabEvSAVNBVV95cUxOZk5iVU5qRDA5RVZOWUdzSHZ4b0dZRkY5TVlMVzRja0NGbEFyME9oVFV1N1M2bEwtQXpGa1FOUzRQVGo0WUdSdGlLNnZnbWtFOEs0dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ba7b32a5ce34",
+      "title": "اكتشاف واعد قد يحمي مرضى السكري من فقدان البصر - اخبار ليبيا",
+      "published": "2026-12-11T18:57:26+00:00",
+      "sources": [
+        {
+          "name": "اخبار ليبيا",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkODZmVjJhb2ZzalFTNnN5RmtZY0FRNU9CaVhrcWkxS0UxVGR0NDlVX2YxeTUzLU9WdUg5a3pEN29LR3BxQ2Z4RjZoSnVLaTdteUpDNkF4MHhqdjB4a09BVkNNY2U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ca6dbdbee170",
+      "title": "المدينة الطبية للأجهزة العسكرية والأمنية تنجح في زراعة جهاز متقدم لعلاج اعتلال عضلة القلب",
+      "published": "2026-12-10T19:18:45+00:00",
+      "sources": [
+        {
+          "name": "Shabiba",
+          "link": "https://news.google.com/rss/articles/CBMivAVBVV95cUxNZVZBU0pGSElfX2tFcjdyY0FUN2VGeWtpcTIwUXJOQ1EyeF9CZWJFWFd1bXMtLUxzMnI0LS1zeUNCdFEtOEt1UXZiempDRDh5U0IwY1pMTy1lSFc4ckpNVkVuX2RtT2hHeVFXNXE2LWQwWGR6cGJWdlAxM3JRTzVZczE1M0Q2b09fcGRpeVNLTWQ2YWg3djhQVmN2QURFVDE1WUFSRVhNcTgwQXdjaHlYR3NmalBjc1RlQXlqVFdKQmY5QjVxNUkwZlV3QkZSZWUwN3pncEU3Y1FnWWlPazRrUlJ5b2dvcHpIWTlrbUpOZTJEVm5iSHBUZXVYUUlmVjFyYWxFdWtsamZwSnRfSWU1c2NmTTBUSHdvSFNCaVlTY1l6U3FVS1NrcUgxSndKNW9oUDBBaERJbkJ2MGFoUFNRVTJBcURjNUg4R21TNHB3UUhEVDhFN3h3V3V4a3hpSHNZcnBCa0F4RTJJMGNhak5sVjZlSV92N3c5alV5TXVrTjFXQ2o5c29GcExCeDMtanNIVVhqMVd5M2ZpV09GSnd3aWlPaUZUV09xek11dkk2SHNiUjR5OXRGM0ZvX1R3dk0wa0lZSlBTZndTbDVscHJjd19FTkNTbnF2TS1IZ1BRTWdaVUVDMGYza21PX29TT3Y5ZmRvNlg4UlpEUUl3X2FWekJaS3hEcmVGajQzLWpRX1Rycy04ZGdPakxJX0pTVndRSWtGQ0FyTjUxM0J3V0g0YklkbjlxRG9BWWxXRmR2TzBDbnA0U0JzZkFCXzlPUWV0WHBaWTRrMGNxZmhDN0NiS1J1cllWQmp3Y01TMWlUQjROd1JKWGtvY3JUekQ0ZHMyLWJNclE5U2dpTjZEZmgwVU5vdjdUUXkxTWN5Zk9HT2g1blE0allleWd0WWRhcEJ6Tk1zZXRnZU0ySDJV?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cardiomyopathy",
+          "keyword": "اعتلال عضلة القلب",
+          "related_drugs": [
+            {
+              "slug": "acetazolamide",
+              "name": "Acetazolamide",
+              "url": "/drugs/acetazolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea215b287f88",
+      "title": "العالم المصرى الدكتور محمود سلامة: تطوير علاجات لتجديد خلايا القلب ومواجهة السمنة دون خسارة العضلات - جريدة الدستور",
+      "published": "2026-12-10T17:25:10+00:00",
+      "sources": [
+        {
+          "name": "جريدة الدستور",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBzX1JXR0tJQVJ3VHN2c3MtQl9LZzlMSzdHVlNybjAxcnY0dmJIemlpQ1phM3A4YWEyV1VRS0lxYUhvc2F6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d979e1962ceb",
+      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
+      "published": "2026-12-01T07:00:48+00:00",
+      "sources": [
+        {
+          "name": "الشرق",
+          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "6b30a79eb6e1",
       "title": "تقنية نانوية من كوبنهاغن وديوك تقرأ مؤشرات قصور القلب بكاميرا الهاتف الذكي",
@@ -297,44 +1140,6 @@
       ]
     },
     {
-      "id": "998cb7ae5c17",
-      "title": "تحذير لمرضى السكري من تناول عصير القرع المر مع الأدوية - إرم نيوز",
-      "published": "2026-12-16T18:10:02+00:00",
-      "sources": [
-        {
-          "name": "إرم نيوز",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VaGFra3VCUDUzeUc5VDNmUF9JUkdZbU1zamZzbG5OYTJUYTQ0dzdLalRXLTVGVnYwMkhxVDVjVkRocmZBbUt3Z1N1OEREa2tM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f199c9bdd7dc",
-      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
-      "published": "2026-12-16T14:41:28+00:00",
-      "sources": [
-        {
-          "name": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "af2494e7dad2",
       "title": "دراسة تحذر من ارتباط هذه الأطعمة بـ ارتفاع خطر قصور القلب",
       "published": "2026-12-16T05:22:11+00:00",
@@ -565,44 +1370,6 @@
       ]
     },
     {
-      "id": "c7c9e0c03359",
-      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
-      "published": "2026-12-15T11:34:00+00:00",
-      "sources": [
-        {
-          "name": "العربية",
-          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "الاكتئاب",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f9920a5be1e6",
-      "title": "\"أسترازينيكا\" تستحوذ على شركة متخصصة في أدوية السمنة - اندبندنت عربية",
-      "published": "2026-12-15T11:11:08+00:00",
-      "sources": [
-        {
-          "name": "اندبندنت عربية",
-          "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOcVpxSnVtSTN5Y180ZEhEM2Uwd1NsVHl0WWhHTUF0QlhQWmYzQjNEZmxHQkRZa3dNRFMwS2NSYkJlalQ2c1dvX1B2ejREbDI2ZThZSS14Mlpua28yOTJCYkJqWmRIOHJXSy1qZnVDRjRTTnNLMEJrUXhNYWtMeHhLTHBPaXpJdDBjMjVveVM5cDJUeVZmSU5PcDZtZ29xbnNLTEVRbGVxdmpYVjg3M0w4Mi1WS2p3Q3NOUFJILXZOZlQ5aUkxcXBYYjdraTJxcGUtd1hvNFY5VFBwSDdjOXoyRjM1RDI5Nk5GLW0tc3M1bWdKaHJOSDVPRUZIQXB4YmlJVzBWREVQYm5jSmlQcnRaWHM4OWVDSlliNE1nTm9fdW16VmRqRzBOSGo3MzM0Q2NFVXRoSXJPTnBDa1RFUGFmSUNFUTZweVJnZU5IRENpUmFrd2lsbko3SzlHN1QtcDc1SEdlUTNnMV9iLTN4U0VLbjVGS2tHVVFoWnlGRVZXMDljTzdiMk1MSHdGSW9KNXB3U01hcDI5VlJEcWpValFULTZkMnRMQnFZdm5uc05NNWRGMjFjc3RhV2M4bTFEUHlTQThIWFhGQlZaMENyaDQxTWJzdEk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "076caf0fde86",
       "title": "أسترازينيكا تبرم صفقة استحواذ ضخمة في قطاع أدوية السمنة بقيمة 11.2 مليار دولار - جريدة القدس",
       "published": "2026-12-15T09:17:50+00:00",
@@ -617,25 +1384,6 @@
           "type": "indication",
           "name": "obesity",
           "keyword": "السمنة",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "46cfe87503cd",
-      "title": "دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية",
-      "published": "2026-12-15T08:42:21+00:00",
-      "sources": [
-        {
-          "name": "صحيفة سبق الإلكترونية",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
           "related_drugs": []
         }
       ]
@@ -795,106 +1543,6 @@
               "slug": "famciclovir",
               "name": "Famciclovir",
               "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d979e1962ceb",
-      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
-      "published": "2026-12-01T07:00:48+00:00",
-      "sources": [
-        {
-          "name": "الشرق",
-          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -5691,37 +6339,6 @@
       ]
     },
     {
-      "id": "497c23f5a7e4",
-      "title": "العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط",
-      "published": "2026-12-11T11:46:00+00:00",
-      "sources": [
-        {
-          "name": "الشرق الأوسط",
-          "link": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "الاكتئاب",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "القلق",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "15fc72f4b6ed",
       "title": "التصلب المتعدد.. مراجعة تربط التمارين بانتكاسات أقل - سكاي نيوز عربية",
       "published": "2026-12-11T07:02:00+00:00",
@@ -5811,44 +6428,6 @@
         {
           "name": "الكونسلتو",
           "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxQb19nNGNVNjFPMzF0MHZYeVFBQXNRODB1d0N0MkQ3SmEtSlN6YWFjbjEyby1FUGpCQV8wV2ZqVEhwVnVVRzZEWnRSYUVIdEhIaDVmU3h6ZmZTTW5rRXMwZUEzNE04SzJJR0hLb1FOVGdpT3podDVscjR2R0Vsa3RIYTg5VFJfYXNkOHdfUEFzS2NCSmhhMlBEeUQ3RUwtR0w2Zzh1YzVVU2UzNk5uTTFrWnNxTDhtaFFzU1BNMlUyV1NaR21WTzFWNHZPX1Z5T0NOX1diRkhTSEtBM242M3BuVlU1ZTRuRHpxenBOMkVLYUFKZ1JtdU1pbFZXNDkwZ0tmTDc4UC05dUZod3pwX2twZ1ZLUE9fV3A3U2Q4cG1Ia3BrOG01MEN0XzBoZGNpQUJPRmhUQzR6R1RReXA0ZWQ2Q2VXTWRrVFlaOW9qMGxqZEpic0RKcG9oYlJPeTAxMHNlZXVNcUtaQkpvSUNiWEt6QXBDVDFuaXNleTlQdzBKdWVIZFF4LXYxUFNkd1BvX2pxazN4Z2tpNm54WTBteDk0dEpXMkJ1NzBOTHZEVkUwNWJqR09Gb1J3WTNtb1ZUUjQ2OUV5dVJVRktOMlRCTWNhanVSWHdfZk43SWNXeGV1aGVDMUdxRHQ0V21EMmJTa1FiWEpn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "159a5b6994d8",
-      "title": "السكري وتأثيره على العيون- طبيب يجيب: هل يسبب العمى؟",
-      "published": "2026-12-16T15:30:01+00:00",
-      "sources": [
-        {
-          "name": "الكونسلتو",
-          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPYkJrRGxwd05nMUctQXVlMmR0VWkyTWdCRWh4MHJZOEJHVnNvSmJ6UkpSZkE1ZjdPWW1WSmFKeWxpN2pYSmthS0M5VXJKVy1sVGVTdWdZN0dzLWc0ZlA3Unlkc3ZLQTNUbGZJUkJhZE5YTjJaUHNQNTgxV3dfazcyUl85Q0ctQ1AtSXREdHNZZjJmZlFzdWhKQ3k3WnVFSHpoWmduVDliUGRBSVhlZDNxM0szTmhhM0xwQXI0ek1MY09FbDRHbU9GWnBFX0xKY0hlZWZRaXpLZ2RMWm41ckFrVVMyZ1ljOXJETEdtWGlZZXdYeHdXU2FodkJGaGU4MW5ha290bXIyNVBzenlrVkJkMnVkS1FqZ0RtdVdYVVd4N2tGa3lfTTA2bHQwdVBtTVNXMTZsZ2g4MHlXSnlJemV0YkJEVjJJUDVtd0RtcTk4UlVQYVdnRFZ2dHRCLXdIUExQdWo1c1l1RThYYVAtMTBYMmF1NHg1YW93Q3NfRnpRNWstN2laQ3dpX1Y1UnR4eDBtMXhJc3o4bGJINUkwMzd3WFdFeWowQnpQZTB5cEV0R29ZYXkxLUJZRkFUa01ueE9uZGdEdm8xdWVpLWJpX2FYdURTOHlfcEtTQ0RxVdIB4gNBVV95cUxQRFdCVlM2Yk1ESHlfQ0tmNll0cGRLMXNYVGdPcWVSNkJaNlF1clg4NUg5cFlhV1F0RXRwX1UwWWh1MWY3OUp0M0FrdlMyQU9uVHN2a2lHRWpBRGhqNUw1TXktdzlhbWR3MFBxV3J4aE02QVZEWVdvVG4wXzdfekxGclhxaGl4QjZ1bGVHbWhtVzNKYVN3R2ZmTXBPRjB6RHp0YWVXbGlRQ0o2ZW1XejY4NHpGNW1OYXVsV1VQTHBJem41M1kzWmRtZnJTWVl6Mm9mYXJ4NDFPWEM2U2Vud2hzSFc5SV8taE1EaXJfaWNFdTc5TUxMT3doeDJndzJGVzYyMV9qbkZ6UEppWVVrVlVSQUo3S0szLVNfQlk4c3JLNmpxUVpTM1EwV0x4V044NEVZYkJ3QlR5QXZMV2YtUlpRMjhqYnhPVDE4Z3lNa1lfaXNTSkpraFNzUm5QMnM4TFdMMGZJenk5VG10Y1h2bFpCUkI1T0dyUmswcTF1WE01MU1CcEZ2bnZ1eklVX1FKN1ZPN09zb2piNlJmSUJHNnZNREtnSGVjY24tanVtXzVPZXdzNFlobDhXQjY1Y0s5MEFQazFMVzB2dC1kWHpWV1kxRzJ1T0FVUXRKdE1nOG1MbE5Jdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "40c68761722d",
-      "title": "دواء جديد لعلاج السكري يخفض الوزن.. هل ينهي معاناة المرضى مع الحقن؟ - شبكة تواصل الإخبارية",
-      "published": "2026-12-16T06:03:52+00:00",
-      "sources": [
-        {
-          "name": "شبكة تواصل الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKWjNuTTlvV3p1WndGcDdEZXM0UVJhSjBLcExpRUFLeHViWno0d1hxUlFGTC1pVXRuQVVpU0ZTWjZWMjJGVVRPeDZpTDZzc1gzUlhB?oc=5"
         }
       ],
       "keywords": [
@@ -5986,129 +6565,6 @@
       ]
     },
     {
-      "id": "c18e50a42e66",
-      "title": "إيفا فارما تطلق «ميروجيسيا» لعلاج الألم العصبي - بوابة أخبار اليوم الإلكترونية",
-      "published": "2026-12-15T07:41:15+00:00",
-      "sources": [
-        {
-          "name": "بوابة أخبار اليوم الإلكترونية",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdklrU3FoRHo4Y1R0VXpRWkRheWhnYXdVd283dmhnRC1qeGFpNEVMc2pKcXNJRDZObTdxaGotYnNBVnZnV211SkRQNmFxd2N0aXdUMVJSSFc1dVZLckJwdmN6elNlZXdFdlJLZG9TeVRQdnl5X0RFcVZyNzVLMUpIZkhQZm5IeTJlRnE2Sk5KOGVVelNFQTRXcFhkcm9QTVd6b0NPMlBhaVlUTk0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "الألم العصبي",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "14056e022deb",
-      "title": "مادة تجريبية قد تحمي شبكية العين من أضرار السكري - البوابة نيوز",
-      "published": "2026-12-15T01:40:00+00:00",
-      "sources": [
-        {
-          "name": "البوابة نيوز",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XWTdjN2ZrZmNNbENoNDVmcFp3Y0JIM0RhTFowc3FGbWlNYVhtSUNkaTJRQnF3Rm1QRWFHZ2FNMlA2amd5T3dKS05tSFI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e307dd57b01e",
-      "title": "طبيب يوصي بتناول هذا الخضار كل يوم: صديق مريض السكري",
-      "published": "2026-12-14T16:46:00+00:00",
-      "sources": [
-        {
-          "name": "الكونسلتو",
-          "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPV25sZTNnd3FSRTBkQW9ZbExjbnVaMG1SOXgxMU9ONWVPQWJlS200enlicmpKd05nd0tBSjJuZlZjY20tNjFhUHNMMGlWMmg4Q1pDQjZjRzBQUm9kem5vbnNvdW9xS3c2d0FySXRWcl9tMzZFNFYzc29kZHl6V1JZVVhpa05WQ25kTXdEbUJkbS11N04xWGRnXzBYNFFGV1RPYzF3eGtiby1YRV85Y2ZOWE0xb2x6OTFjbk5NZVc0SEl6enZpeUhkbEV3X0dMZ3h2NHkzSjZKeVVmam1aTnhpUTc2eUdvNnU1VWUxb3BhcVg4Tnhfb2FraGR6VHBmZXhOT093RVUwYkZhaGxLTXltYlBzM1VwdWNaYl9zSDRmRmJwYkFWQVFHSXowRDhkeUJTLTgxMWxOX1BGOWJZTy1VdjJZT3laNVJTRkFvdFk1N2kxbGhYeU8yaWY2TEFQSUc3YUtoSGtBNW8tRVpZbG1Cckx4UG9RMnFGZlRwZlNLekVMV25jUmtzR254dmg5NWVHYkQ1aU5wQ2pTMlJzY01MZjRzOC1qS3hvekotOVBJZ29hVExmcEhmZGZ1NzJ1RHk1U0RxRlFuaGtpOVNMN0RUWWlGSFdpc0x0VnlfUm00VHZjM2RCR0HSAesDQVVfeXFMTXQ2U2FFcTZqSU5SX25EdXYzN3JkZ1FwWEpwcm1pbENvQk1iWEN6S3FCX19SS1hwdXlpcVVmbUdUUGtjcmZXM0cwSEpxdVVkamQ1enk4RGJhc1NwQUNGeFVMblBEOEFEVlJoZGJmeEZTbXVyV0hjQ25UcFJka0xQWjlTdk1GN3lIUEVUdUJFZGR6d0o3ZU9heUZPQW9XS2xrR2NnYVhRcEVWY1BxdVYxTHlMbTB4aHowc0VVa1dDSkk3S0R5YlFYWU1fcTV6WFoxNFNzZ3otTkxOa1BJUThuWnY2MGVadktQTUxYUW02WGY4NU96dm5nX011LTlPdHZvXzY4aFRpT0ZHVHA5amNZakRYYV9RRDdwQzJPdFJ6cHZMZUVpdEpYZjVCeGZGSFlWYk5EdlhtOWY5Q3hEV2JNYnA2SS14TU1nTjBlWWhPQlkzZnN5Y1laZ2VobnRYZC1WcGcwM1g3MGNJQ0dIUHpxSTQ2Q0VZb0l2WWhnVk83eWExRW9LTFJFenczT2JJMzZpNDlIa1l1Y3JNTjRzVTFTSzhOTjdPYkNIV1MxLTNXbjBSMTdCQ1ZxaDhDb0wzWGpjU2FUV0lhM1ZEMXdBQ2Vwd1V3anJicW9SREVIdUpJb1BvTnBZaGtFTTA1cVE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4298713a8d66",
-      "title": "محمد الطويل للمال: الإقلاع عن التدخين يتطلب تكامل التخصصات الطبية وخفض المخاطر خيار لمواجهة إدمان النيكوتين - جريدة المال",
-      "published": "2026-12-14T14:09:06+00:00",
-      "sources": [
-        {
-          "name": "جريدة المال",
-          "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNdVpTemZlalFtcUZFaF8yVi02cFkzUWI0YS05MjNoY0dRZllHZEVqYmR2SkpsUy0wa2lVV1VzWEh3blFZdmJZQllLWC16Sy1UczVfZGNudEUwcU1FVVdYbVUtSnlSWHBvUllPbXJZNzVwS296eHpjT05kbFFwajlQYlQtZG9GZE9YZHJiMW9mS2NfbEM3Z3NfQzU1OExBS3BnaG1tMjVDYVN5NWV3b25ia3Vkb1Z6cVlfcnZzTGE1M3ZSZEQ3ak9lSGxON3hFSlJHeW5hWHB0TU90aFUzZ0ItWEJQa0tJaGxHQTE3VXpPSzR0aUpBWjRyNnNwWThQdEdCMXdxSGZHNDZGdmhmZ3BmSUFjWmI2WHYxR0ExbmpIZDJLUVVDajFrTVBKU1Y5Zmc4c0RmVmlCRmdtRDR0VlZPTWFtVFd4UXczWllrWWZ1NWpGcmJmN1ZJMjZkdGl2WUZFN0k4YUptQWg5ZjIzWFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "nicotine dependence",
-          "keyword": "إدمان النيكوتين",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "965373791490",
-      "title": "إيفا فارما تطلق ميروجيسيا في مصر لعلاج الألم العصبي بـ4 تركيزات من الميروجابالين - Dawaa News MENA",
-      "published": "2026-12-14T07:13:52+00:00",
-      "sources": [
-        {
-          "name": "Dawaa News MENA",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTVtSWY3U1Fjd0pXa2VBTUNZamJ4ZHBKcnhQSFpIWnZsVnFZaEh1ZjN4dU9KZ2llYWJ3VXJlZmFrbzlsUWd1YnRrMWFiOGJMcnRvZTRrcmlRd1c4d1lsWWR2a0hUQ1dKUVVSa09GSWZvSUR5LWlKRFlhNVVjMGd6V2NiVDhhUEh3ZlJiN2VBWHM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neuralgia",
-          "keyword": "الألم العصبي",
-          "related_drugs": [
-            {
-              "slug": "caffeine",
-              "name": "Caffeine",
-              "url": "/drugs/caffeine/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "a8b9cefae40d",
       "title": "باحثون يؤكدون: الامتناع عن السكر لا يعالج السرطان بل يزيد خطر السمنة",
       "published": "2026-12-13T20:00:00+00:00",
@@ -6128,25 +6584,6 @@
       ]
     },
     {
-      "id": "346672f59bb3",
-      "title": "هل يستطيع مريض السكري تناول العدس؟- طبيب يجيب",
-      "published": "2026-12-13T16:44:00+00:00",
-      "sources": [
-        {
-          "name": "الكونسلتو",
-          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPMXZHTS1OMTRQaXptY0E1N2pDcmk2cFM4OHI2enhFMFMwQmEwb1gwMGNseFl1dnRPektWOV9OaV91S3d1U2ZwN0dUNUlyZmRpQzdGdFM1cXhWYkNrX1J1NnFYWHpkRnhVOGJaUjdPbk95Y3lPSnFiWXhPendSWGxGSUNuWG1nUTNfMjFtU2U1d3pqQ1cwQlFCaUxPSGsxNjhfdWZPVU5OcXRrTXdnTWRPUmV0TG02emJRSDJYdWxjSjV3QmJkdGxnR3dOOC1FUThFeXpmYTVOMmdESERaRWtncXhGZEVZaERJLXVhcUZ3U1BBZFA4alBieS1ydHY5Yjl3aFI5TWVnalk1QTNIMThOZEVlOVVIODJCVmNOdmhsZkhDai1pbkVORlhUREdSQ1pTdG51blJmN0RORTZGS0tMN25KUmJiSmZSUEdzSjVWclUtcFVITVFUYndTMG5MS0dWNTlZUXExRmN0QmR1cVowWWg3bVdBdmx6ZExsZ3A3UjNMNUdubFhYTkVSSGZCVzEwRzUwXzRlZkRNUy1WQ3pmYWtOaVQ0cXE0X3dHaDNGUTkwdjFMSjVBMFh5NNIBwANBVV95cUxNN2lGd1R0bG5HOHJkM3hZMnhFV1pCRG5SYXE0RjlZc1d5MFlhcmJxWDBjTGdFR3FOa1RZTVVVUW5xT2NBNENDbktnRmRLWnhWUkdWTnpqRXE3SVQ0UnBLdWgyVTRVdXhfQ0tReEo3LU9abmxjM2ZsLUhIR2tyUnRuS1FGa09Ja0Vhc3dLUERLb21ueHJBMmQ1eF9HSUJLWmpPYWpHZTMyNFdKa1VFR0NPTXNfZmdhNEwzN2VNaFo3QVA0M2RUczFwRDJUZWpXZU1TWW1idWlWWlhRUUlUTElXQlc2ZFprdTNLWW9IWm1aY2o0WGk4b0JYenQxdVg4d0R0cEdiai1RQndYckUtVE1HeS1DRjVGOUVGRjlXTUk3NXBiYjRNN0lqY3UxekoyRndLZkE4TFZuRjNZdmdiVGs3RFBnUG50dlpSenpGNy1LS29FaFpPNFBFeXJIM3g1V3VxTktmZnlTTnI0d3k3Y2x1V3hMbElGRGt3NDJ4emRFa3hVa0xQVnBnNnRVQVpIUl9pSE1MOEFTcm55WWRQMmktRHpaOWpPN0l3UVpZLXktRWlabGJLR3hHRnFnWWVfTmM0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "9e90b566da43",
       "title": "تحذير لمرضى السكري... كيف يساهم التدخين بفقدان البصر؟",
       "published": "2026-12-13T12:16:41+00:00",
@@ -6154,91 +6591,6 @@
         {
           "name": "الديار",
           "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxQT0liMU1mbmJtc3BUdnJpdkFfdFY1X04xbERvQ3JtTHhxMEJWRUNUMWlWLW54NHpWN1hwWWtGLUdVQS15SXpvRk5ieFJCTHNQNlBSTkNITnpQOU4weEtrQnEtdXlNM1NmbG84UGhhVVY2TDltdkZBNEpvVEZOdTJjWkk4LW5ZczNJeUhoa2o0ODRKdDJ0dkRVZnptTEloQ09xd09Fd0Y3Rmx0aGVRNWxHcExMQ3M5dnIwZzZFbVFnWUVDVXllM1NjczdMTTAxZWc3bmlfbTVTSXBHbTZpazhGY01lYzMxUHY5Q2tFYWREdnVIMVZvWklLN1MyQVc3X2phcTdSTGdCeHRqN1otSkZpclpXd2piVXBzUmJWbjhzVXcwaFZTclBkZFowR0RzNGxrTDdmc21aU1BsQkNtNXlHb2tpWGUtajJURm1yc0tYRXNXZW0xMDl1SXNYRi1nN0NkOWJ0SWZ0VE5EME9MOTFpbUpVN0xxVzhDZUFycG9CNUY5SVBvLVI1cmo1bmpQb3dUR0pJajlMZnFVdDM5MGtqdGpyWUdnUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "39a0fcbfa003",
-      "title": "جمعية أطباء العيون الشباب تنظم يومها العلمي الثاني حول اعتلال الشبكية السكري - وكالة الوئام الوطني للأنباء الموريتانية",
-      "published": "2026-12-12T14:19:11+00:00",
-      "sources": [
-        {
-          "name": "وكالة الوئام الوطني للأنباء الموريتانية",
-          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "diabetic retinopathy",
-          "keyword": "اعتلال الشبكية السكري",
-          "related_drugs": [
-            {
-              "slug": "denosumab",
-              "name": "Denosumab",
-              "url": "/drugs/denosumab/"
-            },
-            {
-              "slug": "felypressin",
-              "name": "Felypressin",
-              "url": "/drugs/felypressin/"
-            },
-            {
-              "slug": "ginseng",
-              "name": "Ginseng",
-              "url": "/drugs/ginseng/"
-            },
-            {
-              "slug": "guselkumab",
-              "name": "Guselkumab",
-              "url": "/drugs/guselkumab/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            },
-            {
-              "slug": "lifitegrast",
-              "name": "Lifitegrast",
-              "url": "/drugs/lifitegrast/"
-            },
-            {
-              "slug": "pegfilgrastim",
-              "name": "Pegfilgrastim",
-              "url": "/drugs/pegfilgrastim/"
-            },
-            {
-              "slug": "tildrakizumab",
-              "name": "Tildrakizumab",
-              "url": "/drugs/tildrakizumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "cce8dcb93044",
-      "title": "«سكرك بأمان».. فحوصات وبرامج تأهيلية لما قبل السكري بالدمام",
-      "published": "2026-12-12T11:30:00+00:00",
-      "sources": [
-        {
-          "name": "alyaum",
-          "link": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxPNXh3WWxBcElTS0RlY0RFal9hT29UdDRCZExVSTdleHNHYlQtRXl1M29SNE1NSVhtcjdpUmRpaUVQeXRJc2FvODFHMjB3dVVHMmdtRktxUlhaY01pcXRBaXdleXNnZWFZOHVubVJOUWZtYnM1MnI0Uy1WM3FFYjdQbVlkMlZhQkg2NlI1MHJFc2M4N2RxdzRxa0xjaGhZZDNKSVRSZTV6aDZSdktTN09hOFE4Qm9FNE5wREtpUmlqY2c1MkhXNTNWLTBQQ0NYQ2g4ODdRX05RaXZMZ3QteVFpTkhOVEhsQ2NCTzhPV1hJVVB1VlNBRzMwdThRdi0tdmtGVnV1STlRemg5NjJUaGF0aXlMNmVkd2tHR2Mtb0stbWJMWXhYaHcyemYxclhXSmRzVmZiTndBSDVJVzBXYWZSbUwydmUwT0FXaUdhRjVjV0RkWXNHS1pBYlZBNGhCMnYyWFhoam5jS01sNy1Ed19KaFk1WUdvVjdvbnJoU01pd1EtdEdaQUNEY3FNVlluMjlNdjlFcEFjUHB5SW9YaS15MHVNX1J5Y0ZvQmRWc2UzNS1kTUlJTDU2WnF6a0huRWlrZFBjQ2dvd3FNU3hiejBYUDR0dDk0cXVrOVlrTEloa3l0dGJqaUc3Ykoxd0J0MnlfWXFLR2Rla3QzVERhODNySHVzeVI2OXM0UFU0VW1hbmNGNEJuelItalV3cFIxamVrS2RVbGNaTy1nTWJBTjEwY2NXdGZoQ29aOVljREVLS0ZDNGxFckROODRZbE1sdXZDRTJYYlNsdkVFaVZzUC1IcFV4RlVyb1ZJQVlDUkxabEvSAVNBVV95cUxOZk5iVU5qRDA5RVZOWUdzSHZ4b0dZRkY5TVlMVzRja0NGbEFyME9oVFV1N1M2bEwtQXpGa1FOUzRQVGo0WUdSdGlLNnZnbWtFOEs0dw?oc=5"
         }
       ],
       "keywords": [
@@ -6277,44 +6629,6 @@
               "url": "/drugs/ropinirole/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "ba7b32a5ce34",
-      "title": "اكتشاف واعد قد يحمي مرضى السكري من فقدان البصر - اخبار ليبيا",
-      "published": "2026-12-11T18:57:26+00:00",
-      "sources": [
-        {
-          "name": "اخبار ليبيا",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkODZmVjJhb2ZzalFTNnN5RmtZY0FRNU9CaVhrcWkxS0UxVGR0NDlVX2YxeTUzLU9WdUg5a3pEN29LR3BxQ2Z4RjZoSnVLaTdteUpDNkF4MHhqdjB4a09BVkNNY2U?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "ea215b287f88",
-      "title": "العالم المصرى الدكتور محمود سلامة: تطوير علاجات لتجديد خلايا القلب ومواجهة السمنة دون خسارة العضلات - جريدة الدستور",
-      "published": "2026-12-10T17:25:10+00:00",
-      "sources": [
-        {
-          "name": "جريدة الدستور",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBzX1JXR0tJQVJ3VHN2c3MtQl9LZzlMSzdHVlNybjAxcnY0dmJIemlpQ1phM3A4YWEyV1VRS0lxYUhvc2F6?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
         }
       ]
     },

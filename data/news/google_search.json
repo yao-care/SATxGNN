@@ -1,538 +1,525 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-17T10:03:12.319970+00:00",
-  "count": 50,
+  "fetched_at": "2026-12-17T16:41:29.696668+00:00",
+  "count": 86,
   "queries": [
-    "فطريات الفم",
-    "فطريات الفم عند الرضع",
-    "فطريات المريء",
-    "فطريات المهبل",
-    "فقر الدم المنجلي الثلاسيمي",
-    "فقر الدم لدى الخدج",
-    "فقر الدم لدى الخدّج",
-    "فم الخندق",
-    "فون ويلبراند الكاذب",
-    "فيروس الإيدز",
-    "فيروس الكبد أ",
-    "فيروس الكبد ب",
-    "فيروس الكبد ب المزمن",
-    "فيروس الكبد سي",
-    "فيروس سي المزمن",
-    "فيروس نقص المناعة البشرية",
-    "فيروس نقص المناعة القردي",
-    "قابلية التخثر",
-    "قرحة الإثنا عشر",
-    "قرحة الفم",
-    "قرحة المريء",
-    "قرحة المعدة",
-    "قصور البنكرياس الإفرازي",
-    "قصور البنكرياس الخارجي",
-    "قصور الشريان التاجي",
-    "قصور الغدة الكظرية",
-    "قصور القلب",
-    "قصور القلب الاحتقاني",
-    "قصور المبيض المبكر",
-    "قصور قشرة الكظر",
-    "قلب الرياضي",
-    "قلة الصفيحات الدموية",
-    "قلة العدلات الخلقية الشديدة",
-    "كثرة الخلايا البدينة الجهازية العدوانية",
-    "كثرة المنسجات بخلايا لانغرهانس",
-    "كورونا طويلة الأمد",
-    "كوفيد طويل الأمد",
-    "كوينوروزيس",
-    "كيس القناة الدرقية اللسانية",
-    "كيس سني المنشأ",
-    "كيسة القناة الدرقية اللسانية",
-    "لحمية الحبال الصوتية",
-    "لحمية الرحم",
-    "لمفوما الخلايا الوشاحية",
-    "لمفوما اللوزتين",
-    "لمفوما خلايا المعطف",
-    "لمفوما مالت",
-    "لمفومة هودجكين",
-    "ليمفوما الخلايا الوشاحية",
-    "ليمفوما الرئة الأولية",
-    "ليمفوما مالت",
-    "ليمفوما هودجكين",
-    "ما قبل تسمم الحمل",
-    "متسلسلة بوتر",
-    "متلازمة آرسكوغ",
-    "متلازمة أودو ومتغيراتها",
-    "متلازمة إصبع القدم الأزرق",
-    "متلازمة الألم العضلي الليفي",
-    "متلازمة الألم اللفافي العضلي",
-    "متلازمة الأمعاء المتهيجة"
+    "اضطراب نتف الشعر",
+    "اضطراب نظم النوم اليومي",
+    "اضطراب نمائي نوعي",
+    "اضطراب وظيفة المبيض",
+    "اضطرابات التوصيل القلبي",
+    "اضطرابات الحركة",
+    "اضطرابات الحركة النفسية المنشأ",
+    "اضطرابات الحركة الوظيفية",
+    "اضطرابات القلق",
+    "اضطرابات انخفاض ضغط الدم",
+    "اعتلال الثدي الكيسي الليفي",
+    "اعتلال الشبكية السكري",
+    "اعتلال الشبكية السكري الحاد غير التكاثري",
+    "اعتلال الشبكية السكري غير التكاثري الشديد",
+    "اعتلال الشبكية الناتج عن السكري",
+    "اعتلال الشرايين الطرفية",
+    "اعتلال العصب الوركي",
+    "اعتلال العضل اللبي المركزي",
+    "اعتلال العضلات الحشوي العائلي",
+    "اعتلال العضلات الدانية نوع تاتيياما",
+    "اعتلال القرنية التغذوي العصبي",
+    "اعتلال الكلى السكري",
+    "اعتلال الكلية الحاد الناتج عن اليورات",
+    "اعتلال الكلية الحاد بحمض اليوريك",
+    "اعتلال الكلية السكري",
+    "اعتلال الهيموغلوبين",
+    "اعتلال عضلة القلب",
+    "اعتلال عضلة القلب التشمعي",
+    "اعتلال عضلة القلب الشاغاسي",
+    "اعتلال عضلة القلب الضخامي",
+    "اعتلال عضلة القلب الكبدي التشمعي",
+    "اعتلال غاما أحادي النسيلة",
+    "الأخطاء الطبية",
+    "الأرتيكاريا التحسسية",
+    "الأرتيكاريا الحطاطية",
+    "الأكزيما التلامسية",
+    "الأكزيما المهنية",
+    "الأكياس المائية",
+    "الألم العصبي",
+    "الألم العصبي بعد العدوى",
+    "الألم العضلي الليفي",
+    "الألم العضلي الليفي اللفافي",
+    "الأمراض علاجية المنشأ",
+    "الأورام التكاثرية النخاعية",
+    "الأورام التكاثرية النقوية",
+    "الأورام الخبيثة",
+    "الأورام الصماء المتعددة",
+    "الأورام اللمفاوية",
+    "الأورام الليفية",
+    "الأورام خلف الصفاق",
+    "الأوكرونوزيس",
+    "الإحصار الجيبي الأذيني",
+    "الإصابة",
+    "الإفرازات المهبلية",
+    "الإكثيوزيس الصفائحي",
+    "الإكزيما الدهنية",
+    "الابيضاض النقوي",
+    "الارتجاع الاثني عشري المعدي",
+    "الاضطراب الذهاني",
+    "الاضطراب العاطفي الرئيسي"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "06b1c9d3d842",
-      "title": "أدوية إنقاص الوزن تخفي خطرًا لا يظهر في الميزان.. سيدة خسرت 18 كيلوغرامًا وانهارت مناعتها - العربية",
-      "published": "2026-12-16T15:02:00+00:00",
-      "summary": "أدوية إنقاص الوزن تخفي خطرًا لا يظهر في الميزان.. سيدة خسرت 18 كيلوغرامًا وانهارت مناعتها&nbsp;&nbsp;العربية",
+      "id": "fe53b3634ff8",
+      "title": "دعوى قضائية ضد \"غوغل\" تثير مخاوف بشأن تأثير الذكاء الاصطناعي على الصحة النفسية للمراهقين - عرب 48",
+      "published": "2026-12-17T10:58:00+00:00",
+      "summary": "دعوى قضائية ضد \"غوغل\" تثير مخاوف بشأن تأثير الذكاء الاصطناعي على الصحة النفسية للمراهقين&nbsp;&nbsp;عرب 48",
       "sources": [
         {
-          "name": "العربية",
-          "link": "https://news.google.com/rss/articles/CBMiqAVBVV95cUxNYW1jVWhSd0VqNWtQSl9GMUJNZE5lYzdpdmVDOWZzY1pDUXkweXRDWWNvSTBHSlF5SDZBN0tYczNlbGtIMlkxWFE3UjJRQnA2X1QwV0hlaVJnLTJJZW5IdHdWMHBGTW1NcGtqbnZ2cktaYjlTU0FSYUN5RFM0QjlUUlJzYXVRUEpNQWh2SmJ2VFNIMzFNSFZBOWNyMW41eWFDNjRUVVBYZ05fWTRUWkhZWGVpTE9FX0hROE52bTV4SHl2S0pFRmxGTjR0SUk5RnpGQkhWb3dtZE9McUNWcl9obVVXMHZVNEwtblhGazRPVUVyY3FfMk5SODZ5NjBGT0xqS3NuTTllRk1INjF4S0xWUjZ5UENyWUJvbmhrSkxhMmNuUjljWThzdmM1NzZVa1FvNTU3MldxSTRpRUpLVlpIcVRSYlc2TnY1NFpza0dfVWlwbzZicWNLYkg5ZzQtT2RWekV0UGJOODFubnNwZzZxN1N4MlN4S3VjZUhYRHlyR2FxQ2cyMVY5Qi1tUWNoRmtWdWJ4ZnlQdFNFYjB2b2Z6WDFiN0tPTUpTa0h5c3lpcjlEQkkzWVpDV3k1S2swQmVlQU5lS2VobV82SHYtb1hiRUNBNllEdUpvYU0tS2hrQXpPdXc2U3UyNmNkczVtTXlPX3lQUHFMLWZXOUNEWHA1bjNBNU5ta2xTVkxKbGxzamhMMlBGb2Jlb3ZuQTBvVHFIYnloNVZXYmpQS21qSFZPQmVGZWMzcnpoYm5PeEFNd2JWaDVFWFF6S2JwbDZqM1pXRzBKbll0Tlk0TGpsd1l0WGd6MzdtZVlXSlZIWFoyOHcwYXVyaTBhYnFJOWlEQTZZclE2dzg0dTUzR1dNcTJ1VzlHNmhKdjF6a1VzdmdQckg5TGN2YzFYN9IBrgVBVV95cUxPNGV4ZDdHQW5CU3Y0cGotWk0tdXNzNVY3OTJsRjZIOVRBT3MtUkpoRUhLZHZ3eXhtZEREV2VUbVRremhRTHhYYjEwZ1A3Ry04NVpwT2FIMjhWY0pRaHh3TldZTXVLRnZQaEhBeHQzM2wtQWJzN1JQVzUwQmJhZTduTGRxdngxQzJrT0xuSER0bUROM2txb3FCWnJDb2lQYmh0WUtncmxJaExENVpOTUhwTjhvVEYyOFU4bzVHWTFKakhEYWg1QmhOclRDU21KbWdpbmYwSXpsdmhLM1pmendDUmxEa2ZvM3VjLVo0ZjdmRkJ5SEpNYTY2Y1NjNTZwWHZtZk5fLUs2cVNuN0pPc3BuNEhfY3R0TGpqZzJrTDlFS1dwQnpRMlF6SHRsX0FvNmN3bXVCdTlPME90WDhjejN0U2UzaWZPQ0hlTEpwSkVSeTdUaVF6eFZyX083OXhMZkpHQ2ppdnVMRjk5Z0ZRc2ZoRkFQZXJCaWVReTdJYkFScUZzWEVpV1RXVm5SUFFObFo1dUtMOUowUDFySXBEMnZjd0pVY0x5WTBSNVBBRXRDWTRlVzE3N3lNamxsaThoVjI0czF0eWtwbThIMzMyVDRrbXEzTTNKd3VMZm1CTVNGY0tWc0FjcnlOeGZBVFBfZVlmbmtrTTE2bmg0STlrOU81NnpIZDM1NUlxcFU3dy1Qb3cyc09pemRHY3QwMEtlZF9ucUJUa2RJVUh4dlRyOUg4VThkdkhaUVpjTnlxM2czSW1TN1pfcFNWY1BFYkNnY2o3cDFBQ0R6SG5rbjhvOGdDQlVkWmVyb3R2ZTNWVDJvOG9xdVVFREJsLVVzVmxhaXFfZ0FQMGJKa2xBUlIwMXE4a2Y0b1BfcmhOWVE2ekhZcXRBcW1UT2pHT0xSUkRUZw?oc=5"
+          "name": "عرب 48",
+          "link": "https://news.google.com/rss/articles/CBMimAdBVV95cUxQWHMzdkdVMFNUeGlwUEdxWGdZWEdybVg4Mmk5Y0xPaTFtNGZLTlp6VmVyVXV2bzZsVFBwNG1OaU1ZRDFGNDdMZUFieTN6VDkyVGl4c0JneWROWFdtTWFaZmhhNUNkRllEZ2F5d1djdHFEOG5vZlFmSzFZc3ZIVENjSERvV241cWo5dXVhUHk3dHRnUC1VNnRST0hMWXoySmU0dnFsMDBMdVI2VE4xYmdWakVLSVRJd3NEMnY5UWx3a2VRd2RwLVhFcmtDMHFzQzVVOC1OZllaRkQwbmZoTnd2Qi1fQ3J1aXJGMzdraVJ3SlppZDhMU1ltQjFGZkM3cGRET21GV28wVkFtb0FsYnRSbjlOVkJtNTAtS2VPbDVJVkVNd1lqU0wyelIxLWJGMEtEUHkwb0ZFTUEzSVo2OTB6cW9UOTdOY3l4Mm9JMVdxdUp2VlY4SmNYTUd2aTRDekxMQU5wZHp0ZVlPd0pnbHpwWjg1akFyWUVSQWFtRkQyQm5Obm9aSlZiRWs5alNuVlhXYWQxNkxJQ25RNF85dFZrUHctY1EwTXJ0ZFlQX3o5ZzB4QXRKTi1xUXV0QnVEZ2VSV3Q1MVF4Y215bFVEdnhUcmprbDlyNVUzUW5qOVRXZVZ5OUwtWGhTckNmMFFtTllvX0Z0bGkycUJHZVhKSlktRU4tTGRnUTRJZlFLVGRELXNHUnFOeENYcmpOcXdIN0pXSDBSVkZpVVNQSkF3aktqempLNGMwYXFLUXk1VGZDaEVVd2k3azRZRTlfS0RWb000cF9FSEJfMktzTFUycTMzX1ZfOWFZMDFOWGNZdFFmRHpQNmM1V19Pb3drbDdGVmNZQTkxNUFCM2xyUGNPRHpDLVZaQ0NXQTdGOXBVYmUzM0lOajlqdDVFcHIyRE82blE0YXZFQ1hFMFVnTWlxT0FoV3JDNjdFbTl5dGhzWFQwUFJqZlRiWW1PT2p1QkpyQi13VUs2Mk5PY1ZxemFlYlhwSjFvU0wxSWY1QVZsYzhqT1BxSTRoTDRxZHJmN0pjZV83NHl4ZnpVSVJQdlQ5QkpITjZ6OExwRnVBbGlvREswT1R4aE9wUUJJU3lTMkR3Ynd1LXZKMktZOWlkZEpZaWtzSGJIajNaUWdoT0xVeUV3cjVvNENXMTBEd1JUaWVFejVlSUtwWXhKMHZmRzAzdjMxbEVTRjNqTVI1eVE2bTRScFNSM2dENllFadIBngdBVV95cUxPUVIycGMzVHV1WktWc2hHUzBJMDZuTXMxb2pmZUhKN092d0hRdUUwQlZWTmRma3lYemwwTnhUMFc5b1VHWjhiaUtRTUtENG9rb1lMYlpDN2R2cnN1T1Vza0owM21wVWtFZ0RKWnBqVjZ5X0lYQ3VvallFazFZaUMxQWFCU29paXVmalBYZU04WU00NjRTWXFCQU9ZYnlKblhEdUJ3UXpWdzJPbW80cmpndEhNY2k1NVVKcklaNTlvR3poNjNtRWUwTVpST2NKV3daaHRKTVVGUjQ0MFlLdlhQdGM4YWhsZkw5RjV4bXZ6U0l6N1RkbjhTelRPMWIwdDlzTFVWTkZ0MVh6eXBtQ3NTaWFXWV9XTHRyT1VxQ3RZX050V0ZIZ3FHams2a3Q0SzEtVmJEUGhyX3FZNVAzSGRJV29tYlE2QTNsNENlckJFeTYxYW9TcGxMZG4zUXhjVEh4eXZ5WTliMmptUWMzVGNaX1pmZ3hOZGlXbWVnaWRqQnZZUHNiVHNHQ0RYdmZqWGtfWklYM0t3YVMtVVZObXoxMWQ1bGEyRWdtTlRJcUNhS18xRFRVVl9GOUlZT2E0eTBiQXhGWkthWW1SSHFXSXFnY2Z6aS14bFVyMndTeF9fSHdONmFMLWxiTXVJNUJ0VUhtSXpWR1RmOXU4ajFCMHZpNHUwZW51dUc0ODhvT1BYTHJhRV9uSDhMYU1fR1doYzBKM3ZTeEdIWndGa2pZVEluTDRHUnpBQ1ZXTm0xX09yQllFSlZYMnJHYXd0QWlSU3BMZEhFcm1DMUdQYkF5aUd3N2JkMktNUmJ4YlBMWUV5RzFRcnYzajVKVms4b3pMcVVDd25BUHFQbXRsTzlFSUxrTWRsS3NmVHNlaTB1akViYm5GQkVBTElxWDQ3ZHIzeDVZQldfSzBhbGpyc3ZmUUpMb0xwTDdwckdzVlF3VUpSdkpVOEszR3g1N0ladjN2SS1INlB5SEl3N0REdmxkSDZCcEhqZnM0WHV6YmU0U0M4bmVLeUd4QU9WT1dIMjlBNjlaaVRiU0lpVG9WdHFLSDVVLVNTWlhjMEFfRFlBbnU2Rm9VejVKa3ZkeVVRdjBWbTFncDlTZE9TWHFQX0lGcFpDOTJOaHZzTXh3NzBOeGlreS1MNGI2Vk5acHp2Yk5MMTg0QWxER0lMZWJzdUV5VEFZRFZTekJqcWJEUG5pWVZ2ZVVNOExyTV9idF93aG5zdw?oc=5"
         }
       ],
-      "query": "فطريات الفم"
+      "query": "اضطراب نتف الشعر"
     },
     {
-      "id": "2a35df178ec6",
-      "title": "تحذير من هيئة الدواء لمستخدمي الكورتيزون.. 5 احتياطات لتجنب المضاعفات - شبكة تواصل الإخبارية",
-      "published": "2026-12-14T00:01:37+00:00",
-      "summary": "تحذير من هيئة الدواء لمستخدمي الكورتيزون.. 5 احتياطات لتجنب المضاعفات&nbsp;&nbsp;شبكة تواصل الإخبارية",
+      "id": "987180a35bb4",
+      "title": "\"جيميناي\" ينصح مراهقة بقطع علاقتها بوالديها.. والأم تقاضي جوجل - الشرق",
+      "published": "2026-12-16T15:41:40+00:00",
+      "summary": "\"جيميناي\" ينصح مراهقة بقطع علاقتها بوالديها.. والأم تقاضي جوجل&nbsp;&nbsp;الشرق",
+      "sources": [
+        {
+          "name": "الشرق",
+          "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQekd4M3N4TkdyQThpNHhOUDhuSUV0MFRHRkRvQTBsT3JhZFZ5Q2puZ3NkdEd4eW9WTFZmc21XMG9IcUlCNHFFcTZZSmtJQXBJeVVKN20wVHF1eEgtd1l3emtxVnJodkdJenRWWnpxV0c2aXJqbldRUG84TkoxWkNIY2Znaks4TTh2RHR0ZzY4RVdrV21XYldJdWFEelh4eHpXczBTQUJwWmdMZG1sTmtfWWM1Z21KQWR1d3RxcEkyWWZmNk8zbXRrVFpFblhtd2hjUC1acThEM2FWMEJad2l3dnFNaFdKaUlfSGpFTHdMQlhsSGx3ZlRQR2FLTV9jQXJVZHR5N0xuRXhUMGhTU0VTaUl3QnB4WDJYS3JXUFZIb1d2dGF2LS1nOWZ3dWZESksxU3RJSU51RHc2eU5YZTZpbjAyTHhEQXp0S1JxRHpMYm9EMl9WTGdiekowS0tzdHE4bjBQNGdGSzRiRk0xbkNYMU9EdlZsTmR1TU5TeFFOYURFamdSOGpjZkcyLUwxVHB5VzRtRzJpYzl2NS02dEZYMW1odTVZTFhrbmRIR3hPQTFiejFaVEp2OGJfdzB0OUx5TXRyRFVWMTlrUjVJai1UNndiZG00SU83LUwwYkZBM3VXYUhWMG55RUNTNA?oc=5"
+        }
+      ],
+      "query": "اضطراب نتف الشعر"
+    },
+    {
+      "id": "eb10d0663bc0",
+      "title": "عرض يتجاهله كثيرون قد ينذر بمرض \"باركنسون\" - شبكة تواصل الإخبارية",
+      "published": "2026-12-17T11:42:32+00:00",
+      "summary": "عرض يتجاهله كثيرون قد ينذر بمرض \"باركنسون\"&nbsp;&nbsp;شبكة تواصل الإخبارية",
       "sources": [
         {
           "name": "شبكة تواصل الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBybEVNdkg0WTV0V241ZnJWN1lNcnk0R3V2RVFDMmltaVV4NmlGSTF6WlVJTjdUSWE5eG96akdUN2hFUnNIbDF5S1RCS250LWZfMDVj?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MMVVTTkJ0dF85c1ZhUVB3aGRfTmJWcDBVcUctV0ZGVFFHQk1xbmt1MFdiVGtDWTRKTU5aNHFjQVAzbkFJV0ZobHZJVnVoN3prSEw0?oc=5"
         }
       ],
-      "query": "فطريات الفم"
+      "query": "اضطرابات الحركة"
     },
     {
-      "id": "709b930185af",
-      "title": "مؤسسة العلوم الروسية: اللقاحات تمنع ضعف جهاز المناعة على المدى الطويل بعد الإصابة بالعدوى - جو 24",
-      "published": "2026-12-16T06:52:56+00:00",
-      "summary": "مؤسسة العلوم الروسية: اللقاحات تمنع ضعف جهاز المناعة على المدى الطويل بعد الإصابة بالعدوى&nbsp;&nbsp;جو 24",
+      "id": "a1bc342d4977",
+      "title": "نظام ذكاء اصطناعي جديد يشخص مرض باركنسون بدقة في 10 دقائق - وكالة خبر للأنباء",
+      "published": "2026-12-14T15:47:04+00:00",
+      "summary": "نظام ذكاء اصطناعي جديد يشخص مرض باركنسون بدقة في 10 دقائق&nbsp;&nbsp;وكالة خبر للأنباء",
       "sources": [
         {
-          "name": "جو 24",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ZZzV1VTFkTFR5cFE1ZWk3aFdzOUwtcXBrdDd1WXl4TzJLeVZGMkxRSlliVEExZkJfTzBHaFdfbnVHRTI3bkE?oc=5"
+          "name": "وكالة خبر للأنباء",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5NcTJvZmc1RVdXN0g5M3VYSVhmQnJNVDdNT2x2S0k0bWh1dXpXdmxlOWQ3akg3dG5mVTZYMjlwZTJnY1NGVUVFUFkyTTliQlNaRXBZOFBQSQ?oc=5"
         }
       ],
-      "query": "فيروس الإيدز"
+      "query": "اضطرابات الحركة"
     },
     {
-      "id": "6315256bd63c",
-      "title": "ابتكار جهود الوقاية من عدوى فيروس نقص المناعة البشرية في المجتمع. - Vietnam.vn",
-      "published": "2026-12-17T01:06:27+00:00",
-      "summary": "ابتكار جهود الوقاية من عدوى فيروس نقص المناعة البشرية في المجتمع.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5"
-        }
-      ],
-      "query": "فيروس نقص المناعة البشرية"
-    },
-    {
-      "id": "b2b93033250b",
-      "title": "تعزيز الوعي وتسهيل سبل الوقاية لمواجهة المرض - المساء",
-      "published": "2026-12-16T18:47:21+00:00",
-      "summary": "تعزيز الوعي وتسهيل سبل الوقاية لمواجهة المرض&nbsp;&nbsp;المساء",
-      "sources": [
-        {
-          "name": "المساء",
-          "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNUVlONk1PcHJ6NExqbW9GdzF5VTlMenh6ZnNPVHNkWXVSUVlTc3JScUtiUDAxY24tXzE3dnlpZDlHM3Z3Y19MbVlTU1lKa0VJSERiS05TQUZ3NW1BOTItdGlwWUl0R01VUHFzOFFneVVDeWlKM2ZVY2RpU29yZS1xejd4eV9acC1mZnBTb19VN3gxVWg2QldMYjdJbmJ1UVFiOWQ4Uldtb19jTzhTa28zUTdqZi1kVkN6YTl1QzBMYUpmWHZ3aERBY3l6cXNTQW5BeWVONklmSjlrb09ZSEtJd2FMX01Sb1FIUlMyTF9oV1JsbkowdG9ucTZpR05nb1dwZEZaaHd0U0ZySEQyYlEzbWNiYnJNVWFLelNRcWZrZnZSNTEtaWhKSU0zTmdKZjFBTldFTDIyZmV0VFdEZFVNVURoaDVCUEF0MV9wUTFRX3hUZzZSLU9QbGIyaG9COUpFMVJRem4wZ3F0S2otV2FsaGJsQ2NEYWppSy1vbWpxLXcwNXYtSGhid19sSnRucUhwTVhqakcyOEJyVGVCRGdDLS1fM0pTWW41eUNCZ1JLMWtNQWc?oc=5"
-        }
-      ],
-      "query": "فيروس نقص المناعة البشرية"
-    },
-    {
-      "id": "87cfe680d459",
-      "title": "الأردن يكشف حصيلة إصابات الإيدز - جفرا نيوز",
-      "published": "2026-12-16T10:22:01+00:00",
-      "summary": "الأردن يكشف حصيلة إصابات الإيدز&nbsp;&nbsp;جفرا نيوز",
-      "sources": [
-        {
-          "name": "جفرا نيوز",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YQ3Z4MWRBV29MMVVtbGJuc2p3bm1uUF9UTUFHOFRRWDFaNlp2ODZUVjFUM0dObUh1Zk1YNGtEekl5YXR4Unh4V3loZU5RcUU?oc=5"
-        }
-      ],
-      "query": "فيروس نقص المناعة البشرية"
-    },
-    {
-      "id": "5acc12ee28e6",
-      "title": "\"الأعلى للسكان\" يدعو إلى تعزيز التوعية بفيروس نقص المناعة البشرية - وكالة الانباء الاردنية",
-      "published": "2026-12-15T19:50:36+00:00",
-      "summary": "\"الأعلى للسكان\" يدعو إلى تعزيز التوعية بفيروس نقص المناعة البشرية&nbsp;&nbsp;وكالة الانباء الاردنية",
-      "sources": [
-        {
-          "name": "وكالة الانباء الاردنية",
-          "link": "https://news.google.com/rss/articles/CBMimgRBVV95cUxQd0xrZ0pqZFp5QkpqVFNlSGx1T01hTHp6ZWpDcGY1QXNwR0xkeFJQUDZFYng4cWZ6X3ZSQ3VsOXBpRzJPQ05jUEJzbXVYbE5iTWFKbjdYMUNXYnl2NnYzV1NSR3pEdjF4M2c1M2pwTzd2a0VYRGN2V3kyMUN2ZnFYMmhzcERKMXhPamtEX1FHaFp3TWFZMUpibjgyR0xxbXcyUWVhaHZfQ1lmN1F0Q2lyak1KeTFFQUFPb3pqZW9DYl9idl9lNElMTnBqeTVTeWdibGI0NmZFM3lOZ01fMHhlXzZmRzV3WUJoNjBPc1A1ODhrUDFfMHplLVBRbnZpOHVUck56RXFmNFdrb0ZsMlFoWFZhTDFBUUpXX1lDTkVRRXdMSnhFWGczZ1lyenJvTXZtci1uNmc0RHQxX2VxQXBVZE04OF9iT2F2TDkwc1g4cVc5RXdOZzVMVW50RVFVSzNhNnFueDhrWjAyOE9HdzEzUHFyN2VGV3I0Y25lb0NET0VDRGpXNUNTNWUwVlJOZG9sNld0WGhSMWZKUU9CamFiQl8zcDlCN3hmUUFabklsWENGQ1lqeEF2R0kxWlBzYUNRX1ZrTlh5WWRqM21oVTJWS3g3bEdINUFURmtXWDNITE1IbkxDQmpzUkkwdUtGaUMzcXpWY0RzWGduc2g5ZkcyYjBpSDFNQWhHdnpiMWhOR0RROWdoWU9HVkh3?oc=5"
-        }
-      ],
-      "query": "فيروس نقص المناعة البشرية"
-    },
-    {
-      "id": "804ed994cc2c",
-      "title": "الهلال الأحمر الجزائري يطلق حملة للوقاية من فيروس نقص - الموعد اليومي",
-      "published": "2026-12-15T15:48:01+00:00",
-      "summary": "الهلال الأحمر الجزائري يطلق حملة للوقاية من فيروس نقص&nbsp;&nbsp;الموعد اليومي",
-      "sources": [
-        {
-          "name": "الموعد اليومي",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQM1lpLTBqdVJnZ0dqdWlvMTFBc2t0aklTR2VkOFc5d1hMaWVhakVLR2U3ODlINnc2M0hyemhmWWNaYkZiMTU3WFY0eU9iUnllelhqR3ptck9OM2ZCTnZTZ0NOTjAwZHF6UEZpT2otdmdFQzY4ZEJKNEFCelpPOFRrSGkzYXdlZ1VzNFdrdk5mOUxkSW9lRm1BZ2xISkMtUk80Wkc0eG01eXJfSmhvS0tBWU5GMTN5dThHTk1HOWhlSmlycUhhU0FRLXVmVHZqT2lnTjdpQ2hWeDJ2N0M3dHprWHFYem9FYUVPSGs3RUNLQmZmMGRWRExjaHp1Y0lpSmltUXl2aTY3RW9vM3VfV1E?oc=5"
-        }
-      ],
-      "query": "فيروس نقص المناعة البشرية"
-    },
-    {
-      "id": "0dd47e66805c",
-      "title": "مستشفى “إيسطو” بوهران ينظم يوما تحسيسيا للوقاية من فيروس نقص المناعة البشرية - Elmawkie.dz",
-      "published": "2026-12-15T15:47:00+00:00",
-      "summary": "مستشفى “إيسطو” بوهران ينظم يوما تحسيسيا للوقاية من فيروس نقص المناعة البشرية&nbsp;&nbsp;Elmawkie.dz",
-      "sources": [
-        {
-          "name": "Elmawkie.dz",
-          "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSTJid0pQZ24xLVlHRnlLMjN2aDBXTHFTUkUwemZCbXdUdkxnR2I0RENYaG5zOUFhXzZtRDhPY3paWHRSa2I1NGl6TERxTkRYeUlFZzloUmRKek5DTFhrMXJLQWRsZWwyM21UeWU0MlIxWmxPaDAzTW1OUnFlSnJrc1JGREJsazA2VVgtOC1KUGY1eE9jdWs5TUlRbW1hZU4wMVZvNHF3N2JYWGhnNVpsUUp0RVNUZ3A2VFNNVWlEX0FkX2tGWkVpcFZYb3lIdHhOdGIyTkFhNXJSdE14NUdLN3A5OHVLTjRBeG80YnN5NkRocnBmS2EycDdqNFUxUGg3T2JiakFFSElCZ0lkcEFSUElUNDJsRmhSb3lBOGVVSjJQdS1UV1FUbjBzd21BVUtBWDBiWkxvSQ?oc=5"
-        }
-      ],
-      "query": "فيروس نقص المناعة البشرية"
-    },
-    {
-      "id": "f6709673caf9",
-      "title": "الهلال الأحمر الجزائري ينظم حملة تحسيسية بالحراش للوقاية من فيروس نقص المناعة البشرية والتهاب الكبد الفيروسي - دزاير تيوب",
-      "published": "2026-12-15T14:22:17+00:00",
-      "summary": "الهلال الأحمر الجزائري ينظم حملة تحسيسية بالحراش للوقاية من فيروس نقص المناعة البشرية والتهاب الكبد الفيروسي&nbsp;&nbsp;دزاير تيوب",
-      "sources": [
-        {
-          "name": "دزاير تيوب",
-          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPYVUzc2Zad1NybjZrRnlhdFdNRnJrMUxrcFJRdmp0SFVySWN3N2dDTExCaUNXUXhfU2N6TmxBdmNhblNoX09iLU5KdXlaNV80VTAyNC1nUUV0aWVFUlN3bllnMVROSTRydV9Qa3cxM3R1NXl1aHVmVUw0R2RtaXhGaFB5elRCQXJBS2gwVEk3S3BTX0JCdWVhUFUzS2JuYlhZMHJUZnNudVNKUmNudGhVN3VlMTV4UHVzNVNYeEkxaWFLVUhWU3VvaE9od1pDT2pYekR3U0YyX1dvYWlHM3FOZlNoY0VDSGJWdWZsRUtGYm9ucWdNOXdvZEdjQ3k4NDhWTDltV2lLQXVkeGRzZlJvVGRWN1dQVmVKSk9SeEdlX0tLNXo1QWFGM3pIeHJwM0puR3l0Y25fZ0dIcURMRS03amVMUGpSWUE?oc=5"
-        }
-      ],
-      "query": "فيروس نقص المناعة البشرية"
-    },
-    {
-      "id": "62d6504b674e",
-      "title": "مكافحة الأمراض: 8640 إصابة بفيروس نقص المناعة حصيلة تراكمية والعمل جارٍ لتوفير الأدوية - اخبار ليبيا",
-      "published": "2026-12-15T13:40:27+00:00",
-      "summary": "مكافحة الأمراض: 8640 إصابة بفيروس نقص المناعة حصيلة تراكمية والعمل جارٍ لتوفير الأدوية&nbsp;&nbsp;اخبار ليبيا",
-      "sources": [
-        {
-          "name": "اخبار ليبيا",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqZmFUbUtOZFo0RnE1ZnNSczJXb0hDdTB4ZUxaeHl3MG5nWjlqd0pRcUtiVlJ5X09mdDFrN1BfVEhqaThVTHRhTzJzMEZkY1pqdDAzRWdRalpMOVdwSl9YaQ?oc=5"
-        }
-      ],
-      "query": "فيروس نقص المناعة البشرية"
-    },
-    {
-      "id": "260807a63b54",
-      "title": "تحديث الأخبار الصحية بتاريخ 15 ديسمبر: زيادة متوسط ​​العمر المتوقع للشعب الفيتنامي، مما يقلل من عبء تكاليف الرعاية الصحية. - Vietnam.vn",
-      "published": "2026-12-15T09:17:39+00:00",
-      "summary": "تحديث الأخبار الصحية بتاريخ 15 ديسمبر: زيادة متوسط ​​العمر المتوقع للشعب الفيتنامي، مما يقلل من عبء تكاليف الرعاية الصحية.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUjlGdmpSUlN6endDVVI1SnRNcm9oakJfclBvUDRHcHJFZHlKR0hKeW1DMG9iVTBHc0lseU1kY1lUZC1JRUNUQjZ6LXZoay1CT3lHbGpZd3F3Q3pQNlV2VE41ZUdxZ0ZXOUhzQ1dTMnZnMUdHaEQwZzMyWHlId1F4cHpvUUxvc1pnX1p1UjctV1FPbzJaUzhmdUxVVnVVRmtIU3p1Vg?oc=5"
-        }
-      ],
-      "query": "فيروس نقص المناعة البشرية"
-    },
-    {
-      "id": "1cb012d862ba",
-      "title": "في جميع أنحاء البلاد، يتلقى أكثر من 192 ألف شخص مصاب بفيروس نقص المناعة البشرية العلاج المضاد للفيروسات القهقرية. - Vietnam.vn",
-      "published": "2026-12-14T18:38:38+00:00",
-      "summary": "في جميع أنحاء البلاد، يتلقى أكثر من 192 ألف شخص مصاب بفيروس نقص المناعة البشرية العلاج المضاد للفيروسات القهقرية.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPV25YY3daQlZialNzZmxCSmVmcVRTaHJWQ0d5ellFbVZ5eV9NeGNSMXhKU0dyV0tJdng1TlBhWnRvakRicFh0VkkyQlZyd3Y2bUhmbm45eFVlbnlLVjJVTUlJUGR2bTRzRllQZjJyUUkwRDhzUllsUXZiRW8wY0EzRE0yZVZGZ3RPYWc?oc=5"
-        }
-      ],
-      "query": "فيروس نقص المناعة البشرية"
-    },
-    {
-      "id": "98700512a283",
-      "title": "في ذكرى رحيل مها صبري.. اعتزال من أجل الحب وعودة بتدخل أم كلثوم - الوطن",
-      "published": "2026-12-16T11:43:56+00:00",
-      "summary": "في ذكرى رحيل مها صبري.. اعتزال من أجل الحب وعودة بتدخل أم كلثوم&nbsp;&nbsp;الوطن",
-      "sources": [
-        {
-          "name": "الوطن",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90YzZIOHZfOVd5TEYzQjFEWmVXV1ZGU0I1VktaNGlTY3NYdHowNm9hcEVPcnVmbUJ6NGZYN0RLSzN4Sk5sN2JYV3F6TDlzSGV4ZUhYX0tuSDdnYURB?oc=5"
-        }
-      ],
-      "query": "قرحة المعدة"
-    },
-    {
-      "id": "000a93682008",
-      "title": "بعيداً عن المسكنات.. 3 طرق تساعد على تخفيف آلام الركبة - Elsiyasa",
-      "published": "2026-12-16T06:22:43+00:00",
-      "summary": "بعيداً عن المسكنات.. 3 طرق تساعد على تخفيف آلام الركبة&nbsp;&nbsp;Elsiyasa",
-      "sources": [
-        {
-          "name": "Elsiyasa",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UT3VhZTdUcURETkV0SFRDSm9faEIzbWNOejNwem1abG1sS1NCYzU4QWR1eDF5ckJWck9VdVRVYm55enhkY0VuRGZyZw?oc=5"
-        }
-      ],
-      "query": "قرحة المعدة"
-    },
-    {
-      "id": "19150b60d49d",
-      "title": "بعيداً عن المسكنات.. 3 طرق فعالة لتخفيف آلام الركبة - هوية بريس",
-      "published": "2026-12-16T02:02:16+00:00",
-      "summary": "بعيداً عن المسكنات.. 3 طرق فعالة لتخفيف آلام الركبة&nbsp;&nbsp;هوية بريس",
-      "sources": [
-        {
-          "name": "هوية بريس",
-          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSjFySUpLMzJmanBNbnEteENLR25raVppZUZTSTJHQktnMVlWRl8xOUd0S3lQN2hZeElRN1EtbWlNYko3bFh6cmJlRmhWU2ZrNU5DTEMyLURZT3EySXMxbEcxZFhsUndoN25OM096YTZGZ211WnpJa2hiZXMxdGZsaWVhYW9xLXJ2N01OZ1UtX3AxalhEeE5WS3V0elRCemRYcmlNVjM5RGtjdl92c01BbUd0NnEyQ1NSZHRQS0tKd0N6U1lMd0xsM2xfNmNmaUVUU2drUWt3UGM3bUkwRHpwNGxuU1Q2aEpkMVJlOEMxc3dJSW4zUGRBc1M4cXk2Q1QwNTlEajNseFdOS0NLNE9ZNFpQMkFVSHlZRlh1d01EUlA4MjZ0YUZuY0NfUVFJdlBLV2E1R1dVdTAwbmU1QXRZRw?oc=5"
-        }
-      ],
-      "query": "قرحة المعدة"
-    },
-    {
-      "id": "622e64c04fac",
-      "title": "فيروسات الشتاء وتحذيرات دوائية.. أخطاء تهدد صحة الأطفال والكبار - بوابة أخبار اليوم الإلكترونية",
-      "published": "2026-12-14T16:12:00+00:00",
-      "summary": "فيروسات الشتاء وتحذيرات دوائية.. أخطاء تهدد صحة الأطفال والكبار&nbsp;&nbsp;بوابة أخبار اليوم الإلكترونية",
-      "sources": [
-        {
-          "name": "بوابة أخبار اليوم الإلكترونية",
-          "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQQTJtU0ZoeWRWRkV4Zl9taV9CSTFKSGp6eXF5eVJybFMwUUFOQWNWNlczaVJCbUxqdWJYOWtfVUNwbVVIcUUydEJsdXpLaUd0TG9LYW9nSXp5ck03Y0JNWjR1aXV3VkZ5VmRBeEc1aV9zbWFLc0xPcXRkeW9CbWRaMkxYdEMyMkh0SWxlWlREczc3R2hnblZzMGhkWDM3bFJDblVXYzNYVC1CSTZ4eXJjbTJlU3Vnbm14bi01b3dBUWp6RlpIRVo1VTJBbEtHcFZfbTN3WGNCeklEMm1NSVBzUU04a1IwQ1NMZ2tiLS1HYm5lRVJoV0EwRzd0SEtKbER0TzA0VTg0TGhXbnRjQzBmN2h2VzFYcUlWODJGZVo4ZThVX2ltS2tXNWRCNGFPd2dOSk5fUHJ4NlItY1NOWmxONmlTd1hjR0ZBR094bVNFTjNNbXEzcDlGQlYwZTRJeDBGbHdkb21iNUNNSFVyekJtNE9VM1FZSjhZOXk4T01n?oc=5"
-        }
-      ],
-      "query": "قرحة المعدة"
-    },
-    {
-      "id": "0f0efc20d81a",
-      "title": "جرثومة المعدة تنتقل عبر اللعاب والطعام.. حسام موافي يحذر من مضاعفات خطيرة تصل للأورام - بوابة الأهرام",
-      "published": "2026-12-14T11:43:00+00:00",
-      "summary": "جرثومة المعدة تنتقل عبر اللعاب والطعام.. حسام موافي يحذر من مضاعفات خطيرة تصل للأورام&nbsp;&nbsp;بوابة الأهرام",
-      "sources": [
-        {
-          "name": "بوابة الأهرام",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xWjhhVncwNmJFOGtWekQ1WGFIRDdSaHJTY3hYM2FSTkVvV2k2NV9zU29YV3dLcDNJQ2lkV3RQRjhjZlVZLTNxRG1maDc5dVRWZG8xNlpn?oc=5"
-        }
-      ],
-      "query": "قرحة المعدة"
-    },
-    {
-      "id": "eef056ad0454",
-      "title": "يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة استخدام أدوية غير خاضعة للرقابة. - Vietnam.vn",
-      "published": "2026-12-17T06:28:33+00:00",
-      "summary": "يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة استخدام أدوية غير خاضعة للرقابة.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5"
-        }
-      ],
-      "query": "قصور الغدة الكظرية"
-    },
-    {
-      "id": "3e16431c10b9",
-      "title": "الطفلة حلا من غزة.. مرض نادر وعلاج ينتظر طريقه - وكالة وطن للأنباء",
-      "published": "2026-12-16T08:00:14+00:00",
-      "summary": "الطفلة حلا من غزة.. مرض نادر وعلاج ينتظر طريقه&nbsp;&nbsp;وكالة وطن للأنباء",
-      "sources": [
-        {
-          "name": "وكالة وطن للأنباء",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DbTVHLUY0czQxa2RPU1U5ZENtQ1didmhyb2ZOeWVaSS1VRHZRZTZLa3lEdjNXU0d0R2pMUGtDX0pfWVJtVUY0TXhualJUc29mX3Jodk5R?oc=5"
-        }
-      ],
-      "query": "قصور الغدة الكظرية"
-    },
-    {
-      "id": "d365d5ff1342",
-      "title": "انقطاع الأدوية.. كابوس يقض مضجع المرضى المغاربة - تيل كيل عربي",
-      "published": "2026-12-15T11:46:00+00:00",
-      "summary": "انقطاع الأدوية.. كابوس يقض مضجع المرضى المغاربة&nbsp;&nbsp;تيل كيل عربي",
-      "sources": [
-        {
-          "name": "تيل كيل عربي",
-          "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQQUZsQ2NvaFdyWmRTMlFOT0tDc1pJTk9GQkdEUktQUkRqR0xtZnZGUTlieUk2X21CR2VNaV9nZXlPMnlZMHptNTBjTUZXRHdDald4LXJ0U3luemJZaEpxSDZQT1pVUVFZSEtVSm9BY24wS2ZIenlkRWR3SDAwbzFRSTBTZC1VVm8wbmZrUHF0cGtVTHJCY0JIYWhsTW13NzFCTl9yT0podXhNamFETkNtYUZTU2Y1YkFTUU93dDJqNFg4MnFzZVFPb2NmMWp1UV9aa0d1Rnh0ejV1OWJYbzVqZDJzeTVMTGlPeDdtTGZGOFNuTzB6ZEdzTGZFT1pzMG1yMHVlcmFvdEtjWmNGVTVkTUlTYjZFWmRYUDVUMnROQ2tEVWdPc3NTR3NPVktaWHI0MnBtamNYaWtzeXFxTmlLS3NITQ?oc=5"
-        }
-      ],
-      "query": "قصور الغدة الكظرية"
-    },
-    {
-      "id": "c4635f6f2e46",
-      "title": "اختبار أسمولية المصل: النتائج المنخفضة والمرتفعة مشروحة - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "اختبار أسمولية المصل: النتائج المنخفضة والمرتفعة مشروحة&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPQ3dnMklwb25rckthWGlfNlFkb0NhY1NKRGh5YzZweERVYnlHak1RdXVOSW1Gd3RIdkFpaGt0ZDNfeUdLaHJZd3hMY2tWb2lZU014VDI3Sllfekdmb29naEJvOWptWWRXYzlnT0JuX0VaMlprUFk5bEhZZW1LRjUzNS1ZS3dfQTl3UlhDRFJXOWp4cTJVOFJXRWQ4aEczRzM0TlhBREFaWWd6SXZob21SSG1GSjlIMF8tSGxuRllYVVNsOWJkVmtVeTVWT2JYWW1MbzRjRlJMaVlFTmFONC1aLWJ1Mm5falBQNVkxaVFsblpkaDFCREM3QUlCN1VzdDV2a1lidjZaNG1OdUo2cjdnX3ZrMnFlUlpid2FBOHJOcjB0Z1gxVEkxZnhwWHpkSWFIZmJTMjFzdU1ZQUU5RkJ2MGFMUHNMQlI1Tnc?oc=5"
-        }
-      ],
-      "query": "قصور الغدة الكظرية"
-    },
-    {
-      "id": "56400f0fa553",
-      "title": "اختبار أسمولية البول: نتائج منخفضة مقابل مرتفعة - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "اختبار أسمولية البول: نتائج منخفضة مقابل مرتفعة&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxOSF9fZ0pIOHNibXcyUVBma0JwOE0yNnROanRMTnotSUJxU0tzNFRJbkhwTHprazN5X0ZHRV9xbi1UV3hteHNmcnQwdmtGbnFtR1lJX2w2OTBvNGdFNzRRaUZEa3duREZGbHJsYk1yUjRCeEVTakJhVEViVEU4eVBCTThzUUo5V3N2ZFJMOFJMMk9WSHJsclgxQURkMW9CeVRsdFhRaTRBYlAzUFJ6bHBYeVMxaGhiV29acXo5MnhkQm92NkV4dW53c25NcWhjYWNFcFZzYjNzbVpCNUw2LUdyMlh0Z2xXd2xKbV9qWGh5dGxXakxfRjAxNVZwNm5wYVRrTGpyb2tYX1FEU1ItWUlZMFUySVlwSThZTWp3TnBrWGxabGVwdGFVWTd2RTVsTEM5dDBYYzRVUXZDZm5PczNwQ2Zpb20xTTljeHc?oc=5"
-        }
-      ],
-      "query": "قصور الغدة الكظرية"
-    },
-    {
-      "id": "4ec7f4aa57c6",
-      "title": "نتائج صوديوم البول: أسبابه المرتفعة والمنخفضة ومعناه في المختبر - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-13T08:00:00+00:00",
-      "summary": "نتائج صوديوم البول: أسبابه المرتفعة والمنخفضة ومعناه في المختبر&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPT0Uzb2k2MEp2SE1zUUpUY1lLMnhSb2lYYlQ5S0ZyeVN0M3NpbXhjVWZlbWh5RHpLMWVDd3h3WE5lWmdkU1V0X0todUlUQ1F5SVVhTmNicjVUX25oMUw0dDB5bW9XUlFxbGRXcjlGWjlYLW5fcWlwOUgxajY4SVBDR0FnT21WdzN0ZFBQWnRjSVJuSTROZFZIa1RRVk8xSHVCYUxWdk5iRlRXMXFIOVpxWVNZRzhkZU1MQzRza0xTd084cTFUTVJxeU1ubkJPYXR1NlB4M0ZFUFJ4dGxDV3FxNktSREFacmR4aXhEbDRYY1J1T0c0aWJuS2F3dldsVWRFNTlJdXdpVVZfQTB1Q2lLaVBsNHFwQURaUy15bzUyQnJXVGpsWkpjVC13UzJKR1dUdzlNZG9jckZ3V1ktckRzWWdaTVgyMXNQSlE?oc=5"
-        }
-      ],
-      "query": "قصور الغدة الكظرية"
-    },
-    {
-      "id": "6b30a79eb6e1",
-      "title": "تقنية نانوية من كوبنهاغن وديوك تقرأ مؤشرات قصور القلب بكاميرا الهاتف الذكي - https://capsulah.com/",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "تقنية نانوية من كوبنهاغن وديوك تقرأ مؤشرات قصور القلب بكاميرا الهاتف الذكي&nbsp;&nbsp;https://capsulah.com/",
-      "sources": [
-        {
-          "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBNcldydk52VzRCZ0pjUENsSkNFeW5GVVlNaTUtTDN1bVp2M3JkdFd5QlhUZ0FHNlBQSi0wYmZjQW0tUU1y?oc=5"
-        }
-      ],
-      "query": "قصور القلب"
-    },
-    {
-      "id": "b02dd9bae0b3",
-      "title": "قطرة دم وهاتف ذكي.. هل تقترب متابعة مرضى القلب من المنزل؟ - Akhbarona",
-      "published": "2026-12-16T15:51:00+00:00",
-      "summary": "قطرة دم وهاتف ذكي.. هل تقترب متابعة مرضى القلب من المنزل؟&nbsp;&nbsp;Akhbarona",
-      "sources": [
-        {
-          "name": "Akhbarona",
-          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1aTlp2eGIyUkNTS1c2Vl83U2w4NC16QTRwTFBJbmpvRk5nekhTTEgzTHlXQWtEbm5sN2RfdnNaVWRfVVFNV1JUZVd4N1ZvTDJBazVlQ0lfaw?oc=5"
-        }
-      ],
-      "query": "قصور القلب"
-    },
-    {
-      "id": "af2494e7dad2",
-      "title": "دراسة تحذر من ارتباط هذه الأطعمة بـ ارتفاع خطر قصور القلب - مبتدا",
-      "published": "2026-12-16T05:22:11+00:00",
-      "summary": "دراسة تحذر من ارتباط هذه الأطعمة بـ ارتفاع خطر قصور القلب&nbsp;&nbsp;مبتدا",
-      "sources": [
-        {
-          "name": "مبتدا",
-          "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQQzBTV05jLTZDTWdfQ0F6LXpPXzJKZnNJdjF4bmZMXzYyeUExNjJnajhwd0RydGIxTzVtTldxcUc0R2dXSnk1a2xoOGFSaGI4di1icUN3YU9JVTAtSFFLbVZGTkFEQWNZVHN6cE5yTW5yY2xZcmtpbnVfdVlabkZaTTlTWV9NNHZneXRhMkdPM21pOWp4eUFxX0dIWHVuNEtJYzVUZVBGOGlfRGVXd0tWLXhXbmd6ZkY1dWVFNmQ3UlowODRWTWpCc2x1eFExX1BvQ0RseEZDS2l1R2NtMVN5VlloenVuYk9zeDZMWmpNWl90MTVSTXVTMktyeXhUOFBBT3dob3NHNDZMeFM2X3VzVzduX1JIRU94S3NUT2NUMTJRWlA0ZFViM1gtOTBPNk9wNDBpejB0Y3pWdFc1NV85c3E3U0hRcjd6eDl2Njc5bWlnZlVfVENmOHROQjRPdWNrR2ducGlHUXBDRlBSbjctRUlkaHNsZG5iWW44VGI4QlpJcjJseExxb2sxeUV1TzI4NEpYdDJpbFRNNlpxclQ5QU1OZ19VUEFiUG52dzAyVnpfa05sc0JNekFuQWhGeUF5enpMd3FENWY2bWpMM2RDZTBQM2dBdw?oc=5"
-        }
-      ],
-      "query": "قصور القلب"
-    },
-    {
-      "id": "9a5e36db659a",
-      "title": "دراسة تحذر: استهلاك الأطعمة فائقة المعالجة يزيد خطر قصور القلب - مانكيش نت",
-      "published": "2026-12-16T02:14:16+00:00",
-      "summary": "دراسة تحذر: استهلاك الأطعمة فائقة المعالجة يزيد خطر قصور القلب&nbsp;&nbsp;مانكيش نت",
-      "sources": [
-        {
-          "name": "مانكيش نت",
-          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPanNvd0l1eVNMM2Z0djdneWxKeTFpWGJaYjRKNHhuUThkYmVybGdxdUNNZ2ZSeEhSd2R5eUw0YjQxTTE3TXFmRVBQZEZmZ3RLY2tGTjdaQ3NOZmZ2NXczYmtUZ1EyQ1RjbDRMWm9SaDVEYXByZW5VbE9WRExTRlNKa21RM3FBbW5LUlVaem0xVHlRUG1BVG9TdG9pWGxzZk8zbk5DT1gzUFJqV1hQRUVyVFZiVzhIWUpGby01VWlsNEFfaV9uTS05eGVjVVF3NmhOOHlldXBtZUxXaEg1cUE2cVNsOUZudDl6NFpILU5aZTNyNmE2SWNkU3A4VExmaU5zNjVSYnJKQlAwRGpTMjdPdEcwWnR3ODljZTlpTzE4LXZXODlia3kyUUVJb1pjM1dKWVlsa2lNRVJrZkJTLUdz?oc=5"
-        }
-      ],
-      "query": "قصور القلب"
-    },
-    {
-      "id": "cd882cb18589",
-      "title": "استهلاك الأطعمة فائقة المعالجة يرتبط بخطر قصور القلب.. دراسة تحذر - اليوم السابع",
-      "published": "2026-12-16T02:00:00+00:00",
-      "summary": "استهلاك الأطعمة فائقة المعالجة يرتبط بخطر قصور القلب.. دراسة تحذر&nbsp;&nbsp;اليوم السابع",
+      "id": "5000da595f76",
+      "title": "فى 10 دقائق فقط.. كاميرات ثلاثية الأبعاد وذكاء اصطناعى تكشف درجات مرض باركنسون - اليوم السابع",
+      "published": "2026-12-14T15:00:00+00:00",
+      "summary": "فى 10 دقائق فقط.. كاميرات ثلاثية الأبعاد وذكاء اصطناعى تكشف درجات مرض باركنسون&nbsp;&nbsp;اليوم السابع",
       "sources": [
         {
           "name": "اليوم السابع",
-          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBWNHBBcjdlQjdrU215aVRCazN2LU1oalpjMERTSzhJUG8xTGd1OFo1R0UtTVBmb1kza1ViNTlsN092YUnSAZIEQVVfeXFMTTJSeHZGMFNuTHVRZ19MODNPaF9BcUpibWkxM2JCbkdmc001MkZXc1FrbzlrVWg5cjBDVFlhWHowb0xOWk9kQWEzTkZ3WlVjRi1ZWFJFS3l3NEU1Y1B6S1pTZDdMYTUwQkt2YVd3ZG1LTkFJcFk1TUJHS1VVU0FuRGZLS2REZFh2Qm91eXRHREtIcFpJZktpbWduUno2ME5PV1ZwLUJjRzRzUUM5SnFXcnBMQ0FCak0tYWM4QjI2OUM1Q2ZWM3BtMXRhMmVmblNMMVNlYmFsUVZxVDVsVl9oNWtGelM4QkpWTEJ0c2hTV0sxMUVaTTJaRXRRTWhDZHNkUy0wMVNyOXF4cHoyYzYzdXJuTFNMay1BcHJab2xieVBfY1dVWFQxekQ2Q3Z4MFhtal9UakZVSXFHNzdNSkpzaGNuby1sNmlVQW9sc1JOZWp5eUowSTR5NGFVSUdCbFVmaVlCb0ZJRENnNU1kYmFJc0JVeFlSbGJySmhGRTZNTm1KUUpRWXdqaF9uY2NxaFdaOEtlTlJsak5OVmgzQ0R4TDcwYmxnSHh6YS1YUm5iVHIyRWFrLVpJb3Z3VjV0OHJjU2RGYUVJRzBvdmhOejBSLWpJZXkxalNLTEltTUp6ZjZsVWlzMkZ5d3hxNWhTZS1xYk1paUl4NmszWXFrTDdCaUdYQWlrR2x6YWNhdWpVMDlRUmc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOUHJJUFhtSUpnU2JrMjEyNnVEX0lpeXVKcXE2c2JhVWVwSlpib2NjYW5qY29meDNCcko3TXQ3REtPV3A5VHJBakRSS04xb0Frdy1NdTNBZmRXVUZFMlg1QmMyRzFVZWw4NERRVnhkbU1zdjNGU2c4ZzU3VGpUSkY3WHVONzBnVjEta0ZpOGRNQmNCNjhMZDBWZHZfVElRQmNVSEJ2Qi1zcC1XbmV4YnJVbkxyclJBZjVrZjVUbWtQS29oYlM2WUpsbmY4dE1yX3VsRUd3X0FZcGFlY056NkNFUmU4Q0dGWnpEUWNHajcyM2ctLXRzZGFJRGFjeFlPSUk3RzhWUmNQMFNCdnBBU0JYRktNNjJ4S1ZucmtoWHQtUUp5bEl4OHdna3BibHNNd1Z5RVJFSjV0MzJocWRnMnJVWFpRRnNhbDhxQU9yblVDVkZNVl9ZdERJSVUwcEhoUldpd3hmcGNEdlZvUW8yVDROSXdFWUN2b2UxYXFyY3oycmFMVVFzbjlRbThsUWZoYVh0OTd6Y0JyNmdLVXpNMWpOMTBQdXVVbmRUTVFMUkZRRXdqSnBBWlphenpHdXpMSGc0bTdJZ0sySEloTFE4MC1SWnpyNFJvWTgxY3fSAdQDQVVfeXFMUHhGOERvZ1FabTJtZjRJbWFDN0ZqWHBQZHZCc2t6YzNGd2s5NV8xXzFoUVlaazJiNEhwZWFWZzhGUFBRcURPcWxVeDg4b2M0UGpSRzNHQWUxcVNtZlhxVkpXZC1qSUY0RENVVVV2aEQwYkY3U1JLTW9ORnBXZTF6YjBueDBPaktjSHF0bEdieE1aQkxiUmNBaTZKUUU1UDEzSUVQTTd5RHJEcXpmNkwyb1VYWkdWTmw1U0R3d04zcmpzbnRicXN4NE9RUGU1LVhfOHBKYk1QbW5jYWNrV1pNUTFRckc5MkxWYTBkRGY5M0xMOUdMVi1ocGFFZVdwWlFUclMya3lpSEpZVHBQc1JCbnQ1UHdUbTZORUVhZC1VQUdxT0RzWEFoMHZXcnZNdU01dzFiTVNBM3czd0NRV2h3LTN1Zi1vaThJNVdFY29lSGZaLUdZVjBSM0FYamthblZrUU1nWGQycUhuQTBnMjZIZlpMRFhobU00TmUwR3JpY0VxcWtRZUdKaU4zZHBGYV9FZ28yRTVaUFIwRkxPc1lOcHl4UG5OS056eUQ0ZXRJd3FISGw0Uk9LXzFSZjVXMnpFTVVwUmxWZXFCUWtxWWxjVXplSHJG?oc=5"
         }
       ],
-      "query": "قصور القلب"
+      "query": "اضطرابات الحركة"
     },
     {
-      "id": "b51f0119a5ea",
-      "title": "اختراق علمي يبعث الأمل.. علماء يعكسون أكثر أشكال قصور القلب شيوعاً لدى الفئران - المشهد اليمني",
-      "published": "2026-12-15T20:22:51+00:00",
-      "summary": "اختراق علمي يبعث الأمل.. علماء يعكسون أكثر أشكال قصور القلب شيوعاً لدى الفئران&nbsp;&nbsp;المشهد اليمني",
+      "id": "25abae282caa",
+      "title": "لم ترشح نفسها للجائزة.. د. شيماء الجعفري تكشف كواليس فوزها بجائزة العلوم الطبية وأسرار أبحاثها - Masrawy",
+      "published": "2026-12-12T15:39:00+00:00",
+      "summary": "لم ترشح نفسها للجائزة.. د. شيماء الجعفري تكشف كواليس فوزها بجائزة العلوم الطبية وأسرار أبحاثها&nbsp;&nbsp;Masrawy",
       "sources": [
         {
-          "name": "المشهد اليمني",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82RkV5RTJDYjFWZGVueFZKUEM1MWhPTFVNOHZuM09RM25Xc3psUDRBUV8wbUxOclo5amxISUJiTmtBSmFQZHozUmhJbzdLWU0?oc=5"
+          "name": "Masrawy",
+          "link": "https://news.google.com/rss/articles/CBMi8gVBVV95cUxNYy01bFRuQ0NNdFJnMmhPcGRkRk8xZXp6MjZaZlJadHJmeGRPTFdJNUtrN05tOFdVRkpvMzNsRXYtaVdsb05TSWhUbVpNSEF1bXB5LWd0N0FfY3daSmFjM2FGbnVFU2ViQ216SWF4ZkJMeXpDenJ3X2RwaDIzRXRoYWxaSE53SXhKeEFlQlp6TDVMT2tXYWNTLTRjSWYwNU1xaDYyT1N0QVZORTRiZG0ya3VIRVg0aWhYQkhab3hHZEs2Rms5dEJaRzlmbWtUR2prQlVUaUhraGdNZzJObnJua2FGejJhUnI3UlZkMXY4Y25jMk53Qk9WM1ZvV24zZ3VaV2Q5WENxemFBa1lCLW1RNTVxaUxrRlRKbklrR19VYmdHOFZrSmNRZVcyczQ0NkVvMFE3dktiUGNTVDMwYjVaMmJnTk5HbEFQcWNjWXNBSDhOelRmb3hQVmF5dEF5bVRnVUx1ZS0tMURUdmczRHpZUXV1aEItRnd0dVVsWlNZVGJXY3llZl9PeGtvZWJaWVdQbTgzclFXY0ZscEdmeHJpUC1QTnFHMWdEb1FDQUo1b3FIOXhHY3ZzRzhPWGM5MURNemdSZlFRQ3JNT3hYNkdsT2x2ODY5LW9tcFVNWXp0dFNieWpRWmM0X2hjNFhMVlM5SXNWV1VMUDZtQmY1a0FidnJHZmZJaklPRkh3dlpBMnBuUDlzZV8yRmxsRHhwTXJ5STh1azJ1Um5VVjlQdC1YaG45dVNzMGF2UjNRLV9jVXZDa3lTdDdOMlA3bGFTZDVOMno4b3JqQ1UtYjJuMUJYS0xYUThfdjI1ODRZTFNkdERkOHM5WUJ0OVVwVDU4UEgxSDdBelg2Zk5FTVk2ZFJsWnpvSGlSaW1rdklKUnRySGtlUmxnMGdUemZYdUgxOWY3dE9YNFVRbkdKYnEwWVgwMGtjZGpGb0h0VUIwUHlDZzVnYnhRS3E3X293UzdIbjEwWGpUd0ZSYUxfNV80WmZjRjlR0gH3BUFVX3lxTE90M042eWdqdkJzdmhQMEM1dDJRUFNWenQ4aWlwUTVKVjB1T0Q2alFwOXhoTXJobkdCMWJkWktFclp1czVzVmxZbkFodEFzSDdrcjdYWHNCMkxRMUxPLTZlRDZzSVV1eWlhaWxpLXZ3dndqRG1SX3Y3YVZCWktsS2VSbDRocWNpU0FLRUZFTl9LNENFQVRnbVltenN5WElhdlpmUlM3SEhSdnZBR1ktYzBvNkhXUjBZUW9tcFJna0hkY09RaW9aRE53a1RfOWFCaXI1VTdUaHlnbko1azdaN2JfRXNPeDBOYS1weENEaGswYU9CeWZTaFBJRENBbzBkMlQzZThNdUxkb0FnM05qTVNlMUFlMldIdkdKaWxsS0E5cjBCZExiMnpfaXQ1RU1BRGp6YXdqT0VqV1BiallwX3ZTaFVhUTExd0F5Vm43TDU2MDRnQk9EVk9hc0NpS0V2eERKbUZNVGxmODZ6UkRTMVlNTFdOTW1KajRlaE9nMFpsbXA3OEhJcEltSzA1RVh5R0tiZGpOV0Zad1ZwMkU2djVBSXB0cGE2Wm1nZF9TNEZGaTloZ1gxaTlEUDlXYkRRMUl4a2FNUVZFbUNRS01zb0I5alpxWmRfZDdfVkNHS3JFQndCVXZHX3pGTVUwRV9vSC15N0NXeG9mSm10M2pFM1VYMUJGLUV3b0ZtbWd1cDVZR0NHQTdCeGhLbFFrdFBCWlZTVDdVWWQ3SHZYNVJGRDlCSGNvOXprUVpnOHQ1Q1U3ci1naGtHVVVQbWJ3QlZhVk9BYWxyQUVpSmRmQ3VTQnp3Sk1ldS1fR3RJVG9HQWpnMjVtR3JnRnM5SGRJSzFoaFlTMGxLRTRjSVJCVjZnRlB1NEgyMVNIbkYxNmdSMUdFXzB3TFhDSHJ4d2FxdjVRTHdBOXdFeXVXSllpZHVsRWF6TVpDXzViZUNWbzJfTjFrd2lQN2pzNUFEQWttdFBXaWpsVVpKb0djQ1J6c09YaThDSUctUlVHcw?oc=5"
         }
       ],
-      "query": "قصور القلب"
+      "query": "اضطرابات الحركة"
     },
     {
-      "id": "df7d9b807ca1",
-      "title": "هل يكون الرمان مفتاح علاج قصور القلب؟ اكتشاف طبي مذهل - Kurdistan24",
-      "published": "2026-12-15T06:38:40+00:00",
-      "summary": "هل يكون الرمان مفتاح علاج قصور القلب؟ اكتشاف طبي مذهل&nbsp;&nbsp;Kurdistan24",
+      "id": "1965b5c3df32",
+      "title": "فازت بجائزة العلوم الطبية 2026.. الدكتورة شيماء الجعفري فى أول تصريحات صحفية: الجائزة تقدير لمسيرة بحثية تستهدف تطوير خدمات مرضى المخ والأعصاب.. تطبيق المقاييس الطبية المعربة بعيادات الذاكرة بقصر العينى - اليوم السابع",
+      "published": "2026-12-12T09:01:00+00:00",
+      "summary": "فازت بجائزة العلوم الطبية 2026.. الدكتورة شيماء الجعفري فى أول تصريحات صحفية: الجائزة تقدير لمسيرة بحثية تستهدف تطوير خدمات مرضى المخ والأعصاب.. تطبيق المقاييس الطبية المعربة بعيادات الذاكرة بقصر العينى&nbsp;&nbsp;اليوم السابع",
       "sources": [
         {
-          "name": "Kurdistan24",
-          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPc3E0V1k0TUE0MW4wNkg0WmZDUy1OTXBxVnBlbjZjeVZ0QUcxRzdvUjU1NjNxNTdUcFNCSXl6bXl3OUdFQWZZZzctQUJLemdTSUYxNGZES3hqb1MwWkUwYkpzUDBSMS1LcW01VFV5dW9hVkczaFZ2aU1wZDhqWmtTSjFjLXB4V3RrRXdQMW4waFFnM3JxekpEM1VidG5INk5WWFZaWjhyNXBNcjBkd0dqSVJNVlZqejctNjV4SDJhdTJWbFYyb01maXlZVGpJWGZXV0FZV09Td3hmSUZJX1p6T1NyMTJmZHYyQ2tZdDc0b0ZGU2FudGFyTGp1dC1nQWIyR3hXOVpNYUk0UHlnUEg3R05mR2Q4X3dMZDliZmtXcW1ZYlNxd0l0ZHNucXFPRUF5UVRNdmZwdTZKWFU0amN4VnA4ZXBhWlZVQnRpUnBlcTRBcmVmbUc5RHpqdF9vSGo0VURmUUJaM1ZITXo4aDMzWEFROFBoWUttb3lFajlfbHRuanNGQVJJU2tJaWhyUnZNbFVOaUhCT2JGRjZseXdRNXdyLTJsaG5JZV9kU0trMTgtNVhGUEJpMUtmOA?oc=5"
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQbjY2cVZPNXM0QnF1ME8za0EtUExMR3pRUzJuanQ5Yzh2R2ZTMHY3RHRjLWxldXBfajlkcHRkbEx4UGxmc0FwbWpHUlhLcUNldGNCMEViYzVYcjQwWmFNQVFobXhLby00dWhKb3haQk9iM0JLV05qY3AwVkdvRFdmN0M3V0h6NzFJaHNBdk82Q2xGSWlTSzNvangybEZpVk5NX1RRSlYyWDVKZGVnNWZBcVdYX0hMaGUySTJjSU5JaUo0RWl5dmlkVzEyemtqclE4b3g5TXhjeVliRlNQMlB6Y1lXRk9QQldCbHhXVkxwQTJmVnRKVHY3dmdpeVktYmlGVEV3NzRHaGhJYmxjM19oeXN5TlJJV0NNWHdqVVoyUmVtQ2ZkdjRSYmd4ZmR5enNQa2pXWl9qOE1nRXJRRTJ1Y1ZLaW9lcllBOEJwQ2xKSEMzWktaaWZoUXBzbDlJOTdkRGRXc1pWRVhseGctUENDTUlWYUYzMW1oRjZrMnF6WWRMWVlneTNEdU9PQmhYTndlRW1GdVcybGJ1OWswMXhxUzNRSldaM3dHXzV2MXJwdFVRblBZcFMzbVJucXR0YU0zcV85di00YmhJTmI0M2JzZV9TOF8wUTNTUkkyOWVkMHVJVlUt0gHfA0FVX3lxTE9HSkFCSDV1Q0Q3bmQ1WXJ2VXNMMWtBRFhpYnhXeWRxRTVYa0FyamFYTnlrSFd2YTNSa3RqSDk1Zm5VQjQ3UkJKamZVdk5KeS1yeDRDaDJ4dldtVmhBV0tmWUxvWXNaQWVlZ18wMGx6VG82UVdtQUFKWkRkaXhOUXNSWXN4N3hXR3Nsc2Q2SWxyZ2U3Y1RoV2YzbXBoRl9qQ0JDUXJWOFRqNXBRQTBUUGNZcF85UHZTOGd3Q3gyODMzb2N1clJIbDExdTV1MVNjaHhvQ3RJejQzNFFJQVBOX0JVaHN5cVFtQUw1VHFlVkJtck92UXQzOE1nWHh4dGt3b2RGZFcyWFBWT2dSVUJOenFFa0xERjVHdzc5QnlfWFpZMHVBdU5MeFlFWFB1aC1haDRlZ3ZuTlhnbGpWVndBV1VTRU5BX3RsME9zSzRHMXZFWlE1MzlCZlhaWHR4UHJOYkJsUjFtd0FMYWVjUVlpSGZ4WTBGWnJ1Q0NqS2RJZkZZb0tydk1ZSm83V3drMTJuSGMtb2d1aVFxaEtDQ2ZHVVhyWTBuSUxGcnR3M1JRWVFBaktpc1ZXdVR2RExkN1ExNE8ybFhWcVNWVV96bW9QSWxmdXVTNmJ3cjZ4NlFVNnA4?oc=5"
         }
       ],
-      "query": "قصور القلب"
+      "query": "اضطرابات الحركة"
     },
     {
-      "id": "76161a6f1d27",
-      "title": "الرمان والجوز والتوت.. مركبات طبيعية تدخل أبحاث علاج قصور القلب - إرم نيوز",
-      "published": "2026-12-14T20:11:45+00:00",
-      "summary": "الرمان والجوز والتوت.. مركبات طبيعية تدخل أبحاث علاج قصور القلب&nbsp;&nbsp;إرم نيوز",
+      "id": "ecb31c4e5b59",
+      "title": "عالمة بجامعة القاهرة تفوز بجائزة دولية في العلوم الطبية لعام 2026 - https://www.youlyou.com/",
+      "published": "2026-12-11T09:40:02+00:00",
+      "summary": "عالمة بجامعة القاهرة تفوز بجائزة دولية في العلوم الطبية لعام 2026&nbsp;&nbsp;https://www.youlyou.com/",
       "sources": [
         {
-          "name": "إرم نيوز",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCOFltUWw4QlBZYWp3akRTb1JQSFBxZlVDcVg3d1VVWS1sYmdlRDg4UWE0YmZMdUx3SFBLdnRYeHlXNDV5RFJzY291emxLS1kw?oc=5"
+          "name": "https://www.youlyou.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE12dnhfbHRjc2E5LVh6Yml5THU4c2xOYWRPVUJsUmI1NzZ0dzBybjFVZ1FVYUZNZ1dmbVFWa3dqUnV0WGdM?oc=5"
         }
       ],
-      "query": "قصور القلب"
+      "query": "اضطرابات الحركة"
     },
     {
-      "id": "8f392dbe7f1c",
-      "title": "مركب في الرمان يعزز وظائف القلب بنسبة تصل إلى 80 % - الشرق الأوسط",
-      "published": "2026-12-14T14:46:00+00:00",
-      "summary": "مركب في الرمان يعزز وظائف القلب بنسبة تصل إلى 80 %&nbsp;&nbsp;الشرق الأوسط",
+      "id": "edd550afeec7",
+      "title": "التعليم العالي: عالمة بجامعة القاهرة تفوز بجائزة العلوم الطبية لعام 2026 - Masrawy",
+      "published": "2026-12-11T08:42:00+00:00",
+      "summary": "التعليم العالي: عالمة بجامعة القاهرة تفوز بجائزة العلوم الطبية لعام 2026&nbsp;&nbsp;Masrawy",
+      "sources": [
+        {
+          "name": "Masrawy",
+          "link": "https://news.google.com/rss/articles/CBMi6gRBVV95cUxNNTRGN2R6TWNKVFltSEw3ZjVzNlRyY3BqdUJkNlR6MHFNMXZCYkhoYjZOYTNOTVJfR2M5czN0RUs4TF9pLU9nQ3FJY3Bob1BTVEpEakVNLWpGT09QeHQ5b2hxT1F0TkFSRXpTdGdBNHdrQnB5WkRKSm85MU1LWkFWX2FYa0h2N0g5TlhOOXE1MFhQbldIZ21jQU9BMUowWU9KU0h2a2ZBZWhqcDEtNjdXNmtzWm1hZGJKN0xUb1NBZ0xkTUxBd2RqZkFMWVdmZVhCM1loYm5qWnY3U1NmSVlhblRTZHljaGZ6MjMtaUNFdWtneVJuTnlQUWo1VnBxdkJCR1FDcHc3NURyYTd4Vmd0bWZyTUJydmYyeGxnbTZwM1FBenlQQWhBYktoOUYtcWR6RTgzc2x4eGpEcDl6RFhrNVpwaUg0N0ZUVEUwNWlDcU1EMGtudTRiWjZ6d3hXN3phbEQ4SE1FSU1rcnZUbEFFSDFZYlpGNHJqNU53Q3JERGNuR1FVMWNLOEJBSkYxQVZLTnlSSW0xMGdYT0pFOXIxc1kyS0pidlBxY3BWYkRJN3NEamhSd1lTc0pFM1ZuakZMN0JqMHdkTGFFbEJfbXlMVHJqM0RLZ0NZN2RhR1AyQzYyWlFuNlRUSlVaQzdkdklOTGw0S1FjTU1tVWpWNnhMbllwUlRMSUZTYXhpQ1NpOWRoY0Y0aElsbTZobTZhY1BQY1dpSlhYSF90cFZtTzNydjJ0RnQ1cklfTWotUUZxWDJ0WUNkVGNUanNnc0VtYXpMZlBwTV9WQkhLU0VUbHRfRno3cUVPSXdPTEHSAe8EQVVfeXFMTU9QUm42cEM1NDdad05BSFBDMF9fcFc0ajdQanBHQ3pvS292dkxKU1Q2OFhYZ0VVeVEtTDF0NnF6VnhabjRyRTdaQTZLdjVDMVdIQ1dwRHNZYnFGOXZKWElJTUVyVGZqbTVxa2szVDdNRjlfMWFPODJVQ1RKLUZqUDByYVcxYVNHTzc3YW5zb2NXYlNjSmE4QkplYjYtdFNadThUdXJLUEZjUTJ1ZEp0MHNzVENLY1JEWENTNFhGZXZyVm5UVm5nNVBzNnltbjU3b0FXUGtlMXFjeE0xS3gxSHBUSzczVG9kTUJpWFU0UENCVmllWGVYOVVxYS1GVWJmekE2YWFVYUlCbmlfaWFHeWR3OTFUZDZtT1I0aDVxREFFZDhIR2dHLTJoSTFlNWNwNHRGeVd3RlBqQ0RIWl80djdUbFkzYXVYSnlrN3MyM2c4R0l0dkJjNFVXREFMX0ozNHBFVjl3cFBadUhkS0tFVVFkcUpVaDkxOGNaT0NlbEh3MWZhZDg3dDhnUHFCYU9VUk03WWpBUjZpM2N1R20zWnN5c24yVEM0T2lLWkFLUThjbzZPLS0xN2JPZENnTkFVVkNyMG0xQ1FfYWxvbmdGWjZqN0xtdVQxQ21mVmxvTnZqQmNHbGVXNkJTUU9yOEZfdnBoVEY0bTA1WW9rTEJZSl9VVVIwbDdFV0VqNlZnMS1ld0tjRmtucFo4Sk10UVlYNG5XRFpMdW1WeWotQkJxMG9PWTBlNUNzbXdsNk43QWtqV2pYTWJ3VWtNNmZzQ2ZXWjhUekt4R25aUXdsMXhha1g5MERNeDhHc1Ztb0VkYU0?oc=5"
+        }
+      ],
+      "query": "اضطرابات الحركة"
+    },
+    {
+      "id": "0a4b75a4f7f6",
+      "title": "شيماء الجعفري تفوز بجائزة العلوم الطبية لعام 2026 وتكشف أبرز محطات مسيرتها البحثية - اليوم السابع",
+      "published": "2026-12-11T08:04:00+00:00",
+      "summary": "شيماء الجعفري تفوز بجائزة العلوم الطبية لعام 2026 وتكشف أبرز محطات مسيرتها البحثية&nbsp;&nbsp;اليوم السابع",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxPYktrRkJhdzNVRzRobExIaGVkaTdjY21jdmM3SkNDZUh6ZFc0dEJ4N1ZBUHVqQTdsMXRsX04tTVg1b3pGaVQ3Y3hJNFBvRnkyel93M0tLalpsRmFBWHRHWnNpX1lLZWU1RUozUjhsRnI0LXJWbVRPRlBzb2JkMFV1Y3hYU1VmZWZtbkV5akNVT213bmZnMkhLVHZFbnBXdEp5RGVkaFdQTFgzSTZxNHdQZ2FRbEFQTlRvMFlraGNLVzM3bElINm0taXhmMHFlWFNZSWFNc3JYejBTa1dwcXJhcDYtVHdvbjFGZUJoZTM5cjFNUVFnVk9XTDRjQTU2a2NBbEZXb0ZCQzZpQ2paMTB6aWN5UGx4cDJpRzY4dGhGb3E0d2FRVUtlR25fTHJKZlFRWkFKZFNKeTZpWG9vTFhBYUhxalZJZ3RRVHFwdTRMYlAtVEs4UEZDSjJHc0JBUFpOOHVhVGtKS2tXWVkwbUxRc3gwQ0MzZkpzc1BQSkttalN1UHJRUWpiSm5LYW45TW1VNWtyY250ZlhsWWVYMzgzRnRqYVZZN3ZkOHFXYTgyVFJ4Vmh4M1A3RU8tRTNzSzFsMDlvT2lGZUl3ZVpwSXBjVHgtXzV6Mnl3WWlKLTlmZFlHMXNh0gHfA0FVX3lxTE9aaFJXMzdYX0F0RVkydnRNUExrR05yZHFqT1ZOSzVZRzlPVjFNVEVLdFRXWWpjOF80QkEtdnNaOElaQjU1RnE4VDdvMjFyc1Rkb05PQXFNNXVablU5R0x2cU55ejRXTG9scDk1RE1rSEhQSWVEbFpaTGVreG5mWDByVGRaQWNtRnpZSS1oMEY2Q09RSXVZS1M0RHhUWHpRbEJUOF9PanpvZDluR3p2V25yS01DTVptOXBVWlFyUGFmSXNBV2Q5OENQRC1rbGF5UkxHVVkxRkh4UkJUQ2xsdktQYk9tZTdPWGQwOU5uOWIwVXMyd1JxZEJVRDJxYXJMNUdwTi1LQ0JCX1RsSnlPOTl6MDBqVy1CMHRpdE1NaWdFdGh5djlhbllONlg4eVRkM2hZcVlSeEgwQXZZTVlWa2wtRTgyWkdIR0JkYTJvNlBfXzdzalp2cHhLY1g1Vm1jQktRTW1yVWhjazhWbEpTTzVxSWFnM01LX0JQLXFrY1FNVzNBTjBEa0o1V09BOGJDeDNGSm4wOExjVGVGRm9xZVlJVkY3LXhXNWs0d3Y4QUtmcXN5bWs3NW5wY3R1WXJVM0dIeV9yc08yZmpBVTB2T25xdjBEdjZtZU9ZMlFhWlpB?oc=5"
+        }
+      ],
+      "query": "اضطرابات الحركة"
+    },
+    {
+      "id": "e88b4528e0a7",
+      "title": "جامعة القاهرة تهنئ الدكتورة شيماء الجعفري لفوزها بجائزة العلوم الطبية لعام 2026 - جريدة الدستور",
+      "published": "2026-12-11T03:47:01+00:00",
+      "summary": "جامعة القاهرة تهنئ الدكتورة شيماء الجعفري لفوزها بجائزة العلوم الطبية لعام 2026&nbsp;&nbsp;جريدة الدستور",
+      "sources": [
+        {
+          "name": "جريدة الدستور",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBickxfZUs5b0lUZ01vU0JNTUNOU0NMOG9MMnRXTDNQWHRJSWR6TDF1NUt6bEF0Q0QzbUY1SDdqS1JrNHN3?oc=5"
+        }
+      ],
+      "query": "اضطرابات الحركة"
+    },
+    {
+      "id": "497c23f5a7e4",
+      "title": "العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط",
+      "published": "2026-12-17T12:36:28+00:00",
+      "summary": "العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق&nbsp;&nbsp;الشرق الأوسط",
       "sources": [
         {
           "name": "الشرق الأوسط",
-          "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxQUGFQTlNGMVVyYUVCTjc0T0V6RndEd1BDUmh5WmRuaDFyWWdfandQR1pyYnR6blNULUNwTVZKaEZPNjhVSjJfQ2VXZUF1UG5TNnZpN1AxazRjS0dFdVBzX3NManVRdHk1WUpCYmVpYXB3OHJSdC1jTEduY09TM25XcU1GdzZ4cUI1NTQ5R2txOUo2V3cwT1lBSlJqY1ZaVzJXOFRFcmdlb3dhRUpId0FXTks3cUVDVnBHb0QwcTg0Wjg3N1NPT1ZscHZKUWM5NnBtNzF1a0M2c2NuY0I4ZmVid3QtLW1IYi1WYUh1bF9UTnlXMXZMdjZGRWIzYmtITFZPcmw0R1l5X3BCSVU5eHJibUpzLW9PMlJLUzRaSG1YQTdiS2lyLW50ZF94ZnMxdmJKWktPbVdaRV80QnlqUlNDdUJILTNQaFZFMUMtNFRRY05LYWNRSk1kQTAyZ2cxamhtQlYxSUQ3NmNHZ29sVktiNDlCQUcwRHFaQmpUQWpZdTFBUlducldLTUduQUhNSXpPcW52di1hTEY?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5"
         }
       ],
-      "query": "قصور القلب"
+      "query": "اضطرابات القلق"
     },
     {
-      "id": "b0097756f896",
-      "title": "نقص الصوديوم فقصور القلب: واش احتباس السوايل ولا الدوا المدر للبول؟ - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T06:52:05+00:00",
-      "summary": "نقص الصوديوم فقصور القلب: واش احتباس السوايل ولا الدوا المدر للبول؟&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "9193c7b9661c",
+      "title": "لماذا نستيقظ في منتصف الليل لتناول الطعام؟ العلم يفسر «متلازمة الأكل الليلي» - الشرق الأوسط",
+      "published": "2026-12-17T10:06:37+00:00",
+      "summary": "لماذا نستيقظ في منتصف الليل لتناول الطعام؟ العلم يفسر «متلازمة الأكل الليلي»&nbsp;&nbsp;الشرق الأوسط",
       "sources": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUjNCZXNubEkta0JXRjNMZjhheWRfM0RsZFNJS21rZDd4QnBNRFhxMjR3YkpmVGhqNUZsTDZZR0FNc2RqRF85OWcwUzZqQ2pzSWc5RlUwMlc4X3NMeGc3Ynh5UGY4VVNIU0xDTzByeXV4c1NNdEJoYXUtWjhoTERrdzRiTzBMNzNkU3k3Mw?oc=5"
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxQdG11Z2N4Z0FBVmJxeHVyMnI2bl9UNThKbWFZd1BVUTc5S3hrVzJ5TTdBUDMxWG9VWXhDelc2VHJUMEU4ejRLQ0pSU3RoR1JJU1BUaHJVQ2V0YlYwVjRST2pYREdtUjhvTXJNdWVfajdpckpIcHMzRWhZOG5DUGVpVzdiaTVzSFFkUXBMQ01VQnF4dC11Sl9Vb3pvTDFDcG5XNGFRR25ZX19PaERwb1ZMbTNMbVFocWJFQ19sc0lyY2wyeEU2TkRob0g2V1UxMGwzd0Qyc0NoQUdZVkt4eGlUUV9yNS1BZThhZnYzUnA0SFBtS2dpZGZNeWFpZGNLNS0wYXpQSFhvTmdvZmJqbGUwcDNzek5tVUhqamNPRmpXQ3lJWkxSX3dpdjRDWGxMSzRqRTFnMXR4STRSMXV5LW5JSmNQYTJFeDJxcWIzOGdOckxIZUJvTTBpU0FZTXhMb3lyRC1DMEs5Z3RMVGVnTWtPUDM1Wm10OHFBa1Rrc2VOS0JCaG1QajFpWFZKX3VLalVKNTJsQkJTRU1iQkRFeXNHQmFFUEpzUzBxT1VtbjY4TjVoVEF3TmFzM1NKQnZscDhnNlJfaTNaQTNSYURMeXFEOWNETkNobDJ0NUtPeElSaDBtendBWUh3YXAzZTU3TTVvaEdFRUFaelNBeEI5ZnJCOENVLWd1YjFib2thVFZiMFo1UkpQTEYwZUp0QVhpNG9JMGMyd2ppbkhCUzYwV3ZUSU01YXhtWGxrWEdTbTVyNmw2V05QZjZnbXhiYmlIdkIwUWRqZElpaTJrb1NNQ3JHVWRsYkJJX1JJ?oc=5"
         }
       ],
-      "query": "قصور القلب"
+      "query": "اضطرابات القلق"
     },
     {
-      "id": "d5407585deb3",
-      "title": "افتتاح المنتدى العالمي لانقطاع الطمث وهشاشة العظام - وكالة الانباء الاردنية",
-      "published": "2026-12-16T04:24:14+00:00",
-      "summary": "افتتاح المنتدى العالمي لانقطاع الطمث وهشاشة العظام&nbsp;&nbsp;وكالة الانباء الاردنية",
+      "id": "4298713a8d66",
+      "title": "محمد الطويل للمال: الإقلاع عن التدخين يتطلب تكامل التخصصات الطبية وخفض المخاطر خيار لمواجهة إدمان النيكوتين - جريدة المال",
+      "published": "2026-12-14T14:09:06+00:00",
+      "summary": "محمد الطويل للمال: الإقلاع عن التدخين يتطلب تكامل التخصصات الطبية وخفض المخاطر خيار لمواجهة إدمان النيكوتين&nbsp;&nbsp;جريدة المال",
       "sources": [
         {
-          "name": "وكالة الانباء الاردنية",
-          "link": "https://news.google.com/rss/articles/CBMixANBVV95cUxQb0RHWDRDWXZIWHNsWDBNRGRtQXF6U2tpMFVQelU2Zy0ybDBFUGJVSnhHakh4RG9vV3EyV0gzWGgycF9SYlRCOWc2QTk3b3RFZ3Jvc2Z5MVR6aW5iS0lHTkF4VUJ0NDZBRFY0Y1dwMFhGaTVwUEZWZUlfRV82QWFiaWdUS2FJa2llb3U1VlE5cUNoQ3hEcXU0UFFSaXh0eVp4TWJIMGdzaThyZDJJdUFCMkwybzM0dG9lYkpHY0NpRTl4ODQ4Zjl4NFAzSUpWNnhZUm9QbVhrTElqZkx4S0VoTVZnUmlhY0NkS0dZMU5vU2RXSVdDZ2VlLXNsLXF1WEQ5anFYdXBMQkxkVEVyNzNsZUEydGlhQ0NnTFZsQnhrcktyQy1MaFhkUnVFdWh5S2htWnNYTG5mYWlxeUhaeGUwRU5Rd0hhWi16cjhqd1U0dDA2YWY4U3gyUEhIUjFaLVBfMVRpb0dFM1JOMFk2ZUFoa2FhSldxUEZlelcxT3JzYWo4RjVKbmZGUjJtRGlQSVQ2eEE1ejEwQlk0ZVlCYnFLVEdSdTVZY2xmVm9kMW8xSmRWLV8yOG1XWlpRZVo5SHptUUdPbQ?oc=5"
+          "name": "جريدة المال",
+          "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxNdVpTemZlalFtcUZFaF8yVi02cFkzUWI0YS05MjNoY0dRZllHZEVqYmR2SkpsUy0wa2lVV1VzWEh3blFZdmJZQllLWC16Sy1UczVfZGNudEUwcU1FVVdYbVUtSnlSWHBvUllPbXJZNzVwS296eHpjT05kbFFwajlQYlQtZG9GZE9YZHJiMW9mS2NfbEM3Z3NfQzU1OExBS3BnaG1tMjVDYVN5NWV3b25ia3Vkb1Z6cVlfcnZzTGE1M3ZSZEQ3ak9lSGxON3hFSlJHeW5hWHB0TU90aFUzZ0ItWEJQa0tJaGxHQTE3VXpPSzR0aUpBWjRyNnNwWThQdEdCMXdxSGZHNDZGdmhmZ3BmSUFjWmI2WHYxR0ExbmpIZDJLUVVDajFrTVBKU1Y5Zmc4c0RmVmlCRmdtRDR0VlZPTWFtVFd4UXczWllrWWZ1NWpGcmJmN1ZJMjZkdGl2WUZFN0k4YUptQWg5ZjIzWFE?oc=5"
         }
       ],
-      "query": "قصور المبيض المبكر"
+      "query": "اضطرابات القلق"
     },
     {
-      "id": "6d4464f9e0a1",
-      "title": "جائزة العمل المجتمعي: - Vietnam.vn",
-      "published": "2026-12-12T08:01:54+00:00",
-      "summary": "جائزة العمل المجتمعي:&nbsp;&nbsp;Vietnam.vn",
+      "id": "7ac3c790b483",
+      "title": "“وندر فستيفال”... لكل زائر حكايته الخاصة بين أركان المهرجان - جريدة البلاد",
+      "published": "2026-12-12T20:25:13+00:00",
+      "summary": "“وندر فستيفال”... لكل زائر حكايته الخاصة بين أركان المهرجان&nbsp;&nbsp;جريدة البلاد",
+      "sources": [
+        {
+          "name": "جريدة البلاد",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aeXk4QnlKUEM0VHBub19hc3lXTU1icnE4bTJyM0NJWWxrTnpmMmNLYUo1RzFzRmlzc0dMZHlhZVMyZDZ3ZWkxeVRldFlhcDBtRld4XzJYdkFvQUhYVGJITmlRZWZqSHh5UTFlTGI5UWc?oc=5"
+        }
+      ],
+      "query": "اضطرابات القلق"
+    },
+    {
+      "id": "ce04aabd452c",
+      "title": "الصحة النفسية في المغرب:حين يتألم الإنسان بصمت، ويصبح العلاج امتيازًا لاحقا - بلبريس",
+      "published": "2026-12-12T11:14:47+00:00",
+      "summary": "الصحة النفسية في المغرب:حين يتألم الإنسان بصمت، ويصبح العلاج امتيازًا لاحقا&nbsp;&nbsp;بلبريس",
+      "sources": [
+        {
+          "name": "بلبريس",
+          "link": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOdTU0NDdQeUl5ZlhESnl2ajMwSF9Kc0lxQ3ZxR2N4TkwzUXZscDNrd2R0TGhoYnlaRzIwOUltODFCS2R4TE80ZzZJRXEtQ2ZyY3B3SmtRVnptMXRzTURlc1dhTkJFc0hoeWJWTGp1czhwNVplREJncVJ4NDVDbmVXNmVDdmtCVHdycWNPbmlPZjlvZTZlZm0tVXVVbHdkcUNBZXdPUXVVNUhRY2F2LTllb3ppSWVBcjJtV0lBdnV6TEJHY3daLWpNM1lpSGdza1VCbmkxcV9LdEcwZU9qTUg5eEFkS2JwRERpMV9VWlFMdnhCVXRfVWV4REJCRnNPbWxoVGtfdXdKNW15WlIyNVlQTkZ2YVVteGZmOGdmMHFvcVFJa05Ca0J3UG9FWmtoWlJyQ2xfQ1cyLWJyaVhHNmFzZlQtblBSLThrVV94anBjbWRyNnI5eDBIUFVMZ3Exd283N2pXWnNJTTRMazR0SmRVRDktN2xSSGRDdXI2Q3pNODdOWXI3cEh4S3dKaHNweGJMa0xPMkNMSm9VZ1RZQTFNZzY4OVI4NHAxa3lLbmFybTNPUQ?oc=5"
+        }
+      ],
+      "query": "اضطرابات القلق"
+    },
+    {
+      "id": "dc3d200800e1",
+      "title": "«زد وألفا» يرسمان علاقتهما بالعلاج النفسى - المصري اليوم",
+      "published": "2026-12-12T06:10:00+00:00",
+      "summary": "«زد وألفا» يرسمان علاقتهما بالعلاج النفسى&nbsp;&nbsp;المصري اليوم",
+      "sources": [
+        {
+          "name": "المصري اليوم",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXRkQ4LVQ2TnJXdExYSEJxNl9wVUR3b3JDaklLSzFyQ2QyVzRQT1ItNXZVRUs4WjViekxPYi1pcHNteDBCYncxTEVpRGd6OGVEYjRhVXVuNWp3dTVKamFN?oc=5"
+        }
+      ],
+      "query": "اضطرابات القلق"
+    },
+    {
+      "id": "159a5b6994d8",
+      "title": "السكري وتأثيره على العيون- طبيب يجيب: هل يسبب العمى؟ - الكونسلتو",
+      "published": "2026-12-16T15:30:00+00:00",
+      "summary": "السكري وتأثيره على العيون- طبيب يجيب: هل يسبب العمى؟&nbsp;&nbsp;الكونسلتو",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPYkJrRGxwd05nMUctQXVlMmR0VWkyTWdCRWh4MHJZOEJHVnNvSmJ6UkpSZkE1ZjdPWW1WSmFKeWxpN2pYSmthS0M5VXJKVy1sVGVTdWdZN0dzLWc0ZlA3Unlkc3ZLQTNUbGZJUkJhZE5YTjJaUHNQNTgxV3dfazcyUl85Q0ctQ1AtSXREdHNZZjJmZlFzdWhKQ3k3WnVFSHpoWmduVDliUGRBSVhlZDNxM0szTmhhM0xwQXI0ek1MY09FbDRHbU9GWnBFX0xKY0hlZWZRaXpLZ2RMWm41ckFrVVMyZ1ljOXJETEdtWGlZZXdYeHdXU2FodkJGaGU4MW5ha290bXIyNVBzenlrVkJkMnVkS1FqZ0RtdVdYVVd4N2tGa3lfTTA2bHQwdVBtTVNXMTZsZ2g4MHlXSnlJemV0YkJEVjJJUDVtd0RtcTk4UlVQYVdnRFZ2dHRCLXdIUExQdWo1c1l1RThYYVAtMTBYMmF1NHg1YW93Q3NfRnpRNWstN2laQ3dpX1Y1UnR4eDBtMXhJc3o4bGJINUkwMzd3WFdFeWowQnpQZTB5cEV0R29ZYXkxLUJZRkFUa01ueE9uZGdEdm8xdWVpLWJpX2FYdURTOHlfcEtTQ0RxVdIB4gNBVV95cUxQRFdCVlM2Yk1ESHlfQ0tmNll0cGRLMXNYVGdPcWVSNkJaNlF1clg4NUg5cFlhV1F0RXRwX1UwWWh1MWY3OUp0M0FrdlMyQU9uVHN2a2lHRWpBRGhqNUw1TXktdzlhbWR3MFBxV3J4aE02QVZEWVdvVG4wXzdfekxGclhxaGl4QjZ1bGVHbWhtVzNKYVN3R2ZmTXBPRjB6RHp0YWVXbGlRQ0o2ZW1XejY4NHpGNW1OYXVsV1VQTHBJem41M1kzWmRtZnJTWVl6Mm9mYXJ4NDFPWEM2U2Vud2hzSFc5SV8taE1EaXJfaWNFdTc5TUxMT3doeDJndzJGVzYyMV9qbkZ6UEppWVVrVlVSQUo3S0szLVNfQlk4c3JLNmpxUVpTM1EwV0x4V044NEVZYkJ3QlR5QXZMV2YtUlpRMjhqYnhPVDE4Z3lNa1lfaXNTSkpraFNzUm5QMnM4TFdMMGZJenk5VG10Y1h2bFpCUkI1T0dyUmswcTF1WE01MU1CcEZ2bnZ1eklVX1FKN1ZPN09zb2piNlJmSUJHNnZNREtnSGVjY24tanVtXzVPZXdzNFlobDhXQjY1Y0s5MEFQazFMVzB2dC1kWHpWV1kxRzJ1T0FVUXRKdE1nOG1MbE5Jdw?oc=5"
+        }
+      ],
+      "query": "اعتلال الشبكية السكري"
+    },
+    {
+      "id": "94f8e2640fbc",
+      "title": "تحذير عاجل من أطباء الإسكندرية: 5 أمراض تسرق البصر بلا ألم - Masrawy",
+      "published": "2026-12-15T18:58:39+00:00",
+      "summary": "تحذير عاجل من أطباء الإسكندرية: 5 أمراض تسرق البصر بلا ألم&nbsp;&nbsp;Masrawy",
+      "sources": [
+        {
+          "name": "Masrawy",
+          "link": "https://news.google.com/rss/articles/CBMi9wNBVV95cUxON184NVMwcENvQjJCSUxwX3R3a1RXUVVSWV9SX1Fndk5OM0pjWjVjN1h5cDRkRU9OamRNamFwbFlPcGZMUVlLVHlrdEJ4NUx4b1JRODdNVDU0SmFVOXByZ0dBUWk0OEZVWS13a3dDQUVLMHVGZ2RsLVlOeFBuaHF2MndZazdzTGI2aGZ2TXlTXy01NUVTeTUydW5Nck9rdU9uZzVvaHVvR3d6dWYwWmhiN3J0c0N0cE9kSEpXMjY2SnZKbnRkMUpHN2FUb09sdFF1ZFNrYzJQWlZGYnZhZmZaNE1LTm9nakJXSk1HVG5vRWxXTlpyUE5GRUY3dHJ3RFN5TUMzWG1iZHFkdUhqcWozTGFKT1lKMlhyVjB3Y0o0eGVHU3V5ck44X2ZUOFVpM29uSUg1Y2J5SmtSN1pJZmt4UWhSeWQ0ZTctSDN5NTRkeXNqbzhkeVNnZ2k4TTh6UG8wRVIyYzNuS0VzeDZFWFRkN0ljUVJPZk1VMUFIbmZPOVFGZWVTSEw0ZkZtcmRrZHYtckVYcElEbTJWaEx5b21yX2pNcjhXVzFnMlotWml6QUVyMUQ2M2hiaHJiN0NWNE5jOTJTUExFeWFNTUtBdVpTc2FfZzV3MzJhT3VRTThnNHJQS1VZZlR6VUg1Y1FpNzNQaGo4LThCd9IB_ANBVV95cUxOY01rY1JPR1dLOC1CcjhrSkgtWWdUZzg5Z1ZDUWhzaHFYQWJQUl9NY3VkZFUzcGlfdmNEOXlWMXExR056QVBzMFp0YzB1NThEUDlJalF6N2hPNTdYSVJvS3FnTHBWbUk5RWFFeXNoekMtWm1fMHpScklkcHBFQnlfUlNaVXRMZjBfak80Nm44WXkwdDdBWmV6MWR5YjZYZnFGLVJia2YzMG9JdGIydjBxUXBtOFRwMVRnMWVoWWIxQTJaRHRzUl95NU5jV2FseWkzcUlwaHFWZTlfa2dPM3oxV3FueWkwSUlMX0ZDeHpfbEpBTEwwWU4tR21Kb3RCSW1LTlZOT1pTbGVhTGFMMnI1ZG5IM0F3X1JvanV5YlFTNG9FbXB4M3RiSWhJQU9XUjVueDJfQ25uTV9zM3BOY3djYmJfbDY4YmprdTZxekZJaXBvQXFac1Z0SXFKZEdQclpMNlpsS3R2TllyMTl6YUFiQ0lGNTAtUUhEWTlwb2lld0F1Ml9BNXN0RDdsUWVEbV9vV2JsbFhBckJFLTJjSThPRFF0YmUxbzdXRnoxeVQ2SE1EQWlmeG1BQ3Bia3hiX3E3bFBXRjdpQlhzRFFqcDU5cW5CcEs1YzhTTXVKdUk1TC1mVlZFMVUtaUEtRWNaWk1wQVk5U05lc0FFRGZl?oc=5"
+        }
+      ],
+      "query": "اعتلال الشبكية السكري"
+    },
+    {
+      "id": "14056e022deb",
+      "title": "مادة تجريبية قد تحمي شبكية العين من أضرار السكري - البوابة نيوز",
+      "published": "2026-12-15T01:40:00+00:00",
+      "summary": "مادة تجريبية قد تحمي شبكية العين من أضرار السكري&nbsp;&nbsp;البوابة نيوز",
+      "sources": [
+        {
+          "name": "البوابة نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XWTdjN2ZrZmNNbENoNDVmcFp3Y0JIM0RhTFowc3FGbWlNYVhtSUNkaTJRQnF3Rm1QRWFHZ2FNMlA2amd5T3dKS05tSFI?oc=5"
+        }
+      ],
+      "query": "اعتلال الشبكية السكري"
+    },
+    {
+      "id": "42f6573c8f83",
+      "title": "5 أمراض تصيب العين دون أن تشعر.. طبيب يحذر من مخاطر تهدد البصر بصمت - تليجراف مصر",
+      "published": "2026-12-14T19:48:00+00:00",
+      "summary": "5 أمراض تصيب العين دون أن تشعر.. طبيب يحذر من مخاطر تهدد البصر بصمت&nbsp;&nbsp;تليجراف مصر",
+      "sources": [
+        {
+          "name": "تليجراف مصر",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KNk85N0pNUElBQmUtV3N2RGdpVzJvdUM2VXFGWmdQZGp1R01CQS1QcTFKZ0p5bVNBQl9YUXJkdXNDUlY4a2NFSlJRRjRVOWtVODV3dQ?oc=5"
+        }
+      ],
+      "query": "اعتلال الشبكية السكري"
+    },
+    {
+      "id": "67ae2bfd6b1e",
+      "title": "7 مشكلات شائعة تهدد صحة العين في 2026 - ايجي بودكاست",
+      "published": "2026-12-14T14:28:18+00:00",
+      "summary": "7 مشكلات شائعة تهدد صحة العين في 2026&nbsp;&nbsp;ايجي بودكاست",
+      "sources": [
+        {
+          "name": "ايجي بودكاست",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9EVXpZS2d5MERIYzBFdzFRdVZuelNhVTlOaWdPeHVIX0l6cWxBcjlUYkNqeGluZnpDSEM3cTVkc2JxOWpk?oc=5"
+        }
+      ],
+      "query": "اعتلال الشبكية السكري"
+    },
+    {
+      "id": "22fba4790156",
+      "title": "مستشفى كا ماو للعيون والأمراض الجلدية: يستقبل أحدث معدات تصوير قاع العين. - Vietnam.vn",
+      "published": "2026-12-14T02:15:51+00:00",
+      "summary": "مستشفى كا ماو للعيون والأمراض الجلدية: يستقبل أحدث معدات تصوير قاع العين.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGVFhOZWNHUkh4czFWRW16eVFqRk5TVnEwa2dfMTRjY2N3VUxkbkNfQTZoalBRZW9aLUpqa1cwSjFoMEtOSm5RTGViaTJXZVB4b2RSZGxVblY1YzY0eVRiRnh6YkhhcG5BOERmbw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2V6QXJocDV6cnRyWEsyYjdCd3lVdVhPeFV3cmRNQm11RTA1MGtwMjJwWEhNcUVCdlJ0dldWbFRhOUZDVl83eGYzSmhUa3VXVjY5bGppZ3dXby1YajlaZFhuajVrelg5ZjFqakhXSWxSbVo5d0FKcDVrQkJFRVRBSTFpUmUxM2d2VjFGTzNjSUk5Vmk4eERjMXdXWXp3dVQ5?oc=5"
         }
       ],
-      "query": "قلب الرياضي"
+      "query": "اعتلال الشبكية السكري"
+    },
+    {
+      "id": "39a0fcbfa003",
+      "title": "جمعية أطباء العيون الشباب تنظم يومها العلمي الثاني حول اعتلال الشبكية السكري - وكالة الوئام الوطني للأنباء الموريتانية",
+      "published": "2026-12-12T14:19:11+00:00",
+      "summary": "جمعية أطباء العيون الشباب تنظم يومها العلمي الثاني حول اعتلال الشبكية السكري&nbsp;&nbsp;وكالة الوئام الوطني للأنباء الموريتانية",
+      "sources": [
+        {
+          "name": "وكالة الوئام الوطني للأنباء الموريتانية",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5"
+        }
+      ],
+      "query": "اعتلال الشبكية السكري"
+    },
+    {
+      "id": "cce8dcb93044",
+      "title": "«سكرك بأمان».. فحوصات وبرامج تأهيلية لما قبل السكري بالدمام - alyaum",
+      "published": "2026-12-12T11:30:00+00:00",
+      "summary": "«سكرك بأمان».. فحوصات وبرامج تأهيلية لما قبل السكري بالدمام&nbsp;&nbsp;alyaum",
+      "sources": [
+        {
+          "name": "alyaum",
+          "link": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxPNXh3WWxBcElTS0RlY0RFal9hT29UdDRCZExVSTdleHNHYlQtRXl1M29SNE1NSVhtcjdpUmRpaUVQeXRJc2FvODFHMjB3dVVHMmdtRktxUlhaY01pcXRBaXdleXNnZWFZOHVubVJOUWZtYnM1MnI0Uy1WM3FFYjdQbVlkMlZhQkg2NlI1MHJFc2M4N2RxdzRxa0xjaGhZZDNKSVRSZTV6aDZSdktTN09hOFE4Qm9FNE5wREtpUmlqY2c1MkhXNTNWLTBQQ0NYQ2g4ODdRX05RaXZMZ3QteVFpTkhOVEhsQ2NCTzhPV1hJVVB1VlNBRzMwdThRdi0tdmtGVnV1STlRemg5NjJUaGF0aXlMNmVkd2tHR2Mtb0stbWJMWXhYaHcyemYxclhXSmRzVmZiTndBSDVJVzBXYWZSbUwydmUwT0FXaUdhRjVjV0RkWXNHS1pBYlZBNGhCMnYyWFhoam5jS01sNy1Ed19KaFk1WUdvVjdvbnJoU01pd1EtdEdaQUNEY3FNVlluMjlNdjlFcEFjUHB5SW9YaS15MHVNX1J5Y0ZvQmRWc2UzNS1kTUlJTDU2WnF6a0huRWlrZFBjQ2dvd3FNU3hiejBYUDR0dDk0cXVrOVlrTEloa3l0dGJqaUc3Ykoxd0J0MnlfWXFLR2Rla3QzVERhODNySHVzeVI2OXM0UFU0VW1hbmNGNEJuelItalV3cFIxamVrS2RVbGNaTy1nTWJBTjEwY2NXdGZoQ29aOVljREVLS0ZDNGxFckROODRZbE1sdXZDRTJYYlNsdkVFaVZzUC1IcFV4RlVyb1ZJQVlDUkxabEvSAVNBVV95cUxOZk5iVU5qRDA5RVZOWUdzSHZ4b0dZRkY5TVlMVzRja0NGbEFyME9oVFV1N1M2bEwtQXpGa1FOUzRQVGo0WUdSdGlLNnZnbWtFOEs0dw?oc=5"
+        }
+      ],
+      "query": "اعتلال الشبكية السكري"
+    },
+    {
+      "id": "ba7b32a5ce34",
+      "title": "اكتشاف واعد قد يحمي مرضى السكري من فقدان البصر - اخبار ليبيا",
+      "published": "2026-12-11T18:57:26+00:00",
+      "summary": "اكتشاف واعد قد يحمي مرضى السكري من فقدان البصر&nbsp;&nbsp;اخبار ليبيا",
+      "sources": [
+        {
+          "name": "اخبار ليبيا",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkODZmVjJhb2ZzalFTNnN5RmtZY0FRNU9CaVhrcWkxS0UxVGR0NDlVX2YxeTUzLU9WdUg5a3pEN29LR3BxQ2Z4RjZoSnVLaTdteUpDNkF4MHhqdjB4a09BVkNNY2U?oc=5"
+        }
+      ],
+      "query": "اعتلال الشبكية السكري"
+    },
+    {
+      "id": "e307dd57b01e",
+      "title": "طبيب يوصي بتناول هذا الخضار كل يوم: صديق مريض السكري - الكونسلتو",
+      "published": "2026-12-14T16:46:00+00:00",
+      "summary": "طبيب يوصي بتناول هذا الخضار كل يوم: صديق مريض السكري&nbsp;&nbsp;الكونسلتو",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPV25sZTNnd3FSRTBkQW9ZbExjbnVaMG1SOXgxMU9ONWVPQWJlS200enlicmpKd05nd0tBSjJuZlZjY20tNjFhUHNMMGlWMmg4Q1pDQjZjRzBQUm9kem5vbnNvdW9xS3c2d0FySXRWcl9tMzZFNFYzc29kZHl6V1JZVVhpa05WQ25kTXdEbUJkbS11N04xWGRnXzBYNFFGV1RPYzF3eGtiby1YRV85Y2ZOWE0xb2x6OTFjbk5NZVc0SEl6enZpeUhkbEV3X0dMZ3h2NHkzSjZKeVVmam1aTnhpUTc2eUdvNnU1VWUxb3BhcVg4Tnhfb2FraGR6VHBmZXhOT093RVUwYkZhaGxLTXltYlBzM1VwdWNaYl9zSDRmRmJwYkFWQVFHSXowRDhkeUJTLTgxMWxOX1BGOWJZTy1VdjJZT3laNVJTRkFvdFk1N2kxbGhYeU8yaWY2TEFQSUc3YUtoSGtBNW8tRVpZbG1Cckx4UG9RMnFGZlRwZlNLekVMV25jUmtzR254dmg5NWVHYkQ1aU5wQ2pTMlJzY01MZjRzOC1qS3hvekotOVBJZ29hVExmcEhmZGZ1NzJ1RHk1U0RxRlFuaGtpOVNMN0RUWWlGSFdpc0x0VnlfUm00VHZjM2RCR0HSAesDQVVfeXFMTXQ2U2FFcTZqSU5SX25EdXYzN3JkZ1FwWEpwcm1pbENvQk1iWEN6S3FCX19SS1hwdXlpcVVmbUdUUGtjcmZXM0cwSEpxdVVkamQ1enk4RGJhc1NwQUNGeFVMblBEOEFEVlJoZGJmeEZTbXVyV0hjQ25UcFJka0xQWjlTdk1GN3lIUEVUdUJFZGR6d0o3ZU9heUZPQW9XS2xrR2NnYVhRcEVWY1BxdVYxTHlMbTB4aHowc0VVa1dDSkk3S0R5YlFYWU1fcTV6WFoxNFNzZ3otTkxOa1BJUThuWnY2MGVadktQTUxYUW02WGY4NU96dm5nX011LTlPdHZvXzY4aFRpT0ZHVHA5amNZakRYYV9RRDdwQzJPdFJ6cHZMZUVpdEpYZjVCeGZGSFlWYk5EdlhtOWY5Q3hEV2JNYnA2SS14TU1nTjBlWWhPQlkzZnN5Y1laZ2VobnRYZC1WcGcwM1g3MGNJQ0dIUHpxSTQ2Q0VZb0l2WWhnVk83eWExRW9LTFJFenczT2JJMzZpNDlIa1l1Y3JNTjRzVTFTSzhOTjdPYkNIV1MxLTNXbjBSMTdCQ1ZxaDhDb0wzWGpjU2FUV0lhM1ZEMXdBQ2Vwd1V3anJicW9SREVIdUpJb1BvTnBZaGtFTTA1cVE?oc=5"
+        }
+      ],
+      "query": "اعتلال الكلى السكري"
+    },
+    {
+      "id": "c977d1a24905",
+      "title": "بعد اعتماد FDA.. أسامة حمدي يوضح أسرار دواء السكري الجديد - الكونسلتو",
+      "published": "2026-12-14T09:19:59+00:00",
+      "summary": "بعد اعتماد FDA.. أسامة حمدي يوضح أسرار دواء السكري الجديد&nbsp;&nbsp;الكونسلتو",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQSW5SRWszekV4ZEFxTVVleTNOanl2WHktbFpWbGVTNEFDbkR5cGZiR2RIUWZ0SXZQMDYxM3J1b190OHdrVzNtZ3ByeFlVQm1iSFdhUHVydFhKcFBVWWZ3UUhyeUVxaTJjRHFNWGxHZm9iclY1SDJCcUdRRExlZnd5RWtrdXFhUGFTeVJ5NGtLWnBERlNsb0s2TzI2QTBzd1ROY3V6SGlZV1o4YjloSFE4NVNzLXpwdWpGbkFPVWhiSEllLTJnRGdhN3FaS3VESlg1TlZTbFctQV9UZm9xVk5JWWxCaUpYSFMzR0JyaHYxNlVWanZ1MEFCSzRhRnR0U052MGhKSGxDMkRRQjd5eVZnbzhZZmJENHNKSWhTaFh5M1VOamRTUGNIaW9EdEpnaVkxa1VWODl5S1EzbDJSM1p0cEY4Snp6ZnJjMVRQN1pObWhYcmI3dWJhZjVGczRpcXIxZUdScHl2RGJ6ZkVVX0xlTVByMmd1RmFwUTI5cnhpNkNQeGFxWlE1VGRUeVloOUJuVTh2Q1JZNUUwaGVhNXdPVnhfOUx3Mzd3Mmx2UWF2djRnb0RXRms4QTJIWlRrdjhLanZxd3h6Z3RYdmtqU3lFUGVORVozZjJrZkVTMFJoTERtX2lUMHdVOTBvVDg4Ny01TDEtTl9tVVfSAf4DQVVfeXFMTVRpa0hmSHI2ME9jaGRKNkIzT3pYdmNsZ3N5UWhOdF9WZ1NUSTJ0ZUdXSk5xaWluUC1tUlJ6YVBxbzA4REZtWERZQ3dlbkYycVlQVUR4NDBGM3dxbXd3VUNadTRtZDk5NWdEYk9fandhaFlUenJVQ2puZl9KVjNsclotRHFkaHlKNTNzOHpVc1NwSmFSOEJTRjItQjlieEZjU053RXJYQmt4N3VMbVVSWTBub0Z2SDFQWVdLLXl6VXl3ZFBMNnNVLVN5TW55QnU0SWNwQk85NnU5Zl9WZjdVZzBvbHFlQVhkRng0ekt2UGdyVFpuNjJNMVd5b2NGOHlvOVBwVEZnWmFzWEZxYnlNdkRCcm5HbUI1aTZEVHJ2TGk0Z21GSV9XSV9FV0k0aEsyaDJTRFNDRi1aaENWMlMtWlpxa3dtMmx5emdMX3l3YUpZek5wN3cxeEVJdDdiRzZvc2RDYXlEWHJXTFZERExxWTU1MnVwbG5ORHhDZnVOX3dmRGlKUzgxTnFqMmg5U1RKVWhwaDVDdXp4QXFuYk9aZ1VFdmJuMWxPT21SNkh0Q3I0NUlnWWxheVljSm1zWkk2SW9UdEllWmNGejJxWXRhZEFmbUJjcHVnMnk4TFU1aHNfY3dBYVNuUE5kV085SWRyODg1U1hlWEh2eEhNMVNB?oc=5"
+        }
+      ],
+      "query": "اعتلال الكلى السكري"
+    },
+    {
+      "id": "346672f59bb3",
+      "title": "هل يستطيع مريض السكري تناول العدس؟- طبيب يجيب - الكونسلتو",
+      "published": "2026-12-13T16:44:00+00:00",
+      "summary": "هل يستطيع مريض السكري تناول العدس؟- طبيب يجيب&nbsp;&nbsp;الكونسلتو",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPMXZHTS1OMTRQaXptY0E1N2pDcmk2cFM4OHI2enhFMFMwQmEwb1gwMGNseFl1dnRPektWOV9OaV91S3d1U2ZwN0dUNUlyZmRpQzdGdFM1cXhWYkNrX1J1NnFYWHpkRnhVOGJaUjdPbk95Y3lPSnFiWXhPendSWGxGSUNuWG1nUTNfMjFtU2U1d3pqQ1cwQlFCaUxPSGsxNjhfdWZPVU5OcXRrTXdnTWRPUmV0TG02emJRSDJYdWxjSjV3QmJkdGxnR3dOOC1FUThFeXpmYTVOMmdESERaRWtncXhGZEVZaERJLXVhcUZ3U1BBZFA4alBieS1ydHY5Yjl3aFI5TWVnalk1QTNIMThOZEVlOVVIODJCVmNOdmhsZkhDai1pbkVORlhUREdSQ1pTdG51blJmN0RORTZGS0tMN25KUmJiSmZSUEdzSjVWclUtcFVITVFUYndTMG5MS0dWNTlZUXExRmN0QmR1cVowWWg3bVdBdmx6ZExsZ3A3UjNMNUdubFhYTkVSSGZCVzEwRzUwXzRlZkRNUy1WQ3pmYWtOaVQ0cXE0X3dHaDNGUTkwdjFMSjVBMFh5NNIBwANBVV95cUxNN2lGd1R0bG5HOHJkM3hZMnhFV1pCRG5SYXE0RjlZc1d5MFlhcmJxWDBjTGdFR3FOa1RZTVVVUW5xT2NBNENDbktnRmRLWnhWUkdWTnpqRXE3SVQ0UnBLdWgyVTRVdXhfQ0tReEo3LU9abmxjM2ZsLUhIR2tyUnRuS1FGa09Ja0Vhc3dLUERLb21ueHJBMmQ1eF9HSUJLWmpPYWpHZTMyNFdKa1VFR0NPTXNfZmdhNEwzN2VNaFo3QVA0M2RUczFwRDJUZWpXZU1TWW1idWlWWlhRUUlUTElXQlc2ZFprdTNLWW9IWm1aY2o0WGk4b0JYenQxdVg4d0R0cEdiai1RQndYckUtVE1HeS1DRjVGOUVGRjlXTUk3NXBiYjRNN0lqY3UxekoyRndLZkE4TFZuRjNZdmdiVGs3RFBnUG50dlpSenpGNy1LS29FaFpPNFBFeXJIM3g1V3VxTktmZnlTTnI0d3k3Y2x1V3hMbElGRGt3NDJ4emRFa3hVa0xQVnBnNnRVQVpIUl9pSE1MOEFTcm55WWRQMmktRHpaOWpPN0l3UVpZLXktRWlabGJLR3hHRnFnWWVfTmM0?oc=5"
+        }
+      ],
+      "query": "اعتلال الكلى السكري"
+    },
+    {
+      "id": "e933a17faa93",
+      "title": "أعراض اعتلال الكلى السكري - صدى البلد",
+      "published": "2026-12-12T18:27:00+00:00",
+      "summary": "أعراض اعتلال الكلى السكري&nbsp;&nbsp;صدى البلد",
+      "sources": [
+        {
+          "name": "صدى البلد",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jYmVxWU1rbEQwb0t0M3RCZTUwV3k2M3N3ZXg0aEFFZUszNHR0NU5uS1gzY1kxS2pydlVDWUFJQ2dHNm1meTBUSlZIWG10ek83cEE?oc=5"
+        }
+      ],
+      "query": "اعتلال الكلى السكري"
+    },
+    {
+      "id": "88076573957f",
+      "title": "حصاد الإمارات 2026/ منظومة صحية استباقية تفتح آفاق الطب المتقدم - www.wam.ae",
+      "published": "2026-12-14T06:33:18+00:00",
+      "summary": "حصاد الإمارات 2026/ منظومة صحية استباقية تفتح آفاق الطب المتقدم&nbsp;&nbsp;www.wam.ae",
+      "sources": [
+        {
+          "name": "www.wam.ae",
+          "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxOY3dkYlB4a0tYZ3gzQXNueW9YVG5YOUh1OTg5dVQyV0RLTTdrYjUzb2tHU1FsWVc3dVB1QVJabHUxckZsMmNmcjlmdXpGZ2kxUXIwd3RuTVNOZVVQVkRwVWNvNDBrRzBUQWpRek0zdzFTeGFJODh2bkF3dWRObmtDem16cEctQlExQ3Y2V2JhenZCb3UtVGRzZzNIQkpheDhWa2E3NU9ITURNT1dGRXRtTjF3S2xfcVNOUEdrcGRZal95VURmSGpmaTY1VzYxblNIUGUwNEFzUlBhOXA0RnE4V0RhbmtpcTd5eU5kakRUcldGTzZVekkyc2JkMFFMWVhiQXlQYTJIeWVhSmx2LXBPUDM5TGtaTFh6QnRhd0F2UzJBTzUyNkJsV012Y00xVjMwV19VQmMyUE5WVDd5R252ZVgzZHhkdGRWS2NKM0FTc000WG9JY3piZFFPWHQ4Z2VMZ25YV2RRM3E0bUZ2eklyWkgtTmZCT3p6TmlnbGlKZXFXdDQtVkFmcERUbDZRUQ?oc=5"
+        }
+      ],
+      "query": "اعتلال الهيموغلوبين"
+    },
+    {
+      "id": "5c7b8f03c33e",
+      "title": "تخصصي الرياض يحقق إنجازاً بزراعة القلب - أريبيان بزنس",
+      "published": "2026-12-17T14:51:12+00:00",
+      "summary": "تخصصي الرياض يحقق إنجازاً بزراعة القلب&nbsp;&nbsp;أريبيان بزنس",
+      "sources": [
+        {
+          "name": "أريبيان بزنس",
+          "link": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQMHNPa3o2RkFuTkN3V1Q0S3cyc1ppa1c4Q0lvUmpjeFc3MlVfVUFZZTB4QXVKeDV3Uzhmdnl5ZGxiYzVmYWpqbS1DVUF1OGdjbU9PeTdScXg1VFBRZko2M2RKeVloNEptZkZVYUtIQlV6MnlLMjVnZnhpZU5FMkRaRGpHYUhsc21QVE5CaktZS2FibkxSSGxueXdDVkJwR3Y0ZFg5a3cweFZNWGEtQ3p3Mzg4bVV5QkxiVjNVSjdmZ2s1SGpCRVdfT1hkV3NzRjVnVWlwOVFGbEhPV2gxaVRsV1NRWnh0TGVUb0Q4VmVpSnBSR2RiOE1JT1JMMVJZNXZiMGV3RzNORnRCeW9ndUprRU1WV3RPNWpoRGNjeDF4cUliNmtoM0lhcVFvT1dhSjdvbmloNmRfSjYxUzgwX3pfOTBfQnNqWEYzMDB2MFZhX09KT0s2R01KNHIyU1Y?oc=5"
+        }
+      ],
+      "query": "اعتلال عضلة القلب"
+    },
+    {
+      "id": "6d8dff1654eb",
+      "title": "زراعة قلب تنقذ طفلة بعد 4 أعوام من الدعم الميكانيكي - أخبار 24",
+      "published": "2026-12-17T11:04:08+00:00",
+      "summary": "زراعة قلب تنقذ طفلة بعد 4 أعوام من الدعم الميكانيكي&nbsp;&nbsp;أخبار 24",
+      "sources": [
+        {
+          "name": "أخبار 24",
+          "link": "https://news.google.com/rss/articles/CBMirwNBVV95cUxPVDY2bjZPM2ZfZXVlMjV5RUVKMlFIb1J5SGZBZWh4UWFNVVloa0JwcGNVazM1NGdFamRGeEZDZGJYX2xTZkxNSVh4YVBkMS1rNUp3d1VUOXluZjh1aVFrSElZZkp1LXlLUFBxc191ejJnOXR4YllWUzlnMzEwT1RWMnl4NEM5TUJfazBWSEx5SlNQX05fS3E5UmpzUi1xMVRsV0JBYURVemI5anFtbE1zbFU1bkt2M0p4dDFzU29HYlpNbnpscEhWdExoVUlBYUh6aG9NR2N1MVdDM1JUaTRocS1OZFlMZnhIWG1nVWw2ZXo1SFZFU2tnalAzR3NRWk5rMlhTOTVPWkx2dW85UVA5QXBiWkx5bzdjVTctYkI1cS15Q01aMlE3bnZtMlhxVktTQW14bEdiVUQ1RFZvcHhJeUZXemgwTThmaFRVa1h1YTU3QmZGMHE0X0JlMFJ5SkJ0ZnptdExNMUJtdHN5YnlQMTA1MVMycmVvWG92cUVIMjdnb3FrcXJPa2V2d3hURlNjWGE4alQ3TTVndEV5blF5S3oxVC1oVzBHYnA1eFd4QQ?oc=5"
+        }
+      ],
+      "query": "اعتلال عضلة القلب"
+    },
+    {
+      "id": "47780a9c3fb6",
+      "title": "صحي / \"التخصصي\" بالرياض يزرع قلبًا لطفلة بعد أكثر من أربعة أعوام من الدعم القلبي الميكانيكي - وكالة الأنباء السعودية",
+      "published": "2026-12-17T10:26:14+00:00",
+      "summary": "صحي / \"التخصصي\" بالرياض يزرع قلبًا لطفلة بعد أكثر من أربعة أعوام من الدعم القلبي الميكانيكي&nbsp;&nbsp;وكالة الأنباء السعودية",
+      "sources": [
+        {
+          "name": "وكالة الأنباء السعودية",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qMktpS2lLUlA0TGtidWZEWlhSWUIzNEl3ZjJNOTd0QUZDWThmSGpBdDdQVkdFZmtfWVc4WTc0cjk?oc=5"
+        }
+      ],
+      "query": "اعتلال عضلة القلب"
+    },
+    {
+      "id": "c5686e9e63ec",
+      "title": "المدينةُ الطبّيةُ للأجهزة العسكريّة والأمنيّة تنجح في زراعة جهاز إعادة التزامن القلبي (CRT-D) - وكالة الأنباء العمانية (العمانية)",
+      "published": "2026-12-16T11:20:25+00:00",
+      "summary": "المدينةُ الطبّيةُ للأجهزة العسكريّة والأمنيّة تنجح في زراعة جهاز إعادة التزامن القلبي (CRT-D)&nbsp;&nbsp;وكالة الأنباء العمانية (العمانية)",
+      "sources": [
+        {
+          "name": "وكالة الأنباء العمانية (العمانية)",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBoOFZyanlIVFN2WDdDQVpPRkdRUTQ3S0hJR1hoRk5pTEdYNE1obVN0d2hKZEo1U3hDRUNsU3BnZXhuTDE5ZGVSSzMyMVFwTy1ib21HeW1VeUtvZVQ5a0pEdmhTZFA?oc=5"
+        }
+      ],
+      "query": "اعتلال عضلة القلب"
     },
     {
       "id": "374574501009",
@@ -545,176 +532,657 @@
           "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNcnFvUnMxUGpJNEhuWkFRbzBZQTlyQkNHWWxtYU5ZQkJsdmFpRFlLdUxINWhxaUU5RzEwSU1FcHdMS2RfMmQ5TlpmZXBwTFQxZ1VxSzU5dk5FbWQxYkJuM09vUFhfeWpVTVY5NFd3dk1FZDhuLS1ZTzJfVXZpaGs0QXNKZHdtY0w4N3QxN28zSWRsN3ozVmlLeFZZcFYtLVNPcmdnbEhTRGd6RTZORTh3SWZYYmVyTTNRbVQ3dElLLUxVYVhsekFzOGg0VmZDMTZaNzB5QlAyenBpWms1MlpZcEhCZ2NSX3ZBcFhiVWh6ckNidmduaEZTNlZ2NzhmekdicDk3dGlMVkNhSGJFS21zR3dqZFdZcFdseThVOW92OVYyZmFKaXRpTlI5Q0VSVUtJV3hTZ0Z6bVhGY2FGemU1SElKMzNPbUh4?oc=5"
         }
       ],
-      "query": "قلب الرياضي"
+      "query": "اعتلال عضلة القلب"
     },
     {
-      "id": "1f6f5c67e517",
-      "title": "كوفيد-19 - العربي الجديد",
-      "published": "2026-12-17T06:09:42+00:00",
-      "summary": "كوفيد-19&nbsp;&nbsp;العربي الجديد",
+      "id": "cc09a28a37cc",
+      "title": "اكتشاف عامل وراثي قد يفسر إصابة بعض الأشخاص بضعف عضلة القلب - Akhbarona",
+      "published": "2026-12-11T13:14:00+00:00",
+      "summary": "اكتشاف عامل وراثي قد يفسر إصابة بعض الأشخاص بضعف عضلة القلب&nbsp;&nbsp;Akhbarona",
       "sources": [
         {
-          "name": "العربي الجديد",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04WGRDSVI5Qzdjd190V2xsN1NNQXZVdm5jYlJMdGJLdWFvWFN3UFA2MmZSTzFKSTlQTm5TS2k5R2M2ZVA1RTREbVY1ZDAwVXcyNl9QMmxLdmVLMnVLd2FJUVpORlppNEd0dWhOVDZHblE5VzlKZHRaMWpIYnZwQQ?oc=5"
+          "name": "Akhbarona",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5sRjRwT2gzLXBheE1HVWFYRzJ5NkxYdTBZX2JiUnRBeU4xTkRiSVFJZHUxNVIyZEN2MkJxZkJ1eDNfX3ZaSi11alZ4N3B3ajJyYVA1RjZRdw?oc=5"
         }
       ],
-      "query": "كوفيد طويل الأمد"
+      "query": "اعتلال عضلة القلب"
     },
     {
-      "id": "f82ed21a2e9b",
-      "title": "نوفو نورديسك تختبر عقار «أوزمبيك» لعلاج أعراض كوفيد طويل الأمد - شبكة تواصل الإخبارية",
-      "published": "2026-12-13T22:52:36+00:00",
-      "summary": "نوفو نورديسك تختبر عقار «أوزمبيك» لعلاج أعراض كوفيد طويل الأمد&nbsp;&nbsp;شبكة تواصل الإخبارية",
+      "id": "ca6dbdbee170",
+      "title": "المدينة الطبية للأجهزة العسكرية والأمنية تنجح في زراعة جهاز متقدم لعلاج اعتلال عضلة القلب - Shabiba",
+      "published": "2026-12-10T19:18:45+00:00",
+      "summary": "المدينة الطبية للأجهزة العسكرية والأمنية تنجح في زراعة جهاز متقدم لعلاج اعتلال عضلة القلب&nbsp;&nbsp;Shabiba",
+      "sources": [
+        {
+          "name": "Shabiba",
+          "link": "https://news.google.com/rss/articles/CBMivAVBVV95cUxNZVZBU0pGSElfX2tFcjdyY0FUN2VGeWtpcTIwUXJOQ1EyeF9CZWJFWFd1bXMtLUxzMnI0LS1zeUNCdFEtOEt1UXZiempDRDh5U0IwY1pMTy1lSFc4ckpNVkVuX2RtT2hHeVFXNXE2LWQwWGR6cGJWdlAxM3JRTzVZczE1M0Q2b09fcGRpeVNLTWQ2YWg3djhQVmN2QURFVDE1WUFSRVhNcTgwQXdjaHlYR3NmalBjc1RlQXlqVFdKQmY5QjVxNUkwZlV3QkZSZWUwN3pncEU3Y1FnWWlPazRrUlJ5b2dvcHpIWTlrbUpOZTJEVm5iSHBUZXVYUUlmVjFyYWxFdWtsamZwSnRfSWU1c2NmTTBUSHdvSFNCaVlTY1l6U3FVS1NrcUgxSndKNW9oUDBBaERJbkJ2MGFoUFNRVTJBcURjNUg4R21TNHB3UUhEVDhFN3h3V3V4a3hpSHNZcnBCa0F4RTJJMGNhak5sVjZlSV92N3c5alV5TXVrTjFXQ2o5c29GcExCeDMtanNIVVhqMVd5M2ZpV09GSnd3aWlPaUZUV09xek11dkk2SHNiUjR5OXRGM0ZvX1R3dk0wa0lZSlBTZndTbDVscHJjd19FTkNTbnF2TS1IZ1BRTWdaVUVDMGYza21PX29TT3Y5ZmRvNlg4UlpEUUl3X2FWekJaS3hEcmVGajQzLWpRX1Rycy04ZGdPakxJX0pTVndRSWtGQ0FyTjUxM0J3V0g0YklkbjlxRG9BWWxXRmR2TzBDbnA0U0JzZkFCXzlPUWV0WHBaWTRrMGNxZmhDN0NiS1J1cllWQmp3Y01TMWlUQjROd1JKWGtvY3JUekQ0ZHMyLWJNclE5U2dpTjZEZmgwVU5vdjdUUXkxTWN5Zk9HT2g1blE0allleWd0WWRhcEJ6Tk1zZXRnZU0ySDJV?oc=5"
+        }
+      ],
+      "query": "اعتلال عضلة القلب"
+    },
+    {
+      "id": "d79c1a7d0b6c",
+      "title": "تشارك شركة Grab في فعالية تحويل المركبات إلى كهربائية، حيث تدعم السائقين في التحول إلى المركبات الكهربائية. - Vietnam.vn",
+      "published": "2026-12-17T11:53:52+00:00",
+      "summary": "تشارك شركة Grab في فعالية تحويل المركبات إلى كهربائية، حيث تدعم السائقين في التحول إلى المركبات الكهربائية.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQklhZ0JDUXY0cmxUM2pMNzRCVjhTdkJlQktrNVQ4TFFDbFZ2a0VQTjR5VW94VHAtblVJaV9aZGNhYk9CWVhIM0lPcUczUGwyNk8zTjFiTGdNaDktMnR0VjVmc2tnd1A1M0k1X08ya3hoRVgxVmhBQUdGQTE0ZXRVU18xSjJYS2dTbk94SnVXY3VFeWJoSTBFbndSQ3Ztdw?oc=5"
+        }
+      ],
+      "query": "اعتلال عضلة القلب الضخامي"
+    },
+    {
+      "id": "70166b2cf994",
+      "title": "7 أسباب صحية رئيسية تقود لنوبات الإغماء المفاجئ وتستدعي التدخل الطبي - https://capsulah.com/",
+      "published": "2026-12-16T14:30:00+00:00",
+      "summary": "7 أسباب صحية رئيسية تقود لنوبات الإغماء المفاجئ وتستدعي التدخل الطبي&nbsp;&nbsp;https://capsulah.com/",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9oeDJ1bFVBRHlkMllUVUZldjE5UnlTbTRsT2lCME81ZkhHWDhsaG5NMXU2U0NjekxwcFVmc3FRYTlBdjdr?oc=5"
+        }
+      ],
+      "query": "اعتلال عضلة القلب الضخامي"
+    },
+    {
+      "id": "84e27de91781",
+      "title": "10 تطورات بحثية من مايو كلينك تغيّر طريقة الكشف عن الأمراض وعلاجها | Newswise - Newswise",
+      "published": "2026-12-16T03:30:00+00:00",
+      "summary": "10 تطورات بحثية من مايو كلينك تغيّر طريقة الكشف عن الأمراض وعلاجها | Newswise&nbsp;&nbsp;Newswise",
+      "sources": [
+        {
+          "name": "Newswise",
+          "link": "https://news.google.com/rss/articles/CBMigwRBVV95cUxNSWdsTlZKaFphel95SUtRbkd4NThVejRPUEpGT01CcElRaXNaeFhieWJPSTgtaDZyQVZJU1Q1RnNXbUhNWmg4R0hxUHhiVm1WZk1UdmlRYmdMeTFlc3JMaTRELTN3MWNUc0tiR0JpQXVnQTY2SHZKU29tZ2xWRHVCaEdmRkhsRnNHTFp5aEZvcHVoSUVKaWdsWWczV05mVU5BbVo4U2ZMTmVpTmpsYVh2aGVZYzB2a05GZERfcmwzSHF5dVZpZnhQWE5ZN3VqOUw0bFdrVG1TZllQVkF4dHVWSXlnT0RwTnpBb1ZyR1A5TGRZSXc0ZGdYcmV0QnFHZnN1ZnktQjBhWWMxNGR5NEZUanNCeTZqZWY0LXBpaE4xeUpmRG1DVzM1cGlYeGJmU1dLYTRUS0staFlWY2kyY3lsaGFVRDg3RWw4TzFNbTI2ZTljbl8wTWRNOTJhckYxM254ZFNTaWFzMkR5OHF0ZGh1M21kbTVUV21xd1E0NVhIdGNsR0lHOXpnaWFpOFR3RU1EM1B1MENpR2VJdG1qeWtZOEVLa1R0Y09wYXVBN0E0YzR2b2YySWtwcWN5TnJieFNhc0xHb2R5S2FCYm4xUUVmMGJpSjZmbVBMdEw3b251aWE3dVFneVpDdWl5bGJFN2VZYmVJd2pCdmlEQ1pTRjlOaXJsUdIBgwRBVV95cUxNSWdsTlZKaFphel95SUtRbkd4NThVejRPUEpGT01CcElRaXNaeFhieWJPSTgtaDZyQVZJU1Q1RnNXbUhNWmg4R0hxUHhiVm1WZk1UdmlRYmdMeTFlc3JMaTRELTN3MWNUc0tiR0JpQXVnQTY2SHZKU29tZ2xWRHVCaEdmRkhsRnNHTFp5aEZvcHVoSUVKaWdsWWczV05mVU5BbVo4U2ZMTmVpTmpsYVh2aGVZYzB2a05GZERfcmwzSHF5dVZpZnhQWE5ZN3VqOUw0bFdrVG1TZllQVkF4dHVWSXlnT0RwTnpBb1ZyR1A5TGRZSXc0ZGdYcmV0QnFHZnN1ZnktQjBhWWMxNGR5NEZUanNCeTZqZWY0LXBpaE4xeUpmRG1DVzM1cGlYeGJmU1dLYTRUS0staFlWY2kyY3lsaGFVRDg3RWw4TzFNbTI2ZTljbl8wTWRNOTJhckYxM254ZFNTaWFzMkR5OHF0ZGh1M21kbTVUV21xd1E0NVhIdGNsR0lHOXpnaWFpOFR3RU1EM1B1MENpR2VJdG1qeWtZOEVLa1R0Y09wYXVBN0E0YzR2b2YySWtwcWN5TnJieFNhc0xHb2R5S2FCYm4xUUVmMGJpSjZmbVBMdEw3b251aWE3dVFneVpDdWl5bGJFN2VZYmVJd2pCdmlEQ1pTRjlOaXJsUQ?oc=5"
+        }
+      ],
+      "query": "اعتلال عضلة القلب الضخامي"
+    },
+    {
+      "id": "d2a563fc0c71",
+      "title": "دراسة تكشف محدودية معرفة طلبة الطب في الجامعات الأردنية بالذكاء الاصطناعي | مدار الساعة - مدار الساعة",
+      "published": "2026-12-17T13:49:22+00:00",
+      "summary": "دراسة تكشف محدودية معرفة طلبة الطب في الجامعات الأردنية بالذكاء الاصطناعي | مدار الساعة&nbsp;&nbsp;مدار الساعة",
+      "sources": [
+        {
+          "name": "مدار الساعة",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQTlTQXNWQUhNNlQxVmtQSGk1MFQxU0pGMGFjc3JjLWlldnhYaGpFbjN6RDhtRGRDcHlWY1BXX1UyX0VLc3JLR3QtOUZ2U3N1WTJJUE1SMlctNTNSbDlfMU9vQ2N1MVhuWHEyRjQtanlVVmpCZXFuZVFhbDV2TTMtV1BsWm9DcENKN2xudkVZZFkzTjV1S3Fscm5sN2UtSVB4OWVpVWVQcXNWdW5BRlc1d0RNSnJwQjJqWExaa2owNzEtQ2lYd0ltUmxHUmpaWlRpdHp1Q0ZfVER4d0U3Y29YanJCeEVIV0ZiS0NHQTVKQdIB7wFBVV95cUxPQTlTQXNWQUhNNlQxVmtQSGk1MFQxU0pGMGFjc3JjLWlldnhYaGpFbjN6RDhtRGRDcHlWY1BXX1UyX0VLc3JLR3QtOUZ2U3N1WTJJUE1SMlctNTNSbDlfMU9vQ2N1MVhuWHEyRjQtanlVVmpCZXFuZVFhbDV2TTMtV1BsWm9DcENKN2xudkVZZFkzTjV1S3Fscm5sN2UtSVB4OWVpVWVQcXNWdW5BRlc1d0RNSnJwQjJqWExaa2owNzEtQ2lYd0ltUmxHUmpaWlRpdHp1Q0ZfVER4d0U3Y29YanJCeEVIV0ZiS0NHQTVKQQ?oc=5"
+        }
+      ],
+      "query": "الأخطاء الطبية"
+    },
+    {
+      "id": "e79d26ee6db8",
+      "title": "14 ورقة عمل تناقش المسؤولية الطبية وحقوق المرضى في مؤتمر 'الطب والقانون' - جريدة عمان",
+      "published": "2026-12-16T14:29:13+00:00",
+      "summary": "14 ورقة عمل تناقش المسؤولية الطبية وحقوق المرضى في مؤتمر 'الطب والقانون'&nbsp;&nbsp;جريدة عمان",
+      "sources": [
+        {
+          "name": "جريدة عمان",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE10UFRpYlI2N2VPNXo5OTVkTW5wNU5KQ0JuVGIxZFBuSHQ5TC01aDNZcnVkZmtCcUw1bDVsVlNhX1hOcmF3RFdVQUMtXy1wMU4zRFHSAVZBVV95cUxPdWw1eG93S2ZOVlRxdlp0bk9aMmE2LU5WNGtCX3JQNmMtTjFGYXBOaTQ0dW9waTk0UFdtZVNhVXFiemJMUFJqdmlYT2VHMkxnNXlOdzhGZw?oc=5"
+        }
+      ],
+      "query": "الأخطاء الطبية"
+    },
+    {
+      "id": "22c137302571",
+      "title": "الأخطاء الطبية والوفيات بالمستشفيات .. ماذا يقول القانون؟ - SNRTnews",
+      "published": "2026-12-16T07:13:33+00:00",
+      "summary": "الأخطاء الطبية والوفيات بالمستشفيات .. ماذا يقول القانون؟&nbsp;&nbsp;SNRTnews",
+      "sources": [
+        {
+          "name": "SNRTnews",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nNzlkM0RjSWRjcmkxaVZKT1doZ2UwOUdkZjlOVGs1S1VyYU4yRFZNeHM1X2FnTVhGMHpPRkk3MzlnUGItdlJWeENjRlJMbTg?oc=5"
+        }
+      ],
+      "query": "الأخطاء الطبية"
+    },
+    {
+      "id": "96298e2d128b",
+      "title": "الذكاء الاصطناعي في الصناعة: كيف تحسن السعودية انتاجيتها - صحيفة مال",
+      "published": "2026-12-16T03:52:03+00:00",
+      "summary": "الذكاء الاصطناعي في الصناعة: كيف تحسن السعودية انتاجيتها&nbsp;&nbsp;صحيفة مال",
+      "sources": [
+        {
+          "name": "صحيفة مال",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNazA2TVNXOTJNbHVEaExFOVRRWVZ6dGJZU1AzeWNPR1dlaTNHb3hZNXBmVFNuYmlnSmgxSnQ4eEQ5NjdUOU00VF9zT3ZzQk5tV3Vac3VBVzRQWElScE5ISWgtb1d1NUNQWlNmOS1JQm1DWWx2X3dnTUZWdkg5czBEMGRkOGllbGRsdVBablZLSVN4N1MzYkt6akE0c1pMdjFCUEFRMVpwYnhIUU0wTWpuUnpiUHdvcGgtQldLT2dXYWJPVG9fSy04UVNsN0lRZll5ZTZUc0NVRGhoaFhrbEJDZktxaTdwTzhGdTJodUdSNjdBTGJ3bnBNS1JFWDJTQUllalU5bWs5ajZrSmR3S0ZSY0x6aTZ6Y3gzNWdTQTBQUlhycWdwX3RuLURGc3psYS13S3ItaU9pQ3U2X3FfTVRNVzJUSTRzVkZYSEhEcFhCSQ?oc=5"
+        }
+      ],
+      "query": "الأخطاء الطبية"
+    },
+    {
+      "id": "f8409317e489",
+      "title": "المنظومة الصحية في قطر.. إنجازات نوعية وريادة عالمية نحو مستقبل أكثر صحة واستدامة في 2026 - منصة مشيرب",
+      "published": "2026-12-14T10:01:28+00:00",
+      "summary": "المنظومة الصحية في قطر.. إنجازات نوعية وريادة عالمية نحو مستقبل أكثر صحة واستدامة في 2026&nbsp;&nbsp;منصة مشيرب",
+      "sources": [
+        {
+          "name": "منصة مشيرب",
+          "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQT1BtWjRpQVRESklhYmdnU1pOeURIZXdkMjZfN3dsbU40enB2LUdZU09JTVZJVElzX0QwWWt6MDJOSVVWeVVMLVh6d2FucWNscGVzZnBtb2FrbmdDTVNBYUg2UTFvd1NWRmxHTklES1A0VGlkWGEwclZwUHRGT1c4ZDYtUTM4UWZTRS1lX3BPcEZRalRHVkRnMUx1MUxPcUdWUDN2THJYd3F0SUt2SHIxQVFzUFRkTG52UmdfcW9nNjJEdXF1bS1JYzhQVWlOc25zYmxEU1BtRXU4Z3FSRE9xMS1ySkJkS1Q3QzVPc1NnY1BkZENQZzc0T0daTUlNVWJuRHp6ZDhRWWZpSVFGUlpFcGR3QkN4cVNMb0UyU21LazdiWldDOGEzOUhVaU9LT1BNZHBBcmQ4X1pYY3l5R0V1NkFldEQ4a2J6NEJfYQ?oc=5"
+        }
+      ],
+      "query": "الأخطاء الطبية"
+    },
+    {
+      "id": "1da72c161214",
+      "title": "الكشف على 1854 مواطنًا مجانًا بالشرقية.. وتحويل 12 حالة لإجراء جراحات - فيتو",
+      "published": "2026-12-12T12:29:00+00:00",
+      "summary": "الكشف على 1854 مواطنًا مجانًا بالشرقية.. وتحويل 12 حالة لإجراء جراحات&nbsp;&nbsp;فيتو",
+      "sources": [
+        {
+          "name": "فيتو",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1vWXpMaVNUa0FwbzluWGdsUjdEMmxzR0FORnRzZFNRNjhSbk9GMlM4T1RodU1IRng0T3Q0RXRRS3BhdEk1NHFR?oc=5"
+        }
+      ],
+      "query": "الأخطاء الطبية"
+    },
+    {
+      "id": "9194694b457f",
+      "title": "النائبة نيفين إسكندر تكشف تفاصيل مشروع قانون جديد لتنظيم الصحة الرقمية (تفاصيل) - المصري اليوم",
+      "published": "2026-12-12T10:57:00+00:00",
+      "summary": "النائبة نيفين إسكندر تكشف تفاصيل مشروع قانون جديد لتنظيم الصحة الرقمية (تفاصيل)&nbsp;&nbsp;المصري اليوم",
+      "sources": [
+        {
+          "name": "المصري اليوم",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5SFp0NlpTSU5ER3o2UlJSU0xuaGJ2UTRPVVBUUnpBaUpyR1lZeUhidEZIUUFKRnA2V2R6cld4ZjFaU1R2LTNadE80MnNnMlRsM0ZLSm8ySGlzOGxEaTBR?oc=5"
+        }
+      ],
+      "query": "الأخطاء الطبية"
+    },
+    {
+      "id": "ac9e016c21d5",
+      "title": "أضرار الكلاب الضالة لا تنحصر في العض والسعار طبيب ينبه طفيليات ربما تصيب الكبد والعين والدماغ - صوت المسيحى الحر",
+      "published": "2026-12-16T08:30:18+00:00",
+      "summary": "أضرار الكلاب الضالة لا تنحصر في العض والسعار طبيب ينبه طفيليات ربما تصيب الكبد والعين والدماغ&nbsp;&nbsp;صوت المسيحى الحر",
+      "sources": [
+        {
+          "name": "صوت المسيحى الحر",
+          "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPZEZ0TF9iemRVUmRfNzJReVZ0NmczZ1ZvNWFfQ3MwOVFOWl9ja01Yc2RmaUZlVVdqVDFzY3JJa3dhalg2YUpnMW5HTlhwLUlwYzRNTk9Wd2F0VVFUSERZdjVOci1ZUHZOa09saExxMEtVblg2d01fejZQS2dOZkw1U3U2SmQxcFk5VVNMbG4zVXZMWEEzbjBlaDhzelJsOHZzdzljbl9uaHgwWWpTUW9SeU1DVGN0d2tRNi13NWdhdC1pdkhQd3VjdFB0Vk0zc0JsN05RVXpfMkwxOGEydDdTbkY3a0Z1NHNwVl9ZU3o5SUcwRzAtQVFFOWE4XzBkVnpDMUtCNHpIS010cTdFR0xtanBkVmJWUElJUG9NY241LWY2WUZaVlowYlhXZF9pUGEzQnlybWpzYkljQzd3b0F3UjFLbnRVZFZ1bWJ3?oc=5"
+        }
+      ],
+      "query": "الأكياس المائية"
+    },
+    {
+      "id": "ae4606837309",
+      "title": "مخاطر الكلاب الضالة لا تقتصر على العقر والسعار .. طبيب يُحذر: طفيليات قد تصيب الكبد والعين والمخ - شبكة تواصل الإخبارية",
+      "published": "2026-12-16T01:41:58+00:00",
+      "summary": "مخاطر الكلاب الضالة لا تقتصر على العقر والسعار .. طبيب يُحذر: طفيليات قد تصيب الكبد والعين والمخ&nbsp;&nbsp;شبكة تواصل الإخبارية",
       "sources": [
         {
           "name": "شبكة تواصل الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02VGE3Qk1nRTRiU3gzenBxVkJMWDBzczc3SFF1MkZERTRJN1Bmb0hOVTcySTZUOGdBRlBtbnVlbVREejhaam52dDFyNi1NbEh4MGc0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE93ZFRqZVI5aGRYV3hEYndkRERCQnE0bUdRbldHNEo2M2prVEtKamp6V0c1bjFuVW5pVlMtT0w4MlhUMVgyUmtza0lTN3RFZS1WQlpj?oc=5"
         }
       ],
-      "query": "كوفيد طويل الأمد"
+      "query": "الأكياس المائية"
     },
     {
-      "id": "3463c76fb621",
-      "title": "دراسة أميركية لاختبار فاعلية \"سيماغلوتايد\" في علاج كوفيد طويل الأمد - جريدة الغد",
-      "published": "2026-12-13T22:35:17+00:00",
-      "summary": "دراسة أميركية لاختبار فاعلية \"سيماغلوتايد\" في علاج كوفيد طويل الأمد&nbsp;&nbsp;جريدة الغد",
+      "id": "c18e50a42e66",
+      "title": "إيفا فارما تطلق «ميروجيسيا» لعلاج الألم العصبي - بوابة أخبار اليوم الإلكترونية",
+      "published": "2026-12-15T07:41:15+00:00",
+      "summary": "إيفا فارما تطلق «ميروجيسيا» لعلاج الألم العصبي&nbsp;&nbsp;بوابة أخبار اليوم الإلكترونية",
       "sources": [
         {
-          "name": "جريدة الغد",
-          "link": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxNenJRUHU2RTdhSGExa1l3WmJGdDVjSnhISHJpOXZoeVhabUhSd2FwQWxmVTFrbk5nemNzcDdGcFpxcHQyWjRPejEwX1dXRHNCYm5MNnlGckxNOEptTUlxZzJlRFdkT0dfZnFrSVhFNnlTOTY5d2FEZzYwZkRHR3daS05VQ29EUWFhZHA2WFZKbGp1SDZwRWxwYU9hd2xLOUc0bHBUMWFuUEt5Um42Wk1tMlFpMnRCLTd3WmZzOHRxWG9HNFlhVFhuakVOZl9UTUdqWTFFQjNFalBqLWVFZzhZTVh1TFZtMzVMVi1KaXM1TkQxbUt0bV9pYTFQeE1UNTl6RFBGQVBmWnVQTEtTTW5tOGpXNjRQSENVaUtJQUZnWDVRZFczWnpWcGI4RjdVSE1NTGdpYU1fM0ROT0hWR0txdzM2WThkVFl5ZDByUXN0eU1OVnhQX1l1VmlUbHNOUHVmcVdjRjUySEtVekllS09lZE9NbnRpYy1fXzBpWEllM1pQdWVERFBscC1jLWEzWEJVQW13SnNPTXlmZ3JaSGs4RW90NW1WMHBLS0pNSWpyY1Z5RjdBTGJoaHJTWWxvREQ2QlpMZkhvWHNMVmE5OXQ1SXhjMk4zT01qcUxNbjIyNUZsM0ttM1YySmlmamFYZzh5aHBfd3VvckNyMTBHTHV0Y0hfa0RNX2dPVUZ3X0ZEX1dsd0xuNEVETTJUUmV3LUhzRUtQa2tHU2ZyZmxrWUlwdEcteHdsUW9UazE5YnVGZ2xJenNEazFoNzRXcGZlNmwzc0F1TFgwVE04TlM3UHlsOUh6dTFSMFJIM1ZNSFAzUTItU3YwVGFUdk1HWGNNQlk?oc=5"
+          "name": "بوابة أخبار اليوم الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdklrU3FoRHo4Y1R0VXpRWkRheWhnYXdVd283dmhnRC1qeGFpNEVMc2pKcXNJRDZObTdxaGotYnNBVnZnV211SkRQNmFxd2N0aXdUMVJSSFc1dVZLckJwdmN6elNlZXdFdlJLZG9TeVRQdnl5X0RFcVZyNzVLMUpIZkhQZm5IeTJlRnE2Sk5KOGVVelNFQTRXcFhkcm9QTVd6b0NPMlBhaVlUTk0?oc=5"
         }
       ],
-      "query": "كوفيد طويل الأمد"
+      "query": "الألم العصبي"
     },
     {
-      "id": "baf1bddf4700",
-      "title": "هل يساعد أوزمبيك في علاج تشوش الذهن والإرهاق الناتجين عن كوفيد طويل الأمد؟ تفاصيل صادمة - صدى البلد",
-      "published": "2026-12-13T15:00:00+00:00",
-      "summary": "هل يساعد أوزمبيك في علاج تشوش الذهن والإرهاق الناتجين عن كوفيد طويل الأمد؟ تفاصيل صادمة&nbsp;&nbsp;صدى البلد",
+      "id": "91ecb2faae22",
+      "title": "تألق عربي لافت.. طلاب سلطنة عُمان يحصدون جوائز عالمية في الابتكار وحماية الكوكب بالصين - بوابة أخبار اليوم الإلكترونية",
+      "published": "2026-12-14T12:22:30+00:00",
+      "summary": "تألق عربي لافت.. طلاب سلطنة عُمان يحصدون جوائز عالمية في الابتكار وحماية الكوكب بالصين&nbsp;&nbsp;بوابة أخبار اليوم الإلكترونية",
+      "sources": [
+        {
+          "name": "بوابة أخبار اليوم الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOdlRlM042cFhLNngydFFOek1IRHBrb09ZSm56dEZ6U0JyVVNBeGhuZ3lrYmRJUUFydVUxUDhudGpPM1NkOUtyRXUtRmo5ZW5tMWNzY2Z0SWhBeVJiOGFueGtNdGJaX1VxVjByZldYdXB4cFAxM1lzbVhSZDFZOXl4NkE4MWdWazV5R3VCWFFFQ3dLX1k1NGVrd3MyTi1KazBuX2hSQkJRWjRpUG9rNEF0eTFIdlBZQzRDMDdHV085Z1RyOHV1ZWFCZ3Vpb2FEWGxHLU1tU0FVZkFkVlVGWnQ3Qmd5bndYNGFJLTFEMHhJUWhhMlVYQTV6eW9QVVVESldjMFY2U3VKM3cyMHg5V2ZPem9nVXdOS3l4VjYxSUxpTHR4ZFpaaDVab3NJbVRqZkl5R0t4bWdva0xqZkJmTGVzQWdqTlFDMlpFUWd3TlVfT3lhM2twTGVURzhuSmdpWWNjQUFrcmY3UW12T25jWnkwdg?oc=5"
+        }
+      ],
+      "query": "الألم العصبي"
+    },
+    {
+      "id": "965373791490",
+      "title": "إيفا فارما تطلق ميروجيسيا في مصر لعلاج الألم العصبي بـ4 تركيزات من الميروجابالين - Dawaa News MENA",
+      "published": "2026-12-14T07:13:52+00:00",
+      "summary": "إيفا فارما تطلق ميروجيسيا في مصر لعلاج الألم العصبي بـ4 تركيزات من الميروجابالين&nbsp;&nbsp;Dawaa News MENA",
+      "sources": [
+        {
+          "name": "Dawaa News MENA",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTVtSWY3U1Fjd0pXa2VBTUNZamJ4ZHBKcnhQSFpIWnZsVnFZaEh1ZjN4dU9KZ2llYWJ3VXJlZmFrbzlsUWd1YnRrMWFiOGJMcnRvZTRrcmlRd1c4d1lsWWR2a0hUQ1dKUVVSa09GSWZvSUR5LWlKRFlhNVVjMGd6V2NiVDhhUEh3ZlJiN2VBWHM?oc=5"
+        }
+      ],
+      "query": "الألم العصبي"
+    },
+    {
+      "id": "ea215b287f88",
+      "title": "العالم المصرى الدكتور محمود سلامة: تطوير علاجات لتجديد خلايا القلب ومواجهة السمنة دون خسارة العضلات - جريدة الدستور",
+      "published": "2026-12-10T17:25:10+00:00",
+      "summary": "العالم المصرى الدكتور محمود سلامة: تطوير علاجات لتجديد خلايا القلب ومواجهة السمنة دون خسارة العضلات&nbsp;&nbsp;جريدة الدستور",
+      "sources": [
+        {
+          "name": "جريدة الدستور",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBzX1JXR0tJQVJ3VHN2c3MtQl9LZzlMSzdHVlNybjAxcnY0dmJIemlpQ1phM3A4YWEyV1VRS0lxYUhvc2F6?oc=5"
+        }
+      ],
+      "query": "الألم العصبي"
+    },
+    {
+      "id": "91a41c38197e",
+      "title": "ALIVE ٢٠٢٦ د. إيلي الهاشم - أكاديمية النخيل - MTV Lebanon",
+      "published": "2026-12-13T00:04:33+00:00",
+      "summary": "ALIVE ٢٠٢٦ د. إيلي الهاشم - أكاديمية النخيل&nbsp;&nbsp;MTV Lebanon",
+      "sources": [
+        {
+          "name": "MTV Lebanon",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE11Y3g2SVFtZWsydWFab3NoT0tXMGxuaVIycW5KcTNEZWdrQ3RqZDBQLUZBbW5hR3FQY2hjWkR0SjVXbG1TR3k0WUJVTm9aMHh4ZUxsYTVPbHg0MkhVNFpsMg?oc=5"
+        }
+      ],
+      "query": "الألم العضلي الليفي"
+    },
+    {
+      "id": "ca561ecfb9ef",
+      "title": "التجربة الأمريكية: علاج يوقف تسريب الجلوكوز لدى 88% من مرضى الأورام - https://capsulah.com/",
+      "published": "2026-12-17T11:40:00+00:00",
+      "summary": "التجربة الأمريكية: علاج يوقف تسريب الجلوكوز لدى 88% من مرضى الأورام&nbsp;&nbsp;https://capsulah.com/",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBSaEl0LXltWlYzNm95bG5Demt2empqTllHRGUtenpVOTRRcXRDeWMtTFgxcFJ4elhJMnNkRlpqS3Q1YldK?oc=5"
+        }
+      ],
+      "query": "الأورام الخبيثة"
+    },
+    {
+      "id": "c145c531269f",
+      "title": "طريقة مبتكرة للكشف عن أورام الأمعاء - تليكسبريس - تليكسبريس",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "طريقة مبتكرة للكشف عن أورام الأمعاء - تليكسبريس&nbsp;&nbsp;تليكسبريس",
+      "sources": [
+        {
+          "name": "تليكسبريس",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8tRU9vR1F6d1RqeWQ1bWNSYTZ2MUR2WVBES2pSYnVRMHZpUEJrU3B6Nm5hcFpkMk9iMS1vcVd2Q25vY3p2VzhCYWRzNNIBU0FVX3lxTFBOVVE4NWtRcUxuaV8wQV9NUE5VLUk5OW5WZUxSeWZqbkZ3a3NhWUpubW9NbXctaG1XbkZMRnpuT1N3MXpkc2llSTBvZ2hzTlZvYXlr?oc=5"
+        }
+      ],
+      "query": "الأورام الخبيثة"
+    },
+    {
+      "id": "f7564f3953f3",
+      "title": "مستشفى الدكتور سليمان الحبيب بالقصيم يعيد لطفلة حياتها الطبيعية - جريدة الجزيرة",
+      "published": "2026-12-13T00:51:18+00:00",
+      "summary": "مستشفى الدكتور سليمان الحبيب بالقصيم يعيد لطفلة حياتها الطبيعية&nbsp;&nbsp;جريدة الجزيرة",
+      "sources": [
+        {
+          "name": "جريدة الجزيرة",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAyY0VLd2RTU2tTOXZZVmtCd3ZVLUhkS2dBc3hiMllDUHprOVZtTkJKVC0tWGV6YnpjRGk4d1lvVjZoeWhfekFMcTNnUlJIM2hwcG1YTEE1dUxyd1Rv?oc=5"
+        }
+      ],
+      "query": "الأورام الخبيثة"
+    },
+    {
+      "id": "b9fb9e5bbd41",
+      "title": "بحة الصوت وصعوبة البلع.. أعراض قد تكشف الإصابة بسرطان الغدة الدرقية - بوابة أخبار اليوم الإلكترونية",
+      "published": "2026-12-12T17:32:59+00:00",
+      "summary": "بحة الصوت وصعوبة البلع.. أعراض قد تكشف الإصابة بسرطان الغدة الدرقية&nbsp;&nbsp;بوابة أخبار اليوم الإلكترونية",
+      "sources": [
+        {
+          "name": "بوابة أخبار اليوم الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOc0VVaW1Ndy1aX1Y4MmNQVHVCSWhycTBjZkxzOUNfSXdUemtBOVA4N0ZTajlyNlFxZnpzRVlLQ2RoLTZQV0R3cklkWWxzRWV1VndTMWZjcXZRc2xKRnBheFVnM2d2dy10d1BNY1ZPRGFONHduaTN6cUx6TWZEcjJ6STlENGE1Q0dvNWVPY1dmeThBVkhWQ2FKeHRKWnlTMlFzT0hSNkR5eUlLdW9CVzdqaXBxemdudDFVNE9TMkRNTFVkaG1IdUJpaHJrQmczUkVYbHpZNm9qYXlyNlVPMUVrTGk0Y3MwUzdZVGF4WmV0YnVJZnhDVUdjRmpXQkNWY2ZTRnNweDJLQnNSOXpVNzA2aFJwRG9uSmJKSlMwU3J3UWdZbTdYRHFmVDdSaXM0emx3TmxZdllMbFZlWlVET05DZlJyQnR0SDBXbGVxUVc5cF9zdENnNG12Y0VFWGtFUzRnOG1jeWxwNnF4dDNJQkVRQg?oc=5"
+        }
+      ],
+      "query": "الأورام الخبيثة"
+    },
+    {
+      "id": "51bfbaf7995e",
+      "title": "هل يقتل الامتناع عن الحلويات الخلايا السرطانية؟ - أخبار حياة",
+      "published": "2026-12-12T01:44:05+00:00",
+      "summary": "هل يقتل الامتناع عن الحلويات الخلايا السرطانية؟&nbsp;&nbsp;أخبار حياة",
+      "sources": [
+        {
+          "name": "أخبار حياة",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQNHltZVl3RzBrSl82ZU81WktuNWZGaWpBUFh5U3RteVVRT3FfZXZVb0xJY3hHZ2lBSlpObHVXOHFaU3hpRjNvT1NTZTBxcExXNHVMdmpRSTc5bVJmTnV5clZtNF9FM1ZBVlVOSlBobjJDOEFVRktWM3plaHdjWmszeXNCa09BV3I5dmczZktrQUk1dy1uaEd3aDJHSlE0VVhIZnpBbGxfTmJIcklKVHRpUDNyVkJxRFl0WWlZYzBVbm5LSFpENFBSeFpEdFQ4QmtBNlJ4WTY2dk93d3BWY015UEc1MlduWDh0SGpXWUtNUTZobjFYMnZGc2tRTjY3UkVuYlczZEhNS01qUkdqR2Q1UGZIUlZyRnd4VVNFVHhqRFNySU9zWF9penktSEhwd2d0STdsaGJ4aUFBMVRtZkNhdkdsekFyeUNSRmpuVDBfTQ?oc=5"
+        }
+      ],
+      "query": "الأورام الخبيثة"
+    },
+    {
+      "id": "40c68761722d",
+      "title": "دواء جديد لعلاج السكري يخفض الوزن.. هل ينهي معاناة المرضى مع الحقن؟ - شبكة تواصل الإخبارية",
+      "published": "2026-12-16T06:03:52+00:00",
+      "summary": "دواء جديد لعلاج السكري يخفض الوزن.. هل ينهي معاناة المرضى مع الحقن؟&nbsp;&nbsp;شبكة تواصل الإخبارية",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKWjNuTTlvV3p1WndGcDdEZXM0UVJhSjBLcExpRUFLeHViWno0d1hxUlFGTC1pVXRuQVVpU0ZTWjZWMjJGVVRPeDZpTDZzc1gzUlhB?oc=5"
+        }
+      ],
+      "query": "الأورام الصماء المتعددة"
+    },
+    {
+      "id": "25fcb1554fcc",
+      "title": "دواء جديد للسكري.. هل تنهي الأقراص الحديثة معاناة المرضى مع الحقن؟ - إقرأ نيوز",
+      "published": "2026-12-15T11:02:07+00:00",
+      "summary": "دواء جديد للسكري.. هل تنهي الأقراص الحديثة معاناة المرضى مع الحقن؟&nbsp;&nbsp;إقرأ نيوز",
+      "sources": [
+        {
+          "name": "إقرأ نيوز",
+          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPMGtCMW1JN1Nac1UycUNQVnJZR1hwUEhNV3UxZDE2dGtjejZLWElFdnQ3cnRCVnBDbXBTOVVqX1liRmhFVHhhUy1NMklHcGZ6ZlpidkhPMjdnNTJPYlF4MGNjY3djcmR1WC1WYVk2Zm9QUEdoYS14OExXOTR2VC1idWNkX0FGSEh5M3ZZMXNRNzJmanBqc1VPSHZETEdpMmVMZERheHpKc2hja3JHemVYOU9tT1EyRE1uTXRxTnNrVTFzcHJOSTdleFg1V0JjYWZjSGhWb0JNd3ktNGw0UllHZHZSZ0diRVZGX2YxVlVNVUJuZG1xQVVJZFZsOUdVbHZLUlQtYm5EbVRxSmhYZEdmSmZ3TzRkNVBLS29KS2ZQaFVVUHg4MjFrNGp1MHVKYU9Qd3ZFMDVPSEJmMnJNN0NZaXUxOVBZcXJSVDB1ZllB?oc=5"
+        }
+      ],
+      "query": "الأورام الصماء المتعددة"
+    },
+    {
+      "id": "1e0ce13d91e6",
+      "title": "دواء فموي جديد للسكري يخفف الحقن ويخفض الوزن والسكر - بوابة مولانا",
+      "published": "2026-12-15T11:00:37+00:00",
+      "summary": "دواء فموي جديد للسكري يخفف الحقن ويخفض الوزن والسكر&nbsp;&nbsp;بوابة مولانا",
+      "sources": [
+        {
+          "name": "بوابة مولانا",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5mMGctb0RPWUUxOThoMjAxX1MxQ3dCNlE3bzZIZEVkV2QwaXFvcHFLeXNZdFZDdE9HMjhNR2ozTlVtb3dfSmk1dmRn?oc=5"
+        }
+      ],
+      "query": "الأورام الصماء المتعددة"
+    },
+    {
+      "id": "6eca16781887",
+      "title": "حبوب GLP-1 بدل الحقن.. FDA توافق على علاج جديد للسكرى - اليوم السابع",
+      "published": "2026-12-13T15:01:00+00:00",
+      "summary": "حبوب GLP-1 بدل الحقن.. FDA توافق على علاج جديد للسكرى&nbsp;&nbsp;اليوم السابع",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNSzhWOUllUGxWeU5yQjRHRHRxQVFEaUY4d0c3VUpfN0F5NWZkQTlseEktOElwWFRjV2ppbktXSm1MMm1QR3lHSHNhRzVzLUl5YUM3dXVVLVM5RGNhNHpEVVl3Q3IzMXc0al9GcHlNRTZQQXhUYmYxVkVqV1ZrUjQwc2ZSc2xTbFdiQ0htNWZ6Z3JqWExkSVk5enNkVUlvejVCbFFtUXhRdXFlaDNIMk03d0hzQzhkLWRDQlRxYXhTMmx1WWZrdWNLZ0thTmNwTXZhWXNUbExXcjFDTUtzUE96Z2R2ei1JNTRfSjhndHhOelZQSE5wY2NneXptcWV5NFcwVVAzTzg1bGItaEQzQXBiSk9PcmNPVTJaaTgwTS0tYllPMWFhNTFkN0J2MXNLOWZubmwzNDVmOVdLX3BsSzRzVTd2X1dQR0RyTXh5ZUE3RkXSAcsCQVVfeXFMUHR2eFlZQ2RUZzNITl90bndaWE1ma0RMMDY2QjhsU0N2WEd1Q1NfaWNWY3hNUFViNXBKNkkwTVlRVmxWam0wVG9KY3pCbDZMb1VXVEwtbmV4U2cyT2VoNEFqODk2TDNyQ0ZjWGk1Q29RWllSeEkzbEJoVWh3emM1TGdsYmVTaldJd1lJV1U4aVVYS1ZMeUYteXQ3MnVEMkw2aWU3YUhsajY2QV8wREpydC1kTnc4c1dvQktWci1CYk5zcUhVc0dsandhNU9OS3ptOG9GenNBeHBfREpWdFFPQVZGU3RUbEw2cDd4dTM5TFJfWHN6TlNJVGZlOG5jNjFsZGhRRWtucGp5ZjdRVlpFeGZYaW9jTmo2dVlKY3puNVpCTU5ITHloQnlZa3praUUzZmh0UlB1ZmFzSnQxd2VJSHFsZldIcmFIWC1HRQ?oc=5"
+        }
+      ],
+      "query": "الأورام الصماء المتعددة"
+    },
+    {
+      "id": "e36f027d7c0c",
+      "title": "تلك قائمة بالأدوية.. روسيا تسجل نسخا عامة من أدوية الأورام بتكلفة أقل لعلاج السرطان - https://capsulah.com/",
+      "published": "2026-12-17T11:30:00+00:00",
+      "summary": "تلك قائمة بالأدوية.. روسيا تسجل نسخا عامة من أدوية الأورام بتكلفة أقل لعلاج السرطان&nbsp;&nbsp;https://capsulah.com/",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE91NURPd1VrcDlyM3BmcnZxTU5HUTUyZFhiMkFoSjdoYmF1WTkyUzRxUUdBN25ZbDFXUlZJdUZQOHhkTjlO?oc=5"
+        }
+      ],
+      "query": "الأورام اللمفاوية"
+    },
+    {
+      "id": "7513ef0ef296",
+      "title": "الإمارات للدواء تعتمد أول علاج بالخلايا المناعية المعدلة - الإمارات اليوم",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "الإمارات للدواء تعتمد أول علاج بالخلايا المناعية المعدلة&nbsp;&nbsp;الإمارات اليوم",
+      "sources": [
+        {
+          "name": "الإمارات اليوم",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUWdrT3k4RXRFUUo4S3VmSE0xRGZOWXBzU0ozSG1ISmtmcDNPWGdRRThWQW9GMXV4SEFEMTFhZVlTSU9mZHJHSFItRy1CbzBHRjZJNWs0SmNXcllzZHJYN3hYSHVJYnJmWnU1X1V6QzVIYVVyVTFvSFAwbUVTUkYzbzJJWQ?oc=5"
+        }
+      ],
+      "query": "الأورام اللمفاوية"
+    },
+    {
+      "id": "c81aef92ea95",
+      "title": "\"الإمارات للدواء\" تعتمد أول علاج بالخلايا المناعية المعدلة وراثياً مصنع محلياً في \"أبوظبي للخلايا الجذعية\" - البيان",
+      "published": "2026-12-16T11:51:00+00:00",
+      "summary": "\"الإمارات للدواء\" تعتمد أول علاج بالخلايا المناعية المعدلة وراثياً مصنع محلياً في \"أبوظبي للخلايا الجذعية\"&nbsp;&nbsp;البيان",
+      "sources": [
+        {
+          "name": "البيان",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0dXYyQk5vNE5oVGhVNkhocFFKTFIycGo4MmZaUkxTMjRZWHB1R3pObjIyTlBQSDZJbk9ZLXdWTXU5MVlMVndFbXdCSQ?oc=5"
+        }
+      ],
+      "query": "الأورام اللمفاوية"
+    },
+    {
+      "id": "16bfe95a0304",
+      "title": "توضيح تفاصيل الأدوية الروسية لعلاج السرطان - برس بي",
+      "published": "2026-12-15T07:47:11+00:00",
+      "summary": "توضيح تفاصيل الأدوية الروسية لعلاج السرطان&nbsp;&nbsp;برس بي",
+      "sources": [
+        {
+          "name": "برس بي",
+          "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxNM2VETzZBcW1pcFRlclZMOVgzTDVEOTBJSG1sZDJjVE5ONDhCVER4Vm5rTWd4Z3JYRndxREV5NndCMWY3RTFVZFNEbGFKUGw1Y1ZaMFBSa3MyZFFsY3ltc3RRcUZLV1RvR2NpOEt5a0paNHdtUDZnUE1jWGdoU0xoRUloRjhyQVFCanhVOEw5dkxaTTNLN3EtZC1oekxUVjF3QVhiMjB0MXJnNUttZjJCcFVNQmNwd3RRX2kyMTg1QVVjRlV0TUlMZ3pwal83aDVONGxPVUZBeG82ME0ydHBObnJXREJQdzVBWi03SzdJMUlfTXNremxtQTBEaGZrLUxRYXdoZEl2cHhGRk02a2FJSkNPQ08wX21TN3NTcDAzWXg2bzg5NHdqbU9qQ1hRbGtwX29zMzJhVkE3dV9FUjVaLTF4MWhTQlZzSzJYZXNUWWs4UzdyNmUwcm43N0MxcDVpTEJIdmtQNGFpNXNSMEN0TmZEUkEwM0pGVHRIVXpJNTF3Skw1RF9RVzEtaEc1NFEx0gFeQVVfeXFMTnd4R05hOHVDNDJBSmZHbmxjOEJqaFZZRUVJdDNXNmxwX2NyX25KR01ZYk40bnFxbXBHU2M5M1hRSkZUZ2YxdGxtVG9LQUFPZVNtXzlmdEoyeW5WYjVmZw?oc=5"
+        }
+      ],
+      "query": "الأورام اللمفاوية"
+    },
+    {
+      "id": "1ae9e460a662",
+      "title": "توضيح تفاصيل الأدوية الروسية لعلاج السرطان - جـريـدة الوطن",
+      "published": "2026-12-15T07:36:00+00:00",
+      "summary": "توضيح تفاصيل الأدوية الروسية لعلاج السرطان&nbsp;&nbsp;جـريـدة الوطن",
+      "sources": [
+        {
+          "name": "جـريـدة الوطن",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE11SThOdEprb0FOOHdoX3BBVEQ2bmxEcHltNm15MWFLeVJ6OW55b21ibGJ3dkxlX29VM0pIQVFHeW85RnhvbjIwamVUYXlFSjlBRVZnQ2NlbXJSNDY5LUtiQ0R6bENNc1I5TW56dGl1NGdqLVV0YWdhN0JoZEE?oc=5"
+        }
+      ],
+      "query": "الأورام اللمفاوية"
+    },
+    {
+      "id": "57aee118d44c",
+      "title": "المُستشفى السُّلطاني يدشّن تقنية حديثة لإزالة اللّحميّات والأورام الليفيّة الرحميّة - وكالة الأنباء العمانية (العمانية)",
+      "published": "2026-12-16T12:25:11+00:00",
+      "summary": "المُستشفى السُّلطاني يدشّن تقنية حديثة لإزالة اللّحميّات والأورام الليفيّة الرحميّة&nbsp;&nbsp;وكالة الأنباء العمانية (العمانية)",
+      "sources": [
+        {
+          "name": "وكالة الأنباء العمانية (العمانية)",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kbWF2Y09mb0pQcmItVEpLMjZMdWxIcko0TnlmMEpRci03YlpoYkhtbDIwZEZvSmY0bnJyR2NVMWNyVXhmUFlYcHBaX3RSYlhORUNsVTljZmJpcTN5VFE?oc=5"
+        }
+      ],
+      "query": "الأورام الليفية"
+    },
+    {
+      "id": "38a013584785",
+      "title": "كانت المرأة البالغة من العمر 47 عامًا تعاني من ورم ليفي رحمي يزن ما يقرب من 5 كيلوغرامات. - Vietnam.vn",
+      "published": "2026-12-16T09:38:36+00:00",
+      "summary": "كانت المرأة البالغة من العمر 47 عامًا تعاني من ورم ليفي رحمي يزن ما يقرب من 5 كيلوغرامات.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPeDZrUzBTYUZodmxtLWJaQVJja1d2Ri14NURhNG53WU1IV3ltTHNXM1ppaTFvajNtSDVFQXg0UU5DMGRUdnhmd01NbF9QNGI0R0pOWDEtS0dEY0RBeDUzcXFoMzdzSzM0NGNzZFlkU1I3SjBiSXNHTXY1QzdQaUhBZXpDaVN0TzNHd2c?oc=5"
+        }
+      ],
+      "query": "الأورام الليفية"
+    },
+    {
+      "id": "64c89044e632",
+      "title": "تنظير الرحم لتشخيص النزيف الرحمي غير الطبيعي بدقة عالية - annahar.com",
+      "published": "2026-12-15T06:52:00+00:00",
+      "summary": "تنظير الرحم لتشخيص النزيف الرحمي غير الطبيعي بدقة عالية&nbsp;&nbsp;annahar.com",
+      "sources": [
+        {
+          "name": "annahar.com",
+          "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNb0tFNi1FNmZURkFlZVYwOXI1dThSX3lseG8yaDk0ejNKLVc5dm9CdFZpU293S1dyUGNxNGFvVWNUSEtQbEpkRVpOeXRpa2QzSFU3NDNOWUVlcUJzYWlIYXhDVVhaLXN1X3pyMTU0Vy1hX0V1TUpFbFY0OFFqSFRiampJSjZ0U0YyRXAtLWpueUFGbG1NcTdTQkNHcmluTWlDQWNwRGc3Vkl4Rk00QXg0TTdMSXJZMW0yQlp4dXN3d3VjS29KdUdqTlpxaXdiMzdVTkUzVDIyUWdySVhYMi1Fd214SE56ZHJmcUFnY3pPYUtpcGo0ZWFsQ1JMNmpiSTdWWWxHMW43dlp5dk92TmhRdUx6ZUFEeS1YTVJJSDh3YWRhemoyWi1iak1wWTF3cEl3YlV0VmtTa0VpV3d6aGY3d2VMUm1tRVN4NFh2TlRfbmx4QjNLbnVjUkYzbi1yY1IzdDdodktWdW5HYjl3ZFE3dG5wb2lpMWZadXZIVHpwN3V4ajc2RWRXVWM0THV4cEI2YTV1ZFJKNDdWTFFiYVVXZG9lVllvSjc0clNWV3loMExmcXBJSkV1SFNSV3VmLWJ1Q0Rn?oc=5"
+        }
+      ],
+      "query": "الأورام الليفية"
+    },
+    {
+      "id": "bf83bcc2033c",
+      "title": "أخبار التوك شو| الخارجية تحذر من استهداف السودان من الجبهة الشرقية.. وأحمد موسى يرفض مقارنة مصر بالدول الصغيرة - إقرأ نيوز",
+      "published": "2026-12-14T06:02:07+00:00",
+      "summary": "أخبار التوك شو| الخارجية تحذر من استهداف السودان من الجبهة الشرقية.. وأحمد موسى يرفض مقارنة مصر بالدول الصغيرة&nbsp;&nbsp;إقرأ نيوز",
+      "sources": [
+        {
+          "name": "إقرأ نيوز",
+          "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOSzRHZnkzRDZURWdZS0JZTFdIb0VxUmI2dVVCSUsxS0dJUmI0dm9DWlJUaUNXR3ZlZXE1TE1yY0dsTmRwME04X0s5RkVEY1RhMFdVMkg5NU1DZWNDd3l4Qi04bDdsNXBwUWtIdmV0NWJrNXFCdmZ5dkd4eEJCWXpCbEdJaXo1dk9KekkxUUVkR1RHX1c2emZYb2VmaVZZOUtRR0hkTEU2TjFyNU5ubUdQY3RTSWxQVUdSVDdCODI3UllsZDJ3eExYMzhCanN4U01NMWp2Ty0xeTBMTFJ6ZE95QUpDUjVvLXRhWXBBQTZzVXU4VEJBTlgwVGszSTBya2U4SnRScFdGUlFYQnpvY0VHT1NnRnRHb1ZwLS1BUjVoaGpGQmMwQnNiYXpuSENNQUNxelpoUHZmY3ZSMGpHaDJkOWdHVVhYeDM4bTdFbXRB?oc=5"
+        }
+      ],
+      "query": "الأورام الليفية"
+    },
+    {
+      "id": "1e8e861ead41",
+      "title": "الخارجية تحذر من تهديد السودان.. وتشغيل تجريبي لحديقة الحيوان في 2027 - بوابة مولانا",
+      "published": "2026-12-14T06:01:19+00:00",
+      "summary": "الخارجية تحذر من تهديد السودان.. وتشغيل تجريبي لحديقة الحيوان في 2027&nbsp;&nbsp;بوابة مولانا",
+      "sources": [
+        {
+          "name": "بوابة مولانا",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JS05pM1Y3QTJzbExNSXlfd2tCal9WYVJJclF3TXFUZHgtMVRsWHFtTk83d0ZJaHhjWk1FWF9iOHYyTTVabTI1b25n?oc=5"
+        }
+      ],
+      "query": "الأورام الليفية"
+    },
+    {
+      "id": "b8c0d5490465",
+      "title": "أقل من 25% من تكلفة الخارج.. أستاذ جراحة يكشف تكلفة الروبوت في مصر - صدى البلد",
+      "published": "2026-12-13T20:41:00+00:00",
+      "summary": "أقل من 25% من تكلفة الخارج.. أستاذ جراحة يكشف تكلفة الروبوت في مصر&nbsp;&nbsp;صدى البلد",
       "sources": [
         {
           "name": "صدى البلد",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pa19sUlpETUJyTmxObnFic3psNldaZmE0YkU1cHFzZHRCbjh1am9CSE9LbHJvREljRUVzREdjby05bG00ekhZ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9rcEtxbjRmNVZYdi1aT3dZZ3huZjJSVU5HUHNXVV9TZl9SMFRDUnZ6ZGhnSEVQeTFndHdaUlVDRE5IUk5nNVFj?oc=5"
         }
       ],
-      "query": "كوفيد طويل الأمد"
+      "query": "الأورام الليفية"
     },
     {
-      "id": "b2bd3adbcd59",
-      "title": "المستشفى السلطاني في مسقط يقلّص انتظار فحص الأورام إلى يوم واحد فقط - https://capsulah.com/",
-      "published": "2026-12-13T15:15:00+00:00",
-      "summary": "المستشفى السلطاني في مسقط يقلّص انتظار فحص الأورام إلى يوم واحد فقط&nbsp;&nbsp;https://capsulah.com/",
+      "id": "36e65a8179dc",
+      "title": "تعافي ثنائي برشلونة من الإصابة قبل موقعة ريال سوسيداد - 365Scores",
+      "published": "2026-12-17T16:28:55+00:00",
+      "summary": "تعافي ثنائي برشلونة من الإصابة قبل موقعة ريال سوسيداد&nbsp;&nbsp;365Scores",
       "sources": [
         {
-          "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5SRnpXWkNrcnJJcnh2eHc5djVfVHJaNVVrVjZudC1za0FTUmlicTFLblFrSmFpLXNNYllLZDAwZThZVjli?oc=5"
+          "name": "365Scores",
+          "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNM3ZJUmVPYWhBTjFEVXVxeldKVnBlT1p6QVRmRkp6MVZpdVhaVG1qSEQ1UGY5VzBaSDlnRW90OEppY25BNXNUc0xGNjNDZDJ3Wm5qWTBpRlB3Si01X1dkMjI2R2VhTTc2WGJNZ1FfLXBQOGVodi1abURRc2dTeFJhTjFVNTBqaWRER2M4RURDV3Q3RUdZNFNaWGsyam1sb2hVTXY5QWF1MlFvWnY0YTBJUXM3RFZRUlRqNHFHMkowNHYwQU5WYnJhQW1ONklMcWtycXE0d2JscXhLalhRVjdjOWtsQ1lyY3hNbGxzeEZ1WlVjSGU3Yk1IQ19DNS1DbkdfbTRzaXA4NTJ2Q3F5QVR1cWI2MGFWNWt1UUFaZTV0STIxRVBfbGNvX0I3SHNER3h6UWh1NUhzMW9HOFM0YjdWbFprOGt6MEJQSGt3RWVIazRkYkhtQWlPNkdMWTNuWTg?oc=5"
         }
       ],
-      "query": "لمفوما الخلايا الوشاحية"
+      "query": "الإصابة"
     },
     {
-      "id": "7fe26ff11d9f",
-      "title": "\"نوبكو\" تستعد لتوريد أجهزة تحليل لمشروع العلاج الجيني بالرياض - https://capsulah.com/",
-      "published": "2026-12-13T13:49:00+00:00",
-      "summary": "\"نوبكو\" تستعد لتوريد أجهزة تحليل لمشروع العلاج الجيني بالرياض&nbsp;&nbsp;https://capsulah.com/",
+      "id": "c3a2f4c8e551",
+      "title": "برشلونة يستعيد بيدري بعد تعافيه من الإصابة - الشرق رياضة",
+      "published": "2026-12-17T14:33:39+00:00",
+      "summary": "برشلونة يستعيد بيدري بعد تعافيه من الإصابة&nbsp;&nbsp;الشرق رياضة",
       "sources": [
         {
-          "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1QU2I2T0NNTWJOVHcxS3REMmJkQ0N4em0zM3JuRDJfblQwbmJGVTVibzNYcngtcXgxTjRVdUVWSEdJX05F?oc=5"
+          "name": "الشرق رياضة",
+          "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQRmdQRF9lZXNMUHFOZGNieWozbkFnQ2taSEJYdTU0aUhwNnlMMElwTXBKOFY2bFVpRTVXUkdfNWxPU0o5QTR0dURrYnpBNDM1TXRLSlhzc08wbVpLeDJtTmxQUW9sbm13T1ZvdnpaZDZPdmtXd2RsY1o3Y1c4alkzbzhLMVRTcng1M28zbzhab0dSMThpeHdkSXNhM3JuLTlIcXpxSHdKWk9jTHNPcTB4eThFczhuVWJQWEI2Z0NQdWx0RE1ZU09kZTdqeEdfcmZHZGlaUzJlMkxjNnRiRHcyeVVtYl96WVF1ZEE4Q0RBai1TV3pJRlJVLXZGVFhLekpMREZhYlI2RnNKeXBtUUtHanBhN1lwU0NYSExoVkMwWnlQTEt0OVpHNEM2Q3RxbVpfeFpKOFVHNG84aHBPV3NSeUVWQVZGV29uX3JSano4a3E3R2lxMFRZcEV3NDFxNEduZEVjajNnTGw0WEtqRUxJS2FBWnZEM0MtaVptMkVB?oc=5"
         }
       ],
-      "query": "لمفوما الخلايا الوشاحية"
+      "query": "الإصابة"
     },
     {
-      "id": "3dd45a24098f",
-      "title": "خريطة جزيئية بالذكاء الاصطناعي تكشف مخابئ خلايا مناعية تعيد الإكزيما والصدفية - https://capsulah.com/",
-      "published": "2026-12-13T13:30:00+00:00",
-      "summary": "خريطة جزيئية بالذكاء الاصطناعي تكشف مخابئ خلايا مناعية تعيد الإكزيما والصدفية&nbsp;&nbsp;https://capsulah.com/",
+      "id": "a69f919a26e3",
+      "title": "تطورات إصابة محمد صلاح.. فحوصات جديدة في إنجلترا ومخاوف من غياب طويل - اليوم السابع",
+      "published": "2026-12-17T14:30:00+00:00",
+      "summary": "تطورات إصابة محمد صلاح.. فحوصات جديدة في إنجلترا ومخاوف من غياب طويل&nbsp;&nbsp;اليوم السابع",
       "sources": [
         {
-          "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE02cHd0bXNvT0hwemdSLUtYb2gxLUVjN09hTi1FMGhWV0ZWQ25Sb0lRVW9DY1NLTGVibW1zUnhQWXJ0VjM0?oc=5"
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxNQkhZQU5qaTdxVWxTQnlzS3phTWJpZktMYVFpMzlXOS1UNDhfRWZSQXZodHRtVm10NmgyZFJVQllMLUl1aDBvMFFGeVRodVRlMnMySlRCRGlnYzZwWnpCQ01ZeUhrT2hCZnVzZFY1VkNCd3pfa0FVQ1BaLVpzdDc2cENPSWt4WmpUSWhsa1RiaU1zYng3NDBUZk4ySUNuS1hiY09kMzJua3d5SDhwZ2hRQ1VHUUpJVnRWRHcyTnpTOEdHbm1mb3doM2EyS1dQN1RPUWdPbW4tRUc4S0duUnhOSkU1R3Y4MDBtMGsxM2gyTm5PZXdqaEQzN0pWMEpMSEdjOUE5RlA1Ul9Fb1NpZU5QcFlYcHhma3JMWG13TG10UVdzci0weUtQWERFTTJ1TUIwczl1aXQyeXdVV2Y0LVZ3QzBMTzVyaWFQQlkydEtfa283Vm16Q3RHOFU5U0FLSkhMalZQVHo4NXN1UDVvdFM2TDJud1JiUzl3cEN0bzZ4eHNxU2N4OTBGdGprdkZxREJKMll4YzN6RW5UZ1lNQV9mdmx1dV9YVW5vZ0huT25zWTZmLVE5ZFBDSi1tYXU2bWJtVHk3UDlLUmJmRWhmeUtrUkFXQjEzVlpwTHMtWW5PMNIB2gNBVV95cUxNVENrMU5XdldpVk9xRnlYSlFuUmM4cEF2QVZSbS03Z2ZuQzN4b0M0VmZqY3RNNzVqR3I4bTh4X2tqTVBpM1E0b2JOMGt2OExDQXV0b3VBYWdaUE10SkgxWUxwZS1KZWRaQW0xNFNWem9UNGlNdWRyU1R3Rk5RMDJmZmQtZEtWM2ZtUDhzWk5uNnhVRHRUdHNjWVdhdzhsTnY4eV8xV3dhWTdXQXI4bmlGdjVXbEVWVDVsQThKNHNDdEtfblpWelJpazJxbDNjOFk1RnpKSmoyZG1kdVI1S0ExOWFiN2VsYjE3TS1jVy1iTUczeXhtMHFzamlkOGtnZmhmY2pKQXNoSXgwVjdRQ1ZkbDZibzRkLVctSk9BUnVoamE1aHZ4VVN4VjJmUHhMcnY1allZdkRnZldMNFNSOGlUMXVodF9uWDdXcEphVHB5VWVlTk5veG56ZjY0YlVCS3dZTW5GWm11cVA1VjlUMDlBc25UWkQ1emV1MzNZR0c4LWh3M3k2SVdMRmlZVTNSbFFDQjZTazhVWXFTa0FaZ3JsOEFHRmM0X1ZvTTN2djhOXzhNU3k0N0w3eVRMc3pvRHk3WkthOGVZWEV4ZmsyWXdmXzl3NGI3c3NWaGc?oc=5"
         }
       ],
-      "query": "لمفوما الخلايا الوشاحية"
+      "query": "الإصابة"
     },
     {
-      "id": "edf03f81b2a6",
-      "title": "تشخيص الورم النقوي قبل الخمسين لدى 78 مريضاً في مستشفيات سعودية - https://capsulah.com/",
-      "published": "2026-12-13T13:20:00+00:00",
-      "summary": "تشخيص الورم النقوي قبل الخمسين لدى 78 مريضاً في مستشفيات سعودية&nbsp;&nbsp;https://capsulah.com/",
+      "id": "51a0df5cd29f",
+      "title": "دراسة تكشف.. تناول هذه الأطعمة قد يقلل خطر الإصابة بدهون الكبد وسرطانه - شبكة تواصل الإخبارية",
+      "published": "2026-12-17T14:23:40+00:00",
+      "summary": "دراسة تكشف.. تناول هذه الأطعمة قد يقلل خطر الإصابة بدهون الكبد وسرطانه&nbsp;&nbsp;شبكة تواصل الإخبارية",
       "sources": [
         {
-          "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBvZTkzMy15VUxUY3JXRFhlNXU1ZG9kb2JnN3Z6bWhreTJ4Q3lhMEVVYjFZUE1aUHBfamlSbXZCUXdObGc0?oc=5"
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CV3RGWjBjcnBNYmJsOGxpMEtfUkdtc0YtYW9wUjl0WGd2ajdxRXNXb240emk1QlA5VEU4SFFULWpzaFQ4enhoWHg5TVE4Sk54UFlZ?oc=5"
         }
       ],
-      "query": "لمفوما الخلايا الوشاحية"
+      "query": "الإصابة"
     },
     {
-      "id": "df546d013628",
-      "title": "وزير صحة كويتي أسبق يحذر من غرور الجراحين وتأثيره السلبي داخل غرف العمليات - https://capsulah.com/",
-      "published": "2026-12-13T11:55:00+00:00",
-      "summary": "وزير صحة كويتي أسبق يحذر من غرور الجراحين وتأثيره السلبي داخل غرف العمليات&nbsp;&nbsp;https://capsulah.com/",
+      "id": "7d5624b07ff3",
+      "title": "خضع لجراحة جديدة.. أسينسيو يتعرض لانتكاسة بعد عودته من الإصابة - يلاكورة",
+      "published": "2026-12-17T14:08:00+00:00",
+      "summary": "خضع لجراحة جديدة.. أسينسيو يتعرض لانتكاسة بعد عودته من الإصابة&nbsp;&nbsp;يلاكورة",
       "sources": [
         {
-          "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1HdDFwUHFhZms5QnJPaEprSld3RUREeHJQRTg0LWtIampPYTlfOEFOeFJ1OXlWMXM4MHFFNE85NUgtWlRv?oc=5"
+          "name": "يلاكورة",
+          "link": "https://news.google.com/rss/articles/CBMihARBVV95cUxQU1JVaDhDTmllSnpGYms4ZGNTai1LQ3AxSWN5cWRid0l3QkxOanU5UUltcVFXM1BpbDNJQnRvUkFhOElXSGktUUc3SnE4aWpCTkZHbEo1aUdDYTVFMXpPUDd0eWNidzRCanc4RHAydmNEa0tnM3lZdE9iUEFkU0pJNnRUSjcySzRBUUhrLUJ4cEdPSWNZbW1qbVI4d3FHczhsblBkSzI4TjJyQ0JuMmRhVXFfd2ZjUTd3U3Y4VEd0N0RyXzBMTFJWWm82VEFJVGJ3UGsyTDA0ZVRCQXlTQ3dELTlBMmZOYzFoSWhRbHlhQmlJQkpTcFYwTXRCUFFCbXJiLWdlMHZ6MmVaNWJXcGZGNXRNb1lJdzFwTkZENzBVQ0JCU0N3bTl2M3Y0dEozRHV2bVF1V0FWU2RXVEFVVVJZRExZR1ZQMHVvYktsLXFUNDgzek96V1VQTU5Sb3pCbUsyaTVWWUxqQWJGejM3TVg1M2o5UXI2WWJRTjYyYk9jdWdfSnJHVVJDTGdVOFZrSjF0Unh1Q0VfUWdoc0x5ZVJmenJDYk50NmRrMVEzTGNiRi1PNWJlM2N6LWY5a2JOM2hmZWN2M1NPRzd3TG9lRTFRRHVDMmljZjV2bmUteUd0bElSNnlYTTVTNHNMN3FlVFdwQVRjOUZTTXBDSzRNRk4tdl9tQ0rSAYoEQVVfeXFMT3pKUkZ2RktweTdCZzk4OEgwaW9IeTRtUms0V3pwZk1RUG0yYmlHMHVTWkt5UzExemlIVnJWMjJmbGRwa2RrQm4yV0Z0WlhxSUg3dG16cEJkTkFRUjRCZndEQmVuUjBqQ040eDF5ZlZNOWowOVpnSnlGdHdpQTVFMXJyeHNPRzVrMzhqSTBVbkhmQUNUTXBlNG0tT1oxck5ITkJScC1IWW9lMnJqTi10LS0zb0ZGSmVWUWZTOF9FQzM1aUZVaGVRUlVwX0VTZ3NWd0VoYTNsTTNwSHVOR3RKT0NMZXBuZ1N2ZTA3dGpRM0RwNTZ0R21zTi1RUkcxX292Z3pkQ2pSMmNIRi11NW45S3RCUjRjd0dSSi0xUDJsSHV0dFQxaG1xbnl4S3FJdTA0OWN6VU9za0hjUnlfcjNxb0tiRkl1QmlqUUplRVB1Qy1vUDd5c2NnVWFNdWI0QXlBa3ZNZ093c2JkOGVTa002TjMya3JpbVc5Z2JUUzNzcGxhcXdKSE1uRldtSl9FOW1zbHhPWjFBU0Rfdy01eVhGbWlJb0JmWW9qb09aSklBbjRjRzI4U29zT2tWUEdtdjFreWhRYXdSdzZjLUR2enFUZGdzcTZwN0psX2lJMlh2WFFqY1NsQkVYSEV4TmtoR2VCZVg4dUFKUlp4T2l5S2pqVEtuY2JDZ1A4YjR3?oc=5"
         }
       ],
-      "query": "لمفوما الخلايا الوشاحية"
+      "query": "الإصابة"
     },
     {
-      "id": "f778e239a53c",
-      "title": "علاج مناعي للورم النقوي يحقق استجابة لدى 26 من 27 مريضاً - https://capsulah.com/",
-      "published": "2026-12-13T11:40:00+00:00",
-      "summary": "علاج مناعي للورم النقوي يحقق استجابة لدى 26 من 27 مريضاً&nbsp;&nbsp;https://capsulah.com/",
+      "id": "05357cb0bb2f",
+      "title": "اختبار دم جديد للكشف المبكر عن مؤشرات الإصابة بالسرطان قبل ظهور الأعراض.. التفاصيل - مجلة سيدتي",
+      "published": "2026-12-17T14:07:30+00:00",
+      "summary": "اختبار دم جديد للكشف المبكر عن مؤشرات الإصابة بالسرطان قبل ظهور الأعراض.. التفاصيل&nbsp;&nbsp;مجلة سيدتي",
       "sources": [
         {
-          "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE05ZlpTTmkyb3Z0TGtBSXBfTVEweVRUSGJJVkJEZk9BcDNCYUY5bXpJaDBSNElvVmVuUjlXR2F5czlFUEhK?oc=5"
+          "name": "مجلة سيدتي",
+          "link": "https://news.google.com/rss/articles/CBMimwVBVV95cUxOZkg5UVppc2lRMUR4c0RxVHBVeTNORHRqaVlSNGphUXJNSDNMN0ZXbzI3WFhteVFYUnE0WFpCTHljczcwRmIzS2huUzBhUFBGMEtDWTFGcVJIOTVtNGtjX0NkY0ZSQ1RNWVp2Ni1zV1JjN1VMVG12RWRrZUhodWNlZEh1WUxQTlQ2TmZjdWgtUnphcHNFUE5SREo5RDFqMjdFZXJ1SXNJUG1MLThvczlkMmRJOWY3eS1IUFNhcXhaOWdMRGhtWDVKSlo5bW5MeW5nS3JteXQzdk9pbVl1M2wxck40REt6ZzZfQ1ZFbkhjeG1POWtuU2dTWG5meERtb3NIbE9XVzg1TjNlTW5GbDRhY2Zva1FiQlRDc3RCSUZ0V0xSMVgwd2UtanV5OUl5bDJYTHdpNXNFNjk3cjFSdUFzT3dPQVF3cl91YUJJeTYzeVZkbWxXV19pVmRpU2dGb1poMl9WcTUwR2cyRU9peHZzQVRrTlJ5czA4ZmE5YXBOWVdFVHlRaWFpVkxLVWlldFlYb2tvT2FydWNER0tRN3doT0JJa2lQWXpqczQwZTBIWXl4OFM1bHE5MVNPUG9CM1ZFdWEyZ2IzX0pVSDZEbEJJRWZELXFPcTJlVjE4cWFOamN1WEZBaWdKY2tubWxpVko2OXhwUXR3RVZoMDVqYTlhWGlYZ0tweGFNTksyQ21aRWNCMEFZYjBnZW1QQVJxdzdvaEp2TE9fQ2VIZVFDanJ6amotczk5enJGbkQxeTR3UVRRMlN0QUVCZE9YRWoyVkxkZ0UzMFhLN2s5X2laXzFHQ1JUVUZRenhsbUlxN1lMa2lSQ2EyaTNBYk9HZm8wSmNLQXl2bW5TZ2E4UDF2T21kcnlsc0pUbDRzUDU0?oc=5"
         }
       ],
-      "query": "لمفوما الخلايا الوشاحية"
+      "query": "الإصابة"
     },
     {
-      "id": "5032296eba26",
-      "title": "علاج خلوي تجريبي يظهر فعالية كبيرة لدى مرضى لمفوما في تجربة سريرية - https://capsulah.com/",
-      "published": "2026-12-13T11:15:00+00:00",
-      "summary": "علاج خلوي تجريبي يظهر فعالية كبيرة لدى مرضى لمفوما في تجربة سريرية&nbsp;&nbsp;https://capsulah.com/",
+      "id": "0a6a0f4444d6",
+      "title": "رفقة ابنته \"كيان\".. أول ظهور لمحمد صلاح بعد الإصابة مع طرابزون (صورة) - إرم نيوز",
+      "published": "2026-12-17T13:52:22+00:00",
+      "summary": "رفقة ابنته \"كيان\".. أول ظهور لمحمد صلاح بعد الإصابة مع طرابزون (صورة)&nbsp;&nbsp;إرم نيوز",
       "sources": [
         {
-          "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBES1VyRFU0R1NjeUdqSXJuZ2JmZmFVdk12RzA0RnRRWlM1YVZGejFJbXJEbGhIR1pvU0pOZUdxaEFGMWI2?oc=5"
+          "name": "إرم نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zVXFKRjE5TWR1Z0NWU3ZldWFkMnZ2OVo3cHZ4WW1HRmY0TW5ORXhpX21xRkhmSUQtdzRNUnE0MzZEQm83WUR1LWpob21PaUU5?oc=5"
         }
       ],
-      "query": "لمفوما الخلايا الوشاحية"
+      "query": "الإصابة"
     },
     {
-      "id": "cdf6d9e14917",
-      "title": "الكثافة النوعية للبول: قيم مرتفعة ومنخفضة وطبيعية - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "الكثافة النوعية للبول: قيم مرتفعة ومنخفضة وطبيعية&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "d7c525df8bd0",
+      "title": "ريال مدريد يفقد هويسن أمام أفيلا بسبب الإصابة - شبكة تواصل الإخبارية",
+      "published": "2026-12-17T13:37:15+00:00",
+      "summary": "ريال مدريد يفقد هويسن أمام أفيلا بسبب الإصابة&nbsp;&nbsp;شبكة تواصل الإخبارية",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YZXlBUkh0X1RIYmd3WWZXdUY0ZGdqUXQ0VnQ2T0FTa05yallNNkVPSWdFTGdCd0U5MllSZUs1TEhKcS1lOXRTOGk1aDJRZm9yUjUw?oc=5"
+        }
+      ],
+      "query": "الإصابة"
+    },
+    {
+      "id": "31e6642aa9e6",
+      "title": "قطاع غزة: تواجه العائلات النازحة الفيضانات وخطر الإصابة بالأمراض في رابع شتاء لها داخل الخيام - www.icrcnewsroom.org",
+      "published": "2026-12-17T13:02:50+00:00",
+      "summary": "قطاع غزة: تواجه العائلات النازحة الفيضانات وخطر الإصابة بالأمراض في رابع شتاء لها داخل الخيام&nbsp;&nbsp;www.icrcnewsroom.org",
+      "sources": [
+        {
+          "name": "www.icrcnewsroom.org",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd1BFRTR0VzFBSnMxekNSZW5GMEZ1U3VuSV9OZVJoMkstaDZJZ1NQb09iMUw3V214amtjSlFpMGJ4UTRaVXRQZWczcG10dU5QbV9BSkx1QjN1SjF5MG1aaDhCdXNxb1pWZnZZMENEVVhnQ3U2NEY2US1yTE0wT3ItM2h3bVRFbVBuQWVQS3pMNGdmX2RvMUZSVHNyWldTS0cybm1LaV83aUZPZUg4ZmczSVZHU3RTN0FnZHE0VFRUWHRBLWw2?oc=5"
+        }
+      ],
+      "query": "الإصابة"
+    },
+    {
+      "id": "02562197116c",
+      "title": "4 فيروسات تتصدر إصابات الشتاء.. كيف تميز بينها ومتى تصبح خطيرة؟ - Masrawy",
+      "published": "2026-12-17T11:04:50+00:00",
+      "summary": "4 فيروسات تتصدر إصابات الشتاء.. كيف تميز بينها ومتى تصبح خطيرة؟&nbsp;&nbsp;Masrawy",
+      "sources": [
+        {
+          "name": "Masrawy",
+          "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxQN1JMT2dCWlUzQmMxSUNMX0JiSDkwSUF5Y01KcW53RHVZSWVUdkVMOUlkNlpBeFRvajlHUjVkQ0pzaEw2TWV2YlRKZjFoX1ZWUXM1b0NXZnRORElTblVjUE5fNkUtUElEd2Jpd0NON0JjSGw1bkkxVmxGNGkxTjhiYkJQN3BKTTRKWVhQdEZJVndLWk83SGlTb1J5Ymp5Nm8zeEdWZHp1Q0xiVGRyTThGaWtTQWYwTUJycGEtYmVxTm1GUzMyX0kzemQ3TmFMSm9vVUpZcmxZYklyclJYcFpvN3lrVktDU1VEME1ENWdoQlpkVlByelo5S0VFRkxITl93TTRoZ0UtNGZJT2tVU2QtaklNLTlycnd1dDllOVRSR1Ezb0xFM3ZnSWpGbXQ1RDVvT2x6VHQzclJGdW1rTHBDTWpHNVMtUmlCdFlaZTVwMjhoRUxIaTlEQmFBYkphTExUOEtpT1hRT0FpTFB3NnBadHpkUVpsd29mbGJ2ckFVSTAxS2pMclNfRzducmtFaUE4ZVRHZFkxY2hQaE1YWFhkLW9qeG9XcmJvRUZpci1BNnhvQnZqMTBZQ1VBazh3bmgtbWxMakQ3MVVoZ3JDUHZpOTNGb3REYURBNzNMUV9Ma1d1MTlXcG1jYVVXUndEaDZILS1qd29RRnQxX2IxMk9aX1oyWTdodlBUenJuaEZB0gGTBEFVX3lxTE9BR3pzclFCSVRBWEx4bkZGVmhHTFh2Sk1YOVJaTzhLOTlqWS1xdDZ4OElVa052OGZJNjhTd3RKNWtRV3dhTEoxbm8tdXRfYzEyNmxDUXJKUmttSTBxRVM1RnVhMzJjbTVwVHEzQjhIU0dkWnFZOHh3YUdkbkV4Mm10ems5QnJmMkRRWVUtRUJOdnZMODZrMWI3Rm5yZXlGdnRFa1dpbWY0bW56MHdCQmYxem1IRDkyOTlZcjQ2a1ZGU1FRRFl1aUhJYlgzVGVETEpia1VnODkyeE1KZUNzakFDcDdsYmpPQXlPTjNxd2xKT3Rtb0tNaGVKdnpwUWp1dHBtZHRLTWRRVDZRYnNwRzBYVlVnay16cTg3SzdNaFVKa0R3Vm1kaVVfMzNHNDcyUTJmWlp6MGcxTEFXM1Y1UnBuVlF3dlZTbk5jU29HTEoyWkp3aFNWZHI1MzR2MnVlZ2NDeEl1VmE5aC12MUl6dTVVa21wd2N0aTZzcjlVSW5UajF0OFh2LUhkQVRoeVRfN00xMS1aeEpjUkhBWmJzQ2Z1ZGFMTEpKLVdRVGRsWjVtRXVTeVpINXpHR2JMUHRWRzhuMGFlbmVwWWxhd2pTQ3l1Wng2U1hYZG9TSHR5cHZwczVtYm91NGo2VHBqLXFfbUZvS21NT3Q2RDlFZzdGWmZ0QzRkM3RaZi15Ym5ndjVEZkNfZw?oc=5"
+        }
+      ],
+      "query": "الإصابة"
+    },
+    {
+      "id": "a41c565305a9",
+      "title": "إنزيم إستيراز الكريات البيض في البول: التهاب بولي أم نتيجة إيجابية كاذبة؟ - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "إنزيم إستيراز الكريات البيض في البول: التهاب بولي أم نتيجة إيجابية كاذبة؟&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
           "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxQQWpob0VJWExjdEJzUUZCcUpyTWkxR3VBNGFodjdLWk9RQjRCRUphcXNmV09ZZUhBbm4xVEtWNTFaZzgxVXY1REV5QjZ4ZUNKeUtCVmFKLXA5LUxERElHTWZGZ09GWVh2WjIxdlNtYlJlT0duX2Ewc3d1bzRsak4tOGtGTUFFLTMwRzdNN0xkSDhsSlNvS3lKU1dqT3RyR3hmTjB2elVIWElKS0ZOY01rczZTUDRySDM2U2dIV1dGVmx6ZHhwd3pDN3luR0l5cmxkNnpxWGRFSFdwNklYRHFydk52Sk9fVE43M1dhMVRsazFxR3RtbnJFTmZxRF95ZEtUVXluR3Qycl8xM0dXXzVWYkRvS2pyR0dpWEJIUEdKazZ3RjZ4QXFoWjlPdXA4MGJpOFRDRXl3dm9ENWxOTEh5Zm5nYWVjcVlNNEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQT1Y5Y1FVc3hBYjNET09yT0NJNEI0Z3lTWnRFUVloQkVPdWloRTZEbUJLTmxpT18tNHJxLWpwbFoxc2taWk1fdTZodzdHblBGOHhpOEpvVlU4UENfbUdqdUMtTWRNb0U0REstOHhSNFYyTi1iMVJOUXZxb0JUWkFyaDVpcnRyREczZzhKZ3VIX1hIbFZRdDJ3N2l0ZmM4Q2FUdnJSMEp3N2hmQ0NteDRJWV9FaVp3RDZ2SmFRZ25aY2RScjg2b0lId25hMDhiNk1sLVVrTDNTQ0hpNUpRVzJJcnlUUlRjVHRNNlllTEFwWkNIbUQ0Z1JVU0E2ZG1PdFpGMk5KZFZ0dG9NT3RBMlJjOFMtTlBuMk5tQkVCT0tDVUdXU2JESlR1NXF6U2lDN0NaOUgzNUtEYWhUb2JSYmFQY05kblYweGZWMHdr?oc=5"
         }
       ],
-      "query": "ما قبل تسمم الحمل"
-    },
-    {
-      "id": "e66524bc78ee",
-      "title": "حسام موافي يُحذر من 3 علامات خطيرة مع الصداع.. متى يصبح مؤشرًا على ارتفاع ضغط المخ؟ - بوابة الأهرام",
-      "published": "2026-12-10T10:33:00+00:00",
-      "summary": "حسام موافي يُحذر من 3 علامات خطيرة مع الصداع.. متى يصبح مؤشرًا على ارتفاع ضغط المخ؟&nbsp;&nbsp;بوابة الأهرام",
-      "sources": [
-        {
-          "name": "بوابة الأهرام",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SOG5CRFVfZWtQZm9TdzBWeUlHZDRsUXg3LUYyQ0RFNmdkRWpQNGw3RTZZWGV3d1ZvdDlFTTRmQ19qT3kzT1VQdHBESzJzY3dnVHF0SkFn?oc=5"
-        }
-      ],
-      "query": "متلازمة الألم العضلي الليفي"
+      "query": "الإفرازات المهبلية"
     }
   ]
 }
