@@ -1,7 +1,905 @@
 {
-  "generated": "2026-12-17T08:53:59.363384+00:00",
-  "count": 524,
+  "generated": "2026-12-17T10:05:42.418425+00:00",
+  "count": 536,
   "news": [
+    {
+      "id": "6b30a79eb6e1",
+      "title": "تقنية نانوية من كوبنهاغن وديوك تقرأ مؤشرات قصور القلب بكاميرا الهاتف الذكي",
+      "published": "2026-12-17T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBNcldydk52VzRCZ0pjUENsSkNFeW5GVVlNaTUtTDN1bVp2M3JkdFd5QlhUZ0FHNlBQSi0wYmZjQW0tUU1y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "قصور القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eef056ad0454",
+      "title": "يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة استخدام أدوية غير خاضعة للرقابة.",
+      "published": "2026-12-17T06:28:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "gout",
+          "keyword": "النقرس",
+          "related_drugs": [
+            {
+              "slug": "amiodarone",
+              "name": "Amiodarone",
+              "url": "/drugs/amiodarone/"
+            },
+            {
+              "slug": "articaine",
+              "name": "Articaine",
+              "url": "/drugs/articaine/"
+            },
+            {
+              "slug": "bosentan",
+              "name": "Bosentan",
+              "url": "/drugs/bosentan/"
+            },
+            {
+              "slug": "carbocisteine",
+              "name": "Carbocisteine",
+              "url": "/drugs/carbocisteine/"
+            },
+            {
+              "slug": "cefoperazone",
+              "name": "Cefoperazone",
+              "url": "/drugs/cefoperazone/"
+            },
+            {
+              "slug": "daptomycin",
+              "name": "Daptomycin",
+              "url": "/drugs/daptomycin/"
+            },
+            {
+              "slug": "hymecromone",
+              "name": "Hymecromone",
+              "url": "/drugs/hymecromone/"
+            },
+            {
+              "slug": "nitrofurantoin",
+              "name": "Nitrofurantoin",
+              "url": "/drugs/nitrofurantoin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fbb379272f62",
+      "title": "جراحات السمنة تحقق فقداناً أكبر للوزن من أدوية التخسيس – واتس المملكة",
+      "published": "2026-12-17T01:35:00+00:00",
+      "sources": [
+        {
+          "name": "Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE53SnVLOUR2Y2g4WnRzQS1vTlZFem11UXhjNnN4MGtBRnZXQUJqMEo5QlhyNHlVcGhvVUpj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6315256bd63c",
+      "title": "ابتكار جهود الوقاية من عدوى فيروس نقص المناعة البشرية في المجتمع.",
+      "published": "2026-12-17T01:06:27+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "عدوى فيروس نقص المناعة البشرية",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "busulfan",
+              "name": "Busulfan",
+              "url": "/drugs/busulfan/"
+            },
+            {
+              "slug": "cabazitaxel",
+              "name": "Cabazitaxel",
+              "url": "/drugs/cabazitaxel/"
+            },
+            {
+              "slug": "daclatasvir",
+              "name": "Daclatasvir",
+              "url": "/drugs/daclatasvir/"
+            },
+            {
+              "slug": "darolutamide",
+              "name": "Darolutamide",
+              "url": "/drugs/darolutamide/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "eltrombopag",
+              "name": "Eltrombopag",
+              "url": "/drugs/eltrombopag/"
+            },
+            {
+              "slug": "entecavir",
+              "name": "Entecavir",
+              "url": "/drugs/entecavir/"
+            },
+            {
+              "slug": "flutamide",
+              "name": "Flutamide",
+              "url": "/drugs/flutamide/"
+            },
+            {
+              "slug": "fluvastatin",
+              "name": "Fluvastatin",
+              "url": "/drugs/fluvastatin/"
+            },
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "pitavastatin",
+              "name": "Pitavastatin",
+              "url": "/drugs/pitavastatin/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            },
+            {
+              "slug": "prucalopride",
+              "name": "Prucalopride",
+              "url": "/drugs/prucalopride/"
+            },
+            {
+              "slug": "remdesivir",
+              "name": "Remdesivir",
+              "url": "/drugs/remdesivir/"
+            },
+            {
+              "slug": "rifampicin",
+              "name": "Rifampicin",
+              "url": "/drugs/rifampicin/"
+            },
+            {
+              "slug": "rivaroxaban",
+              "name": "Rivaroxaban",
+              "url": "/drugs/rivaroxaban/"
+            },
+            {
+              "slug": "rosuvastatin",
+              "name": "Rosuvastatin",
+              "url": "/drugs/rosuvastatin/"
+            },
+            {
+              "slug": "simeprevir",
+              "name": "Simeprevir",
+              "url": "/drugs/simeprevir/"
+            },
+            {
+              "slug": "simvastatin",
+              "name": "Simvastatin",
+              "url": "/drugs/simvastatin/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "telaprevir",
+              "name": "Telaprevir",
+              "url": "/drugs/telaprevir/"
+            },
+            {
+              "slug": "telbivudine",
+              "name": "Telbivudine",
+              "url": "/drugs/telbivudine/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "998cb7ae5c17",
+      "title": "تحذير لمرضى السكري من تناول عصير القرع المر مع الأدوية - إرم نيوز",
+      "published": "2026-12-16T18:10:02+00:00",
+      "sources": [
+        {
+          "name": "إرم نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VaGFra3VCUDUzeUc5VDNmUF9JUkdZbU1zamZzbG5OYTJUYTQ0dzdLalRXLTVGVnYwMkhxVDVjVkRocmZBbUt3Z1N1OEREa2tM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f199c9bdd7dc",
+      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
+      "published": "2026-12-16T14:41:28+00:00",
+      "sources": [
+        {
+          "name": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "af2494e7dad2",
+      "title": "دراسة تحذر من ارتباط هذه الأطعمة بـ ارتفاع خطر قصور القلب",
+      "published": "2026-12-16T05:22:11+00:00",
+      "sources": [
+        {
+          "name": "مبتدا",
+          "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxQQzBTV05jLTZDTWdfQ0F6LXpPXzJKZnNJdjF4bmZMXzYyeUExNjJnajhwd0RydGIxTzVtTldxcUc0R2dXSnk1a2xoOGFSaGI4di1icUN3YU9JVTAtSFFLbVZGTkFEQWNZVHN6cE5yTW5yY2xZcmtpbnVfdVlabkZaTTlTWV9NNHZneXRhMkdPM21pOWp4eUFxX0dIWHVuNEtJYzVUZVBGOGlfRGVXd0tWLXhXbmd6ZkY1dWVFNmQ3UlowODRWTWpCc2x1eFExX1BvQ0RseEZDS2l1R2NtMVN5VlloenVuYk9zeDZMWmpNWl90MTVSTXVTMktyeXhUOFBBT3dob3NHNDZMeFM2X3VzVzduX1JIRU94S3NUT2NUMTJRWlA0ZFViM1gtOTBPNk9wNDBpejB0Y3pWdFc1NV85c3E3U0hRcjd6eDl2Njc5bWlnZlVfVENmOHROQjRPdWNrR2ducGlHUXBDRlBSbjctRUlkaHNsZG5iWW44VGI4QlpJcjJseExxb2sxeUV1TzI4NEpYdDJpbFRNNlpxclQ5QU1OZ19VUEFiUG52dzAyVnpfa05sc0JNekFuQWhGeUF5enpMd3FENWY2bWpMM2RDZTBQM2dBdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "قصور القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9a5e36db659a",
+      "title": "دراسة تحذر: استهلاك الأطعمة فائقة المعالجة يزيد خطر قصور القلب - مانكيش نت",
+      "published": "2026-12-16T02:14:16+00:00",
+      "sources": [
+        {
+          "name": "مانكيش نت",
+          "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPanNvd0l1eVNMM2Z0djdneWxKeTFpWGJaYjRKNHhuUThkYmVybGdxdUNNZ2ZSeEhSd2R5eUw0YjQxTTE3TXFmRVBQZEZmZ3RLY2tGTjdaQ3NOZmZ2NXczYmtUZ1EyQ1RjbDRMWm9SaDVEYXByZW5VbE9WRExTRlNKa21RM3FBbW5LUlVaem0xVHlRUG1BVG9TdG9pWGxzZk8zbk5DT1gzUFJqV1hQRUVyVFZiVzhIWUpGby01VWlsNEFfaV9uTS05eGVjVVF3NmhOOHlldXBtZUxXaEg1cUE2cVNsOUZudDl6NFpILU5aZTNyNmE2SWNkU3A4VExmaU5zNjVSYnJKQlAwRGpTMjdPdEcwWnR3ODljZTlpTzE4LXZXODlia3kyUUVJb1pjM1dKWVlsa2lNRVJrZkJTLUdz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "قصور القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cd882cb18589",
+      "title": "استهلاك الأطعمة فائقة المعالجة يرتبط بخطر قصور القلب.. دراسة تحذر - اليوم السابع",
+      "published": "2026-12-16T02:00:00+00:00",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBWNHBBcjdlQjdrU215aVRCazN2LU1oalpjMERTSzhJUG8xTGd1OFo1R0UtTVBmb1kza1ViNTlsN092YUnSAZIEQVVfeXFMTTJSeHZGMFNuTHVRZ19MODNPaF9BcUpibWkxM2JCbkdmc001MkZXc1FrbzlrVWg5cjBDVFlhWHowb0xOWk9kQWEzTkZ3WlVjRi1ZWFJFS3l3NEU1Y1B6S1pTZDdMYTUwQkt2YVd3ZG1LTkFJcFk1TUJHS1VVU0FuRGZLS2REZFh2Qm91eXRHREtIcFpJZktpbWduUno2ME5PV1ZwLUJjRzRzUUM5SnFXcnBMQ0FCak0tYWM4QjI2OUM1Q2ZWM3BtMXRhMmVmblNMMVNlYmFsUVZxVDVsVl9oNWtGelM4QkpWTEJ0c2hTV0sxMUVaTTJaRXRRTWhDZHNkUy0wMVNyOXF4cHoyYzYzdXJuTFNMay1BcHJab2xieVBfY1dVWFQxekQ2Q3Z4MFhtal9UakZVSXFHNzdNSkpzaGNuby1sNmlVQW9sc1JOZWp5eUowSTR5NGFVSUdCbFVmaVlCb0ZJRENnNU1kYmFJc0JVeFlSbGJySmhGRTZNTm1KUUpRWXdqaF9uY2NxaFdaOEtlTlJsak5OVmgzQ0R4TDcwYmxnSHh6YS1YUm5iVHIyRWFrLVpJb3Z3VjV0OHJjU2RGYUVJRzBvdmhOejBSLWpJZXkxalNLTEltTUp6ZjZsVWlzMkZ5d3hxNWhTZS1xYk1paUl4NmszWXFrTDdCaUdYQWlrR2x6YWNhdWpVMDlRUmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "قصور القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b51f0119a5ea",
+      "title": "اختراق علمي يبعث الأمل.. علماء يعكسون أكثر أشكال قصور القلب شيوعاً لدى الفئران - المشهد اليمني",
+      "published": "2026-12-15T20:22:51+00:00",
+      "sources": [
+        {
+          "name": "المشهد اليمني",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE82RkV5RTJDYjFWZGVueFZKUEM1MWhPTFVNOHZuM09RM25Xc3psUDRBUV8wbUxOclo5amxISUJiTmtBSmFQZHozUmhJbzdLWU0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "قصور القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0dd47e66805c",
+      "title": "مستشفى “إيسطو” بوهران ينظم يوما تحسيسيا للوقاية من فيروس نقص المناعة البشرية",
+      "published": "2026-12-15T15:47:00+00:00",
+      "sources": [
+        {
+          "name": "Elmawkie.dz",
+          "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPSTJid0pQZ24xLVlHRnlLMjN2aDBXTHFTUkUwemZCbXdUdkxnR2I0RENYaG5zOUFhXzZtRDhPY3paWHRSa2I1NGl6TERxTkRYeUlFZzloUmRKek5DTFhrMXJLQWRsZWwyM21UeWU0MlIxWmxPaDAzTW1OUnFlSnJrc1JGREJsazA2VVgtOC1KUGY1eE9jdWs5TUlRbW1hZU4wMVZvNHF3N2JYWGhnNVpsUUp0RVNUZ3A2VFNNVWlEX0FkX2tGWkVpcFZYb3lIdHhOdGIyTkFhNXJSdE14NUdLN3A5OHVLTjRBeG80YnN5NkRocnBmS2EycDdqNFUxUGg3T2JiakFFSElCZ0lkcEFSUElUNDJsRmhSb3lBOGVVSjJQdS1UV1FUbjBzd21BVUtBWDBiWkxvSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "فيروس نقص المناعة البشرية",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f6709673caf9",
+      "title": "الهلال الأحمر الجزائري ينظم حملة تحسيسية بالحراش للوقاية من فيروس نقص المناعة البشرية والتهاب الكبد الفيروسي - دزاير تيوب",
+      "published": "2026-12-15T14:22:17+00:00",
+      "sources": [
+        {
+          "name": "دزاير تيوب",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPYVUzc2Zad1NybjZrRnlhdFdNRnJrMUxrcFJRdmp0SFVySWN3N2dDTExCaUNXUXhfU2N6TmxBdmNhblNoX09iLU5KdXlaNV80VTAyNC1nUUV0aWVFUlN3bllnMVROSTRydV9Qa3cxM3R1NXl1aHVmVUw0R2RtaXhGaFB5elRCQXJBS2gwVEk3S3BTX0JCdWVhUFUzS2JuYlhZMHJUZnNudVNKUmNudGhVN3VlMTV4UHVzNVNYeEkxaWFLVUhWU3VvaE9od1pDT2pYekR3U0YyX1dvYWlHM3FOZlNoY0VDSGJWdWZsRUtGYm9ucWdNOXdvZEdjQ3k4NDhWTDltV2lLQXVkeGRzZlJvVGRWN1dQVmVKSk9SeEdlX0tLNXo1QWFGM3pIeHJwM0puR3l0Y25fZ0dIcURMRS03amVMUGpSWUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hiv infectious disease",
+          "keyword": "فيروس نقص المناعة البشرية",
+          "related_drugs": [
+            {
+              "slug": "atorvastatin",
+              "name": "Atorvastatin",
+              "url": "/drugs/atorvastatin/"
+            },
+            {
+              "slug": "deferasirox",
+              "name": "Deferasirox",
+              "url": "/drugs/deferasirox/"
+            },
+            {
+              "slug": "gemfibrozil",
+              "name": "Gemfibrozil",
+              "url": "/drugs/gemfibrozil/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "pravastatin",
+              "name": "Pravastatin",
+              "url": "/drugs/pravastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7c9e0c03359",
+      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
+      "published": "2026-12-15T11:34:00+00:00",
+      "sources": [
+        {
+          "name": "العربية",
+          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f9920a5be1e6",
+      "title": "\"أسترازينيكا\" تستحوذ على شركة متخصصة في أدوية السمنة - اندبندنت عربية",
+      "published": "2026-12-15T11:11:08+00:00",
+      "sources": [
+        {
+          "name": "اندبندنت عربية",
+          "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOcVpxSnVtSTN5Y180ZEhEM2Uwd1NsVHl0WWhHTUF0QlhQWmYzQjNEZmxHQkRZa3dNRFMwS2NSYkJlalQ2c1dvX1B2ejREbDI2ZThZSS14Mlpua28yOTJCYkJqWmRIOHJXSy1qZnVDRjRTTnNLMEJrUXhNYWtMeHhLTHBPaXpJdDBjMjVveVM5cDJUeVZmSU5PcDZtZ29xbnNLTEVRbGVxdmpYVjg3M0w4Mi1WS2p3Q3NOUFJILXZOZlQ5aUkxcXBYYjdraTJxcGUtd1hvNFY5VFBwSDdjOXoyRjM1RDI5Nk5GLW0tc3M1bWdKaHJOSDVPRUZIQXB4YmlJVzBWREVQYm5jSmlQcnRaWHM4OWVDSlliNE1nTm9fdW16VmRqRzBOSGo3MzM0Q2NFVXRoSXJPTnBDa1RFUGFmSUNFUTZweVJnZU5IRENpUmFrd2lsbko3SzlHN1QtcDc1SEdlUTNnMV9iLTN4U0VLbjVGS2tHVVFoWnlGRVZXMDljTzdiMk1MSHdGSW9KNXB3U01hcDI5VlJEcWpValFULTZkMnRMQnFZdm5uc05NNWRGMjFjc3RhV2M4bTFEUHlTQThIWFhGQlZaMENyaDQxTWJzdEk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "076caf0fde86",
+      "title": "أسترازينيكا تبرم صفقة استحواذ ضخمة في قطاع أدوية السمنة بقيمة 11.2 مليار دولار - جريدة القدس",
+      "published": "2026-12-15T09:17:50+00:00",
+      "sources": [
+        {
+          "name": "جريدة القدس",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFctc2d1QlFOZ3FjZHVlSnJ2YjByZVVxS29lUEJCZDdtUmpVSUIyNjg4eUdNN3IwVEY4OUJVNFVhQUxYV1Y4cTZkWGxtRGtpUTBRVUMtcmJYU191Q3VHRkNySXFNRV9SVzNFTU96TVV3VWdEenRPT2xrTmtGUVQ2RWlKUUN2Y2hZUjAzcEg0Qm9WdTlINTRj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "46cfe87503cd",
+      "title": "دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية",
+      "published": "2026-12-15T08:42:21+00:00",
+      "sources": [
+        {
+          "name": "صحيفة سبق الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "df7d9b807ca1",
+      "title": "هل يكون الرمان مفتاح علاج قصور القلب؟ اكتشاف طبي مذهل",
+      "published": "2026-12-15T06:38:40+00:00",
+      "sources": [
+        {
+          "name": "Kurdistan24",
+          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPc3E0V1k0TUE0MW4wNkg0WmZDUy1OTXBxVnBlbjZjeVZ0QUcxRzdvUjU1NjNxNTdUcFNCSXl6bXl3OUdFQWZZZzctQUJLemdTSUYxNGZES3hqb1MwWkUwYkpzUDBSMS1LcW01VFV5dW9hVkczaFZ2aU1wZDhqWmtTSjFjLXB4V3RrRXdQMW4waFFnM3JxekpEM1VidG5INk5WWFZaWjhyNXBNcjBkd0dqSVJNVlZqejctNjV4SDJhdTJWbFYyb01maXlZVGpJWGZXV0FZV09Td3hmSUZJX1p6T1NyMTJmZHYyQ2tZdDc0b0ZGU2FudGFyTGp1dC1nQWIyR3hXOVpNYUk0UHlnUEg3R05mR2Q4X3dMZDliZmtXcW1ZYlNxd0l0ZHNucXFPRUF5UVRNdmZwdTZKWFU0amN4VnA4ZXBhWlZVQnRpUnBlcTRBcmVmbUc5RHpqdF9vSGo0VURmUUJaM1ZITXo4aDMzWEFROFBoWUttb3lFajlfbHRuanNGQVJJU2tJaWhyUnZNbFVOaUhCT2JGRjZseXdRNXdyLTJsaG5JZV9kU0trMTgtNVhGUEJpMUtmOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "قصور القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "76161a6f1d27",
+      "title": "الرمان والجوز والتوت.. مركبات طبيعية تدخل أبحاث علاج قصور القلب - إرم نيوز",
+      "published": "2026-12-14T20:11:45+00:00",
+      "sources": [
+        {
+          "name": "إرم نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCOFltUWw4QlBZYWp3akRTb1JQSFBxZlVDcVg3d1VVWS1sYmdlRDg4UWE0YmZMdUx3SFBLdnRYeHlXNDV5RFJzY291emxLS1kw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "قصور القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f82ed21a2e9b",
+      "title": "نوفو نورديسك تختبر عقار «أوزمبيك» لعلاج أعراض كوفيد طويل الأمد - شبكة تواصل الإخبارية",
+      "published": "2026-12-13T22:52:36+00:00",
+      "sources": [
+        {
+          "name": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02VGE3Qk1nRTRiU3gzenBxVkJMWDBzczc3SFF1MkZERTRJN1Bmb0hOVTcySTZUOGdBRlBtbnVlbVREejhaam52dDFyNi1NbEh4MGc0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "كوفيد طويل الأمد",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3463c76fb621",
+      "title": "دراسة أميركية لاختبار فاعلية \"سيماغلوتايد\" في علاج كوفيد طويل الأمد - جريدة الغد",
+      "published": "2026-12-13T22:35:17+00:00",
+      "sources": [
+        {
+          "name": "جريدة الغد",
+          "link": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxNenJRUHU2RTdhSGExa1l3WmJGdDVjSnhISHJpOXZoeVhabUhSd2FwQWxmVTFrbk5nemNzcDdGcFpxcHQyWjRPejEwX1dXRHNCYm5MNnlGckxNOEptTUlxZzJlRFdkT0dfZnFrSVhFNnlTOTY5d2FEZzYwZkRHR3daS05VQ29EUWFhZHA2WFZKbGp1SDZwRWxwYU9hd2xLOUc0bHBUMWFuUEt5Um42Wk1tMlFpMnRCLTd3WmZzOHRxWG9HNFlhVFhuakVOZl9UTUdqWTFFQjNFalBqLWVFZzhZTVh1TFZtMzVMVi1KaXM1TkQxbUt0bV9pYTFQeE1UNTl6RFBGQVBmWnVQTEtTTW5tOGpXNjRQSENVaUtJQUZnWDVRZFczWnpWcGI4RjdVSE1NTGdpYU1fM0ROT0hWR0txdzM2WThkVFl5ZDByUXN0eU1OVnhQX1l1VmlUbHNOUHVmcVdjRjUySEtVekllS09lZE9NbnRpYy1fXzBpWEllM1pQdWVERFBscC1jLWEzWEJVQW13SnNPTXlmZ3JaSGs4RW90NW1WMHBLS0pNSWpyY1Z5RjdBTGJoaHJTWWxvREQ2QlpMZkhvWHNMVmE5OXQ1SXhjMk4zT01qcUxNbjIyNUZsM0ttM1YySmlmamFYZzh5aHBfd3VvckNyMTBHTHV0Y0hfa0RNX2dPVUZ3X0ZEX1dsd0xuNEVETTJUUmV3LUhzRUtQa2tHU2ZyZmxrWUlwdEcteHdsUW9UazE5YnVGZ2xJenNEazFoNzRXcGZlNmwzc0F1TFgwVE04TlM3UHlsOUh6dTFSMFJIM1ZNSFAzUTItU3YwVGFUdk1HWGNNQlk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "كوفيد طويل الأمد",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "baf1bddf4700",
+      "title": "هل يساعد أوزمبيك في علاج تشوش الذهن والإرهاق الناتجين عن كوفيد طويل الأمد؟ تفاصيل صادمة - صدى البلد",
+      "published": "2026-12-13T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "صدى البلد",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pa19sUlpETUJyTmxObnFic3psNldaZmE0YkU1cHFzZHRCbjh1am9CSE9LbHJvREljRUVzREdjby05bG00ekhZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sequela of covid-19",
+          "keyword": "كوفيد طويل الأمد",
+          "related_drugs": [
+            {
+              "slug": "acyclovir",
+              "name": "Acyclovir",
+              "url": "/drugs/acyclovir/"
+            },
+            {
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d979e1962ceb",
+      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
+      "published": "2026-12-01T07:00:48+00:00",
+      "sources": [
+        {
+          "name": "الشرق",
+          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "a73d9b6f5a45",
       "title": "بالفيديو: استشاري أورام يكشف عن علاج مناعي جديد لسرطان القولون والمستقيم.. ويوضح الفئات المستفيدة - صحيفة المرصد",
@@ -99,25 +997,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "fbb379272f62",
-      "title": "جراحات السمنة تحقق فقداناً أكبر للوزن من أدوية التخسيس – واتس المملكة",
-      "published": "2026-12-17T01:35:00+00:00",
-      "sources": [
-        {
-          "name": "Howl.Link",
-          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE53SnVLOUR2Y2g4WnRzQS1vTlZFem11UXhjNnN4MGtBRnZXQUJqMEo5QlhyNHlVcGhvVUpj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
         }
       ]
     },
@@ -322,25 +1201,6 @@
       ]
     },
     {
-      "id": "998cb7ae5c17",
-      "title": "تحذير لمرضى السكري من تناول عصير القرع المر مع الأدوية - إرم نيوز",
-      "published": "2026-12-16T18:10:02+00:00",
-      "sources": [
-        {
-          "name": "إرم نيوز",
-          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VaGFra3VCUDUzeUc5VDNmUF9JUkdZbU1zamZzbG5OYTJUYTQ0dzdLalRXLTVGVnYwMkhxVDVjVkRocmZBbUt3Z1N1OEREa2tM?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "3e2c699c1677",
       "title": "الذكاء الاصطناعي يفتح باباً جديداً لاكتشاف سرطان الكلى من الأشعة دون صبغة",
       "published": "2026-12-16T14:44:25+00:00",
@@ -449,25 +1309,6 @@
               "url": "/drugs/vandetanib/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "f199c9bdd7dc",
-      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
-      "published": "2026-12-16T14:41:28+00:00",
-      "sources": [
-        {
-          "name": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
         }
       ]
     },
@@ -1084,63 +1925,6 @@
       ]
     },
     {
-      "id": "c7c9e0c03359",
-      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
-      "published": "2026-12-15T11:34:00+00:00",
-      "sources": [
-        {
-          "name": "العربية",
-          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "الاكتئاب",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f9920a5be1e6",
-      "title": "\"أسترازينيكا\" تستحوذ على شركة متخصصة في أدوية السمنة - اندبندنت عربية",
-      "published": "2026-12-15T11:11:08+00:00",
-      "sources": [
-        {
-          "name": "اندبندنت عربية",
-          "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxOcVpxSnVtSTN5Y180ZEhEM2Uwd1NsVHl0WWhHTUF0QlhQWmYzQjNEZmxHQkRZa3dNRFMwS2NSYkJlalQ2c1dvX1B2ejREbDI2ZThZSS14Mlpua28yOTJCYkJqWmRIOHJXSy1qZnVDRjRTTnNLMEJrUXhNYWtMeHhLTHBPaXpJdDBjMjVveVM5cDJUeVZmSU5PcDZtZ29xbnNLTEVRbGVxdmpYVjg3M0w4Mi1WS2p3Q3NOUFJILXZOZlQ5aUkxcXBYYjdraTJxcGUtd1hvNFY5VFBwSDdjOXoyRjM1RDI5Nk5GLW0tc3M1bWdKaHJOSDVPRUZIQXB4YmlJVzBWREVQYm5jSmlQcnRaWHM4OWVDSlliNE1nTm9fdW16VmRqRzBOSGo3MzM0Q2NFVXRoSXJPTnBDa1RFUGFmSUNFUTZweVJnZU5IRENpUmFrd2lsbko3SzlHN1QtcDc1SEdlUTNnMV9iLTN4U0VLbjVGS2tHVVFoWnlGRVZXMDljTzdiMk1MSHdGSW9KNXB3U01hcDI5VlJEcWpValFULTZkMnRMQnFZdm5uc05NNWRGMjFjc3RhV2M4bTFEUHlTQThIWFhGQlZaMENyaDQxTWJzdEk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "076caf0fde86",
-      "title": "أسترازينيكا تبرم صفقة استحواذ ضخمة في قطاع أدوية السمنة بقيمة 11.2 مليار دولار - جريدة القدس",
-      "published": "2026-12-15T09:17:50+00:00",
-      "sources": [
-        {
-          "name": "جريدة القدس",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNFctc2d1QlFOZ3FjZHVlSnJ2YjByZVVxS29lUEJCZDdtUmpVSUIyNjg4eUdNN3IwVEY4OUJVNFVhQUxYV1Y4cTZkWGxtRGtpUTBRVUMtcmJYU191Q3VHRkNySXFNRV9SVzNFTU96TVV3VWdEenRPT2xrTmtGUVQ2RWlKUUN2Y2hZUjAzcEg0Qm9WdTlINTRj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "b812f53737e2",
       "title": "هل تزيد زيادة الوزن أو السمنة من خطر الإصابة بالسرطان؟ يشرح الطبيب ذلك.",
       "published": "2026-12-15T08:00:00+00:00",
@@ -1612,106 +2396,6 @@
           "name": "diabetes mellitus",
           "keyword": "السكري",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "d979e1962ceb",
-      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
-      "published": "2026-12-01T07:00:48+00:00",
-      "sources": [
-        {
-          "name": "الشرق",
-          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
         }
       ]
     },
@@ -5909,25 +6593,6 @@
       ]
     },
     {
-      "id": "46cfe87503cd",
-      "title": "دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية",
-      "published": "2026-12-15T08:42:21+00:00",
-      "sources": [
-        {
-          "name": "صحيفة سبق الإلكترونية",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "16290587cf7d",
       "title": "عقار لعلاج السكري يخفض مؤشرات الالتهاب المرتبطة بأمراض القلب خلال أسبوعين - قناة المملكة",
       "published": "2026-12-14T21:37:59+00:00",
@@ -8737,66 +9402,6 @@
           "name": "diabetes mellitus",
           "keyword": "السكري",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "3463c76fb621",
-      "title": "دراسة أميركية لاختبار فاعلية \"سيماغلوتايد\" في علاج كوفيد طويل الأمد - جريدة الغد",
-      "published": "2026-12-13T22:35:17+00:00",
-      "sources": [
-        {
-          "name": "جريدة الغد",
-          "link": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxNenJRUHU2RTdhSGExa1l3WmJGdDVjSnhISHJpOXZoeVhabUhSd2FwQWxmVTFrbk5nemNzcDdGcFpxcHQyWjRPejEwX1dXRHNCYm5MNnlGckxNOEptTUlxZzJlRFdkT0dfZnFrSVhFNnlTOTY5d2FEZzYwZkRHR3daS05VQ29EUWFhZHA2WFZKbGp1SDZwRWxwYU9hd2xLOUc0bHBUMWFuUEt5Um42Wk1tMlFpMnRCLTd3WmZzOHRxWG9HNFlhVFhuakVOZl9UTUdqWTFFQjNFalBqLWVFZzhZTVh1TFZtMzVMVi1KaXM1TkQxbUt0bV9pYTFQeE1UNTl6RFBGQVBmWnVQTEtTTW5tOGpXNjRQSENVaUtJQUZnWDVRZFczWnpWcGI4RjdVSE1NTGdpYU1fM0ROT0hWR0txdzM2WThkVFl5ZDByUXN0eU1OVnhQX1l1VmlUbHNOUHVmcVdjRjUySEtVekllS09lZE9NbnRpYy1fXzBpWEllM1pQdWVERFBscC1jLWEzWEJVQW13SnNPTXlmZ3JaSGs4RW90NW1WMHBLS0pNSWpyY1Z5RjdBTGJoaHJTWWxvREQ2QlpMZkhvWHNMVmE5OXQ1SXhjMk4zT01qcUxNbjIyNUZsM0ttM1YySmlmamFYZzh5aHBfd3VvckNyMTBHTHV0Y0hfa0RNX2dPVUZ3X0ZEX1dsd0xuNEVETTJUUmV3LUhzRUtQa2tHU2ZyZmxrWUlwdEcteHdsUW9UazE5YnVGZ2xJenNEazFoNzRXcGZlNmwzc0F1TFgwVE04TlM3UHlsOUh6dTFSMFJIM1ZNSFAzUTItU3YwVGFUdk1HWGNNQlk?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "كوفيد طويل الأمد",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f82ed21a2e9b",
-      "title": "نوفو نورديسك تختبر عقار «أوزمبيك» لعلاج أعراض كوفيد طويل الأمد - شبكة تواصل الإخبارية",
-      "published": "2026-12-13T22:52:36+00:00",
-      "sources": [
-        {
-          "name": "شبكة تواصل الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02VGE3Qk1nRTRiU3gzenBxVkJMWDBzczc3SFF1MkZERTRJN1Bmb0hOVTcySTZUOGdBRlBtbnVlbVREejhaam52dDFyNi1NbEh4MGc0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "sequela of covid-19",
-          "keyword": "كوفيد طويل الأمد",
-          "related_drugs": [
-            {
-              "slug": "acyclovir",
-              "name": "Acyclovir",
-              "url": "/drugs/acyclovir/"
-            },
-            {
-              "slug": "famciclovir",
-              "name": "Famciclovir",
-              "url": "/drugs/famciclovir/"
-            }
-          ]
         }
       ]
     },

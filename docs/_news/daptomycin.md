@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Daptomycin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Daptomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Daptomycin؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Daptomycin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Daptomycin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/daptomycin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (10)
+
+### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة استخدام أدوية غير خاضعة للرقابة.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
+
+---
 
 ### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة للعلاج الذاتي.](https://news.google.com/rss/articles/CBMimwFBVV95cUxORDRnVzFjWk9TZFdEZW9INHhPbE1JMkQ5bC0wc012NU0wbklrUGIwS3kzZ1J2eDVIcnlWR20zWUhCOVdsU1J3MkZqUDRJeFhDR2RyblBPYWNxVmZZT2dvWWhoYmk0ZGQ0MC1wYmZhSHFWTWtwbExOc3pCY3BqcVFPNjJyRjBFQjRSdnA4Ym9HRU1MdUtnc0I5NElrbw?oc=5)
 

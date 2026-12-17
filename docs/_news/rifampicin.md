@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Rifampicin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/rifampicin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Rifampicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rifampicin؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Rifampicin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Rifampicin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/rifampicin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [ابتكار جهود الوقاية من عدوى فيروس نقص المناعة البشرية في المجتمع.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
+
+2026-12-17 <span class="news-indication-tag">عدوى فيروس نقص المناعة البشرية</span>
+
+<span class="news-basis">الصلة: “عدوى فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
+
+---
 
 ### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
 

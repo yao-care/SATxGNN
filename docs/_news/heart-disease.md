@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن أمراض القلب (heart disease)"
+title: "أخبار عن قصور القلب (heart disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن أمراض القلب (heart disease). 18 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن قصور القلب (heart disease). 25 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-17
 ---
 
-# أخبار عن أمراض القلب (heart disease)
+# أخبار عن قصور القلب (heart disease)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ أمراض القلب (heart disease)؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ قصور القلب (heart disease)؟">
+يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>قصور القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «أمراض القلب» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «قصور القلب» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,55 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (25)
+
+### [تقنية نانوية من كوبنهاغن وديوك تقرأ مؤشرات قصور القلب بكاميرا الهاتف الذكي](https://news.google.com/rss/articles/CBMiREFVX3lxTFBNcldydk52VzRCZ0pjUENsSkNFeW5GVVlNaTUtTDN1bVp2M3JkdFd5QlhUZ0FHNlBQSi0wYmZjQW0tUU1y?oc=5)
+
+2026-12-17
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTFBNcldydk52VzRCZ0pjUENsSkNFeW5GVVlNaTUtTDN1bVp2M3JkdFd5QlhUZ0FHNlBQSi0wYmZjQW0tUU1y?oc=5)
+
+---
+
+### [دراسة تحذر من ارتباط هذه الأطعمة بـ ارتفاع خطر قصور القلب](https://news.google.com/rss/articles/CBMi1gNBVV95cUxQQzBTV05jLTZDTWdfQ0F6LXpPXzJKZnNJdjF4bmZMXzYyeUExNjJnajhwd0RydGIxTzVtTldxcUc0R2dXSnk1a2xoOGFSaGI4di1icUN3YU9JVTAtSFFLbVZGTkFEQWNZVHN6cE5yTW5yY2xZcmtpbnVfdVlabkZaTTlTWV9NNHZneXRhMkdPM21pOWp4eUFxX0dIWHVuNEtJYzVUZVBGOGlfRGVXd0tWLXhXbmd6ZkY1dWVFNmQ3UlowODRWTWpCc2x1eFExX1BvQ0RseEZDS2l1R2NtMVN5VlloenVuYk9zeDZMWmpNWl90MTVSTXVTMktyeXhUOFBBT3dob3NHNDZMeFM2X3VzVzduX1JIRU94S3NUT2NUMTJRWlA0ZFViM1gtOTBPNk9wNDBpejB0Y3pWdFc1NV85c3E3U0hRcjd6eDl2Njc5bWlnZlVfVENmOHROQjRPdWNrR2ducGlHUXBDRlBSbjctRUlkaHNsZG5iWW44VGI4QlpJcjJseExxb2sxeUV1TzI4NEpYdDJpbFRNNlpxclQ5QU1OZ19VUEFiUG52dzAyVnpfa05sc0JNekFuQWhGeUF5enpMd3FENWY2bWpMM2RDZTBQM2dBdw?oc=5)
+
+2026-12-16
+
+المصدر: [مبتدا](https://news.google.com/rss/articles/CBMi1gNBVV95cUxQQzBTV05jLTZDTWdfQ0F6LXpPXzJKZnNJdjF4bmZMXzYyeUExNjJnajhwd0RydGIxTzVtTldxcUc0R2dXSnk1a2xoOGFSaGI4di1icUN3YU9JVTAtSFFLbVZGTkFEQWNZVHN6cE5yTW5yY2xZcmtpbnVfdVlabkZaTTlTWV9NNHZneXRhMkdPM21pOWp4eUFxX0dIWHVuNEtJYzVUZVBGOGlfRGVXd0tWLXhXbmd6ZkY1dWVFNmQ3UlowODRWTWpCc2x1eFExX1BvQ0RseEZDS2l1R2NtMVN5VlloenVuYk9zeDZMWmpNWl90MTVSTXVTMktyeXhUOFBBT3dob3NHNDZMeFM2X3VzVzduX1JIRU94S3NUT2NUMTJRWlA0ZFViM1gtOTBPNk9wNDBpejB0Y3pWdFc1NV85c3E3U0hRcjd6eDl2Njc5bWlnZlVfVENmOHROQjRPdWNrR2ducGlHUXBDRlBSbjctRUlkaHNsZG5iWW44VGI4QlpJcjJseExxb2sxeUV1TzI4NEpYdDJpbFRNNlpxclQ5QU1OZ19VUEFiUG52dzAyVnpfa05sc0JNekFuQWhGeUF5enpMd3FENWY2bWpMM2RDZTBQM2dBdw?oc=5)
+
+---
+
+### [دراسة تحذر: استهلاك الأطعمة فائقة المعالجة يزيد خطر قصور القلب - مانكيش نت](https://news.google.com/rss/articles/CBMivwJBVV95cUxPanNvd0l1eVNMM2Z0djdneWxKeTFpWGJaYjRKNHhuUThkYmVybGdxdUNNZ2ZSeEhSd2R5eUw0YjQxTTE3TXFmRVBQZEZmZ3RLY2tGTjdaQ3NOZmZ2NXczYmtUZ1EyQ1RjbDRMWm9SaDVEYXByZW5VbE9WRExTRlNKa21RM3FBbW5LUlVaem0xVHlRUG1BVG9TdG9pWGxzZk8zbk5DT1gzUFJqV1hQRUVyVFZiVzhIWUpGby01VWlsNEFfaV9uTS05eGVjVVF3NmhOOHlldXBtZUxXaEg1cUE2cVNsOUZudDl6NFpILU5aZTNyNmE2SWNkU3A4VExmaU5zNjVSYnJKQlAwRGpTMjdPdEcwWnR3ODljZTlpTzE4LXZXODlia3kyUUVJb1pjM1dKWVlsa2lNRVJrZkJTLUdz?oc=5)
+
+2026-12-16
+
+المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMivwJBVV95cUxPanNvd0l1eVNMM2Z0djdneWxKeTFpWGJaYjRKNHhuUThkYmVybGdxdUNNZ2ZSeEhSd2R5eUw0YjQxTTE3TXFmRVBQZEZmZ3RLY2tGTjdaQ3NOZmZ2NXczYmtUZ1EyQ1RjbDRMWm9SaDVEYXByZW5VbE9WRExTRlNKa21RM3FBbW5LUlVaem0xVHlRUG1BVG9TdG9pWGxzZk8zbk5DT1gzUFJqV1hQRUVyVFZiVzhIWUpGby01VWlsNEFfaV9uTS05eGVjVVF3NmhOOHlldXBtZUxXaEg1cUE2cVNsOUZudDl6NFpILU5aZTNyNmE2SWNkU3A4VExmaU5zNjVSYnJKQlAwRGpTMjdPdEcwWnR3ODljZTlpTzE4LXZXODlia3kyUUVJb1pjM1dKWVlsa2lNRVJrZkJTLUdz?oc=5)
+
+---
+
+### [استهلاك الأطعمة فائقة المعالجة يرتبط بخطر قصور القلب.. دراسة تحذر - اليوم السابع](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBWNHBBcjdlQjdrU215aVRCazN2LU1oalpjMERTSzhJUG8xTGd1OFo1R0UtTVBmb1kza1ViNTlsN092YUnSAZIEQVVfeXFMTTJSeHZGMFNuTHVRZ19MODNPaF9BcUpibWkxM2JCbkdmc001MkZXc1FrbzlrVWg5cjBDVFlhWHowb0xOWk9kQWEzTkZ3WlVjRi1ZWFJFS3l3NEU1Y1B6S1pTZDdMYTUwQkt2YVd3ZG1LTkFJcFk1TUJHS1VVU0FuRGZLS2REZFh2Qm91eXRHREtIcFpJZktpbWduUno2ME5PV1ZwLUJjRzRzUUM5SnFXcnBMQ0FCak0tYWM4QjI2OUM1Q2ZWM3BtMXRhMmVmblNMMVNlYmFsUVZxVDVsVl9oNWtGelM4QkpWTEJ0c2hTV0sxMUVaTTJaRXRRTWhDZHNkUy0wMVNyOXF4cHoyYzYzdXJuTFNMay1BcHJab2xieVBfY1dVWFQxekQ2Q3Z4MFhtal9UakZVSXFHNzdNSkpzaGNuby1sNmlVQW9sc1JOZWp5eUowSTR5NGFVSUdCbFVmaVlCb0ZJRENnNU1kYmFJc0JVeFlSbGJySmhGRTZNTm1KUUpRWXdqaF9uY2NxaFdaOEtlTlJsak5OVmgzQ0R4TDcwYmxnSHh6YS1YUm5iVHIyRWFrLVpJb3Z3VjV0OHJjU2RGYUVJRzBvdmhOejBSLWpJZXkxalNLTEltTUp6ZjZsVWlzMkZ5d3hxNWhTZS1xYk1paUl4NmszWXFrTDdCaUdYQWlrR2x6YWNhdWpVMDlRUmc?oc=5)
+
+2026-12-16
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBWNHBBcjdlQjdrU215aVRCazN2LU1oalpjMERTSzhJUG8xTGd1OFo1R0UtTVBmb1kza1ViNTlsN092YUnSAZIEQVVfeXFMTTJSeHZGMFNuTHVRZ19MODNPaF9BcUpibWkxM2JCbkdmc001MkZXc1FrbzlrVWg5cjBDVFlhWHowb0xOWk9kQWEzTkZ3WlVjRi1ZWFJFS3l3NEU1Y1B6S1pTZDdMYTUwQkt2YVd3ZG1LTkFJcFk1TUJHS1VVU0FuRGZLS2REZFh2Qm91eXRHREtIcFpJZktpbWduUno2ME5PV1ZwLUJjRzRzUUM5SnFXcnBMQ0FCak0tYWM4QjI2OUM1Q2ZWM3BtMXRhMmVmblNMMVNlYmFsUVZxVDVsVl9oNWtGelM4QkpWTEJ0c2hTV0sxMUVaTTJaRXRRTWhDZHNkUy0wMVNyOXF4cHoyYzYzdXJuTFNMay1BcHJab2xieVBfY1dVWFQxekQ2Q3Z4MFhtal9UakZVSXFHNzdNSkpzaGNuby1sNmlVQW9sc1JOZWp5eUowSTR5NGFVSUdCbFVmaVlCb0ZJRENnNU1kYmFJc0JVeFlSbGJySmhGRTZNTm1KUUpRWXdqaF9uY2NxaFdaOEtlTlJsak5OVmgzQ0R4TDcwYmxnSHh6YS1YUm5iVHIyRWFrLVpJb3Z3VjV0OHJjU2RGYUVJRzBvdmhOejBSLWpJZXkxalNLTEltTUp6ZjZsVWlzMkZ5d3hxNWhTZS1xYk1paUl4NmszWXFrTDdCaUdYQWlrR2x6YWNhdWpVMDlRUmc?oc=5)
+
+---
+
+### [اختراق علمي يبعث الأمل.. علماء يعكسون أكثر أشكال قصور القلب شيوعاً لدى الفئران - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE82RkV5RTJDYjFWZGVueFZKUEM1MWhPTFVNOHZuM09RM25Xc3psUDRBUV8wbUxOclo5amxISUJiTmtBSmFQZHozUmhJbzdLWU0?oc=5)
+
+2026-12-15
+
+المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE82RkV5RTJDYjFWZGVueFZKUEM1MWhPTFVNOHZuM09RM25Xc3psUDRBUV8wbUxOclo5amxISUJiTmtBSmFQZHozUmhJbzdLWU0?oc=5)
+
+---
+
+### [هل يكون الرمان مفتاح علاج قصور القلب؟ اكتشاف طبي مذهل](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPc3E0V1k0TUE0MW4wNkg0WmZDUy1OTXBxVnBlbjZjeVZ0QUcxRzdvUjU1NjNxNTdUcFNCSXl6bXl3OUdFQWZZZzctQUJLemdTSUYxNGZES3hqb1MwWkUwYkpzUDBSMS1LcW01VFV5dW9hVkczaFZ2aU1wZDhqWmtTSjFjLXB4V3RrRXdQMW4waFFnM3JxekpEM1VidG5INk5WWFZaWjhyNXBNcjBkd0dqSVJNVlZqejctNjV4SDJhdTJWbFYyb01maXlZVGpJWGZXV0FZV09Td3hmSUZJX1p6T1NyMTJmZHYyQ2tZdDc0b0ZGU2FudGFyTGp1dC1nQWIyR3hXOVpNYUk0UHlnUEg3R05mR2Q4X3dMZDliZmtXcW1ZYlNxd0l0ZHNucXFPRUF5UVRNdmZwdTZKWFU0amN4VnA4ZXBhWlZVQnRpUnBlcTRBcmVmbUc5RHpqdF9vSGo0VURmUUJaM1ZITXo4aDMzWEFROFBoWUttb3lFajlfbHRuanNGQVJJU2tJaWhyUnZNbFVOaUhCT2JGRjZseXdRNXdyLTJsaG5JZV9kU0trMTgtNVhGUEJpMUtmOA?oc=5)
+
+2026-12-15
+
+المصدر: [Kurdistan24](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPc3E0V1k0TUE0MW4wNkg0WmZDUy1OTXBxVnBlbjZjeVZ0QUcxRzdvUjU1NjNxNTdUcFNCSXl6bXl3OUdFQWZZZzctQUJLemdTSUYxNGZES3hqb1MwWkUwYkpzUDBSMS1LcW01VFV5dW9hVkczaFZ2aU1wZDhqWmtTSjFjLXB4V3RrRXdQMW4waFFnM3JxekpEM1VidG5INk5WWFZaWjhyNXBNcjBkd0dqSVJNVlZqejctNjV4SDJhdTJWbFYyb01maXlZVGpJWGZXV0FZV09Td3hmSUZJX1p6T1NyMTJmZHYyQ2tZdDc0b0ZGU2FudGFyTGp1dC1nQWIyR3hXOVpNYUk0UHlnUEg3R05mR2Q4X3dMZDliZmtXcW1ZYlNxd0l0ZHNucXFPRUF5UVRNdmZwdTZKWFU0amN4VnA4ZXBhWlZVQnRpUnBlcTRBcmVmbUc5RHpqdF9vSGo0VURmUUJaM1ZITXo4aDMzWEFROFBoWUttb3lFajlfbHRuanNGQVJJU2tJaWhyUnZNbFVOaUhCT2JGRjZseXdRNXdyLTJsaG5JZV9kU0trMTgtNVhGUEJpMUtmOA?oc=5)
+
+---
 
 ### [دراسة: النظام الغذائي النباتي الصحي يقلل مخاطر أمراض القلب والسكري والوفاة المبكرة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE11dzdpWHRQYXFtLUVsR24yR3FrYzZvWmlEcFhfTl9CeURjSzV2cm00ZXAzUmFVTU5oR2xWVjVJMFNxZTJkSXdJWVFZa1FLdVZZdlZn?oc=5)
 
@@ -47,6 +95,14 @@ last_modified_at: 2026-12-15
 2026-12-14
 
 المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMigwNBVV95cUxOZnJ1bjBnXzZsR18tSzVRcTlwbUZjdTBsTDZtQTJkaTlHSmNBYnd3SFZQM1hkTURsV1VOS3VPVTRxYlJ5ZXNWdlFiaUcxengxa09jQVJZZHBuZTFzUUR0TFpMRWw0eDlKdnQtdmhhYmF4WV8wZmZWbGxWcnl0SHN4eVJ5ZTF0dk9DVG9zbGREMlJDSTlQOHFmMmlQdUdUdW9aQW1tcUlONlFfdXYwclRtMlhNblpkeDBNWVA1UFdZaTZKN29LSmxoREJqZFkxdFN6ZFZhRnkzdVIyVTFVZnFJZkhhaWtLWjdsNFBJRXdDSEtWVWVJSW4zYmpNZ0dNWXJUSng3RmhST3prdGtwYjMyaGY5UVRSM1dYVlgxUXd2aW1ndDlRbEJwT0tKZGpIalVId1ZqSDBQZHNjcjlwS2ZtbW9SNGdwcHBxWW13WXFFVEdTMHVFaU5oT1hOTkVhTllpQXhoVlU4eHd1SUZmZjd5NHpDSXZHb1Q2S2g1SjdrbDFLdWs?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uSWFpN1FqWU5oRmMzU3NwblE3WWdxZGp6RDJheXlvQlhDTUVJR2dBeG1YWDRCb2xucjJ3?oc=5)
+
+---
+
+### [الرمان والجوز والتوت.. مركبات طبيعية تدخل أبحاث علاج قصور القلب - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCOFltUWw4QlBZYWp3akRTb1JQSFBxZlVDcVg3d1VVWS1sYmdlRDg4UWE0YmZMdUx3SFBLdnRYeHlXNDV5RFJzY291emxLS1kw?oc=5)
+
+2026-12-14
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCOFltUWw4QlBZYWp3akRTb1JQSFBxZlVDcVg3d1VVWS1sYmdlRDg4UWE0YmZMdUx3SFBLdnRYeHlXNDV5RFJzY291emxLS1kw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Deferasirox. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/deferasirox/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Deferasirox
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Deferasirox؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Deferasirox</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Deferasirox</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/deferasirox/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (12)
+
+### [ابتكار جهود الوقاية من عدوى فيروس نقص المناعة البشرية في المجتمع.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
+
+2026-12-17 <span class="news-indication-tag">عدوى فيروس نقص المناعة البشرية</span>
+
+<span class="news-basis">الصلة: “عدوى فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L4)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
+
+---
+
+### [مستشفى “إيسطو” بوهران ينظم يوما تحسيسيا للوقاية من فيروس نقص المناعة البشرية](https://news.google.com/rss/articles/CBMitwJBVV95cUxPSTJid0pQZ24xLVlHRnlLMjN2aDBXTHFTUkUwemZCbXdUdkxnR2I0RENYaG5zOUFhXzZtRDhPY3paWHRSa2I1NGl6TERxTkRYeUlFZzloUmRKek5DTFhrMXJLQWRsZWwyM21UeWU0MlIxWmxPaDAzTW1OUnFlSnJrc1JGREJsazA2VVgtOC1KUGY1eE9jdWs5TUlRbW1hZU4wMVZvNHF3N2JYWGhnNVpsUUp0RVNUZ3A2VFNNVWlEX0FkX2tGWkVpcFZYb3lIdHhOdGIyTkFhNXJSdE14NUdLN3A5OHVLTjRBeG80YnN5NkRocnBmS2EycDdqNFUxUGg3T2JiakFFSElCZ0lkcEFSUElUNDJsRmhSb3lBOGVVSjJQdS1UV1FUbjBzd21BVUtBWDBiWkxvSQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">فيروس نقص المناعة البشرية</span>
+
+<span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L4)</span>
+
+المصدر: [Elmawkie.dz](https://news.google.com/rss/articles/CBMitwJBVV95cUxPSTJid0pQZ24xLVlHRnlLMjN2aDBXTHFTUkUwemZCbXdUdkxnR2I0RENYaG5zOUFhXzZtRDhPY3paWHRSa2I1NGl6TERxTkRYeUlFZzloUmRKek5DTFhrMXJLQWRsZWwyM21UeWU0MlIxWmxPaDAzTW1OUnFlSnJrc1JGREJsazA2VVgtOC1KUGY1eE9jdWs5TUlRbW1hZU4wMVZvNHF3N2JYWGhnNVpsUUp0RVNUZ3A2VFNNVWlEX0FkX2tGWkVpcFZYb3lIdHhOdGIyTkFhNXJSdE14NUdLN3A5OHVLTjRBeG80YnN5NkRocnBmS2EycDdqNFUxUGg3T2JiakFFSElCZ0lkcEFSUElUNDJsRmhSb3lBOGVVSjJQdS1UV1FUbjBzd21BVUtBWDBiWkxvSQ?oc=5)
+
+---
+
+### [الهلال الأحمر الجزائري ينظم حملة تحسيسية بالحراش للوقاية من فيروس نقص المناعة البشرية والتهاب الكبد الفيروسي - دزاير تيوب](https://news.google.com/rss/articles/CBMixwJBVV95cUxPYVUzc2Zad1NybjZrRnlhdFdNRnJrMUxrcFJRdmp0SFVySWN3N2dDTExCaUNXUXhfU2N6TmxBdmNhblNoX09iLU5KdXlaNV80VTAyNC1nUUV0aWVFUlN3bllnMVROSTRydV9Qa3cxM3R1NXl1aHVmVUw0R2RtaXhGaFB5elRCQXJBS2gwVEk3S3BTX0JCdWVhUFUzS2JuYlhZMHJUZnNudVNKUmNudGhVN3VlMTV4UHVzNVNYeEkxaWFLVUhWU3VvaE9od1pDT2pYekR3U0YyX1dvYWlHM3FOZlNoY0VDSGJWdWZsRUtGYm9ucWdNOXdvZEdjQ3k4NDhWTDltV2lLQXVkeGRzZlJvVGRWN1dQVmVKSk9SeEdlX0tLNXo1QWFGM3pIeHJwM0puR3l0Y25fZ0dIcURMRS03amVMUGpSWUE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">فيروس نقص المناعة البشرية</span>
+
+<span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L4)</span>
+
+المصدر: [دزاير تيوب](https://news.google.com/rss/articles/CBMixwJBVV95cUxPYVUzc2Zad1NybjZrRnlhdFdNRnJrMUxrcFJRdmp0SFVySWN3N2dDTExCaUNXUXhfU2N6TmxBdmNhblNoX09iLU5KdXlaNV80VTAyNC1nUUV0aWVFUlN3bllnMVROSTRydV9Qa3cxM3R1NXl1aHVmVUw0R2RtaXhGaFB5elRCQXJBS2gwVEk3S3BTX0JCdWVhUFUzS2JuYlhZMHJUZnNudVNKUmNudGhVN3VlMTV4UHVzNVNYeEkxaWFLVUhWU3VvaE9od1pDT2pYekR3U0YyX1dvYWlHM3FOZlNoY0VDSGJWdWZsRUtGYm9ucWdNOXdvZEdjQ3k4NDhWTDltV2lLQXVkeGRzZlJvVGRWN1dQVmVKSk9SeEdlX0tLNXo1QWFGM3pIeHJwM0puR3l0Y25fZ0dIcURMRS03amVMUGpSWUE?oc=5)
+
+---
 
 ### [اقتراح لإجراء اختبارات فيروس نقص المناعة البشرية مباشرة في المركز الصحي.](https://news.google.com/rss/articles/CBMidkFVX3lxTE9tVFJaQzV3b1ZDSmpsT2M5aE1LSVpnSUdxSUVRM2pPMURyTGlzR0tYSkpSUjlPZFBmTGI0dDJMMjQ5a3RiZlpZYktwcVZVTHhXUjZjZm1UMVRzN1BKZEx0UHRDeGdlNmJoRC1USmUtVmZkOWpUb2c?oc=5)
 

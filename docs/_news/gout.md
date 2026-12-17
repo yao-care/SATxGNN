@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن النقرس (gout)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن النقرس (gout). 7 خبرًا، 11 من الأدوية ذات الصلة."
+description: "أخبار صحية عن النقرس (gout). 8 خبرًا، 11 من الأدوية ذات الصلة."
 permalink: /news/gout/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن النقرس (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ النقرس (gout)؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>النقرس (gout)</strong> و11 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>النقرس (gout)</strong> و11 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة استخدام أدوية غير خاضعة للرقابة.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
+
+2026-12-17
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
+
+---
 
 ### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة للعلاج الذاتي.](https://news.google.com/rss/articles/CBMimwFBVV95cUxORDRnVzFjWk9TZFdEZW9INHhPbE1JMkQ5bC0wc012NU0wbklrUGIwS3kzZ1J2eDVIcnlWR20zWUhCOVdsU1J3MkZqUDRJeFhDR2RyblBPYWNxVmZZT2dvWWhoYmk0ZGQ0MC1wYmZhSHFWTWtwbExOc3pCY3BqcVFPNjJyRjBFQjRSdnA4Ym9HRU1MdUtnc0I5NElrbw?oc=5)
 
