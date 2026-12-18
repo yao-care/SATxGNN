@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Salbutamol. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Salbutamol؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Salbutamol</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Salbutamol</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
+
+### [لماذا يستمر السعال وسيلان الأنف بعد التعافي من نزلة البرد؟](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPWmdxTVI1bUlwNHJUMkh4cC1kMFNtMkx0MTJJSTVJbUJsb1pxNGdZMmsxMVdrcFNWdGNsTkhoWWQ0WHBrSnk1a0VSQWNMVndsWUpkaHZIV0I0dFFBc0NfaXJjYnV5dVhrcllNbldaRDd4UXRlcnYtUFcwV2JPcWZ4clN3NUFpa3diZTA3NmZYcWpKMjJjdWhxMnFzaTkwLTNPTDNzODFlLVZwS2tRc3V4ZEgweFZ2RjdSNmhGNEpCT25qNTd5WGZWZkwtbG0tclR6Q1d4bUtralNlQm8wcDJldjFTTzVmLXBFOWdlNzBhSFduSklOWW0zNFNOelRpbDZXQUg3cDcxQkJXVTUtTnl2QUlSYnhwNkdzWVhyeEt5WHk2UjhyOUV0X0t6Mmt0RW9id2VudmVjY0tZU2dLWC1aN2theFhDUzFrcEhBdEZfTVpBTUJiYVZZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">نزلة البرد</span>
+
+<span class="news-basis">الصلة: “نزلة البرد” → داعي الاستعمال المتوقع «الزكام (common cold)» (L5)</span>
+
+المصدر: [www.uaebarq.ae](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPWmdxTVI1bUlwNHJUMkh4cC1kMFNtMkx0MTJJSTVJbUJsb1pxNGdZMmsxMVdrcFNWdGNsTkhoWWQ0WHBrSnk1a0VSQWNMVndsWUpkaHZIV0I0dFFBc0NfaXJjYnV5dVhrcllNbldaRDd4UXRlcnYtUFcwV2JPcWZ4clN3NUFpa3diZTA3NmZYcWpKMjJjdWhxMnFzaTkwLTNPTDNzODFlLVZwS2tRc3V4ZEgweFZ2RjdSNmhGNEpCT25qNTd5WGZWZkwtbG0tclR6Q1d4bUtralNlQm8wcDJldjFTTzVmLXBFOWdlNzBhSFduSklOWW0zNFNOelRpbDZXQUg3cDcxQkJXVTUtTnl2QUlSYnhwNkdzWVhyeEt5WHk2UjhyOUV0X0t6Mmt0RW9id2VudmVjY0tZU2dLWC1aN2theFhDUzFrcEhBdEZfTVpBTUJiYVZZ?oc=5)
+
+---
 
 ### [تزايد حالات الزكام بالمغرب.. خبير صحي يوضح الأسباب ويقدم نصائح للوقاية](https://news.google.com/rss/articles/CBMixgJBVV95cUxPZWVVQUFwamVQd0JfdkRUeHlvazdvWF9iZ1hXLXhZVlEyWEZlLTZVdVR4T0pQd0RkelRiY19TenpBcUhfUjRrRnVvWmhUSjNhTTdqMUtsNlIxaElVYTNFa3JNRjlabXE1Nk0yY3d4c3A0UDNYYWJhNy16UGRtUlJtaFlFZHlTNVVhVTRxZUxlbWZUemVYWXJoQ3o0XzFlWklCcjZqRkR0SHNwNzBCaTllX2RiaDN5SzVnOEUteVhhQWplcmJNQnVWTy1YQXJuTlVfNXBDdE9uYVdIWE1FR0dDc0pHSjRlazFNMFNDakpIcWJMNE9VdEZicm1sVVhCQzRmeUhnOUdENjF5elNGbk42VHNzSzhiM0ludGZCd3FNNEtKR0h4TFdvQVdyaVlkZXlkc1NCVzlQMEpHU0NwdnJQbm1JU3Y2QQ?oc=5)
 

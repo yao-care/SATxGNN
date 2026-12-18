@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Droperidol؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Droperidol</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Droperidol</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/droperidol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (11)
 
 ### [أطباء العموم في كانبرا يحصلون على صلاحيات تشخيص اضطراب فرط الحركة وتشتت الانتباه - Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOLXpIcjFmdHFTU01DLWVMTUNUU0h5WWdQUDVwRWo2cTdqQzRzS1BFV0Z3SWdkaFFRWUlCMklNRkVjM1kwT0lrVEVyVG5lTF9ra1BPaU1jZVMyaXBvUzhScGFnYnFfTGhUSkhhejh3ekVGNTZZeEI3MEJEM2RFQmxfMjlmbEpwandQWjhPcVlTRVhiS284RlZ2Y3NMZXJra2xZVWJucGRjNW8yeXgtN2FBblIteVBJNzJTYzhEeVNDckN1c25sRlhrTXl3MGJKbjlBbTc0SkJnWTNHUXhJaTdSVGw4NnlXMkVrbk9YZDc2U3UxM2x6ZXQ2VUdZYnF6ZDQ0TFBSSm1aYVBhX0NRblkwa2NKS25xVmlaajNYcWNCcG1adUh1dnFWeGlCX0RZQlBUNkFUUEppNzlKZ19TN2Uyb3hR?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L5)</span>
 
 المصدر: [Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOLXpIcjFmdHFTU01DLWVMTUNUU0h5WWdQUDVwRWo2cTdqQzRzS1BFV0Z3SWdkaFFRWUlCMklNRkVjM1kwT0lrVEVyVG5lTF9ra1BPaU1jZVMyaXBvUzhScGFnYnFfTGhUSkhhejh3ekVGNTZZeEI3MEJEM2RFQmxfMjlmbEpwandQWjhPcVlTRVhiS284RlZ2Y3NMZXJra2xZVWJucGRjNW8yeXgtN2FBblIteVBJNzJTYzhEeVNDckN1c25sRlhrTXl3MGJKbjlBbTc0SkJnWTNHUXhJaTdSVGw4NnlXMkVrbk9YZDc2U3UxM2x6ZXQ2VUdZYnF6ZDQ0TFBSSm1aYVBhX0NRblkwa2NKS25xVmlaajNYcWNCcG1adUh1dnFWeGlCX0RZQlBUNkFUUEppNzlKZ19TN2Uyb3hR?oc=5)
+
+---
+
+### [لماذا يستمر السعال وسيلان الأنف بعد التعافي من نزلة البرد؟](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPWmdxTVI1bUlwNHJUMkh4cC1kMFNtMkx0MTJJSTVJbUJsb1pxNGdZMmsxMVdrcFNWdGNsTkhoWWQ0WHBrSnk1a0VSQWNMVndsWUpkaHZIV0I0dFFBc0NfaXJjYnV5dVhrcllNbldaRDd4UXRlcnYtUFcwV2JPcWZ4clN3NUFpa3diZTA3NmZYcWpKMjJjdWhxMnFzaTkwLTNPTDNzODFlLVZwS2tRc3V4ZEgweFZ2RjdSNmhGNEpCT25qNTd5WGZWZkwtbG0tclR6Q1d4bUtralNlQm8wcDJldjFTTzVmLXBFOWdlNzBhSFduSklOWW0zNFNOelRpbDZXQUg3cDcxQkJXVTUtTnl2QUlSYnhwNkdzWVhyeEt5WHk2UjhyOUV0X0t6Mmt0RW9id2VudmVjY0tZU2dLWC1aN2theFhDUzFrcEhBdEZfTVpBTUJiYVZZ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">نزلة البرد</span>
+
+<span class="news-basis">الصلة: “نزلة البرد” → داعي الاستعمال المتوقع «الزكام (common cold)» (L5)</span>
+
+المصدر: [www.uaebarq.ae](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPWmdxTVI1bUlwNHJUMkh4cC1kMFNtMkx0MTJJSTVJbUJsb1pxNGdZMmsxMVdrcFNWdGNsTkhoWWQ0WHBrSnk1a0VSQWNMVndsWUpkaHZIV0I0dFFBc0NfaXJjYnV5dVhrcllNbldaRDd4UXRlcnYtUFcwV2JPcWZ4clN3NUFpa3diZTA3NmZYcWpKMjJjdWhxMnFzaTkwLTNPTDNzODFlLVZwS2tRc3V4ZEgweFZ2RjdSNmhGNEpCT25qNTd5WGZWZkwtbG0tclR6Q1d4bUtralNlQm8wcDJldjFTTzVmLXBFOWdlNzBhSFduSklOWW0zNFNOelRpbDZXQUg3cDcxQkJXVTUtTnl2QUlSYnhwNkdzWVhyeEt5WHk2UjhyOUV0X0t6Mmt0RW9id2VudmVjY0tZU2dLWC1aN2theFhDUzFrcEhBdEZfTVpBTUJiYVZZ?oc=5)
 
 ---
 

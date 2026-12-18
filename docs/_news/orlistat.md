@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Orlistat؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (19)
+
+### [دراسة واسعة: جراحات السمنة تتفوق على الأدوية في إنقاص الوزن - شبكة مصدر الاخبارية](https://news.google.com/rss/articles/CBMi1gNBVV95cUxNb1BzRHdpb0gwS2JnQmpqbVE1YUgtb1R1ZTlUazlIQ0dSVDJDcUh4LWpIaU54TE9QbnE2Z3NwdnA5RFczc2xEUkxMd2I2eVcxX05PcmFOWW8xQnA2VERRUW1TSmRkQWRrQkhmY2R3RWxLTTIyM3hHWnhhcDFrem85Z0pOdHVsZUIxOEFuLTM5dWcxbnNPMENxNW0ySEtQQWJNR2pTeUIxa3lzMmwxVVRKWUlGUUJMc0w1UE9odHZpVC1ydVRIN2F6clB6ZUFxcXpmMU9Qc0J0SkF1bkRXQWJlQW9FM0hhQk5yWEJra2xQWU45aGJpWlZDRmJrSzZrMjlzcmd0ZC1MWTM3eHZsUlAwdlI4NDdrSUlzZmZvNE5Dbk95c2k0SVJVQ0N1d2l6X1VkckxKTnAwUk5ZZmRma2U0U2tXSUVpU25rOEFjemJaMmRoYlNYX1RjUDZ3QzRmQjAtazQwbHd0Ulh6MHpjSFQ0VUFhT2pkWVY1My1ySlhmWFdhTzZBWWxJMjgxTkpNQnBCVFdKVG52NnNER0g3SDRNcnExNnBiWDVJSmEtSUZteWx4RDVQSk5YeXVtdjdkNHJTaEF0TmxJcnBqeGY1OEtMSnFfRHBWUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة مصدر الاخبارية](https://news.google.com/rss/articles/CBMi1gNBVV95cUxNb1BzRHdpb0gwS2JnQmpqbVE1YUgtb1R1ZTlUazlIQ0dSVDJDcUh4LWpIaU54TE9QbnE2Z3NwdnA5RFczc2xEUkxMd2I2eVcxX05PcmFOWW8xQnA2VERRUW1TSmRkQWRrQkhmY2R3RWxLTTIyM3hHWnhhcDFrem85Z0pOdHVsZUIxOEFuLTM5dWcxbnNPMENxNW0ySEtQQWJNR2pTeUIxa3lzMmwxVVRKWUlGUUJMc0w1UE9odHZpVC1ydVRIN2F6clB6ZUFxcXpmMU9Qc0J0SkF1bkRXQWJlQW9FM0hhQk5yWEJra2xQWU45aGJpWlZDRmJrSzZrMjlzcmd0ZC1MWTM3eHZsUlAwdlI4NDdrSUlzZmZvNE5Dbk95c2k0SVJVQ0N1d2l6X1VkckxKTnAwUk5ZZmRma2U0U2tXSUVpU25rOEFjemJaMmRoYlNYX1RjUDZ3QzRmQjAtazQwbHd0Ulh6MHpjSFQ0VUFhT2pkWVY1My1ySlhmWFdhTzZBWWxJMjgxTkpNQnBCVFdKVG52NnNER0g3SDRNcnExNnBiWDVJSmEtSUZteWx4RDVQSk5YeXVtdjdkNHJTaEF0TmxJcnBqeGY1OEtMSnFfRHBWUQ?oc=5)
+
+---
 
 ### [دراسة موسعة: الجراحة أفضل من الأدوية في علاج السمنة وإنقاص الوزن](https://news.google.com/rss/articles/CBMi1gNBVV95cUxNUWlNRkdYNTlCWmwyOF9tUFZlcmVVZk5VeTJRY1BUQjFPdmJvaUlnQWtNWE5KOTJka3BnTlJJUUVmemFTWjIyanJIRVlGQTNqMGtFTk9oWDlvSVZSenJVbTZ6WmE0R3FGM0J4X2xCOUd4ZXZpMG53OHhTcFowTEVaeWpqSkdlbklUR2MyZmN3R2FfN2lzVUg1UzdhY2ZfSDQ0b2hFWHdvV0ZiZDY1WWliSWZWTVk4b2Y3ZTlDcjlUb0c0RDk5ejZDUmhBeDFNbzZwc0FOYnBfMVp2ckR4TERKYW9wTkNmWXlTN2lLd25zdlpkZi04MUlDTHNrR2ZUdXF2MkNYTE85c3JyV1I0UE8xV0xXVXBRU2JDTXZGQXlpZm12OTF0X1NaQ1dNdldIaG1GMFZkNTlZTEhRc09raGRWT1FZU3ByQmE1Nk5HT1p4c2FpNkk1QjM1Y3JXSEttYm01Qm1LTW5UX1NPNWVtSTFJM0RSX2tYR04wMGt1X21TZFl4UmMwNlVBX1R6NElEWmY2dzVRNUdZTW1YLUpkZEI3eDI3TzA4eG5OcnpsYkt4NjhKcV85N2UtTDUxSC1odDhwZnlFQU1zdXBzT2FJcTM0RVZ3Q2otdw?oc=5)
 

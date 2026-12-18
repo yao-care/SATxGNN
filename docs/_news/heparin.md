@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Heparin. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/heparin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن Heparin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Heparin؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Heparin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Heparin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/heparin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
+
+### [دراسة: الضحك أفضل علاج لمرض الانسداد الرئوي المزمن - الشرق الأوسط](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5)
+
+---
 
 ### ["العلوم والتكنولوجيا" تنظم فعالية توعوية حول الانسداد الرئوي المزمن - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMipwRBVV95cUxNZHBfMm9pUVhlb0dDd0ZCdGxpZFNFbkVXYnYtSVhpVGlTamZJR1ZNaWJIWGQwUDRaWFBUR1ptbFVqaE9nQ21oQWZZZ1dOS1BSV0h3d3l1eTV4enlYNzVrY1dMMnlXdU5uSm01X2FpZm9mWW1FVEVDRTJ5bWdxNzZPUllkdHVEMnNJcTBldkpLM09PdHhxZjZTMzJHNVp5WjhGSnpnME15eW45SHh5TE1ncmI1Ni1sNTY5UjJZUjVvdXZwTi12NWh0dWdzQkxMRUstWS13ZlZPZjJ3UlB3VEN6Z2R1NmZjSmJEQ3hybFZ4dXNtVzJWOHE5dzdKR2dpZmNjSFk5VGVTLWdxemg4cHFNVlVXOU11T25mN01ST2pfZ2xEWG9HTURYbEJ2aGNiOUVqcWtFUHJLYkhKbHFGRksxTWstUzhuMENLejF1SURxeloxTEl5aTdpaUxBTFNYZlp1MDQySWc5UzNvU2pMYUlJZGNKaVpvWUVuQVdhcjRaYjRaaUM3R3hOb2VwZXppdDJkelRtVXZCOVAxa2J2UEk3SDRWMEtYTDNtVl9OX2I3eU5ubWFsTE9GNDR5eFRnYm1xbEd6dEo2bHUzRVhINDFwcXNaU1lpMlk5cmg0UU1ZaEtzMloydVc5QzliR2FKUlpZUWIwSDhFZUVGUlh0LWNEb0I4a2VFUkwzT0Q3SW45TGNNaUhCclFTTlpibnFyRy01NUI1MW1QUQ?oc=5)
 

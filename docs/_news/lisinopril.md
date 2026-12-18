@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Lisinopril؟">
-يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>Lisinopril</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Lisinopril</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (25)
+## أخبار ذات صلة (26)
+
+### [خمس نقاط رئيسية مستخلصة من الإرشادات الجديدة بشأن الوقاية من أمراض القلب والأوعية الدموية.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcmFPQmRicFROM0pQT2UxbzRuZkQxd2hsaFBOT2FZLUtFYWU0c0M1S0pVd3pZZWRyX09iZklNRmt4NG5DZjlmTVZiVHhPX2RtVzNWYlA5dl9oRlpSNHJHZFFKSmotUHFTZ1l2VkREWWdScHFvbkFRcExxVHhCNTlhcTRXS18wcjVveHJxb0V2ZFZMWVJNZlE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcmFPQmRicFROM0pQT2UxbzRuZkQxd2hsaFBOT2FZLUtFYWU0c0M1S0pVd3pZZWRyX09iZklNRmt4NG5DZjlmTVZiVHhPX2RtVzNWYlA5dl9oRlpSNHJHZFFKSmotUHFTZ1l2VkREWWdScHFvbkFRcExxVHhCNTlhcTRXS18wcjVveHJxb0V2ZFZMWVJNZlE?oc=5)
+
+---
 
 ### [تقنية نانوية من كوبنهاغن وديوك تقرأ مؤشرات قصور القلب بكاميرا الهاتف الذكي](https://news.google.com/rss/articles/CBMiREFVX3lxTFBNcldydk52VzRCZ0pjUENsSkNFeW5GVVlNaTUtTDN1bVp2M3JkdFd5QlhUZ0FHNlBQSi0wYmZjQW0tUU1y?oc=5)
 

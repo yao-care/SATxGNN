@@ -1,22 +1,22 @@
 {
-  "generated": "2026-12-18T01:34:47.198524+00:00",
-  "count": 572,
+  "generated": "2026-12-18T08:29:20.907864+00:00",
+  "count": 585,
   "news": [
     {
-      "id": "caaef761c985",
-      "title": "اكتشاف علمي يفتح آفاقاً لعلاج السكري بآلية لا تعتمد على الإنسولين - The Libya Observer",
-      "published": "2026-12-18T00:42:31+00:00",
+      "id": "d750cdaeea69",
+      "title": "دراسة واسعة: جراحات السمنة تتفوق على الأدوية في إنقاص الوزن - شبكة مصدر الاخبارية",
+      "published": "2026-12-18T02:07:33+00:00",
       "sources": [
         {
-          "name": "The Libya Observer",
-          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94Mm5nQU5HcDJudlRDV1hQY3VBcnk2QWh4OXBhR3QwWHdHaEx6aUtnS1laaVkzd3VLdlFSTmIzdkJib1c5UHJFSzBNUXdPR3pCbEY0?oc=5"
+          "name": "شبكة مصدر الاخبارية",
+          "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNb1BzRHdpb0gwS2JnQmpqbVE1YUgtb1R1ZTlUazlIQ0dSVDJDcUh4LWpIaU54TE9QbnE2Z3NwdnA5RFczc2xEUkxMd2I2eVcxX05PcmFOWW8xQnA2VERRUW1TSmRkQWRrQkhmY2R3RWxLTTIyM3hHWnhhcDFrem85Z0pOdHVsZUIxOEFuLTM5dWcxbnNPMENxNW0ySEtQQWJNR2pTeUIxa3lzMmwxVVRKWUlGUUJMc0w1UE9odHZpVC1ydVRIN2F6clB6ZUFxcXpmMU9Qc0J0SkF1bkRXQWJlQW9FM0hhQk5yWEJra2xQWU45aGJpWlZDRmJrSzZrMjlzcmd0ZC1MWTM3eHZsUlAwdlI4NDdrSUlzZmZvNE5Dbk95c2k0SVJVQ0N1d2l6X1VkckxKTnAwUk5ZZmRma2U0U2tXSUVpU25rOEFjemJaMmRoYlNYX1RjUDZ3QzRmQjAtazQwbHd0Ulh6MHpjSFQ0VUFhT2pkWVY1My1ySlhmWFdhTzZBWWxJMjgxTkpNQnBCVFdKVG52NnNER0g3SDRNcnExNnBiWDVJSmEtSUZteWx4RDVQSk5YeXVtdjdkNHJTaEF0TmxJcnBqeGY1OEtMSnFfRHBWUQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
+          "name": "obesity",
+          "keyword": "السمنة",
           "related_drugs": []
         }
       ]
@@ -36,6 +36,747 @@
           "type": "indication",
           "name": "obesity",
           "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "59ff033694f6",
+      "title": "دراسة: الضحك أفضل علاج لمرض الانسداد الرئوي المزمن - الشرق الأوسط",
+      "published": "2026-12-17T18:39:44+00:00",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7be0185426d9",
+      "title": "مادلين طبر تطمئن جمهورها عبر \"فوشيا\" بعد نزيف المخ",
+      "published": "2026-12-17T16:32:30+00:00",
+      "sources": [
+        {
+          "name": "فوشيا",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9teVJ4WVl4ZEJtWE5JX1RXSmJROWtYd3d4c0VadXZNSmdnU3QycVFVUkxvN2N2NGNkLThxTlQtaFo2WVdaV2RadVNuaTBrajJjNlQxTXJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "نزيف المخ",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4bc24cb7f6d",
+      "title": "دراسة حديثة تكشف تأثيرا لافتا لدواء السكري على الدم - اخبارك نت",
+      "published": "2026-12-17T13:58:12+00:00",
+      "sources": [
+        {
+          "name": "اخبارك نت",
+          "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxNMG1wandYczhIcFhhQldmcHNjN1B4WEFBUDBWTzZSZnhYM0JGc3g5bWswX0FmenBPbkhWVi0yak1IQTJYNHBVVlVVYTZ5US1wMzJGSWJlNzRseGYteG95WENaVUkzUGRDZi1SVjFacmRLa3J3NUZXTDF6TzR5Z1VjbUxrREtveWh1S3hPS3dET0pZd2FZWU1YcFBNd2pURlk2dndnYlhWclVFUkd3VWJBdGxRb05KLXFPNG9IN0xKZTVkRmtOaGpGaVY0Zk5GOWNYRWROQU5vQnBCdW5WdXF4SmRPdzQ4bkV4N3k3aGxEMFpyRUhPaWNzMVNtZEFGMFhJSmx4OXNpM0dmX3NoVGVOZmFVTEtnRTI4ZlEtUW9ZdGdzYXVGOFZtWVJGN2NOZkRrX3FQcWtmQTNnd1ctOG9NTG50a1pfcnYwdDN1RFR1amNETVZpWXQ5NmQtaTFNMzlVNF9yY2d5cm1IeV9vX1Y0LVIwcE9jRlo0MkkwRVo1ZHo3ZV9yX280M1hDbDF0eUFXX2c1Y2tSa2o3LTM1V0NYSHAxaXo3a0k0Yy02T1pnczFzN2syaHd2ZnA3cUg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9bc9fde1184a",
+      "title": "خمس نقاط رئيسية مستخلصة من الإرشادات الجديدة بشأن الوقاية من أمراض القلب والأوعية الدموية.",
+      "published": "2026-12-17T11:45:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcmFPQmRicFROM0pQT2UxbzRuZkQxd2hsaFBOT2FZLUtFYWU0c0M1S0pVd3pZZWRyX09iZklNRmt4NG5DZjlmTVZiVHhPX2RtVzNWYlA5dl9oRlpSNHJHZFFKSmotUHFTZ1l2VkREWWdScHFvbkFRcExxVHhCNTlhcTRXS18wcjVveHJxb0V2ZFZMWVJNZlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "أمراض القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5f1449ba5306",
+      "title": "بعد نزيف المخ وعملية قسطرة دقيقة... مادلين طبر تطمئن جمهورها",
+      "published": "2026-12-16T19:02:32+00:00",
+      "sources": [
+        {
+          "name": "https://hawacom.tv/",
+          "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQaXN5YU0wdG0tRldralFKZWc2NkswN1JiYU11aDRsa1RCNVk0RXBWRGRqNGpETmxMUmVWdkhmTzVSUDQ3U0ZNRDA5OEkyRFhzYXRaWlgtM0Y1T3FLa0I2R2VSbTJ0TURGc1lvZTEtN2FUcmJBQUxJU3ZuTC11cjBTYmFpbkl0NjIyYzN5ZjFISGF0VVBpRXFfWTFzUm9SaGhSR1laRUM2d3ZOUEtCaGRoTUVSSHkwaHBwUDN2RXg1MUF2ZUJHanB3WURMTkt1eVdVQkF0cV94MEdTUHZUTGxkQmg5LVoxbWFLSmlRVlA5NEVSaHVhLTEySlp0LW11eXhBTm1keW9KdXk4V29rNjZQX2FNRzNNQ2lnUDQ1WkNrVHlQWmZ6M01oZHluamR1ZzNLMDhvaVYwYjl2T2hzYUJZTU9vZWFzd0J3UThQc3dBLXBBcVZqVERBeldJT3hEOUZvMGozR2VLWGZXTlFNTUJPNlEtODFyNnJIdndieHc1UjZQM1I4QXNMclQyLVVtNXhIODlXVG93SFBubGVDQWJaR1RvalQydUVPTjhmUmY2MUJxUVZGaDVhS1NnR0tUT1J6X1lWcGZIVF95OEJUOXZLUkJrblM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "نزيف المخ",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb5a115314d0",
+      "title": "مادلين طبر تكشف لـ\"إرم نيوز\" تفاصيل تعافيها من نزيف المخ - إرم نيوز",
+      "published": "2026-12-16T18:46:34+00:00",
+      "sources": [
+        {
+          "name": "إرم نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zMGFDX21td1lqeXdKd0UyRGVvQkpDdEtXc3lPQmJWdTVxS3Axb2M1bXpYcGl2a2ZMVzZxaDdpcEt5U29XZGVFUGxnUUdwSlhMM0lNc0dnUWh0UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "نزيف المخ",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3072b7c65adb",
+      "title": "كم مرة يجب فحص العين سنويًا لمريض السكري؟- طبيب يجيب \"فيديو\"",
+      "published": "2026-12-16T17:57:29+00:00",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMiggRBVV95cUxPbmgzcWdMV2VOaUR3SkFGT0tIMnhVcW52UjhlQm9SWmpLcERTd1J0dWRoUDBHX2dFOUNSUXdfdWdMTldZTm9WSnozUktfWnJrQ3RINno4OU9sazR2WkdmOFdoVVdnTnZIS2dVQnpxY0Q0dHdHSDFCMlVOVURrQTRLNk01MFBrU0pJdk94SW96a25ZT0JtN0VBcnFXcGxoVl9Jc1BEY19FUkdiTXRoYUdNaGlqalU3T0VieHJKU0swLWRSNzJ4WE9EaUtrLW1BODBDcnpUaTJxV3pRTnlQSHZuRGxUc2o0RzVoWEZuNldvc2hrd0dQZVMwSl8xaHhBNlVZYmZMcEZBNnhXa21TX3lPVFgyenhRcVpHQWlsSlI3SzFpLTFVbWNhdG1uZXlJY1ZBYUJFc0VrZ3VsVS1aTG9tOW9nTWpQVWlnX2hwMkRrUnRWQ1VrdWpUai1JMFBseURuMFgxQlFEaTRCT1RRUDgxRl9LVVUtQllpcU9LVldUQk1uUWlwYjVvRENyM2xUd2RfUm9iM3hFT1JQWmtkdHJLVjRDSGZ1SVdjQjQwaVp5QXdyQU14dVJIaDAwUElBVzhpb1dkOUpfZ3AySnNIWFluWXREbUJFeTB1TzhoelcxM29MMkZaQTZDeF9TMDl0aWp6TC1hVGpmNmF2ZFJFX1FKeUNB0gGHBEFVX3lxTFB3OG1UNWxPbFNxNE5CeHVQWkctRzFPdC1ZdmpJcEpGUENaajJGd3pKVXQ2MFVDVnJsSW0zdmoxNmRZTURwMGhCdGtYOW5Ya05LakZRRVkwYUMxMGEzc25ZSTNMUFFiM1ZJUWR2cjA0RTYxcXdqd3BZb1Bhd3pZNlk3MHItYnpCVjJfN0ZheTR0WUNVYU9fb3VJLXc2eUZaR055QU9oMUUxLUZlOEF4cUxvVlo0elY1QTZKNmdwRFZ6anZLOFRrT2R2UG00NUxxM3BzRk9JMG1BWC1Sal9pMXVBMXZDQjBYNXVza0lhWFVBMFVwNUV2VjJvYmhLOFU0cnZSRXItMkpmTm5wM3VleTZBRF9vaElBelI0Yld4N1JvcU1ySGdfTzI1c01kaFB0RjI3ZFBUd3UyU3JmWk1tQWVfVW5yYV8wOXY5MVVmcGh6cVJZLWFoY0N1cHM2UWprU2p2ZWZsN2o5WXRHR0MzZDJSX2RTRGtOeThISFZYWmh5YkJCYjRieFQyd29RV29Ob2tCOFJHUEFIemJYaUhfM3lyUW1MVWFEaU9OV25iYTQzYS1EWEJaYmI2TklfcjhreHRERkl5ekpoLXNvSHZRNS1EcC1MNGV6ZVRETWlPeDd6N21VTFVFLWxYc2NsM1BkYVdISG1hd2F1ZkFhVVVMV0M4WjhZMElUZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f199c9bdd7dc",
+      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
+      "published": "2026-12-16T14:41:28+00:00",
+      "sources": [
+        {
+          "name": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9e2ead2db905",
+      "title": "فيروسات الشتاء.. كيف تفرق بين الإنفلونزا وكوفيد ونزلة البرد؟ - Arabisk London",
+      "published": "2026-12-16T10:50:26+00:00",
+      "sources": [
+        {
+          "name": "Arabisk London",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNdF9ZQjk2YWNVLTF2Mlpfal9YNW54QXdRc2VDcVQwLVp1TUNta002ejlrSjcyaGxBaUV2LU1CZGFhWkhlcjB4TG1HeGtfSTlLamlBTDZ5RDRkV18zRTlxNkJLcFdwMGhTT0RKX1MtN3RZSDUyc01ocG9uSUVLci1peFI4dVJiLU1mMUJNTmJDUENWMXdYXy1nUzZvNEhGVWtqWnlzTVk0OW5tbDZvMzh1TFdYbkJsbzNmYjNPcnV2MWxyN21rUl9ycGVwX05TQUNDUVV3Uko4N2NoVkwwVkc0MEltUVR3Zl9BaHUwenByNmVkZjhRWGlIdkFaRmN3aUxhS1pJRWVRWlRSU1VveTJ3TWQ5X0JkM01KeHgwSzBXT05KZ3RyRGthaGU0eUp3TlhaLUlDOEZQRXg0TXpzOWhlRWdSZy0xbEJvTEFnWUNncWs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9c3da280566d",
+      "title": "لماذا يستمر السعال وسيلان الأنف بعد التعافي من نزلة البرد؟",
+      "published": "2026-12-16T06:28:40+00:00",
+      "sources": [
+        {
+          "name": "www.uaebarq.ae",
+          "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPWmdxTVI1bUlwNHJUMkh4cC1kMFNtMkx0MTJJSTVJbUJsb1pxNGdZMmsxMVdrcFNWdGNsTkhoWWQ0WHBrSnk1a0VSQWNMVndsWUpkaHZIV0I0dFFBc0NfaXJjYnV5dVhrcllNbldaRDd4UXRlcnYtUFcwV2JPcWZ4clN3NUFpa3diZTA3NmZYcWpKMjJjdWhxMnFzaTkwLTNPTDNzODFlLVZwS2tRc3V4ZEgweFZ2RjdSNmhGNEpCT25qNTd5WGZWZkwtbG0tclR6Q1d4bUtralNlQm8wcDJldjFTTzVmLXBFOWdlNzBhSFduSklOWW0zNFNOelRpbDZXQUg3cDcxQkJXVTUtTnl2QUlSYnhwNkdzWVhyeEt5WHk2UjhyOUV0X0t6Mmt0RW9id2VudmVjY0tZU2dLWC1aN2theFhDUzFrcEhBdEZfTVpBTUJiYVZZ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "نزلة البرد",
+          "related_drugs": [
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "meclizine",
+              "name": "Meclizine",
+              "url": "/drugs/meclizine/"
+            },
+            {
+              "slug": "methadone",
+              "name": "Methadone",
+              "url": "/drugs/methadone/"
+            },
+            {
+              "slug": "salbutamol",
+              "name": "Salbutamol",
+              "url": "/drugs/salbutamol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "00b99bfffaf4",
+      "title": "\"العلوم والتكنولوجيا\" تنظم فعالية توعوية حول الانسداد الرئوي المزمن - وكالة الانباء الاردنية",
+      "published": "2026-12-15T14:17:28+00:00",
+      "sources": [
+        {
+          "name": "وكالة الانباء الاردنية",
+          "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNZHBfMm9pUVhlb0dDd0ZCdGxpZFNFbkVXYnYtSVhpVGlTamZJR1ZNaWJIWGQwUDRaWFBUR1ptbFVqaE9nQ21oQWZZZ1dOS1BSV0h3d3l1eTV4enlYNzVrY1dMMnlXdU5uSm01X2FpZm9mWW1FVEVDRTJ5bWdxNzZPUllkdHVEMnNJcTBldkpLM09PdHhxZjZTMzJHNVp5WjhGSnpnME15eW45SHh5TE1ncmI1Ni1sNTY5UjJZUjVvdXZwTi12NWh0dWdzQkxMRUstWS13ZlZPZjJ3UlB3VEN6Z2R1NmZjSmJEQ3hybFZ4dXNtVzJWOHE5dzdKR2dpZmNjSFk5VGVTLWdxemg4cHFNVlVXOU11T25mN01ST2pfZ2xEWG9HTURYbEJ2aGNiOUVqcWtFUHJLYkhKbHFGRksxTWstUzhuMENLejF1SURxeloxTEl5aTdpaUxBTFNYZlp1MDQySWc5UzNvU2pMYUlJZGNKaVpvWUVuQVdhcjRaYjRaaUM3R3hOb2VwZXppdDJkelRtVXZCOVAxa2J2UEk3SDRWMEtYTDNtVl9OX2I3eU5ubWFsTE9GNDR5eFRnYm1xbEd6dEo2bHUzRVhINDFwcXNaU1lpMlk5cmg0UU1ZaEtzMloydVc5QzliR2FKUlpZUWIwSDhFZUVGUlh0LWNEb0I4a2VFUkwzT0Q3SW45TGNNaUhCclFTTlpibnFyRy01NUI1MW1QUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7b63aa6a5f3",
+      "title": "دراسة: ممارسة الرياضة بانتظام تحسن التنفس والقدرة على الحركة لدى مرضى الانسداد الرئوي المزمن - ايجي بودكاست",
+      "published": "2026-12-15T12:18:04+00:00",
+      "sources": [
+        {
+          "name": "ايجي بودكاست",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ObWcxOGp6eXRTSThTV3BpYS1LSFExZTNPNWs4U1dkMV96M0hxYXBRVmQxVzJNcEFmQlZ4Mjk2TndVVTlX?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7c9e0c03359",
+      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
+      "published": "2026-12-15T11:34:00+00:00",
+      "sources": [
+        {
+          "name": "العربية",
+          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "636356fef9a7",
+      "title": "بعد جراحة نزيف المخ.. مادلين طبر تستعد لمغادرة المستشفى - المشهد العربي",
+      "published": "2026-12-15T11:10:22+00:00",
+      "sources": [
+        {
+          "name": "المشهد العربي",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFeWRiZUU2c2dES0Y4c25UQ1JibW1NY0Eyem1zSzYtUTVHZGtGMm9PV1BicFhxblVTQVFCTVVrNEdsTHgtSWp5T0pFQWNJWHJwMnfSAVBBVV95cUxQMUNzdVhMTXhPS1IxZVE3SW9EWVBPeEdqWFp1T19FME41enpQdG82dEV0UXI4X2t2RXJtUmo1cVdKQUdLbi00OEJVZHRGazBFUA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "نزيف المخ",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46cfe87503cd",
+      "title": "دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية",
+      "published": "2026-12-15T08:42:21+00:00",
+      "sources": [
+        {
+          "name": "صحيفة سبق الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e47d49d3e3b1",
+      "title": "علامات مبكرة تكشف عن الإصابة بمرض الانسداد الرئوي المزمن - مانكيش نت",
+      "published": "2026-12-14T19:13:33+00:00",
+      "sources": [
+        {
+          "name": "مانكيش نت",
+          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPT0huNGQ5d2RPVlVib1RJeGM5Y2Ywd2JISWx2VFJMbnp0Yzc5UzR5X1pURm5PUERsV0FpZ0UyczZla05MRGRQcERCTUFpcUZIZGhjeEVKZUY2T2pmWXpubjVOelNaSmFaNVp1cmlBaEY3X2RpSTNPYkhGZ0F2aGc0NjRCaVFXZ1N0YlFZOE5JRGdtQ21RRWhMLWNEemIyNGRPNzVwSmZlNjd1WmM1SUF6T1JGaFhqR3R6dFNkQ0hiekV0ZkRWa04tcy14ZlZBNmNmVnFXeVJ3TktSNmRDNEpuck9FbjNEWUpVYm1pVkhINGMtY0ZsYVZBU1c5eGpTc3k1Wm5VLUZSc1FaTFZES2N3N1c4REZQZHZXQ042VmZacXNTUWRVMC1jajhmSWlTU25kVlhXZUZvbWVkWGZaTENFOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f1e7bf3d602",
+      "title": "ارتفاع ضغط الدم يهدد بأمراض القلب\r... حتى بعد ضبطه!",
+      "published": "2026-12-14T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "الراي",
+          "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxOTzRwbDhlVzBWTlNyNFJCdVZIR2FKSEdpaGZlY0UwVW9FYTRZUElZdnpFMzNXcEk0SndDUVRRMjlvdFdTTXBBZFZXZkFWeExxZEpHUXBSX3llVGdfMUpvUWctSlkxSGF2MXhZcFBIYTVTMFM3RDgzQzZ4QjNLNThvNF81RklDaEFXSjhINUw3Z2hDZ2V4aExKajNSRVRIcWVtMElvcWxBZFI3TURUTlYteVR1OXBNbkxNS3loUzdndTktX1J2UXByVWVqNF9wajRvTzdKTzBrQWt1SERNQkJDbFhWczc2Vy1rZEwxajhXYzJxRW5wVEdfbXpkZ3hzZmkyZEZ6MnhRRnFYbkRjc09mcG9WNm55RFFuZjZBeV9OWGptNHFDWlRrcXBDZU0wZGx2OUJvQjlfQTZadlNrcmF0Y2RIQnVDazRsTDNVbFN5OGoxYmoyYW9HUzVjSjk1Vi1Gc2U1eWYzWTEtYVNzTUxGUG9MMlJlNEhkdV85eW9fcWw4NXl1UWEtek1hbllmODlCc25KSWtBLXR1VXlnYmg1aUREVm0xQ3JWZjVJLUV0X1Y1ckhBNWpyRXNXX3FpQTd2VU5sN29TMk9QTEU0UUdlRXRUSmUwbVdWU2tQUXZOWGVNRG9wazh3NElJWTY3UDRNeUFmcklpQmQ1V3p5d2QzV3dZLUdZT1lOeElNSWtR0gFaQVVfeXFMTzdwOV90LXJKUFVTUExodnRMdnBkOHR4TmJBZFg2VU1xS0J1OVZxZHNxVkphZEV1S2FLWUJtaVlERlVxOXFlUXRZTWQyVUZUaUtlbWZyV3RtOUFR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "ارتفاع ضغط الدم",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e307dd57b01e",
+      "title": "طبيب يوصي بتناول هذا الخضار كل يوم: صديق مريض السكري",
+      "published": "2026-12-14T16:46:00+00:00",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPV25sZTNnd3FSRTBkQW9ZbExjbnVaMG1SOXgxMU9ONWVPQWJlS200enlicmpKd05nd0tBSjJuZlZjY20tNjFhUHNMMGlWMmg4Q1pDQjZjRzBQUm9kem5vbnNvdW9xS3c2d0FySXRWcl9tMzZFNFYzc29kZHl6V1JZVVhpa05WQ25kTXdEbUJkbS11N04xWGRnXzBYNFFGV1RPYzF3eGtiby1YRV85Y2ZOWE0xb2x6OTFjbk5NZVc0SEl6enZpeUhkbEV3X0dMZ3h2NHkzSjZKeVVmam1aTnhpUTc2eUdvNnU1VWUxb3BhcVg4Tnhfb2FraGR6VHBmZXhOT093RVUwYkZhaGxLTXltYlBzM1VwdWNaYl9zSDRmRmJwYkFWQVFHSXowRDhkeUJTLTgxMWxOX1BGOWJZTy1VdjJZT3laNVJTRkFvdFk1N2kxbGhYeU8yaWY2TEFQSUc3YUtoSGtBNW8tRVpZbG1Cckx4UG9RMnFGZlRwZlNLekVMV25jUmtzR254dmg5NWVHYkQ1aU5wQ2pTMlJzY01MZjRzOC1qS3hvekotOVBJZ29hVExmcEhmZGZ1NzJ1RHk1U0RxRlFuaGtpOVNMN0RUWWlGSFdpc0x0VnlfUm00VHZjM2RCR0HSAesDQVVfeXFMTXQ2U2FFcTZqSU5SX25EdXYzN3JkZ1FwWEpwcm1pbENvQk1iWEN6S3FCX19SS1hwdXlpcVVmbUdUUGtjcmZXM0cwSEpxdVVkamQ1enk4RGJhc1NwQUNGeFVMblBEOEFEVlJoZGJmeEZTbXVyV0hjQ25UcFJka0xQWjlTdk1GN3lIUEVUdUJFZGR6d0o3ZU9heUZPQW9XS2xrR2NnYVhRcEVWY1BxdVYxTHlMbTB4aHowc0VVa1dDSkk3S0R5YlFYWU1fcTV6WFoxNFNzZ3otTkxOa1BJUThuWnY2MGVadktQTUxYUW02WGY4NU96dm5nX011LTlPdHZvXzY4aFRpT0ZHVHA5amNZakRYYV9RRDdwQzJPdFJ6cHZMZUVpdEpYZjVCeGZGSFlWYk5EdlhtOWY5Q3hEV2JNYnA2SS14TU1nTjBlWWhPQlkzZnN5Y1laZ2VobnRYZC1WcGcwM1g3MGNJQ0dIUHpxSTQ2Q0VZb0l2WWhnVk83eWExRW9LTFJFenczT2JJMzZpNDlIa1l1Y3JNTjRzVTFTSzhOTjdPYkNIV1MxLTNXbjBSMTdCQ1ZxaDhDb0wzWGpjU2FUV0lhM1ZEMXdBQ2Vwd1V3anJicW9SREVIdUpJb1BvTnBZaGtFTTA1cVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "506cbba06500",
+      "title": "بعد جراحة نزيف المخ.. مادلين طبر تكشف موعد مغادرتها المستشفى وعودتها للعمل",
+      "published": "2026-12-14T13:32:21+00:00",
+      "sources": [
+        {
+          "name": "خليجيون",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MTV9tNUFBb2hpV2dpeHNmOEpiRDBSVDBoakdWQ3YwOHRQWUNKenRBejktbHFNRHc0MEV4bDcwcnBSRkFRY1FxSkd3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "نزيف المخ",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7a31d08fcaa4",
+      "title": "بعد نزيف المخ والجراحة.. تطورات الحالة الصحية للفنانة مادلين طبر - تليجراف مصر",
+      "published": "2026-12-14T13:12:00+00:00",
+      "sources": [
+        {
+          "name": "تليجراف مصر",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xUmtFUWlmdjEzVGJSX3BTUkszdGxXOTNWMFNXQlB6Z0xyU3FiUnFrOUtaNzllREpQdmxrb2JLNHd0ZDgxS0VXZHR3VEl4WG9zQ01wYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "نزيف المخ",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a4870c99b2d",
+      "title": "أشرف زكي: هذه حالة مادلين طبر بعد نزيف المخ - وكالة رم للأنباء",
+      "published": "2026-12-14T12:08:15+00:00",
+      "sources": [
+        {
+          "name": "وكالة رم للأنباء",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVmVVeFhjcnUweHJIUS1HZkZkTjFGbTBvQUU1VDFKcTBBWmF2VFZwalVaUXIxcTEtSlE2UXVpeGJDN2x0VVhIYmc2SFNNaHRaZ1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "intracerebral hemorrhage",
+          "keyword": "نزيف المخ",
+          "related_drugs": [
+            {
+              "slug": "amlodipine",
+              "name": "Amlodipine",
+              "url": "/drugs/amlodipine/"
+            },
+            {
+              "slug": "ramipril",
+              "name": "Ramipril",
+              "url": "/drugs/ramipril/"
+            },
+            {
+              "slug": "telmisartan",
+              "name": "Telmisartan",
+              "url": "/drugs/telmisartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2256619073ee",
+      "title": "يوجد في فيتنام حاليًا ما يقرب من 2.2 مليون شخص يعانون من مرض الانسداد الرئوي المزمن (COPD).",
+      "published": "2026-12-14T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTW42dVNNMUg5VFRqNm1wUGRDV0ZSOHN3MVpVOTlMZm05UzZfSmItTWM0Y0g4NGRkdUlmR3NpYjBDRlBKZlkteTBkNUZITnNjZUhVR0FVVnlwblZyUmRXc0RBbTlid2pQNzdnX1pLQXk0TFJZWGR5U0R2UVVfaWVTX0VoYTdaWUN0R2hodGhPUVhfOTF0NkZ6YjZaNHZ2WlRfeEY3OFJpd042SUgyU1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d979e1962ceb",
+      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
+      "published": "2026-12-01T07:00:48+00:00",
+      "sources": [
+        {
+          "name": "الشرق",
+          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caaef761c985",
+      "title": "اكتشاف علمي يفتح آفاقاً لعلاج السكري بآلية لا تعتمد على الإنسولين - The Libya Observer",
+      "published": "2026-12-18T00:42:31+00:00",
+      "sources": [
+        {
+          "name": "The Libya Observer",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94Mm5nQU5HcDJudlRDV1hQY3VBcnk2QWh4OXBhR3QwWHdHaEx6aUtnS1laaVkzd3VLdlFSTmIzdkJib1c5UHJFSzBNUXdPR3pCbEY0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
           "related_drugs": []
         }
       ]
@@ -485,25 +1226,6 @@
       ]
     },
     {
-      "id": "f199c9bdd7dc",
-      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
-      "published": "2026-12-16T14:41:28+00:00",
-      "sources": [
-        {
-          "name": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "967deb624aac",
       "title": "نور الغندور تنشر صورها بعد حلاقة شعرها بالكامل: رحلة مؤلمة مع الثعلبة - موقع ليالينا",
       "published": "2026-12-16T12:49:12+00:00",
@@ -883,25 +1605,6 @@
       ]
     },
     {
-      "id": "c7c9e0c03359",
-      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
-      "published": "2026-12-15T11:34:00+00:00",
-      "sources": [
-        {
-          "name": "العربية",
-          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "الاكتئاب",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "7c3465d21794",
       "title": "المهدية: المستشفى الجامعي الطاهر صفر يجري أول عملية إزالة تضخم البروستاتا الحميد بتقنية الليزر في تونس",
       "published": "2026-12-15T09:16:16+00:00",
@@ -938,25 +1641,6 @@
               "url": "/drugs/nitroprusside/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "46cfe87503cd",
-      "title": "دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية",
-      "published": "2026-12-15T08:42:21+00:00",
-      "sources": [
-        {
-          "name": "صحيفة سبق الإلكترونية",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
         }
       ]
     },
@@ -1212,106 +1896,6 @@
               "slug": "ropinirole",
               "name": "Ropinirole",
               "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d979e1962ceb",
-      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
-      "published": "2026-12-01T07:00:48+00:00",
-      "sources": [
-        {
-          "name": "الشرق",
-          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -2457,25 +3041,6 @@
         {
           "name": "البوابة نيوز",
           "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XWTdjN2ZrZmNNbENoNDVmcFp3Y0JIM0RhTFowc3FGbWlNYVhtSUNkaTJRQnF3Rm1QRWFHZ2FNMlA2amd5T3dKS05tSFI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e307dd57b01e",
-      "title": "طبيب يوصي بتناول هذا الخضار كل يوم: صديق مريض السكري",
-      "published": "2026-12-14T16:46:00+00:00",
-      "sources": [
-        {
-          "name": "الكونسلتو",
-          "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxPV25sZTNnd3FSRTBkQW9ZbExjbnVaMG1SOXgxMU9ONWVPQWJlS200enlicmpKd05nd0tBSjJuZlZjY20tNjFhUHNMMGlWMmg4Q1pDQjZjRzBQUm9kem5vbnNvdW9xS3c2d0FySXRWcl9tMzZFNFYzc29kZHl6V1JZVVhpa05WQ25kTXdEbUJkbS11N04xWGRnXzBYNFFGV1RPYzF3eGtiby1YRV85Y2ZOWE0xb2x6OTFjbk5NZVc0SEl6enZpeUhkbEV3X0dMZ3h2NHkzSjZKeVVmam1aTnhpUTc2eUdvNnU1VWUxb3BhcVg4Tnhfb2FraGR6VHBmZXhOT093RVUwYkZhaGxLTXltYlBzM1VwdWNaYl9zSDRmRmJwYkFWQVFHSXowRDhkeUJTLTgxMWxOX1BGOWJZTy1VdjJZT3laNVJTRkFvdFk1N2kxbGhYeU8yaWY2TEFQSUc3YUtoSGtBNW8tRVpZbG1Cckx4UG9RMnFGZlRwZlNLekVMV25jUmtzR254dmg5NWVHYkQ1aU5wQ2pTMlJzY01MZjRzOC1qS3hvekotOVBJZ29hVExmcEhmZGZ1NzJ1RHk1U0RxRlFuaGtpOVNMN0RUWWlGSFdpc0x0VnlfUm00VHZjM2RCR0HSAesDQVVfeXFMTXQ2U2FFcTZqSU5SX25EdXYzN3JkZ1FwWEpwcm1pbENvQk1iWEN6S3FCX19SS1hwdXlpcVVmbUdUUGtjcmZXM0cwSEpxdVVkamQ1enk4RGJhc1NwQUNGeFVMblBEOEFEVlJoZGJmeEZTbXVyV0hjQ25UcFJka0xQWjlTdk1GN3lIUEVUdUJFZGR6d0o3ZU9heUZPQW9XS2xrR2NnYVhRcEVWY1BxdVYxTHlMbTB4aHowc0VVa1dDSkk3S0R5YlFYWU1fcTV6WFoxNFNzZ3otTkxOa1BJUThuWnY2MGVadktQTUxYUW02WGY4NU96dm5nX011LTlPdHZvXzY4aFRpT0ZHVHA5amNZakRYYV9RRDdwQzJPdFJ6cHZMZUVpdEpYZjVCeGZGSFlWYk5EdlhtOWY5Q3hEV2JNYnA2SS14TU1nTjBlWWhPQlkzZnN5Y1laZ2VobnRYZC1WcGcwM1g3MGNJQ0dIUHpxSTQ2Q0VZb0l2WWhnVk83eWExRW9LTFJFenczT2JJMzZpNDlIa1l1Y3JNTjRzVTFTSzhOTjdPYkNIV1MxLTNXbjBSMTdCQ1ZxaDhDb0wzWGpjU2FUV0lhM1ZEMXdBQ2Vwd1V3anJicW9SREVIdUpJb1BvTnBZaGtFTTA1cVE?oc=5"
         }
       ],
       "keywords": [
@@ -7861,25 +8426,6 @@
       ]
     },
     {
-      "id": "9e2ead2db905",
-      "title": "فيروسات الشتاء.. كيف تفرق بين الإنفلونزا وكوفيد ونزلة البرد؟ - Arabisk London",
-      "published": "2026-12-16T10:50:26+00:00",
-      "sources": [
-        {
-          "name": "Arabisk London",
-          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNdF9ZQjk2YWNVLTF2Mlpfal9YNW54QXdRc2VDcVQwLVp1TUNta002ejlrSjcyaGxBaUV2LU1CZGFhWkhlcjB4TG1HeGtfSTlLamlBTDZ5RDRkV18zRTlxNkJLcFdwMGhTT0RKX1MtN3RZSDUyc01ocG9uSUVLci1peFI4dVJiLU1mMUJNTmJDUENWMXdYXy1nUzZvNEhGVWtqWnlzTVk0OW5tbDZvMzh1TFdYbkJsbzNmYjNPcnV2MWxyN21rUl9ycGVwX05TQUNDUVV3Uko4N2NoVkwwVkc0MEltUVR3Zl9BaHUwenByNmVkZjhRWGlIdkFaRmN3aUxhS1pJRWVRWlRSU1VveTJ3TWQ5X0JkM01KeHgwSzBXT05KZ3RyRGthaGU0eUp3TlhaLUlDOEZQRXg0TXpzOWhlRWdSZy0xbEJvTEFnWUNncWs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "البرد",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "0d40f4cf5b00",
       "title": "متحور كورونا الجديد «بيرجو» يثير القلق.. هل تتراجع فاعلية المناعة السابقة أمامه؟ - مقالات نيوز -",
       "published": "2026-12-16T06:38:24+00:00",
@@ -7924,96 +8470,6 @@
       ]
     },
     {
-      "id": "00b99bfffaf4",
-      "title": "\"العلوم والتكنولوجيا\" تنظم فعالية توعوية حول الانسداد الرئوي المزمن - وكالة الانباء الاردنية",
-      "published": "2026-12-15T14:17:28+00:00",
-      "sources": [
-        {
-          "name": "وكالة الانباء الاردنية",
-          "link": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNZHBfMm9pUVhlb0dDd0ZCdGxpZFNFbkVXYnYtSVhpVGlTamZJR1ZNaWJIWGQwUDRaWFBUR1ptbFVqaE9nQ21oQWZZZ1dOS1BSV0h3d3l1eTV4enlYNzVrY1dMMnlXdU5uSm01X2FpZm9mWW1FVEVDRTJ5bWdxNzZPUllkdHVEMnNJcTBldkpLM09PdHhxZjZTMzJHNVp5WjhGSnpnME15eW45SHh5TE1ncmI1Ni1sNTY5UjJZUjVvdXZwTi12NWh0dWdzQkxMRUstWS13ZlZPZjJ3UlB3VEN6Z2R1NmZjSmJEQ3hybFZ4dXNtVzJWOHE5dzdKR2dpZmNjSFk5VGVTLWdxemg4cHFNVlVXOU11T25mN01ST2pfZ2xEWG9HTURYbEJ2aGNiOUVqcWtFUHJLYkhKbHFGRksxTWstUzhuMENLejF1SURxeloxTEl5aTdpaUxBTFNYZlp1MDQySWc5UzNvU2pMYUlJZGNKaVpvWUVuQVdhcjRaYjRaaUM3R3hOb2VwZXppdDJkelRtVXZCOVAxa2J2UEk3SDRWMEtYTDNtVl9OX2I3eU5ubWFsTE9GNDR5eFRnYm1xbEd6dEo2bHUzRVhINDFwcXNaU1lpMlk5cmg0UU1ZaEtzMloydVc5QzliR2FKUlpZUWIwSDhFZUVGUlh0LWNEb0I4a2VFUkwzT0Q3SW45TGNNaUhCclFTTlpibnFyRy01NUI1MW1QUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "الانسداد الرئوي",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f7b63aa6a5f3",
-      "title": "دراسة: ممارسة الرياضة بانتظام تحسن التنفس والقدرة على الحركة لدى مرضى الانسداد الرئوي المزمن - ايجي بودكاست",
-      "published": "2026-12-15T12:18:04+00:00",
-      "sources": [
-        {
-          "name": "ايجي بودكاست",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1ObWcxOGp6eXRTSThTV3BpYS1LSFExZTNPNWs4U1dkMV96M0hxYXBRVmQxVzJNcEFmQlZ4Mjk2TndVVTlX?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "الانسداد الرئوي",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e47d49d3e3b1",
-      "title": "علامات مبكرة تكشف عن الإصابة بمرض الانسداد الرئوي المزمن - مانكيش نت",
-      "published": "2026-12-14T19:13:33+00:00",
-      "sources": [
-        {
-          "name": "مانكيش نت",
-          "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPT0huNGQ5d2RPVlVib1RJeGM5Y2Ywd2JISWx2VFJMbnp0Yzc5UzR5X1pURm5PUERsV0FpZ0UyczZla05MRGRQcERCTUFpcUZIZGhjeEVKZUY2T2pmWXpubjVOelNaSmFaNVp1cmlBaEY3X2RpSTNPYkhGZ0F2aGc0NjRCaVFXZ1N0YlFZOE5JRGdtQ21RRWhMLWNEemIyNGRPNzVwSmZlNjd1WmM1SUF6T1JGaFhqR3R6dFNkQ0hiekV0ZkRWa04tcy14ZlZBNmNmVnFXeVJ3TktSNmRDNEpuck9FbjNEWUpVYm1pVkhINGMtY0ZsYVZBU1c5eGpTc3k1Wm5VLUZSc1FaTFZES2N3N1c4REZQZHZXQ042VmZacXNTUWRVMC1jajhmSWlTU25kVlhXZUZvbWVkWGZaTENFOA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "الانسداد الرئوي",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "baa34bb6b9a4",
       "title": "عن عمر يناهز 47 عاماً.. وفاة الفنان المصري عمرو محمد علي بعد صراع مع مرض \"التصلب المتعدد\" - اخبارك نت",
       "published": "2026-12-14T14:26:40+00:00",
@@ -8029,36 +8485,6 @@
           "name": "multiple sclerosis",
           "keyword": "التصلب المتعدد",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "2256619073ee",
-      "title": "يوجد في فيتنام حاليًا ما يقرب من 2.2 مليون شخص يعانون من مرض الانسداد الرئوي المزمن (COPD).",
-      "published": "2026-12-14T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTW42dVNNMUg5VFRqNm1wUGRDV0ZSOHN3MVpVOTlMZm05UzZfSmItTWM0Y0g4NGRkdUlmR3NpYjBDRlBKZlkteTBkNUZITnNjZUhVR0FVVnlwblZyUmRXc0RBbTlid2pQNzdnX1pLQXk0TFJZWGR5U0R2UVVfaWVTX0VoYTdaWUN0R2hodGhPUVhfOTF0NkZ6YjZaNHZ2WlRfeEY3OFJpd042SUgyU1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "الانسداد الرئوي",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
-            }
-          ]
         }
       ]
     },
@@ -10199,25 +10625,6 @@
               "url": "/drugs/niclosamide/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "3f1e7bf3d602",
-      "title": "ارتفاع ضغط الدم يهدد بأمراض القلب\r... حتى بعد ضبطه!",
-      "published": "2026-12-14T19:00:00+00:00",
-      "sources": [
-        {
-          "name": "الراي",
-          "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxOTzRwbDhlVzBWTlNyNFJCdVZIR2FKSEdpaGZlY0UwVW9FYTRZUElZdnpFMzNXcEk0SndDUVRRMjlvdFdTTXBBZFZXZkFWeExxZEpHUXBSX3llVGdfMUpvUWctSlkxSGF2MXhZcFBIYTVTMFM3RDgzQzZ4QjNLNThvNF81RklDaEFXSjhINUw3Z2hDZ2V4aExKajNSRVRIcWVtMElvcWxBZFI3TURUTlYteVR1OXBNbkxNS3loUzdndTktX1J2UXByVWVqNF9wajRvTzdKTzBrQWt1SERNQkJDbFhWczc2Vy1rZEwxajhXYzJxRW5wVEdfbXpkZ3hzZmkyZEZ6MnhRRnFYbkRjc09mcG9WNm55RFFuZjZBeV9OWGptNHFDWlRrcXBDZU0wZGx2OUJvQjlfQTZadlNrcmF0Y2RIQnVDazRsTDNVbFN5OGoxYmoyYW9HUzVjSjk1Vi1Gc2U1eWYzWTEtYVNzTUxGUG9MMlJlNEhkdV85eW9fcWw4NXl1UWEtek1hbllmODlCc25KSWtBLXR1VXlnYmg1aUREVm0xQ3JWZjVJLUV0X1Y1ckhBNWpyRXNXX3FpQTd2VU5sN29TMk9QTEU0UUdlRXRUSmUwbVdWU2tQUXZOWGVNRG9wazh3NElJWTY3UDRNeUFmcklpQmQ1V3p5d2QzV3dZLUdZT1lOeElNSWtR0gFaQVVfeXFMTzdwOV90LXJKUFVTUExodnRMdnBkOHR4TmJBZFg2VU1xS0J1OVZxZHNxVkphZEV1S2FLWUJtaVlERlVxOXFlUXRZTWQyVUZUaUtlbWZyV3RtOUFR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "hypertension",
-          "keyword": "ارتفاع ضغط الدم",
-          "related_drugs": []
         }
       ]
     },

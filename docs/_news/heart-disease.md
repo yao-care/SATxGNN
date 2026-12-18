@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن قصور القلب (heart disease)"
+title: "أخبار عن أمراض القلب (heart disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن قصور القلب (heart disease). 25 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن أمراض القلب (heart disease). 26 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-18
 ---
 
-# أخبار عن قصور القلب (heart disease)
+# أخبار عن أمراض القلب (heart disease)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ قصور القلب (heart disease)؟">
-يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>قصور القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ أمراض القلب (heart disease)؟">
+يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «قصور القلب» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «أمراض القلب» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## أخبار ذات صلة (25)
+## أخبار ذات صلة (26)
+
+### [خمس نقاط رئيسية مستخلصة من الإرشادات الجديدة بشأن الوقاية من أمراض القلب والأوعية الدموية.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcmFPQmRicFROM0pQT2UxbzRuZkQxd2hsaFBOT2FZLUtFYWU0c0M1S0pVd3pZZWRyX09iZklNRmt4NG5DZjlmTVZiVHhPX2RtVzNWYlA5dl9oRlpSNHJHZFFKSmotUHFTZ1l2VkREWWdScHFvbkFRcExxVHhCNTlhcTRXS18wcjVveHJxb0V2ZFZMWVJNZlE?oc=5)
+
+2026-12-17
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNcmFPQmRicFROM0pQT2UxbzRuZkQxd2hsaFBOT2FZLUtFYWU0c0M1S0pVd3pZZWRyX09iZklNRmt4NG5DZjlmTVZiVHhPX2RtVzNWYlA5dl9oRlpSNHJHZFFKSmotUHFTZ1l2VkREWWdScHFvbkFRcExxVHhCNTlhcTRXS18wcjVveHJxb0V2ZFZMWVJNZlE?oc=5)
+
+---
 
 ### [تقنية نانوية من كوبنهاغن وديوك تقرأ مؤشرات قصور القلب بكاميرا الهاتف الذكي](https://news.google.com/rss/articles/CBMiREFVX3lxTFBNcldydk52VzRCZ0pjUENsSkNFeW5GVVlNaTUtTDN1bVp2M3JkdFd5QlhUZ0FHNlBQSi0wYmZjQW0tUU1y?oc=5)
 
