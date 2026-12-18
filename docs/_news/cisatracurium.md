@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cisatracurium. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن Cisatracurium
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cisatracurium؟">
-يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Cisatracurium</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>28 خبرًا</strong> عن <strong>Cisatracurium</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (26)
+## أخبار ذات صلة (28)
+
+### [علماء روس يتوصلون إلى طريقة لتحسين علاج مشكلات القولون العصبي - صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
+
+---
+
+### [باحثون روس يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DMUlMWF9JcTFjczdYcDk5ME1Ka3BpMF8wUE5vZ19zeHdvYnBONVgya2gtanEwdV9LQkdSUGQ5YTQzQjdQeHYwdEhER0pZZEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DMUlMWF9JcTFjczdYcDk5ME1Ka3BpMF8wUE5vZ19zeHdvYnBONVgya2gtanEwdV9LQkdSUGQ5YTQzQjdQeHYwdEhER0pZZEE?oc=5)
+
+---
 
 ### [رئيس مجلس النواب يهنئ رئيسي مجلسي النواب والشورى بمملكة البحرين الشقيقة بمناسبة العيد الوطني للمملكة](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81cWVjbUNseGpiZmVBYmhDSjdBdUFVMDRsNkxRc2Nwc21aMlF1cGVrQVV6U29SWmlZSVNTZTlrWlhyRGhxdWhiMDBPLU1SRk9Y?oc=5)
 

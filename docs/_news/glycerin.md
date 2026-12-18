@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Glycerin؟">
-يوجد حاليًا <strong>47 خبرًا</strong> عن <strong>Glycerin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>49 خبرًا</strong> عن <strong>Glycerin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/glycerin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (47)
+## أخبار ذات صلة (49)
+
+### [علماء روس يتوصلون إلى طريقة لتحسين علاج مشكلات القولون العصبي - صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
+
+---
+
+### [باحثون روس يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DMUlMWF9JcTFjczdYcDk5ME1Ka3BpMF8wUE5vZ19zeHdvYnBONVgya2gtanEwdV9LQkdSUGQ5YTQzQjdQeHYwdEhER0pZZEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DMUlMWF9JcTFjczdYcDk5ME1Ka3BpMF8wUE5vZ19zeHdvYnBONVgya2gtanEwdV9LQkdSUGQ5YTQzQjdQeHYwdEhER0pZZEE?oc=5)
+
+---
 
 ### [نتائج واعدة لنمو الشعر لدى 80% من الرجال.. حبوب يومية جديدة لعلاج تساقط الشعر - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5)
 

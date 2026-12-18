@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Methotrexate. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن Methotrexate
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [رئيس قسم الأورام في مستشفى باخ ماي يحدد الفئات التي تحتاج إلى فحص سرطان الكبد.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUM2LWdKQ3JndUFFS3lUTU9FcUVSM1VtYUJ6M0xmX3VUbDQway1qSFBCYUhGYzVpcEd1S3VMc2hlMnFtOXM1cGZQNk5jRFlqTUxRQlVCNW9zRXp0ejJwNUc1VVVQeHFPMEthVkkyNVZnelR1cFByMDNUOVdObjJkcWRUU1ZKRUtIZDRqRWhGNlgzT0wwM182R2xHQi1pT29tLWt6ZnA2TVhnQjg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUM2LWdKQ3JndUFFS3lUTU9FcUVSM1VtYUJ6M0xmX3VUbDQway1qSFBCYUhGYzVpcEd1S3VMc2hlMnFtOXM1cGZQNk5jRFlqTUxRQlVCNW9zRXp0ejJwNUc1VVVQeHFPMEthVkkyNVZnelR1cFByMDNUOVdObjJkcWRUU1ZKRUtIZDRqRWhGNlgzT0wwM182R2xHQi1pT29tLWt6ZnA2TVhnQjg?oc=5)
+
+---
 
 ### [اكتشاف نقطة ضعف خفية في سرطان البنكرياس](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQanN6THpGa25RemlCTXRDc1hFRmJiaWJKRjR4QmptTVZTY1lqcGpTQVJwSjZWTjhpMnVtczA4eXJhcy1Od1VFNUFMZFo3R2dZbWpFLTV2ZjQ5QjhvSzc4bTZjdDkway1CdW1yTmZuNE5kUU5OQkQ0Tld6S0JYU0tNQTdFemp0OGlaZ3RHWU8yY2t2RS16eWNxa3UtNmxqZ2FjYmdfZWNRLXhtNV9lanR5MEZtcS11NmxCMTZVWVUteG94UlZ0LUhaWjJUNWlybkNHM1RxbkdyUnE2WFFLWEZucXRJQXdPTUtZVm1haWxtRTNicGRWdkp1U1hfc21lRzlMYjRkNEpLTEpDb0NZYmExeGFGUUhFM3p2WEh5UlRkdFRWdzJ0Z1lRRXp5Y1Y2QTlLX0h4U1psSlp5UmVBN3ZPQUtzWTJyLXRSV0kwVEVyOHlVVUQ0cVZRdElVWnBqRUF6em1ZZFVLbVhpR2NEN1dld2JSek0xQTFy0gH-AkFVX3lxTE1DMFVfeGZ2UUt4UlFrTnVfZ1M3M0YwOVZqenoxLU9Rd2hoejdYNXFJSnhfbVEwQjdOWF8xTm9yQ2dfTWtwZHo4YkJkSEUyeXJrQ01xNDU5ekp2M1pJQTN2VzdBX2NvN19BYWRMbmdXQ1ZoOTdiSXFuT2g0OEIyWmg1RGpzU3QzaDlwTzJiNE1DeEI5dEJMeUxuOHNfc2d4dm52MEhMajNodnJJUTJJRW1aS3QyTHRLc3o2NWRBaWFmSHU4ZzhRQkNZN1Mzand5d0dnMHFPRWVlX1VZS3dCT3FNbklTdlV6TTdVbTh3RWJRVVRYMlFmWmxuLVBYQ2NCRzJxRy1tVDY4THRfR0xHcmpFVTkwM0Nkc2E2bXVqSDRqVC1kM19vcjJzbWFQbTlTb3FPUWFCUDhIcjc2Y2RKY3NSN1M0ZFpsd1FtQXVZaDJZVWF1R3ZBN0NJWGRpeHNsV3RHcFotVG1IelhrUFc5ZXp3dUdrMVdLdnpzWHNmX0E?oc=5)
 
@@ -198,6 +208,26 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1WanZzX1hkRVU0QUNDdVA2RGJsWHVKY3lVZW94RmZFZV9GYS1xWk13OVRpZjk4MWNpekVraVBGYjF0bGUz?oc=5)
+
+---
+
+### [الروماتيزم في سن الطفولة.. أعراض مبكرة ومضاعفات قد تهدد نمو الأطفال - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sYXY0NXJlNzhnc0Q3ZWJ2VEN1M0lZNFk1bkgzdk10TWlPM1JKTnloQUFtTlZrWTh5QllpV0lJUy1Kc2w1OUVHTzBSNm83ODZFUDJqMjFn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">الروماتيزم</span>
+
+<span class="news-basis">الصلة: “الروماتيزم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sYXY0NXJlNzhnc0Q3ZWJ2VEN1M0lZNFk1bkgzdk10TWlPM1JKTnloQUFtTlZrWTh5QllpV0lJUy1Kc2w1OUVHTzBSNm83ODZFUDJqMjFn?oc=5)
+
+---
+
+### [وزارة الصحة تحذر من علامات الروماتيزم المبكرة لدى الأطفال - بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kYVlhRTdDZEdBQmVWd28tcUJVUTU1NVc4M21uSWxqRkJlWi1XRUFiS0ZVTmxHN2gwRHphTzlFeXNkdjBUMWtJUVZn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">الروماتيزم</span>
+
+<span class="news-basis">الصلة: “الروماتيزم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kYVlhRTdDZEdBQmVWd28tcUJVUTU1NVc4M21uSWxqRkJlWi1XRUFiS0ZVTmxHN2gwRHphTzlFeXNkdjBUMWtJUVZn?oc=5)
 
 ---
 
@@ -508,36 +538,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aUFNLQklUZTk4SEFfR1VQMmZRTTBaUXhKTnJ6WUNJWGtwNGxkeWZPUDhaZ2QzaENQYjVIV2drdzRrX3J1Y1E?oc=5)
-
----
-
-### [تطور طبي جديد.. علاج مركب يرفع معدلات النجاة من أورام الثدي المنتشر إلى السائل الدماغي - إقرأ نيوز](https://news.google.com/rss/articles/CBMixwJBVV95cUxNbHk1OWRxM2d6b2h3ZmhRRmFsUnlLbS1NcWdTZ0NYY2NZbEMwVkJJZ2ZvSXZCMlFhWmktVDRZZ0RIdGVLTGtxbFJMYnpCZGxycUdlWDJxd1BFUmtfWVBSdXV0aDA0VmNmS1RMYWlEV2dUTmRpcWVuaXNvNTBtaG5ZWkI1cjhXZ0hvbWluTm0zQmtuYVBqOXhVYnd3aXlzcUw2LUwxVjV4cjZESWRqV3A2RXVJRG8zbk13S3k2c2hYQ3FZT0lpTEUzSGRoZDdYRC1rS1BYMWc0d1B0c1k4cEFJbUtweV82anZzdzJaMktBTHR5WmRzU2F5SG1ia29xUi1Ndy1DRTFUTVp6amRaOVFpVHBLclNUQ3ZDVFdQMlFzTTAzU1Byci1BdHVHN3J5MGx0eFRmTjJ1c0JtQmVySi02OEZYVkNGU2c?oc=5)
-
-2026-12-09 <span class="news-indication-tag">أورام</span>
-
-<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMixwJBVV95cUxNbHk1OWRxM2d6b2h3ZmhRRmFsUnlLbS1NcWdTZ0NYY2NZbEMwVkJJZ2ZvSXZCMlFhWmktVDRZZ0RIdGVLTGtxbFJMYnpCZGxycUdlWDJxd1BFUmtfWVBSdXV0aDA0VmNmS1RMYWlEV2dUTmRpcWVuaXNvNTBtaG5ZWkI1cjhXZ0hvbWluTm0zQmtuYVBqOXhVYnd3aXlzcUw2LUwxVjV4cjZESWRqV3A2RXVJRG8zbk13S3k2c2hYQ3FZT0lpTEUzSGRoZDdYRC1rS1BYMWc0d1B0c1k4cEFJbUtweV82anZzdzJaMktBTHR5WmRzU2F5SG1ia29xUi1Ndy1DRTFUTVp6amRaOVFpVHBLclNUQ3ZDVFdQMlFzTTAzU1Byci1BdHVHN3J5MGx0eFRmTjJ1c0JtQmVySi02OEZYVkNGU2c?oc=5)
-
----
-
-### [«نور صغير» بـ1.8 مليار جنيه.. مبادرة رئاسية تستهدف تغيير خريطة علاج أورام الأطفال في مصر - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZYkJmNlNuOWkwVUZDWkVLS05Hbm9mNV8tUTBLd0VDcTNlR1BaRU5KbVAwWDBZVmpBRWhnV3pMdFBoVDBmN050Rl9TRi1oUTJuTjJN?oc=5)
-
-2026-12-09 <span class="news-indication-tag">أورام</span>
-
-<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZYkJmNlNuOWkwVUZDWkVLS05Hbm9mNV8tUTBLd0VDcTNlR1BaRU5KbVAwWDBZVmpBRWhnV3pMdFBoVDBmN050Rl9TRi1oUTJuTjJN?oc=5)
-
----
-
-### [بتقنية الحمض النووي الريبي.. روسيا تستهدف سرطان البنكرياس - اخبارك نت](https://news.google.com/rss/articles/CBMi4wNBVV95cUxQTTdCN0t3Sk43QUZSdHFZMG00V3ppT1FWQXRYRmJTLTVkTjl3Ym1BTThFVlh1TGQwYmJFV0dxQURIaHNQZjdPNTlOb2d4R1N1QW1tSl9YTTZHYnB4SjA1M2swZ251QnFEU2lFM01IS2V6TG40MVhjVDVVVFZ0dW1uWk9fTVVfZ196NENvdzF3MmxtOTcxYW02al9VbEdYRmdMajZtVzRYX09mR1gxOW1KcGs0VDZQZW1OUTk2ZldpM3ROSlY3amxRY3JKcnRiSE1qdXVXRXhKVHJxa2UxU0lDRjJVZ3N5bzNJQl82a1VFaTAtUnpCMTFRR0RuaHFDVFlqclhfeXhUY3JxOExWb0RHWEFpdVVrb3RpRFZKVmpvV1dKd09SVDdoSC1ZVGpsNnFRZzhVWkNYdVRxWTJvRVhuRm51QW9ubEZEdVJ2Mk1aUkZCN1hCVDJyaGwyWHN0VDNvTEJFLUNYSHpqNjROYUlfbGFlMWFHc2gzYTZfNzZUX0V4d1ViS2U1YUc0bkJ0WGtDOFJldkVrU0ptZlQ1TTV5SGxIVk92bDhnOHR5MjhKTVpGVGtFeVRfQ2hQX245a3ZCMElMSTh4ZEpkNDl3N1ZGTlQ0TmRaMFpjUjV1VzJ1QXZHRWM?oc=5)
-
-2026-12-09 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [اخبارك نت](https://news.google.com/rss/articles/CBMi4wNBVV95cUxQTTdCN0t3Sk43QUZSdHFZMG00V3ppT1FWQXRYRmJTLTVkTjl3Ym1BTThFVlh1TGQwYmJFV0dxQURIaHNQZjdPNTlOb2d4R1N1QW1tSl9YTTZHYnB4SjA1M2swZ251QnFEU2lFM01IS2V6TG40MVhjVDVVVFZ0dW1uWk9fTVVfZ196NENvdzF3MmxtOTcxYW02al9VbEdYRmdMajZtVzRYX09mR1gxOW1KcGs0VDZQZW1OUTk2ZldpM3ROSlY3amxRY3JKcnRiSE1qdXVXRXhKVHJxa2UxU0lDRjJVZ3N5bzNJQl82a1VFaTAtUnpCMTFRR0RuaHFDVFlqclhfeXhUY3JxOExWb0RHWEFpdVVrb3RpRFZKVmpvV1dKd09SVDdoSC1ZVGpsNnFRZzhVWkNYdVRxWTJvRVhuRm51QW9ubEZEdVJ2Mk1aUkZCN1hCVDJyaGwyWHN0VDNvTEJFLUNYSHpqNjROYUlfbGFlMWFHc2gzYTZfNzZUX0V4d1ViS2U1YUc0bkJ0WGtDOFJldkVrU0ptZlQ1TTV5SGxIVk92bDhnOHR5MjhKTVpGVGtFeVRfQ2hQX245a3ZCMElMSTh4ZEpkNDl3N1ZGTlQ0TmRaMFpjUjV1VzJ1QXZHRWM?oc=5)
 
 ---
 

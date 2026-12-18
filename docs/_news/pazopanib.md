@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Pazopanib. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/pazopanib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن Pazopanib
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-17
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [رئيس قسم الأورام في مستشفى باخ ماي يحدد الفئات التي تحتاج إلى فحص سرطان الكبد.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUM2LWdKQ3JndUFFS3lUTU9FcUVSM1VtYUJ6M0xmX3VUbDQway1qSFBCYUhGYzVpcEd1S3VMc2hlMnFtOXM1cGZQNk5jRFlqTUxRQlVCNW9zRXp0ejJwNUc1VVVQeHFPMEthVkkyNVZnelR1cFByMDNUOVdObjJkcWRUU1ZKRUtIZDRqRWhGNlgzT0wwM182R2xHQi1pT29tLWt6ZnA2TVhnQjg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUM2LWdKQ3JndUFFS3lUTU9FcUVSM1VtYUJ6M0xmX3VUbDQway1qSFBCYUhGYzVpcEd1S3VMc2hlMnFtOXM1cGZQNk5jRFlqTUxRQlVCNW9zRXp0ejJwNUc1VVVQeHFPMEthVkkyNVZnelR1cFByMDNUOVdObjJkcWRUU1ZKRUtIZDRqRWhGNlgzT0wwM182R2xHQi1pT29tLWt6ZnA2TVhnQjg?oc=5)
+
+---
 
 ### [اكتشاف نقطة ضعف خفية في سرطان البنكرياس](https://news.google.com/rss/articles/CBMi-AJBVV95cUxQanN6THpGa25RemlCTXRDc1hFRmJiaWJKRjR4QmptTVZTY1lqcGpTQVJwSjZWTjhpMnVtczA4eXJhcy1Od1VFNUFMZFo3R2dZbWpFLTV2ZjQ5QjhvSzc4bTZjdDkway1CdW1yTmZuNE5kUU5OQkQ0Tld6S0JYU0tNQTdFemp0OGlaZ3RHWU8yY2t2RS16eWNxa3UtNmxqZ2FjYmdfZWNRLXhtNV9lanR5MEZtcS11NmxCMTZVWVUteG94UlZ0LUhaWjJUNWlybkNHM1RxbkdyUnE2WFFLWEZucXRJQXdPTUtZVm1haWxtRTNicGRWdkp1U1hfc21lRzlMYjRkNEpLTEpDb0NZYmExeGFGUUhFM3p2WEh5UlRkdFRWdzJ0Z1lRRXp5Y1Y2QTlLX0h4U1psSlp5UmVBN3ZPQUtzWTJyLXRSV0kwVEVyOHlVVUQ0cVZRdElVWnBqRUF6em1ZZFVLbVhpR2NEN1dld2JSek0xQTFy0gH-AkFVX3lxTE1DMFVfeGZ2UUt4UlFrTnVfZ1M3M0YwOVZqenoxLU9Rd2hoejdYNXFJSnhfbVEwQjdOWF8xTm9yQ2dfTWtwZHo4YkJkSEUyeXJrQ01xNDU5ekp2M1pJQTN2VzdBX2NvN19BYWRMbmdXQ1ZoOTdiSXFuT2g0OEIyWmg1RGpzU3QzaDlwTzJiNE1DeEI5dEJMeUxuOHNfc2d4dm52MEhMajNodnJJUTJJRW1aS3QyTHRLc3o2NWRBaWFmSHU4ZzhRQkNZN1Mzand5d0dnMHFPRWVlX1VZS3dCT3FNbklTdlV6TTdVbTh3RWJRVVRYMlFmWmxuLVBYQ2NCRzJxRy1tVDY4THRfR0xHcmpFVTkwM0Nkc2E2bXVqSDRqVC1kM19vcjJzbWFQbTlTb3FPUWFCUDhIcjc2Y2RKY3NSN1M0ZFpsd1FtQXVZaDJZVWF1R3ZBN0NJWGRpeHNsV3RHcFotVG1IelhrUFc5ZXp3dUdrMVdLdnpzWHNmX0E?oc=5)
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlkeHZ4NGpBYmZyN1dCWWlpU2o1dXdCd3ppTm0zWE9FUjZxYWxMOVUzV1BiU3poVGU3ZTRzR2dTMlUyemplVE9UZS1rQk5CS0x2aEVEYksxOWxrcDdqYkdPWmtBS2tXOG1wSGJHc0tzVUN2VmkzUmRGdDNvRjBQNElXazI0UC1VWkRKZWxCLWw?oc=5)
-
----
-
-### [فحص نظر يكشف سرطان نادر في عين أمريكي ويُنقذه من فقدان البصر](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RSEhVbDYwXzU4TU51U0x2Tzl4T1g0SVdYbnc5OTYwVDlic1l3OWw1b0hrOGNYeWxMY1I5SjFpTVhHMWVw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RSEhVbDYwXzU4TU51U0x2Tzl4T1g0SVdYbnc5OTYwVDlic1l3OWw1b0hrOGNYeWxMY1I5SjFpTVhHMWVw?oc=5)
 
 ---
 

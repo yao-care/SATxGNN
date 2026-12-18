@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Deferasirox. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/deferasirox/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن Deferasirox
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Deferasirox؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Deferasirox</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Deferasirox</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/deferasirox/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (13)
 
 ### [ابتكار جهود الوقاية من عدوى فيروس نقص المناعة البشرية في المجتمع.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
 
@@ -66,6 +66,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L4)</span>
 
 المصدر: [دزاير تيوب](https://news.google.com/rss/articles/CBMixwJBVV95cUxPYVUzc2Zad1NybjZrRnlhdFdNRnJrMUxrcFJRdmp0SFVySWN3N2dDTExCaUNXUXhfU2N6TmxBdmNhblNoX09iLU5KdXlaNV80VTAyNC1nUUV0aWVFUlN3bllnMVROSTRydV9Qa3cxM3R1NXl1aHVmVUw0R2RtaXhGaFB5elRCQXJBS2gwVEk3S3BTX0JCdWVhUFUzS2JuYlhZMHJUZnNudVNKUmNudGhVN3VlMTV4UHVzNVNYeEkxaWFLVUhWU3VvaE9od1pDT2pYekR3U0YyX1dvYWlHM3FOZlNoY0VDSGJWdWZsRUtGYm9ucWdNOXdvZEdjQ3k4NDhWTDltV2lLQXVkeGRzZlJvVGRWN1dQVmVKSk9SeEdlX0tLNXo1QWFGM3pIeHJwM0puR3l0Y25fZ0dIcURMRS03amVMUGpSWUE?oc=5)
+
+---
+
+### [الصحة العمانية توثق تجربته في القضاء على انتقال فيروس نقص المناعة البشرية والزهري من الأم إلى الطفل](https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZY1R1VVQ0OEI2dXpxOEFRNXdPM25tTzJTbV96UHoyRVhiOWs4UV9CWm5qRmNGSDhkY29lQmREOWlab2Rj?oc=5)
+
+2026-12-11 <span class="news-indication-tag">فيروس نقص المناعة البشرية</span>
+
+<span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L4)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZY1R1VVQ0OEI2dXpxOEFRNXdPM25tTzJTbV96UHoyRVhiOWs4UV9CWm5qRmNGSDhkY29lQmREOWlab2Rj?oc=5)
 
 ---
 

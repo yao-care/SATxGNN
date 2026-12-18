@@ -300,6 +300,14 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [السكري بعد زراعة القلب يرفع خطر الوفاة بنسبة 30% وفق دراسة أمريكية](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Id2xSRzk1VlJLVzBncXB1dHRMX0ozekItZXhVRFNvbnl3NUxnU01NdktKZm9ENDItYmR4N0E3eDhad29F?oc=5)
+
+2026-12-12
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Id2xSRzk1VlJLVzBncXB1dHRMX0ozekItZXhVRFNvbnl3NUxnU01NdktKZm9ENDItYmR4N0E3eDhad29F?oc=5)
+
+---
+
 ### [اكتشاف واعد قد يحمي مرضى السكري من فقدان البصر - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkODZmVjJhb2ZzalFTNnN5RmtZY0FRNU9CaVhrcWkxS0UxVGR0NDlVX2YxeTUzLU9WdUg5a3pEN29LR3BxQ2Z4RjZoSnVLaTdteUpDNkF4MHhqdjB4a09BVkNNY2U?oc=5)
 
 2026-12-11
@@ -425,14 +433,6 @@ last_modified_at: 2026-12-18
 2026-12-07
 
 المصدر: [www.emys.gov.eg](https://news.google.com/rss/articles/CBMilAZBVV95cUxQNy1UbWlUXzRwZm5pVGZjcnF6eG5iX1hNMkNaVnBqVFFsazJ3RmFHYTRiVkM5UWNiYkNsdXZYYXRvclpkY1hTY1IwUnBDLVhyOTNyQk9HNlU2MEh0QkFObEFscndybnJ4RUxNNEZTVWtsYkNxQXA5LW5ST25aY1k5ZU9tdGl3STBNcTJNa092U2Uwam1qR2o0VEZ5UWRXUjNuVlJpR3ROMWdhNnJpWXh1dHE1eU84SlRsV0dHUFppVk8xS3ZsdU9qRTlkSlBfTVFVbnR3YWtoNjg5cnl1bWFaaHdtWU5nZXFvUkljSFBpaVpLUUctQ01XNktLODByWlQ2SUpXUk4tWGk3Z2hZb2tzQWczdGxhRDlxR1BKWVZVRkRHRTFjSFRVdU9vbW10M1lZN3RYOVFhb3ZaNzZ6eDNldzc4bUV2d2RkX19zQS1xOHlGM01UOE1LbUU4STEtSXZSeU41em1kN3B5YzNaaWVacDJBaVpEQWl0el9HVkc5Tno4UlRRenhscUJ6Sm5RR0xFeTR3OXZKaXNQRFl0eUw5Nl80R0w0MmphTGY1Z2FVYWM4aEZNMjVERUpPMmVJYzRuRVBWUDROVkRZd3NTOXNLN2kyRUlQaHV1cW5rNFdkRUpGYTZfTnc1a0JZMENOTVJCRWZ3NGNYcHlQWFJCVjdEY1BMM2JYV0ZISHdhOXRwZVByNG05bEtzRTBwN2dRUFdmV2s1Vk9xc2NadFFrLURZUHFiVnk2ZS0yY2tBS3Fic1NaclZKSjRraHNQc1EtTXBEaHN1WXBaZE9mTTFDTkdfV0pMRW91dlBtdjhScDR4QWxlZnoyR2lWa3RILUxCX3IySmZoOU1lZ0VwTldkU2M2REtfWXA1VVkxUDhlQXVfOWlTQ3lVdU1XdEVKRmpQMXh0RXRHdEVLRE4zelBOWlYwTGtTdS1WdWhWSG84dC1uNFVlalp2UHdkTk00SWtIQkdfUkxTa0pvc1ZWMHhOT0dSb1BoZW92dWZtdXh4ckZpWGtVX1lhYmI2TzNCcjVHWVZCWW8xeA?oc=5)
-
----
-
-### [حملة مجانية للكشف المبكر عن اعتلال الشبكية السكري في مركز الروضة بدمشق](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FZ21qOXRaNzhfN3JDQ1ZaeFdjWkRlcUxrOHIxU2NaTnViT0hxdUZGZjJtT0lfZjY5em1MM0xERlptRGU4eHc?oc=5)
-
-2026-12-06
-
-المصدر: [سانا](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FZ21qOXRaNzhfN3JDQ1ZaeFdjWkRlcUxrOHIxU2NaTnViT0hxdUZGZjJtT0lfZjY5em1MM0xERlptRGU4eHc?oc=5) · [سانا](https://news.google.com/rss/articles/CBMiREFVX3lxTFBveXQwTHpmVEt6dkJvVUF4eDdwTzVxVHJhTW9ZSzNiNjg1cFdhNGFnN2NkZkZtNjMtQU5PaXJ0OWpPOFJp?oc=5)
 
 ---
 

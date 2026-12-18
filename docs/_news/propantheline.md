@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Propantheline. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/propantheline/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن Propantheline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Propantheline؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Propantheline</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Propantheline</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/propantheline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (6)
+
+### [علماء روس يتوصلون إلى طريقة لتحسين علاج مشكلات القولون العصبي - صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
+
+---
+
+### [باحثون روس يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DMUlMWF9JcTFjczdYcDk5ME1Ka3BpMF8wUE5vZ19zeHdvYnBONVgya2gtanEwdV9LQkdSUGQ5YTQzQjdQeHYwdEhER0pZZEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DMUlMWF9JcTFjczdYcDk5ME1Ka3BpMF8wUE5vZ19zeHdvYnBONVgya2gtanEwdV9LQkdSUGQ5YTQzQjdQeHYwdEhER0pZZEE?oc=5)
+
+---
 
 ### [أربع عادات في عطلة نهاية الأسبوع قد تفاقم أعراض القولون العصبي - الوكيل الإخباري](https://news.google.com/rss/articles/CBMiuwRBVV95cUxPZk9kTGlGd184U2V0WU1PUEY4LWFqMmtnY3h1QlY1VFRkYmo3X0RaVS1SZndtRkdsaWxKRDEtb3dBMF9fVWdWTUF0TVlCallUNnhLRjJKYk5TMUJfTk42VmZXeFVoVkZmeTBDQ3VGZkVuWHl4a3Raa2VidVB0WFg3Sk1RZENVYURZOXVGS05pSXRZclhZTHBWUk5VbmJobmc1T3I1OU9rRnctVm1VbHZqZEUyVmlHcGFPTnpaLW9FaTBRUVhUaUkwR29jNC1va00wcC1mNnJlUTN4MzYxalRRQTZCV3g3RlRzQVQwM0pzZDROd3hGYU5rUFpZUzJZdFlkS05uSGdfTXhPR0FkRzQ0OFhFT3lXX1JmcDVUajg3MUVWNG1DdTdOME5nQ3Z4TEpvV3kxT1Bfc21xMVJvWHNBMkszX2xXR0F2X2R2TmNIekhtNlpPSEZzakZMYVJKTW41NnNfOHZJM0MxaHF5dFk0Nzl2elQ4aHczUVRjaHRuRFlMOWg0RTQ4TWZJYVdieWk0cU5uOVJNY2s3M1hZRXlzLVZUU2FxT2dVUWFjM1dGS0RWOGV3TC14bHJOQTV2aFc2YjJSb2xwU2ZoQ1RWVWs5NGJhMDlQbWVUS2NYMDI4RWtZbG5KMXgtenQyd1RWdXdYYTJPV2VxaUZBaUsxZjBDYl9TX1FFUlpCT1hQR0xkLVZud0s5Y0o0U3FIOWQ3a2tTeS1pODJpajN3elM1d3NJSVlwekQxeFRLUVIw0gHABEFVX3lxTE5CWlVXaEFDNUI2WGFlVWVDWWNTSWRKekRBTEFveGhxQlZpa1hRLXR6YnYwS1Z5WTNWNzNTVE13Um1KYWdXNFQ2NzdoeVp3a19EUzBnWkxXOGtsdW10a0ZqaEtyOUlfV1FXcllFVmd5VHdhbExQLV8wbGh6eC1tY25KR09rWE1ScUlzYVRFWGZpQVlYVjVlbExyYTJta1Rpd2NUNEZTRklRZThUZkVMS0w1cFZLZTkzTE9COEhzaDc0UUo4eFdSckdIZlpuMGs3Q1otM3JvcjVyUWV5ZkhnNXZmb0JnY2hTRXQwM01vN1Vpdko4RjNMLW5sbzJZTEJVYkNYOVg1WmUzR0ZlbmpKcVRZMlVmRkplVmctd01rNjFpa3Y3RTlPUS1WaVo2YVFOdnlKbnVoM3NockhtZFVkbmZJbzVWRUVlalZZNkF6RUwyTkpzblBDVDJOaFQ2Zmw2Z2NPejFiRXA0QnR6bDNYUUNNTjVqdGY4eU4zQnlLR0ZQVFFYdzh5b3FHOVk0cmh2cU90cHFhVkpuX2dxenBZeGhGckgydU9Va1RhNHVuS3BrWUpveWp5OUExUklDcjhZUU9ObXpqN3AyN3hLZGdNTWtLd1cxRXNTQ0YtNko4d1dXRU1pQkxCMWFuYll3YUFwRVAwSEtXTl9pMy1taTU0Vnh0TmctR2FHN2NaNmtHamNYZFM0MTlIbWZRcnFRY1VRYjliWjVOR1d5U1Y0eDR0bkJEMnpCd0cyRFBJM2c3NHc4dw?oc=5)
 
