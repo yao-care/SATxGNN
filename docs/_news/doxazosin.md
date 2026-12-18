@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Doxazosin؟">
-يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>Doxazosin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Doxazosin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/doxazosin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (25)
+## أخبار ذات صلة (26)
+
+### [دراسة: معجون الطماطم يوميًا قد يخفض ضغط الدم المرتفع](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ضغط الدم المرتفع</span>
+
+<span class="news-basis">الصلة: “ضغط الدم المرتفع” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [سبق](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RZnNGV2pnY2Y1WWtGejlpQTBUd0VoNUZPb01OaFpiNVlxOE1tMU1VQUxNLTFBUnhPeGJZ?oc=5)
+
+---
 
 ### [رئيس مجلس النواب يهنئ رئيسي مجلسي النواب والشورى بمملكة البحرين الشقيقة بمناسبة العيد الوطني للمملكة](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81cWVjbUNseGpiZmVBYmhDSjdBdUFVMDRsNkxRc2Nwc21aMlF1cGVrQVV6U29SWmlZSVNTZTlrWlhyRGhxdWhiMDBPLU1SRk9Y?oc=5)
 

@@ -302,6 +302,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [بالتزامن مع وزارة الصحة.. 6 طرق للوقاية من سرطان الرئة والكشف المبكر - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RYnpNeHcyak4yY3JBdXQ1VlZlTnpzcXhYVkJGM2RDTFZGLUljYlhYWllQWjhoN1hfcVBKU1VmQkxpLVBP?oc=5)
+
+2026-12-13 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RYnpNeHcyak4yY3JBdXQ1VlZlTnpzcXhYVkJGM2RDTFZGLUljYlhYWllQWjhoN1hfcVBKU1VmQkxpLVBP?oc=5)
+
+---
+
 ### [6 خطوات قد تساعدكِ على الحد من خطر عودة سرطان الثدي - الشرق الأوسط](https://news.google.com/rss/articles/CBMisANBVV95cUxQRmdNZXY3eUNEVG4yWUR6eWJKSXgzX2N1T2I1Yl82dm9jU2FGcW5TU2VSQjRiRlNGaGtrcHBTU0JWQXZaYWpTNGZianp5enJ3WWdyd0swQk9qUGlSaWFQRW1zMFN6S3BVV2xPbWpKWXI5azlndTh3UkZud1MwR3hsTDNCdVQyYldwQUtlZXVkaVZ5dkwwQ244anQwZjNuWkxMQno1NGVJcVkyWnBXX0dBUWdYV3gtNEl4aFBIU2ZyNk0wZTZnTDZKbEVYMUpKXzVEZ1FQTEU2MzVvQnJQamc1b214XzlJVTlDdUl1SWxGWFJpNENrQ2diamtMbUZ6LVRqdlluTmo5ZWlvLXV6VVNlekVpb01qVWkyWWFvbXFWczFseDBmZldXYWtJeG1uZG5jV1dmRkVBSEdyUzQ5aDV1WVdKenQ2TXNObWFXbUVuQUQ4ZjF2ckdkT2J6UmhLRGs3cjhOUGpMR1hndkk4RVB3MFktOUNtZmZrcEJsNmFSUTRIcnJCMEpvZHQ0SzdnenF2dHBMQk95eW9iRW1oSzcycXVfZWFNYXZkUG1XSV9wcWQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">سرطان</span>
@@ -529,16 +539,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [اخبارك نت](https://news.google.com/rss/articles/CBMi4wNBVV95cUxQTTdCN0t3Sk43QUZSdHFZMG00V3ppT1FWQXRYRmJTLTVkTjl3Ym1BTThFVlh1TGQwYmJFV0dxQURIaHNQZjdPNTlOb2d4R1N1QW1tSl9YTTZHYnB4SjA1M2swZ251QnFEU2lFM01IS2V6TG40MVhjVDVVVFZ0dW1uWk9fTVVfZ196NENvdzF3MmxtOTcxYW02al9VbEdYRmdMajZtVzRYX09mR1gxOW1KcGs0VDZQZW1OUTk2ZldpM3ROSlY3amxRY3JKcnRiSE1qdXVXRXhKVHJxa2UxU0lDRjJVZ3N5bzNJQl82a1VFaTAtUnpCMTFRR0RuaHFDVFlqclhfeXhUY3JxOExWb0RHWEFpdVVrb3RpRFZKVmpvV1dKd09SVDdoSC1ZVGpsNnFRZzhVWkNYdVRxWTJvRVhuRm51QW9ubEZEdVJ2Mk1aUkZCN1hCVDJyaGwyWHN0VDNvTEJFLUNYSHpqNjROYUlfbGFlMWFHc2gzYTZfNzZUX0V4d1ViS2U1YUc0bkJ0WGtDOFJldkVrU0ptZlQ1TTV5SGxIVk92bDhnOHR5MjhKTVpGVGtFeVRfQ2hQX245a3ZCMElMSTh4ZEpkNDl3N1ZGTlQ0TmRaMFpjUjV1VzJ1QXZHRWM?oc=5)
-
----
-
-### [يجيب الأطباء على أسئلة حول ما إذا كان صبغ الشعر والسهر يسببان سرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlkeHZ4NGpBYmZyN1dCWWlpU2o1dXdCd3ppTm0zWE9FUjZxYWxMOVUzV1BiU3poVGU3ZTRzR2dTMlUyemplVE9UZS1rQk5CS0x2aEVEYksxOWxrcDdqYkdPWmtBS2tXOG1wSGJHc0tzVUN2VmkzUmRGdDNvRjBQNElXazI0UC1VWkRKZWxCLWw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDlkeHZ4NGpBYmZyN1dCWWlpU2o1dXdCd3ppTm0zWE9FUjZxYWxMOVUzV1BiU3poVGU3ZTRzR2dTMlUyemplVE9UZS1rQk5CS0x2aEVEYksxOWxrcDdqYkdPWmtBS2tXOG1wSGJHc0tzVUN2VmkzUmRGdDNvRjBQNElXazI0UC1VWkRKZWxCLWw?oc=5)
 
 ---
 

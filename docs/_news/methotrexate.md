@@ -331,6 +331,16 @@ last_modified_at: 2026-12-18
 
 ---
 
+### [بالتزامن مع وزارة الصحة.. 6 طرق للوقاية من سرطان الرئة والكشف المبكر - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RYnpNeHcyak4yY3JBdXQ1VlZlTnpzcXhYVkJGM2RDTFZGLUljYlhYWllQWjhoN1hfcVBKU1VmQkxpLVBP?oc=5)
+
+2026-12-13 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RYnpNeHcyak4yY3JBdXQ1VlZlTnpzcXhYVkJGM2RDTFZGLUljYlhYWllQWjhoN1hfcVBKU1VmQkxpLVBP?oc=5)
+
+---
+
 ### [6 خطوات قد تساعدكِ على الحد من خطر عودة سرطان الثدي - الشرق الأوسط](https://news.google.com/rss/articles/CBMisANBVV95cUxQRmdNZXY3eUNEVG4yWUR6eWJKSXgzX2N1T2I1Yl82dm9jU2FGcW5TU2VSQjRiRlNGaGtrcHBTU0JWQXZaYWpTNGZianp5enJ3WWdyd0swQk9qUGlSaWFQRW1zMFN6S3BVV2xPbWpKWXI5azlndTh3UkZud1MwR3hsTDNCdVQyYldwQUtlZXVkaVZ5dkwwQ244anQwZjNuWkxMQno1NGVJcVkyWnBXX0dBUWdYV3gtNEl4aFBIU2ZyNk0wZTZnTDZKbEVYMUpKXzVEZ1FQTEU2MzVvQnJQamc1b214XzlJVTlDdUl1SWxGWFJpNENrQ2diamtMbUZ6LVRqdlluTmo5ZWlvLXV6VVNlekVpb01qVWkyWWFvbXFWczFseDBmZldXYWtJeG1uZG5jV1dmRkVBSEdyUzQ5aDV1WVdKenQ2TXNObWFXbUVuQUQ4ZjF2ckdkT2J6UmhLRGs3cjhOUGpMR1hndkk4RVB3MFktOUNtZmZrcEJsNmFSUTRIcnJCMEpvZHQ0SzdnenF2dHBMQk95eW9iRW1oSzcycXVfZWFNYXZkUG1XSV9wcWQ?oc=5)
 
 2026-12-11 <span class="news-indication-tag">سرطان</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-18
 <span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPVEduUERTSllBcVlJOXZvZWJrcmhtMGRKWlhSYXdaNnNfN2MwS2w5WExPRVFTMENpMG5NWGU0S08xaDNSSDhfdnpWTnFfTlg2U1JPcTFtQlZ3STdDVUdqZ3dGQVkyZVhSaVZUUGc2WEpjaGZrU0tmZ2YyYWJkOTduWFdhRFlBY2VXekU4Sm85ZHdJMG5tMWI0c19RTXBpU2VrZWRiQVpTdjdpa2tKcXlGbkVLejM5SXNPTGttX1Nlc3BNa0o0SFduNXRIY0w0OHozbU5DZTJoMzlYWnVWQzY1RHp3YzlwTkVVa09FRDYxWm1sT0FrbG5FY291TGJ6MXhnVVFlWUVaOVEtWGRJREdUbnN5b2tYTmNNb0tfZDItSTNBUFRKdkM0MXhMWFZRZTQzZzNpel9aSEc0Q0pzQVFHbkFvTG9KcTZCTkhZUUE0N2NGcW1yZVZhMUJqOUJfNmVobm96OE9QYk5rZ09WdHpJRw?oc=5)
-
----
-
-### [تطور طبي جديد.. علاج مركب يرفع معدلات النجاة من أورام الثدي المنتشر إلى السائل الدماغي - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aUFNLQklUZTk4SEFfR1VQMmZRTTBaUXhKTnJ6WUNJWGtwNGxkeWZPUDhaZ2QzaENQYjVIV2drdzRrX3J1Y1E?oc=5)
-
-2026-12-09 <span class="news-indication-tag">أورام</span>
-
-<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aUFNLQklUZTk4SEFfR1VQMmZRTTBaUXhKTnJ6WUNJWGtwNGxkeWZPUDhaZ2QzaENQYjVIV2drdzRrX3J1Y1E?oc=5)
 
 ---
 

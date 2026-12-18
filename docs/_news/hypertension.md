@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن ارتفاع ضغط الدم (hypertension)"
+title: "أخبار عن ضغط الدم المرتفع (hypertension)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن ارتفاع ضغط الدم (hypertension). 3 خبرًا، 14 من الأدوية ذات الصلة."
+description: "أخبار صحية عن ضغط الدم المرتفع (hypertension). 4 خبرًا، 14 من الأدوية ذات الصلة."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-18
 ---
 
-# أخبار عن ارتفاع ضغط الدم (hypertension)
+# أخبار عن ضغط الدم المرتفع (hypertension)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ ارتفاع ضغط الدم (hypertension)؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>ارتفاع ضغط الدم (hypertension)</strong> و14 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ ضغط الدم المرتفع (hypertension)؟">
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>ضغط الدم المرتفع (hypertension)</strong> و14 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «ارتفاع ضغط الدم» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «ضغط الدم المرتفع» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [دراسة: معجون الطماطم يوميًا قد يخفض ضغط الدم المرتفع](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5)
+
+2026-12-17
+
+المصدر: [سبق](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RZnNGV2pnY2Y1WWtGejlpQTBUd0VoNUZPb01OaFpiNVlxOE1tMU1VQUxNLTFBUnhPeGJZ?oc=5)
+
+---
 
 ### [ارتفاع ضغط الدم يهدد بأمراض القلب... حتى بعد ضبطه!](https://news.google.com/rss/articles/CBMijgRBVV95cUxOTzRwbDhlVzBWTlNyNFJCdVZIR2FKSEdpaGZlY0UwVW9FYTRZUElZdnpFMzNXcEk0SndDUVRRMjlvdFdTTXBBZFZXZkFWeExxZEpHUXBSX3llVGdfMUpvUWctSlkxSGF2MXhZcFBIYTVTMFM3RDgzQzZ4QjNLNThvNF81RklDaEFXSjhINUw3Z2hDZ2V4aExKajNSRVRIcWVtMElvcWxBZFI3TURUTlYteVR1OXBNbkxNS3loUzdndTktX1J2UXByVWVqNF9wajRvTzdKTzBrQWt1SERNQkJDbFhWczc2Vy1rZEwxajhXYzJxRW5wVEdfbXpkZ3hzZmkyZEZ6MnhRRnFYbkRjc09mcG9WNm55RFFuZjZBeV9OWGptNHFDWlRrcXBDZU0wZGx2OUJvQjlfQTZadlNrcmF0Y2RIQnVDazRsTDNVbFN5OGoxYmoyYW9HUzVjSjk1Vi1Gc2U1eWYzWTEtYVNzTUxGUG9MMlJlNEhkdV85eW9fcWw4NXl1UWEtek1hbllmODlCc25KSWtBLXR1VXlnYmg1aUREVm0xQ3JWZjVJLUV0X1Y1ckhBNWpyRXNXX3FpQTd2VU5sN29TMk9QTEU0UUdlRXRUSmUwbVdWU2tQUXZOWGVNRG9wazh3NElJWTY3UDRNeUFmcklpQmQ1V3p5d2QzV3dZLUdZT1lOeElNSWtR0gFaQVVfeXFMTzdwOV90LXJKUFVTUExodnRMdnBkOHR4TmJBZFg2VU1xS0J1OVZxZHNxVkphZEV1S2FLWUJtaVlERlVxOXFlUXRZTWQyVUZUaUtlbWZyV3RtOUFR?oc=5)
 

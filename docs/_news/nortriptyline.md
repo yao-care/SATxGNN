@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Nortriptyline؟">
-يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>Nortriptyline</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>33 خبرًا</strong> عن <strong>Nortriptyline</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/nortriptyline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (32)
+## أخبار ذات صلة (33)
+
+### [ملامسة العشب الأخضر يساعد على خفض ضغط الدم ويخفف القلق](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yMXZnV0ItaDJHU1R3WXJfdG9UUk9pX1Q0WXFFUzNOaVhiWmhHbGlpTFdaNkIzaVZlU2l0YXhTMDczWXlTd0FxX2xkU3FzUzQ5NXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://www.akhbaralyawm.com/](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yMXZnV0ItaDJHU1R3WXJfdG9UUk9pX1Q0WXFFUzNOaVhiWmhHbGlpTFdaNkIzaVZlU2l0YXhTMDczWXlTd0FxX2xkU3FzUzQ5NXc?oc=5)
+
+---
 
 ### [أطباء العموم في كانبرا يحصلون على صلاحيات تشخيص اضطراب فرط الحركة وتشتت الانتباه - Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOLXpIcjFmdHFTU01DLWVMTUNUU0h5WWdQUDVwRWo2cTdqQzRzS1BFV0Z3SWdkaFFRWUlCMklNRkVjM1kwT0lrVEVyVG5lTF9ra1BPaU1jZVMyaXBvUzhScGFnYnFfTGhUSkhhejh3ekVGNTZZeEI3MEJEM2RFQmxfMjlmbEpwandQWjhPcVlTRVhiS284RlZ2Y3NMZXJra2xZVWJucGRjNW8yeXgtN2FBblIteVBJNzJTYzhEeVNDckN1c25sRlhrTXl3MGJKbjlBbTc0SkJnWTNHUXhJaTdSVGw4NnlXMkVrbk9YZDc2U3UxM2x6ZXQ2VUdZYnF6ZDQ0TFBSSm1aYVBhX0NRblkwa2NKS25xVmlaajNYcWNCcG1adUh1dnFWeGlCX0RZQlBUNkFUUEppNzlKZ19TN2Uyb3hR?oc=5)
 

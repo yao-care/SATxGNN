@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Amlodipine؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Amlodipine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Amlodipine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
 
 ### [مادلين طبر تطمئن جمهورها عبر "فوشيا" بعد نزيف المخ](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9teVJ4WVl4ZEJtWE5JX1RXSmJROWtYd3d4c0VadXZNSmdnU3QycVFVUkxvN2N2NGNkLThxTlQtaFo2WVdaV2RadVNuaTBrajJjNlQxTXJn?oc=5)
 
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-18
 <span class="news-basis">الصلة: “نزيف المخ” → داعي الاستعمال المتوقع «النزف داخل المخ (intracerebral hemorrhage)» (L5)</span>
 
 المصدر: [فوشيا](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9teVJ4WVl4ZEJtWE5JX1RXSmJROWtYd3d4c0VadXZNSmdnU3QycVFVUkxvN2N2NGNkLThxTlQtaFo2WVdaV2RadVNuaTBrajJjNlQxTXJn?oc=5)
+
+---
+
+### [دراسة: معجون الطماطم يوميًا قد يخفض ضغط الدم المرتفع](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ضغط الدم المرتفع</span>
+
+<span class="news-basis">الصلة: “ضغط الدم المرتفع” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [سبق](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RZnNGV2pnY2Y1WWtGejlpQTBUd0VoNUZPb01OaFpiNVlxOE1tMU1VQUxNLTFBUnhPeGJZ?oc=5)
 
 ---
 
