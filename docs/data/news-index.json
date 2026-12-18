@@ -1,23 +1,167 @@
 {
-  "generated": "2026-12-17T21:21:41.846032+00:00",
-  "count": 562,
+  "generated": "2026-12-18T01:34:47.198524+00:00",
+  "count": 572,
   "news": [
     {
-      "id": "fd62475d7ec5",
-      "title": "السالمونيلا... عدوى قديمة تعود بفاشِيات جديدة - الشرق الأوسط",
-      "published": "2026-12-17T18:21:40+00:00",
+      "id": "caaef761c985",
+      "title": "اكتشاف علمي يفتح آفاقاً لعلاج السكري بآلية لا تعتمد على الإنسولين - The Libya Observer",
+      "published": "2026-12-18T00:42:31+00:00",
       "sources": [
         {
-          "name": "الشرق الأوسط",
-          "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOckFMWE5kWDJqREczMkJ2TnQydlFxZmRqSnlEei1xdjJpbl9XSmUxakdoLV9NZFR3Vkxkd05STFZyb2JIMjE1TlhGZDduWHdwdFFEeFZidlNIdEFnM25ibDZfcXd0VTdUOEhNTVhtRGpJM252bVJ5TXFyNi1NV2FXWHVPLVhBeE1wd3ZwZmE1bXpzX1psVmFMZWpqclVyYjMwOW5XZG5TWXpmdFJEYjFvbXZ1OEx2bWQxWGZGMWZQV1d4Xzc5bThCb0tZdkdMd2hXRWhKQ1RFZlZBT2Jic243aVBxeU5FWVFOUEtySE5WcFhmVVQ1blJTYmlpTkZEbURwOEFDdFh1ejIyVEFFMUZKMDB6bjBFT2cwbWhhbUVLZlE3VU5LSnFzQ3VRZC15VWZ5NS0xa3p3UXFUdHVON1VvTV8tQnU2alNQQkpIcW9lNklGdXlScHdwWHB2UDFjY05pcW4ydmRtTU9ZdGpTM3l1WkczcE5LTWQ4SEVRUXM3Ry1YeDRmdWRuczdwd1FnTEhH?oc=5"
+          "name": "The Libya Observer",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94Mm5nQU5HcDJudlRDV1hQY3VBcnk2QWh4OXBhR3QwWHdHaEx6aUtnS1laaVkzd3VLdlFSTmIzdkJib1c5UHJFSzBNUXdPR3pCbEY0?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "السالمونيلا",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "838cc739a469",
+      "title": "دراسة موسعة: الجراحة أفضل من الأدوية في علاج السمنة وإنقاص الوزن",
+      "published": "2026-12-17T22:02:27+00:00",
+      "sources": [
+        {
+          "name": "الشرق",
+          "link": "https://news.google.com/rss/articles/CBMi1gNBVV95cUxNUWlNRkdYNTlCWmwyOF9tUFZlcmVVZk5VeTJRY1BUQjFPdmJvaUlnQWtNWE5KOTJka3BnTlJJUUVmemFTWjIyanJIRVlGQTNqMGtFTk9oWDlvSVZSenJVbTZ6WmE0R3FGM0J4X2xCOUd4ZXZpMG53OHhTcFowTEVaeWpqSkdlbklUR2MyZmN3R2FfN2lzVUg1UzdhY2ZfSDQ0b2hFWHdvV0ZiZDY1WWliSWZWTVk4b2Y3ZTlDcjlUb0c0RDk5ejZDUmhBeDFNbzZwc0FOYnBfMVp2ckR4TERKYW9wTkNmWXlTN2lLd25zdlpkZi04MUlDTHNrR2ZUdXF2MkNYTE85c3JyV1I0UE8xV0xXVXBRU2JDTXZGQXlpZm12OTF0X1NaQ1dNdldIaG1GMFZkNTlZTEhRc09raGRWT1FZU3ByQmE1Nk5HT1p4c2FpNkk1QjM1Y3JXSEttYm01Qm1LTW5UX1NPNWVtSTFJM0RSX2tYR04wMGt1X21TZFl4UmMwNlVBX1R6NElEWmY2dzVRNUdZTW1YLUpkZEI3eDI3TzA4eG5OcnpsYkt4NjhKcV85N2UtTDUxSC1odDhwZnlFQU1zdXBzT2FJcTM0RVZ3Q2otdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e8cf556c7369",
+      "title": "أطباء العموم في كانبرا يحصلون على صلاحيات تشخيص اضطراب فرط الحركة وتشتت الانتباه - Oz Arab Media",
+      "published": "2026-12-17T16:31:12+00:00",
+      "sources": [
+        {
+          "name": "Oz Arab Media",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOLXpIcjFmdHFTU01DLWVMTUNUU0h5WWdQUDVwRWo2cTdqQzRzS1BFV0Z3SWdkaFFRWUlCMklNRkVjM1kwT0lrVEVyVG5lTF9ra1BPaU1jZVMyaXBvUzhScGFnYnFfTGhUSkhhejh3ekVGNTZZeEI3MEJEM2RFQmxfMjlmbEpwandQWjhPcVlTRVhiS284RlZ2Y3NMZXJra2xZVWJucGRjNW8yeXgtN2FBblIteVBJNzJTYzhEeVNDckN1c25sRlhrTXl3MGJKbjlBbTc0SkJnWTNHUXhJaTdSVGw4NnlXMkVrbk9YZDc2U3UxM2x6ZXQ2VUdZYnF6ZDQ0TFBSSm1aYVBhX0NRblkwa2NKS25xVmlaajNYcWNCcG1adUh1dnFWeGlCX0RZQlBUNkFUUEppNzlKZ19TN2Uyb3hR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "اضطراب فرط الحركة وتشتت الانتباه",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "345d5a93aeb8",
+      "title": "الحرب ضاعفت تعاطي المخدرات وسط شباب السودان - الشرق الأوسط",
+      "published": "2026-12-17T13:34:00+00:00",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMirgRBVV95cUxQSklxRHJsTHc3bGVlUEdRMW5uQW50dFNUX25HM1F1cnN1bUppU2xuUjlUTG1sV1NabVowd09nV3RUb2piNVNLbDlFQ3ZHUFF6SnJQb3VUcUduU3Z6dzQ4dWRkc2tWM2trOXo5MDcwY1gtTV9pbG9sdmFXX1lNQVdYN2p3RU5sVk5EakNZeFpYcHhINm94Um4zUGgycTV2UGtEdFcyelBCRnB6aG91U3ZWSEVqS1JTYmNFSXlMUmhtRVd4V293VFJfWUpVcUpDVjRLeTRRb1pVMXJ6RDVEcUlWdUZ5MXBtUDlFOFZ5dmFQYkNRTUtBUjBGY1k5Q240aXlXaEhpaWgtMGxiMzJaTkE1VnJyN1d2Z01yWXdNSVJiU1dsbE5Qdm9OZmI2Q2trdlZtbENiT1pzWjNyYnB0QTloNVFRMkpKeDM1T0N0YnZsTFM3SUdTVUNTLWUzMF9ZVC1NX09qSXRxVzI4Rmg4N2t6alpFcVdpTVUtRks0cHJQZ3o0QV9zSExYZ01GakpqWUowTGhMbkFtbl96cEV0dHV3NGpod2o1ZkRtWFN3cmFnbDFfdVBUR2pfYVA1b2k1NldoUW5FV1FLbEV3WmZYZ280dG80LUMxdXcwdnVyQXhYamlrbnJjS19oa2ZKYUx2ejRHVFJiMXRnLUdjeC0xanZkdnlCMV9hMjZpRldDeTFxUm9acnFTaC1vX3ZDcWNpYTQ4blE1a0V0OXF5TlhvTUE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "تعاطي المخدرات",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
+            }
+          ]
         }
       ]
     },
@@ -36,6 +180,1158 @@
           "type": "indication",
           "name": "diabetes mellitus",
           "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2bc9c2b2bda2",
+      "title": "نتائج واعدة لنمو الشعر لدى 80% من الرجال.. حبوب يومية جديدة لعلاج تساقط الشعر - القاهرة 24",
+      "published": "2026-12-17T05:23:27+00:00",
+      "sources": [
+        {
+          "name": "القاهرة 24",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "تساقط الشعر",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46763eb1cd14",
+      "title": "نجمات حلقن رؤوسهن لأسباب طبية ونفسية.. مروة عبد المنعم تواجه السرطان ونور الغندور تكشف معاناتها مع الثعلبة - مجلة سيدتي",
+      "published": "2026-12-16T16:44:15+00:00",
+      "sources": [
+        {
+          "name": "مجلة سيدتي",
+          "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQUG1CdEgtOWR0QnVuMVVBb0JuUXFuTUxTcnFPeTNKTVRQRDdTbnlBbk1JNURYR0dzMEFSLWpwNDN3d2d1dEVjVHpLWXJsU2JRZ0FyYkFKdFJLMG1COFY0eDZqSWxUMG8xQmoxZUp2NGtzcDc4bVVkTFdZSmR4eE01NVVCNEZNdDJQdzdjdjJ5UUVYVlBUQjVlTnZlVDNyWGVMWUo3SEtBUFYtOVBMc0psdmstSzJSLU1XbHlVX1lndTRIbkVmRzZHSWN2TjVHRGxpSGkwOXRWeVY4c3JqeUx1dHo5SDhKcjRjUzBFQTQzOTUzeXJWYnU5UTkyeDFLT09yemlyc3pDdzItb1VJaklhNmU2OGdtU3N1TlpFUFpaRll5RHFvbW83V0FyenNtTFdCMzIzblItWkN6UUdLZDE2Qm1YVmtqMHBLOVZPX19RUFlsdTIwTUI5NnVxd2VQdVk1d3JNM1JhVEF4Nm5kOUltd2VIS3dROFk2Q3ZhREN0WUNwdDFpR0FnRlQwV2p2UXh3dlFJSEN3WjZkNkVTdldiSkFNRGhoTjhJSGo3SE9YV3I5MU1nWkY0TVlndlliQmV0NmdaWi03Q1pBMGNiTVp1bENwOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "الثعلبة",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4472ba94c4df",
+      "title": "قصة مرض الثعلبة الذي أصاب نور الغندور؟ - بوابة أخبار اليوم الإلكترونية",
+      "published": "2026-12-16T15:29:44+00:00",
+      "sources": [
+        {
+          "name": "بوابة أخبار اليوم الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQQnotREo3eU9BSG8xR1Z3a3RPd3JUREFaamtKSGdwQi1YemI5ektST05vd0hkdGN1b0N2VEt3NkFpN05mdkJoemRoQzZqTEM5cW15TkVaQWd3ZnZxWDFkckhTUFRnZ3c3bHUtZm54aExhNXRyVTZjU1REMmFGWmwzTTBNdUxqT0duOVJ1T0lPdW1ZenI3RGc2anBMaThTOEI0blVweGpDeG1pWXNxNEQxWTZOUjFHdmEyNnFieGFzY1F2X1plZXVrV2VWVWdfNHBvdW1jd2g2cEhfd3g3TzJNajZsLXZySHkyUmRLbnhjWEN0Z1ZoeG1raDhvVFB5OFVpeEoxMUo1ZmIyNnJXTVFCcXhQaWx1em9MeDlrSS12RUhEVjhCMTFHWFdBWjNJVmx1LWNOLWVfa0YzZUs1MEJySGo3NEx6MEozRGp6NF9aOGU3eUZWSG9HV1hMeFhjSC10YTA4NjliOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "الثعلبة",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f199c9bdd7dc",
+      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
+      "published": "2026-12-16T14:41:28+00:00",
+      "sources": [
+        {
+          "name": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "967deb624aac",
+      "title": "نور الغندور تنشر صورها بعد حلاقة شعرها بالكامل: رحلة مؤلمة مع الثعلبة - موقع ليالينا",
+      "published": "2026-12-16T12:49:12+00:00",
+      "sources": [
+        {
+          "name": "موقع ليالينا",
+          "link": "https://news.google.com/rss/articles/CBMipARBVV95cUxPc2hYVjZiaEdYLUpsNWNVbFdZa0RkQzFwaGxYTWpxLTlteEtHSWFfQllJUkNhdFN2ZEJodHJ6cnA0WmdsejJzWWd4aW1FcUNRblFNT290UFdxR0p4LWhhVTRNVWlBRlhkNHU1SFFNdGtXVDFnbW1HZWJLSHg3b000SWx0clVibS1QU3BIREoxbFp5WGxQOEFRcDI1dEZMRFBZRUV3c2VheWNIWDBIQkF3Z1drVG92ZVQ0bXFPMW5WSTh0RHF3bjNYV0FkbnlJMW9OcGNBa2JHa25QY1lQVGVzZTZWRWlXYU9xTndtbnduRjItMEpEY1RhaUR3dzc4TEJObG1iYlhiYlJwRVdJNHA0WldVMnkwa2JNZnpyd21VQzBCbHBqb0hOVGR4bTN5LV9uRnliUWh1SHVfRkhJWFRtRGlTcW1Nd1BMcUZXNDF1Sk5pVEpVb3h6aTZKc1BXd21jRFB5a2Y4YVVxNGNncDF4TTVGZXZuYkYwZF9HRWhqck1WR3BvMTMybGNRTzU3QXdwY2RIWE9ZRnE0VEt1UXo1S1VTdHZBM0ZCWHdncHNqMk9JNHlISVFJbUxhczdYbVRWQ0xLNGV5RHcteHh4cjdKZXM1bndmZk80LXJ6eDF4cE5aRVBoZXRWV3RCcEpvcWtjTGJBeTFNZjJGMXJrQ1lpLTFyNzZlcWRtemN4U0x4WHdYT2VVUl9RaWpzcG4yb2Z2YXdxMdIBqgRBVV95cUxQc2FKamRpTllydXA1enBBaFhLOUlnbG1FRzBjLVNfWTBiMkxtX2JNdzJGSzZtMG95dk00MnRuNEdNQnBhbDFXZXBFVEFGNXJMNGhOdC1ERDRXbkdRbUh6aG9ud08zanZOdm5wcHhlajZhZk5rdXZSb0xIbUN4YzE0bW5WUUd6YXVGNzdFQmVFX0FzM3dTX2J1d2g1MzI3b0g2N2dvLVh1d3JkcGt3OVdtWmJ1dXV4SnhDRm00dC1ZLUZMb3BLc3BORHM4MmtNTl9Jcm16UWZFMVlUek04eElobDRpTFBQekVfVlJ1cDlrRDF1R1pnRU8zNVpfREZOTGduV0VmOWFFTG9QMFhuNmQtY0YxU2RsM2laQUVHNWdlZ1RyaVFVdUIyR1pTWUs2Ql8wNzRNMDQxSkl1R2g4YnF4YW1uMmY4RGFhZ21TdGZkU1pLNUxlZjIwdGgzYUlRYkxnMUJieG1ob25hVnB0MGExX0djUmZBc2FURFdMU2dhcmVfSGppUVBHdUcxTU53eUdibEt3UlQyd2hxZXZRU0oyeXEwNlNYZVRnaFBteEU4c2FmM3hzYWVsZEtJZW8xU1NlLWpOMXJfTzhRWGZseGJWVjV2eVZpMXcySzhGYl84ZXRkZTVWY3E2NFo2aDB0Rm0ybzZ0NkFlX0R5QzYyaDNLbFVJNF9Xc0s1bVJUUFVMVVlUZFh1cExHZmZfWDFwRlQ5anl2b3hDNGxrZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "الثعلبة",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "068b82ef82c0",
+      "title": "نجاح أول عملية لإزالة تضخم البروستاتا بالليزر في مستشفى الطاهر صفر بالمهدية - حقائق اون لاين",
+      "published": "2026-12-16T12:00:34+00:00",
+      "sources": [
+        {
+          "name": "حقائق اون لاين",
+          "link": "https://news.google.com/rss/articles/CBMizgRBVV95cUxPMVdHYlp0NlVsZ082dGRYN2xGb0hpakdUNVdaTnFVX0NoZVNJRXNKSVhNWmxVS29vLTdncnpqeXRtbXhJdVhydUpheUhUOVh0MHUzYjItOU9GZmdIT0cwRmtoMkowcmxOallqS3M3WlB0czE1cS0xcHhIakJKVXdyMVE3cENiMk1EbV9pbkNRcmJVbzI5ZEw3OFloUmRwSUs0QVFnN2RSZ01hZ3FLdkRZLXNtQkJvZmp5cndmUHRRY1lMVlMybUdsNzZuMTN6MWlPS1R4b3NkTjB6WXVhcnA4UmZFUjNoVUE0QlJUYmdxMm9NNXljUEtPaTNrZUt0RnNfVWczUW81QjBxZXdjYTMybFFRSGZVN24xWngtQVVONlRReTRoQkJKSVhBeGIzTUo3QzkzTm83cFAwUDc0dEx6RDNVS2lRVUthUEV3dlRGTjFYeUhleWZQLUREUkVHTE5HY3g4TnRBdkhuTWZOd0tkOXZ5V3NLNlpvREl6UmhWNnVHS3FLRE45Z0YtNEFacWFkTHN6eDdqV3ptVmFnbDlDSFM0dE5ZRC1DTWV0UzJJLVM0WHMzaHBUWDQzX1FZSm05ejNXOEhsU3ItcUNfd2tNM19WOVhtcUdRMVhidUdqRTZDN2lfRVhNOEo2X3FlYkxYbDAwYi1kOXVzQmNSTC1Kc2VRVll4X0pHYXVVbzBGUE82UmU4X3lmY2N6Mk9KdkRBaTBDaHhsX1J0TkItUnZPZ2NodGFBVUZXVUlrQi1UVFdkbUZwMUFUSzFURjBldw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "benign prostatic hyperplasia",
+          "keyword": "تضخم البروستاتا",
+          "related_drugs": [
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7655ad2fbe7a",
+      "title": "من ضعف الانتصاب إلى تسمم الحمل.. مشكلات جنسية وإنجابية قد تنذر بخطر أمراض القلب والسكتة الدماغية - اخبار ليبيا",
+      "published": "2026-12-16T01:09:58+00:00",
+      "sources": [
+        {
+          "name": "اخبار ليبيا",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "أمراض القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "63485a1219e4",
+      "title": "البروفيسور خالد النمر: 7 إجراءات تحمي القلب خلال موجات البرد - جريدة القبس",
+      "published": "2026-12-15T16:33:47+00:00",
+      "sources": [
+        {
+          "name": "جريدة القبس",
+          "link": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNVVduTHJPZi1GUVVBX2JHcVV5SGVDcEloUExSQk9GbHNRcFo5WXRVaHFzbEN4TEdsZ2dNQ1NySmhPZkYydkZPLVhkVmZMVTlTNWpweUZWLS05Yy1LS05jWXpWbzJLM3duWUZSVUdBRVg5UURKYXdlSXc5eEVydGEtcWo3ZHZySFZoM1VCOVF0MTJZemZpWDJ3emJvMG1DYWE2azZfdEVYTWoxVzFxVVhZcm1CS3hqeWM1dVpQc25jNmxqNFNWY1FFVURDb0dyRHAzRHFFb0ZRSE8wNGpZSVFiMFdvTkV2T1AyZkM2TU1Md0RlLWdkQkpBSDRLTmVUMVRMQVUtN3pqTWpLSlR3azJUT3lDbUNFRHJVRHhqbTVoVG53MWJSTVZjcW5TNl8wLTdkcTdWY21nWEJwT3I5Qjh0T1hLcjNvZFpHWjNTSUhvVE1pU1pKZ215WERicmNYM3B2R1lpOERzaWg1VnVsNHVYZGdSRG1uRTdzVUZKT1dINk1zcDN5b2RCNWsyZF83aE5hUDI1SFl3VVlHOFd3a244Q1RlaHdpS3BDcFVwakEzREV1aHZPWHhid1Q0Qkl4VjZaTi1NVnhtYXNWank1TGJHN3UxWjdWd3V5YmZXbF9HczhCUGMxREotMQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6854b4192ec1",
+      "title": "ارتفاع حاد في سهم Absci بعد نتائج إيجابية لتجربة علاج تساقط الشعر",
+      "published": "2026-12-15T12:12:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IVnFkak5TSGIydXNQblFlTjRlcTJveF9aNGh4SUdCR1FyeDl0a25OM2puNWtZWDVxQUF0VC1xQ01tM29BblZMaUtVX0t0WGZ3OEVMazdNUkVHYzFUSnZreE1xQXZnTVFhZTBZQ2ZsV2lZUlU3TEg4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "تساقط الشعر",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9f97cbdcf724",
+      "title": "أسهم Absci تتراجع بحدة بعد نتائج تجربة علاج تساقط الشعر",
+      "published": "2026-12-15T12:08:00+00:00",
+      "sources": [
+        {
+          "name": "Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBibEhZSmxFWmF6T25nUVZUbFJfalltaGl1X2lFNjM3b2k1blI2MlhPQmRNcGg3cm5mcGpiU3BBMmZYRm9XM3RqeEpnSTMyWmJNSVlYV05Jd2pPa1ctN0phTWNvVW1jY3V4N0FlTjJ3R1E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "تساقط الشعر",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c7c9e0c03359",
+      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
+      "published": "2026-12-15T11:34:00+00:00",
+      "sources": [
+        {
+          "name": "العربية",
+          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "7c3465d21794",
+      "title": "المهدية: المستشفى الجامعي الطاهر صفر يجري أول عملية إزالة تضخم البروستاتا الحميد بتقنية الليزر في تونس",
+      "published": "2026-12-15T09:16:16+00:00",
+      "sources": [
+        {
+          "name": "Babnet",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySlJNT0t4djRzbTRfcFdlU2tqSTRIanR1Q1ZfeVQxM19oQlo0bTBMeWo4cmo1SE1waHhnMUhJT1FVOGhsVExndVh3OFpGRW5oSEdLbXp4X0Y?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "benign prostatic hyperplasia",
+          "keyword": "تضخم البروستاتا الحميد",
+          "related_drugs": [
+            {
+              "slug": "etoricoxib",
+              "name": "Etoricoxib",
+              "url": "/drugs/etoricoxib/"
+            },
+            {
+              "slug": "nicergoline",
+              "name": "Nicergoline",
+              "url": "/drugs/nicergoline/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46cfe87503cd",
+      "title": "دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية",
+      "published": "2026-12-15T08:42:21+00:00",
+      "sources": [
+        {
+          "name": "صحيفة سبق الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "995de5d4e184",
+      "title": "لأول مرة في تونس.. إزالة تضخم البروستاتا بالليزر في مستشفى الطاهر صفر بالمهدية - Nessma TV",
+      "published": "2026-12-15T08:12:00+00:00",
+      "sources": [
+        {
+          "name": "Nessma TV",
+          "link": "https://news.google.com/rss/articles/CBMisAVBVV95cUxNeE5nN2JSZDBVT1JEVmQ2S1R2R242c2pvdm1JQTQ3WVNqcFZheE9NN2FiS2RPdzZxcDFyRnc3SkpBMGduMjF3UUNEdXB3WmtRTHJBbnY0ZTVtRmhGMDVPMVptWjczc0dUeHp0c2tPS01weVhNSGhTbFExd19oaVZhZ29zQ3FpdlVLVjM5UUQyVGJXLVRHLXotVks5YUtfNVEzLVFfblhzRm1iN3FOSFloaVJNeWR6dXdjRzRINDhZdl9HLVlPLUp3WWVNSUVqZWpQbGxiZ3BrYTR6cnNXSTZBbjIwZHJmeFBDTU1xN0FvaTZpNUZRNlNLYlNiWWdwU2hJZ0RaSWxXOFJ0Q2xsN3pHd2FoZVY5MFhrWVAtSW11UHIwVUtVdWJOMmNNLTdjQlQ4UFc0aTN6OFd3bUhGUFRFU0xGZ0gtVkpFb1lRZWtDUFlaYTN2NWtRY3hWNFo2eHZKT2NsbTJkQTdib0p2MUlkZ1VDQl85NndoUHlWdXBkb01qUzVDQkhMMWp3ZzAzYjZLQlkwU2pEM2dZNHdnMjg1VDNNQ1k4SnhNTkRUQ0RVZm5FMHFwNkpBalFkLWtHV0ViTVMyUnhVSFJ2UC1BaDJvZW5VVHp3cEM1amltdnlnazJZVy11ZUlNajRHOHV0bFMzdlNrR3l0OUZKLS10djMwcTZhMkMweTRnWE93dk43TFJTWDVXSGkwZHRlMUtfN0stSkxLSjNHWXVweldaUkZrckZCN3BfVFN5T3QtZlZBc2ZFdlZoaUoxZldVWEVxM1dneU9WRkV2SnNSVk1tanZwa290WDJIektFaUZ2eU9SRVRFVVlGbTlXWk16XzhLWUpRaV9uV2NaQU84YlAtWEprSksyblhfTTRGSjlNNTExQWRuSG9JQzUyUXUzcndOYXdZ0gG2BUFVX3lxTE5DLWJMOE5NOGpfVEF5SU41dHJaOU4yU1FiZ2ZVM1o3Mmg0aGZPWG5HaFZFUUZ3Z2htNXROWFZmRmh4anVGZEoyd3U3akdNbjRIaDBpNzFjSFBCZ0UzUzlURHVrN0xSYWY0NkZNT2FVMDhsa0JxWkFNc0N4b1Izc1lHNDhmWVZxUXpuLWt3RlJIOG9EZ1A2XzRmYkpJdTdNX2FDN3RXZDA2eUF4eGdZSVVPeWhpamdubVJUWU9BOFl0TUMtSEQ2WUhjcHJFSUx1WENfYzFSWGFBcUJ4SnI2X0xISlh4cllpT05Tdmk1UG9kbk5qYmptY2piV29BbG9ScmdFeHYtRnh4UHhQR19mUFU2cWZhMHl6ei00WDhKM0Y0R2luY2pjNDNCM3E4YVVGSDhabEFGdV9VUXB6NXotbnFqT1pTZnhrSmo0ekljOVhweWJlSm1DZVR4UlkzRzlqbURTalRfOVV3SzdrLVpQZkRqbHdrbldicUhZMF82aDJMX1hSWVJxVFREbG96eENZWlBKNkJMRmJpYmhMVkpHTEE3MHpNLUI3VmtqZjhfNU4tcmhISTJ0eVR2Y0JkUnVPNEJXZzhVSkJHTW1UQ1FzTHRKZFNxTExoZUtuaVlkRUhoMHZzakxJX0dRWm9Ud0NpZ3I0YUxEQVluS2NVMko2Ynl2V0R0TkxkR0tibjFJQ29RSkRBZFhqMXNDSklCeGxUdXVLdGQxaHBmUVZ3UUwxNVdpQjFabDlzOHRBSWczM3loWnVSTWZNNTBwWmJhWEFweXRIaVQ0T21vQ1ZhREVOM1hmNVB1b0RScnQwQ1d2VURyU3dJYzhfVDc4THVvZGJpS0RLSkVFRVVRRFlTSE9OR2ZrelZwT1JQUGJ4cGFKcTYtY3plRE1JYUVpNy1DcjNDN2thTFpEd2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "benign prostatic hyperplasia",
+          "keyword": "تضخم البروستاتا",
+          "related_drugs": [
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3bddf303dce9",
+      "title": "نور الغندور تكشف كيف واجهت تساقط شعرها بسبب داء الثعلبة - موقع تاجك",
+      "published": "2026-12-15T00:51:18+00:00",
+      "sources": [
+        {
+          "name": "موقع تاجك",
+          "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxNU1VLdHpHRTJ6WFBZNDdDT3VEaXA0OExBaWhnaVVwb1IyRnoyX2owSG8xNFdmVWd3czFUVXNYZkxob2hodklibU9ORkhmZFltdVNEd1lWLVV5Ym9tUVFJaTFXb3pqOXYyT1N6R0tBME0tS3N6MTkxTHhYZ3JfbkJFUU5aeFZxWFVadDJxN0V5dVVGSGxMcV80NUFlMXUwNzBOV2ttOFVuOXVsQkJpYU9oZnR5dnNxd1g1SkFMc29VWEtDbjRTb1Mzd2dQckQtaTROdnBHWjBOdngtb3pZWl9qQUhrTmtTX1VNeC1UNmtMRTNPRVpvbVRPVXZTM3hZeWtYWW5MNmFkb2swNjdnWWRtNENwcUUxZkFZam1STmhHMUNSMmRNUS1pQmVpNmhYVnE3M2ttQlhOU1YwY0tzNmdydkhTSHdKc3RkNFI2NmZCY0NkbS16b29RN29Hd0NTYzRmZVE2bVRfVE5BX2J0VlBrT2VnTldRMTRwUXdMSnRhNHpKaFpoYy1wQjd0TFROckYtNTVaU1JOY09DR3dQcUV2SW5JMHhXekRnS2lLSNIBsgNBVV95cUxObkFBYm4zRGtmbXpYUzIxSXZkcWlKb19kRkpVSWZUX3lGUzUtS3NlSGRkUUhLWFFNQmo4a3l1bUExc1p6OFItZzBWME5laXZNMk9keFptZlRMSEZROVFiRlIzWFB2clNDR21uNlpjZWhHRzlqU3lOSGdXQTk4R0E3X081QTF1V2kwNEdIbVpVOG5DZjhGY3VTX3ZtclVxME41Z2kxUkZhOHY2QlFaTW5OUmNVS0lsNzNhTmNaQ3lLeWxSbG9EMFRnY0VXZTdTN20wT1VXUHNvMTMtMXZUeVk5RnJOTzNBeEJ6T1F5Wm8waHZjVnVuTlhBRFJyc1I2QjhwQnZiZ0VQT1VxMTA5VE9PcEI4QlpoZWlUMlBiazdPejIxazQycVNPT3A5WlFRTEFBRmxCa0drelA1V2ZXd3dxMEp2SVllSUFlSHFyUUhSUFdoOWRNSlRuLXdwaHpFdjYwUkNZNWZtc0ZEa0tmaGJPZUlldVAwN2p0dUlQVXN2c3JnbjlWOTV2UU1SQ0ttbDdzYTFVb3lvU3htTHBjVVhWZTNOZGczREJJZXYyR090ZWsxZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "الثعلبة",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "dobutamine",
+              "name": "Dobutamine",
+              "url": "/drugs/dobutamine/"
+            },
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            },
+            {
+              "slug": "glycerin",
+              "name": "Glycerin",
+              "url": "/drugs/glycerin/"
+            },
+            {
+              "slug": "iopromide",
+              "name": "Iopromide",
+              "url": "/drugs/iopromide/"
+            },
+            {
+              "slug": "ioversol",
+              "name": "Ioversol",
+              "url": "/drugs/ioversol/"
+            },
+            {
+              "slug": "milrinone",
+              "name": "Milrinone",
+              "url": "/drugs/milrinone/"
+            },
+            {
+              "slug": "moxonidine",
+              "name": "Moxonidine",
+              "url": "/drugs/moxonidine/"
+            },
+            {
+              "slug": "nicorandil",
+              "name": "Nicorandil",
+              "url": "/drugs/nicorandil/"
+            },
+            {
+              "slug": "nitroprusside",
+              "name": "Nitroprusside",
+              "url": "/drugs/nitroprusside/"
+            },
+            {
+              "slug": "sennosides",
+              "name": "Sennosides",
+              "url": "/drugs/sennosides/"
+            },
+            {
+              "slug": "tamsulosin",
+              "name": "Tamsulosin",
+              "url": "/drugs/tamsulosin/"
+            },
+            {
+              "slug": "tenoxicam",
+              "name": "Tenoxicam",
+              "url": "/drugs/tenoxicam/"
+            },
+            {
+              "slug": "terazosin",
+              "name": "Terazosin",
+              "url": "/drugs/terazosin/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "alopecia areata",
+          "keyword": "داء الثعلبة",
+          "related_drugs": [
+            {
+              "slug": "hydrocortisone",
+              "name": "Hydrocortisone",
+              "url": "/drugs/hydrocortisone/"
+            },
+            {
+              "slug": "prednisolone",
+              "name": "Prednisolone",
+              "url": "/drugs/prednisolone/"
+            },
+            {
+              "slug": "prednisone",
+              "name": "Prednisone",
+              "url": "/drugs/prednisone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "96806f148d4e",
+      "title": "المشي البطيء والمنتظم يتفوق في حرق دهون البطن بعد انقطاع الطمث",
+      "published": "2026-12-14T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE50VGljRFp0Q2JBc1c4YU9DQlE0dkhkRHZTUTdscDBHSjZKeHRsRE56eFlWUzF3a090RmZMUTljUmxaeVZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "amenorrhea",
+          "keyword": "انقطاع الطمث",
+          "related_drugs": [
+            {
+              "slug": "danazol",
+              "name": "Danazol",
+              "url": "/drugs/danazol/"
+            },
+            {
+              "slug": "desogestrel",
+              "name": "Desogestrel",
+              "url": "/drugs/desogestrel/"
+            },
+            {
+              "slug": "dienogest",
+              "name": "Dienogest",
+              "url": "/drugs/dienogest/"
+            },
+            {
+              "slug": "diosmin",
+              "name": "Diosmin",
+              "url": "/drugs/diosmin/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
+            },
+            {
+              "slug": "etonogestrel",
+              "name": "Etonogestrel",
+              "url": "/drugs/etonogestrel/"
+            },
+            {
+              "slug": "exemestane",
+              "name": "Exemestane",
+              "url": "/drugs/exemestane/"
+            },
+            {
+              "slug": "ginseng",
+              "name": "Ginseng",
+              "url": "/drugs/ginseng/"
+            },
+            {
+              "slug": "goserelin",
+              "name": "Goserelin",
+              "url": "/drugs/goserelin/"
+            },
+            {
+              "slug": "hyaluronidase",
+              "name": "Hyaluronidase",
+              "url": "/drugs/hyaluronidase/"
+            },
+            {
+              "slug": "norelgestromin",
+              "name": "Norelgestromin",
+              "url": "/drugs/norelgestromin/"
+            },
+            {
+              "slug": "teriparatide",
+              "name": "Teriparatide",
+              "url": "/drugs/teriparatide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "65d2cabb730e",
+      "title": "تقرير عن J.J. McCarthy يكشف إصابته باضطراب فرط الحركة وتشتت الانتباه",
+      "published": "2026-12-12T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "懂球帝",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xOFQzUDVLSE9BUG16WkxCdk94ekM4YldsNFJmaklKeVlvRjVxc0I3ZU5rTjhFUkltZnhWRmd1THVtcVF0MV9Xc2ZuaUtJZGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "فرط الحركة وتشتت الانتباه",
+          "related_drugs": [
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d979e1962ceb",
+      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
+      "published": "2026-12-01T07:00:48+00:00",
+      "sources": [
+        {
+          "name": "الشرق",
+          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd62475d7ec5",
+      "title": "السالمونيلا... عدوى قديمة تعود بفاشِيات جديدة - الشرق الأوسط",
+      "published": "2026-12-17T18:21:40+00:00",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOckFMWE5kWDJqREczMkJ2TnQydlFxZmRqSnlEei1xdjJpbl9XSmUxakdoLV9NZFR3Vkxkd05STFZyb2JIMjE1TlhGZDduWHdwdFFEeFZidlNIdEFnM25ibDZfcXd0VTdUOEhNTVhtRGpJM252bVJ5TXFyNi1NV2FXWHVPLVhBeE1wd3ZwZmE1bXpzX1psVmFMZWpqclVyYjMwOW5XZG5TWXpmdFJEYjFvbXZ1OEx2bWQxWGZGMWZQV1d4Xzc5bThCb0tZdkdMd2hXRWhKQ1RFZlZBT2Jic243aVBxeU5FWVFOUEtySE5WcFhmVVQ1blJTYmlpTkZEbURwOEFDdFh1ejIyVEFFMUZKMDB6bjBFT2cwbWhhbUVLZlE3VU5LSnFzQ3VRZC15VWZ5NS0xa3p3UXFUdHVON1VvTV8tQnU2alNQQkpIcW9lNklGdXlScHdwWHB2UDFjY05pcW4ydmRtTU9ZdGpTM3l1WkczcE5LTWQ4SEVRUXM3Ry1YeDRmdWRuczdwd1FnTEhH?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "السالمونيلا",
           "related_drugs": []
         }
       ]
@@ -118,25 +1414,6 @@
           "type": "indication",
           "name": "diabetes mellitus",
           "keyword": "السكري",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "f199c9bdd7dc",
-      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
-      "published": "2026-12-16T14:41:28+00:00",
-      "sources": [
-        {
-          "name": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
           "related_drugs": []
         }
       ]
@@ -467,25 +1744,6 @@
       ]
     },
     {
-      "id": "c7c9e0c03359",
-      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
-      "published": "2026-12-15T11:34:00+00:00",
-      "sources": [
-        {
-          "name": "العربية",
-          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "الاكتئاب",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "175f867871fa",
       "title": "الصحة العالمية تمنح دواء سيماجلوتيد التأهيل المسبق لعلاج مرضى السكري - شبكة تواصل الإخبارية",
       "published": "2026-12-15T11:14:40+00:00",
@@ -611,25 +1869,6 @@
           "type": "indication",
           "name": "salmonellosis",
           "keyword": "السالمونيلا",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "46cfe87503cd",
-      "title": "دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية",
-      "published": "2026-12-15T08:42:21+00:00",
-      "sources": [
-        {
-          "name": "صحيفة سبق الإلكترونية",
-          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
           "related_drugs": []
         }
       ]
@@ -887,106 +2126,6 @@
               "slug": "warfarin",
               "name": "Warfarin",
               "url": "/drugs/warfarin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "d979e1962ceb",
-      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
-      "published": "2026-12-01T07:00:48+00:00",
-      "sources": [
-        {
-          "name": "الشرق",
-          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -7298,36 +8437,6 @@
       ]
     },
     {
-      "id": "65d2cabb730e",
-      "title": "تقرير عن J.J. McCarthy يكشف إصابته باضطراب فرط الحركة وتشتت الانتباه",
-      "published": "2026-12-12T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "懂球帝",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xOFQzUDVLSE9BUG16WkxCdk94ekM4YldsNFJmaklKeVlvRjVxc0I3ZU5rTjhFUkltZnhWRmd1THVtcVF0MV9Xc2ZuaUtJZGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "فرط الحركة وتشتت الانتباه",
-          "related_drugs": [
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6f8c5466da45",
       "title": "دراسة: ارتباط \"فرط الحركة وتشتت الانتباه\" لدى كبار السن بعادتين خطيرتين - صحيفة سبق الإلكترونية",
       "published": "2026-12-10T08:40:56+00:00",
@@ -8321,206 +9430,6 @@
       ]
     },
     {
-      "id": "6854b4192ec1",
-      "title": "ارتفاع حاد في سهم Absci بعد نتائج إيجابية لتجربة علاج تساقط الشعر",
-      "published": "2026-12-15T12:12:00+00:00",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1IVnFkak5TSGIydXNQblFlTjRlcTJveF9aNGh4SUdCR1FyeDl0a25OM2puNWtZWDVxQUF0VC1xQ01tM29BblZMaUtVX0t0WGZ3OEVMazdNUkVHYzFUSnZreE1xQXZnTVFhZTBZQ2ZsV2lZUlU3TEg4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "تساقط الشعر",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "nitroprusside",
-              "name": "Nitroprusside",
-              "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "sennosides",
-              "name": "Sennosides",
-              "url": "/drugs/sennosides/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9f97cbdcf724",
-      "title": "أسهم Absci تتراجع بحدة بعد نتائج تجربة علاج تساقط الشعر",
-      "published": "2026-12-15T12:08:00+00:00",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBibEhZSmxFWmF6T25nUVZUbFJfalltaGl1X2lFNjM3b2k1blI2MlhPQmRNcGg3cm5mcGpiU3BBMmZYRm9XM3RqeEpnSTMyWmJNSVlYV05Jd2pPa1ctN0phTWNvVW1jY3V4N0FlTjJ3R1E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "تساقط الشعر",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "nitroprusside",
-              "name": "Nitroprusside",
-              "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "sennosides",
-              "name": "Sennosides",
-              "url": "/drugs/sennosides/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "202f5a131cf8",
       "title": "الصحة العالمية تصنف سيماغلوتيد لعلاج السكري النوع الثاني",
       "published": "2026-12-15T11:09:15+00:00",
@@ -8574,233 +9483,6 @@
               "slug": "nitroprusside",
               "name": "Nitroprusside",
               "url": "/drugs/nitroprusside/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "995de5d4e184",
-      "title": "لأول مرة في تونس.. إزالة تضخم البروستاتا بالليزر في مستشفى الطاهر صفر بالمهدية - Nessma TV",
-      "published": "2026-12-15T08:12:00+00:00",
-      "sources": [
-        {
-          "name": "Nessma TV",
-          "link": "https://news.google.com/rss/articles/CBMisAVBVV95cUxNeE5nN2JSZDBVT1JEVmQ2S1R2R242c2pvdm1JQTQ3WVNqcFZheE9NN2FiS2RPdzZxcDFyRnc3SkpBMGduMjF3UUNEdXB3WmtRTHJBbnY0ZTVtRmhGMDVPMVptWjczc0dUeHp0c2tPS01weVhNSGhTbFExd19oaVZhZ29zQ3FpdlVLVjM5UUQyVGJXLVRHLXotVks5YUtfNVEzLVFfblhzRm1iN3FOSFloaVJNeWR6dXdjRzRINDhZdl9HLVlPLUp3WWVNSUVqZWpQbGxiZ3BrYTR6cnNXSTZBbjIwZHJmeFBDTU1xN0FvaTZpNUZRNlNLYlNiWWdwU2hJZ0RaSWxXOFJ0Q2xsN3pHd2FoZVY5MFhrWVAtSW11UHIwVUtVdWJOMmNNLTdjQlQ4UFc0aTN6OFd3bUhGUFRFU0xGZ0gtVkpFb1lRZWtDUFlaYTN2NWtRY3hWNFo2eHZKT2NsbTJkQTdib0p2MUlkZ1VDQl85NndoUHlWdXBkb01qUzVDQkhMMWp3ZzAzYjZLQlkwU2pEM2dZNHdnMjg1VDNNQ1k4SnhNTkRUQ0RVZm5FMHFwNkpBalFkLWtHV0ViTVMyUnhVSFJ2UC1BaDJvZW5VVHp3cEM1amltdnlnazJZVy11ZUlNajRHOHV0bFMzdlNrR3l0OUZKLS10djMwcTZhMkMweTRnWE93dk43TFJTWDVXSGkwZHRlMUtfN0stSkxLSjNHWXVweldaUkZrckZCN3BfVFN5T3QtZlZBc2ZFdlZoaUoxZldVWEVxM1dneU9WRkV2SnNSVk1tanZwa290WDJIektFaUZ2eU9SRVRFVVlGbTlXWk16XzhLWUpRaV9uV2NaQU84YlAtWEprSksyblhfTTRGSjlNNTExQWRuSG9JQzUyUXUzcndOYXdZ0gG2BUFVX3lxTE5DLWJMOE5NOGpfVEF5SU41dHJaOU4yU1FiZ2ZVM1o3Mmg0aGZPWG5HaFZFUUZ3Z2htNXROWFZmRmh4anVGZEoyd3U3akdNbjRIaDBpNzFjSFBCZ0UzUzlURHVrN0xSYWY0NkZNT2FVMDhsa0JxWkFNc0N4b1Izc1lHNDhmWVZxUXpuLWt3RlJIOG9EZ1A2XzRmYkpJdTdNX2FDN3RXZDA2eUF4eGdZSVVPeWhpamdubVJUWU9BOFl0TUMtSEQ2WUhjcHJFSUx1WENfYzFSWGFBcUJ4SnI2X0xISlh4cllpT05Tdmk1UG9kbk5qYmptY2piV29BbG9ScmdFeHYtRnh4UHhQR19mUFU2cWZhMHl6ei00WDhKM0Y0R2luY2pjNDNCM3E4YVVGSDhabEFGdV9VUXB6NXotbnFqT1pTZnhrSmo0ekljOVhweWJlSm1DZVR4UlkzRzlqbURTalRfOVV3SzdrLVpQZkRqbHdrbldicUhZMF82aDJMX1hSWVJxVFREbG96eENZWlBKNkJMRmJpYmhMVkpHTEE3MHpNLUI3VmtqZjhfNU4tcmhISTJ0eVR2Y0JkUnVPNEJXZzhVSkJHTW1UQ1FzTHRKZFNxTExoZUtuaVlkRUhoMHZzakxJX0dRWm9Ud0NpZ3I0YUxEQVluS2NVMko2Ynl2V0R0TkxkR0tibjFJQ29RSkRBZFhqMXNDSklCeGxUdXVLdGQxaHBmUVZ3UUwxNVdpQjFabDlzOHRBSWczM3loWnVSTWZNNTBwWmJhWEFweXRIaVQ0T21vQ1ZhREVOM1hmNVB1b0RScnQwQ1d2VURyU3dJYzhfVDc4THVvZGJpS0RLSkVFRVVRRFlTSE9OR2ZrelZwT1JQUGJ4cGFKcTYtY3plRE1JYUVpNy1DcjNDN2thTFpEd2c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "benign prostatic hyperplasia",
-          "keyword": "تضخم البروستاتا",
-          "related_drugs": [
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "3bddf303dce9",
-      "title": "نور الغندور تكشف كيف واجهت تساقط شعرها بسبب داء الثعلبة - موقع تاجك",
-      "published": "2026-12-15T00:51:18+00:00",
-      "sources": [
-        {
-          "name": "موقع تاجك",
-          "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxNU1VLdHpHRTJ6WFBZNDdDT3VEaXA0OExBaWhnaVVwb1IyRnoyX2owSG8xNFdmVWd3czFUVXNYZkxob2hodklibU9ORkhmZFltdVNEd1lWLVV5Ym9tUVFJaTFXb3pqOXYyT1N6R0tBME0tS3N6MTkxTHhYZ3JfbkJFUU5aeFZxWFVadDJxN0V5dVVGSGxMcV80NUFlMXUwNzBOV2ttOFVuOXVsQkJpYU9oZnR5dnNxd1g1SkFMc29VWEtDbjRTb1Mzd2dQckQtaTROdnBHWjBOdngtb3pZWl9qQUhrTmtTX1VNeC1UNmtMRTNPRVpvbVRPVXZTM3hZeWtYWW5MNmFkb2swNjdnWWRtNENwcUUxZkFZam1STmhHMUNSMmRNUS1pQmVpNmhYVnE3M2ttQlhOU1YwY0tzNmdydkhTSHdKc3RkNFI2NmZCY0NkbS16b29RN29Hd0NTYzRmZVE2bVRfVE5BX2J0VlBrT2VnTldRMTRwUXdMSnRhNHpKaFpoYy1wQjd0TFROckYtNTVaU1JOY09DR3dQcUV2SW5JMHhXekRnS2lLSNIBsgNBVV95cUxObkFBYm4zRGtmbXpYUzIxSXZkcWlKb19kRkpVSWZUX3lGUzUtS3NlSGRkUUhLWFFNQmo4a3l1bUExc1p6OFItZzBWME5laXZNMk9keFptZlRMSEZROVFiRlIzWFB2clNDR21uNlpjZWhHRzlqU3lOSGdXQTk4R0E3X081QTF1V2kwNEdIbVpVOG5DZjhGY3VTX3ZtclVxME41Z2kxUkZhOHY2QlFaTW5OUmNVS0lsNzNhTmNaQ3lLeWxSbG9EMFRnY0VXZTdTN20wT1VXUHNvMTMtMXZUeVk5RnJOTzNBeEJ6T1F5Wm8waHZjVnVuTlhBRFJyc1I2QjhwQnZiZ0VQT1VxMTA5VE9PcEI4QlpoZWlUMlBiazdPejIxazQycVNPT3A5WlFRTEFBRmxCa0drelA1V2ZXd3dxMEp2SVllSUFlSHFyUUhSUFdoOWRNSlRuLXdwaHpFdjYwUkNZNWZtc0ZEa0tmaGJPZUlldVAwN2p0dUlQVXN2c3JnbjlWOTV2UU1SQ0ttbDdzYTFVb3lvU3htTHBjVVhWZTNOZGczREJJZXYyR090ZWsxZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "الثعلبة",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "iopromide",
-              "name": "Iopromide",
-              "url": "/drugs/iopromide/"
-            },
-            {
-              "slug": "ioversol",
-              "name": "Ioversol",
-              "url": "/drugs/ioversol/"
-            },
-            {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "moxonidine",
-              "name": "Moxonidine",
-              "url": "/drugs/moxonidine/"
-            },
-            {
-              "slug": "nicorandil",
-              "name": "Nicorandil",
-              "url": "/drugs/nicorandil/"
-            },
-            {
-              "slug": "nitroprusside",
-              "name": "Nitroprusside",
-              "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "sennosides",
-              "name": "Sennosides",
-              "url": "/drugs/sennosides/"
-            },
-            {
-              "slug": "tamsulosin",
-              "name": "Tamsulosin",
-              "url": "/drugs/tamsulosin/"
-            },
-            {
-              "slug": "tenoxicam",
-              "name": "Tenoxicam",
-              "url": "/drugs/tenoxicam/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "alopecia areata",
-          "keyword": "داء الثعلبة",
-          "related_drugs": [
-            {
-              "slug": "hydrocortisone",
-              "name": "Hydrocortisone",
-              "url": "/drugs/hydrocortisone/"
-            },
-            {
-              "slug": "prednisolone",
-              "name": "Prednisolone",
-              "url": "/drugs/prednisolone/"
-            },
-            {
-              "slug": "prednisone",
-              "name": "Prednisone",
-              "url": "/drugs/prednisone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "96806f148d4e",
-      "title": "المشي البطيء والمنتظم يتفوق في حرق دهون البطن بعد انقطاع الطمث",
-      "published": "2026-12-14T18:00:00+00:00",
-      "sources": [
-        {
-          "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE50VGljRFp0Q2JBc1c4YU9DQlE0dkhkRHZTUTdscDBHSjZKeHRsRE56eFlWUzF3a090RmZMUTljUmxaeVZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "amenorrhea",
-          "keyword": "انقطاع الطمث",
-          "related_drugs": [
-            {
-              "slug": "danazol",
-              "name": "Danazol",
-              "url": "/drugs/danazol/"
-            },
-            {
-              "slug": "desogestrel",
-              "name": "Desogestrel",
-              "url": "/drugs/desogestrel/"
-            },
-            {
-              "slug": "dienogest",
-              "name": "Dienogest",
-              "url": "/drugs/dienogest/"
-            },
-            {
-              "slug": "diosmin",
-              "name": "Diosmin",
-              "url": "/drugs/diosmin/"
-            },
-            {
-              "slug": "erdafitinib",
-              "name": "Erdafitinib",
-              "url": "/drugs/erdafitinib/"
-            },
-            {
-              "slug": "etonogestrel",
-              "name": "Etonogestrel",
-              "url": "/drugs/etonogestrel/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "ginseng",
-              "name": "Ginseng",
-              "url": "/drugs/ginseng/"
-            },
-            {
-              "slug": "goserelin",
-              "name": "Goserelin",
-              "url": "/drugs/goserelin/"
-            },
-            {
-              "slug": "hyaluronidase",
-              "name": "Hyaluronidase",
-              "url": "/drugs/hyaluronidase/"
-            },
-            {
-              "slug": "norelgestromin",
-              "name": "Norelgestromin",
-              "url": "/drugs/norelgestromin/"
-            },
-            {
-              "slug": "teriparatide",
-              "name": "Teriparatide",
-              "url": "/drugs/teriparatide/"
             }
           ]
         }
@@ -9002,41 +9684,6 @@
           "name": "diabetes mellitus",
           "keyword": "السكري",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "7655ad2fbe7a",
-      "title": "من ضعف الانتصاب إلى تسمم الحمل.. مشكلات جنسية وإنجابية قد تنذر بخطر أمراض القلب والسكتة الدماغية - اخبار ليبيا",
-      "published": "2026-12-12T11:48:15+00:00",
-      "sources": [
-        {
-          "name": "اخبار ليبيا",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "أمراض القلب",
-          "related_drugs": [
-            {
-              "slug": "dihydralazine",
-              "name": "Dihydralazine",
-              "url": "/drugs/dihydralazine/"
-            },
-            {
-              "slug": "lisinopril",
-              "name": "Lisinopril",
-              "url": "/drugs/lisinopril/"
-            },
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
-            }
-          ]
         }
       ]
     },
@@ -9318,25 +9965,6 @@
               "url": "/drugs/iohexol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "63485a1219e4",
-      "title": "البروفيسور خالد النمر: 7 إجراءات تحمي القلب خلال موجات البرد - جريدة القبس",
-      "published": "2026-12-15T16:33:47+00:00",
-      "sources": [
-        {
-          "name": "جريدة القبس",
-          "link": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNVVduTHJPZi1GUVVBX2JHcVV5SGVDcEloUExSQk9GbHNRcFo5WXRVaHFzbEN4TEdsZ2dNQ1NySmhPZkYydkZPLVhkVmZMVTlTNWpweUZWLS05Yy1LS05jWXpWbzJLM3duWUZSVUdBRVg5UURKYXdlSXc5eEVydGEtcWo3ZHZySFZoM1VCOVF0MTJZemZpWDJ3emJvMG1DYWE2azZfdEVYTWoxVzFxVVhZcm1CS3hqeWM1dVpQc25jNmxqNFNWY1FFVURDb0dyRHAzRHFFb0ZRSE8wNGpZSVFiMFdvTkV2T1AyZkM2TU1Md0RlLWdkQkpBSDRLTmVUMVRMQVUtN3pqTWpLSlR3azJUT3lDbUNFRHJVRHhqbTVoVG53MWJSTVZjcW5TNl8wLTdkcTdWY21nWEJwT3I5Qjh0T1hLcjNvZFpHWjNTSUhvVE1pU1pKZ215WERicmNYM3B2R1lpOERzaWg1VnVsNHVYZGdSRG1uRTdzVUZKT1dINk1zcDN5b2RCNWsyZF83aE5hUDI1SFl3VVlHOFd3a244Q1RlaHdpS3BDcFVwakEzREV1aHZPWHhid1Q0Qkl4VjZaTi1NVnhtYXNWank1TGJHN3UxWjdWd3V5YmZXbF9HczhCUGMxREotMQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "البرد",
-          "related_drugs": []
         }
       ]
     },

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Nitroprusside. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/nitroprusside/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن Nitroprusside
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Nitroprusside؟">
-يوجد حاليًا <strong>40 خبرًا</strong> عن <strong>Nitroprusside</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>45 خبرًا</strong> عن <strong>Nitroprusside</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/nitroprusside/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (40)
+## أخبار ذات صلة (45)
+
+### [نتائج واعدة لنمو الشعر لدى 80% من الرجال.. حبوب يومية جديدة لعلاج تساقط الشعر - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">تساقط الشعر</span>
+
+<span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5)
+
+---
+
+### [نجمات حلقن رؤوسهن لأسباب طبية ونفسية.. مروة عبد المنعم تواجه السرطان ونور الغندور تكشف معاناتها مع الثعلبة - مجلة سيدتي](https://news.google.com/rss/articles/CBMi0wNBVV95cUxQUG1CdEgtOWR0QnVuMVVBb0JuUXFuTUxTcnFPeTNKTVRQRDdTbnlBbk1JNURYR0dzMEFSLWpwNDN3d2d1dEVjVHpLWXJsU2JRZ0FyYkFKdFJLMG1COFY0eDZqSWxUMG8xQmoxZUp2NGtzcDc4bVVkTFdZSmR4eE01NVVCNEZNdDJQdzdjdjJ5UUVYVlBUQjVlTnZlVDNyWGVMWUo3SEtBUFYtOVBMc0psdmstSzJSLU1XbHlVX1lndTRIbkVmRzZHSWN2TjVHRGxpSGkwOXRWeVY4c3JqeUx1dHo5SDhKcjRjUzBFQTQzOTUzeXJWYnU5UTkyeDFLT09yemlyc3pDdzItb1VJaklhNmU2OGdtU3N1TlpFUFpaRll5RHFvbW83V0FyenNtTFdCMzIzblItWkN6UUdLZDE2Qm1YVmtqMHBLOVZPX19RUFlsdTIwTUI5NnVxd2VQdVk1d3JNM1JhVEF4Nm5kOUltd2VIS3dROFk2Q3ZhREN0WUNwdDFpR0FnRlQwV2p2UXh3dlFJSEN3WjZkNkVTdldiSkFNRGhoTjhJSGo3SE9YV3I5MU1nWkY0TVlndlliQmV0NmdaWi03Q1pBMGNiTVp1bENwOA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الثعلبة</span>
+
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [مجلة سيدتي](https://news.google.com/rss/articles/CBMi0wNBVV95cUxQUG1CdEgtOWR0QnVuMVVBb0JuUXFuTUxTcnFPeTNKTVRQRDdTbnlBbk1JNURYR0dzMEFSLWpwNDN3d2d1dEVjVHpLWXJsU2JRZ0FyYkFKdFJLMG1COFY0eDZqSWxUMG8xQmoxZUp2NGtzcDc4bVVkTFdZSmR4eE01NVVCNEZNdDJQdzdjdjJ5UUVYVlBUQjVlTnZlVDNyWGVMWUo3SEtBUFYtOVBMc0psdmstSzJSLU1XbHlVX1lndTRIbkVmRzZHSWN2TjVHRGxpSGkwOXRWeVY4c3JqeUx1dHo5SDhKcjRjUzBFQTQzOTUzeXJWYnU5UTkyeDFLT09yemlyc3pDdzItb1VJaklhNmU2OGdtU3N1TlpFUFpaRll5RHFvbW83V0FyenNtTFdCMzIzblItWkN6UUdLZDE2Qm1YVmtqMHBLOVZPX19RUFlsdTIwTUI5NnVxd2VQdVk1d3JNM1JhVEF4Nm5kOUltd2VIS3dROFk2Q3ZhREN0WUNwdDFpR0FnRlQwV2p2UXh3dlFJSEN3WjZkNkVTdldiSkFNRGhoTjhJSGo3SE9YV3I5MU1nWkY0TVlndlliQmV0NmdaWi03Q1pBMGNiTVp1bENwOA?oc=5)
+
+---
 
 ### [رئيس مجلس النواب يهنئ رئيسي مجلسي النواب والشورى بمملكة البحرين الشقيقة بمناسبة العيد الوطني للمملكة](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81cWVjbUNseGpiZmVBYmhDSjdBdUFVMDRsNkxRc2Nwc21aMlF1cGVrQVV6U29SWmlZSVNTZTlrWlhyRGhxdWhiMDBPLU1SRk9Y?oc=5)
 
@@ -60,6 +80,26 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
 
 المصدر: [وكالة عمان جو الاخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mYjBIUmRLcjMxbXJoUjZEY3RWdTJoM3JiZmo0Y0ZkSlJaMEV5OV85Vk9wdDhVNUFMbWVhd3JGSVd6THNwT0ZPV2pzNjYwNl82NUpTZg?oc=5)
+
+---
+
+### [قصة مرض الثعلبة الذي أصاب نور الغندور؟ - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQQnotREo3eU9BSG8xR1Z3a3RPd3JUREFaamtKSGdwQi1YemI5ektST05vd0hkdGN1b0N2VEt3NkFpN05mdkJoemRoQzZqTEM5cW15TkVaQWd3ZnZxWDFkckhTUFRnZ3c3bHUtZm54aExhNXRyVTZjU1REMmFGWmwzTTBNdUxqT0duOVJ1T0lPdW1ZenI3RGc2anBMaThTOEI0blVweGpDeG1pWXNxNEQxWTZOUjFHdmEyNnFieGFzY1F2X1plZXVrV2VWVWdfNHBvdW1jd2g2cEhfd3g3TzJNajZsLXZySHkyUmRLbnhjWEN0Z1ZoeG1raDhvVFB5OFVpeEoxMUo1ZmIyNnJXTVFCcXhQaWx1em9MeDlrSS12RUhEVjhCMTFHWFdBWjNJVmx1LWNOLWVfa0YzZUs1MEJySGo3NEx6MEozRGp6NF9aOGU3eUZWSG9HV1hMeFhjSC10YTA4NjliOA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الثعلبة</span>
+
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQQnotREo3eU9BSG8xR1Z3a3RPd3JUREFaamtKSGdwQi1YemI5ektST05vd0hkdGN1b0N2VEt3NkFpN05mdkJoemRoQzZqTEM5cW15TkVaQWd3ZnZxWDFkckhTUFRnZ3c3bHUtZm54aExhNXRyVTZjU1REMmFGWmwzTTBNdUxqT0duOVJ1T0lPdW1ZenI3RGc2anBMaThTOEI0blVweGpDeG1pWXNxNEQxWTZOUjFHdmEyNnFieGFzY1F2X1plZXVrV2VWVWdfNHBvdW1jd2g2cEhfd3g3TzJNajZsLXZySHkyUmRLbnhjWEN0Z1ZoeG1raDhvVFB5OFVpeEoxMUo1ZmIyNnJXTVFCcXhQaWx1em9MeDlrSS12RUhEVjhCMTFHWFdBWjNJVmx1LWNOLWVfa0YzZUs1MEJySGo3NEx6MEozRGp6NF9aOGU3eUZWSG9HV1hMeFhjSC10YTA4NjliOA?oc=5)
+
+---
+
+### [نور الغندور تنشر صورها بعد حلاقة شعرها بالكامل: رحلة مؤلمة مع الثعلبة - موقع ليالينا](https://news.google.com/rss/articles/CBMipARBVV95cUxPc2hYVjZiaEdYLUpsNWNVbFdZa0RkQzFwaGxYTWpxLTlteEtHSWFfQllJUkNhdFN2ZEJodHJ6cnA0WmdsejJzWWd4aW1FcUNRblFNT290UFdxR0p4LWhhVTRNVWlBRlhkNHU1SFFNdGtXVDFnbW1HZWJLSHg3b000SWx0clVibS1QU3BIREoxbFp5WGxQOEFRcDI1dEZMRFBZRUV3c2VheWNIWDBIQkF3Z1drVG92ZVQ0bXFPMW5WSTh0RHF3bjNYV0FkbnlJMW9OcGNBa2JHa25QY1lQVGVzZTZWRWlXYU9xTndtbnduRjItMEpEY1RhaUR3dzc4TEJObG1iYlhiYlJwRVdJNHA0WldVMnkwa2JNZnpyd21VQzBCbHBqb0hOVGR4bTN5LV9uRnliUWh1SHVfRkhJWFRtRGlTcW1Nd1BMcUZXNDF1Sk5pVEpVb3h6aTZKc1BXd21jRFB5a2Y4YVVxNGNncDF4TTVGZXZuYkYwZF9HRWhqck1WR3BvMTMybGNRTzU3QXdwY2RIWE9ZRnE0VEt1UXo1S1VTdHZBM0ZCWHdncHNqMk9JNHlISVFJbUxhczdYbVRWQ0xLNGV5RHcteHh4cjdKZXM1bndmZk80LXJ6eDF4cE5aRVBoZXRWV3RCcEpvcWtjTGJBeTFNZjJGMXJrQ1lpLTFyNzZlcWRtemN4U0x4WHdYT2VVUl9RaWpzcG4yb2Z2YXdxMdIBqgRBVV95cUxQc2FKamRpTllydXA1enBBaFhLOUlnbG1FRzBjLVNfWTBiMkxtX2JNdzJGSzZtMG95dk00MnRuNEdNQnBhbDFXZXBFVEFGNXJMNGhOdC1ERDRXbkdRbUh6aG9ud08zanZOdm5wcHhlajZhZk5rdXZSb0xIbUN4YzE0bW5WUUd6YXVGNzdFQmVFX0FzM3dTX2J1d2g1MzI3b0g2N2dvLVh1d3JkcGt3OVdtWmJ1dXV4SnhDRm00dC1ZLUZMb3BLc3BORHM4MmtNTl9Jcm16UWZFMVlUek04eElobDRpTFBQekVfVlJ1cDlrRDF1R1pnRU8zNVpfREZOTGduV0VmOWFFTG9QMFhuNmQtY0YxU2RsM2laQUVHNWdlZ1RyaVFVdUIyR1pTWUs2Ql8wNzRNMDQxSkl1R2g4YnF4YW1uMmY4RGFhZ21TdGZkU1pLNUxlZjIwdGgzYUlRYkxnMUJieG1ob25hVnB0MGExX0djUmZBc2FURFdMU2dhcmVfSGppUVBHdUcxTU53eUdibEt3UlQyd2hxZXZRU0oyeXEwNlNYZVRnaFBteEU4c2FmM3hzYWVsZEtJZW8xU1NlLWpOMXJfTzhRWGZseGJWVjV2eVZpMXcySzhGYl84ZXRkZTVWY3E2NFo2aDB0Rm0ybzZ0NkFlX0R5QzYyaDNLbFVJNF9Xc0s1bVJUUFVMVVlUZFh1cExHZmZfWDFwRlQ5anl2b3hDNGxrZw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الثعلبة</span>
+
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [موقع ليالينا](https://news.google.com/rss/articles/CBMipARBVV95cUxPc2hYVjZiaEdYLUpsNWNVbFdZa0RkQzFwaGxYTWpxLTlteEtHSWFfQllJUkNhdFN2ZEJodHJ6cnA0WmdsejJzWWd4aW1FcUNRblFNT290UFdxR0p4LWhhVTRNVWlBRlhkNHU1SFFNdGtXVDFnbW1HZWJLSHg3b000SWx0clVibS1QU3BIREoxbFp5WGxQOEFRcDI1dEZMRFBZRUV3c2VheWNIWDBIQkF3Z1drVG92ZVQ0bXFPMW5WSTh0RHF3bjNYV0FkbnlJMW9OcGNBa2JHa25QY1lQVGVzZTZWRWlXYU9xTndtbnduRjItMEpEY1RhaUR3dzc4TEJObG1iYlhiYlJwRVdJNHA0WldVMnkwa2JNZnpyd21VQzBCbHBqb0hOVGR4bTN5LV9uRnliUWh1SHVfRkhJWFRtRGlTcW1Nd1BMcUZXNDF1Sk5pVEpVb3h6aTZKc1BXd21jRFB5a2Y4YVVxNGNncDF4TTVGZXZuYkYwZF9HRWhqck1WR3BvMTMybGNRTzU3QXdwY2RIWE9ZRnE0VEt1UXo1S1VTdHZBM0ZCWHdncHNqMk9JNHlISVFJbUxhczdYbVRWQ0xLNGV5RHcteHh4cjdKZXM1bndmZk80LXJ6eDF4cE5aRVBoZXRWV3RCcEpvcWtjTGJBeTFNZjJGMXJrQ1lpLTFyNzZlcWRtemN4U0x4WHdYT2VVUl9RaWpzcG4yb2Z2YXdxMdIBqgRBVV95cUxQc2FKamRpTllydXA1enBBaFhLOUlnbG1FRzBjLVNfWTBiMkxtX2JNdzJGSzZtMG95dk00MnRuNEdNQnBhbDFXZXBFVEFGNXJMNGhOdC1ERDRXbkdRbUh6aG9ud08zanZOdm5wcHhlajZhZk5rdXZSb0xIbUN4YzE0bW5WUUd6YXVGNzdFQmVFX0FzM3dTX2J1d2g1MzI3b0g2N2dvLVh1d3JkcGt3OVdtWmJ1dXV4SnhDRm00dC1ZLUZMb3BLc3BORHM4MmtNTl9Jcm16UWZFMVlUek04eElobDRpTFBQekVfVlJ1cDlrRDF1R1pnRU8zNVpfREZOTGduV0VmOWFFTG9QMFhuNmQtY0YxU2RsM2laQUVHNWdlZ1RyaVFVdUIyR1pTWUs2Ql8wNzRNMDQxSkl1R2g4YnF4YW1uMmY4RGFhZ21TdGZkU1pLNUxlZjIwdGgzYUlRYkxnMUJieG1ob25hVnB0MGExX0djUmZBc2FURFdMU2dhcmVfSGppUVBHdUcxTU53eUdibEt3UlQyd2hxZXZRU0oyeXEwNlNYZVRnaFBteEU4c2FmM3hzYWVsZEtJZW8xU1NlLWpOMXJfTzhRWGZseGJWVjV2eVZpMXcySzhGYl84ZXRkZTVWY3E2NFo2aDB0Rm0ybzZ0NkFlX0R5QzYyaDNLbFVJNF9Xc0s1bVJUUFVMVVlUZFh1cExHZmZfWDFwRlQ5anl2b3hDNGxrZw?oc=5)
 
 ---
 
@@ -190,6 +230,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “تضخم البروستاتا الحميد” → داعي الاستعمال المتوقع «تضخم البروستاتا الحميد (benign prostatic hyperplasia (disease))» (L5)</span>
 
 المصدر: [diwanfm.net](https://news.google.com/rss/articles/CBMi9gVBVV95cUxPUHgtZXJLbVQ5X3AzVHZyVGJSMmNQTS13b191dE9RT2xBUGZHd2xfUmpmN0xFeDI1cGVRY0F0VFZVR0ZOQ3QxU3czaWo0b0lEWW1Ed2xSWmFvMlNxZS1teTNiVWxURlM5U0pKcEhmZHpBNnZLcG1hNzMwVWFzNkQwbUkya2xFelJvRG0ta1djRl9vX1g0Vm8wU3hjTVJDZmtqRHBEU1JWTFVTejdrTjVNM0NmX0pJajV4UHE3SE5BWWNOMDAyOGtUNmxMc0FHQV9nQk14NmFTRlM5UWk1RzVIVkR4VU1oNk1iRTViaEpVekY5dDhfc2cwbUNtV3dIQ0lfQURxSEh2bmV1SnFMRUZnU0NmWG5KLWVuYmJ0M1Y5d3o4STNkSHVybHZmbnhEcUhNS3BROHZWOVZtR0IxblpSYjdZakhnWUJ1WkNVX2NZNDhVWU0wQVVKWjh4QXEtajZCMmlqR2JOYjZOalR2a0tsVXVuRUp3b0RRaEdnR1V0MkVsMmt2YXlHWk15enZDdUNOTmN5X0R1WEtCVm5kbHZwN2p6alFIUDNlYUVpMU9YbzNhSG80TzY5bXA3VHlhVVN6aTdJRHhqUVlyWTJkS0VQdmRtQXViU0R4bFB4UURPTU9Ic2xrTjh5TVJtYzNOLUFhNG1LSzVUWThOSFZCR1FZenFKSWU2MjRkVDRBdXhCb0l0cmJRVUNRUV9PeHV3a01uZW8zODIwZk9ab0UzNDNqTHFKaWt0akZVN05TN2U2bWxyS3pFSHYzZHJIUlp6VWJwVFV2MWkxSEdzR25hMHdFa3lVMWZ4UHJvOFFRSHlLelJkWklGRlpkTFN1QlAtTGhTUjVjWVE4Y2RwSVdGa2NJQzhIQmNjZDJHSzd2QWxHekpGb0lackNFeEhyZGk0N2M4bVROSGR1RkotU0g4VTN5ek04bzIzSDlsMUJPbVY4a2c3VTljdHFEN1k3NTBnTjd5TmpKWnE1TWU4ZEFlQ3FQcEVfTTEydw?oc=5)
+
+---
+
+### [المهدية: المستشفى الجامعي الطاهر صفر يجري أول عملية إزالة تضخم البروستاتا الحميد بتقنية الليزر في تونس](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySlJNT0t4djRzbTRfcFdlU2tqSTRIanR1Q1ZfeVQxM19oQlo0bTBMeWo4cmo1SE1waHhnMUhJT1FVOGhsVExndVh3OFpGRW5oSEdLbXp4X0Y?oc=5)
+
+2026-12-15 <span class="news-indication-tag">تضخم البروستاتا الحميد</span>
+
+<span class="news-basis">الصلة: “تضخم البروستاتا الحميد” → داعي الاستعمال المتوقع «تضخم البروستاتا الحميد (benign prostatic hyperplasia (disease))» (L5)</span>
+
+المصدر: [Babnet](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySlJNT0t4djRzbTRfcFdlU2tqSTRIanR1Q1ZfeVQxM19oQlo0bTBMeWo4cmo1SE1waHhnMUhJT1FVOGhsVExndVh3OFpGRW5oSEdLbXp4X0Y?oc=5)
 
 ---
 

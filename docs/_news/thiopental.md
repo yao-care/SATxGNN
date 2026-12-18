@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Thiopental. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Thiopental؟">
-يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (25)
+## أخبار ذات صلة (26)
+
+### [الحرب ضاعفت تعاطي المخدرات وسط شباب السودان - الشرق الأوسط](https://news.google.com/rss/articles/CBMirgRBVV95cUxQSklxRHJsTHc3bGVlUEdRMW5uQW50dFNUX25HM1F1cnN1bUppU2xuUjlUTG1sV1NabVowd09nV3RUb2piNVNLbDlFQ3ZHUFF6SnJQb3VUcUduU3Z6dzQ4dWRkc2tWM2trOXo5MDcwY1gtTV9pbG9sdmFXX1lNQVdYN2p3RU5sVk5EakNZeFpYcHhINm94Um4zUGgycTV2UGtEdFcyelBCRnB6aG91U3ZWSEVqS1JTYmNFSXlMUmhtRVd4V293VFJfWUpVcUpDVjRLeTRRb1pVMXJ6RDVEcUlWdUZ5MXBtUDlFOFZ5dmFQYkNRTUtBUjBGY1k5Q240aXlXaEhpaWgtMGxiMzJaTkE1VnJyN1d2Z01yWXdNSVJiU1dsbE5Qdm9OZmI2Q2trdlZtbENiT1pzWjNyYnB0QTloNVFRMkpKeDM1T0N0YnZsTFM3SUdTVUNTLWUzMF9ZVC1NX09qSXRxVzI4Rmg4N2t6alpFcVdpTVUtRks0cHJQZ3o0QV9zSExYZ01GakpqWUowTGhMbkFtbl96cEV0dHV3NGpod2o1ZkRtWFN3cmFnbDFfdVBUR2pfYVA1b2k1NldoUW5FV1FLbEV3WmZYZ280dG80LUMxdXcwdnVyQXhYamlrbnJjS19oa2ZKYUx2ejRHVFJiMXRnLUdjeC0xanZkdnlCMV9hMjZpRldDeTFxUm9acnFTaC1vX3ZDcWNpYTQ4blE1a0V0OXF5TlhvTUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">تعاطي المخدرات</span>
+
+<span class="news-basis">الصلة: “تعاطي المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMirgRBVV95cUxQSklxRHJsTHc3bGVlUEdRMW5uQW50dFNUX25HM1F1cnN1bUppU2xuUjlUTG1sV1NabVowd09nV3RUb2piNVNLbDlFQ3ZHUFF6SnJQb3VUcUduU3Z6dzQ4dWRkc2tWM2trOXo5MDcwY1gtTV9pbG9sdmFXX1lNQVdYN2p3RU5sVk5EakNZeFpYcHhINm94Um4zUGgycTV2UGtEdFcyelBCRnB6aG91U3ZWSEVqS1JTYmNFSXlMUmhtRVd4V293VFJfWUpVcUpDVjRLeTRRb1pVMXJ6RDVEcUlWdUZ5MXBtUDlFOFZ5dmFQYkNRTUtBUjBGY1k5Q240aXlXaEhpaWgtMGxiMzJaTkE1VnJyN1d2Z01yWXdNSVJiU1dsbE5Qdm9OZmI2Q2trdlZtbENiT1pzWjNyYnB0QTloNVFRMkpKeDM1T0N0YnZsTFM3SUdTVUNTLWUzMF9ZVC1NX09qSXRxVzI4Rmg4N2t6alpFcVdpTVUtRks0cHJQZ3o0QV9zSExYZ01GakpqWUowTGhMbkFtbl96cEV0dHV3NGpod2o1ZkRtWFN3cmFnbDFfdVBUR2pfYVA1b2k1NldoUW5FV1FLbEV3WmZYZ280dG80LUMxdXcwdnVyQXhYamlrbnJjS19oa2ZKYUx2ejRHVFJiMXRnLUdjeC0xanZkdnlCMV9hMjZpRldDeTFxUm9acnFTaC1vX3ZDcWNpYTQ4blE1a0V0OXF5TlhvTUE?oc=5)
+
+---
 
 ### [رئيس مجلس النواب يهنئ رئيسي مجلسي النواب والشورى بمملكة البحرين الشقيقة بمناسبة العيد الوطني للمملكة](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81cWVjbUNseGpiZmVBYmhDSjdBdUFVMDRsNkxRc2Nwc21aMlF1cGVrQVV6U29SWmlZSVNTZTlrWlhyRGhxdWhiMDBPLU1SRk9Y?oc=5)
 

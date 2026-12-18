@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن تعاطي المخدرات (substance abuse/dependence)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تعاطي المخدرات (substance abuse/dependence). 3 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تعاطي المخدرات (substance abuse/dependence). 4 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن تعاطي المخدرات (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ تعاطي المخدرات (substance abuse/dependence)؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>تعاطي المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>تعاطي المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [الحرب ضاعفت تعاطي المخدرات وسط شباب السودان - الشرق الأوسط](https://news.google.com/rss/articles/CBMirgRBVV95cUxQSklxRHJsTHc3bGVlUEdRMW5uQW50dFNUX25HM1F1cnN1bUppU2xuUjlUTG1sV1NabVowd09nV3RUb2piNVNLbDlFQ3ZHUFF6SnJQb3VUcUduU3Z6dzQ4dWRkc2tWM2trOXo5MDcwY1gtTV9pbG9sdmFXX1lNQVdYN2p3RU5sVk5EakNZeFpYcHhINm94Um4zUGgycTV2UGtEdFcyelBCRnB6aG91U3ZWSEVqS1JTYmNFSXlMUmhtRVd4V293VFJfWUpVcUpDVjRLeTRRb1pVMXJ6RDVEcUlWdUZ5MXBtUDlFOFZ5dmFQYkNRTUtBUjBGY1k5Q240aXlXaEhpaWgtMGxiMzJaTkE1VnJyN1d2Z01yWXdNSVJiU1dsbE5Qdm9OZmI2Q2trdlZtbENiT1pzWjNyYnB0QTloNVFRMkpKeDM1T0N0YnZsTFM3SUdTVUNTLWUzMF9ZVC1NX09qSXRxVzI4Rmg4N2t6alpFcVdpTVUtRks0cHJQZ3o0QV9zSExYZ01GakpqWUowTGhMbkFtbl96cEV0dHV3NGpod2o1ZkRtWFN3cmFnbDFfdVBUR2pfYVA1b2k1NldoUW5FV1FLbEV3WmZYZ280dG80LUMxdXcwdnVyQXhYamlrbnJjS19oa2ZKYUx2ejRHVFJiMXRnLUdjeC0xanZkdnlCMV9hMjZpRldDeTFxUm9acnFTaC1vX3ZDcWNpYTQ4blE1a0V0OXF5TlhvTUE?oc=5)
+
+2026-12-17
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMirgRBVV95cUxQSklxRHJsTHc3bGVlUEdRMW5uQW50dFNUX25HM1F1cnN1bUppU2xuUjlUTG1sV1NabVowd09nV3RUb2piNVNLbDlFQ3ZHUFF6SnJQb3VUcUduU3Z6dzQ4dWRkc2tWM2trOXo5MDcwY1gtTV9pbG9sdmFXX1lNQVdYN2p3RU5sVk5EakNZeFpYcHhINm94Um4zUGgycTV2UGtEdFcyelBCRnB6aG91U3ZWSEVqS1JTYmNFSXlMUmhtRVd4V293VFJfWUpVcUpDVjRLeTRRb1pVMXJ6RDVEcUlWdUZ5MXBtUDlFOFZ5dmFQYkNRTUtBUjBGY1k5Q240aXlXaEhpaWgtMGxiMzJaTkE1VnJyN1d2Z01yWXdNSVJiU1dsbE5Qdm9OZmI2Q2trdlZtbENiT1pzWjNyYnB0QTloNVFRMkpKeDM1T0N0YnZsTFM3SUdTVUNTLWUzMF9ZVC1NX09qSXRxVzI4Rmg4N2t6alpFcVdpTVUtRks0cHJQZ3o0QV9zSExYZ01GakpqWUowTGhMbkFtbl96cEV0dHV3NGpod2o1ZkRtWFN3cmFnbDFfdVBUR2pfYVA1b2k1NldoUW5FV1FLbEV3WmZYZ280dG80LUMxdXcwdnVyQXhYamlrbnJjS19oa2ZKYUx2ejRHVFJiMXRnLUdjeC0xanZkdnlCMV9hMjZpRldDeTFxUm9acnFTaC1vX3ZDcWNpYTQ4blE1a0V0OXF5TlhvTUE?oc=5)
+
+---
 
 ### [آن جيانغ: بناء "قاعدة دعم شعبي" قوية لمكافحة تعاطي المخدرات وصدّه.](https://news.google.com/rss/articles/CBMipgFBVV95cUxORHVyNFFCbFhscmoydUc5bVM1ZDVORXVkZmk1Njdoc196UFZmOTdITFZ1N1EwdVRkQVpDMDNpbzlYRmlSUzkzc3BSQlZsRVhpcDhacHpzVV9NcVlSVVRrOUFObEg5Y01IaVh6azRHbkJDUkR4bHNjRnl4RDVjT3VOZE1wOUtZZmxsaTBhVDFXODZsT3d6WnJkT2haOXFqV05GVmZBNU13?oc=5)
 

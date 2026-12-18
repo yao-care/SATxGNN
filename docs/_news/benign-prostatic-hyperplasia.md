@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن تضخم البروستاتا الحميد (benign prostatic hyperplasia)"
+title: "أخبار عن تضخم البروستاتا (benign prostatic hyperplasia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تضخم البروستاتا الحميد (benign prostatic hyperplasia). 2 خبرًا، 6 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تضخم البروستاتا (benign prostatic hyperplasia). 4 خبرًا، 6 من الأدوية ذات الصلة."
 permalink: /news/benign-prostatic-hyperplasia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
-# أخبار عن تضخم البروستاتا الحميد (benign prostatic hyperplasia)
+# أخبار عن تضخم البروستاتا (benign prostatic hyperplasia)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ تضخم البروستاتا الحميد (benign prostatic hyperplasia)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>تضخم البروستاتا الحميد (benign prostatic hyperplasia)</strong> و6 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ تضخم البروستاتا (benign prostatic hyperplasia)؟">
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>تضخم البروستاتا (benign prostatic hyperplasia)</strong> و6 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «تضخم البروستاتا الحميد» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «تضخم البروستاتا» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -42,13 +42,29 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (4)
+
+### [نجاح أول عملية لإزالة تضخم البروستاتا بالليزر في مستشفى الطاهر صفر بالمهدية - حقائق اون لاين](https://news.google.com/rss/articles/CBMizgRBVV95cUxPMVdHYlp0NlVsZ082dGRYN2xGb0hpakdUNVdaTnFVX0NoZVNJRXNKSVhNWmxVS29vLTdncnpqeXRtbXhJdVhydUpheUhUOVh0MHUzYjItOU9GZmdIT0cwRmtoMkowcmxOallqS3M3WlB0czE1cS0xcHhIakJKVXdyMVE3cENiMk1EbV9pbkNRcmJVbzI5ZEw3OFloUmRwSUs0QVFnN2RSZ01hZ3FLdkRZLXNtQkJvZmp5cndmUHRRY1lMVlMybUdsNzZuMTN6MWlPS1R4b3NkTjB6WXVhcnA4UmZFUjNoVUE0QlJUYmdxMm9NNXljUEtPaTNrZUt0RnNfVWczUW81QjBxZXdjYTMybFFRSGZVN24xWngtQVVONlRReTRoQkJKSVhBeGIzTUo3QzkzTm83cFAwUDc0dEx6RDNVS2lRVUthUEV3dlRGTjFYeUhleWZQLUREUkVHTE5HY3g4TnRBdkhuTWZOd0tkOXZ5V3NLNlpvREl6UmhWNnVHS3FLRE45Z0YtNEFacWFkTHN6eDdqV3ptVmFnbDlDSFM0dE5ZRC1DTWV0UzJJLVM0WHMzaHBUWDQzX1FZSm05ejNXOEhsU3ItcUNfd2tNM19WOVhtcUdRMVhidUdqRTZDN2lfRVhNOEo2X3FlYkxYbDAwYi1kOXVzQmNSTC1Kc2VRVll4X0pHYXVVbzBGUE82UmU4X3lmY2N6Mk9KdkRBaTBDaHhsX1J0TkItUnZPZ2NodGFBVUZXVUlrQi1UVFdkbUZwMUFUSzFURjBldw?oc=5)
+
+2026-12-16
+
+المصدر: [حقائق اون لاين](https://news.google.com/rss/articles/CBMizgRBVV95cUxPMVdHYlp0NlVsZ082dGRYN2xGb0hpakdUNVdaTnFVX0NoZVNJRXNKSVhNWmxVS29vLTdncnpqeXRtbXhJdVhydUpheUhUOVh0MHUzYjItOU9GZmdIT0cwRmtoMkowcmxOallqS3M3WlB0czE1cS0xcHhIakJKVXdyMVE3cENiMk1EbV9pbkNRcmJVbzI5ZEw3OFloUmRwSUs0QVFnN2RSZ01hZ3FLdkRZLXNtQkJvZmp5cndmUHRRY1lMVlMybUdsNzZuMTN6MWlPS1R4b3NkTjB6WXVhcnA4UmZFUjNoVUE0QlJUYmdxMm9NNXljUEtPaTNrZUt0RnNfVWczUW81QjBxZXdjYTMybFFRSGZVN24xWngtQVVONlRReTRoQkJKSVhBeGIzTUo3QzkzTm83cFAwUDc0dEx6RDNVS2lRVUthUEV3dlRGTjFYeUhleWZQLUREUkVHTE5HY3g4TnRBdkhuTWZOd0tkOXZ5V3NLNlpvREl6UmhWNnVHS3FLRE45Z0YtNEFacWFkTHN6eDdqV3ptVmFnbDlDSFM0dE5ZRC1DTWV0UzJJLVM0WHMzaHBUWDQzX1FZSm05ejNXOEhsU3ItcUNfd2tNM19WOVhtcUdRMVhidUdqRTZDN2lfRVhNOEo2X3FlYkxYbDAwYi1kOXVzQmNSTC1Kc2VRVll4X0pHYXVVbzBGUE82UmU4X3lmY2N6Mk9KdkRBaTBDaHhsX1J0TkItUnZPZ2NodGFBVUZXVUlrQi1UVFdkbUZwMUFUSzFURjBldw?oc=5)
+
+---
 
 ### [مستشفى الطاهر صفر بالمهدية: إجراء أول عملية إزالة تضخم البروستاتا الحميد بتقنية الليزر في تونس](https://news.google.com/rss/articles/CBMi9gVBVV95cUxPUHgtZXJLbVQ5X3AzVHZyVGJSMmNQTS13b191dE9RT2xBUGZHd2xfUmpmN0xFeDI1cGVRY0F0VFZVR0ZOQ3QxU3czaWo0b0lEWW1Ed2xSWmFvMlNxZS1teTNiVWxURlM5U0pKcEhmZHpBNnZLcG1hNzMwVWFzNkQwbUkya2xFelJvRG0ta1djRl9vX1g0Vm8wU3hjTVJDZmtqRHBEU1JWTFVTejdrTjVNM0NmX0pJajV4UHE3SE5BWWNOMDAyOGtUNmxMc0FHQV9nQk14NmFTRlM5UWk1RzVIVkR4VU1oNk1iRTViaEpVekY5dDhfc2cwbUNtV3dIQ0lfQURxSEh2bmV1SnFMRUZnU0NmWG5KLWVuYmJ0M1Y5d3o4STNkSHVybHZmbnhEcUhNS3BROHZWOVZtR0IxblpSYjdZakhnWUJ1WkNVX2NZNDhVWU0wQVVKWjh4QXEtajZCMmlqR2JOYjZOalR2a0tsVXVuRUp3b0RRaEdnR1V0MkVsMmt2YXlHWk15enZDdUNOTmN5X0R1WEtCVm5kbHZwN2p6alFIUDNlYUVpMU9YbzNhSG80TzY5bXA3VHlhVVN6aTdJRHhqUVlyWTJkS0VQdmRtQXViU0R4bFB4UURPTU9Ic2xrTjh5TVJtYzNOLUFhNG1LSzVUWThOSFZCR1FZenFKSWU2MjRkVDRBdXhCb0l0cmJRVUNRUV9PeHV3a01uZW8zODIwZk9ab0UzNDNqTHFKaWt0akZVN05TN2U2bWxyS3pFSHYzZHJIUlp6VWJwVFV2MWkxSEdzR25hMHdFa3lVMWZ4UHJvOFFRSHlLelJkWklGRlpkTFN1QlAtTGhTUjVjWVE4Y2RwSVdGa2NJQzhIQmNjZDJHSzd2QWxHekpGb0lackNFeEhyZGk0N2M4bVROSGR1RkotU0g4VTN5ek04bzIzSDlsMUJPbVY4a2c3VTljdHFEN1k3NTBnTjd5TmpKWnE1TWU4ZEFlQ3FQcEVfTTEydw?oc=5)
 
 2026-12-15
 
 المصدر: [diwanfm.net](https://news.google.com/rss/articles/CBMi9gVBVV95cUxPUHgtZXJLbVQ5X3AzVHZyVGJSMmNQTS13b191dE9RT2xBUGZHd2xfUmpmN0xFeDI1cGVRY0F0VFZVR0ZOQ3QxU3czaWo0b0lEWW1Ed2xSWmFvMlNxZS1teTNiVWxURlM5U0pKcEhmZHpBNnZLcG1hNzMwVWFzNkQwbUkya2xFelJvRG0ta1djRl9vX1g0Vm8wU3hjTVJDZmtqRHBEU1JWTFVTejdrTjVNM0NmX0pJajV4UHE3SE5BWWNOMDAyOGtUNmxMc0FHQV9nQk14NmFTRlM5UWk1RzVIVkR4VU1oNk1iRTViaEpVekY5dDhfc2cwbUNtV3dIQ0lfQURxSEh2bmV1SnFMRUZnU0NmWG5KLWVuYmJ0M1Y5d3o4STNkSHVybHZmbnhEcUhNS3BROHZWOVZtR0IxblpSYjdZakhnWUJ1WkNVX2NZNDhVWU0wQVVKWjh4QXEtajZCMmlqR2JOYjZOalR2a0tsVXVuRUp3b0RRaEdnR1V0MkVsMmt2YXlHWk15enZDdUNOTmN5X0R1WEtCVm5kbHZwN2p6alFIUDNlYUVpMU9YbzNhSG80TzY5bXA3VHlhVVN6aTdJRHhqUVlyWTJkS0VQdmRtQXViU0R4bFB4UURPTU9Ic2xrTjh5TVJtYzNOLUFhNG1LSzVUWThOSFZCR1FZenFKSWU2MjRkVDRBdXhCb0l0cmJRVUNRUV9PeHV3a01uZW8zODIwZk9ab0UzNDNqTHFKaWt0akZVN05TN2U2bWxyS3pFSHYzZHJIUlp6VWJwVFV2MWkxSEdzR25hMHdFa3lVMWZ4UHJvOFFRSHlLelJkWklGRlpkTFN1QlAtTGhTUjVjWVE4Y2RwSVdGa2NJQzhIQmNjZDJHSzd2QWxHekpGb0lackNFeEhyZGk0N2M4bVROSGR1RkotU0g4VTN5ek04bzIzSDlsMUJPbVY4a2c3VTljdHFEN1k3NTBnTjd5TmpKWnE1TWU4ZEFlQ3FQcEVfTTEydw?oc=5)
+
+---
+
+### [المهدية: المستشفى الجامعي الطاهر صفر يجري أول عملية إزالة تضخم البروستاتا الحميد بتقنية الليزر في تونس](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySlJNT0t4djRzbTRfcFdlU2tqSTRIanR1Q1ZfeVQxM19oQlo0bTBMeWo4cmo1SE1waHhnMUhJT1FVOGhsVExndVh3OFpGRW5oSEdLbXp4X0Y?oc=5)
+
+2026-12-15
+
+المصدر: [Babnet](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySlJNT0t4djRzbTRfcFdlU2tqSTRIanR1Q1ZfeVQxM19oQlo0bTBMeWo4cmo1SE1waHhnMUhJT1FVOGhsVExndVh3OFpGRW5oSEdLbXp4X0Y?oc=5)
 
 ---
 

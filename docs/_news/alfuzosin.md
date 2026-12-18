@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Alfuzosin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/alfuzosin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن Alfuzosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Alfuzosin؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Alfuzosin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Alfuzosin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/alfuzosin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (4)
+
+### [نجاح أول عملية لإزالة تضخم البروستاتا بالليزر في مستشفى الطاهر صفر بالمهدية - حقائق اون لاين](https://news.google.com/rss/articles/CBMizgRBVV95cUxPMVdHYlp0NlVsZ082dGRYN2xGb0hpakdUNVdaTnFVX0NoZVNJRXNKSVhNWmxVS29vLTdncnpqeXRtbXhJdVhydUpheUhUOVh0MHUzYjItOU9GZmdIT0cwRmtoMkowcmxOallqS3M3WlB0czE1cS0xcHhIakJKVXdyMVE3cENiMk1EbV9pbkNRcmJVbzI5ZEw3OFloUmRwSUs0QVFnN2RSZ01hZ3FLdkRZLXNtQkJvZmp5cndmUHRRY1lMVlMybUdsNzZuMTN6MWlPS1R4b3NkTjB6WXVhcnA4UmZFUjNoVUE0QlJUYmdxMm9NNXljUEtPaTNrZUt0RnNfVWczUW81QjBxZXdjYTMybFFRSGZVN24xWngtQVVONlRReTRoQkJKSVhBeGIzTUo3QzkzTm83cFAwUDc0dEx6RDNVS2lRVUthUEV3dlRGTjFYeUhleWZQLUREUkVHTE5HY3g4TnRBdkhuTWZOd0tkOXZ5V3NLNlpvREl6UmhWNnVHS3FLRE45Z0YtNEFacWFkTHN6eDdqV3ptVmFnbDlDSFM0dE5ZRC1DTWV0UzJJLVM0WHMzaHBUWDQzX1FZSm05ejNXOEhsU3ItcUNfd2tNM19WOVhtcUdRMVhidUdqRTZDN2lfRVhNOEo2X3FlYkxYbDAwYi1kOXVzQmNSTC1Kc2VRVll4X0pHYXVVbzBGUE82UmU4X3lmY2N6Mk9KdkRBaTBDaHhsX1J0TkItUnZPZ2NodGFBVUZXVUlrQi1UVFdkbUZwMUFUSzFURjBldw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">تضخم البروستاتا</span>
+
+<span class="news-basis">الصلة: “تضخم البروستاتا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [حقائق اون لاين](https://news.google.com/rss/articles/CBMizgRBVV95cUxPMVdHYlp0NlVsZ082dGRYN2xGb0hpakdUNVdaTnFVX0NoZVNJRXNKSVhNWmxVS29vLTdncnpqeXRtbXhJdVhydUpheUhUOVh0MHUzYjItOU9GZmdIT0cwRmtoMkowcmxOallqS3M3WlB0czE1cS0xcHhIakJKVXdyMVE3cENiMk1EbV9pbkNRcmJVbzI5ZEw3OFloUmRwSUs0QVFnN2RSZ01hZ3FLdkRZLXNtQkJvZmp5cndmUHRRY1lMVlMybUdsNzZuMTN6MWlPS1R4b3NkTjB6WXVhcnA4UmZFUjNoVUE0QlJUYmdxMm9NNXljUEtPaTNrZUt0RnNfVWczUW81QjBxZXdjYTMybFFRSGZVN24xWngtQVVONlRReTRoQkJKSVhBeGIzTUo3QzkzTm83cFAwUDc0dEx6RDNVS2lRVUthUEV3dlRGTjFYeUhleWZQLUREUkVHTE5HY3g4TnRBdkhuTWZOd0tkOXZ5V3NLNlpvREl6UmhWNnVHS3FLRE45Z0YtNEFacWFkTHN6eDdqV3ptVmFnbDlDSFM0dE5ZRC1DTWV0UzJJLVM0WHMzaHBUWDQzX1FZSm05ejNXOEhsU3ItcUNfd2tNM19WOVhtcUdRMVhidUdqRTZDN2lfRVhNOEo2X3FlYkxYbDAwYi1kOXVzQmNSTC1Kc2VRVll4X0pHYXVVbzBGUE82UmU4X3lmY2N6Mk9KdkRBaTBDaHhsX1J0TkItUnZPZ2NodGFBVUZXVUlrQi1UVFdkbUZwMUFUSzFURjBldw?oc=5)
+
+---
 
 ### [مستشفى الطاهر صفر بالمهدية: إجراء أول عملية إزالة تضخم البروستاتا الحميد بتقنية الليزر في تونس](https://news.google.com/rss/articles/CBMi9gVBVV95cUxPUHgtZXJLbVQ5X3AzVHZyVGJSMmNQTS13b191dE9RT2xBUGZHd2xfUmpmN0xFeDI1cGVRY0F0VFZVR0ZOQ3QxU3czaWo0b0lEWW1Ed2xSWmFvMlNxZS1teTNiVWxURlM5U0pKcEhmZHpBNnZLcG1hNzMwVWFzNkQwbUkya2xFelJvRG0ta1djRl9vX1g0Vm8wU3hjTVJDZmtqRHBEU1JWTFVTejdrTjVNM0NmX0pJajV4UHE3SE5BWWNOMDAyOGtUNmxMc0FHQV9nQk14NmFTRlM5UWk1RzVIVkR4VU1oNk1iRTViaEpVekY5dDhfc2cwbUNtV3dIQ0lfQURxSEh2bmV1SnFMRUZnU0NmWG5KLWVuYmJ0M1Y5d3o4STNkSHVybHZmbnhEcUhNS3BROHZWOVZtR0IxblpSYjdZakhnWUJ1WkNVX2NZNDhVWU0wQVVKWjh4QXEtajZCMmlqR2JOYjZOalR2a0tsVXVuRUp3b0RRaEdnR1V0MkVsMmt2YXlHWk15enZDdUNOTmN5X0R1WEtCVm5kbHZwN2p6alFIUDNlYUVpMU9YbzNhSG80TzY5bXA3VHlhVVN6aTdJRHhqUVlyWTJkS0VQdmRtQXViU0R4bFB4UURPTU9Ic2xrTjh5TVJtYzNOLUFhNG1LSzVUWThOSFZCR1FZenFKSWU2MjRkVDRBdXhCb0l0cmJRVUNRUV9PeHV3a01uZW8zODIwZk9ab0UzNDNqTHFKaWt0akZVN05TN2U2bWxyS3pFSHYzZHJIUlp6VWJwVFV2MWkxSEdzR25hMHdFa3lVMWZ4UHJvOFFRSHlLelJkWklGRlpkTFN1QlAtTGhTUjVjWVE4Y2RwSVdGa2NJQzhIQmNjZDJHSzd2QWxHekpGb0lackNFeEhyZGk0N2M4bVROSGR1RkotU0g4VTN5ek04bzIzSDlsMUJPbVY4a2c3VTljdHFEN1k3NTBnTjd5TmpKWnE1TWU4ZEFlQ3FQcEVfTTEydw?oc=5)
 
@@ -51,6 +61,16 @@ last_modified_at: 2026-12-16
 <span class="news-basis">الصلة: “تضخم البروستاتا الحميد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [diwanfm.net](https://news.google.com/rss/articles/CBMi9gVBVV95cUxPUHgtZXJLbVQ5X3AzVHZyVGJSMmNQTS13b191dE9RT2xBUGZHd2xfUmpmN0xFeDI1cGVRY0F0VFZVR0ZOQ3QxU3czaWo0b0lEWW1Ed2xSWmFvMlNxZS1teTNiVWxURlM5U0pKcEhmZHpBNnZLcG1hNzMwVWFzNkQwbUkya2xFelJvRG0ta1djRl9vX1g0Vm8wU3hjTVJDZmtqRHBEU1JWTFVTejdrTjVNM0NmX0pJajV4UHE3SE5BWWNOMDAyOGtUNmxMc0FHQV9nQk14NmFTRlM5UWk1RzVIVkR4VU1oNk1iRTViaEpVekY5dDhfc2cwbUNtV3dIQ0lfQURxSEh2bmV1SnFMRUZnU0NmWG5KLWVuYmJ0M1Y5d3o4STNkSHVybHZmbnhEcUhNS3BROHZWOVZtR0IxblpSYjdZakhnWUJ1WkNVX2NZNDhVWU0wQVVKWjh4QXEtajZCMmlqR2JOYjZOalR2a0tsVXVuRUp3b0RRaEdnR1V0MkVsMmt2YXlHWk15enZDdUNOTmN5X0R1WEtCVm5kbHZwN2p6alFIUDNlYUVpMU9YbzNhSG80TzY5bXA3VHlhVVN6aTdJRHhqUVlyWTJkS0VQdmRtQXViU0R4bFB4UURPTU9Ic2xrTjh5TVJtYzNOLUFhNG1LSzVUWThOSFZCR1FZenFKSWU2MjRkVDRBdXhCb0l0cmJRVUNRUV9PeHV3a01uZW8zODIwZk9ab0UzNDNqTHFKaWt0akZVN05TN2U2bWxyS3pFSHYzZHJIUlp6VWJwVFV2MWkxSEdzR25hMHdFa3lVMWZ4UHJvOFFRSHlLelJkWklGRlpkTFN1QlAtTGhTUjVjWVE4Y2RwSVdGa2NJQzhIQmNjZDJHSzd2QWxHekpGb0lackNFeEhyZGk0N2M4bVROSGR1RkotU0g4VTN5ek04bzIzSDlsMUJPbVY4a2c3VTljdHFEN1k3NTBnTjd5TmpKWnE1TWU4ZEFlQ3FQcEVfTTEydw?oc=5)
+
+---
+
+### [المهدية: المستشفى الجامعي الطاهر صفر يجري أول عملية إزالة تضخم البروستاتا الحميد بتقنية الليزر في تونس](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySlJNT0t4djRzbTRfcFdlU2tqSTRIanR1Q1ZfeVQxM19oQlo0bTBMeWo4cmo1SE1waHhnMUhJT1FVOGhsVExndVh3OFpGRW5oSEdLbXp4X0Y?oc=5)
+
+2026-12-15 <span class="news-indication-tag">تضخم البروستاتا الحميد</span>
+
+<span class="news-basis">الصلة: “تضخم البروستاتا الحميد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Babnet](https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySlJNT0t4djRzbTRfcFdlU2tqSTRIanR1Q1ZfeVQxM19oQlo0bTBMeWo4cmo1SE1waHhnMUhJT1FVOGhsVExndVh3OFpGRW5oSEdLbXp4X0Y?oc=5)
 
 ---
 

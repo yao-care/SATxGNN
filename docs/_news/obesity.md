@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن السمنة (obesity)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السمنة (obesity). 17 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السمنة (obesity). 18 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/obesity/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن السمنة (obesity)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السمنة (obesity)؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>السمنة (obesity)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>السمنة (obesity)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (18)
+
+### [دراسة موسعة: الجراحة أفضل من الأدوية في علاج السمنة وإنقاص الوزن](https://news.google.com/rss/articles/CBMi1gNBVV95cUxNUWlNRkdYNTlCWmwyOF9tUFZlcmVVZk5VeTJRY1BUQjFPdmJvaUlnQWtNWE5KOTJka3BnTlJJUUVmemFTWjIyanJIRVlGQTNqMGtFTk9oWDlvSVZSenJVbTZ6WmE0R3FGM0J4X2xCOUd4ZXZpMG53OHhTcFowTEVaeWpqSkdlbklUR2MyZmN3R2FfN2lzVUg1UzdhY2ZfSDQ0b2hFWHdvV0ZiZDY1WWliSWZWTVk4b2Y3ZTlDcjlUb0c0RDk5ejZDUmhBeDFNbzZwc0FOYnBfMVp2ckR4TERKYW9wTkNmWXlTN2lLd25zdlpkZi04MUlDTHNrR2ZUdXF2MkNYTE85c3JyV1I0UE8xV0xXVXBRU2JDTXZGQXlpZm12OTF0X1NaQ1dNdldIaG1GMFZkNTlZTEhRc09raGRWT1FZU3ByQmE1Nk5HT1p4c2FpNkk1QjM1Y3JXSEttYm01Qm1LTW5UX1NPNWVtSTFJM0RSX2tYR04wMGt1X21TZFl4UmMwNlVBX1R6NElEWmY2dzVRNUdZTW1YLUpkZEI3eDI3TzA4eG5OcnpsYkt4NjhKcV85N2UtTDUxSC1odDhwZnlFQU1zdXBzT2FJcTM0RVZ3Q2otdw?oc=5)
+
+2026-12-17
+
+المصدر: [الشرق](https://news.google.com/rss/articles/CBMi1gNBVV95cUxNUWlNRkdYNTlCWmwyOF9tUFZlcmVVZk5VeTJRY1BUQjFPdmJvaUlnQWtNWE5KOTJka3BnTlJJUUVmemFTWjIyanJIRVlGQTNqMGtFTk9oWDlvSVZSenJVbTZ6WmE0R3FGM0J4X2xCOUd4ZXZpMG53OHhTcFowTEVaeWpqSkdlbklUR2MyZmN3R2FfN2lzVUg1UzdhY2ZfSDQ0b2hFWHdvV0ZiZDY1WWliSWZWTVk4b2Y3ZTlDcjlUb0c0RDk5ejZDUmhBeDFNbzZwc0FOYnBfMVp2ckR4TERKYW9wTkNmWXlTN2lLd25zdlpkZi04MUlDTHNrR2ZUdXF2MkNYTE85c3JyV1I0UE8xV0xXVXBRU2JDTXZGQXlpZm12OTF0X1NaQ1dNdldIaG1GMFZkNTlZTEhRc09raGRWT1FZU3ByQmE1Nk5HT1p4c2FpNkk1QjM1Y3JXSEttYm01Qm1LTW5UX1NPNWVtSTFJM0RSX2tYR04wMGt1X21TZFl4UmMwNlVBX1R6NElEWmY2dzVRNUdZTW1YLUpkZEI3eDI3TzA4eG5OcnpsYkt4NjhKcV85N2UtTDUxSC1odDhwZnlFQU1zdXBzT2FJcTM0RVZ3Q2otdw?oc=5)
+
+---
 
 ### [جراحات السمنة تحقق فقداناً أكبر للوزن من أدوية التخسيس – واتس المملكة](https://news.google.com/rss/articles/CBMiO0FVX3lxTE53SnVLOUR2Y2g4WnRzQS1vTlZFem11UXhjNnN4MGtBRnZXQUJqMEo5QlhyNHlVcGhvVUpj?oc=5)
 

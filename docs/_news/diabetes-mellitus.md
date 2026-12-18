@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية عن السكري (diabetes mellitus). 50 خبرًا، 8 من الأدوية ذات الصلة."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن السكري (diabetes mellitus)
@@ -35,6 +35,14 @@ last_modified_at: 2026-12-17
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [اكتشاف علمي يفتح آفاقاً لعلاج السكري بآلية لا تعتمد على الإنسولين - The Libya Observer](https://news.google.com/rss/articles/CBMiU0FVX3lxTE94Mm5nQU5HcDJudlRDV1hQY3VBcnk2QWh4OXBhR3QwWHdHaEx6aUtnS1laaVkzd3VLdlFSTmIzdkJib1c5UHJFSzBNUXdPR3pCbEY0?oc=5)
+
+2026-12-18
+
+المصدر: [The Libya Observer](https://news.google.com/rss/articles/CBMiU0FVX3lxTE94Mm5nQU5HcDJudlRDV1hQY3VBcnk2QWh4OXBhR3QwWHdHaEx6aUtnS1laaVkzd3VLdlFSTmIzdkJib1c5UHJFSzBNUXdPR3pCbEY0?oc=5)
+
+---
 
 ### [دراسة تكشف فائدة غير متوقعة لأحد أدوية السكري - آخر خبر](https://news.google.com/rss/articles/CBMiSkFVX3lxTE85YllWMk5XbDBUb1Vid0hSXy01eWRrTmp4VjBPSHl1SjlKYzJja1hGelNRMDZWMF9oSU5jYXk3RTBZbGU0b1lzZ3V3?oc=5)
 
@@ -425,14 +433,6 @@ last_modified_at: 2026-12-17
 2026-12-06
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlhweWxlcE5hcE0xM0RLaTV3cGgzLTRBN2FzRW5hcmZFb0dkcUVVUVE5ZXk0MFlKRUEwNmlRYVNjM0p3NzdxNTk3TkpaZ2JkZ1lodm13MlAzLTMxaTlFUUJVOU1QS3dfaVJFQW5MVGtLT3hwUnJIc3ZEYzY5UWtPVXlFN0hqaGVHVVZSdHpQdGdUMDR0NmZIb3NWQVhpQ1ZlckZIcTFBOGlkSVVYb0pj?oc=5)
-
----
-
-### [مطالب بتوسيع تعويضات التأمين الصحي لتشمل أجهزة مراقبة السكري - الجريدة 24](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81X3JocS1FeVRfUVo1aE9lTDM3c1F3RmF1WnQ4aGwtUWR0OUQyMGNpMFY3ektTUjFITlhWQ0F2OENWUHNnNGRpM3pPVTFEMFdNSnMyMw?oc=5)
-
-2026-12-05
-
-المصدر: [الجريدة 24](https://news.google.com/rss/articles/CBMiVEFVX3lxTE81X3JocS1FeVRfUVo1aE9lTDM3c1F3RmF1WnQ4aGwtUWR0OUQyMGNpMFY3ektTUjFITlhWQ0F2OENWUHNnNGRpM3pPVTFEMFdNSnMyMw?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Orlistat. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Orlistat؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (18)
+
+### [دراسة موسعة: الجراحة أفضل من الأدوية في علاج السمنة وإنقاص الوزن](https://news.google.com/rss/articles/CBMi1gNBVV95cUxNUWlNRkdYNTlCWmwyOF9tUFZlcmVVZk5VeTJRY1BUQjFPdmJvaUlnQWtNWE5KOTJka3BnTlJJUUVmemFTWjIyanJIRVlGQTNqMGtFTk9oWDlvSVZSenJVbTZ6WmE0R3FGM0J4X2xCOUd4ZXZpMG53OHhTcFowTEVaeWpqSkdlbklUR2MyZmN3R2FfN2lzVUg1UzdhY2ZfSDQ0b2hFWHdvV0ZiZDY1WWliSWZWTVk4b2Y3ZTlDcjlUb0c0RDk5ejZDUmhBeDFNbzZwc0FOYnBfMVp2ckR4TERKYW9wTkNmWXlTN2lLd25zdlpkZi04MUlDTHNrR2ZUdXF2MkNYTE85c3JyV1I0UE8xV0xXVXBRU2JDTXZGQXlpZm12OTF0X1NaQ1dNdldIaG1GMFZkNTlZTEhRc09raGRWT1FZU3ByQmE1Nk5HT1p4c2FpNkk1QjM1Y3JXSEttYm01Qm1LTW5UX1NPNWVtSTFJM0RSX2tYR04wMGt1X21TZFl4UmMwNlVBX1R6NElEWmY2dzVRNUdZTW1YLUpkZEI3eDI3TzA4eG5OcnpsYkt4NjhKcV85N2UtTDUxSC1odDhwZnlFQU1zdXBzT2FJcTM0RVZ3Q2otdw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق](https://news.google.com/rss/articles/CBMi1gNBVV95cUxNUWlNRkdYNTlCWmwyOF9tUFZlcmVVZk5VeTJRY1BUQjFPdmJvaUlnQWtNWE5KOTJka3BnTlJJUUVmemFTWjIyanJIRVlGQTNqMGtFTk9oWDlvSVZSenJVbTZ6WmE0R3FGM0J4X2xCOUd4ZXZpMG53OHhTcFowTEVaeWpqSkdlbklUR2MyZmN3R2FfN2lzVUg1UzdhY2ZfSDQ0b2hFWHdvV0ZiZDY1WWliSWZWTVk4b2Y3ZTlDcjlUb0c0RDk5ejZDUmhBeDFNbzZwc0FOYnBfMVp2ckR4TERKYW9wTkNmWXlTN2lLd25zdlpkZi04MUlDTHNrR2ZUdXF2MkNYTE85c3JyV1I0UE8xV0xXVXBRU2JDTXZGQXlpZm12OTF0X1NaQ1dNdldIaG1GMFZkNTlZTEhRc09raGRWT1FZU3ByQmE1Nk5HT1p4c2FpNkk1QjM1Y3JXSEttYm01Qm1LTW5UX1NPNWVtSTFJM0RSX2tYR04wMGt1X21TZFl4UmMwNlVBX1R6NElEWmY2dzVRNUdZTW1YLUpkZEI3eDI3TzA4eG5OcnpsYkt4NjhKcV85N2UtTDUxSC1odDhwZnlFQU1zdXBzT2FJcTM0RVZ3Q2otdw?oc=5)
+
+---
 
 ### [جراحات السمنة تحقق فقداناً أكبر للوزن من أدوية التخسيس – واتس المملكة](https://news.google.com/rss/articles/CBMiO0FVX3lxTE53SnVLOUR2Y2g4WnRzQS1vTlZFem11UXhjNnN4MGtBRnZXQUJqMEo5QlhyNHlVcGhvVUpj?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية عن قصور القلب (heart disease). 25 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن قصور القلب (heart disease)
@@ -66,6 +66,14 @@ last_modified_at: 2026-12-17
 
 ---
 
+### [من ضعف الانتصاب إلى تسمم الحمل.. مشكلات جنسية وإنجابية قد تنذر بخطر أمراض القلب والسكتة الدماغية - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
+
+2026-12-16
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
+
+---
+
 ### [اختراق علمي يبعث الأمل.. علماء يعكسون أكثر أشكال قصور القلب شيوعاً لدى الفئران - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE82RkV5RTJDYjFWZGVueFZKUEM1MWhPTFVNOHZuM09RM25Xc3psUDRBUV8wbUxOclo5amxISUJiTmtBSmFQZHozUmhJbzdLWU0?oc=5)
 
 2026-12-15
@@ -111,14 +119,6 @@ last_modified_at: 2026-12-17
 2026-12-14
 
 المصدر: [Oz Arab Media](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQUXRTRzEzVDg0MUNxOGxoMW9Vb2NnS2luRU90bU1oS21pYWJVM0JCaDZnWGNBdXRsTGIzcFNLUXV3WkpZV04wMXlOVWxlUmVoLVhKckprTnhNU0Nkak43T0FISVFDbHlidE5OX3B2cGx4QkszUWZ1Ty1wOXp0NTFjYjlGcHlFYWJhRU5hTjRVakdmT1A2WHlHMDljZUVtQUF3ZlQtb2dnOWpIcS1zM0pDNG5FckFMUkd2R0RrZ1lRLVhOZTFqWkRQaV9UeWNOZUUxVjBrQ3poMmdrWjVYOW4zUWU1LTNEVWdqTUpWRC00ODdKTmxmQkZuRl9MY2dzVTl1bXZ3ZHVzanN0UU5SMnd0aVljaEp3NHFMS3llQjA4dVlvMHZZVFdORFUzYWRTWjgzVVRVSUVnZmpxR21MUHVYdw?oc=5)
-
----
-
-### [من ضعف الانتصاب إلى تسمم الحمل.. مشكلات جنسية وإنجابية قد تنذر بخطر أمراض القلب والسكتة الدماغية - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
-
-2026-12-12
-
-المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
 
 ---
 
