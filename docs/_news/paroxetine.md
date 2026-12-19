@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Paroxetine؟">
-يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>33 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (32)
+## أخبار ذات صلة (33)
+
+### [دراسة على 30 ألف شخص تكشف مضادات الاكتئاب الأكثر فاعلية - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yVWg3aVQ4MFpMMTVSUzlIQ2x1QUlLSWxtN1JET3k5UHRaTHZsOGoyN1hDNS1nSXpqODdKaHA5RThEd2NSZXRlUEREUk9lZzg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الاكتئاب</span>
+
+<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yVWg3aVQ4MFpMMTVSUzlIQ2x1QUlLSWxtN1JET3k5UHRaTHZsOGoyN1hDNS1nSXpqODdKaHA5RThEd2NSZXRlUEREUk9lZzg?oc=5)
+
+---
 
 ### [ملامسة العشب الأخضر يساعد على خفض ضغط الدم ويخفف القلق](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yMXZnV0ItaDJHU1R3WXJfdG9UUk9pX1Q0WXFFUzNOaVhiWmhHbGlpTFdaNkIzaVZlU2l0YXhTMDczWXlTd0FxX2xkU3FzUzQ5NXc?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Propantheline. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/propantheline/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Propantheline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Propantheline؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Propantheline</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Propantheline</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,15 +33,35 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/propantheline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (10)
 
-### [علماء روس يتوصلون إلى طريقة لتحسين علاج مشكلات القولون العصبي - صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
+### [أربع عادات في عطلة نهاية الأسبوع قد تفاقم أعراض القولون العصبي - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
 
 2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
 
 <span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
 
-المصدر: [صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
+
+---
+
+### [العلاج السلوكي المعرفي يخفف أعراض القولون العصبي وعسر الهضم - بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE96LUhCUWhpOWIxQVJWa281N0lYRFROcmI4QUlpWjlsSlVVRV8yekRfMXVPbXc1M0VqZEticGQ2azk3Xy1KVEE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE96LUhCUWhpOWIxQVJWa281N0lYRFROcmI4QUlpWjlsSlVVRV8yekRfMXVPbXc1M0VqZEticGQ2azk3Xy1KVEE?oc=5)
+
+---
+
+### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - تليكسبريس](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KV0RKQ0JVY0lmMG5DTkdWMmQxandFeDR3TE5NNndLbEZkcWJGb1FkbXlpUS0ySTR3bWlLVXZPTnNzZFZRR0E2RHo1SdIBU0FVX3lxTE9UUkdYVmMyVkRtUTZzalNZa194d2hMQUxWaFJpY2NyS2N2TDBIa3JGazkwU0ZDSWZSRUtwWmZaRklMbENVZ0lRN0VaRzJwVFVlNnkw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [تليكسبريس](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KV0RKQ0JVY0lmMG5DTkdWMmQxandFeDR3TE5NNndLbEZkcWJGb1FkbXlpUS0ySTR3bWlLVXZPTnNzZFZRR0E2RHo1SdIBU0FVX3lxTE9UUkdYVmMyVkRtUTZzalNZa194d2hMQUxWaFJpY2NyS2N2TDBIa3JGazkwU0ZDSWZSRUtwWmZaRklMbENVZ0lRN0VaRzJwVFVlNnkw?oc=5) · [صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
 
 ---
 
@@ -52,6 +72,26 @@ last_modified_at: 2026-12-18
 <span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
 
 المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DMUlMWF9JcTFjczdYcDk5ME1Ka3BpMF8wUE5vZ19zeHdvYnBONVgya2gtanEwdV9LQkdSUGQ5YTQzQjdQeHYwdEhER0pZZEE?oc=5)
+
+---
+
+### [دراسة: الجمع بين الأدوية والعلاج النفسي يعزز فعالية علاج القولون العصبي](https://news.google.com/rss/articles/CBMi9ANBVV95cUxOZWhZQ3dZOEEtNk1GNWI1UmNHaDZUTVJlbHhXLXpHSHVtYUw1YTB0emlpbVN0VXZ4TnIyU2daa0Z1MjFPUHp0VzRGUTFNbXZUd3FBeURIcVNYbHpMUWFlMzVBRWc3MW5LTlUzUEl0R0hZbkJTanVxS2J6UV90Z2RIdS12NENQS3FZVmNuU3dWSzlVNnFJVE5KajdMeHhTeklTN3RSTUhJUVNZOTNOYUphdzZFU0xIN0lLclAtSi1zYnREbEx4NFVOYXJydmdrZHJLVTV5UVNaaE16UE5yMzFfenlLQXRXdzNURWVHejRvOTFnVUstTUtKSkVHakQyNF9UOWlGWm9TTE1ZVWVDemJVNFU4ZXpMUEgtajFIY3NPbmtWQWJQU2NNRHRrNTQ5XzFXSWtvWDlHbXdyRXpXTlVPTW4yaUVjajY5enhCZVhydUswR2dnU2l1b1BGendrU2duU2R2dHZTQjVwZWJiZ09sTm1UR29OU0pRMFM4NGxfTWtSN2w1eG85Wm9LUTY3aU5YXzlDWS14R0dwakRPYUtCbUE2N2Z3WXUxYjRuX09DcUhVblR3d3lWUGJJNTYyendlbWJqSWRzME5kNUlBRUZhVFJ2RXlRM0p1OTJ4d1R0TnNhdnh6UHRXUVYxdGZuLTZIVUNsRw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [المعلومة](https://news.google.com/rss/articles/CBMi9ANBVV95cUxOZWhZQ3dZOEEtNk1GNWI1UmNHaDZUTVJlbHhXLXpHSHVtYUw1YTB0emlpbVN0VXZ4TnIyU2daa0Z1MjFPUHp0VzRGUTFNbXZUd3FBeURIcVNYbHpMUWFlMzVBRWc3MW5LTlUzUEl0R0hZbkJTanVxS2J6UV90Z2RIdS12NENQS3FZVmNuU3dWSzlVNnFJVE5KajdMeHhTeklTN3RSTUhJUVNZOTNOYUphdzZFU0xIN0lLclAtSi1zYnREbEx4NFVOYXJydmdrZHJLVTV5UVNaaE16UE5yMzFfenlLQXRXdzNURWVHejRvOTFnVUstTUtKSkVHakQyNF9UOWlGWm9TTE1ZVWVDemJVNFU4ZXpMUEgtajFIY3NPbmtWQWJQU2NNRHRrNTQ5XzFXSWtvWDlHbXdyRXpXTlVPTW4yaUVjajY5enhCZVhydUswR2dnU2l1b1BGendrU2duU2R2dHZTQjVwZWJiZ09sTm1UR29OU0pRMFM4NGxfTWtSN2w1eG85Wm9LUTY3aU5YXzlDWS14R0dwakRPYUtCbUE2N2Z3WXUxYjRuX09DcUhVblR3d3lWUGJJNTYyendlbWJqSWRzME5kNUlBRUZhVFJ2RXlRM0p1OTJ4d1R0TnNhdnh6UHRXUVYxdGZuLTZIVUNsRw?oc=5)
+
+---
+
+### [ما الدور الذي يلعبه العلاج النفسي في تخفيف آلام القولون العصبي؟](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tekZTeU5OdlpvTlQyWmZ2dnhGV2Jfb19wdElyQ3ZGUHZEVk43eWVJVzRCXzg3bzRfY1JNRDJyNDJ2MEY5bFJwLWtiXzJhYXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [سانا](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tekZTeU5OdlpvTlQyWmZ2dnhGV2Jfb19wdElyQ3ZGUHZEVk43eWVJVzRCXzg3bzRfY1JNRDJyNDJ2MEY5bFJwLWtiXzJhYXc?oc=5)
 
 ---
 

@@ -94,6 +94,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [أربع عادات في عطلة نهاية الأسبوع قد تفاقم أعراض القولون العصبي - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
+
+---
+
 ### [بعد إصابة نور الغندور.. كل ما تريد معرفته عن مرض الثعلبة](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPX0ZVdVJQSzZaSGtDWW9RenpHTmlxNFdCb0hxYTVzUWpsTlhEd0pPZFg1NlZsWkxBMk10QXlETTcySTFZQWY1YjlZZTV0Wm55MEhiTkE4UHlQa1BkVHdIZlJKZVdBRXRLOEZXYWtDaUlNdmZLRGF3Um4wckRLNzhNMUZqVDduNUU2OE9EcnVNaENHNlVvT2xHVnJGdFZNUTJFeTZ5U0JvM2UtZEZUUktpQ3BiMXdnU2ZsRnhyNnN4NHFvYThsNlJydVg0Sl82UnNwSjRPbFVTd2JpcHA0WmRJa0phNUpnWHNlQWpueDFXS043TThkSHdOT1gzRTdKcU5BLXdvVXpPTXVMZjliOXlpV1RzZE9EUDAyYVpkT0pqOTBXQkd6Q1V1QlVoWXgwR3BGTHVueXZkN0ZrNmVueGJBYkNfaGpGSnpPWHlvb2wwemtBN2E0cEZFWk1uWDcwMEJsTGN5R1p3cDF4WTFpNWNPcHJaRzBISlJXamFVSjc2VTJKc1I4cmdVTkR4U2JLTnowamFoQWViTFBObVpuN3A5SThUX2Nad0ZNMHZ0Qm9vLUFuTXRlc3h1djN3Q2VFSzZIMDJyREhtYV9xTmd2cnBaV3p5NkFMYmFHSnBlcTFvUUs4VjkyREHSAesDQVVfeXFMTm5NTHhWNUdnUE83TGFnUGpUS0lKSXhfZVo2aDVZV0NQODRnM0t5UGNUOVZ4a2o5dG5STlRhVDRqelI3SmxYVnNzcmQ1VVZuUWpGWjVrVXpJOW81eGhjTURtS25nMGFMRklPQUg3c3kzM2FIY3pPeEJPYlo2bXJoWFhyY3BzMGNidk56bXdvR0xSWTQxOU85OGhvc3VkU3gweWJCd2k3QmZBTWtrWEpkcXN6RDR5Zk1GT1pVeGR4RXZzcTlLYjNRaE54bjUtUk9YRThlcFRVX0JEQU50T2xzTFZNTTRFcVdKR0gwTkkzcjlFdGxEZTRQYndxZ0VPM05FZGlhb1RRbXFkT2JLZnNvZzZxX3JVVUhMYktIbWtvYVpUTmtMb0VVcHhMRjNrSjVBbEdzWU9HMkZXaEZJdUdvQWVoWW9Yb08zV0o5WFBBZjBGQzV5QUcwV1VqYkR1SjJwUXJYRzdGZ2oyeHBjZDNISG9QR0VzRGV1T2p6X2JpOGxQTkZYam1uMllMWU9MeThGVm9DazROZXlmUWxwVTdsN1IxMGhXbEpHSi1kN0t2czJsSHlqMC1Lbi11Q1QyZDBfOVdZRVBLLUdpYkRoXzN4ekdVU3N3WmhUcE96SHNjcHdmN0tlTjNUX3hhbUk?oc=5)
 
 2026-12-18 <span class="news-indication-tag">الثعلبة</span>
@@ -104,13 +114,23 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [علماء روس يتوصلون إلى طريقة لتحسين علاج مشكلات القولون العصبي - صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
+### [العلاج السلوكي المعرفي يخفف أعراض القولون العصبي وعسر الهضم - بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE96LUhCUWhpOWIxQVJWa281N0lYRFROcmI4QUlpWjlsSlVVRV8yekRfMXVPbXc1M0VqZEticGQ2azk3Xy1KVEE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
 
 <span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
 
-المصدر: [صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
+المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE96LUhCUWhpOWIxQVJWa281N0lYRFROcmI4QUlpWjlsSlVVRV8yekRfMXVPbXc1M0VqZEticGQ2azk3Xy1KVEE?oc=5)
+
+---
+
+### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - تليكسبريس](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KV0RKQ0JVY0lmMG5DTkdWMmQxandFeDR3TE5NNndLbEZkcWJGb1FkbXlpUS0ySTR3bWlLVXZPTnNzZFZRR0E2RHo1SdIBU0FVX3lxTE9UUkdYVmMyVkRtUTZzalNZa194d2hMQUxWaFJpY2NyS2N2TDBIa3JGazkwU0ZDSWZSRUtwWmZaRklMbENVZ0lRN0VaRzJwVFVlNnkw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [تليكسبريس](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KV0RKQ0JVY0lmMG5DTkdWMmQxandFeDR3TE5NNndLbEZkcWJGb1FkbXlpUS0ySTR3bWlLVXZPTnNzZFZRR0E2RHo1SdIBU0FVX3lxTE9UUkdYVmMyVkRtUTZzalNZa194d2hMQUxWaFJpY2NyS2N2TDBIa3JGazkwU0ZDSWZSRUtwWmZaRklMbENVZ0lRN0VaRzJwVFVlNnkw?oc=5) · [صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
 
 ---
 
@@ -121,6 +141,26 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
 
 المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DMUlMWF9JcTFjczdYcDk5ME1Ka3BpMF8wUE5vZ19zeHdvYnBONVgya2gtanEwdV9LQkdSUGQ5YTQzQjdQeHYwdEhER0pZZEE?oc=5)
+
+---
+
+### [دراسة: الجمع بين الأدوية والعلاج النفسي يعزز فعالية علاج القولون العصبي](https://news.google.com/rss/articles/CBMi9ANBVV95cUxOZWhZQ3dZOEEtNk1GNWI1UmNHaDZUTVJlbHhXLXpHSHVtYUw1YTB0emlpbVN0VXZ4TnIyU2daa0Z1MjFPUHp0VzRGUTFNbXZUd3FBeURIcVNYbHpMUWFlMzVBRWc3MW5LTlUzUEl0R0hZbkJTanVxS2J6UV90Z2RIdS12NENQS3FZVmNuU3dWSzlVNnFJVE5KajdMeHhTeklTN3RSTUhJUVNZOTNOYUphdzZFU0xIN0lLclAtSi1zYnREbEx4NFVOYXJydmdrZHJLVTV5UVNaaE16UE5yMzFfenlLQXRXdzNURWVHejRvOTFnVUstTUtKSkVHakQyNF9UOWlGWm9TTE1ZVWVDemJVNFU4ZXpMUEgtajFIY3NPbmtWQWJQU2NNRHRrNTQ5XzFXSWtvWDlHbXdyRXpXTlVPTW4yaUVjajY5enhCZVhydUswR2dnU2l1b1BGendrU2duU2R2dHZTQjVwZWJiZ09sTm1UR29OU0pRMFM4NGxfTWtSN2w1eG85Wm9LUTY3aU5YXzlDWS14R0dwakRPYUtCbUE2N2Z3WXUxYjRuX09DcUhVblR3d3lWUGJJNTYyendlbWJqSWRzME5kNUlBRUZhVFJ2RXlRM0p1OTJ4d1R0TnNhdnh6UHRXUVYxdGZuLTZIVUNsRw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [المعلومة](https://news.google.com/rss/articles/CBMi9ANBVV95cUxOZWhZQ3dZOEEtNk1GNWI1UmNHaDZUTVJlbHhXLXpHSHVtYUw1YTB0emlpbVN0VXZ4TnIyU2daa0Z1MjFPUHp0VzRGUTFNbXZUd3FBeURIcVNYbHpMUWFlMzVBRWc3MW5LTlUzUEl0R0hZbkJTanVxS2J6UV90Z2RIdS12NENQS3FZVmNuU3dWSzlVNnFJVE5KajdMeHhTeklTN3RSTUhJUVNZOTNOYUphdzZFU0xIN0lLclAtSi1zYnREbEx4NFVOYXJydmdrZHJLVTV5UVNaaE16UE5yMzFfenlLQXRXdzNURWVHejRvOTFnVUstTUtKSkVHakQyNF9UOWlGWm9TTE1ZVWVDemJVNFU4ZXpMUEgtajFIY3NPbmtWQWJQU2NNRHRrNTQ5XzFXSWtvWDlHbXdyRXpXTlVPTW4yaUVjajY5enhCZVhydUswR2dnU2l1b1BGendrU2duU2R2dHZTQjVwZWJiZ09sTm1UR29OU0pRMFM4NGxfTWtSN2w1eG85Wm9LUTY3aU5YXzlDWS14R0dwakRPYUtCbUE2N2Z3WXUxYjRuX09DcUhVblR3d3lWUGJJNTYyendlbWJqSWRzME5kNUlBRUZhVFJ2RXlRM0p1OTJ4d1R0TnNhdnh6UHRXUVYxdGZuLTZIVUNsRw?oc=5)
+
+---
+
+### [ما الدور الذي يلعبه العلاج النفسي في تخفيف آلام القولون العصبي؟](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tekZTeU5OdlpvTlQyWmZ2dnhGV2Jfb19wdElyQ3ZGUHZEVk43eWVJVzRCXzg3bzRfY1JNRDJyNDJ2MEY5bFJwLWtiXzJhYXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [سانا](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tekZTeU5OdlpvTlQyWmZ2dnhGV2Jfb19wdElyQ3ZGUHZEVk43eWVJVzRCXzg3bzRfY1JNRDJyNDJ2MEY5bFJwLWtiXzJhYXc?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMitAZBVV95cUxNUWxHbXVPQzNpeGgyWHlQejdOdVhJMmdVRlNmdEtWNHRDSjI5WGFPNmd5YXpRbVBtVnBxeHg1TkdYVU03Ny1JXzBUS1V0eDRPRGc5dkZWS2s5YldhZzZLZGxjYUV0VGZkc3YyajZ5LWd1UUVZWDc4R2swdW5oaWVvNXJtbUhMR0xQNW5odEdjVGJZMlR5cjhhVXdrZ0xPRVlTdm42RVNCb0pYU081Wm1ncUJCdjdzcVJhSG1WUjlXbGc5ZXBzdi1tLXpQSmRWNmRLNFZmOURlUGhpWjNPWjVJLVVLOXB1Q3JlVFkzLU8zeUhGbGtiYmhLdTBTbUVxVFZVdkN2X1BXOEp6a2tkOEFBQ2NxR2o2bkJsNWRUTWdrdldKZm95dTVlUmNqbmJ3SFlxMEljMUlHb0VES0pPRVpBN0tTUTNkOUlsejNfRVpMOVJhUUhDaGs4MU1ZQ0tKUFdmM0NnTUt3anhDNzNhU3UwNEg1ZUVZRGItTlBQN25PbllUeHJ6aTM4emMtd21RXzAtc1Bza1JqdEZCb1lyb3lJU19HMDZEb1FFZ2hXTnM5NWJNZUh5NGU1WlU4d3ctU1FMYWJiYUU5OURsVkRoLXItcjNHZUNtdm15ckluanQyV0NjU2VHZGhmRVF5YWwwWWN0THZ6WnJ0WV81aTl2NVVIS2NoT0k3cEpITHBxUVczY0tOTWpXN0tLY3BMMVJrUWNZaWFMdkVvZkdTbFFROUhnTmYzUzBjRlhfRkF2aTdqeGs5OEt5ZHVTeWxZYjlJR2kxVFdWcm1rSmJSazBXdUdrNlRfQnplbFZYdmtGNlRfaUh3TmtBdzFFdWpMRHMxcUhxTnQyRDE0V3duOUgxZDJ5dWtNQTVESVpHRGYxa0ozNm9Cd3l2d2k1TG0tdXNndlZ1blBNSU1OOVIwWnFKVEpUTkFUX1AySDlYckR6ZU5ydXc2Z2wzS1ZEZVBLM3JnR2xmU1VQMlpZYm5MWEJ5Z0tPNjhJeWVhaGJlaDh5Q3d5VnVCb3o4R05VcWp1QUhONmZxUndHcGpUV2tPX1FhQzF6Zm1wX1pQVHBBOW5XMzJnZDJMOUlp?oc=5)
-
----
-
-### [النمر يكشف حقيقة علاج الشقيقة ببطاطس ماك والدايت كولا.. ويحذر من ترند تيك توك - صحيفة المرصد](https://news.google.com/rss/articles/CBMiqgVBVV95cUxNSHpDT2gyQzJCbk1VVnhIcXF3UkdwdWRPRURtM0w2MUtGWVZFdVNfY2FoNDBIdGRwVFpiR3FGUllNcUhhX0YtSnBuRE1TNFBuWXlURS1NMmtYNnNOMHBBeUEweFRnMlhQSlk2NWZ5b0dSa1JNUUlEdktyYnZUdXdWMEs2bl82VmNnUDVidGV3R2ctbUdZWm5OTmRfT1VzS25FbWhCdUo4cWk0akw5czE5ekpsMXRlTWtYQUFYSVNnUFBLZFFDR2VvOHh3QjhocVlvR2tRbmEzSm5yajJnc0tIcUZKd05KSnM1MFNQYVg0RWlId1llTnVKY3pyTTJ4RDhzSVZiTVpqbmZrSEVoanZUSE9Bb2RDeUYzYkVfMVQzWkZUVXhsSXZvd2toTVUyV3UzZkxuQXFyNUFmbVhjc29WWE8wM2JGVmgwZHhiZWZkMlJwQXJGR196OG5kYjYwY21ld2hSRzJZalpJMDNnRENkSy13OTVMZ3o5U29NV1VfX2tnTGNYZmRoZ1ZnLU9zcFU1R1d0a1JjSEU1Z2szN0hob3BkVUhKUXVUREMyODZDMVN4VFFuOUgtSEdKN1N4NXZwOVM3ZnNtYkl1T0o5VjdyVGFRNTJqWjNQQ0hob1oxQWd2TkExczUzeU1ZNnRGZXota0JIWW91ZlZPZExyQUh5LUtvVWd5QjNGNWZFbnd1MHc0VkxINGpnNktvc1N0ZmFQT2c2a3duOGk2VUs0OU9jVmdRN0pSano5U0hXUUpmcENCb25pa2xjN1BfVi1jcmhwbnIxUVN6YWc4aHU4bTM0d2pHQ2xIVlhZS25LX3dfNFczQVRoWm9xN3hxaEJzck5MU3BDcnV6TnNEWE5MRFVvRVBoNm05WXpFelA0NWVBVE1LMUhPVHk2VE5n?oc=5)
-
-2026-12-06 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMiqgVBVV95cUxNSHpDT2gyQzJCbk1VVnhIcXF3UkdwdWRPRURtM0w2MUtGWVZFdVNfY2FoNDBIdGRwVFpiR3FGUllNcUhhX0YtSnBuRE1TNFBuWXlURS1NMmtYNnNOMHBBeUEweFRnMlhQSlk2NWZ5b0dSa1JNUUlEdktyYnZUdXdWMEs2bl82VmNnUDVidGV3R2ctbUdZWm5OTmRfT1VzS25FbWhCdUo4cWk0akw5czE5ekpsMXRlTWtYQUFYSVNnUFBLZFFDR2VvOHh3QjhocVlvR2tRbmEzSm5yajJnc0tIcUZKd05KSnM1MFNQYVg0RWlId1llTnVKY3pyTTJ4RDhzSVZiTVpqbmZrSEVoanZUSE9Bb2RDeUYzYkVfMVQzWkZUVXhsSXZvd2toTVUyV3UzZkxuQXFyNUFmbVhjc29WWE8wM2JGVmgwZHhiZWZkMlJwQXJGR196OG5kYjYwY21ld2hSRzJZalpJMDNnRENkSy13OTVMZ3o5U29NV1VfX2tnTGNYZmRoZ1ZnLU9zcFU1R1d0a1JjSEU1Z2szN0hob3BkVUhKUXVUREMyODZDMVN4VFFuOUgtSEdKN1N4NXZwOVM3ZnNtYkl1T0o5VjdyVGFRNTJqWjNQQ0hob1oxQWd2TkExczUzeU1ZNnRGZXota0JIWW91ZlZPZExyQUh5LUtvVWd5QjNGNWZFbnd1MHc0VkxINGpnNktvc1N0ZmFQT2c2a3duOGk2VUs0OU9jVmdRN0pSano5U0hXUUpmcENCb25pa2xjN1BfVi1jcmhwbnIxUVN6YWc4aHU4bTM0d2pHQ2xIVlhZS25LX3dfNFczQVRoWm9xN3hxaEJzck5MU3BDcnV6TnNEWE5MRFVvRVBoNm05WXpFelA0NWVBVE1LMUhPVHk2VE5n?oc=5)
-
----
-
-### [الصلع والشيب المبكر يرتبطان بأمراض القلب](https://news.google.com/rss/articles/CBMivgJBVV95cUxOTE9waTdHM3hxLVRnSGI1Vmg4Sm8tRDUzemVhQWRYR2FxTkdETkNUaUpsbGpWY0dxQnVTZW5nX2dTdVFpWnd1bkxLdGh1b3Q2dWhGR1E0RmxRQUNMRVphYU9hekNlRkpmcHNVcU9vZjNfU1lRdVhOOU15RGVNWERYeF91UjBUcEV6WDVvc1RvTkM5eUhTcFVoUEJrV0lUN2JEU2hzbkpVaTQ4dUNfbjR3MGlaOUVndTVvTUZpOW12d0lTM3lkSEdqU0RTUmJYemhhOHItQzNyQ3ZWMU9GbTB1S1FiZlFYNVZnY2xxeVZHbUhINjdmOUNtM2J5clpMUUppX0xqOWt6WGEwMEZna3BmT3psNGVVd1ZETFNILW45djhzRWJ6N01Bd3psbWY5VGRoMlZXWnZIcmFvSlRsUEE?oc=5)
-
-2026-12-05 <span class="news-indication-tag">الصلع</span>
-
-<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [mithak.com](https://news.google.com/rss/articles/CBMivgJBVV95cUxOTE9waTdHM3hxLVRnSGI1Vmg4Sm8tRDUzemVhQWRYR2FxTkdETkNUaUpsbGpWY0dxQnVTZW5nX2dTdVFpWnd1bkxLdGh1b3Q2dWhGR1E0RmxRQUNMRVphYU9hekNlRkpmcHNVcU9vZjNfU1lRdVhOOU15RGVNWERYeF91UjBUcEV6WDVvc1RvTkM5eUhTcFVoUEJrV0lUN2JEU2hzbkpVaTQ4dUNfbjR3MGlaOUVndTVvTUZpOW12d0lTM3lkSEdqU0RTUmJYemhhOHItQzNyQ3ZWMU9GbTB1S1FiZlFYNVZnY2xxeVZHbUhINjdmOUNtM2J5clpMUUppX0xqOWt6WGEwMEZna3BmT3psNGVVd1ZETFNILW45djhzRWJ6N01Bd3psbWY5VGRoMlZXWnZIcmFvSlRsUEE?oc=5)
-
----
-
-### [10 دقائق يومياً.."تدريب هاتفي" لتخفيف نوبات الصداع النصفي - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5clFkOUJfZVRvMWRpT0ZabHgtSUxNQ1cyU2lyNHVXZWlOSXpyTTF3QXNTeDZqeGtmR3VBdWVvc0N4RU0walBJdVpsZVltcVZC?oc=5)
-
-2026-12-05 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5clFkOUJfZVRvMWRpT0ZabHgtSUxNQ1cyU2lyNHVXZWlOSXpyTTF3QXNTeDZqeGtmR3VBdWVvc0N4RU0walBJdVpsZVltcVZC?oc=5)
-
----
-
-### [تجربة نرويجية: التغذية الراجعة الحيوية عبر تطبيق تقلّل أيام الصداع النصفي - الأخبار والإحصاءات](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT19FUlJsenZXVUVpb2t2QTNjQkJaVG5RVjNGXzJpVENtbDlsVGk5TXZTTFpROUxGWmdvQmdBWFNfaVdwanc4bkY5bHMxYU0zNUp1RG01LWV0M2p0X1dLWGh6b2ltNGNieGJHV2JhRlZRRnBDc3RKelVZWDJDTGNMcjR0ZVptd2xqQ1k5b0lFVVA4Uk8yejNtZm0xUFZ3Y1NfQjRz?oc=5)
-
-2026-12-05 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT19FUlJsenZXVUVpb2t2QTNjQkJaVG5RVjNGXzJpVENtbDlsVGk5TXZTTFpROUxGWmdvQmdBWFNfaVdwanc4bkY5bHMxYU0zNUp1RG01LWV0M2p0X1dLWGh6b2ltNGNieGJHV2JhRlZRRnBDc3RKelVZWDJDTGNMcjR0ZVptd2xqQ1k5b0lFVVA4Uk8yejNtZm0xUFZ3Y1NfQjRz?oc=5)
 
 ---
 
