@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن التهاب المفاصل (arthritis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التهاب المفاصل (arthritis). 7 خبرًا، 15 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التهاب المفاصل (arthritis). 8 خبرًا، 15 من الأدوية ذات الصلة."
 permalink: /news/arthritis/
 last_modified_at: 2026-12-19
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التهاب المفاصل (arthritis)؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>التهاب المفاصل (arthritis)</strong> و15 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>التهاب المفاصل (arthritis)</strong> و15 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+2026-12-19
+
+المصدر: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+---
 
 ### [علماء كامبريدج يبتكرون «جلاً ذكياً» يطلق أدوية التهاب المفاصل بدقة - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ2k2MC1wNFc3MXRWUlh0MWpSVUN2VU9xQXpyeHJUOGdoNGdjakMzd2pyRzJBbkgtMXVldk5xNTBOREpLYUpucWUwRWpVM0E5NkNaTmhVNGpncWRBWTh5SFMzUENsRU9UaDg3V0c2d2wzOVJjTHpvaFpJZGVEY0hRQXFsY3JyZEVuYmVTYzBjcXNKYzdCUWtGbTd2dkpVZ05udWJseWI2c2NzcFJCMXNha2s4d0dvYTR4T1I4TDBoSUNCclhjeHVmNnFEMU1YYktqM0VuVmRHSmN0a2k3b3B4N1VHbEdTNERJbjFPVUFDUklQcTA1ZGdfLVdPX0hlLXlvbWJqTGdRVzNQQzh1emRxT05vQU1vNDZ5RG13Sm5RZUs0U2NUQ3c?oc=5)
 

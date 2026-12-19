@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ciprofloxacin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/ciprofloxacin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Ciprofloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ciprofloxacin؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Ciprofloxacin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Ciprofloxacin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,15 +41,35 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/ciprofloxacin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (9)
 
 ### [السالمونيلا... عدوى قديمة تعود بفاشِيات جديدة - الشرق الأوسط](https://news.google.com/rss/articles/CBMikANBVV95cUxOckFMWE5kWDJqREczMkJ2TnQydlFxZmRqSnlEei1xdjJpbl9XSmUxakdoLV9NZFR3Vkxkd05STFZyb2JIMjE1TlhGZDduWHdwdFFEeFZidlNIdEFnM25ibDZfcXd0VTdUOEhNTVhtRGpJM252bVJ5TXFyNi1NV2FXWHVPLVhBeE1wd3ZwZmE1bXpzX1psVmFMZWpqclVyYjMwOW5XZG5TWXpmdFJEYjFvbXZ1OEx2bWQxWGZGMWZQV1d4Xzc5bThCb0tZdkdMd2hXRWhKQ1RFZlZBT2Jic243aVBxeU5FWVFOUEtySE5WcFhmVVQ1blJTYmlpTkZEbURwOEFDdFh1ejIyVEFFMUZKMDB6bjBFT2cwbWhhbUVLZlE3VU5LSnFzQ3VRZC15VWZ5NS0xa3p3UXFUdHVON1VvTV8tQnU2alNQQkpIcW9lNklGdXlScHdwWHB2UDFjY05pcW4ydmRtTU9ZdGpTM3l1WkczcE5LTWQ4SEVRUXM3Ry1YeDRmdWRuczdwd1FnTEhH?oc=5)
 
-2026-12-17 <span class="news-indication-tag">السالمونيلا</span>
+2026-12-19 <span class="news-indication-tag">السالمونيلا</span>
 
 <span class="news-basis">الصلة: “السالمونيلا” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMikANBVV95cUxOckFMWE5kWDJqREczMkJ2TnQydlFxZmRqSnlEei1xdjJpbl9XSmUxakdoLV9NZFR3Vkxkd05STFZyb2JIMjE1TlhGZDduWHdwdFFEeFZidlNIdEFnM25ibDZfcXd0VTdUOEhNTVhtRGpJM252bVJ5TXFyNi1NV2FXWHVPLVhBeE1wd3ZwZmE1bXpzX1psVmFMZWpqclVyYjMwOW5XZG5TWXpmdFJEYjFvbXZ1OEx2bWQxWGZGMWZQV1d4Xzc5bThCb0tZdkdMd2hXRWhKQ1RFZlZBT2Jic243aVBxeU5FWVFOUEtySE5WcFhmVVQ1blJTYmlpTkZEbURwOEFDdFh1ejIyVEFFMUZKMDB6bjBFT2cwbWhhbUVLZlE3VU5LSnFzQ3VRZC15VWZ5NS0xa3p3UXFUdHVON1VvTV8tQnU2alNQQkpIcW9lNklGdXlScHdwWHB2UDFjY05pcW4ydmRtTU9ZdGpTM3l1WkczcE5LTWQ4SEVRUXM3Ry1YeDRmdWRuczdwd1FnTEhH?oc=5)
+
+---
+
+### [إتلاف أكثر من 5.5 أطنان من لحوم الكباب في النرويج بعد اكتشاف السالمونيلا](https://news.google.com/rss/articles/CBMiO0FVX3lxTE80WFpBS0ctVE9SWm9mSktENFlDS0hDb0VsbDhIZTEzZ1ZtQkU2Z3RKd2xmbWt2SUJyUVI0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">السالمونيلا</span>
+
+<span class="news-basis">الصلة: “السالمونيلا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE80WFpBS0ctVE9SWm9mSktENFlDS0hDb0VsbDhIZTEzZ1ZtQkU2Z3RKd2xmbWt2SUJyUVI0?oc=5)
+
+---
+
+### [السالمونيلا والليستيريا.. مخاطر خفية في الحليب الخام - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYkxsWkpEYzFtQVJVWFdtOF9pSm5wb3VreWFHb3dzYkVER0kxbVQwZUJVa3NmT0dFNms2eFh2c3o2bW9BSDMzTzdwNjk3ZmxOU2xBZV9KZ1piZXRHYWlsOURGVmE5VDd2XzNWUkszOVhWdEtxQkJQOTJZRVFKYVRZLW9SSlpoenR0OW1uYTBZYW5nUQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">السالمونيلا</span>
+
+<span class="news-basis">الصلة: “السالمونيلا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMikgFBVV95cUxNYkxsWkpEYzFtQVJVWFdtOF9pSm5wb3VreWFHb3dzYkVER0kxbVQwZUJVa3NmT0dFNms2eFh2c3o2bW9BSDMzTzdwNjk3ZmxOU2xBZV9KZ1piZXRHYWlsOURGVmE5VDd2XzNWUkszOVhWdEtxQkJQOTJZRVFKYVRZLW9SSlpoenR0OW1uYTBZYW5nUQ?oc=5)
 
 ---
 
@@ -70,6 +90,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “السالمونيلا” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wQ3RYVGtfeGhUU2JMczZrVVpHeFVpdjlyUmtOUG1EMVNOR3VuT1Y2azdPdjhzTks1Rzd6NDRrTWx2LVhrZXhpLVNEZTVINEZMdzNN?oc=5)
+
+---
+
+### [اكتشاف بكتيريا السالمونيلا في مزارع مورد دجاج ماكدونالدز وكنتاكي ببريطانيا - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE55eW9RUlBCOEJsZW5mZENIWjBMYXl4ejZlWFhtbGNOeUhMYnJkXzZNZG1nb2hhMHpGTkR4RTNzR0NfaDA3ckE?oc=5)
+
+2026-12-15 <span class="news-indication-tag">السالمونيلا</span>
+
+<span class="news-basis">الصلة: “السالمونيلا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE55eW9RUlBCOEJsZW5mZENIWjBMYXl4ejZlWFhtbGNOeUhMYnJkXzZNZG1nb2hhMHpGTkR4RTNzR0NfaDA3ckE?oc=5)
 
 ---
 

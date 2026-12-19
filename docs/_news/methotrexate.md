@@ -41,6 +41,16 @@ last_modified_at: 2026-12-19
 
 ## أخبار ذات صلة (50)
 
+### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+2026-12-19 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+---
+
 ### [علماء كامبريدج يبتكرون «جلاً ذكياً» يطلق أدوية التهاب المفاصل بدقة - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ2k2MC1wNFc3MXRWUlh0MWpSVUN2VU9xQXpyeHJUOGdoNGdjakMzd2pyRzJBbkgtMXVldk5xNTBOREpLYUpucWUwRWpVM0E5NkNaTmhVNGpncWRBWTh5SFMzUENsRU9UaDg3V0c2d2wzOVJjTHpvaFpJZGVEY0hRQXFsY3JyZEVuYmVTYzBjcXNKYzdCUWtGbTd2dkpVZ05udWJseWI2c2NzcFJCMXNha2s4d0dvYTR4T1I4TDBoSUNCclhjeHVmNnFEMU1YYktqM0VuVmRHSmN0a2k3b3B4N1VHbEdTNERJbjFPVUFDUklQcTA1ZGdfLVdPX0hlLXlvbWJqTGdRVzNQQzh1emRxT05vQU1vNDZ5RG13Sm5RZUs0U2NUQ3c?oc=5)
 
 2026-12-18 <span class="news-indication-tag">التهاب المفاصل</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [Ultra Syria](https://news.google.com/rss/articles/CBMinARBVV95cUxQYXNLeDhxVTBfaEFEdUdpaU5WcU9TYjlyc08tSDlLLVFnUHpsTnBtcUhBcDltSkNoWExHOW4ycVlCTkR4bjZ5TzkzSllxNHpGaVNBWEp4QjN5amFOUUVnZUp1ZmFjOWl2M3Q3WmtnTk56Y0YxUDFIVGJjVzdaQWVUVlZlTnZLaGppVFRJRkotSGFOdE5ULVZxSjZFbzZLVktQMHI4QzBiVkpUOVRtRVNPZFJ3aDNfaGphWjJPWHZhNGpkbVVHZlVmMEMxcmtDSF9qSm5ZcnpkbkcxZjFqeUd6UFRXNDBDNkZQTzZiUGRQa205QWQxM0g4V3hfYjItbTl2LWFza2JqeV9ucHpUYktQRTNYUzhRR0JKLUtaMkhPMjVFZV9Ecl81VW8zVVloNXdsU1V6cDkwMXBIdkFLSWVQMjhiOG1XZWdTY1RYdUhSSENtYVBKb1duVWpHa3F5c2g2Nndwa2RkY3B6QkZVZlVTMFRtS0RnMUJhOXF3TERaT04zbVpNTmtjWHRsM3p1dXNCTkljdHQ5SzBnUElUcmNfV1Z2RkR0MTEtWDJPNS10aHRZakFDZ1RqSUVhWTNCWlVuQThDdWxmdzBQeWdyZS00QWl0NzVjcFNVWXYtM1pmVUJEY0p5WHBha1N5NGdtc3BqTEU5Z0k2MFBNN0tTcmhxUjFhanJTYU1Sc3ZGdVFLVzJSVi1OYkNYaGduTU0?oc=5)
-
----
-
-### [سعال جاف مستمر، أعقبه فحص طبي كشف عن تشخيص متزامن لنوعين من سرطان الرئة.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZF9nYXladHYxMXZUWHZxWERPVm1YTlJVYUFiOXRvSEM1Y19tbk80X2ZPSWxEVWxzV1EyNUxIazdfM1IwZUZ2bDVvZnM1TEJlS05Iblo3VWFvR0ZJQkJ5dWV0OUdpYVNaTC13dlFIT3U4dVFmUTJ3bEtoOFkxbFVkSzBweVMxYmpPMkNYOHZ3c1Jhb3pmelhF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZF9nYXladHYxMXZUWHZxWERPVm1YTlJVYUFiOXRvSEM1Y19tbk80X2ZPSWxEVWxzV1EyNUxIazdfM1IwZUZ2bDVvZnM1TEJlS05Iblo3VWFvR0ZJQkJ5dWV0OUdpYVNaTC13dlFIT3U4dVFmUTJ3bEtoOFkxbFVkSzBweVMxYmpPMkNYOHZ3c1Jhb3pmelhF?oc=5)
 
 ---
 

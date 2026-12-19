@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ustekinumab؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
+
+### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+2026-12-19 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+---
 
 ### [علماء كامبريدج يبتكرون «جلاً ذكياً» يطلق أدوية التهاب المفاصل بدقة - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ2k2MC1wNFc3MXRWUlh0MWpSVUN2VU9xQXpyeHJUOGdoNGdjakMzd2pyRzJBbkgtMXVldk5xNTBOREpLYUpucWUwRWpVM0E5NkNaTmhVNGpncWRBWTh5SFMzUENsRU9UaDg3V0c2d2wzOVJjTHpvaFpJZGVEY0hRQXFsY3JyZEVuYmVTYzBjcXNKYzdCUWtGbTd2dkpVZ05udWJseWI2c2NzcFJCMXNha2s4d0dvYTR4T1I4TDBoSUNCclhjeHVmNnFEMU1YYktqM0VuVmRHSmN0a2k3b3B4N1VHbEdTNERJbjFPVUFDUklQcTA1ZGdfLVdPX0hlLXlvbWJqTGdRVzNQQzh1emRxT05vQU1vNDZ5RG13Sm5RZUs0U2NUQ3c?oc=5)
 

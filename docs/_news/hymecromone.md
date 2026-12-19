@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hymecromone؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/hymecromone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (15)
+
+### [«الموت في السرير».. متلازمة نادرة تهدد مرضى السكري من النوع الأول أثناء النوم - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNC15SkNwbUh0TlZjTVljNTBaZmhveU5NM2poSWg5cVFyQjdfQmNfN1BuZXFkY0ExaXBfV05uVXl6R082dGQ0WVI1QUo0UTctV2JJcWExbzZfdEMxS3Y5UlFQdEU3M1NhcGVVdmZZQXJsQktEcURjMlhSR016YkVpWUkxOE9UQkxLNlZ1a2p0X2VCb3N6RkhiNmVuMHh0TGE5cElVTU54OFhJRTg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNC15SkNwbUh0TlZjTVljNTBaZmhveU5NM2poSWg5cVFyQjdfQmNfN1BuZXFkY0ExaXBfV05uVXl6R082dGQ0WVI1QUo0UTctV2JJcWExbzZfdEMxS3Y5UlFQdEU3M1NhcGVVdmZZQXJsQktEcURjMlhSR016YkVpWUkxOE9UQkxLNlZ1a2p0X2VCb3N6RkhiNmVuMHh0TGE5cElVTU54OFhJRTg?oc=5)
+
+---
 
 ### [«الموت في السرير».. متلازمة نادرة تهدد مرضى السكري من النوع الأول أثناء النوم - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeG1TcGVRSC1Vd3JqWTlQNU9LdkZ1dEpTX1ptcm4xVmdmRl9iUzFzTEtvWG9QR05PUkEyVzdtWEY5Tm92N3VFeWhTS09iaXZfbHluZE53bWtJcFA4R1BtekQ1V29RRWNDMHlUaE9EMWRVal83ekhfalpuTDM1VHdJSEhLZEdjU1VYS29zNGt1Y0prUVc3LWFJT2YyWTNlNE4zUFhTYUhwNFA3LTlLRFhJZE00UVRZUUoyQ0dSaXpnMDNfYXh3SmwxeWtJTnpEcmFpRVNVa04tSkJPdnR6SnRza2NteFR0Q1FPZUh2ajVpVnlRWncwMXRfeWxqOHlOZUs3RkpLRllwRWJLTzEwdnVJUVJZQzhzenIzMEtyY1hSbl9Pa1BfYWtXcTktanJndFNWZWJNcUlwUVZRTFdueC1GMjlBZXcwOGNDdS1yUldpaHIxSXhMWVFYd0hkX3U1TnFFZHZPLUluczBVZw?oc=5)
 
@@ -51,6 +61,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
 
 المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeG1TcGVRSC1Vd3JqWTlQNU9LdkZ1dEpTX1ptcm4xVmdmRl9iUzFzTEtvWG9QR05PUkEyVzdtWEY5Tm92N3VFeWhTS09iaXZfbHluZE53bWtJcFA4R1BtekQ1V29RRWNDMHlUaE9EMWRVal83ekhfalpuTDM1VHdJSEhLZEdjU1VYS29zNGt1Y0prUVc3LWFJT2YyWTNlNE4zUFhTYUhwNFA3LTlLRFhJZE00UVRZUUoyQ0dSaXpnMDNfYXh3SmwxeWtJTnpEcmFpRVNVa04tSkJPdnR6SnRza2NteFR0Q1FPZUh2ajVpVnlRWncwMXRfeWxqOHlOZUs3RkpLRllwRWJLTzEwdnVJUVJZQzhzenIzMEtyY1hSbl9Pa1BfYWtXcTktanJndFNWZWJNcUlwUVZRTFdueC1GMjlBZXcwOGNDdS1yUldpaHIxSXhMWVFYd0hkX3U1TnFFZHZPLUluczBVZw?oc=5)
+
+---
+
+### [الصحة العالمية تصدر أول إرشادات لعلاج السكري من النوع الأول لدى البالغين - إقرأ نيوز](https://news.google.com/rss/articles/CBMizAJBVV95cUxPeHFUQlVKcTl6TVpNaEtHYkVTczlaLVl0c1Bmc1dma0hKS2N4UmlDUzNoTlRGZnh0UHNpSjMtNjhNQU9pTzRJS1RuM1pZMUZnWFJOaEprOVZGcG9tZHZxcmtWMFlHRWRHM1lXcjhrRW5EcFdJSUlfRE1iY1BtOWh2NzZXSGs5TlVveUdFSnZkbmFNUi13UnNsSGFfWE5ENUQ3bU5wSldlZGtWY3FyS0p4MVZBOGhaRXNUbV9VTEo1Vi1rNnJoSDRvb3pCaU9pOEd0bDc0UFZIc1UxN1kyQXBJUHR1QjBQVG1rWFN1aVlURkhzZk0yUnNSdDBHWmxMdFJSUFl3NWVnT3Q4bnJKUEZuQlA4OTJaOXFMWTc2QlVNTjFvUENTd0tnTHYxNElRQktKbzhSYlVIYnZtWFJFbUplS0xRRWdZRXZNMnJnRg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMizAJBVV95cUxPeHFUQlVKcTl6TVpNaEtHYkVTczlaLVl0c1Bmc1dma0hKS2N4UmlDUzNoTlRGZnh0UHNpSjMtNjhNQU9pTzRJS1RuM1pZMUZnWFJOaEprOVZGcG9tZHZxcmtWMFlHRWRHM1lXcjhrRW5EcFdJSUlfRE1iY1BtOWh2NzZXSGs5TlVveUdFSnZkbmFNUi13UnNsSGFfWE5ENUQ3bU5wSldlZGtWY3FyS0p4MVZBOGhaRXNUbV9VTEo1Vi1rNnJoSDRvb3pCaU9pOEd0bDc0UFZIc1UxN1kyQXBJUHR1QjBQVG1rWFN1aVlURkhzZk0yUnNSdDBHWmxMdFJSUFl3NWVnT3Q4bnJKUEZuQlA4OTJaOXFMWTc2QlVNTjFvUENTd0tnTHYxNElRQktKbzhSYlVIYnZtWFJFbUplS0xRRWdZRXZNMnJnRg?oc=5)
 
 ---
 
