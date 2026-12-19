@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Milrinone؟">
-يوجد حاليًا <strong>48 خبرًا</strong> عن <strong>Milrinone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>50 خبرًا</strong> عن <strong>Milrinone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/milrinone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (48)
+## أخبار ذات صلة (50)
 
 ### [مطار مسقط الدولي يحتفي باليوم الوطني لدولة قطر الشقيقة - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم](https://news.google.com/rss/articles/CBMixgNBVV95cUxOVm83NkJrR29McGhZZEZJeXNfZzVkZzVVUXMxeDVxNWtVeGxYRjQ4X3FVbVBQWW5DSDlwYUdmWFdIa3FpNjJ5QUZleWhsdDMyN1IyMVFqOGhTR0JSMll0VHZobDRsZkk3bFJ2dkd0enlhb181b1E3YjFDYVYtUVRselBhRlRYZkxJbVREZS0xQlZIc0s0MTN4SkQtNVA0aE5ZcjQwcnA5dTVLTXNRWEdLZVZmdVVpWDRHem9CMkJRQkRVQjVkZzhiaXZTNXBwbUl3WF84ZDh1ZEs5emgxLTJqWWkzVUpRRWpQcGh0cEhSRFNEUndEZGE3d05QYVpjd3VpRTJac3Q3VXE2VzZjQmlNdERhSU91TllJWkdfR3ZiM2hxbFdUcXMzcGRBMnVnZXlUNWxyRHlzSGN5Um05UTVYOVEwc0xYcUJzdnhFRXp4MDNodkhRVEczY1kxdkdid0drUk4zV3dMVkFJRlBWMmFKSVZ5VHBtalBkWHMtNnlxcEFQcURlZ1V5NnFrcndveEM3MXE1QkJhMm1iM3JnMXNLUTdwWHExd2dwWS15VGJkc3otUk5XcV9ITEdGY3dOaHVFemxnSkNB?oc=5)
 
@@ -93,6 +93,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [بعد إصابة نور الغندور.. كل ما تريد معرفته عن مرض الثعلبة](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPX0ZVdVJQSzZaSGtDWW9RenpHTmlxNFdCb0hxYTVzUWpsTlhEd0pPZFg1NlZsWkxBMk10QXlETTcySTFZQWY1YjlZZTV0Wm55MEhiTkE4UHlQa1BkVHdIZlJKZVdBRXRLOEZXYWtDaUlNdmZLRGF3Um4wckRLNzhNMUZqVDduNUU2OE9EcnVNaENHNlVvT2xHVnJGdFZNUTJFeTZ5U0JvM2UtZEZUUktpQ3BiMXdnU2ZsRnhyNnN4NHFvYThsNlJydVg0Sl82UnNwSjRPbFVTd2JpcHA0WmRJa0phNUpnWHNlQWpueDFXS043TThkSHdOT1gzRTdKcU5BLXdvVXpPTXVMZjliOXlpV1RzZE9EUDAyYVpkT0pqOTBXQkd6Q1V1QlVoWXgwR3BGTHVueXZkN0ZrNmVueGJBYkNfaGpGSnpPWHlvb2wwemtBN2E0cEZFWk1uWDcwMEJsTGN5R1p3cDF4WTFpNWNPcHJaRzBISlJXamFVSjc2VTJKc1I4cmdVTkR4U2JLTnowamFoQWViTFBObVpuN3A5SThUX2Nad0ZNMHZ0Qm9vLUFuTXRlc3h1djN3Q2VFSzZIMDJyREhtYV9xTmd2cnBaV3p5NkFMYmFHSnBlcTFvUUs4VjkyREHSAesDQVVfeXFMTm5NTHhWNUdnUE83TGFnUGpUS0lKSXhfZVo2aDVZV0NQODRnM0t5UGNUOVZ4a2o5dG5STlRhVDRqelI3SmxYVnNzcmQ1VVZuUWpGWjVrVXpJOW81eGhjTURtS25nMGFMRklPQUg3c3kzM2FIY3pPeEJPYlo2bXJoWFhyY3BzMGNidk56bXdvR0xSWTQxOU85OGhvc3VkU3gweWJCd2k3QmZBTWtrWEpkcXN6RDR5Zk1GT1pVeGR4RXZzcTlLYjNRaE54bjUtUk9YRThlcFRVX0JEQU50T2xzTFZNTTRFcVdKR0gwTkkzcjlFdGxEZTRQYndxZ0VPM05FZGlhb1RRbXFkT2JLZnNvZzZxX3JVVUhMYktIbWtvYVpUTmtMb0VVcHhMRjNrSjVBbEdzWU9HMkZXaEZJdUdvQWVoWW9Yb08zV0o5WFBBZjBGQzV5QUcwV1VqYkR1SjJwUXJYRzdGZ2oyeHBjZDNISG9QR0VzRGV1T2p6X2JpOGxQTkZYam1uMllMWU9MeThGVm9DazROZXlmUWxwVTdsN1IxMGhXbEpHSi1kN0t2czJsSHlqMC1Lbi11Q1QyZDBfOVdZRVBLLUdpYkRoXzN4ekdVU3N3WmhUcE96SHNjcHdmN0tlTjNUX3hhbUk?oc=5)
+
+2026-12-18 <span class="news-indication-tag">الثعلبة</span>
+
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [Masrawy](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPX0ZVdVJQSzZaSGtDWW9RenpHTmlxNFdCb0hxYTVzUWpsTlhEd0pPZFg1NlZsWkxBMk10QXlETTcySTFZQWY1YjlZZTV0Wm55MEhiTkE4UHlQa1BkVHdIZlJKZVdBRXRLOEZXYWtDaUlNdmZLRGF3Um4wckRLNzhNMUZqVDduNUU2OE9EcnVNaENHNlVvT2xHVnJGdFZNUTJFeTZ5U0JvM2UtZEZUUktpQ3BiMXdnU2ZsRnhyNnN4NHFvYThsNlJydVg0Sl82UnNwSjRPbFVTd2JpcHA0WmRJa0phNUpnWHNlQWpueDFXS043TThkSHdOT1gzRTdKcU5BLXdvVXpPTXVMZjliOXlpV1RzZE9EUDAyYVpkT0pqOTBXQkd6Q1V1QlVoWXgwR3BGTHVueXZkN0ZrNmVueGJBYkNfaGpGSnpPWHlvb2wwemtBN2E0cEZFWk1uWDcwMEJsTGN5R1p3cDF4WTFpNWNPcHJaRzBISlJXamFVSjc2VTJKc1I4cmdVTkR4U2JLTnowamFoQWViTFBObVpuN3A5SThUX2Nad0ZNMHZ0Qm9vLUFuTXRlc3h1djN3Q2VFSzZIMDJyREhtYV9xTmd2cnBaV3p5NkFMYmFHSnBlcTFvUUs4VjkyREHSAesDQVVfeXFMTm5NTHhWNUdnUE83TGFnUGpUS0lKSXhfZVo2aDVZV0NQODRnM0t5UGNUOVZ4a2o5dG5STlRhVDRqelI3SmxYVnNzcmQ1VVZuUWpGWjVrVXpJOW81eGhjTURtS25nMGFMRklPQUg3c3kzM2FIY3pPeEJPYlo2bXJoWFhyY3BzMGNidk56bXdvR0xSWTQxOU85OGhvc3VkU3gweWJCd2k3QmZBTWtrWEpkcXN6RDR5Zk1GT1pVeGR4RXZzcTlLYjNRaE54bjUtUk9YRThlcFRVX0JEQU50T2xzTFZNTTRFcVdKR0gwTkkzcjlFdGxEZTRQYndxZ0VPM05FZGlhb1RRbXFkT2JLZnNvZzZxX3JVVUhMYktIbWtvYVpUTmtMb0VVcHhMRjNrSjVBbEdzWU9HMkZXaEZJdUdvQWVoWW9Yb08zV0o5WFBBZjBGQzV5QUcwV1VqYkR1SjJwUXJYRzdGZ2oyeHBjZDNISG9QR0VzRGV1T2p6X2JpOGxQTkZYam1uMllMWU9MeThGVm9DazROZXlmUWxwVTdsN1IxMGhXbEpHSi1kN0t2czJsSHlqMC1Lbi11Q1QyZDBfOVdZRVBLLUdpYkRoXzN4ekdVU3N3WmhUcE96SHNjcHdmN0tlTjNUX3hhbUk?oc=5)
+
+---
+
 ### [نتائج واعدة لنمو الشعر لدى 80% من الرجال.. حبوب يومية جديدة لعلاج تساقط الشعر - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5)
 
 2026-12-17 <span class="news-indication-tag">تساقط الشعر</span>
@@ -130,6 +140,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [وكالة عمان جو الاخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mYjBIUmRLcjMxbXJoUjZEY3RWdTJoM3JiZmo0Y0ZkSlJaMEV5OV85Vk9wdDhVNUFMbWVhd3JGSVd6THNwT0ZPV2pzNjYwNl82NUpTZg?oc=5)
+
+---
+
+### [قصة مرض الثعلبة الذي أصاب نور الغندور؟ - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMijgJBVV95cUxQamhQbERMQTY3VkhQWFAtZFNuaW5kR0F6LWRpVG1RNWpOeUphMUlQOGtfWUpmanZvVmVMVlVLd1N0VGM3eVMtS0JlTTE5eTRzMGVEYzI2WHZNcHBqeFdkUkllREtzZXdPY0xldmR4eHE4YXYxekRxNklaVnZjZGt3bDdXU0VjSl9mU1dIX1k5aHFkMVVBSDg2Z3JIN2RfSXA2TGNXWmg4VXVTVE5ZclFla1NHWGxmTFF0SElvakdKa0xYb1g2Mi1pU3VraURlTktTVW0yeEZXMmFrVHcxVGJXU3NrRllpUDBUNWxtSkJtbkx5UTlqZEtIRWJfcDV0eXFVTnhwSG44bWY0VmU0T1E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الثعلبة</span>
+
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMijgJBVV95cUxQamhQbERMQTY3VkhQWFAtZFNuaW5kR0F6LWRpVG1RNWpOeUphMUlQOGtfWUpmanZvVmVMVlVLd1N0VGM3eVMtS0JlTTE5eTRzMGVEYzI2WHZNcHBqeFdkUkllREtzZXdPY0xldmR4eHE4YXYxekRxNklaVnZjZGt3bDdXU0VjSl9mU1dIX1k5aHFkMVVBSDg2Z3JIN2RfSXA2TGNXWmg4VXVTVE5ZclFla1NHWGxmTFF0SElvakdKa0xYb1g2Mi1pU3VraURlTktTVW0yeEZXMmFrVHcxVGJXU3NrRllpUDBUNWxtSkJtbkx5UTlqZEtIRWJfcDV0eXFVTnhwSG44bWY0VmU0T1E?oc=5)
 
 ---
 

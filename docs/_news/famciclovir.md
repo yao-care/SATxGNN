@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Famciclovir. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Famciclovir؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [السويد تدرج لقاح جدري الماء ضمن برنامج التطعيم الوطني للأطفال - موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rNHNLTVhRZzdfc1FWUHJzc21kb29Pd005SEhxbkdvX05rVC1zREZHTWxMQ3g0U3U0d01FSUR6STNZNVNFcTE5eWl2LU03dW9j?oc=5)
+
+2026-12-15 <span class="news-indication-tag">جدري الماء</span>
+
+<span class="news-basis">الصلة: “جدري الماء” → داعي الاستعمال المتوقع «جدري الماء (chickenpox)» (L5)</span>
+
+المصدر: [موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rNHNLTVhRZzdfc1FWUHJzc21kb29Pd005SEhxbkdvX05rVC1zREZHTWxMQ3g0U3U0d01FSUR6STNZNVNFcTE5eWl2LU03dW9j?oc=5)
+
+---
 
 ### [دراسة أميركية لاختبار فاعلية "سيماغلوتايد" في علاج كوفيد طويل الأمد](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yQ1pzZ2ZyWTN5dHFUMU5kLV9qWUhNeGlFMDFubjQtcUlURnVPQjZadlp6dHlkb2tsUUNYMjJ1d3A5SWRQZlE?oc=5)
 

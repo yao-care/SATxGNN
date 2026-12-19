@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hymecromone؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/hymecromone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (16)
+
+### [لمرضى النقرس.. الممنوع والمسموح به من الطعام لصحة أفضل](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [فيتو](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
+
+---
 
 ### [«الموت في السرير».. متلازمة نادرة تهدد مرضى السكري من النوع الأول أثناء النوم - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNC15SkNwbUh0TlZjTVljNTBaZmhveU5NM2poSWg5cVFyQjdfQmNfN1BuZXFkY0ExaXBfV05uVXl6R082dGQ0WVI1QUo0UTctV2JJcWExbzZfdEMxS3Y5UlFQdEU3M1NhcGVVdmZZQXJsQktEcURjMlhSR016YkVpWUkxOE9UQkxLNlZ1a2p0X2VCb3N6RkhiNmVuMHh0TGE5cElVTU54OFhJRTg?oc=5)
 

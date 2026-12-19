@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Clopidogrel؟">
-يوجد حاليًا <strong>30 خبرًا</strong> عن <strong>Clopidogrel</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>33 خبرًا</strong> عن <strong>Clopidogrel</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (30)
+## أخبار ذات صلة (33)
 
 ### [مطار مسقط الدولي يحتفي باليوم الوطني لدولة قطر الشقيقة - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم](https://news.google.com/rss/articles/CBMixgNBVV95cUxOVm83NkJrR29McGhZZEZJeXNfZzVkZzVVUXMxeDVxNWtVeGxYRjQ4X3FVbVBQWW5DSDlwYUdmWFdIa3FpNjJ5QUZleWhsdDMyN1IyMVFqOGhTR0JSMll0VHZobDRsZkk3bFJ2dkd0enlhb181b1E3YjFDYVYtUVRselBhRlRYZkxJbVREZS0xQlZIc0s0MTN4SkQtNVA0aE5ZcjQwcnA5dTVLTXNRWEdLZVZmdVVpWDRHem9CMkJRQkRVQjVkZzhiaXZTNXBwbUl3WF84ZDh1ZEs5emgxLTJqWWkzVUpRRWpQcGh0cEhSRFNEUndEZGE3d05QYVpjd3VpRTJac3Q3VXE2VzZjQmlNdERhSU91TllJWkdfR3ZiM2hxbFdUcXMzcGRBMnVnZXlUNWxyRHlzSGN5Um05UTVYOVEwc0xYcUJzdnhFRXp4MDNodkhRVEczY1kxdkdid0drUk4zV3dMVkFJRlBWMmFKSVZ5VHBtalBkWHMtNnlxcEFQcURlZ1V5NnFrcndveEM3MXE1QkJhMm1iM3JnMXNLUTdwWHExd2dwWS15VGJkc3otUk5XcV9ITEdGY3dOaHVFemxnSkNB?oc=5)
 
@@ -88,6 +88,36 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXllR1JMZkd3YS1LcEhfbVdqRDlRelJTdnBtZnhMS2VFcGJMX2R2VEttZVE2eUlJVU9RT2llZF95OEkwcWhvT3IxYk9EYmkwT1NpWUlvcFpsZUR0YUh2RkpJYWtlSFpzaXhMbXBlUzdBbXBnU0xuUnBSSTFhUjZadnJIV1NPMFktWXNLS19xemMyVy04TWktNnZsSlhHLS12MEZxMFJpakljcTJsOUZTbTYxQkZaYkpfd1E?oc=5)
+
+---
+
+### [أمل جديد لمرضى خشونة المفاصل.. مركب دوائي يحمي الغضاريف - جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxONTdoR0JHbWpBOVRvR3RWXzhZSXVkZU5MTHFtYkY3SlNOTFNfcTVYTG5HdWRWSVZvUTdKQzFyUWlEczZJemdxdFpZbWJULVpTb1hQS0N6Rl85OG5mcnBnTUdvMlZ0US1INGR1bGRzNi1ET0dlaFVvQ1d0UWFWSXcwUVZNQjRzUXQ5VXYzMTJRcFBxd1Q1bENHQlA0dk0wdGJRMDRvdDRWaVpJbTFtOFEybkJqQ0NGcGUzVTM2ZW14SGhJNjVuT1A5blk4cTRUM2JUNFhQNzNhTjR0ckJWdVRrbWRveDdPSUM5b1ZBZU0tbDRsbXloWEU2cjEtUWk3akhZTTlkVU5lTzdaX25NQjY2TFdzb1Fxa2d0d1VFRnZxRjBYYk0takRwMlBUOVBlUFc1dTVQSnRwWEFtUU5JdDZUc1Qzbi0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxONTdoR0JHbWpBOVRvR3RWXzhZSXVkZU5MTHFtYkY3SlNOTFNfcTVYTG5HdWRWSVZvUTdKQzFyUWlEczZJemdxdFpZbWJULVpTb1hQS0N6Rl85OG5mcnBnTUdvMlZ0US1INGR1bGRzNi1ET0dlaFVvQ1d0UWFWSXcwUVZNQjRzUXQ5VXYzMTJRcFBxd1Q1bENHQlA0dk0wdGJRMDRvdDRWaVpJbTFtOFEybkJqQ0NGcGUzVTM2ZW14SGhJNjVuT1A5blk4cTRUM2JUNFhQNzNhTjR0ckJWdVRrbWRveDdPSUM5b1ZBZU0tbDRsbXloWEU2cjEtUWk3akhZTTlkVU5lTzdaX25NQjY2TFdzb1Fxa2d0d1VFRnZxRjBYYk0takRwMlBUOVBlUFc1dTVQSnRwWEFtUU5JdDZUc1Qzbi0?oc=5)
+
+---
+
+### [دواء تجريبي يفتح آفاقاً جديدة للحد من تآكل الغضاريف وعلاج خشونة المفاصل](https://news.google.com/rss/articles/CBMi9ANBVV95cUxOYnhMbi1CNlZYbThULXlpYm1zeHdQdE13YWQyOE52dlkxWXp2dGo0cGRiZ3dobVJwcVFYYlhvZVVJSGlVbnAxSmMzWHo1dTZieXlhLS05cDhsNllkRm9DR2FacEcwTHpPSFJVMWI5YXhQSG5NazVrc2c5eHpIaTJiVlJfN3ZLdkpPTHdxMERHZG5oUlVmZ0VJbzV4Z1dvTUtMZF84bWtudnN1Ukt5ajBGcTZPd0hSaDZ5MU9QWFc2NW9UbU5yMTJsamswZk1Ya1RHcXV2WTdRNmZYQVhjNW5ueGl1Sjg1aGIwVGFIbExLSXpqaXZlTHNIM2VqeEJHajVkR1dzeVAyYUh5bFNkMktwZHo1b3VWZnRjQVN6SkdYcllGTGFCUndCMjdqQjNpeWV1bTJYQmtDQ2hwUDVNb2dqcmg3MHAybEVTT3lyUzJoRjdjN1ExR1dPMEh0MWxGX2lVZ3lCek9OUUsxYVJSaVBYNC1pdm5aMGVoNV85YVVaWUJSR3ozWUxoMW9GeUMtSjZXRmg2dGFjbkpySFVXYUdEN1hrNmRyMDlCMWV4WkdkdVpHcEc4eldIMDZ0WjlDOHhFckFfVlByVkJXM2YzSEpqN1R6UUc2ZTNSUnRLanRiaFBSdUZlbU5PWFkzUFVxbnZIRThUcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [المعلومة](https://news.google.com/rss/articles/CBMi9ANBVV95cUxOYnhMbi1CNlZYbThULXlpYm1zeHdQdE13YWQyOE52dlkxWXp2dGo0cGRiZ3dobVJwcVFYYlhvZVVJSGlVbnAxSmMzWHo1dTZieXlhLS05cDhsNllkRm9DR2FacEcwTHpPSFJVMWI5YXhQSG5NazVrc2c5eHpIaTJiVlJfN3ZLdkpPTHdxMERHZG5oUlVmZ0VJbzV4Z1dvTUtMZF84bWtudnN1Ukt5ajBGcTZPd0hSaDZ5MU9QWFc2NW9UbU5yMTJsamswZk1Ya1RHcXV2WTdRNmZYQVhjNW5ueGl1Sjg1aGIwVGFIbExLSXpqaXZlTHNIM2VqeEJHajVkR1dzeVAyYUh5bFNkMktwZHo1b3VWZnRjQVN6SkdYcllGTGFCUndCMjdqQjNpeWV1bTJYQmtDQ2hwUDVNb2dqcmg3MHAybEVTT3lyUzJoRjdjN1ExR1dPMEh0MWxGX2lVZ3lCek9OUUsxYVJSaVBYNC1pdm5aMGVoNV85YVVaWUJSR3ozWUxoMW9GeUMtSjZXRmg2dGFjbkpySFVXYUdEN1hrNmRyMDlCMWV4WkdkdVpHcEc4eldIMDZ0WjlDOHhFckFfVlByVkJXM2YzSEpqN1R6UUc2ZTNSUnRLanRiaFBSdUZlbU5PWFkzUFVxbnZIRThUcw?oc=5)
+
+---
+
+### [هل تنتهي معاناة خشونة المفاصل؟ علاج واعد - بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkYkJrMV9LU0hoMjI0RWxyalZUYndVV1BMN2xmbndkWFl2N3owNEJWeWJxNWtSc3E4VzBwaUFjeWMzYXI4cVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkYkJrMV9LU0hoMjI0RWxyalZUYndVV1BMN2xmbndkWFl2N3owNEJWeWJxNWtSc3E4VzBwaUFjeWMzYXI4cVE?oc=5)
 
 ---
 

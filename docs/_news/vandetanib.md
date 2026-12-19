@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Vandetanib؟">
-يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>Vandetanib</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Vandetanib</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (22)
+## أخبار ذات صلة (23)
 
 ### [الذكاء الاصطناعي يرصد سرطان الكلى قبل ظهور أعراضه - أخبار 24](https://news.google.com/rss/articles/CBMiswNBVV95cUxPd3VzclBLQTRnQWU2cU9JS1YtZG9rLXJyZGZESTRIOWJOdFM2TnJGcE9LZzliMy1tRjlwdFVDT1MzalltUVZVQ2xsQTNIbUxPUmlyVFJKTVd3dGhRdWFlU3JKQWRkUTNIRXlfSlFMOUN2SE5fQ1hQdWR5bjd6bl9IZlRBb2Q5RGQyNjV5MkxiOExDUV9ma214a19hY1Q2eG5LVWJxZnVBdWRGSmpvdTc4MTBZUk1uQkNibEYxa0wyNE9LNnpyd0N2cGdzZTlSc3lNZzdwbzlmMzBRNjQ2d21WME80cFBfdnhkN1ZZWkpJT0Q0azNOVjhyV044TmlGamJybTRBRi1zUXlsYngzbHVWNGtGR2o3T3N6SldsNm1Sb2JaQXBMRWVGMFFEc2JvRENUOXE0cFI2UnZNUl9TRzhJRDEyRkdyWmt5emI4QXJTMFpmWjhCaW82NUZTdWt3VFB4Z1NpT2FhUE5YdGdwLVB5OXlCTktESDNhWFJLUzgwZUtPckRBUzR1ZUh1Mjh6UXo5N3E1MG01VmZZTnRRYVFteU5IRkYyZjZKQVhrN0RpMHl4VDA?oc=5)
 
@@ -81,6 +81,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
 
 المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSUpYSmpXNXhDQnFza1hPVHgzQzR4LWRoNHBvOUpEM09scnZZdjd5MzF2YWZKZ3l2eG5TakhVNlc4OTFJUEZEbUZBcG91VVdUaVNpaXZVVmljVGNzbms2YnQtLWdQblRlUlZ4Zl9rYUZSQjZYMEMxUnVHT3B2aHJ0Z3VmazVPS1JhOXpCQ0g5Ny1zVG50WmtfN2dybTd2MkJGMUd1VnhFVHlaVEpMLW0zNXc1UExwTWtYYkpFcy1CNWI2YU44YzE0WHpaMkxXelBUVmVRNlBmQ2U2c2xOeWVWZmpnc1JFTGlYdllCSVZOYm85Qkg4SHdhUzB3UFpkcFd4Tkl1bjJBRktXeFdSbnBYaGk0clhKZVdjSGZWQzFKWmJJVzB0SV94WDR3SVBwZ0xqTUxqTVRkMnE2YmVLV3ExVQ?oc=5)
+
+---
+
+### [ذهبت فتاة تبلغ من العمر 17 عامًا إلى الطبيب بسبب وجود دم في بولها، وصُدمت عندما اكتشفت أنها مصابة بنوع نادر من سرطان الكلى.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVd2NXlaZk5hX2l0bWExNlJ3X2hUNEpfTnlJeURJNGd1TG10VkZDZU5qRkhoRFRrekdnbGZZQVo5YVF3c2hZY0Y2YWgzelRIRk4yaUczS3pLMFhCSGJPMmtUczBLVDI1TkxZMExjeHZlbUstMGpzZ2lfWHJLUm9HZDU5TXNYMmZmbXZpVGJLNGZ1VzBzeEs3R2ZMNVdhVi1WeUFCaTZMM3hlSG8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
+
+<span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVd2NXlaZk5hX2l0bWExNlJ3X2hUNEpfTnlJeURJNGd1TG10VkZDZU5qRkhoRFRrekdnbGZZQVo5YVF3c2hZY0Y2YWgzelRIRk4yaUczS3pLMFhCSGJPMmtUczBLVDI1TkxZMExjeHZlbUstMGpzZ2lfWHJLUm9HZDU5TXNYMmZmbXZpVGJLNGZ1VzBzeEs3R2ZMNVdhVi1WeUFCaTZMM3hlSG8?oc=5)
 
 ---
 

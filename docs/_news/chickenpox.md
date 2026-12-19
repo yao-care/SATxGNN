@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن جدري الماء (chickenpox)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن جدري الماء (chickenpox). 2 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن جدري الماء (chickenpox). 3 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن جدري الماء (chickenpox)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ جدري الماء (chickenpox)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>جدري الماء (chickenpox)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>جدري الماء (chickenpox)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-10
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [السويد تدرج لقاح جدري الماء ضمن برنامج التطعيم الوطني للأطفال - موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rNHNLTVhRZzdfc1FWUHJzc21kb29Pd005SEhxbkdvX05rVC1zREZHTWxMQ3g0U3U0d01FSUR6STNZNVNFcTE5eWl2LU03dW9j?oc=5)
+
+2026-12-15
+
+المصدر: [موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rNHNLTVhRZzdfc1FWUHJzc21kb29Pd005SEhxbkdvX05rVC1zREZHTWxMQ3g0U3U0d01FSUR6STNZNVNFcTE5eWl2LU03dW9j?oc=5)
+
+---
 
 ### [جدري الماء عند البالغين: لا تتهاون.](https://news.google.com/rss/articles/CBMic0FVX3lxTE83d2pGd3dEWjcxUUd3cURRV09kOXY4V1p1Y0NIeUdoTmhOQmZUQXJnNF83ZThNV21ibmZTTkl6cjNyajJ0QUN3cW15VTFxYWlYaEhOSjI2OUo4QXN0S0VULWRjZnFyUG9DNk9ISE1hdE1OZE0?oc=5)
 

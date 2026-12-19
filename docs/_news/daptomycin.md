@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Daptomycin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Daptomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Daptomycin؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Daptomycin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Daptomycin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,47 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/daptomycin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (15)
+
+### [لمرضى النقرس.. الممنوع والمسموح به من الطعام لصحة أفضل](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [فيتو](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
+
+---
+
+### [أمل جديد لمرضى خشونة المفاصل.. مركب دوائي يحمي الغضاريف - جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxONTdoR0JHbWpBOVRvR3RWXzhZSXVkZU5MTHFtYkY3SlNOTFNfcTVYTG5HdWRWSVZvUTdKQzFyUWlEczZJemdxdFpZbWJULVpTb1hQS0N6Rl85OG5mcnBnTUdvMlZ0US1INGR1bGRzNi1ET0dlaFVvQ1d0UWFWSXcwUVZNQjRzUXQ5VXYzMTJRcFBxd1Q1bENHQlA0dk0wdGJRMDRvdDRWaVpJbTFtOFEybkJqQ0NGcGUzVTM2ZW14SGhJNjVuT1A5blk4cTRUM2JUNFhQNzNhTjR0ckJWdVRrbWRveDdPSUM5b1ZBZU0tbDRsbXloWEU2cjEtUWk3akhZTTlkVU5lTzdaX25NQjY2TFdzb1Fxa2d0d1VFRnZxRjBYYk0takRwMlBUOVBlUFc1dTVQSnRwWEFtUU5JdDZUc1Qzbi0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxONTdoR0JHbWpBOVRvR3RWXzhZSXVkZU5MTHFtYkY3SlNOTFNfcTVYTG5HdWRWSVZvUTdKQzFyUWlEczZJemdxdFpZbWJULVpTb1hQS0N6Rl85OG5mcnBnTUdvMlZ0US1INGR1bGRzNi1ET0dlaFVvQ1d0UWFWSXcwUVZNQjRzUXQ5VXYzMTJRcFBxd1Q1bENHQlA0dk0wdGJRMDRvdDRWaVpJbTFtOFEybkJqQ0NGcGUzVTM2ZW14SGhJNjVuT1A5blk4cTRUM2JUNFhQNzNhTjR0ckJWdVRrbWRveDdPSUM5b1ZBZU0tbDRsbXloWEU2cjEtUWk3akhZTTlkVU5lTzdaX25NQjY2TFdzb1Fxa2d0d1VFRnZxRjBYYk0takRwMlBUOVBlUFc1dTVQSnRwWEFtUU5JdDZUc1Qzbi0?oc=5)
+
+---
+
+### [دواء تجريبي يفتح آفاقاً جديدة للحد من تآكل الغضاريف وعلاج خشونة المفاصل](https://news.google.com/rss/articles/CBMi9ANBVV95cUxOYnhMbi1CNlZYbThULXlpYm1zeHdQdE13YWQyOE52dlkxWXp2dGo0cGRiZ3dobVJwcVFYYlhvZVVJSGlVbnAxSmMzWHo1dTZieXlhLS05cDhsNllkRm9DR2FacEcwTHpPSFJVMWI5YXhQSG5NazVrc2c5eHpIaTJiVlJfN3ZLdkpPTHdxMERHZG5oUlVmZ0VJbzV4Z1dvTUtMZF84bWtudnN1Ukt5ajBGcTZPd0hSaDZ5MU9QWFc2NW9UbU5yMTJsamswZk1Ya1RHcXV2WTdRNmZYQVhjNW5ueGl1Sjg1aGIwVGFIbExLSXpqaXZlTHNIM2VqeEJHajVkR1dzeVAyYUh5bFNkMktwZHo1b3VWZnRjQVN6SkdYcllGTGFCUndCMjdqQjNpeWV1bTJYQmtDQ2hwUDVNb2dqcmg3MHAybEVTT3lyUzJoRjdjN1ExR1dPMEh0MWxGX2lVZ3lCek9OUUsxYVJSaVBYNC1pdm5aMGVoNV85YVVaWUJSR3ozWUxoMW9GeUMtSjZXRmg2dGFjbkpySFVXYUdEN1hrNmRyMDlCMWV4WkdkdVpHcEc4eldIMDZ0WjlDOHhFckFfVlByVkJXM2YzSEpqN1R6UUc2ZTNSUnRLanRiaFBSdUZlbU5PWFkzUFVxbnZIRThUcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [المعلومة](https://news.google.com/rss/articles/CBMi9ANBVV95cUxOYnhMbi1CNlZYbThULXlpYm1zeHdQdE13YWQyOE52dlkxWXp2dGo0cGRiZ3dobVJwcVFYYlhvZVVJSGlVbnAxSmMzWHo1dTZieXlhLS05cDhsNllkRm9DR2FacEcwTHpPSFJVMWI5YXhQSG5NazVrc2c5eHpIaTJiVlJfN3ZLdkpPTHdxMERHZG5oUlVmZ0VJbzV4Z1dvTUtMZF84bWtudnN1Ukt5ajBGcTZPd0hSaDZ5MU9QWFc2NW9UbU5yMTJsamswZk1Ya1RHcXV2WTdRNmZYQVhjNW5ueGl1Sjg1aGIwVGFIbExLSXpqaXZlTHNIM2VqeEJHajVkR1dzeVAyYUh5bFNkMktwZHo1b3VWZnRjQVN6SkdYcllGTGFCUndCMjdqQjNpeWV1bTJYQmtDQ2hwUDVNb2dqcmg3MHAybEVTT3lyUzJoRjdjN1ExR1dPMEh0MWxGX2lVZ3lCek9OUUsxYVJSaVBYNC1pdm5aMGVoNV85YVVaWUJSR3ozWUxoMW9GeUMtSjZXRmg2dGFjbkpySFVXYUdEN1hrNmRyMDlCMWV4WkdkdVpHcEc4eldIMDZ0WjlDOHhFckFfVlByVkJXM2YzSEpqN1R6UUc2ZTNSUnRLanRiaFBSdUZlbU5PWFkzUFVxbnZIRThUcw?oc=5)
+
+---
+
+### [هل تنتهي معاناة خشونة المفاصل؟ علاج واعد - بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkYkJrMV9LU0hoMjI0RWxyalZUYndVV1BMN2xmbndkWFl2N3owNEJWeWJxNWtSc3E4VzBwaUFjeWMzYXI4cVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkYkJrMV9LU0hoMjI0RWxyalZUYndVV1BMN2xmbndkWFl2N3owNEJWeWJxNWtSc3E4VzBwaUFjeWMzYXI4cVE?oc=5)
+
+---
 
 ### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة استخدام أدوية غير خاضعة للرقابة.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
 

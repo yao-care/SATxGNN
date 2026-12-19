@@ -39,12 +39,12 @@
     {
       "url": "/news/acetylcysteine/",
       "title": "أخبار عن Acetylcysteine",
-      "count": 2
+      "count": 7
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "أخبار عن جفاف العين (dry eye syndrome)",
-      "count": 2
+      "count": 7
     }
   ],
   "/drugs/acyclovir/": [
@@ -111,12 +111,24 @@
     {
       "url": "/news/allopurinol/",
       "title": "أخبار عن Allopurinol",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 8
+      "count": 9
+    }
+  ],
+  "/drugs/alprostadil/": [
+    {
+      "url": "/news/alprostadil/",
+      "title": "أخبار عن Alprostadil",
+      "count": 1
+    },
+    {
+      "url": "/news/heart-septal-defect/",
+      "title": "أخبار عن ثقب في القلب (heart septal defect)",
+      "count": 1
     }
   ],
   "/drugs/amikacin/": [
@@ -152,12 +164,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "أخبار عن Amiodarone",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -282,12 +294,12 @@
     {
       "url": "/news/articaine/",
       "title": "أخبار عن Articaine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/atorvastatin/": [
@@ -306,12 +318,12 @@
     {
       "url": "/news/atosiban/",
       "title": "أخبار عن Atosiban",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     }
   ],
   "/drugs/avatrombopag/": [
@@ -324,6 +336,18 @@
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "أخبار عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis)",
       "count": 1
+    }
+  ],
+  "/drugs/azathioprine/": [
+    {
+      "url": "/news/azathioprine/",
+      "title": "أخبار عن Azathioprine",
+      "count": 3
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 3
     }
   ],
   "/drugs/azithromycin/": [
@@ -448,12 +472,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "أخبار عن Bimatoprost",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     },
     {
       "url": "/news/genetic-alopecia/",
@@ -489,12 +513,12 @@
     {
       "url": "/news/bosentan/",
       "title": "أخبار عن Bosentan",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -672,12 +696,12 @@
     {
       "url": "/news/carbocisteine/",
       "title": "أخبار عن Carbocisteine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/carfilzomib/": [
@@ -720,12 +744,12 @@
     {
       "url": "/news/cefoperazone/",
       "title": "أخبار عن Cefoperazone",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -742,6 +766,11 @@
     {
       "url": "/news/cefpodoxime/",
       "title": "أخبار عن Cefpodoxime",
+      "count": 6
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
       "count": 3
     },
     {
@@ -971,12 +1000,17 @@
     {
       "url": "/news/clopidogrel/",
       "title": "أخبار عن Clopidogrel",
-      "count": 30
+      "count": 33
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1022,12 +1056,12 @@
     {
       "url": "/news/colchicine/",
       "title": "أخبار عن Colchicine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 8
+      "count": 9
     }
   ],
   "/drugs/cyclopentolate/": [
@@ -1046,7 +1080,7 @@
     {
       "url": "/news/cyclosporine/",
       "title": "أخبار عن Cyclosporine",
-      "count": 12
+      "count": 17
     },
     {
       "url": "/news/arthritis/",
@@ -1054,14 +1088,14 @@
       "count": 8
     },
     {
+      "url": "/news/dry-eye-syndrome/",
+      "title": "أخبار عن جفاف العين (dry eye syndrome)",
+      "count": 7
+    },
+    {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
       "count": 3
-    },
-    {
-      "url": "/news/dry-eye-syndrome/",
-      "title": "أخبار عن جفاف العين (dry eye syndrome)",
-      "count": 2
     }
   ],
   "/drugs/cytarabine/": [
@@ -1136,12 +1170,17 @@
     {
       "url": "/news/daptomycin/",
       "title": "أخبار عن Daptomycin",
-      "count": 11
+      "count": 15
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 8
+      "count": 9
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1392,7 +1431,7 @@
     {
       "url": "/news/dobutamine/",
       "title": "أخبار عن Dobutamine",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1401,8 +1440,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     }
   ],
   "/drugs/docetaxel/": [
@@ -1469,12 +1508,12 @@
     {
       "url": "/news/dorzolamide/",
       "title": "أخبار عن Dorzolamide",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     },
     {
       "url": "/news/respiratory-failure/",
@@ -1834,7 +1873,7 @@
     {
       "url": "/news/famciclovir/",
       "title": "أخبار عن Famciclovir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -1844,7 +1883,7 @@
     {
       "url": "/news/chickenpox/",
       "title": "أخبار عن جدري الماء (chickenpox)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/felbinac/": [
@@ -2128,8 +2167,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2286,12 +2325,12 @@
     {
       "url": "/news/hymecromone/",
       "title": "أخبار عن Hymecromone",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/type-1-diabetes-mellitus/",
@@ -2400,6 +2439,11 @@
     {
       "url": "/news/iodixanol/",
       "title": "أخبار عن Iodixanol",
+      "count": 6
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
       "count": 3
     },
     {
@@ -2424,12 +2468,17 @@
     {
       "url": "/news/iopromide/",
       "title": "أخبار عن Iopromide",
-      "count": 24
+      "count": 29
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2441,12 +2490,17 @@
     {
       "url": "/news/ioversol/",
       "title": "أخبار عن Ioversol",
-      "count": 24
+      "count": 29
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2536,6 +2590,18 @@
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "أخبار عن الوسواس القهري (obsessive-compulsive disorder)",
       "count": 2
+    }
+  ],
+  "/drugs/lactulose/": [
+    {
+      "url": "/news/lactulose/",
+      "title": "أخبار عن Lactulose",
+      "count": 5
+    },
+    {
+      "url": "/news/nephrolithiasis/",
+      "title": "أخبار عن حصوات الكلى (nephrolithiasis)",
+      "count": 5
     }
   ],
   "/drugs/lamivudine/": [
@@ -2646,16 +2712,16 @@
     {
       "url": "/news/lifitegrast/",
       "title": "أخبار عن Lifitegrast",
-      "count": 4
-    },
-    {
-      "url": "/news/diabetic-retinopathy/",
-      "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
-      "count": 2
+      "count": 9
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "أخبار عن جفاف العين (dry eye syndrome)",
+      "count": 7
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)",
       "count": 2
     }
   ],
@@ -2798,6 +2864,11 @@
     {
       "url": "/news/mesalazine/",
       "title": "أخبار عن Mesalazine",
+      "count": 6
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
       "count": 3
     },
     {
@@ -2904,7 +2975,7 @@
     {
       "url": "/news/milrinone/",
       "title": "أخبار عن Milrinone",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2913,20 +2984,20 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     }
   ],
   "/drugs/minoxidil/": [
     {
       "url": "/news/minoxidil/",
       "title": "أخبار عن Minoxidil",
-      "count": 26
+      "count": 28
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     },
     {
       "url": "/news/hypertension/",
@@ -3003,12 +3074,12 @@
     {
       "url": "/news/moxonidine/",
       "title": "أخبار عن Moxonidine",
-      "count": 25
+      "count": 27
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     },
     {
       "url": "/news/hypertension/",
@@ -3090,17 +3161,22 @@
     {
       "url": "/news/nicorandil/",
       "title": "أخبار عن Nicorandil",
-      "count": 25
+      "count": 30
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     },
     {
       "url": "/news/benign-prostatic-hyperplasia/",
       "title": "أخبار عن تضخم البروستاتا (benign prostatic hyperplasia)",
       "count": 4
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 3
     }
   ],
   "/drugs/nilotinib/": [
@@ -3131,12 +3207,12 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "أخبار عن Nitrofurantoin",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3162,8 +3238,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     },
     {
       "url": "/news/benign-prostatic-hyperplasia/",
@@ -3435,12 +3511,12 @@
     {
       "url": "/news/povidone/",
       "title": "أخبار عن Povidone",
-      "count": 2
+      "count": 7
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "أخبار عن جفاف العين (dry eye syndrome)",
-      "count": 2
+      "count": 7
     }
   ],
   "/drugs/pramipexole/": [
@@ -3790,19 +3866,19 @@
   ],
   "/drugs/rivaroxaban/": [
     {
+      "url": "/news/rivaroxaban/",
+      "title": "أخبار عن Rivaroxaban",
+      "count": 13
+    },
+    {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن عدوى فيروس نقص المناعة البشرية (hiv infectious disease)",
       "count": 13
     },
     {
-      "url": "/news/rivaroxaban/",
-      "title": "أخبار عن Rivaroxaban",
-      "count": 12
-    },
-    {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3889,12 +3965,12 @@
     {
       "url": "/news/roxadustat/",
       "title": "أخبار عن Roxadustat",
-      "count": 2
+      "count": 7
     },
     {
       "url": "/news/dry-eye-syndrome/",
       "title": "أخبار عن جفاف العين (dry eye syndrome)",
-      "count": 2
+      "count": 7
     }
   ],
   "/drugs/roxithromycin/": [
@@ -3971,12 +4047,12 @@
     {
       "url": "/news/sennosides/",
       "title": "أخبار عن Sennosides",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     }
   ],
   "/drugs/serine/": [
@@ -4105,6 +4181,18 @@
       "count": 4
     }
   ],
+  "/drugs/sulfasalazine/": [
+    {
+      "url": "/news/sulfasalazine/",
+      "title": "أخبار عن Sulfasalazine",
+      "count": 3
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 3
+    }
+  ],
   "/drugs/sulpiride/": [
     {
       "url": "/news/sulpiride/",
@@ -4121,12 +4209,12 @@
     {
       "url": "/news/tamsulosin/",
       "title": "أخبار عن Tamsulosin",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     }
   ],
   "/drugs/tazarotene/": [
@@ -4215,12 +4303,12 @@
     {
       "url": "/news/tenoxicam/",
       "title": "أخبار عن Tenoxicam",
-      "count": 21
+      "count": 23
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     }
   ],
   "/drugs/terazosin/": [
@@ -4236,8 +4324,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     },
     {
       "url": "/news/hypertension/",
@@ -4385,6 +4473,18 @@
       "url": "/news/ovarian-cancer/",
       "title": "أخبار عن سرطان المبيض (ovarian cancer)",
       "count": 6
+    }
+  ],
+  "/drugs/tretinoin/": [
+    {
+      "url": "/news/tretinoin/",
+      "title": "أخبار عن Tretinoin",
+      "count": 3
+    },
+    {
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 3
     }
   ],
   "/drugs/triamcinolone/": [
@@ -4557,19 +4657,19 @@
     {
       "url": "/news/vandetanib/",
       "title": "أخبار عن Vandetanib",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/renal-carcinoma/",
       "title": "أخبار عن سرطان الكلى (renal carcinoma)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/varenicline/": [
     {
       "url": "/news/varenicline/",
       "title": "أخبار عن Varenicline",
-      "count": 48
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4578,8 +4678,8 @@
     },
     {
       "url": "/news/alopecia/",
-      "title": "أخبار عن تساقط الشعر (alopecia)",
-      "count": 21
+      "title": "أخبار عن الثعلبة (alopecia)",
+      "count": 23
     }
   ],
   "/drugs/velpatasvir/": [
