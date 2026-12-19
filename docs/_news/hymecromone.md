@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Hymecromone. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/hymecromone/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Hymecromone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hymecromone؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/hymecromone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (13)
+
+### [«الموت في السرير».. متلازمة نادرة تهدد مرضى السكري من النوع الأول أثناء النوم - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeG1TcGVRSC1Vd3JqWTlQNU9LdkZ1dEpTX1ptcm4xVmdmRl9iUzFzTEtvWG9QR05PUkEyVzdtWEY5Tm92N3VFeWhTS09iaXZfbHluZE53bWtJcFA4R1BtekQ1V29RRWNDMHlUaE9EMWRVal83ekhfalpuTDM1VHdJSEhLZEdjU1VYS29zNGt1Y0prUVc3LWFJT2YyWTNlNE4zUFhTYUhwNFA3LTlLRFhJZE00UVRZUUoyQ0dSaXpnMDNfYXh3SmwxeWtJTnpEcmFpRVNVa04tSkJPdnR6SnRza2NteFR0Q1FPZUh2ajVpVnlRWncwMXRfeWxqOHlOZUs3RkpLRllwRWJLTzEwdnVJUVJZQzhzenIzMEtyY1hSbl9Pa1BfYWtXcTktanJndFNWZWJNcUlwUVZRTFdueC1GMjlBZXcwOGNDdS1yUldpaHIxSXhMWVFYd0hkX3U1TnFFZHZPLUluczBVZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeG1TcGVRSC1Vd3JqWTlQNU9LdkZ1dEpTX1ptcm4xVmdmRl9iUzFzTEtvWG9QR05PUkEyVzdtWEY5Tm92N3VFeWhTS09iaXZfbHluZE53bWtJcFA4R1BtekQ1V29RRWNDMHlUaE9EMWRVal83ekhfalpuTDM1VHdJSEhLZEdjU1VYS29zNGt1Y0prUVc3LWFJT2YyWTNlNE4zUFhTYUhwNFA3LTlLRFhJZE00UVRZUUoyQ0dSaXpnMDNfYXh3SmwxeWtJTnpEcmFpRVNVa04tSkJPdnR6SnRza2NteFR0Q1FPZUh2ajVpVnlRWncwMXRfeWxqOHlOZUs3RkpLRllwRWJLTzEwdnVJUVJZQzhzenIzMEtyY1hSbl9Pa1BfYWtXcTktanJndFNWZWJNcUlwUVZRTFdueC1GMjlBZXcwOGNDdS1yUldpaHIxSXhMWVFYd0hkX3U1TnFFZHZPLUluczBVZw?oc=5)
+
+---
 
 ### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة استخدام أدوية غير خاضعة للرقابة.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
 

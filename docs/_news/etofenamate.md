@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Etofenamate. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/etofenamate/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Etofenamate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Etofenamate؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Etofenamate</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Etofenamate</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/etofenamate/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [علماء كامبريدج يبتكرون «جلاً ذكياً» يطلق أدوية التهاب المفاصل بدقة - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ2k2MC1wNFc3MXRWUlh0MWpSVUN2VU9xQXpyeHJUOGdoNGdjakMzd2pyRzJBbkgtMXVldk5xNTBOREpLYUpucWUwRWpVM0E5NkNaTmhVNGpncWRBWTh5SFMzUENsRU9UaDg3V0c2d2wzOVJjTHpvaFpJZGVEY0hRQXFsY3JyZEVuYmVTYzBjcXNKYzdCUWtGbTd2dkpVZ05udWJseWI2c2NzcFJCMXNha2s4d0dvYTR4T1I4TDBoSUNCclhjeHVmNnFEMU1YYktqM0VuVmRHSmN0a2k3b3B4N1VHbEdTNERJbjFPVUFDUklQcTA1ZGdfLVdPX0hlLXlvbWJqTGdRVzNQQzh1emRxT05vQU1vNDZ5RG13Sm5RZUs0U2NUQ3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ2k2MC1wNFc3MXRWUlh0MWpSVUN2VU9xQXpyeHJUOGdoNGdjakMzd2pyRzJBbkgtMXVldk5xNTBOREpLYUpucWUwRWpVM0E5NkNaTmhVNGpncWRBWTh5SFMzUENsRU9UaDg3V0c2d2wzOVJjTHpvaFpJZGVEY0hRQXFsY3JyZEVuYmVTYzBjcXNKYzdCUWtGbTd2dkpVZ05udWJseWI2c2NzcFJCMXNha2s4d0dvYTR4T1I4TDBoSUNCclhjeHVmNnFEMU1YYktqM0VuVmRHSmN0a2k3b3B4N1VHbEdTNERJbjFPVUFDUklQcTA1ZGdfLVdPX0hlLXlvbWJqTGdRVzNQQzh1emRxT05vQU1vNDZ5RG13Sm5RZUs0U2NUQ3c?oc=5)
+
+---
 
 ### [الروماتيزم في سن الطفولة.. أعراض مبكرة ومضاعفات قد تهدد نمو الأطفال - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sYXY0NXJlNzhnc0Q3ZWJ2VEN1M0lZNFk1bkgzdk10TWlPM1JKTnloQUFtTlZrWTh5QllpV0lJUy1Kc2w1OUVHTzBSNm83ODZFUDJqMjFn?oc=5)
 

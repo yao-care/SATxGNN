@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Trabectedin. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/trabectedin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Trabectedin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Trabectedin؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Trabectedin</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Trabectedin</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,37 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/trabectedin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (6)
+
+### [سكر شائع قد يساعد سرطان المبيض على الانتشار... دراسة تكشف التفاصيل - الشرق الأوسط](https://news.google.com/rss/articles/CBMilwRBVV95cUxQNG9feWVvNXNUcEZPLXI0WF9zU29lWUFKNlBieWJqZ2ZEQTQ5S18xSkJWRjNDYWh1WHd6dmhJSDBISXpUdUNzbnQxNWp4X2c1M1M0eG82a3daaTVvMFVLa203U3Y0ZVZpZHFNNC12UFdNLUpmdUMxLWdabVFCSDRYd0NpaVRPeVUxUzFBaUNtMnFlRUY2RmJoOFRJVjVKeWhaX0Q5SWxJbk1lZENFU21pbEVWb3htY0FzT3BsQXhNenN6d2cwSDQ5bUQ1ZEFCbndTeUFjaHNSNHdBd3Mzd1lTNVh6dFZGRzJ0NXg1SEF5RHd6LURxTUliWkdRdEZfQi01MEZCbmo4Q0JjdGFoRUtUUWZjUm5BNU5xRmkxRWtWLU9WTW5Pd2tybkJWSnBWSGQ3TlRrcEthemx2ZG9PTUZ3Unh6RjJiS1hhRXotZHVxVnJQWXhWc0lkWTBNUG52c0xDU1ZDamF3SU1wRzVRTHh2bENJTzVvRnNxQjJiTkFnRGVtM1U0Q0dfcVdmZndJLWEyR2ItOFBOQXNxT0xpTlJDRzAxYmtQTmxock9SdFdUdGRXZm43bWUzNml6Z09Jcl8wOHFyM1AwZUdTMVk1VEhuTWNKandnZ294SVpuMWhVX3kxcXEwemVTZVhkdV8tclNGMEVZenk1X3h4aXA0eE9qVmZQRU5Zc2ZlX3dNQnBFVlg3cW5LeGRZ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان المبيض</span>
+
+<span class="news-basis">الصلة: “سرطان المبيض” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMilwRBVV95cUxQNG9feWVvNXNUcEZPLXI0WF9zU29lWUFKNlBieWJqZ2ZEQTQ5S18xSkJWRjNDYWh1WHd6dmhJSDBISXpUdUNzbnQxNWp4X2c1M1M0eG82a3daaTVvMFVLa203U3Y0ZVZpZHFNNC12UFdNLUpmdUMxLWdabVFCSDRYd0NpaVRPeVUxUzFBaUNtMnFlRUY2RmJoOFRJVjVKeWhaX0Q5SWxJbk1lZENFU21pbEVWb3htY0FzT3BsQXhNenN6d2cwSDQ5bUQ1ZEFCbndTeUFjaHNSNHdBd3Mzd1lTNVh6dFZGRzJ0NXg1SEF5RHd6LURxTUliWkdRdEZfQi01MEZCbmo4Q0JjdGFoRUtUUWZjUm5BNU5xRmkxRWtWLU9WTW5Pd2tybkJWSnBWSGQ3TlRrcEthemx2ZG9PTUZ3Unh6RjJiS1hhRXotZHVxVnJQWXhWc0lkWTBNUG52c0xDU1ZDamF3SU1wRzVRTHh2bENJTzVvRnNxQjJiTkFnRGVtM1U0Q0dfcVdmZndJLWEyR2ItOFBOQXNxT0xpTlJDRzAxYmtQTmxock9SdFdUdGRXZm43bWUzNml6Z09Jcl8wOHFyM1AwZUdTMVk1VEhuTWNKandnZ294SVpuMWhVX3kxcXEwemVTZVhkdV8tclNGMEVZenk1X3h4aXA0eE9qVmZQRU5Zc2ZlX3dNQnBFVlg3cW5LeGRZ?oc=5)
+
+---
+
+### [باحثون: جزيء في الدم قد يساعد على الكشف المبكر عن سرطان المبيض - RADIO DIWAN FM](https://news.google.com/rss/articles/CBMimgRBVV95cUxNOGt3aEtucFJFUDBvaF80d3ZGZnh2Rm1qQnFHejhGVDNWQUg4a19xQXEzY3gxeG9GdlZqOXVXaGtDUlE1OGpFbkZhRlRlbHozZUdpT2lQc2stLVd0NU9ReHpVM1BVYVlZbXl3Q1ZMTlNkTWRvZjBCSEZWbU95QjRDYTNVbGFtbXpvRGxLUDZ2R3Z2enpUWDRzNFRQVmF4cXh3amlsUnZ3Yk5kNjY3dFE3bE54dGlac2w2Ump4dXc1NHp4Y0pJZWRJdm9pd1RFNHM0UFlJWDV2dV80aVBST0JaLTNlTHc5bk5PNGtvS3BlbVRfWjVZM1lLUWVLT0VCSXhjeTdiZUYyQ0x1SkFTb3R5WXY1Z3VhWHhiLUN4dGVHWllJWVBETlJVTHRwNXhuTF8xaklQUW81ZkxXMG5NblVtV0xxa2tYLWZoX0dOWnZMQk52UkxyTHE4VmYwbHBrN3lrMVc4aG10QWU2b1lCbGw5YnEyNVFDNHUwb210a0lUVzU2d1paWEhPZVNtenZBa3ZaMUVWUmxLcHlpQ3cwd2gtbXpxeHlXQ0lLLTdOWXg0d0NYLVJtM3Y3anVsY3N5NG1mRTdaWXlKbDk0TzNoSTVoTnJfWUNlTUo4U1dDT0ZGZno5YTRaRC04dkxiSUxWQnRxSXZabXhTakppRjNpenk3eW5lUzZuSFZtZDJlTFIzczVKVE1UOGYyVDB3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان المبيض</span>
+
+<span class="news-basis">الصلة: “سرطان المبيض” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [RADIO DIWAN FM](https://news.google.com/rss/articles/CBMimgRBVV95cUxNOGt3aEtucFJFUDBvaF80d3ZGZnh2Rm1qQnFHejhGVDNWQUg4a19xQXEzY3gxeG9GdlZqOXVXaGtDUlE1OGpFbkZhRlRlbHozZUdpT2lQc2stLVd0NU9ReHpVM1BVYVlZbXl3Q1ZMTlNkTWRvZjBCSEZWbU95QjRDYTNVbGFtbXpvRGxLUDZ2R3Z2enpUWDRzNFRQVmF4cXh3amlsUnZ3Yk5kNjY3dFE3bE54dGlac2w2Ump4dXc1NHp4Y0pJZWRJdm9pd1RFNHM0UFlJWDV2dV80aVBST0JaLTNlTHc5bk5PNGtvS3BlbVRfWjVZM1lLUWVLT0VCSXhjeTdiZUYyQ0x1SkFTb3R5WXY1Z3VhWHhiLUN4dGVHWllJWVBETlJVTHRwNXhuTF8xaklQUW81ZkxXMG5NblVtV0xxa2tYLWZoX0dOWnZMQk52UkxyTHE4VmYwbHBrN3lrMVc4aG10QWU2b1lCbGw5YnEyNVFDNHUwb210a0lUVzU2d1paWEhPZVNtenZBa3ZaMUVWUmxLcHlpQ3cwd2gtbXpxeHlXQ0lLLTdOWXg0d0NYLVJtM3Y3anVsY3N5NG1mRTdaWXlKbDk0TzNoSTVoTnJfWUNlTUo4U1dDT0ZGZno5YTRaRC04dkxiSUxWQnRxSXZabXhTakppRjNpenk3eW5lUzZuSFZtZDJlTFIzczVKVE1UOGYyVDB3?oc=5)
+
+---
+
+### [«الرضاعة الطبيعية» تحمي الأم من سرطان المبيض.. وتحديات تواجه الأمهات العاملات - جهات الإخبارية](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5obDRMLUV3aDRlQksxNXJfeUFLWXdfREpZcHFqU3pIY3BKQ2xJUnBLOEw3T3NQZlBaMmlXdDZwTTVMdnlPYmJ4VlVBSUhRdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان المبيض</span>
+
+<span class="news-basis">الصلة: “سرطان المبيض” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جهات الإخبارية](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5obDRMLUV3aDRlQksxNXJfeUFLWXdfREpZcHFqU3pIY3BKQ2xJUnBLOEw3T3NQZlBaMmlXdDZwTTVMdnlPYmJ4VlVBSUhRdw?oc=5)
+
+---
 
 ### [«الرضاعة الطبيعية» تحمي الأم من سرطان المبيض.. وتحديات تواجه الأمهات العاملات - جهات الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mUmlRQTNKcEpzSjZoOWwyLTg3eUl4akpNNmd5bmw5UDB6RTNSLWxrcHVFNW85MjRhdWdyb0EyVzNEbnNZV21ud003THowUmQ2SlRj?oc=5)
 

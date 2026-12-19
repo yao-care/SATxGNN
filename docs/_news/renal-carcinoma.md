@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن سرطان الكلى (renal carcinoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن سرطان الكلى (renal carcinoma). 18 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن سرطان الكلى (renal carcinoma). 22 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن سرطان الكلى (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان الكلى (renal carcinoma)؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>سرطان الكلى (renal carcinoma)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>سرطان الكلى (renal carcinoma)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,39 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (22)
+
+### [الذكاء الاصطناعي يرصد سرطان الكلى قبل ظهور أعراضه - أخبار 24](https://news.google.com/rss/articles/CBMiswNBVV95cUxPd3VzclBLQTRnQWU2cU9JS1YtZG9rLXJyZGZESTRIOWJOdFM2TnJGcE9LZzliMy1tRjlwdFVDT1MzalltUVZVQ2xsQTNIbUxPUmlyVFJKTVd3dGhRdWFlU3JKQWRkUTNIRXlfSlFMOUN2SE5fQ1hQdWR5bjd6bl9IZlRBb2Q5RGQyNjV5MkxiOExDUV9ma214a19hY1Q2eG5LVWJxZnVBdWRGSmpvdTc4MTBZUk1uQkNibEYxa0wyNE9LNnpyd0N2cGdzZTlSc3lNZzdwbzlmMzBRNjQ2d21WME80cFBfdnhkN1ZZWkpJT0Q0azNOVjhyV044TmlGamJybTRBRi1zUXlsYngzbHVWNGtGR2o3T3N6SldsNm1Sb2JaQXBMRWVGMFFEc2JvRENUOXE0cFI2UnZNUl9TRzhJRDEyRkdyWmt5emI4QXJTMFpmWjhCaW82NUZTdWt3VFB4Z1NpT2FhUE5YdGdwLVB5OXlCTktESDNhWFJLUzgwZUtPckRBUzR1ZUh1Mjh6UXo5N3E1MG01VmZZTnRRYVFteU5IRkYyZjZKQVhrN0RpMHl4VDA?oc=5)
+
+2026-12-18
+
+المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMiswNBVV95cUxPd3VzclBLQTRnQWU2cU9JS1YtZG9rLXJyZGZESTRIOWJOdFM2TnJGcE9LZzliMy1tRjlwdFVDT1MzalltUVZVQ2xsQTNIbUxPUmlyVFJKTVd3dGhRdWFlU3JKQWRkUTNIRXlfSlFMOUN2SE5fQ1hQdWR5bjd6bl9IZlRBb2Q5RGQyNjV5MkxiOExDUV9ma214a19hY1Q2eG5LVWJxZnVBdWRGSmpvdTc4MTBZUk1uQkNibEYxa0wyNE9LNnpyd0N2cGdzZTlSc3lNZzdwbzlmMzBRNjQ2d21WME80cFBfdnhkN1ZZWkpJT0Q0azNOVjhyV044TmlGamJybTRBRi1zUXlsYngzbHVWNGtGR2o3T3N6SldsNm1Sb2JaQXBMRWVGMFFEc2JvRENUOXE0cFI2UnZNUl9TRzhJRDEyRkdyWmt5emI4QXJTMFpmWjhCaW82NUZTdWt3VFB4Z1NpT2FhUE5YdGdwLVB5OXlCTktESDNhWFJLUzgwZUtPckRBUzR1ZUh1Mjh6UXo5N3E1MG01VmZZTnRRYVFteU5IRkYyZjZKQVhrN0RpMHl4VDA?oc=5)
+
+---
+
+### [دواء جديد يوقف تقدُّم سرطان الكلى - الشرق الأوسط](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNYXZsX21mazZVYy1MNEJnMGNrRzNTTmphT3d1MWFzNlBNcmpVRWxRUjR3MllvNWhKR3BuYW9aM2RwVGV0bUY3ZlhOMkIzRmttQ09wM01keWR5TzBxak9LMTR4VXpzWFNLVXN4VlFkVmVKWWg0ZjYyaW5UQ3IyUFpEalVtSTV5QWRjdlJaUTIydDJ0MGo0RktHTW9lV19yVXp2Z3VpTktxS2FrVkNsZU1MY1BJVVFQd0RZV0pWM2NSZ25qRXp5WmRVZjYtbHEycHdCcVp5LW5VMzBVU3FmUW4wQ0FXWEJFMmdiT3k0SlRDbXcwVEpZY2tGaDIzR3oxZ2pXbGZTY1dfbE8xTVFmMWFRTkI1dHo1YURIa1JfRHZFVDFlQTAyb2ZYTG5JLVZvSERHZ1BZcWJqWFhEME91aFZ6b2dDNEJzWVZa?oc=5)
+
+2026-12-18
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNYXZsX21mazZVYy1MNEJnMGNrRzNTTmphT3d1MWFzNlBNcmpVRWxRUjR3MllvNWhKR3BuYW9aM2RwVGV0bUY3ZlhOMkIzRmttQ09wM01keWR5TzBxak9LMTR4VXpzWFNLVXN4VlFkVmVKWWg0ZjYyaW5UQ3IyUFpEalVtSTV5QWRjdlJaUTIydDJ0MGo0RktHTW9lV19yVXp2Z3VpTktxS2FrVkNsZU1MY1BJVVFQd0RZV0pWM2NSZ25qRXp5WmRVZjYtbHEycHdCcVp5LW5VMzBVU3FmUW4wQ0FXWEJFMmdiT3k0SlRDbXcwVEpZY2tGaDIzR3oxZ2pXbGZTY1dfbE8xTVFmMWFRTkI1dHo1YURIa1JfRHZFVDFlQTAyb2ZYTG5JLVZvSERHZ1BZcWJqWFhEME91aFZ6b2dDNEJzWVZa?oc=5)
+
+---
+
+### [صحة وطب : أداة ذكاء اصطناعي فى بريطانيا تكشف عن 100% من حالات سرطان الكلى - نافذة على العالم](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pUG9tcTB2dkhKOWFtNW5wazZjQXNjTmc1NC01dDFoXzdOV0ZLNnN5X29kRTl5d2JHeXAxV3FXTDJyUVBLdVJ6ekFHeGxEOTBvUEHSAVdBVV95cUxOWmJ0b2JWRDZVa2V2WDd6U0FFZjJxNjg3bEZ6d1BFYjlhYjM3QUZRX0V6SzVRZmtrRkV6Q1hfbnBYQXNRTm9WNWpObzJ5MnNlWGdQdnVJa1k?oc=5)
+
+2026-12-17
+
+المصدر: [نافذة على العالم](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pUG9tcTB2dkhKOWFtNW5wazZjQXNjTmc1NC01dDFoXzdOV0ZLNnN5X29kRTl5d2JHeXAxV3FXTDJyUVBLdVJ6ekFHeGxEOTBvUEHSAVdBVV95cUxOWmJ0b2JWRDZVa2V2WDd6U0FFZjJxNjg3bEZ6d1BFYjlhYjM3QUZRX0V6SzVRZmtrRkV6Q1hfbnBYQXNRTm9WNWpObzJ5MnNlWGdQdnVJa1k?oc=5)
+
+---
+
+### [أداة ذكاء اصطناعي في بريطانيا تحدد جميع حالات سرطان الكلى - مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSUpYSmpXNXhDQnFza1hPVHgzQzR4LWRoNHBvOUpEM09scnZZdjd5MzF2YWZKZ3l2eG5TakhVNlc4OTFJUEZEbUZBcG91VVdUaVNpaXZVVmljVGNzbms2YnQtLWdQblRlUlZ4Zl9rYUZSQjZYMEMxUnVHT3B2aHJ0Z3VmazVPS1JhOXpCQ0g5Ny1zVG50WmtfN2dybTd2MkJGMUd1VnhFVHlaVEpMLW0zNXc1UExwTWtYYkpFcy1CNWI2YU44YzE0WHpaMkxXelBUVmVRNlBmQ2U2c2xOeWVWZmpnc1JFTGlYdllCSVZOYm85Qkg4SHdhUzB3UFpkcFd4Tkl1bjJBRktXeFdSbnBYaGk0clhKZVdjSGZWQzFKWmJJVzB0SV94WDR3SVBwZ0xqTUxqTVRkMnE2YmVLV3ExVQ?oc=5)
+
+2026-12-17
+
+المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSUpYSmpXNXhDQnFza1hPVHgzQzR4LWRoNHBvOUpEM09scnZZdjd5MzF2YWZKZ3l2eG5TakhVNlc4OTFJUEZEbUZBcG91VVdUaVNpaXZVVmljVGNzbms2YnQtLWdQblRlUlZ4Zl9rYUZSQjZYMEMxUnVHT3B2aHJ0Z3VmazVPS1JhOXpCQ0g5Ny1zVG50WmtfN2dybTd2MkJGMUd1VnhFVHlaVEpMLW0zNXc1UExwTWtYYkpFcy1CNWI2YU44YzE0WHpaMkxXelBUVmVRNlBmQ2U2c2xOeWVWZmpnc1JFTGlYdllCSVZOYm85Qkg4SHdhUzB3UFpkcFd4Tkl1bjJBRktXeFdSbnBYaGk0clhKZVdjSGZWQzFKWmJJVzB0SV94WDR3SVBwZ0xqTUxqTVRkMnE2YmVLV3ExVQ?oc=5)
+
+---
 
 ### [الذكاء الاصطناعي يفتح باباً جديداً لاكتشاف سرطان الكلى من الأشعة دون صبغة](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HbDRSLWptUDhrWWdJT1V2SXFMa0hnLWlONmRWM01ieDZGcEFpeWRtWDdkRWFWUWRTS1Z3?oc=5)
 
