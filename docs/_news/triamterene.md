@@ -49,13 +49,13 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [دراسة: معجون الطماطم يوميًا قد يخفض ضغط الدم المرتفع](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5)
+### [دراسة: معجون الطماطم يوميًا قد يخفض ضغط الدم المرتفع - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5)
 
 2026-12-17 <span class="news-indication-tag">ضغط الدم المرتفع</span>
 
 <span class="news-basis">الصلة: “ضغط الدم المرتفع” → دواعي الاستعمال الأصلية</span>
 
-المصدر: [سبق](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RZnNGV2pnY2Y1WWtGejlpQTBUd0VoNUZPb01OaFpiNVlxOE1tMU1VQUxNLTFBUnhPeGJZ?oc=5)
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RZnNGV2pnY2Y1WWtGejlpQTBUd0VoNUZPb01OaFpiNVlxOE1tMU1VQUxNLTFBUnhPeGJZ?oc=5)
 
 ---
 

@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/histidine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Histidine"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Histidine. 2 من دواعي الاستعمال المتوقعة."
+permalink: /news/histidine/
+last_modified_at: 2026-12-20
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/histidine/">
-<meta http-equiv="refresh" content="0; url=/drugs/histidine/">
-<script>location="/drugs/histidine/"</script>
-<a href="/drugs/histidine/">/drugs/histidine/</a>
-</html>
+
+# أخبار عن Histidine
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Histidine؟">
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Histidine</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Histidine وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (2)</strong>:<ul>
+<li>شلل المعدة (Gastroparesis) (gastroparesis (disease))</li>
+<li>التهاب الأقنية الصفراوية المصلّب (sclerosing cholangitis)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/histidine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (1)
+
+### [هل تسبب حقن التخسيس شلل المعدة؟.. طبيب يكشف مفاجأة](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPX052UVUzNGJIcmdoMnJpb0RlYVVGYW1Hd2xGbE5IRFdnc2F4RkFIY0k3NjdUYm1td2hGb3lUN1JvLXFIVS1OX3J6Vy1leFNyWlZvT0VmbHhWMTExQ2p5MHRuRW9hSjhMTzR0TUR2T01iRndqelhUTFg2eXgxaHoxWllDenNpalBKQmJfMzZYTnY0a0RBa0ZCWnhWRGNpWGY0QVZWMzhpcTFUMlpLelB6eTdvOHNpNnFNZUVEeldTQWpLeS12NXkzZVIwUS1LYmZjY2RvSGNVVWtXdm1EWi1wdU1LamY5NV9mNzFzdFdzcUk5MGpEaEVKMk1fR1AxMFV5R2RwYnNMX0s5Qkc4VHp5cl9sWXdyXzRoeU5PMV9reFZ6TFphUkFnc3VsbUtaSUYwSEM2Y3kwRF9MLTF4RDc2SHl5bXd0UWw4bkE1QWwwZ0RNVDB2U0xJaHpnOFE1OUpMV243SjVtRjFfU2NWZ0hibmRhT09SdVZ0dmdHRzBzZEEySDR3M3AzXzExSzhJaEtIMDV3XzNna09YQ09SR3d6bURTd2tULXo5bHZjeUNKUVE5Y2VnN3JrMGFUUdIBwANBVV95cUxQZEhnYW9BUTJSNlZqZnRzTXRfaDBObDZwXzFnVlFOanpQTWx0OTNTUi12MGdLWmpUUnNVT01vWkx1RUdOcGJ0a3FSa3dmR21SMFNDVkRhelRaUHhDTXFINlVYZU9NeUNxSFJFazdka2NCVWpzSm5peWNVNzVWSVNGeDdUdzl5T2lkT0I3TWpKMG1HcVYzNVRrOG5iSm9LMDczeFBBVF9pTE5GRmRqa1c2c3RmR21rblV6TmZqNFVsbW82WU50akJwbFNxUTFtX29aT0tqNDcwQ1NyZzRtRU5uSDl2T1puSUV3Q29CLWRlN1BEVGI4R2QwSWQ0T3JLc21RVUNjaGxqQ3pab1c2Qi1hR0ZmVGdGMGhUNmV5ZzBSNWFKVmd0ZXRwQ0JvTFpmTUk2d0pBLWk0bDItd0U5YVI2UU1md1l3THpQa1ZsTEtVRlFTT0ZYZ1JOaTA2bXBpVlhUSk9sSjdWdS1aYXJaeERwZjZpcEtVVFYza0R1ck9Ua3pzRENxSGhwMGpEaTVUVWktdndWdDRFb0kxUmZEWndfWnJhWHlOZEZlS3BHWVY4ZW1TVW43S19GRUpmVEdEOTJR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">شلل المعدة</span>
+
+<span class="news-basis">الصلة: “شلل المعدة” → داعي الاستعمال المتوقع «شلل المعدة (Gastroparesis) (gastroparesis (disease))» (L5)</span>
+
+المصدر: [Masrawy](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPX052UVUzNGJIcmdoMnJpb0RlYVVGYW1Hd2xGbE5IRFdnc2F4RkFIY0k3NjdUYm1td2hGb3lUN1JvLXFIVS1OX3J6Vy1leFNyWlZvT0VmbHhWMTExQ2p5MHRuRW9hSjhMTzR0TUR2T01iRndqelhUTFg2eXgxaHoxWllDenNpalBKQmJfMzZYTnY0a0RBa0ZCWnhWRGNpWGY0QVZWMzhpcTFUMlpLelB6eTdvOHNpNnFNZUVEeldTQWpLeS12NXkzZVIwUS1LYmZjY2RvSGNVVWtXdm1EWi1wdU1LamY5NV9mNzFzdFdzcUk5MGpEaEVKMk1fR1AxMFV5R2RwYnNMX0s5Qkc4VHp5cl9sWXdyXzRoeU5PMV9reFZ6TFphUkFnc3VsbUtaSUYwSEM2Y3kwRF9MLTF4RDc2SHl5bXd0UWw4bkE1QWwwZ0RNVDB2U0xJaHpnOFE1OUpMV243SjVtRjFfU2NWZ0hibmRhT09SdVZ0dmdHRzBzZEEySDR3M3AzXzExSzhJaEtIMDV3XzNna09YQ09SR3d6bURTd2tULXo5bHZjeUNKUVE5Y2VnN3JrMGFUUdIBwANBVV95cUxQZEhnYW9BUTJSNlZqZnRzTXRfaDBObDZwXzFnVlFOanpQTWx0OTNTUi12MGdLWmpUUnNVT01vWkx1RUdOcGJ0a3FSa3dmR21SMFNDVkRhelRaUHhDTXFINlVYZU9NeUNxSFJFazdka2NCVWpzSm5peWNVNzVWSVNGeDdUdzl5T2lkT0I3TWpKMG1HcVYzNVRrOG5iSm9LMDczeFBBVF9pTE5GRmRqa1c2c3RmR21rblV6TmZqNFVsbW82WU50akJwbFNxUTFtX29aT0tqNDcwQ1NyZzRtRU5uSDl2T1puSUV3Q29CLWRlN1BEVGI4R2QwSWQ0T3JLc21RVUNjaGxqQ3pab1c2Qi1hR0ZmVGdGMGhUNmV5ZzBSNWFKVmd0ZXRwQ0JvTFpmTUk2d0pBLWk0bDItd0U5YVI2UU1md1l3THpQa1ZsTEtVRlFTT0ZYZ1JOaTA2bXBpVlhUSk9sSjdWdS1aYXJaeERwZjZpcEtVVFYza0R1ck9Ua3pzRENxSGhwMGpEaTVUVWktdndWdDRFb0kxUmZEWndfWnJhWHlOZEZlS3BHWVY4ZW1TVW43S19GRUpmVEdEOTJR?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

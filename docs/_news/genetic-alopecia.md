@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الصلع الوراثي (genetic alopecia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الصلع الوراثي (genetic alopecia). 1 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الصلع الوراثي (genetic alopecia). 3 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/genetic-alopecia/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن الصلع الوراثي (genetic alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الصلع الوراثي (genetic alopecia)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>الصلع الوراثي (genetic alopecia)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>الصلع الوراثي (genetic alopecia)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-07
 </ul>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (3)
+
+### ["أوزمبيك الشعر"! .. دواء واعد قد يحدث ثورة في علاج الصلع الوراثي | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQa2RvaVhOeHhIT1NfQlhWS2x5ZUt0RlJwU3pFU0xmakNCUm0xNjZYdlFsbGJrTFJVWnRLUEdBYnZuMEc0OVBpa3RGcDZkNWdqdzd6SzdDMTNtMWIwVjJ3MHB1VFVxTFFheEZORXQ1QjVGQ3ZBWEFtYWM1cHpvUWxrR04tZHJZNDc5MjJPRVQtTENSZG1fcG8yektudDdmSFU4dXpfckU0c1Bkc0pNa29jU2kxQXZ6eS0xQTA5aWI1bDd4aHVvMnUwUHFPTmtvaXBNTzFHaE54WkVEeVJDSGs3T21GWTJkMTdNRnJFOW10NDBjcW55UkhhX3dUTUdCTGhUUWp1cE9jYTFoZ1FrM2RpTWhFOTlVa0o1bkxpTWRmNkFlbmd6aUVtSzZqZmFTSlo0TnZGQVRoeER1T0ZDc3FzdlAzQmxDc2Y4T1ZWcUVON0NKaDBfY3RURlB5T0pMeUk?oc=5)
+
+2026-12-19
+
+المصدر: [وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQa2RvaVhOeHhIT1NfQlhWS2x5ZUt0RlJwU3pFU0xmakNCUm0xNjZYdlFsbGJrTFJVWnRLUEdBYnZuMEc0OVBpa3RGcDZkNWdqdzd6SzdDMTNtMWIwVjJ3MHB1VFVxTFFheEZORXQ1QjVGQ3ZBWEFtYWM1cHpvUWxrR04tZHJZNDc5MjJPRVQtTENSZG1fcG8yektudDdmSFU4dXpfckU0c1Bkc0pNa29jU2kxQXZ6eS0xQTA5aWI1bDd4aHVvMnUwUHFPTmtvaXBNTzFHaE54WkVEeVJDSGs3T21GWTJkMTdNRnJFOW10NDBjcW55UkhhX3dUTUdCTGhUUWp1cE9jYTFoZ1FrM2RpTWhFOTlVa0o1bkxpTWRmNkFlbmd6aUVtSzZqZmFTSlo0TnZGQVRoeER1T0ZDc3FzdlAzQmxDc2Y4T1ZWcUVON0NKaDBfY3RURlB5T0pMeUk?oc=5)
+
+---
+
+### [«أوزمبيك الشعر».. دواء جديد يفتح آفاقًا واعدة لعلاج الصلع الوراثي لدى الرجال والنساء](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9BUl9wTWZBaThHajJIZFplbUdfM3YyZEVFdnR6dWlnOGZRcDVhbExFc2YwbFFwVmZ5N3pEQVJ2cFdKY201VDB6eTNR?oc=5)
+
+2026-12-19
+
+المصدر: [خليجيون](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9BUl9wTWZBaThHajJIZFplbUdfM3YyZEVFdnR6dWlnOGZRcDVhbExFc2YwbFFwVmZ5N3pEQVJ2cFdKY201VDB6eTNR?oc=5)
+
+---
 
 ### [الصلع الوراثي في سن 14 عاما- طبيبة توضح الأسباب والعوامل المحفزة](https://news.google.com/rss/articles/CBMipARBVV95cUxPNE53ZFlKZWlISEw0X1VHTnZ5SWNOUVRkNU5uLWtzQ25VQ2F3SFJwY0ZhUmlOMkZvcEo4QWNna0wzNkxVX083OFdWMFhQSDUxWFg4REVZSHJycXhzUlNNYnFPXzdvYnJuclp5Tm9kcHlCdVplTTRqazVQVFpjUmFPdmpVR3lMaEc2eTlDRTBnZ01CNEZndV80YjVWNEJzci1oZXBPeEtJR1hfem12RWVGX3ZQdUMyUUNWMlZFZ25QMDhQakloUGJscmFyV3lGWEI4Z3FSSXpVVGlpOVpTN0VfeFE0bTlHWE8zZWVoaGc4VS0tUndScXVWZlBnU2M3NjFlRE83bmNDa0hYSXFyNnQyZlpaMDNxUUUyWkR0cG9SNGpSYnRxbTRscGNMQmh4R2hTVFpTRkdRZkJkVS1XZXdEQmJibmlNN2pnMXliRXpYMUxYaE1NMXZNZzB6dUVNYUlHNnhxSS1KT3kzY1pRa0NPUTN0RmFtbzU1T1M5dWk0ZnRCdUZkYktNbjFlSWkzWVpnS2R6eU9KZTBZb2t1ME9BcFphUmNrQlBEcVh5QW5oWEVJbzVlNjZ4QjhWZEllazdFRG9vdC1yd3ZzQkstbVVrZUEtRzhTNkl1Q3p1SWhQX0RFS1hGXzNBNWVvM1lISTdKMUxISkh3UTNrWlpsaFJIU3Yyb290UlZYYWxIZFJMcjFhLXRyeXJMMHNMM2xDaFR5ZkJGUNIBqgRBVV95cUxOSWRoZ2hhZkZ0dmhlSnFjam5Gd0RCekFwYTZZV1JYc2tBd2Q0WEZRLUxxSmJudlpNRUttUG5qZlV3OGlkYW1RaENvQXhiSGEwN2loVnpmMjZOVGJoeVRHa2xnUnlhRko4ZV80TW0xWS1CaFpOekxvTGZzWmZvbTBxcTlnbWxCU1BBZF91U0g1NVhaZXJENmUtRTdLMjN4SlMxRmVBY2Y1dVlPV1FJdGxmV0p0c0F6U0VTWnVTZ1ZiM092emVUQ05feENtemV4cE03bFo3Nmd4dzFvUldCSkJyRjhvclp3ek1PcVRrbFJ3QmVFS093TGhTR0tSbmdtSm8xVU5mZTRJMmVycE9ablVzS3JuNGNYcWxCWG9Hb1Z0ekZCcnFHV19ySEt4RlNLbTN3UG80N1ZTNVNyR01uZ2NTLUp1eHZZR194X0JuQnozMkF3ZW1ib21IaHJONUd2Q1FfbHJRVEMzXzl6QVBkTHkzNWxIX3Y1dzdCMUtlSTlSNmdzUFhXQ2FzUG1TWUtTMkZ3MGhGczJTSDg5VlBzeF92am9rTThhbnBRcDQ3TTJmX0t3Y1ZzYnVKQXRHU2p4Rl9pcklRVjdueVBtOVM5ZVBzYk95MkRjd2F0R3lmUGJ4VXkwMW52UmFHZWpEWldGQ0JQZVVlUUxDcGh4SGlfMncwVUlQdG5PSk44UmRiSUE0djhIZ1hqLUgzY1pNLWRIc0hzQlNQa21weC04Zw?oc=5)
 
