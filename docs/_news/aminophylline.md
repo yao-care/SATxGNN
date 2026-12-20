@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Aminophylline. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/aminophylline/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Aminophylline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Aminophylline؟">
-يوجد حاليًا <strong>27 خبرًا</strong> عن <strong>Aminophylline</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>28 خبرًا</strong> عن <strong>Aminophylline</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/aminophylline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (27)
+## أخبار ذات صلة (28)
 
 ### [مطار مسقط الدولي يحتفي باليوم الوطني لدولة قطر الشقيقة - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم](https://news.google.com/rss/articles/CBMixgNBVV95cUxOVm83NkJrR29McGhZZEZJeXNfZzVkZzVVUXMxeDVxNWtVeGxYRjQ4X3FVbVBQWW5DSDlwYUdmWFdIa3FpNjJ5QUZleWhsdDMyN1IyMVFqOGhTR0JSMll0VHZobDRsZkk3bFJ2dkd0enlhb181b1E3YjFDYVYtUVRselBhRlRYZkxJbVREZS0xQlZIc0s0MTN4SkQtNVA0aE5ZcjQwcnA5dTVLTXNRWEdLZVZmdVVpWDRHem9CMkJRQkRVQjVkZzhiaXZTNXBwbUl3WF84ZDh1ZEs5emgxLTJqWWkzVUpRRWpQcGh0cEhSRFNEUndEZGE3d05QYVpjd3VpRTJac3Q3VXE2VzZjQmlNdERhSU91TllJWkdfR3ZiM2hxbFdUcXMzcGRBMnVnZXlUNWxyRHlzSGN5Um05UTVYOVEwc0xYcUJzdnhFRXp4MDNodkhRVEczY1kxdkdid0drUk4zV3dMVkFJRlBWMmFKSVZ5VHBtalBkWHMtNnlxcEFQcURlZ1V5NnFrcndveEM3MXE1QkJhMm1iM3JnMXNLUTdwWHExd2dwWS15VGJkc3otUk5XcV9ITEdGY3dOaHVFemxnSkNB?oc=5)
 
@@ -170,6 +170,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jUVBMN2N5NktYNnJHVUdDcGR4U1c4TjEwTlAzMEYyUzRseXdDTk9Val9QRjVBd1ptNHZldC0zVGxnQUZEZ3g5RGhaeGhtLWpk?oc=5)
+
+---
+
+### [شلل مفاجئ في كلا الساقين في سن 35، تم تشخيصه بنقص بوتاسيوم الدم بسبب فرط نشاط الغدة الدرقية.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0dKQjdSQmZIZTNjTmV3bFRlOFBXZUs1ZW9RSF9sMEI4bmdxcjJhcnFzYWpuRjRnRUdsUTdOM3BVU3ZYcGJFRFFCWFhkNXJQanh0MFYtbU54MlFSYzEwYVl4eWZ2YWd1VTdGbUNwdVdjbVN2UmhRM0FqNVU4dlpuT1p4bVlNdnBuLWFmVzJhWllkbmx5cXNWdDJFcHV0OTQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">فرط نشاط الغدة الدرقية</span>
+
+<span class="news-basis">الصلة: “فرط نشاط الغدة الدرقية” → داعي الاستعمال المتوقع «فرط نشاط الغدة الدرقية (hyperthyroidism)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0dKQjdSQmZIZTNjTmV3bFRlOFBXZUs1ZW9RSF9sMEI4bmdxcjJhcnFzYWpuRjRnRUdsUTdOM3BVU3ZYcGJFRFFCWFhkNXJQanh0MFYtbU54MlFSYzEwYVl4eWZ2YWd1VTdGbUNwdVdjbVN2UmhRM0FqNVU4dlpuT1p4bVlNdnBuLWFmVzJhWllkbmx5cXNWdDJFcHV0OTQ?oc=5)
 
 ---
 

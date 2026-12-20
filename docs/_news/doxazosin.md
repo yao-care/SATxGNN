@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Doxazosin. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/doxazosin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Doxazosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Doxazosin؟">
-يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>Doxazosin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>Doxazosin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/doxazosin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (31)
+## أخبار ذات صلة (32)
 
 ### [مطار مسقط الدولي يحتفي باليوم الوطني لدولة قطر الشقيقة - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم](https://news.google.com/rss/articles/CBMixgNBVV95cUxOVm83NkJrR29McGhZZEZJeXNfZzVkZzVVUXMxeDVxNWtVeGxYRjQ4X3FVbVBQWW5DSDlwYUdmWFdIa3FpNjJ5QUZleWhsdDMyN1IyMVFqOGhTR0JSMll0VHZobDRsZkk3bFJ2dkd0enlhb181b1E3YjFDYVYtUVRselBhRlRYZkxJbVREZS0xQlZIc0s0MTN4SkQtNVA0aE5ZcjQwcnA5dTVLTXNRWEdLZVZmdVVpWDRHem9CMkJRQkRVQjVkZzhiaXZTNXBwbUl3WF84ZDh1ZEs5emgxLTJqWWkzVUpRRWpQcGh0cEhSRFNEUndEZGE3d05QYVpjd3VpRTJac3Q3VXE2VzZjQmlNdERhSU91TllJWkdfR3ZiM2hxbFdUcXMzcGRBMnVnZXlUNWxyRHlzSGN5Um05UTVYOVEwc0xYcUJzdnhFRXp4MDNodkhRVEczY1kxdkdid0drUk4zV3dMVkFJRlBWMmFKSVZ5VHBtalBkWHMtNnlxcEFQcURlZ1V5NnFrcndveEM3MXE1QkJhMm1iM3JnMXNLUTdwWHExd2dwWS15VGJkc3otUk5XcV9ITEdGY3dOaHVFemxnSkNB?oc=5)
 
@@ -83,6 +83,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
 
 المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXllR1JMZkd3YS1LcEhfbVdqRDlRelJTdnBtZnhMS2VFcGJMX2R2VEttZVE2eUlJVU9RT2llZF95OEkwcWhvT3IxYk9EYmkwT1NpWUlvcFpsZUR0YUh2RkpJYWtlSFpzaXhMbXBlUzdBbXBnU0xuUnBSSTFhUjZadnJIV1NPMFktWXNLS19xemMyVy04TWktNnZsSlhHLS12MEZxMFJpakljcTJsOUZTbTYxQkZaYkpfd1E?oc=5)
+
+---
+
+### [توصيات جديدة في علاج ارتفاع ضغط الدم وإعادة التأهيل بعد السكتة الدماغية.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGVEOG5CbU5jMUp5MlY5REFVUVdKc0wwTXdUUDVnS2RCS1RXclJQQXdYdFFld1YtME1SYkxIREdQZE9UNlNIS2Mtd3ZBTWw5cUx3ZHFkcmJFbTBuMmd1cm9JaDdJb3BxYlJnUEcwVjJGaTdUQUpUaHlldHBibXczVXRheUQ5czF2eDJVTzVKdTNLX0lLZENuY3g3dVpkYTE2VGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGVEOG5CbU5jMUp5MlY5REFVUVdKc0wwTXdUUDVnS2RCS1RXclJQQXdYdFFld1YtME1SYkxIREdQZE9UNlNIS2Mtd3ZBTWw5cUx3ZHFkcmJFbTBuMmd1cm9JaDdJb3BxYlJnUEcwVjJGaTdUQUpUaHlldHBibXczVXRheUQ5czF2eDJVTzVKdTNLX0lLZENuY3g3dVpkYTE2VGc?oc=5)
 
 ---
 

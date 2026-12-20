@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Amlodipine. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Amlodipine؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Amlodipine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Amlodipine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (16)
+
+### [توصيات جديدة في علاج ارتفاع ضغط الدم وإعادة التأهيل بعد السكتة الدماغية.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGVEOG5CbU5jMUp5MlY5REFVUVdKc0wwTXdUUDVnS2RCS1RXclJQQXdYdFFld1YtME1SYkxIREdQZE9UNlNIS2Mtd3ZBTWw5cUx3ZHFkcmJFbTBuMmd1cm9JaDdJb3BxYlJnUEcwVjJGaTdUQUpUaHlldHBibXczVXRheUQ5czF2eDJVTzVKdTNLX0lLZENuY3g3dVpkYTE2VGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGVEOG5CbU5jMUp5MlY5REFVUVdKc0wwTXdUUDVnS2RCS1RXclJQQXdYdFFld1YtME1SYkxIREdQZE9UNlNIS2Mtd3ZBTWw5cUx3ZHFkcmJFbTBuMmd1cm9JaDdJb3BxYlJnUEcwVjJGaTdUQUpUaHlldHBibXczVXRheUQ5czF2eDJVTzVKdTNLX0lLZENuY3g3dVpkYTE2VGc?oc=5)
+
+---
 
 ### [مادلين طبر تطمئن جمهورها عبر "فوشيا" بعد نزيف المخ](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9teVJ4WVl4ZEJtWE5JX1RXSmJROWtYd3d4c0VadXZNSmdnU3QycVFVUkxvN2N2NGNkLThxTlQtaFo2WVdaV2RadVNuaTBrajJjNlQxTXJn?oc=5)
 

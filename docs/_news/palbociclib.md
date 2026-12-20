@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Palbociclib. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/palbociclib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Palbociclib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Palbociclib؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Palbociclib</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Palbociclib</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [شلل مفاجئ في كلا الساقين في سن 35، تم تشخيصه بنقص بوتاسيوم الدم بسبب فرط نشاط الغدة الدرقية.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0dKQjdSQmZIZTNjTmV3bFRlOFBXZUs1ZW9RSF9sMEI4bmdxcjJhcnFzYWpuRjRnRUdsUTdOM3BVU3ZYcGJFRFFCWFhkNXJQanh0MFYtbU54MlFSYzEwYVl4eWZ2YWd1VTdGbUNwdVdjbVN2UmhRM0FqNVU4dlpuT1p4bVlNdnBuLWFmVzJhWllkbmx5cXNWdDJFcHV0OTQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">فرط نشاط الغدة الدرقية</span>
+
+<span class="news-basis">الصلة: “فرط نشاط الغدة الدرقية” → داعي الاستعمال المتوقع «فرط نشاط الغدة الدرقية (hyperthyroidism)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0dKQjdSQmZIZTNjTmV3bFRlOFBXZUs1ZW9RSF9sMEI4bmdxcjJhcnFzYWpuRjRnRUdsUTdOM3BVU3ZYcGJFRFFCWFhkNXJQanh0MFYtbU54MlFSYzEwYVl4eWZ2YWd1VTdGbUNwdVdjbVN2UmhRM0FqNVU4dlpuT1p4bVlNdnBuLWFmVzJhWllkbmx5cXNWdDJFcHV0OTQ?oc=5)
+
+---
 
 ### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
 

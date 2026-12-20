@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Methotrexate. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Methotrexate
@@ -48,6 +48,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+---
+
+### [مدير مركز علاج سرطان الدم يتحدث عن علاج سرطان الدم.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOamZhQ1o4S09OMG1od0kwOTF2UmtrUTlWcTQtNC1xSTJsV21NcWJSRUh3b3Z6YlpGVXMzb2FHeWhXYlFtYjZ0RFFGT2F6bHM1V3JyU3o5anBIQmF6bE9IRUNaMkp5LTFXYTAzVktuMUJoTzdYWHU3TkE5WmRDN0k3VThQZmI3NVlfMWtfZk9lZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOamZhQ1o4S09OMG1od0kwOTF2UmtrUTlWcTQtNC1xSTJsV21NcWJSRUh3b3Z6YlpGVXMzb2FHeWhXYlFtYjZ0RFFGT2F6bHM1V3JyU3o5anBIQmF6bE9IRUNaMkp5LTFXYTAzVktuMUJoTzdYWHU3TkE5WmRDN0k3VThQZmI3NVlfMWtfZk9lZw?oc=5)
 
 ---
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi2ARBVV95cUxOU2lueWVDZ3JLOWdVVFBGSE14RmtWSy1ZT1NEZjF6cUFFUk52eE01NGxiVzNWUThyb0hUb3hHd3BsTlMxVjNRWlBKZGh4RTY4V3IxZU5kZDJ5TzNXNmFITDVoc1JjczdodHN4aGdwRVBEYi1KbE5QUHVELVphQ085T095SVFTbGJSRG9LVnZEUDVYRVozUTI4ajFPUVpSUHAxeGZxMDFFTGZXZ1ZmYlo4WUM5OWUxS0ZLNDE1Wk9ZeXlPc2hZSFh2NV9ESXBpN1BaYm4xNlpRYS1WTnNtc2hqb3VGb2dGVXI3aVl4dUEzSW9kYkFuSFJRTWljczVWYjhXOE82bnRaZGR0WFE5dkRtZ1VTU3BmX1pmblVfTGlDVWxvSnloVHp2UjBXNllsNFJ3a0ROaHJ0MnV4bk9PdWlfcC1FWTVhQ0JQZmZPVlh3UXVYQk5yZnRwY210ZmpiNEFHQWFMeVR4a29iUHhxTVNPbnBlTGctSXBKaFYzNVZkdUJTODJHeDlxLV83cmVaRFc0YVNlMkJ0N29tTmdVMmhFU192RTRuWTlYM3pERU1uTG9yYjcwcjBJb2lJenhuTG4yU1JBMVpmVHFuSGtXanhyWWcxcjhNdDVpSlo5Zk1xdkxUNzRSN0FLTHZiSXIyWDVJbG45S1RvMXJ5ejlOQTI3cEs2blNWTzh2a0RiNGFDc0Y4a3lVd2JYQ0hKOGpQTnJ3TXZxVXU0bHhrQ2FYdHY1N3U1S1dkR0tSTjB5aHpHeUNMV1V2Rjd2Nkkxa0dPd3lfN1E2NnRITVU?oc=5)
-
----
-
-### [اكتشاف علمي يقلب المفاهيم المعروفة حول سرطان البنكرياس - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nNXFzS3IwZlhjc1ZlZUZRNnNnQ3BUT3B6OE45amwxVzdBYXVQNkgwQVo0eUhuNjdJRE9teGFVNk1SM3FEYzdILS1wTzRrN0Fx?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nNXFzS3IwZlhjc1ZlZUZRNnNnQ3BUT3B6OE45amwxVzdBYXVQNkgwQVo0eUhuNjdJRE9teGFVNk1SM3FEYzdILS1wTzRrN0Fx?oc=5)
 
 ---
 

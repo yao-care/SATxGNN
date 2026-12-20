@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cabazitaxel. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/cabazitaxel/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Cabazitaxel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cabazitaxel؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Cabazitaxel</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Cabazitaxel</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/cabazitaxel/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (6)
 
 ### [ابتكار جهود الوقاية من عدوى فيروس نقص المناعة البشرية في المجتمع.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-17
 <span class="news-basis">الصلة: “عدوى فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L5)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
+
+---
+
+### [شلل مفاجئ في كلا الساقين في سن 35، تم تشخيصه بنقص بوتاسيوم الدم بسبب فرط نشاط الغدة الدرقية.](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0dKQjdSQmZIZTNjTmV3bFRlOFBXZUs1ZW9RSF9sMEI4bmdxcjJhcnFzYWpuRjRnRUdsUTdOM3BVU3ZYcGJFRFFCWFhkNXJQanh0MFYtbU54MlFSYzEwYVl4eWZ2YWd1VTdGbUNwdVdjbVN2UmhRM0FqNVU4dlpuT1p4bVlNdnBuLWFmVzJhWllkbmx5cXNWdDJFcHV0OTQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">فرط نشاط الغدة الدرقية</span>
+
+<span class="news-basis">الصلة: “فرط نشاط الغدة الدرقية” → داعي الاستعمال المتوقع «فرط نشاط الغدة الدرقية (hyperthyroidism)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxOM0dKQjdSQmZIZTNjTmV3bFRlOFBXZUs1ZW9RSF9sMEI4bmdxcjJhcnFzYWpuRjRnRUdsUTdOM3BVU3ZYcGJFRFFCWFhkNXJQanh0MFYtbU54MlFSYzEwYVl4eWZ2YWd1VTdGbUNwdVdjbVN2UmhRM0FqNVU4dlpuT1p4bVlNdnBuLWFmVzJhWllkbmx5cXNWdDJFcHV0OTQ?oc=5)
 
 ---
 
