@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن الزرق (glaucoma)"
+title: "أخبار عن الجلوكوما (glaucoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الزرق (glaucoma). 5 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الجلوكوما (glaucoma). 6 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
-# أخبار عن الزرق (glaucoma)
+# أخبار عن الجلوكوما (glaucoma)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الزرق (glaucoma)؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>الزرق (glaucoma)</strong> و3 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الجلوكوما (glaucoma)؟">
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>الجلوكوما (glaucoma)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «الزرق» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الجلوكوما» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (6)
+
+### [بالذكاء الاصطناعي.. رمد المنصورة أول مستشفى يبدأ الكشف المبكر عن الجلوكوما واعتلال الشبكية السكري - بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1pTXpyUXA5dUU5d1lHejZ2YWV5Q2hrcUtkTW5WakhOS3hfNWVNLThrYkNHa2Zod0Fac2VTRWtBM2s?oc=5)
+
+2026-12-19
+
+المصدر: [بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1pTXpyUXA5dUU5d1lHejZ2YWV5Q2hrcUtkTW5WakhOS3hfNWVNLThrYkNHa2Zod0Fac2VTRWtBM2s?oc=5)
+
+---
 
 ### [تقرير أممي يكشف ما تغيّر في الجولان منذ سقوط الأسد... ماذا يراقب أصحاب القبعات الزرق؟](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xTjJKYlNPd252STVzbnpEa3d2ZndfT1hsTVFZUGs5TUpOUDBQRFZ2MzBYeFYxd1JiR1NMQU5SVjdoLWhjcFJFSXJDRVVZOEFDMUR5Mk9MeFZWUWM?oc=5)
 

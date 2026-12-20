@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Chlordiazepoxide؟">
-يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Chlordiazepoxide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>27 خبرًا</strong> عن <strong>Chlordiazepoxide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/chlordiazepoxide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (26)
+## أخبار ذات صلة (27)
+
+### [رقم صغير يثير القلق.. ما الذي كشفته دراسة جديدة عن شاربي القهوة؟](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVldWlWYlp0a3d4RHFvaS1oZWJhblFIcFFwRlR3di1KYUJwQjlVWEFaOFdRNWwwektpVjdJWV92aHp6SFB6ZEJOUF9fdDJGdTBCYVppb19MamhVeDRvNExIZ19HdDBiTl8xUXRDUk95T2V2Q3picnRnY00yZjd6MkswaHhmY0treUp0VFdITGJNRl9FSnRZUG5Kcw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [i24NEWS](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVldWlWYlp0a3d4RHFvaS1oZWJhblFIcFFwRlR3di1KYUJwQjlVWEFaOFdRNWwwektpVjdJWV92aHp6SFB6ZEJOUF9fdDJGdTBCYVppb19MamhVeDRvNExIZ19HdDBiTl8xUXRDUk95T2V2Q3picnRnY00yZjd6MkswaHhmY0treUp0VFdITGJNRl9FSnRZUG5Kcw?oc=5)
+
+---
 
 ### [ملامسة العشب الأخضر يساعد على خفض ضغط الدم ويخفف القلق](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yMXZnV0ItaDJHU1R3WXJfdG9UUk9pX1Q0WXFFUzNOaVhiWmhHbGlpTFdaNkIzaVZlU2l0YXhTMDczWXlTd0FxX2xkU3FzUzQ5NXc?oc=5)
 

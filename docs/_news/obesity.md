@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن السمنة (obesity)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السمنة (obesity). 21 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السمنة (obesity). 22 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/obesity/
 last_modified_at: 2026-12-20
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السمنة (obesity)؟">
-يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>السمنة (obesity)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>السمنة (obesity)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## أخبار ذات صلة (21)
+## أخبار ذات صلة (22)
+
+### [دراسة دولية تربط السمنة بزيادة خطر الإصابة بأورام المعدة - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBiQmZFYng3Z3JrVFhNNmUtU1BCNi1oczkxTk1ZRXh5UEd2b19sNmNGeXRheXRPeGxudS1ndi1QY2lHMFpWYmc?oc=5)
+
+2026-12-20
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBiQmZFYng3Z3JrVFhNNmUtU1BCNi1oczkxTk1ZRXh5UEd2b19sNmNGeXRheXRPeGxudS1ndi1QY2lHMFpWYmc?oc=5)
+
+---
 
 ### [نوفو وابن سينا الطبية تطرحان أقراص ويجوفي لعلاج السمنة في قطر لأول مرة - Dawaa News MENA](https://news.google.com/rss/articles/CBMidkFVX3lxTE95V1d2Uk4zdG52MTh3TkQxR0V6Y1I4V1hiV0M2d3ZVV2JIVm5QTDhNa2NvaEN2Y2FxX29TWGVoTFNPeEN3SEZKdnpoaHluajNIX2tEQ1JhMmswQjY5Qkp1N0tHbUVxS2dvQTY4bW5IUnYzSjg4dWc?oc=5)
 

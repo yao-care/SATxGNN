@@ -40,6 +40,56 @@ last_modified_at: 2026-12-20
 
 ## أخبار ذات صلة (50)
 
+### [محمود الخطيب إلى ألمانيا لإجراء جراحة أورام - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxPZXVxQ0c3VllsUGFxSTFKeGo2c0xSVkVKZE44c0RuZFZfZElKVDVFYmFuUlhodUVaOG9xRlpDZnZfalo0TjYzZWxzWHh1QTd2YV9nREVZQ0FyaXZ5UXRPenNCTzNXQVdFZGk3Z21PY0RDZjJmcjFzWjlGcWkxZ3FJWU11WG4tRExiZHlZckpfWHNTU1dUNlpoZGdLVFoyZFprbkEwWVV5WjBnLVkwckk0YUxNaTcyRjVYR1M2ZTRETDhpWXhXOVhqR1llWWRTTy1BZE9KQkp6MVoweXZoaTZzUEg1QVJpR2dwQkRZZ25YTDlYNjdhdHc2cEFlWmt5RkFHYXpnWEtSZDVvTjVsdkZiZ0xqNE1OU1VJMF9mNGRQYVF5ZmloMHlyNDV4Y3ZEaENGV2ZFMFNRQWxYSUlQS0ZIM3VsOGlhd3FtYzBkdk1NYl9iamZYOTdJVzFMZFZYeGNlT2JZUEhTV0lTWEFrRVFUNDdDVU9DMVBLR2pTT0JnRHFOS2JzYVJyNkNjTGZ2NEh2b3k1bGtBUkRYQTA1YU5UamhPZDJwZ25hQ1FibF9JbXZNQy1QWDBhMk1fcFdETjV5M19rRjU0MVFJLV94ZlZCdHB1UTNGdWswZ0w4alpZZXpGWElqYmVRNjF6QXFzdVBrX1BKQ1gxdk8xYmU1?oc=5)
+
+2026-12-20 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxPZXVxQ0c3VllsUGFxSTFKeGo2c0xSVkVKZE44c0RuZFZfZElKVDVFYmFuUlhodUVaOG9xRlpDZnZfalo0TjYzZWxzWHh1QTd2YV9nREVZQ0FyaXZ5UXRPenNCTzNXQVdFZGk3Z21PY0RDZjJmcjFzWjlGcWkxZ3FJWU11WG4tRExiZHlZckpfWHNTU1dUNlpoZGdLVFoyZFprbkEwWVV5WjBnLVkwckk0YUxNaTcyRjVYR1M2ZTRETDhpWXhXOVhqR1llWWRTTy1BZE9KQkp6MVoweXZoaTZzUEg1QVJpR2dwQkRZZ25YTDlYNjdhdHc2cEFlWmt5RkFHYXpnWEtSZDVvTjVsdkZiZ0xqNE1OU1VJMF9mNGRQYVF5ZmloMHlyNDV4Y3ZEaENGV2ZFMFNRQWxYSUlQS0ZIM3VsOGlhd3FtYzBkdk1NYl9iamZYOTdJVzFMZFZYeGNlT2JZUEhTV0lTWEFrRVFUNDdDVU9DMVBLR2pTT0JnRHFOS2JzYVJyNkNjTGZ2NEh2b3k1bGtBUkRYQTA1YU5UamhPZDJwZ25hQ1FibF9JbXZNQy1QWDBhMk1fcFdETjV5M19rRjU0MVFJLV94ZlZCdHB1UTNGdWswZ0w4alpZZXpGWElqYmVRNjF6QXFzdVBrX1BKQ1gxdk8xYmU1?oc=5)
+
+---
+
+### [مدبولي: توسعات أورام جامعة المنوفية إضافة نوعية لمنظومة المستشفيات الجامعية - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMigANBVV95cUxOWW41OWtfN05SMzV1MGRKVGQ2cnNVdFZoR2hLbHB5NTBZRFFaRzhLblJjYnQ5OUhwaktCYjV0MWZ4TEZCemtsWkg5ZUE3TVZZRXFnN05NaE9sVzZkNnA1ZnVLRk9pbmljaDVieFVlZEg2THlQUkhKSmJ4QUFNOHRRQktkMVJxaHcxWUVCVHoxSEtIS25zc29OTHl3SDVfRC0zZ0xxZUZlODFGdlRzZEx3WjFCMkxEYzItMmlFRGs5MWkwZU5aZmI3cm0zdDVlUzBUamR2WHAtS2ZVV3djcHpyeW16QXotd1B6TUlPVjR0MzlZTjlmV0UzT2pfNVhDWXdBUDVmMjR2NFZNYXo1YVRFajVqNVlOaUktdUFNMUNrSUtnaGpxMHl1bGtTUGRJSTRKQ25uODBmNzB0YWRmSXBqc1lpLUNrdTVKSlVRYW9lQVFaQlhJRHVoMGNDSUhKQ3BvaU5NWE5zMWtOVmgyMWRiV1lqWVZMT1NjZmZWVC1wWVI?oc=5)
+
+2026-12-20 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMigANBVV95cUxOWW41OWtfN05SMzV1MGRKVGQ2cnNVdFZoR2hLbHB5NTBZRFFaRzhLblJjYnQ5OUhwaktCYjV0MWZ4TEZCemtsWkg5ZUE3TVZZRXFnN05NaE9sVzZkNnA1ZnVLRk9pbmljaDVieFVlZEg2THlQUkhKSmJ4QUFNOHRRQktkMVJxaHcxWUVCVHoxSEtIS25zc29OTHl3SDVfRC0zZ0xxZUZlODFGdlRzZEx3WjFCMkxEYzItMmlFRGs5MWkwZU5aZmI3cm0zdDVlUzBUamR2WHAtS2ZVV3djcHpyeW16QXotd1B6TUlPVjR0MzlZTjlmV0UzT2pfNVhDWXdBUDVmMjR2NFZNYXo1YVRFajVqNVlOaUktdUFNMUNrSUtnaGpxMHl1bGtTUGRJSTRKQ25uODBmNzB0YWRmSXBqc1lpLUNrdTVKSlVRYW9lQVFaQlhJRHVoMGNDSUhKQ3BvaU5NWE5zMWtOVmgyMWRiV1lqWVZMT1NjZmZWVC1wWVI?oc=5)
+
+---
+
+### [مدبولي: التوسعات الجديدة بمعهد أورام المنوفية إضافة مهمة للمنظومة العلاجية - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4Mk5IY0FTQW8wUm5aR2NWMjFVVkNpTFNWU0VtTnBpYVdGaTMteWdxM0NZSW5CdGJmMk5pT1RZSk1ONUFENDNr?oc=5)
+
+2026-12-20 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4Mk5IY0FTQW8wUm5aR2NWMjFVVkNpTFNWU0VtTnBpYVdGaTMteWdxM0NZSW5CdGJmMk5pT1RZSk1ONUFENDNr?oc=5)
+
+---
+
+### [مدبولي لـ نواب المنوفية: التنسيق مع وزير التعليم العالي لتزويد معهد أورام شبين الكوم بجهاز جديد للعلاج الإشعاعي - بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTl0WXhkLUJ1cTU4WmhNd0IyVlRkaU5rVU5LWGxUV1Y1TVotQkU5cE9Bank4emFTMkw3d0lUbXdpWURTQmktX0FPM3V0a3dpcFhIcmNPRzdSdmJiMVh1RWpSUFlWWi01ejZwcUlpSXFzTzNOYWYxMzVLY0VoMnFOd1dFX0hrUnFzS1hlMV8xdHdtNnFrNXFpY2dnWkpXZG9HWEMxLWJWdw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTl0WXhkLUJ1cTU4WmhNd0IyVlRkaU5rVU5LWGxUV1Y1TVotQkU5cE9Bank4emFTMkw3d0lUbXdpWURTQmktX0FPM3V0a3dpcFhIcmNPRzdSdmJiMVh1RWpSUFlWWi01ejZwcUlpSXFzTzNOYWYxMzVLY0VoMnFOd1dFX0hrUnFzS1hlMV8xdHdtNnFrNXFpY2dnWkpXZG9HWEMxLWJWdw?oc=5)
+
+---
+
+### [طبيب أورام يحذّر من عادات تهدد صحة القلب - موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qeUtNcWJDMVpfTHNzRDJraXFESTFNVjRGMGVZTEFtQ0pnTmdzR3RrSDlNVnQ5SGNPUjVPbjhnRjk4RXN3N044dVZURWhMV0pI?oc=5)
+
+2026-12-20 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qeUtNcWJDMVpfTHNzRDJraXFESTFNVjRGMGVZTEFtQ0pnTmdzR3RrSDlNVnQ5SGNPUjVPbjhnRjk4RXN3N044dVZURWhMV0pI?oc=5)
+
+---
+
 ### [دراسة: إضافة دواء رابع إلى علاج سرطان الدم قد تخفض خطر تفاقم المرض](https://news.google.com/rss/articles/CBMi5wNBVV95cUxQSi0zamlIX0ZsaTB0dFo2QVpvYU1QVHBsOTVYUHNqSG5pQkdleURFVEZmbjg5UHlMWV9rcjZxR1JSVFhJckpxd3F6ODVucG5GbXFDcVBoU0ZkU05hQ2ttN2gwN1A1ZUg5UWNZNVF1UVpjOW5SMmkwRjkxN1FUcVlkZktLenBtZ0xGRzR6eHdJNm1oTGZwS0lMM1F2NnVvMWdRQVBldm5EeElhZzRsLWp5RnBvcVhDcFlpR1V0M1E5bFBkcnpUUG5FV2dlckdhWDV1eWdhcnRRVTBxbk1CSDRxRGtzQ0oyaXMxQWlVN0JuSmdTU0ZfV21jQVNZU2RDdTU3VHB6a3NidzFBWDZESzN2SWdKc19ObE4xRWI1Um9JR2dQVDBneXZSVUlCNHRwdzZqd3RXS0dKTXkyeVJRQVRMVUlUa1hjdFRiMWZYZ0xCQVBJbk9ydEJORExUcDhFNlZvMHpVMGN0VVZDeGUxcXhwR2RiczhUYkFKc3VUc2JYdE5lYzZPMi1rX3JOeVpnNEZOcUtBcVdjRDRYeU5wQ3Itbm9oM19xbVh0ekxWMkU2dmNaZ01abmttRUl5bkFnNV9GZ0xhS3l0c3lxTkMtX2hMb2Vxb3cxTHlZMG9vb2huWk5HNVZNWW9z?oc=5)
 
 2026-12-20 <span class="news-indication-tag">سرطان</span>
@@ -60,6 +110,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [يقول الخبراء إن سرطان الجهاز الهضمي في مراحله المبكرة يمكن علاجه تماماً.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmk4ZXZHRVZKTlNLdHZGTHV6OWdCd09HdTlYUWRrYjBmLWtELUQ1V2tsUmFJbWlaSVNwRDY0WjRVSmNWQmdXZGxzUU5tMUJ4UGVacGMtWlhXZDQzMmpWdi1QemxxY2VHd2JUVHluMmFieWFqSllmSDhBWlVEUjJkR2dwZzgzdmlQaDlsUGE2UjFYMTFhQXBXOV9pWmxhR0ttRlE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmk4ZXZHRVZKTlNLdHZGTHV6OWdCd09HdTlYUWRrYjBmLWtELUQ1V2tsUmFJbWlaSVNwRDY0WjRVSmNWQmdXZGxzUU5tMUJ4UGVacGMtWlhXZDQzMmpWdi1QemxxY2VHd2JUVHluMmFieWFqSllmSDhBWlVEUjJkR2dwZzgzdmlQaDlsUGE2UjFYMTFhQXBXOV9pWmxhR0ttRlE?oc=5)
+
+---
+
 ### [استراتيجية جديدة تحد من سرطان نخاع العظم - آخر خبر](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DSjk1ajc2MEdmUUxvODFvSkNoMjhXbXlYQkRyUHlVSTdpeTBkd0hHLTZtWUZQeTliMnRlSW4xelhSeTVxSmlzZUZ3?oc=5)
 
 2026-12-20 <span class="news-indication-tag">سرطان</span>
@@ -67,6 +127,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [آخر خبر](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DSjk1ajc2MEdmUUxvODFvSkNoMjhXbXlYQkRyUHlVSTdpeTBkd0hHLTZtWUZQeTliMnRlSW4xelhSeTVxSmlzZUZ3?oc=5)
+
+---
+
+### [هل تكفي فحوصات الدم الروتينية للكشف عن سرطان الدم (اللوكيميا)؟](https://news.google.com/rss/articles/CBMihgFBVV95cUxOeWVNSGdiZGRWZ3ZHcVVjbXZaYWtHT0xSNjZsdmJqYTlVWXRHRmk3ZXhhVzZTSkE3aXpaN25CTTNMbU1VQVJUc3pqZV83eENFeGdic0dlNnF4T1FIaGFXbHlQdnc3Q0RKWkdoUDZMdUdSZTRCQlhWa0JlWmFzR0wwN3ZnaDE4UQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOeWVNSGdiZGRWZ3ZHcVVjbXZaYWtHT0xSNjZsdmJqYTlVWXRHRmk3ZXhhVzZTSkE3aXpaN25CTTNMbU1VQVJUc3pqZV83eENFeGdic0dlNnF4T1FIaGFXbHlQdnc3Q0RKWkdoUDZMdUdSZTRCQlhWa0JlWmFzR0wwN3ZnaDE4UQ?oc=5)
 
 ---
 
@@ -420,16 +490,6 @@ last_modified_at: 2026-12-20
 
 ---
 
-### [محمود الخطيب إلى ألمانيا لإجراء جراحة أورام - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxPZXVxQ0c3VllsUGFxSTFKeGo2c0xSVkVKZE44c0RuZFZfZElKVDVFYmFuUlhodUVaOG9xRlpDZnZfalo0TjYzZWxzWHh1QTd2YV9nREVZQ0FyaXZ5UXRPenNCTzNXQVdFZGk3Z21PY0RDZjJmcjFzWjlGcWkxZ3FJWU11WG4tRExiZHlZckpfWHNTU1dUNlpoZGdLVFoyZFprbkEwWVV5WjBnLVkwckk0YUxNaTcyRjVYR1M2ZTRETDhpWXhXOVhqR1llWWRTTy1BZE9KQkp6MVoweXZoaTZzUEg1QVJpR2dwQkRZZ25YTDlYNjdhdHc2cEFlWmt5RkFHYXpnWEtSZDVvTjVsdkZiZ0xqNE1OU1VJMF9mNGRQYVF5ZmloMHlyNDV4Y3ZEaENGV2ZFMFNRQWxYSUlQS0ZIM3VsOGlhd3FtYzBkdk1NYl9iamZYOTdJVzFMZFZYeGNlT2JZUEhTV0lTWEFrRVFUNDdDVU9DMVBLR2pTT0JnRHFOS2JzYVJyNkNjTGZ2NEh2b3k1bGtBUkRYQTA1YU5UamhPZDJwZ25hQ1FibF9JbXZNQy1QWDBhMk1fcFdETjV5M19rRjU0MVFJLV94ZlZCdHB1UTNGdWswZ0w4alpZZXpGWElqYmVRNjF6QXFzdVBrX1BKQ1gxdk8xYmU1?oc=5)
-
-2026-12-14 <span class="news-indication-tag">أورام</span>
-
-<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxPZXVxQ0c3VllsUGFxSTFKeGo2c0xSVkVKZE44c0RuZFZfZElKVDVFYmFuUlhodUVaOG9xRlpDZnZfalo0TjYzZWxzWHh1QTd2YV9nREVZQ0FyaXZ5UXRPenNCTzNXQVdFZGk3Z21PY0RDZjJmcjFzWjlGcWkxZ3FJWU11WG4tRExiZHlZckpfWHNTU1dUNlpoZGdLVFoyZFprbkEwWVV5WjBnLVkwckk0YUxNaTcyRjVYR1M2ZTRETDhpWXhXOVhqR1llWWRTTy1BZE9KQkp6MVoweXZoaTZzUEg1QVJpR2dwQkRZZ25YTDlYNjdhdHc2cEFlWmt5RkFHYXpnWEtSZDVvTjVsdkZiZ0xqNE1OU1VJMF9mNGRQYVF5ZmloMHlyNDV4Y3ZEaENGV2ZFMFNRQWxYSUlQS0ZIM3VsOGlhd3FtYzBkdk1NYl9iamZYOTdJVzFMZFZYeGNlT2JZUEhTV0lTWEFrRVFUNDdDVU9DMVBLR2pTT0JnRHFOS2JzYVJyNkNjTGZ2NEh2b3k1bGtBUkRYQTA1YU5UamhPZDJwZ25hQ1FibF9JbXZNQy1QWDBhMk1fcFdETjV5M19rRjU0MVFJLV94ZlZCdHB1UTNGdWswZ0w4alpZZXpGWElqYmVRNjF6QXFzdVBrX1BKQ1gxdk8xYmU1?oc=5)
-
----
-
 ### [تطبيق تقنية متقدمة لعلاج أحد أنواع سرطان الجلد في "الملك المؤسس" - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMihgRBVV95cUxQU1FpUE03TnMyUm8yRDZwa2JmbThlY0lZcWRrRUp3RmdkaUViZlhxbVpyOVpyZkRibDNydEF0SmQ0M19lWWZIdjc0OVZlY2RGendwdnBmcmtpcUJURC05Tlc3bWN1WXVyX3pOZGFabm1VWlNQQ21rVkdzeEsxeElld3psbk05VlZ3NEtjVE96V2dWbUtIQkI0aUxfcFdlTTV1UHhSUnM4Y0tZa1lrbXpQRUpiWUVEdzloQW8xYTJodFVyc05OaG10WTh3VW0taGlYU05Ob0s3Z3lPVkQxQjBXVTZ1OHE5SkNLUWZfZm5qT25yd2pNWmJmUUxjaHNuUHFxalg0RzJJNXBJN1VwaXdjN01meC1BdVBQVW1yb2VHYlhScEk0MThIajhQa0IxT1ZwcnVOSFlDRjVxTUk4NXd4SEl4WmUzU0VlVGFHckpaaHVINTM2WTdxSmN3dVQ4MTdHVjFvcW9xdDVod180Qy1xUTQzYThWcHNLVjRCSW12T1pkRnRXcE5INTlhM0poYkVIV2VHVWFsb2V1ampxSjk2QmpHNFhEcDZVa1JKV1lwenJiTVUyZW9mUk0tc3oxMi13TjdJQk50SEdDdmMtdmJpeEFxbnpGcERDeUtaVFlzSUFmTXpqVVhRU1FJcEEydGI4Vi00LWFZLU1KVGh2THJ1R25VV2Vwdw?oc=5)
 
 2026-12-14 <span class="news-indication-tag">سرطان</span>
@@ -477,66 +537,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uSFZyVldyTTJDLS00cWQxZTJETVAyQWlmV1plUkZuUnh0Y0hNdjBucUZXWDUxZkRVZlZEYzdOVGtPV1RWaW84NVZVcHY2bjVORHlj?oc=5)
-
----
-
-### [منذ انطلاقها.. العيادات الخارجية بمستشفى أورام الأقصر تسجل مليون زيارة لمرضى الأورام في الصعيد - خبر صح](https://news.google.com/rss/articles/CBMirgRBVV95cUxNNEh6ckN2cm50SWJRYTB0a0lhakxJNlVqaFBFT0oxQnBBcHBKdG96T2pNTTF6TGtDd0labVRmWkp6LXVCNFVya084TlJiWGtKWW5BOXEtb0t5cm10cU5jVXlTaTdfR2p0dUo3YktKR2dvZUhlYlZJdVdwUkNuVmg1MEhhSGdOZFRSOUtaMVJNeHBtbHBVbFF5Q3Bfd2l6bVhmTEZjalAyN1F5OHNLUE90RzZEczhZVV9YXzUyNUpxT2RkT08wYXZ3dEpqY2FvbkVtNDJlTHNST0RsSURtd2REV3UwNVBWOEFmNm1jdEpDUXdRSTZDajczSmFJc3l5M1lGck96R2VJSnFqNEVITjN0ODY2UEpadTU4QXJJQmpQVHY3LVpqd0RVd0Mxa3VZMFFpaXJrN1ZXc2dDNF9rTHhRaVJOYzFEZ3kxclpqRF9TX1EzNWlpaVdQUUxXSjlLbk9UYUQ4RnJwRjV5TERDMUYzTWFDRlptYUlVRUNKcXQtUTcxbFRDSl84N2N1RHFLb19qZDVmank1enJ6M2l0d25JblJySWFiMERWS3U3U3hCeVdhMFRwcVczSWVGdFI2RmlpRGtXVC1GQnc1NW51TjRvMElTaWhOQk9mVGtJVFJ6c1Zmb1hQWmYzQnF1VDRkV1JXMzNMemtuVnZRLW9LZHlpdktWRW02NFQ3RWRaalowS29OVm5hQnRVTjBveGJsSDk1QUZlXzVWWF90VmlybXc?oc=5)
-
-2026-12-13 <span class="news-indication-tag">أورام</span>
-
-<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [خبر صح](https://news.google.com/rss/articles/CBMirgRBVV95cUxNNEh6ckN2cm50SWJRYTB0a0lhakxJNlVqaFBFT0oxQnBBcHBKdG96T2pNTTF6TGtDd0labVRmWkp6LXVCNFVya084TlJiWGtKWW5BOXEtb0t5cm10cU5jVXlTaTdfR2p0dUo3YktKR2dvZUhlYlZJdVdwUkNuVmg1MEhhSGdOZFRSOUtaMVJNeHBtbHBVbFF5Q3Bfd2l6bVhmTEZjalAyN1F5OHNLUE90RzZEczhZVV9YXzUyNUpxT2RkT08wYXZ3dEpqY2FvbkVtNDJlTHNST0RsSURtd2REV3UwNVBWOEFmNm1jdEpDUXdRSTZDajczSmFJc3l5M1lGck96R2VJSnFqNEVITjN0ODY2UEpadTU4QXJJQmpQVHY3LVpqd0RVd0Mxa3VZMFFpaXJrN1ZXc2dDNF9rTHhRaVJOYzFEZ3kxclpqRF9TX1EzNWlpaVdQUUxXSjlLbk9UYUQ4RnJwRjV5TERDMUYzTWFDRlptYUlVRUNKcXQtUTcxbFRDSl84N2N1RHFLb19qZDVmank1enJ6M2l0d25JblJySWFiMERWS3U3U3hCeVdhMFRwcVczSWVGdFI2RmlpRGtXVC1GQnc1NW51TjRvMElTaWhOQk9mVGtJVFJ6c1Zmb1hQWmYzQnF1VDRkV1JXMzNMemtuVnZRLW9LZHlpdktWRW02NFQ3RWRaalowS29OVm5hQnRVTjBveGJsSDk1QUZlXzVWWF90VmlybXc?oc=5)
-
----
-
-### [بالتزامن مع وزارة الصحة.. 6 طرق للوقاية من سرطان الرئة والكشف المبكر - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RYnpNeHcyak4yY3JBdXQ1VlZlTnpzcXhYVkJGM2RDTFZGLUljYlhYWllQWjhoN1hfcVBKU1VmQkxpLVBP?oc=5)
-
-2026-12-13 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RYnpNeHcyak4yY3JBdXQ1VlZlTnpzcXhYVkJGM2RDTFZGLUljYlhYWllQWjhoN1hfcVBKU1VmQkxpLVBP?oc=5)
-
----
-
-### [6 خطوات قد تساعدكِ على الحد من خطر عودة سرطان الثدي - الشرق الأوسط](https://news.google.com/rss/articles/CBMisANBVV95cUxQRmdNZXY3eUNEVG4yWUR6eWJKSXgzX2N1T2I1Yl82dm9jU2FGcW5TU2VSQjRiRlNGaGtrcHBTU0JWQXZaYWpTNGZianp5enJ3WWdyd0swQk9qUGlSaWFQRW1zMFN6S3BVV2xPbWpKWXI5azlndTh3UkZud1MwR3hsTDNCdVQyYldwQUtlZXVkaVZ5dkwwQ244anQwZjNuWkxMQno1NGVJcVkyWnBXX0dBUWdYV3gtNEl4aFBIU2ZyNk0wZTZnTDZKbEVYMUpKXzVEZ1FQTEU2MzVvQnJQamc1b214XzlJVTlDdUl1SWxGWFJpNENrQ2diamtMbUZ6LVRqdlluTmo5ZWlvLXV6VVNlekVpb01qVWkyWWFvbXFWczFseDBmZldXYWtJeG1uZG5jV1dmRkVBSEdyUzQ5aDV1WVdKenQ2TXNObWFXbUVuQUQ4ZjF2ckdkT2J6UmhLRGs3cjhOUGpMR1hndkk4RVB3MFktOUNtZmZrcEJsNmFSUTRIcnJCMEpvZHQ0SzdnenF2dHBMQk95eW9iRW1oSzcycXVfZWFNYXZkUG1XSV9wcWQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMisANBVV95cUxQRmdNZXY3eUNEVG4yWUR6eWJKSXgzX2N1T2I1Yl82dm9jU2FGcW5TU2VSQjRiRlNGaGtrcHBTU0JWQXZaYWpTNGZianp5enJ3WWdyd0swQk9qUGlSaWFQRW1zMFN6S3BVV2xPbWpKWXI5azlndTh3UkZud1MwR3hsTDNCdVQyYldwQUtlZXVkaVZ5dkwwQ244anQwZjNuWkxMQno1NGVJcVkyWnBXX0dBUWdYV3gtNEl4aFBIU2ZyNk0wZTZnTDZKbEVYMUpKXzVEZ1FQTEU2MzVvQnJQamc1b214XzlJVTlDdUl1SWxGWFJpNENrQ2diamtMbUZ6LVRqdlluTmo5ZWlvLXV6VVNlekVpb01qVWkyWWFvbXFWczFseDBmZldXYWtJeG1uZG5jV1dmRkVBSEdyUzQ5aDV1WVdKenQ2TXNObWFXbUVuQUQ4ZjF2ckdkT2J6UmhLRGs3cjhOUGpMR1hndkk4RVB3MFktOUNtZmZrcEJsNmFSUTRIcnJCMEpvZHQ0SzdnenF2dHBMQk95eW9iRW1oSzcycXVfZWFNYXZkUG1XSV9wcWQ?oc=5)
-
----
-
-### [تقنية جديدة قد تتيح علاج سرطان الثدي المبكر دون جراحة - الشرق الأوسط](https://news.google.com/rss/articles/CBMizgNBVV95cUxQNjdsY0UyUEUxc1pjOEo2UU1KdVVBUGNHN0hjRmdJd2w4NVNMc0pvTERQcld6ZjRrbGdpYnZnZEVXRFE1M2FnWmk1bHJKWmZPVkhQM0FlWklCeEk0S29DdkdpWUVqMFhkUE1NdjZJbW9QYVRmd1ZOaFRnNC15enpnbTZUUWNVWUNDMGNvTFNIalFpTVhCVkxXRVJQbmpyNVBlU05pcDFYenJKMl9XeF9NWkdyRTQ5WnhkeDR3RVlSdGhld1FCWmphWUYwT0w5S2IxbHliOVhDdk11VWU1blBFVExGYUVsYm1wWFlZUEFhaUp3dU93RHUzeGxDSjFNX2xjdmtURU5IdWNpbXFYTkkzS3JzRVpESnhRekh5QmNWbmZ4TlI1NFgwSmhvclNVOWd2a2dCREw3bU85M0NiOUZzdlg0alYzRlZkclN1bDlxUTJOd2cwMk16VGp5ZDRWZ1MxcEk1dnFGMFZfRmdneVNlMm1rVXNBU25vSUdydDA0QkJaVklCOGhqZHlqZS0tWFNmbU1xUVJLeXpGTnc3Zy1hNUJBcC1IaUhQYUNQc2x0bVZkNTl4anBPazR2cVpEdF9la3RFRlcteEtqbFhwc0E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMizgNBVV95cUxQNjdsY0UyUEUxc1pjOEo2UU1KdVVBUGNHN0hjRmdJd2w4NVNMc0pvTERQcld6ZjRrbGdpYnZnZEVXRFE1M2FnWmk1bHJKWmZPVkhQM0FlWklCeEk0S29DdkdpWUVqMFhkUE1NdjZJbW9QYVRmd1ZOaFRnNC15enpnbTZUUWNVWUNDMGNvTFNIalFpTVhCVkxXRVJQbmpyNVBlU05pcDFYenJKMl9XeF9NWkdyRTQ5WnhkeDR3RVlSdGhld1FCWmphWUYwT0w5S2IxbHliOVhDdk11VWU1blBFVExGYUVsYm1wWFlZUEFhaUp3dU93RHUzeGxDSjFNX2xjdmtURU5IdWNpbXFYTkkzS3JzRVpESnhRekh5QmNWbmZ4TlI1NFgwSmhvclNVOWd2a2dCREw3bU85M0NiOUZzdlg0alYzRlZkclN1bDlxUTJOd2cwMk16VGp5ZDRWZ1MxcEk1dnFGMFZfRmdneVNlMm1rVXNBU25vSUdydDA0QkJaVklCOGhqZHlqZS0tWFNmbU1xUVJLeXpGTnc3Zy1hNUJBcC1IaUhQYUNQc2x0bVZkNTl4anBPazR2cVpEdF9la3RFRlcteEtqbFhwc0E?oc=5)
-
----
-
-### [«المواد الكيميائية الأبدية» قد تزيد خطر الإصابة بنوع عدواني من سرطان الثدي - الشرق الأوسط](https://news.google.com/rss/articles/CBMi2ARBVV95cUxOU2lueWVDZ3JLOWdVVFBGSE14RmtWSy1ZT1NEZjF6cUFFUk52eE01NGxiVzNWUThyb0hUb3hHd3BsTlMxVjNRWlBKZGh4RTY4V3IxZU5kZDJ5TzNXNmFITDVoc1JjczdodHN4aGdwRVBEYi1KbE5QUHVELVphQ085T095SVFTbGJSRG9LVnZEUDVYRVozUTI4ajFPUVpSUHAxeGZxMDFFTGZXZ1ZmYlo4WUM5OWUxS0ZLNDE1Wk9ZeXlPc2hZSFh2NV9ESXBpN1BaYm4xNlpRYS1WTnNtc2hqb3VGb2dGVXI3aVl4dUEzSW9kYkFuSFJRTWljczVWYjhXOE82bnRaZGR0WFE5dkRtZ1VTU3BmX1pmblVfTGlDVWxvSnloVHp2UjBXNllsNFJ3a0ROaHJ0MnV4bk9PdWlfcC1FWTVhQ0JQZmZPVlh3UXVYQk5yZnRwY210ZmpiNEFHQWFMeVR4a29iUHhxTVNPbnBlTGctSXBKaFYzNVZkdUJTODJHeDlxLV83cmVaRFc0YVNlMkJ0N29tTmdVMmhFU192RTRuWTlYM3pERU1uTG9yYjcwcjBJb2lJenhuTG4yU1JBMVpmVHFuSGtXanhyWWcxcjhNdDVpSlo5Zk1xdkxUNzRSN0FLTHZiSXIyWDVJbG45S1RvMXJ5ejlOQTI3cEs2blNWTzh2a0RiNGFDc0Y4a3lVd2JYQ0hKOGpQTnJ3TXZxVXU0bHhrQ2FYdHY1N3U1S1dkR0tSTjB5aHpHeUNMV1V2Rjd2Nkkxa0dPd3lfN1E2NnRITVU?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi2ARBVV95cUxOU2lueWVDZ3JLOWdVVFBGSE14RmtWSy1ZT1NEZjF6cUFFUk52eE01NGxiVzNWUThyb0hUb3hHd3BsTlMxVjNRWlBKZGh4RTY4V3IxZU5kZDJ5TzNXNmFITDVoc1JjczdodHN4aGdwRVBEYi1KbE5QUHVELVphQ085T095SVFTbGJSRG9LVnZEUDVYRVozUTI4ajFPUVpSUHAxeGZxMDFFTGZXZ1ZmYlo4WUM5OWUxS0ZLNDE1Wk9ZeXlPc2hZSFh2NV9ESXBpN1BaYm4xNlpRYS1WTnNtc2hqb3VGb2dGVXI3aVl4dUEzSW9kYkFuSFJRTWljczVWYjhXOE82bnRaZGR0WFE5dkRtZ1VTU3BmX1pmblVfTGlDVWxvSnloVHp2UjBXNllsNFJ3a0ROaHJ0MnV4bk9PdWlfcC1FWTVhQ0JQZmZPVlh3UXVYQk5yZnRwY210ZmpiNEFHQWFMeVR4a29iUHhxTVNPbnBlTGctSXBKaFYzNVZkdUJTODJHeDlxLV83cmVaRFc0YVNlMkJ0N29tTmdVMmhFU192RTRuWTlYM3pERU1uTG9yYjcwcjBJb2lJenhuTG4yU1JBMVpmVHFuSGtXanhyWWcxcjhNdDVpSlo5Zk1xdkxUNzRSN0FLTHZiSXIyWDVJbG45S1RvMXJ5ejlOQTI3cEs2blNWTzh2a0RiNGFDc0Y4a3lVd2JYQ0hKOGpQTnJ3TXZxVXU0bHhrQ2FYdHY1N3U1S1dkR0tSTjB5aHpHeUNMV1V2Rjd2Nkkxa0dPd3lfN1E2NnRITVU?oc=5)
-
----
-
-### [اكتشاف علمي يقلب المفاهيم المعروفة حول سرطان البنكرياس - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nNXFzS3IwZlhjc1ZlZUZRNnNnQ3BUT3B6OE45amwxVzdBYXVQNkgwQVo0eUhuNjdJRE9teGFVNk1SM3FEYzdILS1wTzRrN0Fx?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nNXFzS3IwZlhjc1ZlZUZRNnNnQ3BUT3B6OE45amwxVzdBYXVQNkgwQVo0eUhuNjdJRE9teGFVNk1SM3FEYzdILS1wTzRrN0Fx?oc=5)
 
 ---
 

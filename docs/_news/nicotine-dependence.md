@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن إدمان النيكوتين (nicotine dependence)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن إدمان النيكوتين (nicotine dependence). 2 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن إدمان النيكوتين (nicotine dependence). 3 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن إدمان النيكوتين (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ إدمان النيكوتين (nicotine dependence)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>إدمان النيكوتين (nicotine dependence)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>إدمان النيكوتين (nicotine dependence)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-15
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [الصحة تحذر من السجائر الإلكترونية: «الڤيب» قد يسبب إدمان النيكوتين](https://news.google.com/rss/articles/CBMijARBVV95cUxONmdsRGRhQ1BodS1vaUdieUlRS21NdTBMVXFmM2NDWGlIWEp4OWJtVVlveGs5VkJwNzV1dXlFNENYNURKaU5rQUZNa1dJNGV6SDJXUU54bkJYYlJKTnhFZGFyb3lZa3hLaG5tZnd0UVhDazJ0d25LNFFWcGJkNVF1V1dkYlVqNm5aTkxfeWJKLW02MjI0QmdzZTdqN2RsVGI3U0ZuREh4a0E2VEMtRGp5NWl5di1HLXFQdjB1emJtcmEzeVFPckxYMVFTN3hEYlNsdU5pS0NLQmdWOVllQnJYZEIzbmp2NVRpM2FCZ1FhZVkxdHhqcUpaZ291UWNzLWVrYWl6MHhaQzRjdjVpMWhUcno5R0NNODU2Vk5pR05SdGNvc3FmSnVOVndLMDhXa3E4bDVSOVJrSG44Q3pEZFZ6eDNyTnNVMXpvcWUtMFpiWl8tYXY3NFBUNkxaVktYR0lreEU1RkFVTzRUQk9GdDRBaVpWZng3YWF1alp2M3QzaENybmU3ZnBGZjRFVGo3U0p1OE9xdE41Y1ZYeU93aHNFdHhXcVFWc1NqcjA2NFN4YWpnZjN3WlA1ZGtTX2JNNlFQVnQyaXVESDBMbWl1d0RJeXBiUEM2cEtOel96eVNqT3FoY2xuZTlyQkJDUkE1UVlRZDU0TmlOZjlpMFNpWTdCMmJPUzIyczdHZ2xLbg?oc=5)
+
+2026-12-20
+
+المصدر: [مبتدا](https://news.google.com/rss/articles/CBMijARBVV95cUxONmdsRGRhQ1BodS1vaUdieUlRS21NdTBMVXFmM2NDWGlIWEp4OWJtVVlveGs5VkJwNzV1dXlFNENYNURKaU5rQUZNa1dJNGV6SDJXUU54bkJYYlJKTnhFZGFyb3lZa3hLaG5tZnd0UVhDazJ0d25LNFFWcGJkNVF1V1dkYlVqNm5aTkxfeWJKLW02MjI0QmdzZTdqN2RsVGI3U0ZuREh4a0E2VEMtRGp5NWl5di1HLXFQdjB1emJtcmEzeVFPckxYMVFTN3hEYlNsdU5pS0NLQmdWOVllQnJYZEIzbmp2NVRpM2FCZ1FhZVkxdHhqcUpaZ291UWNzLWVrYWl6MHhaQzRjdjVpMWhUcno5R0NNODU2Vk5pR05SdGNvc3FmSnVOVndLMDhXa3E4bDVSOVJrSG44Q3pEZFZ6eDNyTnNVMXpvcWUtMFpiWl8tYXY3NFBUNkxaVktYR0lreEU1RkFVTzRUQk9GdDRBaVpWZng3YWF1alp2M3QzaENybmU3ZnBGZjRFVGo3U0p1OE9xdE41Y1ZYeU93aHNFdHhXcVFWc1NqcjA2NFN4YWpnZjN3WlA1ZGtTX2JNNlFQVnQyaXVESDBMbWl1d0RJeXBiUEM2cEtOel96eVNqT3FoY2xuZTlyQkJDUkE1UVlRZDU0TmlOZjlpMFNpWTdCMmJPUzIyczdHZ2xLbg?oc=5)
+
+---
 
 ### [محمد الطويل للمال: الإقلاع عن التدخين يتطلب تكامل التخصصات الطبية وخفض المخاطر خيار لمواجهة إدمان النيكوتين - جريدة المال](https://news.google.com/rss/articles/CBMi7gJBVV95cUxNdVpTemZlalFtcUZFaF8yVi02cFkzUWI0YS05MjNoY0dRZllHZEVqYmR2SkpsUy0wa2lVV1VzWEh3blFZdmJZQllLWC16Sy1UczVfZGNudEUwcU1FVVdYbVUtSnlSWHBvUllPbXJZNzVwS296eHpjT05kbFFwajlQYlQtZG9GZE9YZHJiMW9mS2NfbEM3Z3NfQzU1OExBS3BnaG1tMjVDYVN5NWV3b25ia3Vkb1Z6cVlfcnZzTGE1M3ZSZEQ3ak9lSGxON3hFSlJHeW5hWHB0TU90aFUzZ0ItWEJQa0tJaGxHQTE3VXpPSzR0aUpBWjRyNnNwWThQdEdCMXdxSGZHNDZGdmhmZ3BmSUFjWmI2WHYxR0ExbmpIZDJLUVVDajFrTVBKU1Y5Zmc4c0RmVmlCRmdtRDR0VlZPTWFtVFd4UXczWllrWWZ1NWpGcmJmN1ZJMjZkdGl2WUZFN0k4YUptQWg5ZjIzWFE?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Imipramine؟">
-يوجد حاليًا <strong>33 خبرًا</strong> عن <strong>Imipramine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>34 خبرًا</strong> عن <strong>Imipramine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/imipramine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (33)
+## أخبار ذات صلة (34)
+
+### [رقم صغير يثير القلق.. ما الذي كشفته دراسة جديدة عن شاربي القهوة؟](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVldWlWYlp0a3d4RHFvaS1oZWJhblFIcFFwRlR3di1KYUJwQjlVWEFaOFdRNWwwektpVjdJWV92aHp6SFB6ZEJOUF9fdDJGdTBCYVppb19MamhVeDRvNExIZ19HdDBiTl8xUXRDUk95T2V2Q3picnRnY00yZjd6MkswaHhmY0treUp0VFdITGJNRl9FSnRZUG5Kcw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [i24NEWS](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVldWlWYlp0a3d4RHFvaS1oZWJhblFIcFFwRlR3di1KYUJwQjlVWEFaOFdRNWwwektpVjdJWV92aHp6SFB6ZEJOUF9fdDJGdTBCYVppb19MamhVeDRvNExIZ19HdDBiTl8xUXRDUk95T2V2Q3picnRnY00yZjd6MkswaHhmY0treUp0VFdITGJNRl9FSnRZUG5Kcw?oc=5)
+
+---
 
 ### [طلب إحاطة لإطلاق حملة قومية للكشف المبكر وعلاج اضطراب فرط الحركة وتشتت الانتباه - قناة صدى البلد](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUDM0YVg5Mzc3aDFzZFNYRGJVT2FqYmVYaUZ5cy1kWTgtVXRuMEN0Qzd0ejA2OXhDODhBZ0lpakI3VW53V3MtSFdjaEZvQlk2RzBQMXNXTUZDZk5NWlk2YTcxdW1uUkJaNXc5Y0xZRThvQWNTdHdWam5xeHhoMWdPUTFKYjhkb0RYamZZMFNwUVQ5TUpaRFp5QlA0OXZoakpZcjVvWjR1cWt2bUtDRmlPbGxMaHcxVGR3RjEwU3FzWGM1RXZKY2d4dWpiQjVQcy01WG45Qm1QVGVkQ19RZ0xaM19VU3c2bkF5TlYtclZGNHVILWkwLXJRWWxleGVONFpEU1BOVkpIcmRBSTJPamR3VFVCNm56UU16dFB5a2g5UkZjcFhJQUkxRmFlY2c1X2huZlBIZ1FEaHZOMlJHU3hWNElB?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cyclosporine. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/cyclosporine/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Cyclosporine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cyclosporine؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Cyclosporine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Cyclosporine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ last_modified_at: 2026-12-19
 <li><strong>مستوى الأدلة</strong>: L4</li>
 <li><strong>دواعي الاستعمال المتوقعة (7)</strong>:<ul>
 <li>مرض الورم الحبيبي المزمن، وراثي متنحٍّ (granulomatous disease, chronic, autosomal recessive)</li>
-<li>brain aneurysm</li>
+<li class="indication-matched">brain aneurysm<span class="indication-tag">📰 تمدد الأوعية الدموية الدماغية</span></li>
 <li>متلازمة صغر العين الشقوقي مع الحثل الجذري القزمي (colobomatous microphthalmia-rhizomelic dysplasia syndrome)</li>
 <li>الحُمَاد الجلدي الخلقي المتقشر (congenital ichthyosiform erythroderma)</li>
 <li>fetal erythroblastosis</li>
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/cyclosporine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (18)
 
 ### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
 
@@ -81,13 +81,13 @@ last_modified_at: 2026-12-19
 
 ---
 
-### [صحة وطب : لماذا يحدث جفاف العين كثيرا فى عمر الشباب.. أطباء يجيبون - نافذة على العالم](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FUmxsSEpaRXFQOVJmclY4OTRRamR6dHVPLXVIWEU1UXNpam9NT0NNbndGMkxpajJMckdJaXNURWY3WmJaVGpMS21QaHFxLUNYYXfSAVdBVV95cUxOa2tJQU5ZSUxGMDJETFloTzJfTkFJejA4RFYtaGZaTjV0RlNWUzR3Wld6dG5maHpIcGRISHRDN1d5clZzYzRrLWlUTmhyYmhZZHlJT1h2RG8?oc=5)
+### [لماذا يحدث جفاف العين كثيرا فى عمر الشباب.. أطباء يجيبون - اليوم السابع](https://news.google.com/rss/articles/CBMizwNBVV95cUxONDlaS0JGWlhLbTJZRUwtQUtHRGRhR3pGMEREeXh1ZTBQOWpzU2piTnFveHE0QVZNVlZMa0FvTEpGMG5XYkhkenM2Q0JpdWJ3WENSQWNYTWhTQkVWM09oaDk5SE1Ec1o0RlVVa0ZVZlAzQ0h6R052d1BjV0R1WkRzdFRlM3JtdldDS3NHdk1oN2FPdXcyTFYxQjVYUThoTEFqclNJN3lMQXRoa05lX1RkdG5xbnBkRXlEQXYwRnMycGVYWFhPWmY2LUg2dmpMZGlkb0otZmhkN2dQZmNjd3VTeWNyS0FUNjR3QmpRY19peV9OT3MtT0l5NndwNHB4ZDVVTDBzRTVBUjU2QmxzODdzUVdXdHl1ZW9YbjNoNG5OTjdnb2FITFNqUFdwS0EzeV90Y0pJZWxxZ08xRTlBTUhGdWIzckhoM2poUGoyMGFGVzd3eXBMTEc2Qk9RZ0hEcmtneFpZcU9pN05MN2hyc2NVdkkweWpoM0NqNTk2Sk9EVXV2Tmk5VUx5QVhiUFozUWhlWmQ2LWNmR1pwYkdxN1ZzWV9lLTJ4M0VncEp3ZkhYU2s4dWtXaVlkWnRKYTJReU9ESHFUMFUwWjBRQXNuMEhB0gHKA0FVX3lxTE9SYmZONmd4ZFFYRkNHajM5MGtHZV91Uk5KSDAxNlBpTFRKallPNTNkSWxrNmZVYjgtWFQzRzQxQnFwWlFndjkxUzZtcFdiQ1U1b1ppX2JwZkhHcXlnSDJsbC15Xzd6VW9YMmJELXc0Wk9nRmxZaGh6bjlvTjBSdFlzOXlWcjBVeWZNTDg3QVJfcXkyZS1XaFVsd0t0OGRqNEx3NGhlNlRaYnNMV0c2ZlhYaExYb2toSUNNcHFCMUtjeE9PY0t1bDVtNktWYWN0S3llanRMS185UW9UaXJYbnN3QUpscWZzLUJvT2VBNkQ5VERxVmNtZzZIMEdTVWxFM0ZKaElKekRfY05zeV81dklWOW5VZ3BUaFVpVDZCaFFNd2tCVi1aYk1LQkdvNG1tWHhXV2tYcENZbm5qR243cWs4SG11cDV1MFlNeGFrQ1c2Um9YN3RkdkRTMjNhYzBGUldzb3N3MDJWMzRxVXZDYXZxcEhUcXI5ZlBNY0trTEswQmlhemIybmV1dU1CWlBpSUJob3RRT1hxczhpa3VhUVFnZzhGWWJ6N1pxS255bUFkLUNMWDJrWDJubEg1dnMybmpHeFJrQURJN21n?oc=5)
 
 2026-12-18 <span class="news-indication-tag">جفاف العين</span>
 
 <span class="news-basis">الصلة: “جفاف العين” → دواعي الاستعمال الأصلية</span>
 
-المصدر: [نافذة على العالم](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FUmxsSEpaRXFQOVJmclY4OTRRamR6dHVPLXVIWEU1UXNpam9NT0NNbndGMkxpajJMckdJaXNURWY3WmJaVGpMS21QaHFxLUNYYXfSAVdBVV95cUxOa2tJQU5ZSUxGMDJETFloTzJfTkFJejA4RFYtaGZaTjV0RlNWUzR3Wld6dG5maHpIcGRISHRDN1d5clZzYzRrLWlUTmhyYmhZZHlJT1h2RG8?oc=5) · [اليوم السابع](https://news.google.com/rss/articles/CBMizwNBVV95cUxONDlaS0JGWlhLbTJZRUwtQUtHRGRhR3pGMEREeXh1ZTBQOWpzU2piTnFveHE0QVZNVlZMa0FvTEpGMG5XYkhkenM2Q0JpdWJ3WENSQWNYTWhTQkVWM09oaDk5SE1Ec1o0RlVVa0ZVZlAzQ0h6R052d1BjV0R1WkRzdFRlM3JtdldDS3NHdk1oN2FPdXcyTFYxQjVYUThoTEFqclNJN3lMQXRoa05lX1RkdG5xbnBkRXlEQXYwRnMycGVYWFhPWmY2LUg2dmpMZGlkb0otZmhkN2dQZmNjd3VTeWNyS0FUNjR3QmpRY19peV9OT3MtT0l5NndwNHB4ZDVVTDBzRTVBUjU2QmxzODdzUVdXdHl1ZW9YbjNoNG5OTjdnb2FITFNqUFdwS0EzeV90Y0pJZWxxZ08xRTlBTUhGdWIzckhoM2poUGoyMGFGVzd3eXBMTEc2Qk9RZ0hEcmtneFpZcU9pN05MN2hyc2NVdkkweWpoM0NqNTk2Sk9EVXV2Tmk5VUx5QVhiUFozUWhlWmQ2LWNmR1pwYkdxN1ZzWV9lLTJ4M0VncEp3ZkhYU2s4dWtXaVlkWnRKYTJReU9ESHFUMFUwWjBRQXNuMEhB0gHKA0FVX3lxTE9SYmZONmd4ZFFYRkNHajM5MGtHZV91Uk5KSDAxNlBpTFRKallPNTNkSWxrNmZVYjgtWFQzRzQxQnFwWlFndjkxUzZtcFdiQ1U1b1ppX2JwZkhHcXlnSDJsbC15Xzd6VW9YMmJELXc0Wk9nRmxZaGh6bjlvTjBSdFlzOXlWcjBVeWZNTDg3QVJfcXkyZS1XaFVsd0t0OGRqNEx3NGhlNlRaYnNMV0c2ZlhYaExYb2toSUNNcHFCMUtjeE9PY0t1bDVtNktWYWN0S3llanRMS185UW9UaXJYbnN3QUpscWZzLUJvT2VBNkQ5VERxVmNtZzZIMEdTVWxFM0ZKaElKekRfY05zeV81dklWOW5VZ3BUaFVpVDZCaFFNd2tCVi1aYk1LQkdvNG1tWHhXV2tYcENZbm5qR243cWs4SG11cDV1MFlNeGFrQ1c2Um9YN3RkdkRTMjNhYzBGUldzb3N3MDJWMzRxVXZDYXZxcEhUcXI5ZlBNY0trTEswQmlhemIybmV1dU1CWlBpSUJob3RRT1hxczhpa3VhUVFnZzhGWWJ6N1pxS255bUFkLUNMWDJrWDJubEg1dnMybmpHeFJrQURJN21n?oc=5)
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMizwNBVV95cUxONDlaS0JGWlhLbTJZRUwtQUtHRGRhR3pGMEREeXh1ZTBQOWpzU2piTnFveHE0QVZNVlZMa0FvTEpGMG5XYkhkenM2Q0JpdWJ3WENSQWNYTWhTQkVWM09oaDk5SE1Ec1o0RlVVa0ZVZlAzQ0h6R052d1BjV0R1WkRzdFRlM3JtdldDS3NHdk1oN2FPdXcyTFYxQjVYUThoTEFqclNJN3lMQXRoa05lX1RkdG5xbnBkRXlEQXYwRnMycGVYWFhPWmY2LUg2dmpMZGlkb0otZmhkN2dQZmNjd3VTeWNyS0FUNjR3QmpRY19peV9OT3MtT0l5NndwNHB4ZDVVTDBzRTVBUjU2QmxzODdzUVdXdHl1ZW9YbjNoNG5OTjdnb2FITFNqUFdwS0EzeV90Y0pJZWxxZ08xRTlBTUhGdWIzckhoM2poUGoyMGFGVzd3eXBMTEc2Qk9RZ0hEcmtneFpZcU9pN05MN2hyc2NVdkkweWpoM0NqNTk2Sk9EVXV2Tmk5VUx5QVhiUFozUWhlWmQ2LWNmR1pwYkdxN1ZzWV9lLTJ4M0VncEp3ZkhYU2s4dWtXaVlkWnRKYTJReU9ESHFUMFUwWjBRQXNuMEhB0gHKA0FVX3lxTE9SYmZONmd4ZFFYRkNHajM5MGtHZV91Uk5KSDAxNlBpTFRKallPNTNkSWxrNmZVYjgtWFQzRzQxQnFwWlFndjkxUzZtcFdiQ1U1b1ppX2JwZkhHcXlnSDJsbC15Xzd6VW9YMmJELXc0Wk9nRmxZaGh6bjlvTjBSdFlzOXlWcjBVeWZNTDg3QVJfcXkyZS1XaFVsd0t0OGRqNEx3NGhlNlRaYnNMV0c2ZlhYaExYb2toSUNNcHFCMUtjeE9PY0t1bDVtNktWYWN0S3llanRMS185UW9UaXJYbnN3QUpscWZzLUJvT2VBNkQ5VERxVmNtZzZIMEdTVWxFM0ZKaElKekRfY05zeV81dklWOW5VZ3BUaFVpVDZCaFFNd2tCVi1aYk1LQkdvNG1tWHhXV2tYcENZbm5qR243cWs4SG11cDV1MFlNeGFrQ1c2Um9YN3RkdkRTMjNhYzBGUldzb3N3MDJWMzRxVXZDYXZxcEhUcXI5ZlBNY0trTEswQmlhemIybmV1dU1CWlBpSUJob3RRT1hxczhpa3VhUVFnZzhGWWJ6N1pxS255bUFkLUNMWDJrWDJubEg1dnMybmpHeFJrQURJN21n?oc=5)
 
 ---
 
@@ -118,6 +118,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “جفاف العين” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Dawaa News MENA](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTC1wbk1kOWVQYmRKck1lbmc2eG10bkdFY0tlSFpqXzQ4bFQ5NC1FU3FpNG1fS3FtUDlVLXlWMWFHMmJxVHlRYTBTMEZTNURYTFlMd1lMZzJ5OW96c2VoV2VIOUdGY0Zick5sQV9DVDQ5QXYyaGZEa2kxWXJnYU1ZRmdRdXpQUlYyMFNF?oc=5)
+
+---
+
+### [كان يتمتع بصحة جيدة تماماً عندما أصيب فجأة بصداع وقيء، ثم انهار بسبب تمزق تمدد الأوعية الدموية الدماغية.](https://news.google.com/rss/articles/CBMingFBVV95cUxQQ1JVZnR3WjJDeXB0dVlxTXRhd3ppeEtrb1lyWWR6czR5VE9taXFfcFNXQUFmT1A4ajBvZFVlOWV3TkxCRVFZMmRkMUJzenU0QkV1U1RtSnZZVFZiZW42eEVCM0pvdlVCMHlIdnZKVV85dmNrQjJOYzJNYldJT08tSkpjeVhra2hSamFSOG5uM1QwdDRra0ZNaEpjQXotdw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">تمدد الأوعية الدموية الدماغية</span>
+
+<span class="news-basis">الصلة: “تمدد الأوعية الدموية الدماغية” → داعي الاستعمال المتوقع «brain aneurysm» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQQ1JVZnR3WjJDeXB0dVlxTXRhd3ppeEtrb1lyWWR6czR5VE9taXFfcFNXQUFmT1A4ajBvZFVlOWV3TkxCRVFZMmRkMUJzenU0QkV1U1RtSnZZVFZiZW42eEVCM0pvdlVCMHlIdnZKVV85dmNrQjJOYzJNYldJT08tSkpjeVhra2hSamFSOG5uM1QwdDRra0ZNaEpjQXotdw?oc=5)
 
 ---
 

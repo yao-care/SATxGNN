@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Baclofen؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Baclofen</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Baclofen</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (10)
 
 ### [طلب إحاطة لإطلاق حملة قومية للكشف المبكر وعلاج اضطراب فرط الحركة وتشتت الانتباه - قناة صدى البلد](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUDM0YVg5Mzc3aDFzZFNYRGJVT2FqYmVYaUZ5cy1kWTgtVXRuMEN0Qzd0ejA2OXhDODhBZ0lpakI3VW53V3MtSFdjaEZvQlk2RzBQMXNXTUZDZk5NWlk2YTcxdW1uUkJaNXc5Y0xZRThvQWNTdHdWam5xeHhoMWdPUTFKYjhkb0RYamZZMFNwUVQ5TUpaRFp5QlA0OXZoakpZcjVvWjR1cWt2bUtDRmlPbGxMaHcxVGR3RjEwU3FzWGM1RXZKY2d4dWpiQjVQcy01WG45Qm1QVGVkQ19RZ0xaM19VU3c2bkF5TlYtclZGNHVILWkwLXJRWWxleGVONFpEU1BOVkpIcmRBSTJPamR3VFVCNm56UU16dFB5a2g5UkZjcFhJQUkxRmFlY2c1X2huZlBIZ1FEaHZOMlJHU3hWNElB?oc=5)
 
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L5)</span>
 
 المصدر: [قناة صدى البلد](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUDM0YVg5Mzc3aDFzZFNYRGJVT2FqYmVYaUZ5cy1kWTgtVXRuMEN0Qzd0ejA2OXhDODhBZ0lpakI3VW53V3MtSFdjaEZvQlk2RzBQMXNXTUZDZk5NWlk2YTcxdW1uUkJaNXc5Y0xZRThvQWNTdHdWam5xeHhoMWdPUTFKYjhkb0RYamZZMFNwUVQ5TUpaRFp5QlA0OXZoakpZcjVvWjR1cWt2bUtDRmlPbGxMaHcxVGR3RjEwU3FzWGM1RXZKY2d4dWpiQjVQcy01WG45Qm1QVGVkQ19RZ0xaM19VU3c2bkF5TlYtclZGNHVILWkwLXJRWWxleGVONFpEU1BOVkpIcmRBSTJPamR3VFVCNm56UU16dFB5a2g5UkZjcFhJQUkxRmFlY2c1X2huZlBIZ1FEaHZOMlJHU3hWNElB?oc=5)
+
+---
+
+### [الصحة تحذر من السجائر الإلكترونية: «الڤيب» قد يسبب إدمان النيكوتين](https://news.google.com/rss/articles/CBMijARBVV95cUxONmdsRGRhQ1BodS1vaUdieUlRS21NdTBMVXFmM2NDWGlIWEp4OWJtVVlveGs5VkJwNzV1dXlFNENYNURKaU5rQUZNa1dJNGV6SDJXUU54bkJYYlJKTnhFZGFyb3lZa3hLaG5tZnd0UVhDazJ0d25LNFFWcGJkNVF1V1dkYlVqNm5aTkxfeWJKLW02MjI0QmdzZTdqN2RsVGI3U0ZuREh4a0E2VEMtRGp5NWl5di1HLXFQdjB1emJtcmEzeVFPckxYMVFTN3hEYlNsdU5pS0NLQmdWOVllQnJYZEIzbmp2NVRpM2FCZ1FhZVkxdHhqcUpaZ291UWNzLWVrYWl6MHhaQzRjdjVpMWhUcno5R0NNODU2Vk5pR05SdGNvc3FmSnVOVndLMDhXa3E4bDVSOVJrSG44Q3pEZFZ6eDNyTnNVMXpvcWUtMFpiWl8tYXY3NFBUNkxaVktYR0lreEU1RkFVTzRUQk9GdDRBaVpWZng3YWF1alp2M3QzaENybmU3ZnBGZjRFVGo3U0p1OE9xdE41Y1ZYeU93aHNFdHhXcVFWc1NqcjA2NFN4YWpnZjN3WlA1ZGtTX2JNNlFQVnQyaXVESDBMbWl1d0RJeXBiUEM2cEtOel96eVNqT3FoY2xuZTlyQkJDUkE1UVlRZDU0TmlOZjlpMFNpWTdCMmJPUzIyczdHZ2xLbg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">إدمان النيكوتين</span>
+
+<span class="news-basis">الصلة: “إدمان النيكوتين” → داعي الاستعمال المتوقع «nicotine dependence» (L5)</span>
+
+المصدر: [مبتدا](https://news.google.com/rss/articles/CBMijARBVV95cUxONmdsRGRhQ1BodS1vaUdieUlRS21NdTBMVXFmM2NDWGlIWEp4OWJtVVlveGs5VkJwNzV1dXlFNENYNURKaU5rQUZNa1dJNGV6SDJXUU54bkJYYlJKTnhFZGFyb3lZa3hLaG5tZnd0UVhDazJ0d25LNFFWcGJkNVF1V1dkYlVqNm5aTkxfeWJKLW02MjI0QmdzZTdqN2RsVGI3U0ZuREh4a0E2VEMtRGp5NWl5di1HLXFQdjB1emJtcmEzeVFPckxYMVFTN3hEYlNsdU5pS0NLQmdWOVllQnJYZEIzbmp2NVRpM2FCZ1FhZVkxdHhqcUpaZ291UWNzLWVrYWl6MHhaQzRjdjVpMWhUcno5R0NNODU2Vk5pR05SdGNvc3FmSnVOVndLMDhXa3E4bDVSOVJrSG44Q3pEZFZ6eDNyTnNVMXpvcWUtMFpiWl8tYXY3NFBUNkxaVktYR0lreEU1RkFVTzRUQk9GdDRBaVpWZng3YWF1alp2M3QzaENybmU3ZnBGZjRFVGo3U0p1OE9xdE41Y1ZYeU93aHNFdHhXcVFWc1NqcjA2NFN4YWpnZjN3WlA1ZGtTX2JNNlFQVnQyaXVESDBMbWl1d0RJeXBiUEM2cEtOel96eVNqT3FoY2xuZTlyQkJDUkE1UVlRZDU0TmlOZjlpMFNpWTdCMmJPUzIyczdHZ2xLbg?oc=5)
 
 ---
 

@@ -1,16 +1,111 @@
 ---
-layout: id_redirect
-permalink: /news/pefloxacin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Pefloxacin"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Pefloxacin. 10 من دواعي الاستعمال المتوقعة."
+permalink: /news/pefloxacin/
+last_modified_at: 2026-12-20
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/pefloxacin/">
-<meta http-equiv="refresh" content="0; url=/drugs/pefloxacin/">
-<script>location="/drugs/pefloxacin/"</script>
-<a href="/drugs/pefloxacin/">/drugs/pefloxacin/</a>
-</html>
+
+# أخبار عن Pefloxacin
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Pefloxacin؟">
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Pefloxacin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Pefloxacin وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (10)</strong>:<ul>
+<li>اضطرابات التوصيل القلبي (heart conduction disease)</li>
+<li>heart neoplasm</li>
+<li class="indication-matched">heart valve disease<span class="indication-tag">📰 أمراض صمامات القلب</span></li>
+<li>congenital anomaly of ventricular septum</li>
+<li>pericardium disease</li>
+<li>القلب ثنائي الحجرات (cor biloculare)</li>
+<li>myocardial rupture</li>
+<li>heart aneurysm</li>
+<li>cardiac anomalies-heterotaxy syndrome</li>
+<li>carcinoid heart disease</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/pefloxacin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (2)
+
+### [مجدي يعقوب: أمراض صمامات القلب تنتشر بصورة كبيرة ولابد من تكاتف الجهود لمواجهتها - أهل مصر](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOY2pmeHBCT0wwTmtxM1VYc3djaURDbEZHelB1a2c0U1NlSHpuaUVYNkM2U01RVU0zQ1BhQmZnTVpyWXZIdGVOMDhzaGxHbThOb19iYkhCbDJ2aWVPcnZUMG11ZjhOVXV1OWx0SE5QQ05qRmhDVHBtUDJOa2o0MEJRMGRLT28wajlEbHdnV0NBTDB4VG5OckhxYTFuMUdlbm54cDAzUWNKblhRUjhQNWJXeW1zZ0hxWllocTEydF9FZHNRVnE2RGY1cW5UanJTb1BRNnJDVHViN1BZQWE4Q0Q0U1ZkZWRndk9pTV9VSFdKRS1WeG1pZ21HZWtTSWFCc0M3ay1qWFQyYkd6T2wwTzZpdUN1QjVycmhEckl4Z0JBWWNBT09KWkhMVkp6UTVWdF93bGpwUm11Y3g4T1U1Y3RETGpYRWhEdEY1eFFrbWRCaTBkS0l6NVowc1NKNTd5el84UmFTTzU5Z0hQVGRW?oc=5)
+
+2026-12-15 <span class="news-indication-tag">أمراض صمامات القلب</span>
+
+<span class="news-basis">الصلة: “أمراض صمامات القلب” → داعي الاستعمال المتوقع «heart valve disease» (L5)</span>
+
+المصدر: [أهل مصر](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOY2pmeHBCT0wwTmtxM1VYc3djaURDbEZHelB1a2c0U1NlSHpuaUVYNkM2U01RVU0zQ1BhQmZnTVpyWXZIdGVOMDhzaGxHbThOb19iYkhCbDJ2aWVPcnZUMG11ZjhOVXV1OWx0SE5QQ05qRmhDVHBtUDJOa2o0MEJRMGRLT28wajlEbHdnV0NBTDB4VG5OckhxYTFuMUdlbm54cDAzUWNKblhRUjhQNWJXeW1zZ0hxWllocTEydF9FZHNRVnE2RGY1cW5UanJTb1BRNnJDVHViN1BZQWE4Q0Q0U1ZkZWRndk9pTV9VSFdKRS1WeG1pZ21HZWtTSWFCc0M3ay1qWFQyYkd6T2wwTzZpdUN1QjVycmhEckl4Z0JBWWNBT09KWkhMVkp6UTVWdF93bGpwUm11Y3g4T1U1Y3RETGpYRWhEdEY1eFFrbWRCaTBkS0l6NVowc1NKNTd5el84UmFTTzU5Z0hQVGRW?oc=5)
+
+---
+
+### [مجدي يعقوب يوضح كيفية علاج أزمة انتشار أمراض صمامات القلب في مصر - بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zbnQtMDVIYWRCQWZVMlg1NmVLeEZHNTlSVG9rRWxkcHZOU0FDVGdJczJmME5CMmJ2Qk4wcmtENU9JQXhCNmc?oc=5)
+
+2026-12-15 <span class="news-indication-tag">أمراض صمامات القلب</span>
+
+<span class="news-basis">الصلة: “أمراض صمامات القلب” → داعي الاستعمال المتوقع «heart valve disease» (L5)</span>
+
+المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zbnQtMDVIYWRCQWZVMlg1NmVLeEZHNTlSVG9rRWxkcHZOU0FDVGdJczJmME5CMmJ2Qk4wcmtENU9JQXhCNmc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

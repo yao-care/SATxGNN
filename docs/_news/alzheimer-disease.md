@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الخرف (alzheimer disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الخرف (alzheimer disease). 3 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الخرف (alzheimer disease). 4 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن الخرف (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الخرف (alzheimer disease)؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>الخرف (alzheimer disease)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الخرف (alzheimer disease)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [هل يحمي الأسبرين من الخرف؟ دراسة على 347 ألف شخص تكشف العلاقة بصحة القلب| إنفوجراف - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tUlNfWHJhMmlvalNQeEFpME01LXQtekpvMU5GOWxHWF9YZHR5SmdqNFJOSEk1MHNlN3cxRTdtNDdZM0FmdjB4WWxwV2ZzajdWamd6Xy1B?oc=5)
+
+2026-12-20
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tUlNfWHJhMmlvalNQeEFpME01LXQtekpvMU5GOWxHWF9YZHR5SmdqNFJOSEk1MHNlN3cxRTdtNDdZM0FmdjB4WWxwV2ZzajdWamd6Xy1B?oc=5)
+
+---
 
 ### [هل يحمي النوم الجيد من الخرف لدى مرضى السكري والقلب؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMixgNBVV95cUxNb2d4M1IxWXZBZUZjUnNvVFJObFhsWTZTWEVraHBPaWU0cFZuak5VUkcxendRemFSazVObmxOcHZfN0lRTUt1SFRZTW9ub3R4bHp6OTRnenU5bU5kSFZzT3YxaXF3akhSNm1zVDBVMlh1YWRmWlpLNkRVdHpjSlBfX29mR2xGTU1EX0RZbVlwd0c2VGNwNkI5NjNJV1lJQ1M4OUUwU1UtZS11VEZMRC12YzNKNUhCMy0yNHBDOVl2MW9lc0EwMnp3OVJ5QVdIcXlNdVBGa19uWDRDVVdycFpfX2RnS0xXSXE0UXBQRHlpMnpSdm1vOFR2dG4tdnJXZjhHVDFRQTJFSGVhZ1RGNDZwbncxSFJVVnoyVkpGUGFudHNCQTJrVG9YMURkQ2Rrc1VuczZjbVhKZWtObzV2UEhPWWFqTlVpcXRHYXMzem50TEo3bkhucWprQU5RUS1GUzdSbVJnTVBqQUw3RjZmMFh1QkZ3aF9pTmtWQjVDVVpuQmpKUmNrRHVjbnlaSlNrSUJqRy1QcERYa0JuNWJjWnczRDhYS3lmeGlZSEhWeVlabWFOZm9qM2ZlRjNWOVFiVE1mZ0pxZzVn?oc=5)
 

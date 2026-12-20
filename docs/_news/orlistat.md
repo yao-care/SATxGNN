@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Orlistat؟">
-يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (21)
+## أخبار ذات صلة (22)
+
+### [دراسة دولية تربط السمنة بزيادة خطر الإصابة بأورام المعدة - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBiQmZFYng3Z3JrVFhNNmUtU1BCNi1oczkxTk1ZRXh5UEd2b19sNmNGeXRheXRPeGxudS1ndi1QY2lHMFpWYmc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBiQmZFYng3Z3JrVFhNNmUtU1BCNi1oczkxTk1ZRXh5UEd2b19sNmNGeXRheXRPeGxudS1ndi1QY2lHMFpWYmc?oc=5)
+
+---
 
 ### [نوفو وابن سينا الطبية تطرحان أقراص ويجوفي لعلاج السمنة في قطر لأول مرة - Dawaa News MENA](https://news.google.com/rss/articles/CBMidkFVX3lxTE95V1d2Uk4zdG52MTh3TkQxR0V6Y1I4V1hiV0M2d3ZVV2JIVm5QTDhNa2NvaEN2Y2FxX29TWGVoTFNPeEN3SEZKdnpoaHluajNIX2tEQ1JhMmswQjY5Qkp1N0tHbUVxS2dvQTY4bW5IUnYzSjg4dWc?oc=5)
 

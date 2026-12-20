@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Paroxetine؟">
-يوجد حاليًا <strong>34 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>35 خبرًا</strong> عن <strong>Paroxetine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/paroxetine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (34)
+## أخبار ذات صلة (35)
+
+### [رقم صغير يثير القلق.. ما الذي كشفته دراسة جديدة عن شاربي القهوة؟](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVldWlWYlp0a3d4RHFvaS1oZWJhblFIcFFwRlR3di1KYUJwQjlVWEFaOFdRNWwwektpVjdJWV92aHp6SFB6ZEJOUF9fdDJGdTBCYVppb19MamhVeDRvNExIZ19HdDBiTl8xUXRDUk95T2V2Q3picnRnY00yZjd6MkswaHhmY0treUp0VFdITGJNRl9FSnRZUG5Kcw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [i24NEWS](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVldWlWYlp0a3d4RHFvaS1oZWJhblFIcFFwRlR3di1KYUJwQjlVWEFaOFdRNWwwektpVjdJWV92aHp6SFB6ZEJOUF9fdDJGdTBCYVppb19MamhVeDRvNExIZ19HdDBiTl8xUXRDUk95T2V2Q3picnRnY00yZjd6MkswaHhmY0treUp0VFdITGJNRl9FSnRZUG5Kcw?oc=5)
+
+---
 
 ### [دراسة على 30 ألف شخص تكشف مضادات الاكتئاب الأكثر فاعلية - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5yVWg3aVQ4MFpMMTVSUzlIQ2x1QUlLSWxtN1JET3k5UHRaTHZsOGoyN1hDNS1nSXpqODdKaHA5RThEd2NSZXRlUEREUk9lZzg?oc=5)
 

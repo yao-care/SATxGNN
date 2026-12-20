@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Lisinopril؟">
-يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>Lisinopril</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>42 خبرًا</strong> عن <strong>Lisinopril</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/lisinopril/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (31)
+## أخبار ذات صلة (42)
+
+### [بنحو عُشر الثمن.. أول مثيل مصري لدواء قصور القلب](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNRGo1aFN2a25HenNrYVpXSWttaGw3VnplRnV0SXFLb3hZTlh3bHVEQ1RDNVZmenctSjhzZjFSZVJySVBBck4xaWE4NVc2aXNrY1F0SXkzTnhXUFVtZWpiZ0E3WHNGMDBYYUFVVHBvWXFsbHcyLWREWUtWX3hVd1ozTFc2NjFGTkJCV09wakdUcG1ZS3BsNkVCSXBpVi1sZXBZMjAweGw4VFZ5T2FLc3ZKS2xseVdFMDA5R2U1bmJxTmM5YzVDSzlzOS03YVlMLVI5cVpMVTFFUXpUTEhydTRNX2ZRc1FmM2pPcFZUN1dVYUpySXZCa1hRRERFdkdyLU9JelhwRkZ5WnBVaWhOTlA5UnU2emJDdGczZEd6dHlMWF9YSERRbExOcHphOVM0cHdudXlTNExZQ1p3QVg1MEgyUHNzNA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">قصور القلب</span>
+
+<span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [25H](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNRGo1aFN2a25HenNrYVpXSWttaGw3VnplRnV0SXFLb3hZTlh3bHVEQ1RDNVZmenctSjhzZjFSZVJySVBBck4xaWE4NVc2aXNrY1F0SXkzTnhXUFVtZWpiZ0E3WHNGMDBYYUFVVHBvWXFsbHcyLWREWUtWX3hVd1ozTFc2NjFGTkJCV09wakdUcG1ZS3BsNkVCSXBpVi1sZXBZMjAweGw4VFZ5T2FLc3ZKS2xseVdFMDA5R2U1bmJxTmM5YzVDSzlzOS03YVlMLVI5cVpMVTFFUXpUTEhydTRNX2ZRc1FmM2pPcFZUN1dVYUpySXZCa1hRRERFdkdyLU9JelhwRkZ5WnBVaWhOTlA5UnU2emJDdGczZEd6dHlMWF9YSERRbExOcHphOVM0cHdudXlTNExZQ1p3QVg1MEgyUHNzNA?oc=5)
+
+---
 
 ### [هل يمكن للرمان والجوز حماية القلب من قصور القلب؟.. دراسة تكشف سرًا داخل بكتيريا الأمعاء - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPMkNXdU44V2h1a1p5ODlnNUlGNjlsQk9fUmtrZTJWbEtSd2lXd1lmRWRvTUQ0ajcyMFgwbkVFdDFkSnc3WWFTYnhyWnFfelVUUkQwdGJZLVBERnFHS1VJQURHSnU0NnRnOFNhTEhMVmhXQXdQUVEwMGZFN0V4amUya1lJWU9KXzdIc3NSOUhEZE03OFJyMDdiWjJJRE5ldERXX1h0TXJEaWM2c1JaSnhydzFaNS11RUpLYjg2Y2t2YkpZNjlseWF1YWpJb0VPeTA0S1JnbmRqeGZnX2RnY2wxTnhwVHNOeGU5REtUN0VsTFgxZDNTeWFIODB1amdKczlGU3RlUmlETFRUN1NoYnh1ZTRXSFRHWEF5QTBabFhxV21mZUt0UHE5OXhiM0o0ZW1tb2RvZlkxWUxHZHgwNmZOazRyRnpmRC1EVmxVVXNWbUJER0NfSno1MFlWQkpuOWVxQURFWjVfS2pxRlhkemVxbw?oc=5)
 
@@ -80,6 +90,46 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [مناقشة أحدث المستجدات العالمية في تشخيص وعلاج أمراض القلب بجامعة كفر الشيخ - بوابة روز اليوسف](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rb2FTOG8yWmJXem9xaU1DcU8zQzhqaElaOF9SXzJLZjRYOWhHOXZhRkVSOFQtRFBCUWEya0hCSjFuZkN1aHRUNEk3aGNadw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [بوابة روز اليوسف](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rb2FTOG8yWmJXem9xaU1DcU8zQzhqaElaOF9SXzJLZjRYOWhHOXZhRkVSOFQtRFBCUWEya0hCSjFuZkN1aHRUNEk3aGNadw?oc=5)
+
+---
+
+### [مؤتمر طب كفرالشيخ يجمع الخبراء لمناقشة الجديد في تشخيص وعلاج أمراض القلب - مصر البلد الاخبارية](https://news.google.com/rss/articles/CBMixAJBVV95cUxNZ2tqQXBiMWpILXFoTVV5YUQ3d3NGOHdfTkhpQmRYeHFjenF0RHBXblNoQzZYRS1EaTQ2eG9nTDRLcGhIUnE5azBmdFJtLTVZMUp6bjk4OHEtcEpPTkJ0Y2RBaTBDRlByamhrVXJoUVpkZllHZmJ2UGlRdDk3T0tvM004SXA0Uzg3cWQ0TmIxbl9LOC1majBWR3VTMlhEVWlvcndoMXlzRjhLN09GamIycjJYWVdiNU1uUUJXd05zYTNSMXVkbmw0WWtFemEtMjVvX0ZSUWVxdE9SUUVoLURWd1FGWHRNVDBxRXM1LUZwVVZHVGZ0VVJWYk9aTDhtZWJpSVA4SzdDRzh3OXFlV0k1bTd6Ti14TlhCUXhPazVSenVPNjJJVk5XNlJmM0NTdnJ0Y0tRbWI4RFd1aFhqa1p1dmdsbTg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [مصر البلد الاخبارية](https://news.google.com/rss/articles/CBMixAJBVV95cUxNZ2tqQXBiMWpILXFoTVV5YUQ3d3NGOHdfTkhpQmRYeHFjenF0RHBXblNoQzZYRS1EaTQ2eG9nTDRLcGhIUnE5azBmdFJtLTVZMUp6bjk4OHEtcEpPTkJ0Y2RBaTBDRlByamhrVXJoUVpkZllHZmJ2UGlRdDk3T0tvM004SXA0Uzg3cWQ0TmIxbl9LOC1majBWR3VTMlhEVWlvcndoMXlzRjhLN09GamIycjJYWVdiNU1uUUJXd05zYTNSMXVkbmw0WWtFemEtMjVvX0ZSUWVxdE9SUUVoLURWd1FGWHRNVDBxRXM1LUZwVVZHVGZ0VVJWYk9aTDhtZWJpSVA4SzdDRzh3OXFlV0k1bTd6Ti14TlhCUXhPazVSenVPNjJJVk5XNlJmM0NTdnJ0Y0tRbWI4RFd1aFhqa1p1dmdsbTg?oc=5)
+
+---
+
+### [نواكشوط: مؤتمر أمراض القلب يدعو إلى الوقاية والكشف المبكر](https://news.google.com/rss/articles/CBMiTkFVX3lxTE45TEtKV0Vvd2pVTFdfVUlPQ3BmalY5UGNodmk2VThpNHFPLVZySWxGSWVTNVpuclJvN2RBeXF4dUhqM1MtM1VibzJvRmU5QQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [تكنت](https://news.google.com/rss/articles/CBMiTkFVX3lxTE45TEtKV0Vvd2pVTFdfVUlPQ3BmalY5UGNodmk2VThpNHFPLVZySWxGSWVTNVpuclJvN2RBeXF4dUhqM1MtM1VibzJvRmU5QQ?oc=5)
+
+---
+
+### [جمعية أمراض القلب والشرايين تفتتح مؤتمرها الـ12](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5faFNiNzlFVi1MWHlqR1M5bllJd0dsQlJqQk02Wm1Gd0F4YU9TWmd3MXJQNmZyaW9RWU1tRGN6QWtEQlhPSjltYUhzTjdNU2RfYjJhOExmVW00RG1iTHBmRQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [www.alakhbar.info](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5faFNiNzlFVi1MWHlqR1M5bllJd0dsQlJqQk02Wm1Gd0F4YU9TWmd3MXJQNmZyaW9RWU1tRGN6QWtEQlhPSjltYUhzTjdNU2RfYjJhOExmVW00RG1iTHBmRQ?oc=5)
+
+---
+
 ### [اكتشاف نظام طاقة خفي.. أمل جديد لعلاج قصور القلب وتلف عضلة القلب - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0ZGUkgwV01kY050TUZxelBVRnZCVnowMHdZMVIxNzh3cjN6QkloVDNyY2ZXVzRfMGJiV3hwZE9jMXZwR0g2UjhMRzJBUXBxS3NTTl9MZmRXUU9ydHRseG5IX1FaNDhISWZmUlh1b2VHaTA0UEF6WnpWVld4ejBFZjRYRjYyUlY0alE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">قصور القلب</span>
@@ -87,6 +137,26 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
 
 المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMiigFBVV95cUxPV0ZGUkgwV01kY050TUZxelBVRnZCVnowMHdZMVIxNzh3cjN6QkloVDNyY2ZXVzRfMGJiV3hwZE9jMXZwR0g2UjhMRzJBUXBxS3NTTl9MZmRXUU9ydHRseG5IX1FaNDhISWZmUlh1b2VHaTA0UEF6WnpWVld4ejBFZjRYRjYyUlY0alE?oc=5)
+
+---
+
+### [ولد عثمان: توسع التأمين الصحي أتاح للفئات محدودة الدخل فرصًا أكبر لعلاج أمراض القلب](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBpN1ZEYl9qSnFwMG8tZEwzcFBWMVVYYjVjQThsRDNRQjhRaVdDcTJEelhnVENHamJLQXVvVmlFMzByc3M?oc=5)
+
+2026-12-18 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [aqlame](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBpN1ZEYl9qSnFwMG8tZEwzcFBWMVVYYjVjQThsRDNRQjhRaVdDcTJEelhnVENHamJLQXVvVmlFMzByc3M?oc=5)
+
+---
+
+### [النائب البرلماني المعتقل محمد بويا يدخل مستشفى أمراض القلب](https://news.google.com/rss/articles/CBMivgJBVV95cUxORWpGWUhUWDlQMUlPYUo3bUZ0YWstQTV1MFVMb2doUkVjNVByanYwcEFiVnhNRlRsQmJ1SV9RQlctMmgtb3BVUkVUYnF5SHRlS00zNFJIazhTT1BJMFllV3pCZm5pMGJoU1g2SHRvZm0tdGM5THVQWTdHZzFoY0JMSWphZHlpZlF6VGZMdmotalNaeGZXbHVsNHdWbVZRaUZPaDJHUzhwcUxnUkRwMzNOeUdjeUMtcUJuMXRPZnA0OUpTa1hjdU1fNGdaa3V4QUhiNHF3WnlFNUo0a1l6QzI5clMwNG82WlRzdGtEcnRLU2VDcFBMZlZxMy04OE9JZk9YcTlzc0FSMmFicy01aHlFQi1Pd2FUaU5GeWVwMmY4eWFTOTh3R3hzN2JCTHFPU1VBVXdraUJIRUJ0NzB6bUE?oc=5)
+
+2026-12-17 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [mithak.com](https://news.google.com/rss/articles/CBMivgJBVV95cUxORWpGWUhUWDlQMUlPYUo3bUZ0YWstQTV1MFVMb2doUkVjNVByanYwcEFiVnhNRlRsQmJ1SV9RQlctMmgtb3BVUkVUYnF5SHRlS00zNFJIazhTT1BJMFllV3pCZm5pMGJoU1g2SHRvZm0tdGM5THVQWTdHZzFoY0JMSWphZHlpZlF6VGZMdmotalNaeGZXbHVsNHdWbVZRaUZPaDJHUzhwcUxnUkRwMzNOeUdjeUMtcUJuMXRPZnA0OUpTa1hjdU1fNGdaa3V4QUhiNHF3WnlFNUo0a1l6QzI5clMwNG82WlRzdGtEcnRLU2VDcFBMZlZxMy04OE9JZk9YcTlzc0FSMmFicy01aHlFQi1Pd2FUaU5GeWVwMmY4eWFTOTh3R3hzN2JCTHFPU1VBVXdraUJIRUJ0NzB6bUE?oc=5)
 
 ---
 
@@ -157,6 +227,46 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
 
 المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE82RkV5RTJDYjFWZGVueFZKUEM1MWhPTFVNOHZuM09RM25Xc3psUDRBUV8wbUxOclo5amxISUJiTmtBSmFQZHozUmhJbzdLWU0?oc=5)
+
+---
+
+### [مجدي يعقوب: أمراض القلب تتصدر أسباب الوفاة عالميا.. و90% من العبء يقع على الدول النامية - صوت الأمة](https://news.google.com/rss/articles/CBMixANBVV95cUxNRXE3a0NOVXR0OXc5Uk43MEJZeWNKOGFTRHNoWFVxMXBqUWZoazdVT292d21pamRrbGs2UHkxWEVIeUY5UE5fanlEbzJIajJfQ1hrNXU4eXpQOFB3SnF2Q1Y0WFAyRzgtSTVhYktTOWg4cng1X3FYeG03NVJaeEYwbHYxQ0pSbjFzRzNIcnkyT2U0WkVTVmpJMHNkbENDbmNHaEpETFhXVl94NzBDU1hXaDQxckU3MHo0TUNmRUxQcUpEdEQ4WEQ2T2tDSGtEanJ5TDB2Q25yeThhOG8wOUVtNFFod0g3OC1BeUdfeFhHaTZ1Rk94b0c5ODh1OVk1bHdUaERqT1FDbG1iTFVJcVNiTjNjZWs4S0hHd19KU3BnZFZuUUxGaG81Q1c3MW1SOWFxYUVYZEpuVVdmblpYX0NEX2ZlT0R4dnJGQ21paGU1WDl6a1pCbWVHYXpfRndJTHlnbVdQcUpZcEVuSk5IYXRIM1ZSM0JJa0ZBMkVDVjhNUHVYX0c4MmFUUnhGZzN5NXNYRHl5NFJreWE4TlVqNS0tYzdIbjROVmx6T0g1VXVCS2VDRDhKaUFwUnFSbUU4RDhfZ3FEQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [صوت الأمة](https://news.google.com/rss/articles/CBMixANBVV95cUxNRXE3a0NOVXR0OXc5Uk43MEJZeWNKOGFTRHNoWFVxMXBqUWZoazdVT292d21pamRrbGs2UHkxWEVIeUY5UE5fanlEbzJIajJfQ1hrNXU4eXpQOFB3SnF2Q1Y0WFAyRzgtSTVhYktTOWg4cng1X3FYeG03NVJaeEYwbHYxQ0pSbjFzRzNIcnkyT2U0WkVTVmpJMHNkbENDbmNHaEpETFhXVl94NzBDU1hXaDQxckU3MHo0TUNmRUxQcUpEdEQ4WEQ2T2tDSGtEanJ5TDB2Q25yeThhOG8wOUVtNFFod0g3OC1BeUdfeFhHaTZ1Rk94b0c5ODh1OVk1bHdUaERqT1FDbG1iTFVJcVNiTjNjZWs4S0hHd19KU3BnZFZuUUxGaG81Q1c3MW1SOWFxYUVYZEpuVVdmblpYX0NEX2ZlT0R4dnJGQ21paGU1WDl6a1pCbWVHYXpfRndJTHlnbVdQcUpZcEVuSk5IYXRIM1ZSM0JJa0ZBMkVDVjhNUHVYX0c4MmFUUnhGZzN5NXNYRHl5NFJreWE4TlVqNS0tYzdIbjROVmx6T0g1VXVCS2VDRDhKaUFwUnFSbUU4RDhfZ3FEQQ?oc=5)
+
+---
+
+### [مجدي يعقوب: أمراض القلب السبب الأول للوفاة والمعاناة على مستوى العالم - جريدة المال](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNTzNqR0hQcWhuVUVVR056MDVFc0NxYlVvRjdTal9lYUJTekZDNktoQUxPejFsY241MVFiUUJLdVl2Zld4MEtmVE9rRXg1NnBoUGczYUl5alVNQTIxZktLZlhac09mTW9oU0VKYVBMRm1Bck0zVVZyVGRYSVBtOHFPTVBVNUk2VERSWHduUTZOQmJ3REVFX2I0ZG9ienF1UUlOM1pQMEZVT19GRDN1VVdhMFdmanBlQXJsdl9qTUlZSUZuMmRmU01qLURyWXlyakF0V1VVYmZtOGhRWHNKSFpQODZFTXMyWWc5X0p2LTZtajZ1VXBzQV9Kb1UycFJQVUlPeFlDMXZuNS1aNmEtTFV3c1c4Zmg3RkpfZFpSTjJtY3hKY1A1ZGFTQVc1NmI1RmRjenlfN3BranF5NHdPMmJ0dTlrUmZwWHpFZmdYV2Z2VUVlZmlzNEJXSE9zZmNyTVc3TGZiSGZ3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [جريدة المال](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNTzNqR0hQcWhuVUVVR056MDVFc0NxYlVvRjdTal9lYUJTekZDNktoQUxPejFsY241MVFiUUJLdVl2Zld4MEtmVE9rRXg1NnBoUGczYUl5alVNQTIxZktLZlhac09mTW9oU0VKYVBMRm1Bck0zVVZyVGRYSVBtOHFPTVBVNUk2VERSWHduUTZOQmJ3REVFX2I0ZG9ienF1UUlOM1pQMEZVT19GRDN1VVdhMFdmanBlQXJsdl9qTUlZSUZuMmRmU01qLURyWXlyakF0V1VVYmZtOGhRWHNKSFpQODZFTXMyWWc5X0p2LTZtajZ1VXBzQV9Kb1UycFJQVUlPeFlDMXZuNS1aNmEtTFV3c1c4Zmg3RkpfZFpSTjJtY3hKY1A1ZGFTQVc1NmI1RmRjenlfN3BranF5NHdPMmJ0dTlrUmZwWHpFZmdYV2Z2VUVlZmlzNEJXSE9zZmNyTVc3TGZiSGZ3?oc=5) · [اليوم السابع](https://news.google.com/rss/articles/CBMihwRBVV95cUxPQlp5WkxCX0M2YXRfM1JmU3M0c09YMlVJZENjY1RtRzR6NlJybHFGM0FpZXhpTFZMLUJzeEpvSW9ENUZvaGJlel9tRklDMEdqdVZqY1BTU2hkU1NDTkVOMkRPRlFLZ2tsb2VxMnJWQWUzOEJVOGdrTmE0RkFxOHNuUE1TQWdHZEpNdF9QQUZtSHhYOVV6Y0Iyb1hnakp3a1dZdW1TQ05Gcng0WDY5Mm9KSkZnUzVQTFVZdGNnQ0hqOF9aU01LVzFZWTA2U2d6X0pFT0ZJQmdSWVlzRnlQTERCR0t5THFoQlh6RnRWN3JhWmZMZFlZQzJVVlJzZ2lnZko3Rm9mal9kaHBha1lIeHRYUXZ1dS1idFduemJvRWdKanhuVC1kNFY1WlVSeWZ5MEI2ZlRwNWJSa3FCNDAzMkJTb3NoMS1nTmRtcXF6NDlFellPeWtRQkhHRnlCNmd2NzNiZDhPWnIzb0ZsUjF3Mi1pSENfR191alRCbFBRb0xJN0VEcFI5NHg1UUZHRHFvZ1QzTUhLSjBNd3R3OXRKXzBibVZEdE52T0Mzd01BYkFTY2lzMnh5a3Rxa0hYdk96M3BaMkV6RWNxVVdZeU5LZTM4cGZOSVVaU2Q0NnJvWnNwRC1UWnV4TzE0OXN3U3N0QURoS1EyUlNLSm1hUXN4M2FQQ0JraVg4WE3SAYIEQVVfeXFMT28xYUVhOG1mZDN2U2dBX1FrYmtzdUxnZzdtMmxvZ0x5ZzRoa2RnaVVyMWlkNnBXZ3NJUXN3VnNUbFVUUlVzTUx3QWZTdmg1MjZlZEkwUzRjcHdJWWtaTFlKcmR5b3JCb1JTWFZBeUpXNG9GMV9IMkVGS3pFXzFZMThTamZtZkNJRkxKRGhzeTNGQ05vdkhxSkZrb29JNXRGd0lzMi05clVoVy15UEJGTy1BbHZNWGxqWkd3aFptVUVELXpVRGJsMlZHT1hNb1dtSEE0d0FTVzdKTXByZWphLXNSYWhZX0ZoY2VGMU1ZVnlxVW5NaFpFeTlBN1ZSODZ0NjBtajFQLVJnQWJBT1RjZWVxSkEwaU1YakJET2VvWmRIV2ZaZEtZQXgzUFFXVXlDRnpwa2ZGYklYcjhQZmFxTDdUWFo1eVY4ZC1IX2xiM21iWWVLUHIzNTZvbGprM2hvMFFXSHgxOUxqYnhrYnVYVkcwSXhnZG5UVU01OTFBWGE1d04xN0U5TVBiQU1OQ3pXT2J6SE1qZGlqaFFER0JCeXhhNHJJS0FRenlVN0VCUVMtdkFGZUJrSlBoaVFIZUxOT3VYbjF5X2Z2RXViSUpxR0o5em9PaHVPTEtldTltWU11OVZzdkNBUlVFTUh5eHdkeXllZFZIZW0xSFVnVjJ4QW1Ldw?oc=5)
+
+---
+
+### [مجدي يعقوب: نحتاج إلى العمل معًا لمواجهة أمراض القلب وتقليل معاناة المرضى - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ScTY3ZGVPdlRwRmpUMWRZbTFVQkVlUF9qd2lnT1dEazdKNFpTMGsyNDJyS3dCTXpUY1VTd2dnZUdnTVlMVnNn?oc=5)
+
+2026-12-15 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ScTY3ZGVPdlRwRmpUMWRZbTFVQkVlUF9qd2lnT1dEazdKNFpTMGsyNDJyS3dCTXpUY1VTd2dnZUdnTVlMVnNn?oc=5)
+
+---
+
+### [مجدي يعقوب: أمراض القلب تعد من أكبر أسباب الوفاة والمعاناة حول العالم - مصر تايمز](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sbW9GQlRXQ01taGJSVW4zTHI4TC0tTkNveUxETC1QakxlUEpNaHR4SHFDUWFEaHYtRnhuYmdxbnB3VlMxZ3Fz?oc=5)
+
+2026-12-15 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [مصر تايمز](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sbW9GQlRXQ01taGJSVW4zTHI4TC0tTkNveUxETC1QakxlUEpNaHR4SHFDUWFEaHYtRnhuYmdxbnB3VlMxZ3Fz?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Pioglitazone. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/pioglitazone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Pioglitazone
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-19
 
 ## أخبار ذات صلة (50)
 
+### [يقوم مستشفى تام مينه دوك العام بتحديث معلوماته حول التصوير التشخيصي وأمراض القلب والأوعية الدموية ومرض السكري.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYnlrSmlxczlsY2hWLUlPc2VSZDJjcjducnJqeV8xRHNKWkM4LU1hTGVmSFc4QXJhX1VTZldhTk5vUUcyZTd4QWxUSG1JVlF4X19JNmxZdkQ5dmkwZGNCeGp5S0MtYzNpSGlpNkdVQjY5WEx3eW5jM2ptNkswbW52bW1Jb1FzUmlmaFVnQnE4Q0JBTzJMeVdZYXpvUFp1b0l0REc4UEpvdHdhTUVuTm9EV2hFSmpSRHlUVmFqbW81TnBuTkFvU2puRg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYnlrSmlxczlsY2hWLUlPc2VSZDJjcjducnJqeV8xRHNKWkM4LU1hTGVmSFc4QXJhX1VTZldhTk5vUUcyZTd4QWxUSG1JVlF4X19JNmxZdkQ5dmkwZGNCeGp5S0MtYzNpSGlpNkdVQjY5WEx3eW5jM2ptNkswbW52bW1Jb1FzUmlmaFVnQnE4Q0JBTzJMeVdZYXpvUFp1b0l0REc4UEpvdHdhTUVuTm9EV2hFSmpSRHlUVmFqbW81TnBuTkFvU2puRg?oc=5)
+
+---
+
 ### [في خضم النقاش حول إصلاح المنظومة الصحية.. فئات هشة بالحي الحسني محرومة من أدوية السكري وارتفاع ضغط الدم](https://news.google.com/rss/articles/CBMia0FVX3lxTE5jcERmUUhXZFA2WkdvYUtqQ2hlbmR1TjR2N2VZalJFalMwZ1lMczVMd2lDRUUzMng4YmRrZlBCOGgwU3NsaWpWeGJTUzZFZGxsSDV4czJ0dDhySHNXOV93TXNCdUNKQ1JZOEVj?oc=5)
 
 2026-12-19 <span class="news-indication-tag">السكري</span>
@@ -60,6 +70,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الكونسلتو](https://news.google.com/rss/articles/CBMiogRBVV95cUxPYnNUQ0FxNkR0Z3ppZl9BWEhHS1hXY3RkSVF2MTlQc0pVMklPRHdKbXdQVjNOdkluSEdDX2xkWmNhWjJvcDRSMVUwbUxKT09sM0pXNDdFUmtVdkNzalkzWVNmWkZEY2Z0ZWFkTm05VGNmQXhVV2lKVHQ4V0hBT3ZWS1Nxc0RSNWR5dmZUTDBkR2ZGaVFmR1pzV3lqMEhGVVEyeFZpMWZuTV83ZUlHTjFobm8tQVZIZmhlR19OQ1pMdWU4Zy03OGtpRjFWTktkVnBGRDVhbVhvcnNOSEFXX1Q0TXZJSWg5XzRnelItRlFPcWdhc1RNdy0xNG9vckNPVmxHUUJCTTZyU1poNDM2eWdSZ00xMmlja1YySjJvNTF2SUkxYTM0VWJ6blp1UEd3WUV3V1AycUc3NlpxdTlYOU5yaDN4WXdVUi1nb1dreS1ZZTZxUlhRSVdjN3pQaEV3ajNUM0lMTEVzT1lOQWhYRzllVWhCMEhXbTIwUGZhcS13TkJidWZvRkR5NjVFWWRDYktsY1VaOUxHbXYxN3dDREdpV2RTTU90TlAyd0pZcDd0TzNCY3RCa0tkbXE3UXd6OHFtU0FoU0hTMlNSWm9VM1lYMFNVZUpNdE9FMmdSYmhEUUtSaDdJOVc5TTdFQlJwQWZzbEFRVFJ0ZllVaG1JYVJkUTJJMjBKblZxZzBRNGdoRFE2M2tJSXo3RGVQZDB6Wlp0bXfSAacEQVVfeXFMT24yeFAwQmcyN3lBakJES0ZnYlgzRkt3SmJDRnFVeVF6V3gweDhCZEVUbjFOVmNtUVVERWkxNHdBQzhrRUQxYnd2X2FpSkdFdHBmMVMtWW5PSHFpcDV1bkZHdS0wb3UxZ0VMQjRVY3lXS1M3bUhINmdSUU9pcTZqTzF2TlROTjhQNDJyV2hYdHdXZjhNdF8xUldxRkJiRU5NU3hhX0V2OFZYZ3lUXzNaRTZpY3RnQ1dlRGJVOHhIcGlod3hSVVdkaGdSdG5rc0VoXy1HTlVWOERKMWgxSmxLZGIwSk1KTWRIeU9Ock1CUl92V1hxQ2VDWG5yMUVydmpuVno0c3h4UlQ5ZnU1blprcWVNT1hGdjU5MzJ6cjdRUms5STVTdDk4WUFyZjhDc0VWb2JpRU5xVTU2WnhtUXpJNlpzbkZOZm9sTldqQzVRWElRVHFlUnJYakM3bDRhZGZtaE1XQzBzN19pMDVfMWVZc3hIck9rSXBscHJoQzdxa0hud0pPS2VkX2RJUzFaRTZfdzdhRGVxUDc5dGVjWlQtWlQyX1ItUzdiMy1sSGRZN2ROT1RSbG4ybEJkQVhkN1BnMk9NMkdfbDRBU3UwUU9ORHJ5V3U5LVJ4RUd2UWg5QkZNUnNpZ1hLdXBiQWpGM1JkM0pocHBLM1gxeGhYbHBzcm84LVlGQnNTYzMtX3Rka2RweE1IZ2hMVWttNEZsZHJ1OWxLT0xteFE?oc=5)
+
+---
+
+### [بالذكاء الاصطناعي.. رمد المنصورة أول مستشفى يبدأ الكشف المبكر عن الجلوكوما واعتلال الشبكية السكري - بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1pTXpyUXA5dUU5d1lHejZ2YWV5Q2hrcUtkTW5WakhOS3hfNWVNLThrYkNHa2Zod0Fac2VTRWtBM2s?oc=5)
+
+2026-12-19 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">الجلوكوما</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1pTXpyUXA5dUU5d1lHejZ2YWV5Q2hrcUtkTW5WakhOS3hfNWVNLThrYkNHa2Zod0Fac2VTRWtBM2s?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiswNBVV95cUxPdmFBOS1WMUFLaGt2SzdhMHNMcjBic1NSdlA4TDdsYVNncDF3Z1Y4Rnk3dWFraVFYNXRUc0p5dWptZzRNUHdDUHRWSGszUU9mbkZGdURkcmdHT3J4V0xJYUxsVWRvMDBKS3hkV1RscThZNUtmaGROU1JkTy1lLUVFMnhDMnZ2cHBqelpaWWpBLXdKZDZEdjNSSHdSZzQxaEpOOUttYURwUnQ2VC1FbGtZXzZmS1pTaG9hUkRfS1VHWHdtblYxSTBxdlpsRjB0ZlpQTTdXQnFNdzRLVlBhSVdFaE1lVkxZOU9ia2JzVjdaSHJRWW5OOWg1LVpOMDZPS18xWGVJV1FUUGJQMU11RTZhWUhlT25fOFVxS01wUEQ0SmFDSG5PVXN5eHpFTTFOX2JYRDJTQ290UzJwUVFCT0xPRWNJUGhNSlJuU3dKUEZldFRrMTg4RW0tOURUbTRHc2lZdnZsOWstd2V1NmhRNEZzbGIzR1U1RG4wb0tCcnktZnE1S211NU05WFlreFdVVFczX0lETjhUYllDaktZSlljYXJqSlExRnVuYzJMcVliN2pfYk0?oc=5)
-
----
-
-### [السكري وصحة القلب.. مضاعفات صامتة تستدعي الفحص الدوري - Medi1 News](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqdlNfaXlzWFJqVXBGQ3JlUW9QR3FzX1BHcC1Jdm5Eel9oTWY5YkFZSVF6akpzd0xlZVZ4a3FrNGpTQ0xtR1dRN1M3ZzZWZkszRlRCOEl1d2VubS1F?oc=5)
-
-2026-12-09 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Medi1 News](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqdlNfaXlzWFJqVXBGQ3JlUW9QR3FzX1BHcC1Jdm5Eel9oTWY5YkFZSVF6akpzd0xlZVZ4a3FrNGpTQ0xtR1dRN1M3ZzZWZkszRlRCOEl1d2VubS1F?oc=5)
-
----
-
-### [مؤسسة الرعاية الأولية: الفحص المبكر يحمي العين من مضاعفات السكري - جريدة الشرق](https://news.google.com/rss/articles/CBMijgRBVV95cUxNb2pkLTJFMXpHR2NKZzloX2gtNGYzdXBuenFOSm9kZ3gzbXZZN2cyUlItbG9GNXFYeGF3MDdOZ1JvT2pycGhNSEY4S2xLblEwSXd1X1lITUNoYi1JX1BUMnVJRlkyTi02UC1sYnRGWDBCYmozcjV1aXd1a3dyWXhyNlBhYTk0WGg2V0d5NlFGSUluYUVqa3JDZlczTnMzYUdyLWxWUkllUEljWUdGWDZWZUtteUUxcklkaUVkal9sVUtSaWdvSzBTeVZOd0hJVTdxcHVNWm1SNmVEeHJIOTBFbXVxYnZvN3VEMEFuUVhUSmIwQnRpdk1UZ2ZhUGVtNGx2Unc4RjY1OEpvY2psQk5DanNLcTRVelZIdFAtU2llOW5jX2t3eEx1NmZWQVZoTDE2QXVjT3pNaWkxMWxGZENyQTM1bkxVRkVYV0RhRjVTdVotWElnb09lQW5kUl9rU21XQmJSd3lSVnVOV3NQQUxRS3I0RVljbFVHSDRZOWQ5bXYwM0c1ZFpmN0p3d0p2Yk5MUDJtd3JMYzhwbktBRGt1dUpPRFdrV3RDU0U5bWJfaHFmbHplODJCbExmLURkWWJOZ2owcmVqNjhxQXFKdmhsNFJ3bXUyQ0ZtbF91eUYyVVFKOXVMUm9aMENnSGRCcEJMOGUwNXBTVHhPbnhCekhBeVVEQ01LSWZDMXRmTHFn?oc=5)
-
-2026-12-09 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [جريدة الشرق](https://news.google.com/rss/articles/CBMijgRBVV95cUxNb2pkLTJFMXpHR2NKZzloX2gtNGYzdXBuenFOSm9kZ3gzbXZZN2cyUlItbG9GNXFYeGF3MDdOZ1JvT2pycGhNSEY4S2xLblEwSXd1X1lITUNoYi1JX1BUMnVJRlkyTi02UC1sYnRGWDBCYmozcjV1aXd1a3dyWXhyNlBhYTk0WGg2V0d5NlFGSUluYUVqa3JDZlczTnMzYUdyLWxWUkllUEljWUdGWDZWZUtteUUxcklkaUVkal9sVUtSaWdvSzBTeVZOd0hJVTdxcHVNWm1SNmVEeHJIOTBFbXVxYnZvN3VEMEFuUVhUSmIwQnRpdk1UZ2ZhUGVtNGx2Unc4RjY1OEpvY2psQk5DanNLcTRVelZIdFAtU2llOW5jX2t3eEx1NmZWQVZoTDE2QXVjT3pNaWkxMWxGZENyQTM1bkxVRkVYV0RhRjVTdVotWElnb09lQW5kUl9rU21XQmJSd3lSVnVOV3NQQUxRS3I0RVljbFVHSDRZOWQ5bXYwM0c1ZFpmN0p3d0p2Yk5MUDJtd3JMYzhwbktBRGt1dUpPRFdrV3RDU0U5bWJfaHFmbHplODJCbExmLURkWWJOZ2owcmVqNjhxQXFKdmhsNFJ3bXUyQ0ZtbF91eUYyVVFKOXVMUm9aMENnSGRCcEJMOGUwNXBTVHhPbnhCekhBeVVEQ01LSWZDMXRmTHFn?oc=5)
 
 ---
 
