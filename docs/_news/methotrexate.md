@@ -41,6 +41,26 @@ last_modified_at: 2026-12-20
 
 ## أخبار ذات صلة (50)
 
+### [علاج المناعة يفتح نافذة أمل جديدة أمام مرضى سرطان المعدة المتقدم - نيو ترك بوست](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3N5aTR6UVFzRTVXZjN0emU4d2RPUGVaN0l6MUFhdXN6TXkya3BSd1d0RTVrQUswcGVld3dQempjblpLTGo2N1pjTGJSZUZxZk5sNnFPNVVvWEtHblVtU2pNZTZaOWR5QmRpU1pSU1dnaVdsYXk1ekkyMEprSGUwek5xSHZvNUptUTJLWEFhYy1YQmVRSm9mVFl4Njd2cnRMVS00bEFseDR2UQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3N5aTR6UVFzRTVXZjN0emU4d2RPUGVaN0l6MUFhdXN6TXkya3BSd1d0RTVrQUswcGVld3dQempjblpLTGo2N1pjTGJSZUZxZk5sNnFPNVVvWEtHblVtU2pNZTZaOWR5QmRpU1pSU1dnaVdsYXk1ekkyMEprSGUwek5xSHZvNUptUTJLWEFhYy1YQmVRSm9mVFl4Njd2cnRMVS00bEFseDR2UQ?oc=5)
+
+---
+
+### [استراتيجية جديدة تحد من سرطان نخاع العظم - آخر خبر](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DSjk1ajc2MEdmUUxvODFvSkNoMjhXbXlYQkRyUHlVSTdpeTBkd0hHLTZtWUZQeTliMnRlSW4xelhSeTVxSmlzZUZ3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [آخر خبر](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DSjk1ajc2MEdmUUxvODFvSkNoMjhXbXlYQkRyUHlVSTdpeTBkd0hHLTZtWUZQeTliMnRlSW4xelhSeTVxSmlzZUZ3?oc=5)
+
+---
+
 ### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
 
 2026-12-19 <span class="news-indication-tag">التهاب المفاصل</span>
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMisANBVV95cUxQRmdNZXY3eUNEVG4yWUR6eWJKSXgzX2N1T2I1Yl82dm9jU2FGcW5TU2VSQjRiRlNGaGtrcHBTU0JWQXZaYWpTNGZianp5enJ3WWdyd0swQk9qUGlSaWFQRW1zMFN6S3BVV2xPbWpKWXI5azlndTh3UkZud1MwR3hsTDNCdVQyYldwQUtlZXVkaVZ5dkwwQ244anQwZjNuWkxMQno1NGVJcVkyWnBXX0dBUWdYV3gtNEl4aFBIU2ZyNk0wZTZnTDZKbEVYMUpKXzVEZ1FQTEU2MzVvQnJQamc1b214XzlJVTlDdUl1SWxGWFJpNENrQ2diamtMbUZ6LVRqdlluTmo5ZWlvLXV6VVNlekVpb01qVWkyWWFvbXFWczFseDBmZldXYWtJeG1uZG5jV1dmRkVBSEdyUzQ5aDV1WVdKenQ2TXNObWFXbUVuQUQ4ZjF2ckdkT2J6UmhLRGs3cjhOUGpMR1hndkk4RVB3MFktOUNtZmZrcEJsNmFSUTRIcnJCMEpvZHQ0SzdnenF2dHBMQk95eW9iRW1oSzcycXVfZWFNYXZkUG1XSV9wcWQ?oc=5)
-
----
-
-### [تقنية جديدة قد تتيح علاج سرطان الثدي المبكر دون جراحة - الشرق الأوسط](https://news.google.com/rss/articles/CBMizgNBVV95cUxQNjdsY0UyUEUxc1pjOEo2UU1KdVVBUGNHN0hjRmdJd2w4NVNMc0pvTERQcld6ZjRrbGdpYnZnZEVXRFE1M2FnWmk1bHJKWmZPVkhQM0FlWklCeEk0S29DdkdpWUVqMFhkUE1NdjZJbW9QYVRmd1ZOaFRnNC15enpnbTZUUWNVWUNDMGNvTFNIalFpTVhCVkxXRVJQbmpyNVBlU05pcDFYenJKMl9XeF9NWkdyRTQ5WnhkeDR3RVlSdGhld1FCWmphWUYwT0w5S2IxbHliOVhDdk11VWU1blBFVExGYUVsYm1wWFlZUEFhaUp3dU93RHUzeGxDSjFNX2xjdmtURU5IdWNpbXFYTkkzS3JzRVpESnhRekh5QmNWbmZ4TlI1NFgwSmhvclNVOWd2a2dCREw3bU85M0NiOUZzdlg0alYzRlZkclN1bDlxUTJOd2cwMk16VGp5ZDRWZ1MxcEk1dnFGMFZfRmdneVNlMm1rVXNBU25vSUdydDA0QkJaVklCOGhqZHlqZS0tWFNmbU1xUVJLeXpGTnc3Zy1hNUJBcC1IaUhQYUNQc2x0bVZkNTl4anBPazR2cVpEdF9la3RFRlcteEtqbFhwc0E?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMizgNBVV95cUxQNjdsY0UyUEUxc1pjOEo2UU1KdVVBUGNHN0hjRmdJd2w4NVNMc0pvTERQcld6ZjRrbGdpYnZnZEVXRFE1M2FnWmk1bHJKWmZPVkhQM0FlWklCeEk0S29DdkdpWUVqMFhkUE1NdjZJbW9QYVRmd1ZOaFRnNC15enpnbTZUUWNVWUNDMGNvTFNIalFpTVhCVkxXRVJQbmpyNVBlU05pcDFYenJKMl9XeF9NWkdyRTQ5WnhkeDR3RVlSdGhld1FCWmphWUYwT0w5S2IxbHliOVhDdk11VWU1blBFVExGYUVsYm1wWFlZUEFhaUp3dU93RHUzeGxDSjFNX2xjdmtURU5IdWNpbXFYTkkzS3JzRVpESnhRekh5QmNWbmZ4TlI1NFgwSmhvclNVOWd2a2dCREw3bU85M0NiOUZzdlg0alYzRlZkclN1bDlxUTJOd2cwMk16VGp5ZDRWZ1MxcEk1dnFGMFZfRmdneVNlMm1rVXNBU25vSUdydDA0QkJaVklCOGhqZHlqZS0tWFNmbU1xUVJLeXpGTnc3Zy1hNUJBcC1IaUhQYUNQc2x0bVZkNTl4anBPazR2cVpEdF9la3RFRlcteEtqbFhwc0E?oc=5)
-
----
-
-### [«المواد الكيميائية الأبدية» قد تزيد خطر الإصابة بنوع عدواني من سرطان الثدي - الشرق الأوسط](https://news.google.com/rss/articles/CBMi2ARBVV95cUxOU2lueWVDZ3JLOWdVVFBGSE14RmtWSy1ZT1NEZjF6cUFFUk52eE01NGxiVzNWUThyb0hUb3hHd3BsTlMxVjNRWlBKZGh4RTY4V3IxZU5kZDJ5TzNXNmFITDVoc1JjczdodHN4aGdwRVBEYi1KbE5QUHVELVphQ085T095SVFTbGJSRG9LVnZEUDVYRVozUTI4ajFPUVpSUHAxeGZxMDFFTGZXZ1ZmYlo4WUM5OWUxS0ZLNDE1Wk9ZeXlPc2hZSFh2NV9ESXBpN1BaYm4xNlpRYS1WTnNtc2hqb3VGb2dGVXI3aVl4dUEzSW9kYkFuSFJRTWljczVWYjhXOE82bnRaZGR0WFE5dkRtZ1VTU3BmX1pmblVfTGlDVWxvSnloVHp2UjBXNllsNFJ3a0ROaHJ0MnV4bk9PdWlfcC1FWTVhQ0JQZmZPVlh3UXVYQk5yZnRwY210ZmpiNEFHQWFMeVR4a29iUHhxTVNPbnBlTGctSXBKaFYzNVZkdUJTODJHeDlxLV83cmVaRFc0YVNlMkJ0N29tTmdVMmhFU192RTRuWTlYM3pERU1uTG9yYjcwcjBJb2lJenhuTG4yU1JBMVpmVHFuSGtXanhyWWcxcjhNdDVpSlo5Zk1xdkxUNzRSN0FLTHZiSXIyWDVJbG45S1RvMXJ5ejlOQTI3cEs2blNWTzh2a0RiNGFDc0Y4a3lVd2JYQ0hKOGpQTnJ3TXZxVXU0bHhrQ2FYdHY1N3U1S1dkR0tSTjB5aHpHeUNMV1V2Rjd2Nkkxa0dPd3lfN1E2NnRITVU?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi2ARBVV95cUxOU2lueWVDZ3JLOWdVVFBGSE14RmtWSy1ZT1NEZjF6cUFFUk52eE01NGxiVzNWUThyb0hUb3hHd3BsTlMxVjNRWlBKZGh4RTY4V3IxZU5kZDJ5TzNXNmFITDVoc1JjczdodHN4aGdwRVBEYi1KbE5QUHVELVphQ085T095SVFTbGJSRG9LVnZEUDVYRVozUTI4ajFPUVpSUHAxeGZxMDFFTGZXZ1ZmYlo4WUM5OWUxS0ZLNDE1Wk9ZeXlPc2hZSFh2NV9ESXBpN1BaYm4xNlpRYS1WTnNtc2hqb3VGb2dGVXI3aVl4dUEzSW9kYkFuSFJRTWljczVWYjhXOE82bnRaZGR0WFE5dkRtZ1VTU3BmX1pmblVfTGlDVWxvSnloVHp2UjBXNllsNFJ3a0ROaHJ0MnV4bk9PdWlfcC1FWTVhQ0JQZmZPVlh3UXVYQk5yZnRwY210ZmpiNEFHQWFMeVR4a29iUHhxTVNPbnBlTGctSXBKaFYzNVZkdUJTODJHeDlxLV83cmVaRFc0YVNlMkJ0N29tTmdVMmhFU192RTRuWTlYM3pERU1uTG9yYjcwcjBJb2lJenhuTG4yU1JBMVpmVHFuSGtXanhyWWcxcjhNdDVpSlo5Zk1xdkxUNzRSN0FLTHZiSXIyWDVJbG45S1RvMXJ5ejlOQTI3cEs2blNWTzh2a0RiNGFDc0Y4a3lVd2JYQ0hKOGpQTnJ3TXZxVXU0bHhrQ2FYdHY1N3U1S1dkR0tSTjB5aHpHeUNMV1V2Rjd2Nkkxa0dPd3lfN1E2NnRITVU?oc=5)
 
 ---
 

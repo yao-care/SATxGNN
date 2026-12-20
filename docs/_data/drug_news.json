@@ -1144,16 +1144,16 @@
     {
       "url": "/news/daclatasvir/",
       "title": "أخبار عن Daclatasvir",
-      "count": 3
-    },
-    {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
       "count": 1
     }
   ],
@@ -1217,6 +1217,11 @@
   ],
   "/drugs/dasabuvir/": [
     {
+      "url": "/news/hepatitis-b-virus-infection/",
+      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
       "url": "/news/dasabuvir/",
       "title": "أخبار عن Dasabuvir",
       "count": 1
@@ -1224,11 +1229,6 @@
     {
       "url": "/news/hepatitis-e-virus-infection/",
       "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
-      "url": "/news/hepatitis-b-virus-infection/",
-      "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
       "count": 1
     }
   ],
@@ -1646,16 +1646,16 @@
     {
       "url": "/news/elbasvir/",
       "title": "أخبار عن Elbasvir",
-      "count": 3
-    },
-    {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
       "count": 1
     }
   ],
@@ -2147,13 +2147,13 @@
       "count": 2
     },
     {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
       "count": 1
     }
   ],
@@ -2244,13 +2244,13 @@
       "count": 13
     },
     {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
       "count": 1
     }
   ],
@@ -2640,12 +2640,12 @@
     {
       "url": "/news/lamivudine/",
       "title": "أخبار عن Lamivudine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lamotrigine/": [
@@ -2681,16 +2681,16 @@
     {
       "url": "/news/ledipasvir/",
       "title": "أخبار عن Ledipasvir",
-      "count": 3
-    },
-    {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
       "count": 1
     }
   ],
@@ -3348,12 +3348,12 @@
     {
       "url": "/news/orlistat/",
       "title": "أخبار عن Orlistat",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/obesity/",
       "title": "أخبار عن السمنة (obesity)",
-      "count": 20
+      "count": 21
     }
   ],
   "/drugs/orphenadrine/": [
@@ -3481,13 +3481,13 @@
       "count": 2
     },
     {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
       "count": 1
     }
   ],
@@ -4162,13 +4162,13 @@
       "count": 2
     },
     {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
       "count": 1
     }
   ],
@@ -4210,16 +4210,16 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "أخبار عن Sofosbuvir",
-      "count": 3
-    },
-    {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
       "count": 1
     }
   ],
@@ -4295,13 +4295,13 @@
       "count": 2
     },
     {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
       "count": 1
     }
   ],
@@ -4772,13 +4772,13 @@
       "count": 2
     },
     {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
       "count": 1
     }
   ],
@@ -4847,13 +4847,13 @@
       "count": 2
     },
     {
-      "url": "/news/hepatitis-e-virus-infection/",
-      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
-      "count": 1
-    },
-    {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "أخبار عن التهاب الكبد B (hepatitis b virus infection)",
+      "count": 2
+    },
+    {
+      "url": "/news/hepatitis-e-virus-infection/",
+      "title": "أخبار عن التهاب الكبد E (hepatitis e virus infection)",
       "count": 1
     }
   ],

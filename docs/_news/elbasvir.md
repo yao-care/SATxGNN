@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Elbasvir. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/elbasvir/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Elbasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Elbasvir؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Elbasvir</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Elbasvir</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/elbasvir/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [نقل إدارة وعلاج التهاب الكبد B و C إلى مستوى الرعاية الصحية الأولية: من المشاريع التجريبية إلى التوسع.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3VEODBRMXlPcGFFeFJ3bVhSMEZORm5XbTZiaUQzY2xXcmJJZGJBaU9YX1UxWlR3bU1tTXJlQlJJRURxQjFlUzJzTHJrOGNEYzJyV2tYb0JoUGVJZnVtNGFhTkh1MVZtaUdxYk9zMktZVVBLN1lIVmpzdTlvZzlMcGgtUFpDSnVTX3liUVBmUDlwMldCb3J2R2JtaXFtT1JoYS0wOU4wY0ppVEtyWlE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">التهاب الكبد B</span>
+
+<span class="news-basis">الصلة: “التهاب الكبد B” → داعي الاستعمال المتوقع «عدوى فيروس التهاب الكبد B (hepatitis B virus infection)» (L4)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3VEODBRMXlPcGFFeFJ3bVhSMEZORm5XbTZiaUQzY2xXcmJJZGJBaU9YX1UxWlR3bU1tTXJlQlJJRURxQjFlUzJzTHJrOGNEYzJyV2tYb0JoUGVJZnVtNGFhTkh1MVZtaUdxYk9zMktZVVBLN1lIVmpzdTlvZzlMcGgtUFpDSnVTX3liUVBmUDlwMldCb3J2R2JtaXFtT1JoYS0wOU4wY0ppVEtyWlE?oc=5)
+
+---
 
 ### [ابتكار جهود الوقاية من عدوى فيروس نقص المناعة البشرية في المجتمع.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
 

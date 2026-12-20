@@ -38,6 +38,26 @@ last_modified_at: 2026-12-20
 
 ## أخبار ذات صلة (50)
 
+### [علاج المناعة يفتح نافذة أمل جديدة أمام مرضى سرطان المعدة المتقدم - نيو ترك بوست](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3N5aTR6UVFzRTVXZjN0emU4d2RPUGVaN0l6MUFhdXN6TXkya3BSd1d0RTVrQUswcGVld3dQempjblpLTGo2N1pjTGJSZUZxZk5sNnFPNVVvWEtHblVtU2pNZTZaOWR5QmRpU1pSU1dnaVdsYXk1ekkyMEprSGUwek5xSHZvNUptUTJLWEFhYy1YQmVRSm9mVFl4Njd2cnRMVS00bEFseDR2UQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الورم المتوسطي الجنبي الخبيث (malignant pleural mesothelioma)» (L2)</span>
+
+المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3N5aTR6UVFzRTVXZjN0emU4d2RPUGVaN0l6MUFhdXN6TXkya3BSd1d0RTVrQUswcGVld3dQempjblpLTGo2N1pjTGJSZUZxZk5sNnFPNVVvWEtHblVtU2pNZTZaOWR5QmRpU1pSU1dnaVdsYXk1ekkyMEprSGUwek5xSHZvNUptUTJLWEFhYy1YQmVRSm9mVFl4Njd2cnRMVS00bEFseDR2UQ?oc=5)
+
+---
+
+### [استراتيجية جديدة تحد من سرطان نخاع العظم - آخر خبر](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DSjk1ajc2MEdmUUxvODFvSkNoMjhXbXlYQkRyUHlVSTdpeTBkd0hHLTZtWUZQeTliMnRlSW4xelhSeTVxSmlzZUZ3?oc=5)
+
+2026-12-20 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الورم المتوسطي الجنبي الخبيث (malignant pleural mesothelioma)» (L2)</span>
+
+المصدر: [آخر خبر](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DSjk1ajc2MEdmUUxvODFvSkNoMjhXbXlYQkRyUHlVSTdpeTBkd0hHLTZtWUZQeTliMnRlSW4xelhSeTVxSmlzZUZ3?oc=5)
+
+---
+
 ### [مدير مركز علاج سرطان الدم يتحدث عن علاج سرطان الدم.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOamZhQ1o4S09OMG1od0kwOTF2UmtrUTlWcTQtNC1xSTJsV21NcWJSRUh3b3Z6YlpGVXMzb2FHeWhXYlFtYjZ0RFFGT2F6bHM1V3JyU3o5anBIQmF6bE9IRUNaMkp5LTFXYTAzVktuMUJoTzdYWHU3TkE5WmRDN0k3VThQZmI3NVlfMWtfZk9lZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">سرطان</span>
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الورم المتوسطي الجنبي الخبيث (malignant pleural mesothelioma)» (L2)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZF9nYXladHYxMXZUWHZxWERPVm1YTlJVYUFiOXRvSEM1Y19tbk80X2ZPSWxEVWxzV1EyNUxIazdfM1IwZUZ2bDVvZnM1TEJlS05Iblo3VWFvR0ZJQkJ5dWV0OUdpYVNaTC13dlFIT3U4dVFmUTJ3bEtoOFkxbFVkSzBweVMxYmpPMkNYOHZ3c1Jhb3pmelhF?oc=5)
-
----
-
-### [روسيا تطور لقاحًا جينيًّا لعلاج سرطان البنكرياس - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDWm5OZXUxZzFwU1VLNTR4WWJ6VnVTRVMtU3p3OVdVSUxBN21CbFlPQ0pTeUZkdFJ3Q3o1LUZZWlluZWNad01zbVNBeTJuRVZYdzVjclJZd2c3S0YxOUgzckd3?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الورم المتوسطي الجنبي الخبيث (malignant pleural mesothelioma)» (L2)</span>
-
-المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDWm5OZXUxZzFwU1VLNTR4WWJ6VnVTRVMtU3p3OVdVSUxBN21CbFlPQ0pTeUZkdFJ3Q3o1LUZZWlluZWNad01zbVNBeTJuRVZYdzVjclJZd2c3S0YxOUgzckd3?oc=5)
-
----
-
-### [دراسة: لقاح كورونا بتقنية "mRNA" قد يحسّن فرص النجاة لدى مرضى سرطان الرئة](https://news.google.com/rss/articles/CBMivAFBVV95cUxOREh2ZVZESUthODNYZ0NxWGVoMnNxbi11Ny1kZm9GSVNIbjNSdzJLX3FxaTh2cDROc3hPQVVLVXJYcjBuS2FEWGhnMi1ZZ0RmcWt5RVlycnFLdmZpbzlfclh1Sl8zN1VjQlpRWEExQ1AyaGtIM0tlQ2pYN2pNWlFUV3BKMm1jNGxVSVctVFIxZGxnSkpFdEVERU11b29neVFpU0VzM2g1b1BuOFdZWWVDc2NkQ2JQYUNJdm54Nw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الورم المتوسطي الجنبي الخبيث (malignant pleural mesothelioma)» (L2)</span>
-
-المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOREh2ZVZESUthODNYZ0NxWGVoMnNxbi11Ny1kZm9GSVNIbjNSdzJLX3FxaTh2cDROc3hPQVVLVXJYcjBuS2FEWGhnMi1ZZ0RmcWt5RVlycnFLdmZpbzlfclh1Sl8zN1VjQlpRWEExQ1AyaGtIM0tlQ2pYN2pNWlFUV3BKMm1jNGxVSVctVFIxZGxnSkpFdEVERU11b29neVFpU0VzM2g1b1BuOFdZWWVDc2NkQ2JQYUNJdm54Nw?oc=5)
 
 ---
 

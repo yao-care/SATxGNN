@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Orlistat. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Orlistat؟">
-يوجد حاليًا <strong>20 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (20)
+## أخبار ذات صلة (21)
+
+### [نوفو وابن سينا الطبية تطرحان أقراص ويجوفي لعلاج السمنة في قطر لأول مرة - Dawaa News MENA](https://news.google.com/rss/articles/CBMidkFVX3lxTE95V1d2Uk4zdG52MTh3TkQxR0V6Y1I4V1hiV0M2d3ZVV2JIVm5QTDhNa2NvaEN2Y2FxX29TWGVoTFNPeEN3SEZKdnpoaHluajNIX2tEQ1JhMmswQjY5Qkp1N0tHbUVxS2dvQTY4bW5IUnYzSjg4dWc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Dawaa News MENA](https://news.google.com/rss/articles/CBMidkFVX3lxTE95V1d2Uk4zdG52MTh3TkQxR0V6Y1I4V1hiV0M2d3ZVV2JIVm5QTDhNa2NvaEN2Y2FxX29TWGVoTFNPeEN3SEZKdnpoaHluajNIX2tEQ1JhMmswQjY5Qkp1N0tHbUVxS2dvQTY4bW5IUnYzSjg4dWc?oc=5)
+
+---
 
 ### [دراسة: جراحات السمنة تحقق نتائج أفضل من الأدوية في خفض الوزن خلال عامين - عرب 48](https://news.google.com/rss/articles/CBMi3ARBVV95cUxPaUFmRngwU0tnV2dCYnNNX3ptNncwN1V5NjBLR3JWVlNROUs2MGRiMDlONG94aWFxQUFQMWdaOFM2LS1EZDc2WWR6MnMyYnh5eEhTSlhyVFhTSEQ4azFLSnA2YXBNRmFQT2JhVVRsUG94SEFOelFCY21lZ2dsSGxCWUduYnlqYjZid0E0VzdUcUU2ekM5aVUySnZwcm91ODk5dTkwM3BycjY1Wnoza0NEQmpZRElxUW51VzhEU3IzNHVGbGtzNUJmWXJzYkxtbUp2U2lDMXNaRTk1ZUM1WTZQZ0dHYXJRX3o2aGR2UThFR19WdS1BeEM5R2taT29MbHVNXzlaSzF0ZDd4UmhFcHQzblJ4UXB0S09VNnJVZUg0anBtQ3JtOGdlaGZlVE5FTTJZVHBiNU1ac0VjeTdjWGszT2ExRDZxV3E1OEUzQXpLWFdUTTdXbTQ2YkhQblAwc1hhaUt5dEVxWHNPQzJBd2p1TGh0Wm1aLTUxVDA5cm9NelJPMG5UbjVFeHdFbEdCdTBUV2FvaFRrRERFczZyZFRqQ3JaYm5GTXlMZDJobHlBWDNuQ3EyRHYxMmZkLU1CR2dwZkRVcXFhTEVkOUtKWER0SU52ZlNLVGZCQ2hrSmhRM09Nb1hOXzVKUEFLVFFFYUdiOFJFRV8tNTRaYUhqOXRzYWhWVkFpNUNIQkhickFobkVnQVJYbjhKS3hMRzF5Y05wWkd4U25EVnVPZ3d0RlZKMVBpTmdpTnA1Y2JCcl8ySFhSdHRyZi1DdG5aZjBqbjQ1d2VBZ2JDMDJWcHRT0gHiBEFVX3lxTE5QX2ZiT0lDMFJSeHdqWUtZd3czeVh0SEhhelcwZG9PdTRQak5TaDJxRndSbkdJTVBZUUtuX2VwNnBiRThpc09sVEc2NXFsb2thYlR0LXlqTFhCYzVHcWRxWXlfaU1ibHprWGRIMmpKVkdYR0ctN2QtaTNQTE5oTnJpdk1oclBrMkRrX0Frc0IwOGJ0b2RMa3FyeFFZNEljM0ZrUVVZLUdVY01SbmRVNkdXd1BtUkVVZGVKY3dSd1pVTlExSHNrM3d4MVd1cUFvTVprQWJkdFBzbTBUdFdjZ1dIcm1HUWI0VlJ1andEbWN4VWtpai1zSmJxRFlMMW1LN3VXaTUtcnpPazV0WHozMTdndEhXNmVpR3A3NXYxUGp4OTJLazFUbDJONGYxdlRWdHYwTTdQa3pMelFjY0RlbThEUEp2VmNqR05EQWhSekhFa1ZoVkpFUTVEZTlqa1JqRXh0UnE4LWg1eVZKOU9qRjFHc1JqS0F5LTdKNWhtV29DYjhKQWdUdnZhTGQ2XzNtUXFBZm94R29MeWZBbEplQWpMZ0tKdVdSNVZOZDI3WGYxQ01BSk9HNjhaV3F5eERkbWQ2eXpKclRnMXRRclE4ZGRpY0RoWHEyRm9INHdvV1dCMUZVUm1Kd0hPQzVjOW1sUThheUc2VmRVN0QxWDBHUGN2czBlblNENXdtZVpJMkh3TUdhZmxZenltUzhPd0Nzb1M5TEFZaDFYUkQtUWFiQ29LdU5ySTFqSVFmUnlzZ2k0dmlmelJKVFlsdGNIZFdndTNscXFtcnhsMExZMWdRWk5VYnc?oc=5)
 

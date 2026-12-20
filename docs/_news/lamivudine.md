@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Lamivudine. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/lamivudine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Lamivudine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Lamivudine؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Lamivudine</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Lamivudine</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/lamivudine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [نقل إدارة وعلاج التهاب الكبد B و C إلى مستوى الرعاية الصحية الأولية: من المشاريع التجريبية إلى التوسع.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3VEODBRMXlPcGFFeFJ3bVhSMEZORm5XbTZiaUQzY2xXcmJJZGJBaU9YX1UxWlR3bU1tTXJlQlJJRURxQjFlUzJzTHJrOGNEYzJyV2tYb0JoUGVJZnVtNGFhTkh1MVZtaUdxYk9zMktZVVBLN1lIVmpzdTlvZzlMcGgtUFpDSnVTX3liUVBmUDlwMldCb3J2R2JtaXFtT1JoYS0wOU4wY0ppVEtyWlE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">التهاب الكبد B</span>
+
+<span class="news-basis">الصلة: “التهاب الكبد B” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3VEODBRMXlPcGFFeFJ3bVhSMEZORm5XbTZiaUQzY2xXcmJJZGJBaU9YX1UxWlR3bU1tTXJlQlJJRURxQjFlUzJzTHJrOGNEYzJyV2tYb0JoUGVJZnVtNGFhTkh1MVZtaUdxYk9zMktZVVBLN1lIVmpzdTlvZzlMcGgtUFpDSnVTX3liUVBmUDlwMldCb3J2R2JtaXFtT1JoYS0wOU4wY0ppVEtyWlE?oc=5)
+
+---
 
 ### [طبيب يحذر من خطر التهاب الكبد B الصامت عند الأطفال.. التطعيم خلال 24 ساعة من الولادة يحمي من مضاعفات خطيرة](https://news.google.com/rss/articles/CBMiREFVX3lxTE1MQmpfQ3E2WXFFMUM2R0tnZkZsNXlWS1doSUM1SUJsRVNXUUg4MnNmWHVsb1ZWWWtyX3NlN0ZYY3NQYWtJ?oc=5)
 
