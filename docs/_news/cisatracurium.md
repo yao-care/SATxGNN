@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cisatracurium. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Cisatracurium
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cisatracurium؟">
-يوجد حاليًا <strong>37 خبرًا</strong> عن <strong>Cisatracurium</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>38 خبرًا</strong> عن <strong>Cisatracurium</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/cisatracurium/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (37)
+## أخبار ذات صلة (38)
 
 ### [مطار مسقط الدولي يحتفي باليوم الوطني لدولة قطر الشقيقة - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم](https://news.google.com/rss/articles/CBMixgNBVV95cUxOVm83NkJrR29McGhZZEZJeXNfZzVkZzVVUXMxeDVxNWtVeGxYRjQ4X3FVbVBQWW5DSDlwYUdmWFdIa3FpNjJ5QUZleWhsdDMyN1IyMVFqOGhTR0JSMll0VHZobDRsZkk3bFJ2dkd0enlhb181b1E3YjFDYVYtUVRselBhRlRYZkxJbVREZS0xQlZIc0s0MTN4SkQtNVA0aE5ZcjQwcnA5dTVLTXNRWEdLZVZmdVVpWDRHem9CMkJRQkRVQjVkZzhiaXZTNXBwbUl3WF84ZDh1ZEs5emgxLTJqWWkzVUpRRWpQcGh0cEhSRFNEUndEZGE3d05QYVpjd3VpRTJac3Q3VXE2VzZjQmlNdERhSU91TllJWkdfR3ZiM2hxbFdUcXMzcGRBMnVnZXlUNWxyRHlzSGN5Um05UTVYOVEwc0xYcUJzdnhFRXp4MDNodkhRVEczY1kxdkdid0drUk4zV3dMVkFJRlBWMmFKSVZ5VHBtalBkWHMtNnlxcEFQcURlZ1V5NnFrcndveEM3MXE1QkJhMm1iM3JnMXNLUTdwWHExd2dwWS15VGJkc3otUk5XcV9ITEdGY3dOaHVFemxnSkNB?oc=5)
 
@@ -231,6 +231,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jUVBMN2N5NktYNnJHVUdDcGR4U1c4TjEwTlAzMEYyUzRseXdDTk9Val9QRjVBd1ptNHZldC0zVGxnQUZEZ3g5RGhaeGhtLWpk?oc=5)
+
+---
+
+### [استشاري جهاز هضمي: البروبيوتيك علاج مساعد لبعض حالات القولون العصبي - الهيئة الوطنية للإعلام](https://news.google.com/rss/articles/CBMisARBVV95cUxPbWd6TmFMbTlPVFM2SFI3SnZBTWhSa1JMdVk4b2U4elpMaFZfd0tDel9GeENnMk5WejBwVG5TWlJzWmVEcXhwN21NbXV3VWY5eE5QQUZtamlXWlV0SndTMkg1Mi1weVVEZlpKbG43blhGbERfVkpqeVdMa3d1VXRuSF9pY0xnNmpGU2VVMFIwUGVzSWJKZkcydVQ0Y2ZJNkFNWThDWHhQaXN6eUQ2bElDWFV4RWdxYWJTdFl3d0todWlVQlRGTWtKc2pFbWs4cERWLUpPY2NnUmVETlIyaDZiWGlZYWFIaHNLSTI3QmFfZ3c1Nmo1SHNTYnJueXY2WDNsWWx4TFRNZnJuWk5EaGh1VF9HODFsNURMbWFwb3ZLdmJ1LVMzZ0JsaXJLUktVYUZtSU5ISWs0UHp1d1RkMllnNHBMTEJzVVlWd0dFOEZ3U2tGX0tKUXBXcER0RGl3QkRHNDlERUl5Q3lkUFJ3c3JUdFBWbndFTG1Lc0t1UkdsMDg4MTZDMDR3ZTl6MUlnakZUYTYwY1JjUGROUjEwVU1pMkhrTk5Ha2xxXzU1TGVteThjWWgtZkU5bWdwZ19UN0dNQl96UXpMN2NKOHZfczVxMlp4d1NzZDJhSk1BVUVneW5VQklFQTlVV0I4Uk93TVExYTZ0MHlVa3NYLVByZnMxNzRBN09sN3pyTm1OY0pJSzE0STZ2enJGdnFrUHhOYkpXS0h0VWxNTTR2UzJCQmYweQ?oc=5)
+
+2026-12-14 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [الهيئة الوطنية للإعلام](https://news.google.com/rss/articles/CBMisARBVV95cUxPbWd6TmFMbTlPVFM2SFI3SnZBTWhSa1JMdVk4b2U4elpMaFZfd0tDel9GeENnMk5WejBwVG5TWlJzWmVEcXhwN21NbXV3VWY5eE5QQUZtamlXWlV0SndTMkg1Mi1weVVEZlpKbG43blhGbERfVkpqeVdMa3d1VXRuSF9pY0xnNmpGU2VVMFIwUGVzSWJKZkcydVQ0Y2ZJNkFNWThDWHhQaXN6eUQ2bElDWFV4RWdxYWJTdFl3d0todWlVQlRGTWtKc2pFbWs4cERWLUpPY2NnUmVETlIyaDZiWGlZYWFIaHNLSTI3QmFfZ3c1Nmo1SHNTYnJueXY2WDNsWWx4TFRNZnJuWk5EaGh1VF9HODFsNURMbWFwb3ZLdmJ1LVMzZ0JsaXJLUktVYUZtSU5ISWs0UHp1d1RkMllnNHBMTEJzVVlWd0dFOEZ3U2tGX0tKUXBXcER0RGl3QkRHNDlERUl5Q3lkUFJ3c3JUdFBWbndFTG1Lc0t1UkdsMDg4MTZDMDR3ZTl6MUlnakZUYTYwY1JjUGROUjEwVU1pMkhrTk5Ha2xxXzU1TGVteThjWWgtZkU5bWdwZ19UN0dNQl96UXpMN2NKOHZfczVxMlp4d1NzZDJhSk1BVUVneW5VQklFQTlVV0I4Uk93TVExYTZ0MHlVa3NYLVByZnMxNzRBN09sN3pyTm1OY0pJSzE0STZ2enJGdnFrUHhOYkpXS0h0VWxNTTR2UzJCQmYweQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن القولون العصبي (irritable bowel syndrome)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 10 خبرًا، 10 من الأدوية ذات الصلة."
+description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 11 خبرًا، 10 من الأدوية ذات الصلة."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن القولون العصبي (irritable bowel syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ القولون العصبي (irritable bowel syndrome)؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و10 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و10 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (11)
 
 ### [أربع عادات في عطلة نهاية الأسبوع قد تفاقم أعراض القولون العصبي - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
 
@@ -93,6 +93,14 @@ last_modified_at: 2026-12-19
 2026-12-17
 
 المصدر: [سانا](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5tekZTeU5OdlpvTlQyWmZ2dnhGV2Jfb19wdElyQ3ZGUHZEVk43eWVJVzRCXzg3bzRfY1JNRDJyNDJ2MEY5bFJwLWtiXzJhYXc?oc=5)
+
+---
+
+### [استشاري جهاز هضمي: البروبيوتيك علاج مساعد لبعض حالات القولون العصبي - الهيئة الوطنية للإعلام](https://news.google.com/rss/articles/CBMisARBVV95cUxPbWd6TmFMbTlPVFM2SFI3SnZBTWhSa1JMdVk4b2U4elpMaFZfd0tDel9GeENnMk5WejBwVG5TWlJzWmVEcXhwN21NbXV3VWY5eE5QQUZtamlXWlV0SndTMkg1Mi1weVVEZlpKbG43blhGbERfVkpqeVdMa3d1VXRuSF9pY0xnNmpGU2VVMFIwUGVzSWJKZkcydVQ0Y2ZJNkFNWThDWHhQaXN6eUQ2bElDWFV4RWdxYWJTdFl3d0todWlVQlRGTWtKc2pFbWs4cERWLUpPY2NnUmVETlIyaDZiWGlZYWFIaHNLSTI3QmFfZ3c1Nmo1SHNTYnJueXY2WDNsWWx4TFRNZnJuWk5EaGh1VF9HODFsNURMbWFwb3ZLdmJ1LVMzZ0JsaXJLUktVYUZtSU5ISWs0UHp1d1RkMllnNHBMTEJzVVlWd0dFOEZ3U2tGX0tKUXBXcER0RGl3QkRHNDlERUl5Q3lkUFJ3c3JUdFBWbndFTG1Lc0t1UkdsMDg4MTZDMDR3ZTl6MUlnakZUYTYwY1JjUGROUjEwVU1pMkhrTk5Ha2xxXzU1TGVteThjWWgtZkU5bWdwZ19UN0dNQl96UXpMN2NKOHZfczVxMlp4d1NzZDJhSk1BVUVneW5VQklFQTlVV0I4Uk93TVExYTZ0MHlVa3NYLVByZnMxNzRBN09sN3pyTm1OY0pJSzE0STZ2enJGdnFrUHhOYkpXS0h0VWxNTTR2UzJCQmYweQ?oc=5)
+
+2026-12-14
+
+المصدر: [الهيئة الوطنية للإعلام](https://news.google.com/rss/articles/CBMisARBVV95cUxPbWd6TmFMbTlPVFM2SFI3SnZBTWhSa1JMdVk4b2U4elpMaFZfd0tDel9GeENnMk5WejBwVG5TWlJzWmVEcXhwN21NbXV3VWY5eE5QQUZtamlXWlV0SndTMkg1Mi1weVVEZlpKbG43blhGbERfVkpqeVdMa3d1VXRuSF9pY0xnNmpGU2VVMFIwUGVzSWJKZkcydVQ0Y2ZJNkFNWThDWHhQaXN6eUQ2bElDWFV4RWdxYWJTdFl3d0todWlVQlRGTWtKc2pFbWs4cERWLUpPY2NnUmVETlIyaDZiWGlZYWFIaHNLSTI3QmFfZ3c1Nmo1SHNTYnJueXY2WDNsWWx4TFRNZnJuWk5EaGh1VF9HODFsNURMbWFwb3ZLdmJ1LVMzZ0JsaXJLUktVYUZtSU5ISWs0UHp1d1RkMllnNHBMTEJzVVlWd0dFOEZ3U2tGX0tKUXBXcER0RGl3QkRHNDlERUl5Q3lkUFJ3c3JUdFBWbndFTG1Lc0t1UkdsMDg4MTZDMDR3ZTl6MUlnakZUYTYwY1JjUGROUjEwVU1pMkhrTk5Ha2xxXzU1TGVteThjWWgtZkU5bWdwZ19UN0dNQl96UXpMN2NKOHZfczVxMlp4d1NzZDJhSk1BVUVneW5VQklFQTlVV0I4Uk93TVExYTZ0MHlVa3NYLVByZnMxNzRBN09sN3pyTm1OY0pJSzE0STZ2enJGdnFrUHhOYkpXS0h0VWxNTTR2UzJCQmYweQ?oc=5)
 
 ---
 
