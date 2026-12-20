@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Hydrocortisone. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/hydrocortisone/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Hydrocortisone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hydrocortisone؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Hydrocortisone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Hydrocortisone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/hydrocortisone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [نور الغندور تكشف كيف واجهت تساقط شعرها بسبب داء الثعلبة - موقع تاجك](https://news.google.com/rss/articles/CBMirANBVV95cUxNU1VLdHpHRTJ6WFBZNDdDT3VEaXA0OExBaWhnaVVwb1IyRnoyX2owSG8xNFdmVWd3czFUVXNYZkxob2hodklibU9ORkhmZFltdVNEd1lWLVV5Ym9tUVFJaTFXb3pqOXYyT1N6R0tBME0tS3N6MTkxTHhYZ3JfbkJFUU5aeFZxWFVadDJxN0V5dVVGSGxMcV80NUFlMXUwNzBOV2ttOFVuOXVsQkJpYU9oZnR5dnNxd1g1SkFMc29VWEtDbjRTb1Mzd2dQckQtaTROdnBHWjBOdngtb3pZWl9qQUhrTmtTX1VNeC1UNmtMRTNPRVpvbVRPVXZTM3hZeWtYWW5MNmFkb2swNjdnWWRtNENwcUUxZkFZam1STmhHMUNSMmRNUS1pQmVpNmhYVnE3M2ttQlhOU1YwY0tzNmdydkhTSHdKc3RkNFI2NmZCY0NkbS16b29RN29Hd0NTYzRmZVE2bVRfVE5BX2J0VlBrT2VnTldRMTRwUXdMSnRhNHpKaFpoYy1wQjd0TFROckYtNTVaU1JOY09DR3dQcUV2SW5JMHhXekRnS2lLSNIBsgNBVV95cUxObkFBYm4zRGtmbXpYUzIxSXZkcWlKb19kRkpVSWZUX3lGUzUtS3NlSGRkUUhLWFFNQmo4a3l1bUExc1p6OFItZzBWME5laXZNMk9keFptZlRMSEZROVFiRlIzWFB2clNDR21uNlpjZWhHRzlqU3lOSGdXQTk4R0E3X081QTF1V2kwNEdIbVpVOG5DZjhGY3VTX3ZtclVxME41Z2kxUkZhOHY2QlFaTW5OUmNVS0lsNzNhTmNaQ3lLeWxSbG9EMFRnY0VXZTdTN20wT1VXUHNvMTMtMXZUeVk5RnJOTzNBeEJ6T1F5Wm8waHZjVnVuTlhBRFJyc1I2QjhwQnZiZ0VQT1VxMTA5VE9PcEI4QlpoZWlUMlBiazdPejIxazQycVNPT3A5WlFRTEFBRmxCa0drelA1V2ZXd3dxMEp2SVllSUFlSHFyUUhSUFdoOWRNSlRuLXdwaHpFdjYwUkNZNWZtc0ZEa0tmaGJPZUlldVAwN2p0dUlQVXN2c3JnbjlWOTV2UU1SQ0ttbDdzYTFVb3lvU3htTHBjVVhWZTNOZGczREJJZXYyR090ZWsxZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الثعلبة</span> <span class="news-indication-tag">داء الثعلبة</span>
+
+<span class="news-basis">الصلة: “داء الثعلبة” → داعي الاستعمال المتوقع «الثعلبة البقعية (alopecia areata)» (L2)</span>
+
+المصدر: [موقع تاجك](https://news.google.com/rss/articles/CBMirANBVV95cUxNU1VLdHpHRTJ6WFBZNDdDT3VEaXA0OExBaWhnaVVwb1IyRnoyX2owSG8xNFdmVWd3czFUVXNYZkxob2hodklibU9ORkhmZFltdVNEd1lWLVV5Ym9tUVFJaTFXb3pqOXYyT1N6R0tBME0tS3N6MTkxTHhYZ3JfbkJFUU5aeFZxWFVadDJxN0V5dVVGSGxMcV80NUFlMXUwNzBOV2ttOFVuOXVsQkJpYU9oZnR5dnNxd1g1SkFMc29VWEtDbjRTb1Mzd2dQckQtaTROdnBHWjBOdngtb3pZWl9qQUhrTmtTX1VNeC1UNmtMRTNPRVpvbVRPVXZTM3hZeWtYWW5MNmFkb2swNjdnWWRtNENwcUUxZkFZam1STmhHMUNSMmRNUS1pQmVpNmhYVnE3M2ttQlhOU1YwY0tzNmdydkhTSHdKc3RkNFI2NmZCY0NkbS16b29RN29Hd0NTYzRmZVE2bVRfVE5BX2J0VlBrT2VnTldRMTRwUXdMSnRhNHpKaFpoYy1wQjd0TFROckYtNTVaU1JOY09DR3dQcUV2SW5JMHhXekRnS2lLSNIBsgNBVV95cUxObkFBYm4zRGtmbXpYUzIxSXZkcWlKb19kRkpVSWZUX3lGUzUtS3NlSGRkUUhLWFFNQmo4a3l1bUExc1p6OFItZzBWME5laXZNMk9keFptZlRMSEZROVFiRlIzWFB2clNDR21uNlpjZWhHRzlqU3lOSGdXQTk4R0E3X081QTF1V2kwNEdIbVpVOG5DZjhGY3VTX3ZtclVxME41Z2kxUkZhOHY2QlFaTW5OUmNVS0lsNzNhTmNaQ3lLeWxSbG9EMFRnY0VXZTdTN20wT1VXUHNvMTMtMXZUeVk5RnJOTzNBeEJ6T1F5Wm8waHZjVnVuTlhBRFJyc1I2QjhwQnZiZ0VQT1VxMTA5VE9PcEI4QlpoZWlUMlBiazdPejIxazQycVNPT3A5WlFRTEFBRmxCa0drelA1V2ZXd3dxMEp2SVllSUFlSHFyUUhSUFdoOWRNSlRuLXdwaHpFdjYwUkNZNWZtc0ZEa0tmaGJPZUlldVAwN2p0dUlQVXN2c3JnbjlWOTV2UU1SQ0ttbDdzYTFVb3lvU3htTHBjVVhWZTNOZGczREJJZXYyR090ZWsxZw?oc=5)
+
+---
 
 ### [بايوستريم وڤينوس للأبحاث تطلقان مشروعًا بحثيًا دوليًا لتطوير توصيات تشخيص وعلاج تساقط الشعر الكربي](https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wY1dXQVBjRWlyMW80N2kzLU5lRm1Ib0FqTHFvLS1XR0IzVVNKN3Nwc0xTZW1kQTVDYXBBamJBVk55NTlEanQzZjFSZ2VPUHh3MXVhMDhWT1AxNVVDX1luZVEwXzk?oc=5)
 

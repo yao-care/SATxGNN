@@ -1,16 +1,139 @@
 ---
-layout: id_redirect
-permalink: /news/lactulose/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Lactulose"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Lactulose. 8 من دواعي الاستعمال المتوقعة."
+permalink: /news/lactulose/
+last_modified_at: 2026-12-19
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/lactulose/">
-<meta http-equiv="refresh" content="0; url=/drugs/lactulose/">
-<script>location="/drugs/lactulose/"</script>
-<a href="/drugs/lactulose/">/drugs/lactulose/</a>
-</html>
+
+# أخبار عن Lactulose
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Lactulose؟">
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Lactulose</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Lactulose وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (8)</strong>:<ul>
+<li>اعتلال الكلية الحاد الناتج عن اليورات (acute urate nephropathy)</li>
+<li>الحصيات الكلوية (nephrolithiasis)</li>
+<li>obstructive jaundice</li>
+<li>أمراض القنوات الصفراوية (bile duct disease)</li>
+<li>biliary tract disease</li>
+<li>فرط فوسفات الدم (Hyperphosphatemia) (hyperphosphatemia (disease))</li>
+<li>فرط الحرارة الخبيث الناتج عن الجهد (exercise-induced malignant hyperthermia)</li>
+<li>bile duct neoplasm</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/lactulose/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (5)
+
+### [الوقاية من حصوات الكلى تبدأ صباحاً... إليك ما ينصح به الأطباء - الشرق الأوسط](https://news.google.com/rss/articles/CBMi7wNBVV95cUxPZXVWMnk1ZHhFZnBNS0xRQmdsN21MYXE2R05BcUc0V01kQVdnMEZpN3dRX0gtQmtpT3VtTlJLVVJDMHhZWUZibGQzTWJRbVJDNi1rMzVSd0ZlajZSQklWUkpSRHNfcHpyNEJCZ1pkOXptb2ZYdmdhUGpyWnI1X0lmY29Zc3BoalFPRXRVQ2J1R19vdXY0ak12RTBubG8wM0hnUWxnRDhLUDZFY2trM1BNTkVXMFNfZmJOb1pqOWJPRHVVNHJHc1hkNnIzOUEyWEF3TENqcklsalFFT0lNZnVPV1E4MUhET3lnU1JGMVZtdnEzQWR3QlhrbFBLYlRmeVR4NjJIcjJpdjdTYWsxMWpUVVVEUFlndXUyVnRfQ2JXOEl1NEJxcVVpR0huYzBIT0NkWk9kMU5kbTlUNmhGZkRIQkJZOEtfQzFlbncxMU9lS05TSlVfR2VJRU40cG5ja3NPU2VRODhvbnJLY2tFSmNMazNrQnRsOXItdUtYbkpaeVdsUDFKVmlnbWlaTU00dzhfc1VIdEh5YXNURHh1OURCVHc4Y2VPb2lva1hfOTM5VUdUb1JsMVdWekhHT1l3RmZ1RU5rbHQweGFaWm1MN1ZtTWQ0S1dXTjFRYmUxUVdJeVdoOFpzbjhERkpSUU05NkE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">حصوات الكلى</span>
+
+<span class="news-basis">الصلة: “حصوات الكلى” → داعي الاستعمال المتوقع «الحصيات الكلوية (nephrolithiasis)» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi7wNBVV95cUxPZXVWMnk1ZHhFZnBNS0xRQmdsN21MYXE2R05BcUc0V01kQVdnMEZpN3dRX0gtQmtpT3VtTlJLVVJDMHhZWUZibGQzTWJRbVJDNi1rMzVSd0ZlajZSQklWUkpSRHNfcHpyNEJCZ1pkOXptb2ZYdmdhUGpyWnI1X0lmY29Zc3BoalFPRXRVQ2J1R19vdXY0ak12RTBubG8wM0hnUWxnRDhLUDZFY2trM1BNTkVXMFNfZmJOb1pqOWJPRHVVNHJHc1hkNnIzOUEyWEF3TENqcklsalFFT0lNZnVPV1E4MUhET3lnU1JGMVZtdnEzQWR3QlhrbFBLYlRmeVR4NjJIcjJpdjdTYWsxMWpUVVVEUFlndXUyVnRfQ2JXOEl1NEJxcVVpR0huYzBIT0NkWk9kMU5kbTlUNmhGZkRIQkJZOEtfQzFlbncxMU9lS05TSlVfR2VJRU40cG5ja3NPU2VRODhvbnJLY2tFSmNMazNrQnRsOXItdUtYbkpaeVdsUDFKVmlnbWlaTU00dzhfc1VIdEh5YXNURHh1OURCVHc4Y2VPb2lva1hfOTM5VUdUb1JsMVdWekhHT1l3RmZ1RU5rbHQweGFaWm1MN1ZtTWQ0S1dXTjFRYmUxUVdJeVdoOFpzbjhERkpSUU05NkE?oc=5)
+
+---
+
+### [دراسة: زيادة طفيفة في شرب السوائل يوميا قد تقي من حصوات الكلى - الشرق الأوسط](https://news.google.com/rss/articles/CBMi-ANBVV95cUxOX21SM252d3AyLXF1RU4wOFFqNXpiRW1zVzV3dVZtMGNvOWxRR0FLV2xzUDlub01hOUMwa1lrWlFWRHE4XzVKX3B5MHVQeUxvTnExSklBaG5sempuZWd2cUJxSFpVY1paUEJBd0pUS1g4cm1zNTIwcHdfc0NvRklxOWJiYUtDcDhZMk1vWGlrYlhPXzhvSkVuejVJUndLZ05IUjQ1X0QxeDdNUktGd1FjbF9ianVFdlMxVTBFYl85ZjBVNjZEZFg5NzlCMlZhVW5UcDNUcjJLQk1fM3dPQXFrZWVTRmUwNUxpcTNNM25FbnFldVI4Z2RibzJsY0VJSUJ2cUlUcFFaenRxYk1STmpDRzlnUjVnMV91aks2VXc3VFFpejZVQS1xZmNNdUhLVnQ0ZUZocU44bGtxWXhJZWROcEc3YXdFVnNzcm5nSUtHSTl4UDVtUVpWZmV4bGJERDZrbXBtdGJmZkJaSFlfWHhGZHROeDRpVXdlVnhsdFYxYy1pU3hNX1RGR0M4SDJlb2dta2lPNkx2WEUtNmlvaS1JemdtLS1PTjRFODQ0aDlCWFVzc2JhZl9VNVFSbG1pTWE0ZFdleDlvOGxRWEJjdXlucWZQNVF2Y1pJaHBFN0VIUVpEMkROMFlWdjR6VlRHSGprSy1ocnFxRk0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">حصوات الكلى</span>
+
+<span class="news-basis">الصلة: “حصوات الكلى” → داعي الاستعمال المتوقع «الحصيات الكلوية (nephrolithiasis)» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi-ANBVV95cUxOX21SM252d3AyLXF1RU4wOFFqNXpiRW1zVzV3dVZtMGNvOWxRR0FLV2xzUDlub01hOUMwa1lrWlFWRHE4XzVKX3B5MHVQeUxvTnExSklBaG5sempuZWd2cUJxSFpVY1paUEJBd0pUS1g4cm1zNTIwcHdfc0NvRklxOWJiYUtDcDhZMk1vWGlrYlhPXzhvSkVuejVJUndLZ05IUjQ1X0QxeDdNUktGd1FjbF9ianVFdlMxVTBFYl85ZjBVNjZEZFg5NzlCMlZhVW5UcDNUcjJLQk1fM3dPQXFrZWVTRmUwNUxpcTNNM25FbnFldVI4Z2RibzJsY0VJSUJ2cUlUcFFaenRxYk1STmpDRzlnUjVnMV91aks2VXc3VFFpejZVQS1xZmNNdUhLVnQ0ZUZocU44bGtxWXhJZWROcEc3YXdFVnNzcm5nSUtHSTl4UDVtUVpWZmV4bGJERDZrbXBtdGJmZkJaSFlfWHhGZHROeDRpVXdlVnhsdFYxYy1pU3hNX1RGR0M4SDJlb2dta2lPNkx2WEUtNmlvaS1JemdtLS1PTjRFODQ0aDlCWFVzc2JhZl9VNVFSbG1pTWE0ZFdleDlvOGxRWEJjdXlucWZQNVF2Y1pJaHBFN0VIUVpEMkROMFlWdjR6VlRHSGprSy1ocnFxRk0?oc=5)
+
+---
+
+### [دون أدوية طبية.. عادة يومية بسيطة قد تحميك من حصوات الكلى - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaa2ZBX2tDWFMzNDlYdFBjdlI4Ung0ZHo5WlUxQTl6VEttQUhMVDZET2NtLVh1TExuVXE3VjNkNERHY3lGUFNDNDRJQWNRVmVvZjl2WA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">حصوات الكلى</span>
+
+<span class="news-basis">الصلة: “حصوات الكلى” → داعي الاستعمال المتوقع «الحصيات الكلوية (nephrolithiasis)» (L5)</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaa2ZBX2tDWFMzNDlYdFBjdlI4Ung0ZHo5WlUxQTl6VEttQUhMVDZET2NtLVh1TExuVXE3VjNkNERHY3lGUFNDNDRJQWNRVmVvZjl2WA?oc=5)
+
+---
+
+### [عادة بسيطة تقلل خطر حصى الكلى 24%.. لن تصدق تأثيرها - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNU1Q5cUFxTnU5YWNZMGJ0NWZtU0xteVRZRTFPZWVkbDhjV2NRZF9GZnMzQ0pUeS1fa3E1bXdoaU5PWXhGR0oxSXF0MDdscGRMajA1WTFBVzlfNUdrdzZyc1ZwZW1FQ2tqRmI2V3hnSXlCYkEwbVNweW9LT0prdXRlNFVxMHFFMTVzektVT29kWDRxZ04yZVQzMTkxOEowZDRDUER6UTF4ckFMUTNCUzVmb2s3WlZLQXhNMDZnWDhxSGxwN0tnTFdZMS1yOFJab183a0I5S0JkZjBxbU5IMk1jSERRRWgzMzItWVZHdTRB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">حصى الكلى</span>
+
+<span class="news-basis">الصلة: “حصى الكلى” → داعي الاستعمال المتوقع «الحصيات الكلوية (nephrolithiasis)» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNU1Q5cUFxTnU5YWNZMGJ0NWZtU0xteVRZRTFPZWVkbDhjV2NRZF9GZnMzQ0pUeS1fa3E1bXdoaU5PWXhGR0oxSXF0MDdscGRMajA1WTFBVzlfNUdrdzZyc1ZwZW1FQ2tqRmI2V3hnSXlCYkEwbVNweW9LT0prdXRlNFVxMHFFMTVzektVT29kWDRxZ04yZVQzMTkxOEowZDRDUER6UTF4ckFMUTNCUzVmb2s3WlZLQXhNMDZnWDhxSGxwN0tnTFdZMS1yOFJab183a0I5S0JkZjBxbU5IMk1jSERRRWgzMzItWVZHdTRB?oc=5)
+
+---
+
+### [في الشتاء.. زيادة شرب السوائل ترتبط بانخفاض خطر تكرار حصوات الكلى](https://news.google.com/rss/articles/CBMi-ANBVV95cUxQNEQyQ192RnUyZnVxNG4xWkEwNkJSNkFSTldYbW9jMUJFRTd1aURteWd5RGFwZHp5RzBpSUdxUW5vUEs1SHZwd090alh4bGRQZDZaX0hiaXZhZE1aZHozTGkxdjlxSTY4cUZDYXpwM1lWNVV3bDdBOUNLNjBxU2RmeGd4amcyQ1FZSkVWLUlLOThfLWQ5aDViRVVzdzBWTENCSzlKeFBQeGhPUUlYZUtSb0V5bkdNWjBGX3FXZEU0QmNaMkNDM19wSThrdVAydGJCcTM4emZiS3l1TmViNGJtUjFjRk1NTTBhSGd6WVJhRGdneUtSMmZod1ZNUFMtSGl2YVVhTms0bDdTclBValdNaFdVUG5BYkJTSkVjZlA0Q2ZUbmxlbV9yWW1vUDVYUEtjMnZ1aVJXZTdOaXZkemhGRnpHT1hENVUxdVB0bjItZ1VDdm1EMGRTazJBRkNpak1FQUZRQU1DT0lMMlNsaWlZVTZHUjJNTlQxang4Z2R4MzZaUm52M080clR2VzRXR2UxeGJrbnBHS1ZROXBVc21rcnhDaU9Nc19IR2VBSnZPSDVMcEJIa01QQm1qRWliaGlsNDJaY0NVRU4tc3RPTTBKTDZQcTh0VW1sWWpiRVNVNkZ6LWV3U1lYaHZpdjZJQ21nS0VQT3JJQ1U?oc=5)
+
+2026-12-13 <span class="news-indication-tag">حصوات الكلى</span>
+
+<span class="news-basis">الصلة: “حصوات الكلى” → داعي الاستعمال المتوقع «الحصيات الكلوية (nephrolithiasis)» (L5)</span>
+
+المصدر: [Shabiba](https://news.google.com/rss/articles/CBMi-ANBVV95cUxQNEQyQ192RnUyZnVxNG4xWkEwNkJSNkFSTldYbW9jMUJFRTd1aURteWd5RGFwZHp5RzBpSUdxUW5vUEs1SHZwd090alh4bGRQZDZaX0hiaXZhZE1aZHozTGkxdjlxSTY4cUZDYXpwM1lWNVV3bDdBOUNLNjBxU2RmeGd4amcyQ1FZSkVWLUlLOThfLWQ5aDViRVVzdzBWTENCSzlKeFBQeGhPUUlYZUtSb0V5bkdNWjBGX3FXZEU0QmNaMkNDM19wSThrdVAydGJCcTM4emZiS3l1TmViNGJtUjFjRk1NTTBhSGd6WVJhRGdneUtSMmZod1ZNUFMtSGl2YVVhTms0bDdTclBValdNaFdVUG5BYkJTSkVjZlA0Q2ZUbmxlbV9yWW1vUDVYUEtjMnZ1aVJXZTdOaXZkemhGRnpHT1hENVUxdVB0bjItZ1VDdm1EMGRTazJBRkNpak1FQUZRQU1DT0lMMlNsaWlZVTZHUjJNTlQxang4Z2R4MzZaUm52M080clR2VzRXR2UxeGJrbnBHS1ZROXBVc21rcnhDaU9Nc19IR2VBSnZPSDVMcEJIa01QQm1qRWliaGlsNDJaY0NVRU4tc3RPTTBKTDZQcTh0VW1sWWpiRVNVNkZ6LWV3U1lYaHZpdjZJQ21nS0VQT3JJQ1U?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

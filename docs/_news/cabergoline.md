@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cabergoline. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/cabergoline/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Cabergoline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cabergoline؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Cabergoline</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Cabergoline</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/cabergoline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (5)
+
+### [تقرير أممي يكشف ما تغيّر في الجولان منذ سقوط الأسد... ماذا يراقب أصحاب القبعات الزرق؟](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xTjJKYlNPd252STVzbnpEa3d2ZndfT1hsTVFZUGs5TUpOUDBQRFZ2MzBYeFYxd1JiR1NMQU5SVjdoLWhjcFJFSXJDRVVZOEFDMUR5Mk9MeFZWUWM?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الزرق</span>
+
+<span class="news-basis">الصلة: “الزرق” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [Elaph](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xTjJKYlNPd252STVzbnpEa3d2ZndfT1hsTVFZUGs5TUpOUDBQRFZ2MzBYeFYxd1JiR1NMQU5SVjdoLWhjcFJFSXJDRVVZOEFDMUR5Mk9MeFZWUWM?oc=5)
+
+---
+
+### [حازم حلمي: الجلوكوما لا تعني العمى وأحدث الجراحات تحمي البصر - بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EQkJ3ZXhQS1R4bWxMcmxpQmJ6cWFfdV9aY3ByS1NaVThSaGVVTDlJcG9pNml4Q0hvMFZJWkdyS051QTRrdjJocnln?oc=5)
+
+2026-12-12 <span class="news-indication-tag">الجلوكوما</span>
+
+<span class="news-basis">الصلة: “الجلوكوما” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1EQkJ3ZXhQS1R4bWxMcmxpQmJ6cWFfdV9aY3ByS1NaVThSaGVVTDlJcG9pNml4Q0hvMFZJWkdyS051QTRrdjJocnln?oc=5)
+
+---
+
+### [المياه الزرقاء ليست نهاية البصر.. د. حازم حلمي يكشف أحدث طرق علاج الجلوكوما وجراحاتها - إقرأ نيوز](https://news.google.com/rss/articles/CBMixgJBVV95cUxQRVpDT3RFOHZDU1FKTEtIZGd6M25qTFlYTElUQ2NNdDF0eEYtcjR6TEFIM2w2VmFEdVlKQjFfQmtER0sxR3Q1S1pmUVExSURiMlRfNUgtVEljZzBsYTd6amlsaHRDZy1BQkRFOFpjM2s5dUZKd0lYVWNpM2plOEEwQThOTXkyT01RREV5Ylhfc3VUb1lTYzh3NDkyMno1QkRXWks2XzhlY2JZZ3k4R1E2OU9UaGYwakJTMmIxM19uNkJfcU5GT3BXX0RmNVNqOVU2NVRfdHJJQUkxTDhhRnZ0M1JfNHZTa0RjNVlPaTcxV0hDMF9OSTNBLUMxWXMxeXNqOVdubHFzc3prUFVwWHdiZGhWbDdlRWxhZmQxZFBtM0hRcklVcUhsNmpaNGdRbGdxQWhvZTlJa1lZdjZHaGlLVXVxMHNLZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">الجلوكوما</span>
+
+<span class="news-basis">الصلة: “الجلوكوما” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMixgJBVV95cUxQRVpDT3RFOHZDU1FKTEtIZGd6M25qTFlYTElUQ2NNdDF0eEYtcjR6TEFIM2w2VmFEdVlKQjFfQmtER0sxR3Q1S1pmUVExSURiMlRfNUgtVEljZzBsYTd6amlsaHRDZy1BQkRFOFpjM2s5dUZKd0lYVWNpM2plOEEwQThOTXkyT01RREV5Ylhfc3VUb1lTYzh3NDkyMno1QkRXWks2XzhlY2JZZ3k4R1E2OU9UaGYwakJTMmIxM19uNkJfcU5GT3BXX0RmNVNqOVU2NVRfdHJJQUkxTDhhRnZ0M1JfNHZTa0RjNVlPaTcxV0hDMF9OSTNBLUMxWXMxeXNqOVdubHFzc3prUFVwWHdiZGhWbDdlRWxhZmQxZFBtM0hRcklVcUhsNmpaNGdRbGdxQWhvZTlJa1lZdjZHaGlLVXVxMHNLZw?oc=5)
+
+---
 
 ### [لماذا يكتشف مرضى المياه الزرقاء إصابتهم متأخرًا؟ استشاري يوضح لـ'اليوم'](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FYmhCcmYyX3V2MmtQMFJwZ1I4X0NUS3Nrd3FMeXkwa0ZndU5RaHA0Q0dWRVJyTFNVV0c2VV9xQmVUU2RYbEY3MXlJUXVEZVpIRV840gFTQVVfeXFMTkViaEJyZjJfdXYya1AwUnBnUjhfQ1RLc2t3cUx5eTBrRmd1TlFocDRDR1ZFUnJMU1VXRzZVX3FCZVRTZFhsRjcxeUlRdURlWkhFXzg?oc=5)
 

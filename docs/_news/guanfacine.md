@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Guanfacine. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/guanfacine/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Guanfacine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Guanfacine؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Guanfacine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Guanfacine</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,67 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/guanfacine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (14)
+
+### [توصيات جديدة في علاج ارتفاع ضغط الدم وإعادة التأهيل بعد السكتة الدماغية.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGVEOG5CbU5jMUp5MlY5REFVUVdKc0wwTXdUUDVnS2RCS1RXclJQQXdYdFFld1YtME1SYkxIREdQZE9UNlNIS2Mtd3ZBTWw5cUx3ZHFkcmJFbTBuMmd1cm9JaDdJb3BxYlJnUEcwVjJGaTdUQUpUaHlldHBibXczVXRheUQ5czF2eDJVTzVKdTNLX0lLZENuY3g3dVpkYTE2VGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGVEOG5CbU5jMUp5MlY5REFVUVdKc0wwTXdUUDVnS2RCS1RXclJQQXdYdFFld1YtME1SYkxIREdQZE9UNlNIS2Mtd3ZBTWw5cUx3ZHFkcmJFbTBuMmd1cm9JaDdJb3BxYlJnUEcwVjJGaTdUQUpUaHlldHBibXczVXRheUQ5czF2eDJVTzVKdTNLX0lLZENuY3g3dVpkYTE2VGc?oc=5)
+
+---
+
+### [أطباء العموم في كانبرا يحصلون على صلاحيات تشخيص اضطراب فرط الحركة وتشتت الانتباه - Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOLXpIcjFmdHFTU01DLWVMTUNUU0h5WWdQUDVwRWo2cTdqQzRzS1BFV0Z3SWdkaFFRWUlCMklNRkVjM1kwT0lrVEVyVG5lTF9ra1BPaU1jZVMyaXBvUzhScGFnYnFfTGhUSkhhejh3ekVGNTZZeEI3MEJEM2RFQmxfMjlmbEpwandQWjhPcVlTRVhiS284RlZ2Y3NMZXJra2xZVWJucGRjNW8yeXgtN2FBblIteVBJNzJTYzhEeVNDckN1c25sRlhrTXl3MGJKbjlBbTc0SkJnWTNHUXhJaTdSVGw4NnlXMkVrbk9YZDc2U3UxM2x6ZXQ2VUdZYnF6ZDQ0TFBSSm1aYVBhX0NRblkwa2NKS25xVmlaajNYcWNCcG1adUh1dnFWeGlCX0RZQlBUNkFUUEppNzlKZ19TN2Uyb3hR?oc=5)
+
+2026-12-17 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOLXpIcjFmdHFTU01DLWVMTUNUU0h5WWdQUDVwRWo2cTdqQzRzS1BFV0Z3SWdkaFFRWUlCMklNRkVjM1kwT0lrVEVyVG5lTF9ra1BPaU1jZVMyaXBvUzhScGFnYnFfTGhUSkhhejh3ekVGNTZZeEI3MEJEM2RFQmxfMjlmbEpwandQWjhPcVlTRVhiS284RlZ2Y3NMZXJra2xZVWJucGRjNW8yeXgtN2FBblIteVBJNzJTYzhEeVNDckN1c25sRlhrTXl3MGJKbjlBbTc0SkJnWTNHUXhJaTdSVGw4NnlXMkVrbk9YZDc2U3UxM2x6ZXQ2VUdZYnF6ZDQ0TFBSSm1aYVBhX0NRblkwa2NKS25xVmlaajNYcWNCcG1adUh1dnFWeGlCX0RZQlBUNkFUUEppNzlKZ19TN2Uyb3hR?oc=5)
+
+---
+
+### [دراسة: معجون الطماطم يوميًا قد يخفض ضغط الدم المرتفع](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5)
+
+2026-12-17 <span class="news-indication-tag">ضغط الدم المرتفع</span>
+
+<span class="news-basis">الصلة: “ضغط الدم المرتفع” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [سبق](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RZnNGV2pnY2Y1WWtGejlpQTBUd0VoNUZPb01OaFpiNVlxOE1tMU1VQUxNLTFBUnhPeGJZ?oc=5)
+
+---
+
+### [ارتفاع ضغط الدم يهدد بأمراض القلب... حتى بعد ضبطه!](https://news.google.com/rss/articles/CBMijgRBVV95cUxOTzRwbDhlVzBWTlNyNFJCdVZIR2FKSEdpaGZlY0UwVW9FYTRZUElZdnpFMzNXcEk0SndDUVRRMjlvdFdTTXBBZFZXZkFWeExxZEpHUXBSX3llVGdfMUpvUWctSlkxSGF2MXhZcFBIYTVTMFM3RDgzQzZ4QjNLNThvNF81RklDaEFXSjhINUw3Z2hDZ2V4aExKajNSRVRIcWVtMElvcWxBZFI3TURUTlYteVR1OXBNbkxNS3loUzdndTktX1J2UXByVWVqNF9wajRvTzdKTzBrQWt1SERNQkJDbFhWczc2Vy1rZEwxajhXYzJxRW5wVEdfbXpkZ3hzZmkyZEZ6MnhRRnFYbkRjc09mcG9WNm55RFFuZjZBeV9OWGptNHFDWlRrcXBDZU0wZGx2OUJvQjlfQTZadlNrcmF0Y2RIQnVDazRsTDNVbFN5OGoxYmoyYW9HUzVjSjk1Vi1Gc2U1eWYzWTEtYVNzTUxGUG9MMlJlNEhkdV85eW9fcWw4NXl1UWEtek1hbllmODlCc25KSWtBLXR1VXlnYmg1aUREVm0xQ3JWZjVJLUV0X1Y1ckhBNWpyRXNXX3FpQTd2VU5sN29TMk9QTEU0UUdlRXRUSmUwbVdWU2tQUXZOWGVNRG9wazh3NElJWTY3UDRNeUFmcklpQmQ1V3p5d2QzV3dZLUdZT1lOeElNSWtR0gFaQVVfeXFMTzdwOV90LXJKUFVTUExodnRMdnBkOHR4TmJBZFg2VU1xS0J1OVZxZHNxVkphZEV1S2FLWUJtaVlERlVxOXFlUXRZTWQyVUZUaUtlbWZyV3RtOUFR?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الراي](https://news.google.com/rss/articles/CBMijgRBVV95cUxOTzRwbDhlVzBWTlNyNFJCdVZIR2FKSEdpaGZlY0UwVW9FYTRZUElZdnpFMzNXcEk0SndDUVRRMjlvdFdTTXBBZFZXZkFWeExxZEpHUXBSX3llVGdfMUpvUWctSlkxSGF2MXhZcFBIYTVTMFM3RDgzQzZ4QjNLNThvNF81RklDaEFXSjhINUw3Z2hDZ2V4aExKajNSRVRIcWVtMElvcWxBZFI3TURUTlYteVR1OXBNbkxNS3loUzdndTktX1J2UXByVWVqNF9wajRvTzdKTzBrQWt1SERNQkJDbFhWczc2Vy1rZEwxajhXYzJxRW5wVEdfbXpkZ3hzZmkyZEZ6MnhRRnFYbkRjc09mcG9WNm55RFFuZjZBeV9OWGptNHFDWlRrcXBDZU0wZGx2OUJvQjlfQTZadlNrcmF0Y2RIQnVDazRsTDNVbFN5OGoxYmoyYW9HUzVjSjk1Vi1Gc2U1eWYzWTEtYVNzTUxGUG9MMlJlNEhkdV85eW9fcWw4NXl1UWEtek1hbllmODlCc25KSWtBLXR1VXlnYmg1aUREVm0xQ3JWZjVJLUV0X1Y1ckhBNWpyRXNXX3FpQTd2VU5sN29TMk9QTEU0UUdlRXRUSmUwbVdWU2tQUXZOWGVNRG9wazh3NElJWTY3UDRNeUFmcklpQmQ1V3p5d2QzV3dZLUdZT1lOeElNSWtR0gFaQVVfeXFMTzdwOV90LXJKUFVTUExodnRMdnBkOHR4TmJBZFg2VU1xS0J1OVZxZHNxVkphZEV1S2FLWUJtaVlERlVxOXFlUXRZTWQyVUZUaUtlbWZyV3RtOUFR?oc=5)
+
+---
+
+### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+---
+
+### [تقرير عن J.J. McCarthy يكشف إصابته باضطراب فرط الحركة وتشتت الانتباه](https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xOFQzUDVLSE9BUG16WkxCdk94ekM4YldsNFJmaklKeVlvRjVxc0I3ZU5rTjhFUkltZnhWRmd1THVtcVF0MV9Xc2ZuaUtJZGs?oc=5)
+
+2026-12-12 <span class="news-indication-tag">فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “فرط الحركة وتشتت الانتباه” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xOFQzUDVLSE9BUG16WkxCdk94ekM4YldsNFJmaklKeVlvRjVxc0I3ZU5rTjhFUkltZnhWRmd1THVtcVF0MV9Xc2ZuaUtJZGs?oc=5)
+
+---
 
 ### [ينصح الخبراء أولئك الذين خضعوا مؤخراً لعلاج ارتفاع ضغط الدم بالبدء في اتباع هذا النظام الغذائي.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2VpYUlXYVN1RUkxYXNfTGdZSTNueG9icVh3ZDBGd0dZUHhyTFU4NnZadU1vU0NHVnRNR1ZqNHFiVVctbEFVTmtacGNnbDJqaUNqaGVRMi01NkVJb2Z3OW9Sdld0S2xNVlVHX3lDcGpnU3JhRUF5dXNYNGpWRUV4ZWFfQ2dSYnRBWnBSaFZHWV8wLW5Ib1lLOVhYZkk?oc=5)
 
@@ -61,13 +121,13 @@ last_modified_at: 2026-12-11
 
 ---
 
-### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+### [سر تشتت الانتباه ... الدماغ ينحاز إلى الهدف الأكثر جاذبية | إضآءات](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOT0pROU9FYkJLWmZ4dHdNMF9UcGE0U05pc3VkQV9ZN1JlSDQwd3BxTDNubnhzakF6MF85V1hMeHZtSVI1emVDNV9NaTNfRjNyTUc5OVppM0hSU3N3QmUzdEhLTlNodjVVdUU5UUNBR1ZYNS0tRUcwaDNLblF3ektEOHpybm1sQS1aeFdVVVBDazRrUWtvVzdZb0daMHpMX1hPYndHbVYtQ2xWdlEwZExFenJuMkpWZHlyeWYxcmVNR0FXcHdzQV85TGhRTFlFUGJhSnh6UTVRZ3NHUXFTS255N0pRTTN4TUEyeUFFXzl6dXRhakVGRmltN2RlQ085Tnl5bUFRREJaN3FQQTAzSDd4VVZnbnYwQndyN3hyd21GVGNNRHlRZy1kbUctc0FlU1o5clZqd0g4VVdfS29fUFY4Q3lkd213bDBHSERSb1Rfc3hJaHc3a0JpQzEyeHdvZHlGdkFfODd3NHlhb0d4aHp1MWVpOWtRN0hTWEtqdWpkZXgxd1FCbzZ0dk5ydkFBd1g0V3dqREpGMk12WTlpLVdjRjZ5Umh5YkIyNUhn?oc=5)
 
-2026-12-09 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
+2026-12-09 <span class="news-indication-tag">تشتت الانتباه</span>
 
-<span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → دواعي الاستعمال الأصلية</span>
+<span class="news-basis">الصلة: “تشتت الانتباه” → دواعي الاستعمال الأصلية</span>
 
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+المصدر: [ida2at.org](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOT0pROU9FYkJLWmZ4dHdNMF9UcGE0U05pc3VkQV9ZN1JlSDQwd3BxTDNubnhzakF6MF85V1hMeHZtSVI1emVDNV9NaTNfRjNyTUc5OVppM0hSU3N3QmUzdEhLTlNodjVVdUU5UUNBR1ZYNS0tRUcwaDNLblF3ektEOHpybm1sQS1aeFdVVVBDazRrUWtvVzdZb0daMHpMX1hPYndHbVYtQ2xWdlEwZExFenJuMkpWZHlyeWYxcmVNR0FXcHdzQV85TGhRTFlFUGJhSnh6UTVRZ3NHUXFTS255N0pRTTN4TUEyeUFFXzl6dXRhakVGRmltN2RlQ085Tnl5bUFRREJaN3FQQTAzSDd4VVZnbnYwQndyN3hyd21GVGNNRHlRZy1kbUctc0FlU1o5clZqd0g4VVdfS29fUFY4Q3lkd213bDBHSERSb1Rfc3hJaHc3a0JpQzEyeHdvZHlGdkFfODd3NHlhb0d4aHp1MWVpOWtRN0hTWEtqdWpkZXgxd1FCbzZ0dk5ydkFBd1g0V3dqREpGMk12WTlpLVdjRjZ5Umh5YkIyNUhn?oc=5)
 
 ---
 

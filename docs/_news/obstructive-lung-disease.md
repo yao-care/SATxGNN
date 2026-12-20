@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الانسداد الرئوي (obstructive lung disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الانسداد الرئوي (obstructive lung disease). 9 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الانسداد الرئوي (obstructive lung disease). 15 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # أخبار عن الانسداد الرئوي (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الانسداد الرئوي (obstructive lung disease)؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>الانسداد الرئوي (obstructive lung disease)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>الانسداد الرئوي (obstructive lung disease)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,55 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (15)
+
+### [دراسة: الضحك أفضل علاج لمرض الانسداد الرئوي المزمن - الشرق الأوسط](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5)
+
+2026-12-17
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5)
+
+---
+
+### ["العلوم والتكنولوجيا" تنظم فعالية توعوية حول الانسداد الرئوي المزمن - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMipwRBVV95cUxNZHBfMm9pUVhlb0dDd0ZCdGxpZFNFbkVXYnYtSVhpVGlTamZJR1ZNaWJIWGQwUDRaWFBUR1ptbFVqaE9nQ21oQWZZZ1dOS1BSV0h3d3l1eTV4enlYNzVrY1dMMnlXdU5uSm01X2FpZm9mWW1FVEVDRTJ5bWdxNzZPUllkdHVEMnNJcTBldkpLM09PdHhxZjZTMzJHNVp5WjhGSnpnME15eW45SHh5TE1ncmI1Ni1sNTY5UjJZUjVvdXZwTi12NWh0dWdzQkxMRUstWS13ZlZPZjJ3UlB3VEN6Z2R1NmZjSmJEQ3hybFZ4dXNtVzJWOHE5dzdKR2dpZmNjSFk5VGVTLWdxemg4cHFNVlVXOU11T25mN01ST2pfZ2xEWG9HTURYbEJ2aGNiOUVqcWtFUHJLYkhKbHFGRksxTWstUzhuMENLejF1SURxeloxTEl5aTdpaUxBTFNYZlp1MDQySWc5UzNvU2pMYUlJZGNKaVpvWUVuQVdhcjRaYjRaaUM3R3hOb2VwZXppdDJkelRtVXZCOVAxa2J2UEk3SDRWMEtYTDNtVl9OX2I3eU5ubWFsTE9GNDR5eFRnYm1xbEd6dEo2bHUzRVhINDFwcXNaU1lpMlk5cmg0UU1ZaEtzMloydVc5QzliR2FKUlpZUWIwSDhFZUVGUlh0LWNEb0I4a2VFUkwzT0Q3SW45TGNNaUhCclFTTlpibnFyRy01NUI1MW1QUQ?oc=5)
+
+2026-12-15
+
+المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMipwRBVV95cUxNZHBfMm9pUVhlb0dDd0ZCdGxpZFNFbkVXYnYtSVhpVGlTamZJR1ZNaWJIWGQwUDRaWFBUR1ptbFVqaE9nQ21oQWZZZ1dOS1BSV0h3d3l1eTV4enlYNzVrY1dMMnlXdU5uSm01X2FpZm9mWW1FVEVDRTJ5bWdxNzZPUllkdHVEMnNJcTBldkpLM09PdHhxZjZTMzJHNVp5WjhGSnpnME15eW45SHh5TE1ncmI1Ni1sNTY5UjJZUjVvdXZwTi12NWh0dWdzQkxMRUstWS13ZlZPZjJ3UlB3VEN6Z2R1NmZjSmJEQ3hybFZ4dXNtVzJWOHE5dzdKR2dpZmNjSFk5VGVTLWdxemg4cHFNVlVXOU11T25mN01ST2pfZ2xEWG9HTURYbEJ2aGNiOUVqcWtFUHJLYkhKbHFGRksxTWstUzhuMENLejF1SURxeloxTEl5aTdpaUxBTFNYZlp1MDQySWc5UzNvU2pMYUlJZGNKaVpvWUVuQVdhcjRaYjRaaUM3R3hOb2VwZXppdDJkelRtVXZCOVAxa2J2UEk3SDRWMEtYTDNtVl9OX2I3eU5ubWFsTE9GNDR5eFRnYm1xbEd6dEo2bHUzRVhINDFwcXNaU1lpMlk5cmg0UU1ZaEtzMloydVc5QzliR2FKUlpZUWIwSDhFZUVGUlh0LWNEb0I4a2VFUkwzT0Q3SW45TGNNaUhCclFTTlpibnFyRy01NUI1MW1QUQ?oc=5)
+
+---
+
+### [دراسة: ممارسة الرياضة بانتظام تحسن التنفس والقدرة على الحركة لدى مرضى الانسداد الرئوي المزمن - ايجي بودكاست](https://news.google.com/rss/articles/CBMiREFVX3lxTE1ObWcxOGp6eXRTSThTV3BpYS1LSFExZTNPNWs4U1dkMV96M0hxYXBRVmQxVzJNcEFmQlZ4Mjk2TndVVTlX?oc=5)
+
+2026-12-15
+
+المصدر: [ايجي بودكاست](https://news.google.com/rss/articles/CBMiREFVX3lxTE1ObWcxOGp6eXRTSThTV3BpYS1LSFExZTNPNWs4U1dkMV96M0hxYXBRVmQxVzJNcEFmQlZ4Mjk2TndVVTlX?oc=5)
+
+---
+
+### [علامات مبكرة تكشف عن الإصابة بمرض الانسداد الرئوي المزمن - مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPT0huNGQ5d2RPVlVib1RJeGM5Y2Ywd2JISWx2VFJMbnp0Yzc5UzR5X1pURm5PUERsV0FpZ0UyczZla05MRGRQcERCTUFpcUZIZGhjeEVKZUY2T2pmWXpubjVOelNaSmFaNVp1cmlBaEY3X2RpSTNPYkhGZ0F2aGc0NjRCaVFXZ1N0YlFZOE5JRGdtQ21RRWhMLWNEemIyNGRPNzVwSmZlNjd1WmM1SUF6T1JGaFhqR3R6dFNkQ0hiekV0ZkRWa04tcy14ZlZBNmNmVnFXeVJ3TktSNmRDNEpuck9FbjNEWUpVYm1pVkhINGMtY0ZsYVZBU1c5eGpTc3k1Wm5VLUZSc1FaTFZES2N3N1c4REZQZHZXQ042VmZacXNTUWRVMC1jajhmSWlTU25kVlhXZUZvbWVkWGZaTENFOA?oc=5)
+
+2026-12-14
+
+المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPT0huNGQ5d2RPVlVib1RJeGM5Y2Ywd2JISWx2VFJMbnp0Yzc5UzR5X1pURm5PUERsV0FpZ0UyczZla05MRGRQcERCTUFpcUZIZGhjeEVKZUY2T2pmWXpubjVOelNaSmFaNVp1cmlBaEY3X2RpSTNPYkhGZ0F2aGc0NjRCaVFXZ1N0YlFZOE5JRGdtQ21RRWhMLWNEemIyNGRPNzVwSmZlNjd1WmM1SUF6T1JGaFhqR3R6dFNkQ0hiekV0ZkRWa04tcy14ZlZBNmNmVnFXeVJ3TktSNmRDNEpuck9FbjNEWUpVYm1pVkhINGMtY0ZsYVZBU1c5eGpTc3k1Wm5VLUZSc1FaTFZES2N3N1c4REZQZHZXQ042VmZacXNTUWRVMC1jajhmSWlTU25kVlhXZUZvbWVkWGZaTENFOA?oc=5)
+
+---
+
+### [يوجد في فيتنام حاليًا ما يقرب من 2.2 مليون شخص يعانون من مرض الانسداد الرئوي المزمن (COPD).](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTW42dVNNMUg5VFRqNm1wUGRDV0ZSOHN3MVpVOTlMZm05UzZfSmItTWM0Y0g4NGRkdUlmR3NpYjBDRlBKZlkteTBkNUZITnNjZUhVR0FVVnlwblZyUmRXc0RBbTlid2pQNzdnX1pLQXk0TFJZWGR5U0R2UVVfaWVTX0VoYTdaWUN0R2hodGhPUVhfOTF0NkZ6YjZaNHZ2WlRfeEY3OFJpd042SUgyU1E?oc=5)
+
+2026-12-14
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTW42dVNNMUg5VFRqNm1wUGRDV0ZSOHN3MVpVOTlMZm05UzZfSmItTWM0Y0g4NGRkdUlmR3NpYjBDRlBKZlkteTBkNUZITnNjZUhVR0FVVnlwblZyUmRXc0RBbTlid2pQNzdnX1pLQXk0TFJZWGR5U0R2UVVfaWVTX0VoYTdaWUN0R2hodGhPUVhfOTF0NkZ6YjZaNHZ2WlRfeEY3OFJpd042SUgyU1E?oc=5)
+
+---
+
+### [تعزيز السياسات المتعلقة بإدارة مرض الانسداد الرئوي المزمن (COPD) وتوسيع نطاق العلاج المبكر للحد من عبء 2.6 تريليون دونغ فيتنامي.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU2dBR3dVR291dV9xYkVQTkZCZ2NfQ2I4R2d2ekhYNHhBQkNDSENpMGt4MDFnN2o5TThLa0o3QWhlaFBGTFRCdW9samhIZUhrTmZweEk1T1puRkRoTVl3cmlLeElkTkI0VlBlT084YWI2US1OVlpYWnNrTEJ1V3ZtbzBLVUhoNUhZVG1PQ3pSaGZxd1lRR0x0Qm1VTlN0djRkOEpnRURlRU95MU5OakM3SDhEQjlCb3EwTFhvdTJBNVdESXY4MElPb0VhbGRLMzdVcGxfMEpn?oc=5)
+
+2026-12-14
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU2dBR3dVR291dV9xYkVQTkZCZ2NfQ2I4R2d2ekhYNHhBQkNDSENpMGt4MDFnN2o5TThLa0o3QWhlaFBGTFRCdW9samhIZUhrTmZweEk1T1puRkRoTVl3cmlLeElkTkI0VlBlT084YWI2US1OVlpYWnNrTEJ1V3ZtbzBLVUhoNUhZVG1PQ3pSaGZxd1lRR0x0Qm1VTlN0djRkOEpnRURlRU95MU5OakM3SDhEQjlCb3EwTFhvdTJBNVdESXY4MElPb0VhbGRLMzdVcGxfMEpn?oc=5)
+
+---
 
 ### [تعزيز السياسات للاستجابة لمرض الانسداد الرئوي المزمن.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3dxRDdQOWRkZkRHZEp0eUJ2SXVxRURQc2pXX05uaVo1dEZyUUs1X0xxSTRHZXptd0dMRTFoMl9kQ2dwaW51T0JrZnNYT0FyTXpldkJsMFNWYnVyTUM4dGtSZEJrQlY3Y2NXcFQ4bzFYUmVaM2VPcVJWek96UHFhUkNndVJxaUY1YTc5TnFBWQ?oc=5)
 

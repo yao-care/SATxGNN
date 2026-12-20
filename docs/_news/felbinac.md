@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Felbinac. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/felbinac/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Felbinac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Felbinac؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Felbinac</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Felbinac</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/felbinac/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (8)
+
+### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+2026-12-19 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+---
+
+### [علماء كامبريدج يبتكرون «جلاً ذكياً» يطلق أدوية التهاب المفاصل بدقة - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ2k2MC1wNFc3MXRWUlh0MWpSVUN2VU9xQXpyeHJUOGdoNGdjakMzd2pyRzJBbkgtMXVldk5xNTBOREpLYUpucWUwRWpVM0E5NkNaTmhVNGpncWRBWTh5SFMzUENsRU9UaDg3V0c2d2wzOVJjTHpvaFpJZGVEY0hRQXFsY3JyZEVuYmVTYzBjcXNKYzdCUWtGbTd2dkpVZ05udWJseWI2c2NzcFJCMXNha2s4d0dvYTR4T1I4TDBoSUNCclhjeHVmNnFEMU1YYktqM0VuVmRHSmN0a2k3b3B4N1VHbEdTNERJbjFPVUFDUklQcTA1ZGdfLVdPX0hlLXlvbWJqTGdRVzNQQzh1emRxT05vQU1vNDZ5RG13Sm5RZUs0U2NUQ3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ2k2MC1wNFc3MXRWUlh0MWpSVUN2VU9xQXpyeHJUOGdoNGdjakMzd2pyRzJBbkgtMXVldk5xNTBOREpLYUpucWUwRWpVM0E5NkNaTmhVNGpncWRBWTh5SFMzUENsRU9UaDg3V0c2d2wzOVJjTHpvaFpJZGVEY0hRQXFsY3JyZEVuYmVTYzBjcXNKYzdCUWtGbTd2dkpVZ05udWJseWI2c2NzcFJCMXNha2s4d0dvYTR4T1I4TDBoSUNCclhjeHVmNnFEMU1YYktqM0VuVmRHSmN0a2k3b3B4N1VHbEdTNERJbjFPVUFDUklQcTA1ZGdfLVdPX0hlLXlvbWJqTGdRVzNQQzh1emRxT05vQU1vNDZ5RG13Sm5RZUs0U2NUQ3c?oc=5)
+
+---
+
+### [الروماتيزم في سن الطفولة.. أعراض مبكرة ومضاعفات قد تهدد نمو الأطفال - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sYXY0NXJlNzhnc0Q3ZWJ2VEN1M0lZNFk1bkgzdk10TWlPM1JKTnloQUFtTlZrWTh5QllpV0lJUy1Kc2w1OUVHTzBSNm83ODZFUDJqMjFn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">الروماتيزم</span>
+
+<span class="news-basis">الصلة: “الروماتيزم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sYXY0NXJlNzhnc0Q3ZWJ2VEN1M0lZNFk1bkgzdk10TWlPM1JKTnloQUFtTlZrWTh5QllpV0lJUy1Kc2w1OUVHTzBSNm83ODZFUDJqMjFn?oc=5)
+
+---
+
+### [وزارة الصحة تحذر من علامات الروماتيزم المبكرة لدى الأطفال - بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kYVlhRTdDZEdBQmVWd28tcUJVUTU1NVc4M21uSWxqRkJlWi1XRUFiS0ZVTmxHN2gwRHphTzlFeXNkdjBUMWtJUVZn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">الروماتيزم</span>
+
+<span class="news-basis">الصلة: “الروماتيزم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kYVlhRTdDZEdBQmVWd28tcUJVUTU1NVc4M21uSWxqRkJlWi1XRUFiS0ZVTmxHN2gwRHphTzlFeXNkdjBUMWtJUVZn?oc=5)
+
+---
+
+### [الجمعية الجزائرية لأطباء الروماتيزم الخواص: الجزائر رائدة عربيا وإفريقيا في العلاجات البيولوجية الحديثة - جريدة النصر](https://news.google.com/rss/articles/CBMi7wZBVV95cUxPWDFEdm1nU1A2ZDJUSGN5MG9tZFJPZk1RdWw4bXpZRldaVm5CaTk5UFRiNlhQbV9lU2pqZ1JYYUgxUW9vbFRjRlRhc2ZnTHJMWlVMcFAzdzlSMmFLTnVta0QzcGRNTzcwRW12OVlWYlg4cGtyWjNpSUNxT2hIOW5mZ0RqX25Qbk5qZWRTLWJzUkxzX2ZCYTgyVFo2MDI0c2o5RVR2TThUa29sVTdYbmJqb1V1c3ZDZUZabXc1VG41dEpRbVYzUUMtaXFCcnpVdVVPRk9rS0V2dy1CcHZ5RDV3SFhRUXVjSjQ0bW9iMVdWUHJpOEJ1WHY2bjRUbS03dktvTDBrNXRmYWJOMlZVeExKMFlXYVVHenFENjU4RkdpVWpSOUQwOUJ1UDd1QlBtN2xYaWpLOWI5eDdNYjVnc1l4OVROaGEyR2JYMmpocnpFV2w4M09iaDEtRDV5VXY1TTJpd2UzZ1lZUXhwWmZmeG1LUV82UTFYcC16dm1uS3VHc3NUNkV3RFRhbmtTemhCbkh6Q3lIMEJfZ2pTanhGTkE4ZE14elRrWS1jclZNRXM1TWMxbThGeTdSUURMZVQ5aTJwVDZGdEFTOEpLc29WbEZmY0dGWUgzTE04bjJtOVhYRlpyTXVuY2l3Wk14QzlFVTA3VnBkQVhmSm9fLUdMUVc2UXIzV05SQ0h2V3AwR1M3WE9TUkJZUzRDQnFJQnpzaFJfOERSUjdFTkZrOEVVMTBPanVaVUowYUZKMEZGQ09ZRjJQNDVseEdGUnktZmQtbjc0Tmw3Uk9ucmRwT0R4aVNKek9sWWRtOUFmODBlOGxjcklfMTdCOWw4aHpTdm5jUU1HT1hqT24wN0dSVzRweEczaGtGZGJzSnIzZmtnTGo0NTJNZHZJWEdqMk9jaWdGLWpUSWItNXVrcThhcEt4RzVNRUVyeFJtbzJOZTMwck5KSEVWaTk0Wm9MM21JMnJRSWg2RC1QNHNyaE9raC1OOW5RMlRNVl8zaUptMXRybDVnNFlMaG0wUjRoSm1qQkdTWUlqWFB1ZmhzOGx6YWlieU1JTHNFX19RbW9jR0xnX0VNdmVCellXTHBQU1hucFd4SjdIcEktRi11LVN0bV9MamJPNWVuS0lvdWhsdFlRVzNfQnVMXzh3VFJabkhreUszT1k?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الروماتيزم</span>
+
+<span class="news-basis">الصلة: “الروماتيزم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة النصر](https://news.google.com/rss/articles/CBMi7wZBVV95cUxPWDFEdm1nU1A2ZDJUSGN5MG9tZFJPZk1RdWw4bXpZRldaVm5CaTk5UFRiNlhQbV9lU2pqZ1JYYUgxUW9vbFRjRlRhc2ZnTHJMWlVMcFAzdzlSMmFLTnVta0QzcGRNTzcwRW12OVlWYlg4cGtyWjNpSUNxT2hIOW5mZ0RqX25Qbk5qZWRTLWJzUkxzX2ZCYTgyVFo2MDI0c2o5RVR2TThUa29sVTdYbmJqb1V1c3ZDZUZabXc1VG41dEpRbVYzUUMtaXFCcnpVdVVPRk9rS0V2dy1CcHZ5RDV3SFhRUXVjSjQ0bW9iMVdWUHJpOEJ1WHY2bjRUbS03dktvTDBrNXRmYWJOMlZVeExKMFlXYVVHenFENjU4RkdpVWpSOUQwOUJ1UDd1QlBtN2xYaWpLOWI5eDdNYjVnc1l4OVROaGEyR2JYMmpocnpFV2w4M09iaDEtRDV5VXY1TTJpd2UzZ1lZUXhwWmZmeG1LUV82UTFYcC16dm1uS3VHc3NUNkV3RFRhbmtTemhCbkh6Q3lIMEJfZ2pTanhGTkE4ZE14elRrWS1jclZNRXM1TWMxbThGeTdSUURMZVQ5aTJwVDZGdEFTOEpLc29WbEZmY0dGWUgzTE04bjJtOVhYRlpyTXVuY2l3Wk14QzlFVTA3VnBkQVhmSm9fLUdMUVc2UXIzV05SQ0h2V3AwR1M3WE9TUkJZUzRDQnFJQnpzaFJfOERSUjdFTkZrOEVVMTBPanVaVUowYUZKMEZGQ09ZRjJQNDVseEdGUnktZmQtbjc0Tmw3Uk9ucmRwT0R4aVNKek9sWWRtOUFmODBlOGxjcklfMTdCOWw4aHpTdm5jUU1HT1hqT24wN0dSVzRweEczaGtGZGJzSnIzZmtnTGo0NTJNZHZJWEdqMk9jaWdGLWpUSWItNXVrcThhcEt4RzVNRUVyeFJtbzJOZTMwck5KSEVWaTk0Wm9MM21JMnJRSWg2RC1QNHNyaE9raC1OOW5RMlRNVl8zaUptMXRybDVnNFlMaG0wUjRoSm1qQkdTWUlqWFB1ZmhzOGx6YWlieU1JTHNFX19RbW9jR0xnX0VNdmVCellXTHBQU1hucFd4SjdIcEktRi11LVN0bV9MamJPNWVuS0lvdWhsdFlRVzNfQnVMXzh3VFJabkhreUszT1k?oc=5)
+
+---
 
 ### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Tazarotene. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/tazarotene/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Tazarotene
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Tazarotene؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Tazarotene</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Tazarotene</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/tazarotene/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (7)
+
+### [تجربة تشير لتحسن الصدفية عند إضافة تيرزيباتيد إلى علاج بيولوجي - زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XdzRQLTNDN25vM0hEdnBpaUw1NmJreE5UX3BMUkh4X0kwTlR3R2pINS1YcGRDNEEtUU9vNTBjc01FT3Nfb0pKZjRYbU1kMWhpZlVMZHJkMDRNUXp1NUlIa0tQWkppYU1O?oc=5)
+
+2026-12-14 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XdzRQLTNDN25vM0hEdnBpaUw1NmJreE5UX3BMUkh4X0kwTlR3R2pINS1YcGRDNEEtUU9vNTBjc01FT3Nfb0pKZjRYbU1kMWhpZlVMZHJkMDRNUXp1NUlIa0tQWkppYU1O?oc=5)
+
+---
+
+### [بنسبة 90%.. الذكاء الاصطناعي يظهر تفوقاً بكشف الصدفية من الصور - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zc19sc0RQQXRjVmtCVFRqOTRzVWl6aTVmWUkyUkQ0RkZYbjRCYTlJUHNXQlFHZTNiNDVtNXpvODliZnQ2eGJqcW5kUk16M2cw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zc19sc0RQQXRjVmtCVFRqOTRzVWl6aTVmWUkyUkQ0RkZYbjRCYTlJUHNXQlFHZTNiNDVtNXpvODliZnQ2eGJqcW5kUk16M2cw?oc=5)
+
+---
+
+### [حقن إنقاص الوزن قد تخفف الصدفية.. دراسة تكشف نتائج مفاجئة](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQWndXN3kzdkZObzlyS1QzV1hJdU03cVQ5MmNMVmtVYWE2M3NhUXZRVXpFWC1XNWRJV01KVlpob1ZoMnNQejRXQThOWGJnRkgtM2hTQUdFWnNWTjNEMHFVT1E4Wm9LRXV0Ync2MEk2RUxlQXhqcldtMDdBV1BFVVpIYVBDdWZKM2NDeHdYbjBOSHFKbVpwMWJtYnAwak5pTXdSQXVHYm9ESWNOdGR0RnU2dEJLWS1NWmZQYm96aGVwaUJNR2RuUHZjdWFzREo1YWFoR21xaXRfc0hfa2Z4S2N1a3JDcTh3dlZPZHQxUnotS2V6VHVBNmlySDA4Zmk0UVBQU29TXzh2aEh6RXJmSDdUMC1ucGwwY1VXNkJSQVpkQ0c5VlRUZkxqR3VzMXRKXzZ4R3FjeVFKS3J6dlJJNDRTVkZzYjFjaWJyUUVQbjJHQjExbW15Q25RVzBJZjFDRGJLcDl4T3JIWmljOUg0RmllRnRvb0tZN1VnRGZKQmtvUWxFMDdpSDhURnJLNGVoZktraXBWaUxyaHpBWlZaZVBfNWQ2VnBaRVpFMHVubjZzQkxZNUlKd0o3SmFGak41UjJ5MXhmczdyUGQwaVZlR2JmT2RHcWE0NXR4LUIxMUU4UDJ1MUlz0gHqA0FVX3lxTE9iWHN2VVllZk1xUC13OUN4NjQ0TmZwd0k0dE5Ha3ZKazZacDdxT0NmYTkyWGxTRnBzVTNacExmYjR3S3o4YUxGdEdxOVFlRUp3ZEFqVzFzZG1uYjV3MWtwdzFaN2VJcXotdk16OG1KQ0pBWjBNQmNRUlBVMUQyQlBFNW8wRV8wMGdub2NQVE16SmcxdnQwT0hTVlZtaDh2eVE2OGVCdHFSdnd5bVdDQkxnVjRPYmZsZ1d1Z3Rsd2FfSHBkZXdHSUVTNUhTRldvUFRkcEphR1dYOGh2R0FJY05LR3BXUDRhVmNHbldueFZUUW1PYUIxeGVIVFQ0cXNSN1EyZXp5NTNESlNoMExhQkdsd3NfSm83V2p1Zlo4UXloY0ZUM3h6QlhvYm5oMElES2Y4V0NKZW9kVGRLNnVfWTJObXBnbG1KOFRBMUJlaWNsLVZZSEtPNEk0YTd1U2JRaDNhQW9MTmRmOUJXZVVfS2VDVFExZ1NwLTVfTklDaUpFSE9jeDdrcEs4cHJaVndXMGpjMVIyQWNzUS1reUU5X0ZzSjRVWUlVajlvNXRXQ24tanlDMlJaR2VKb0hQQUxMNzZkOVBqT09XMFdnQzRCV3dzVmU3Q0ZmVHUzMUk0R3hNbWt2R3VLQzVxR2c?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [العربية](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQWndXN3kzdkZObzlyS1QzV1hJdU03cVQ5MmNMVmtVYWE2M3NhUXZRVXpFWC1XNWRJV01KVlpob1ZoMnNQejRXQThOWGJnRkgtM2hTQUdFWnNWTjNEMHFVT1E4Wm9LRXV0Ync2MEk2RUxlQXhqcldtMDdBV1BFVVpIYVBDdWZKM2NDeHdYbjBOSHFKbVpwMWJtYnAwak5pTXdSQXVHYm9ESWNOdGR0RnU2dEJLWS1NWmZQYm96aGVwaUJNR2RuUHZjdWFzREo1YWFoR21xaXRfc0hfa2Z4S2N1a3JDcTh3dlZPZHQxUnotS2V6VHVBNmlySDA4Zmk0UVBQU29TXzh2aEh6RXJmSDdUMC1ucGwwY1VXNkJSQVpkQ0c5VlRUZkxqR3VzMXRKXzZ4R3FjeVFKS3J6dlJJNDRTVkZzYjFjaWJyUUVQbjJHQjExbW15Q25RVzBJZjFDRGJLcDl4T3JIWmljOUg0RmllRnRvb0tZN1VnRGZKQmtvUWxFMDdpSDhURnJLNGVoZktraXBWaUxyaHpBWlZaZVBfNWQ2VnBaRVpFMHVubjZzQkxZNUlKd0o3SmFGak41UjJ5MXhmczdyUGQwaVZlR2JmT2RHcWE0NXR4LUIxMUU4UDJ1MUlz0gHqA0FVX3lxTE9iWHN2VVllZk1xUC13OUN4NjQ0TmZwd0k0dE5Ha3ZKazZacDdxT0NmYTkyWGxTRnBzVTNacExmYjR3S3o4YUxGdEdxOVFlRUp3ZEFqVzFzZG1uYjV3MWtwdzFaN2VJcXotdk16OG1KQ0pBWjBNQmNRUlBVMUQyQlBFNW8wRV8wMGdub2NQVE16SmcxdnQwT0hTVlZtaDh2eVE2OGVCdHFSdnd5bVdDQkxnVjRPYmZsZ1d1Z3Rsd2FfSHBkZXdHSUVTNUhTRldvUFRkcEphR1dYOGh2R0FJY05LR3BXUDRhVmNHbldueFZUUW1PYUIxeGVIVFQ0cXNSN1EyZXp5NTNESlNoMExhQkdsd3NfSm83V2p1Zlo4UXloY0ZUM3h6QlhvYm5oMElES2Y4V0NKZW9kVGRLNnVfWTJObXBnbG1KOFRBMUJlaWNsLVZZSEtPNEk0YTd1U2JRaDNhQW9MTmRmOUJXZVVfS2VDVFExZ1NwLTVfTklDaUpFSE9jeDdrcEs4cHJaVndXMGpjMVIyQWNzUS1reUU5X0ZzSjRVWUlVajlvNXRXQ24tanlDMlJaR2VKb0hQQUxMNzZkOVBqT09XMFdnQzRCV3dzVmU3Q0ZmVHUzMUk0R3hNbWt2R3VLQzVxR2c?oc=5)
+
+---
 
 ### [قد يزيد التدخين من خطر الإصابة بمرض الصدفية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
 

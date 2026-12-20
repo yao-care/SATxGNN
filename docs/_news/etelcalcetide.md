@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Etelcalcetide. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/etelcalcetide/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-17
 ---
 
 # أخبار عن Etelcalcetide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Etelcalcetide؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Etelcalcetide</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Etelcalcetide</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-12
 <p><a href="{{ '/drugs/etelcalcetide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (3)
+
+### ["غزة": أوراق "الدوالي".. سيّدة المائدة الفلسطينية .. تصوير: "حسن اصليح" - جريدة القدس](https://news.google.com/rss/articles/CBMifEFVX3lxTE0zNXE5QjBjcWhqaFRuX2tqRUd3aGg3ZUJaZGtidE0zMWphOXlVT2c2Zjk2QXJXZklGd3E2UUI5OWQ3V3BKZjMyeUFvVzI3SEFfXzNHTkxEUEhFZVo0SWVjTWhvUVNPcjktRHVKbWZLdVFuX1I3bmFIZjluUmc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">الدوالي</span>
+
+<span class="news-basis">الصلة: “الدوالي” → داعي الاستعمال المتوقع «varicose disease» (L5)</span>
+
+المصدر: [جريدة القدس](https://news.google.com/rss/articles/CBMifEFVX3lxTE0zNXE5QjBjcWhqaFRuX2tqRUd3aGg3ZUJaZGtidE0zMWphOXlVT2c2Zjk2QXJXZklGd3E2UUI5OWQ3V3BKZjMyeUFvVzI3SEFfXzNHTkxEUEhFZVo0SWVjTWhvUVNPcjktRHVKbWZLdVFuX1I3bmFIZjluUmc?oc=5)
+
+---
+
+### ["غزة": أوراق "الدوالي".. سيّدة المائدة الفلسطينية .. تصوير: "حسن اصليح" 2022-05-31 - جريدة القدس](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGcxcFZxQ0ctOVBXVFY3cHJYbFVaYnlCZjliN0tLYTRiSEhOdDRzcG5ZdE5wcGFkb3JqaWZMV3AzeFoxNGJNMGp6RHhHZUtwN1hLbjMtd2tqQ3ZEY1pZS0huLXhadUtaNGtPRThXWnkzeHcxQVk1VU04WnRxcks1RA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الدوالي</span>
+
+<span class="news-basis">الصلة: “الدوالي” → داعي الاستعمال المتوقع «varicose disease» (L5)</span>
+
+المصدر: [جريدة القدس](https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGcxcFZxQ0ctOVBXVFY3cHJYbFVaYnlCZjliN0tLYTRiSEhOdDRzcG5ZdE5wcGFkb3JqaWZMV3AzeFoxNGJNMGp6RHhHZUtwN1hLbjMtd2tqQ3ZEY1pZS0huLXhadUtaNGtPRThXWnkzeHcxQVk1VU04WnRxcks1RA?oc=5)
+
+---
 
 ### [دوالي الساقين..هذه أسبابها ومضاعفاتها - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Wa2tRbHNHZV92UTFuck9KdFhORGRsakdrZS03UmdCbnkyeVEweVdBN2x5R2tSdllSRFB6Vmk1WjZ1VUhiWlhDWHZpd1phcHhkd1hYa0ZwTUhyWjBubENvZG16Mno?oc=5)
 

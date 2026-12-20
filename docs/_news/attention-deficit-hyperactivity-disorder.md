@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)"
+title: "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder). 6 خبرًا، 17 من الأدوية ذات الصلة."
+description: "أخبار صحية عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder). 9 خبرًا، 17 من الأدوية ذات الصلة."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-18
 ---
 
-# أخبار عن فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)
+# أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)</strong> و17 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)؟">
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)</strong> و17 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «فرط الحركة وتشتت الانتباه» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «اضطراب فرط الحركة وتشتت الانتباه» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -53,7 +53,31 @@ last_modified_at: 2026-12-11
 </ul>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (9)
+
+### [أطباء العموم في كانبرا يحصلون على صلاحيات تشخيص اضطراب فرط الحركة وتشتت الانتباه - Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOLXpIcjFmdHFTU01DLWVMTUNUU0h5WWdQUDVwRWo2cTdqQzRzS1BFV0Z3SWdkaFFRWUlCMklNRkVjM1kwT0lrVEVyVG5lTF9ra1BPaU1jZVMyaXBvUzhScGFnYnFfTGhUSkhhejh3ekVGNTZZeEI3MEJEM2RFQmxfMjlmbEpwandQWjhPcVlTRVhiS284RlZ2Y3NMZXJra2xZVWJucGRjNW8yeXgtN2FBblIteVBJNzJTYzhEeVNDckN1c25sRlhrTXl3MGJKbjlBbTc0SkJnWTNHUXhJaTdSVGw4NnlXMkVrbk9YZDc2U3UxM2x6ZXQ2VUdZYnF6ZDQ0TFBSSm1aYVBhX0NRblkwa2NKS25xVmlaajNYcWNCcG1adUh1dnFWeGlCX0RZQlBUNkFUUEppNzlKZ19TN2Uyb3hR?oc=5)
+
+2026-12-17
+
+المصدر: [Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOLXpIcjFmdHFTU01DLWVMTUNUU0h5WWdQUDVwRWo2cTdqQzRzS1BFV0Z3SWdkaFFRWUlCMklNRkVjM1kwT0lrVEVyVG5lTF9ra1BPaU1jZVMyaXBvUzhScGFnYnFfTGhUSkhhejh3ekVGNTZZeEI3MEJEM2RFQmxfMjlmbEpwandQWjhPcVlTRVhiS284RlZ2Y3NMZXJra2xZVWJucGRjNW8yeXgtN2FBblIteVBJNzJTYzhEeVNDckN1c25sRlhrTXl3MGJKbjlBbTc0SkJnWTNHUXhJaTdSVGw4NnlXMkVrbk9YZDc2U3UxM2x6ZXQ2VUdZYnF6ZDQ0TFBSSm1aYVBhX0NRblkwa2NKS25xVmlaajNYcWNCcG1adUh1dnFWeGlCX0RZQlBUNkFUUEppNzlKZ19TN2Uyb3hR?oc=5)
+
+---
+
+### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+2026-12-14
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+---
+
+### [تقرير عن J.J. McCarthy يكشف إصابته باضطراب فرط الحركة وتشتت الانتباه](https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xOFQzUDVLSE9BUG16WkxCdk94ekM4YldsNFJmaklKeVlvRjVxc0I3ZU5rTjhFUkltZnhWRmd1THVtcVF0MV9Xc2ZuaUtJZGs?oc=5)
+
+2026-12-12
+
+المصدر: [懂球帝](https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xOFQzUDVLSE9BUG16WkxCdk94ekM4YldsNFJmaklKeVlvRjVxc0I3ZU5rTjhFUkltZnhWRmd1THVtcVF0MV9Xc2ZuaUtJZGs?oc=5)
+
+---
 
 ### [دراسة: ارتباط "فرط الحركة وتشتت الانتباه" لدى كبار السن بعادتين خطيرتين - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pbGYyTHhLTjNuNEY1YlI5OFpTaXl1RmJob2xjR2lQaHNJUHJJaE9tU2QydExuLW9mNTdoeERmcTBkUkt2cFFF?oc=5)
 
@@ -63,11 +87,11 @@ last_modified_at: 2026-12-11
 
 ---
 
-### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+### [سر تشتت الانتباه ... الدماغ ينحاز إلى الهدف الأكثر جاذبية | إضآءات](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOT0pROU9FYkJLWmZ4dHdNMF9UcGE0U05pc3VkQV9ZN1JlSDQwd3BxTDNubnhzakF6MF85V1hMeHZtSVI1emVDNV9NaTNfRjNyTUc5OVppM0hSU3N3QmUzdEhLTlNodjVVdUU5UUNBR1ZYNS0tRUcwaDNLblF3ektEOHpybm1sQS1aeFdVVVBDazRrUWtvVzdZb0daMHpMX1hPYndHbVYtQ2xWdlEwZExFenJuMkpWZHlyeWYxcmVNR0FXcHdzQV85TGhRTFlFUGJhSnh6UTVRZ3NHUXFTS255N0pRTTN4TUEyeUFFXzl6dXRhakVGRmltN2RlQ085Tnl5bUFRREJaN3FQQTAzSDd4VVZnbnYwQndyN3hyd21GVGNNRHlRZy1kbUctc0FlU1o5clZqd0g4VVdfS29fUFY4Q3lkd213bDBHSERSb1Rfc3hJaHc3a0JpQzEyeHdvZHlGdkFfODd3NHlhb0d4aHp1MWVpOWtRN0hTWEtqdWpkZXgxd1FCbzZ0dk5ydkFBd1g0V3dqREpGMk12WTlpLVdjRjZ5Umh5YkIyNUhn?oc=5)
 
 2026-12-09
 
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+المصدر: [ida2at.org](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOT0pROU9FYkJLWmZ4dHdNMF9UcGE0U05pc3VkQV9ZN1JlSDQwd3BxTDNubnhzakF6MF85V1hMeHZtSVI1emVDNV9NaTNfRjNyTUc5OVppM0hSU3N3QmUzdEhLTlNodjVVdUU5UUNBR1ZYNS0tRUcwaDNLblF3ektEOHpybm1sQS1aeFdVVVBDazRrUWtvVzdZb0daMHpMX1hPYndHbVYtQ2xWdlEwZExFenJuMkpWZHlyeWYxcmVNR0FXcHdzQV85TGhRTFlFUGJhSnh6UTVRZ3NHUXFTS255N0pRTTN4TUEyeUFFXzl6dXRhakVGRmltN2RlQ085Tnl5bUFRREJaN3FQQTAzSDd4VVZnbnYwQndyN3hyd21GVGNNRHlRZy1kbUctc0FlU1o5clZqd0g4VVdfS29fUFY4Q3lkd213bDBHSERSb1Rfc3hJaHc3a0JpQzEyeHdvZHlGdkFfODd3NHlhb0d4aHp1MWVpOWtRN0hTWEtqdWpkZXgxd1FCbzZ0dk5ydkFBd1g0V3dqREpGMk12WTlpLVdjRjZ5Umh5YkIyNUhn?oc=5)
 
 ---
 

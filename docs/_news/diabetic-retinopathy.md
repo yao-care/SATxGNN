@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن اعتلال الشبكية السكري (diabetic retinopathy). 1 خبرًا، 13 من الأدوية ذات الصلة."
+description: "أخبار صحية عن اعتلال الشبكية السكري (diabetic retinopathy). 2 خبرًا، 13 من الأدوية ذات الصلة."
 permalink: /news/diabetic-retinopathy/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن اعتلال الشبكية السكري (diabetic retinopathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ اعتلال الشبكية السكري (diabetic retinopathy)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>اعتلال الشبكية السكري (diabetic retinopathy)</strong> و13 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>اعتلال الشبكية السكري (diabetic retinopathy)</strong> و13 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [جمعية أطباء العيون الشباب تنظم يومها العلمي الثاني حول اعتلال الشبكية السكري - وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
+
+2026-12-12
+
+المصدر: [وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
+
+---
 
 ### [حملة مجانية للكشف المبكر عن اعتلال الشبكية السكري في مركز الروضة بدمشق](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FZ21qOXRaNzhfN3JDQ1ZaeFdjWkRlcUxrOHIxU2NaTnViT0hxdUZGZjJtT0lfZjY5em1MM0xERlptRGU4eHc?oc=5)
 

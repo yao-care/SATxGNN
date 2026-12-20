@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)"
+title: "أخبار عن عدوى فيروس نقص المناعة البشرية (hiv infectious disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 9 خبرًا، 40 من الأدوية ذات الصلة."
+description: "أخبار صحية عن عدوى فيروس نقص المناعة البشرية (hiv infectious disease). 13 خبرًا، 40 من الأدوية ذات الصلة."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
-# أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)
+# أخبار عن عدوى فيروس نقص المناعة البشرية (hiv infectious disease)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ فيروس نقص المناعة البشرية (hiv infectious disease)؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ عدوى فيروس نقص المناعة البشرية (hiv infectious disease)؟">
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>عدوى فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «فيروس نقص المناعة البشرية» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «عدوى فيروس نقص المناعة البشرية» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -74,7 +74,39 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (13)
+
+### [ابتكار جهود الوقاية من عدوى فيروس نقص المناعة البشرية في المجتمع.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
+
+2026-12-17
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
+
+---
+
+### [مستشفى “إيسطو” بوهران ينظم يوما تحسيسيا للوقاية من فيروس نقص المناعة البشرية](https://news.google.com/rss/articles/CBMitwJBVV95cUxPSTJid0pQZ24xLVlHRnlLMjN2aDBXTHFTUkUwemZCbXdUdkxnR2I0RENYaG5zOUFhXzZtRDhPY3paWHRSa2I1NGl6TERxTkRYeUlFZzloUmRKek5DTFhrMXJLQWRsZWwyM21UeWU0MlIxWmxPaDAzTW1OUnFlSnJrc1JGREJsazA2VVgtOC1KUGY1eE9jdWs5TUlRbW1hZU4wMVZvNHF3N2JYWGhnNVpsUUp0RVNUZ3A2VFNNVWlEX0FkX2tGWkVpcFZYb3lIdHhOdGIyTkFhNXJSdE14NUdLN3A5OHVLTjRBeG80YnN5NkRocnBmS2EycDdqNFUxUGg3T2JiakFFSElCZ0lkcEFSUElUNDJsRmhSb3lBOGVVSjJQdS1UV1FUbjBzd21BVUtBWDBiWkxvSQ?oc=5)
+
+2026-12-15
+
+المصدر: [Elmawkie.dz](https://news.google.com/rss/articles/CBMitwJBVV95cUxPSTJid0pQZ24xLVlHRnlLMjN2aDBXTHFTUkUwemZCbXdUdkxnR2I0RENYaG5zOUFhXzZtRDhPY3paWHRSa2I1NGl6TERxTkRYeUlFZzloUmRKek5DTFhrMXJLQWRsZWwyM21UeWU0MlIxWmxPaDAzTW1OUnFlSnJrc1JGREJsazA2VVgtOC1KUGY1eE9jdWs5TUlRbW1hZU4wMVZvNHF3N2JYWGhnNVpsUUp0RVNUZ3A2VFNNVWlEX0FkX2tGWkVpcFZYb3lIdHhOdGIyTkFhNXJSdE14NUdLN3A5OHVLTjRBeG80YnN5NkRocnBmS2EycDdqNFUxUGg3T2JiakFFSElCZ0lkcEFSUElUNDJsRmhSb3lBOGVVSjJQdS1UV1FUbjBzd21BVUtBWDBiWkxvSQ?oc=5)
+
+---
+
+### [الهلال الأحمر الجزائري ينظم حملة تحسيسية بالحراش للوقاية من فيروس نقص المناعة البشرية والتهاب الكبد الفيروسي - دزاير تيوب](https://news.google.com/rss/articles/CBMixwJBVV95cUxPYVUzc2Zad1NybjZrRnlhdFdNRnJrMUxrcFJRdmp0SFVySWN3N2dDTExCaUNXUXhfU2N6TmxBdmNhblNoX09iLU5KdXlaNV80VTAyNC1nUUV0aWVFUlN3bllnMVROSTRydV9Qa3cxM3R1NXl1aHVmVUw0R2RtaXhGaFB5elRCQXJBS2gwVEk3S3BTX0JCdWVhUFUzS2JuYlhZMHJUZnNudVNKUmNudGhVN3VlMTV4UHVzNVNYeEkxaWFLVUhWU3VvaE9od1pDT2pYekR3U0YyX1dvYWlHM3FOZlNoY0VDSGJWdWZsRUtGYm9ucWdNOXdvZEdjQ3k4NDhWTDltV2lLQXVkeGRzZlJvVGRWN1dQVmVKSk9SeEdlX0tLNXo1QWFGM3pIeHJwM0puR3l0Y25fZ0dIcURMRS03amVMUGpSWUE?oc=5)
+
+2026-12-15
+
+المصدر: [دزاير تيوب](https://news.google.com/rss/articles/CBMixwJBVV95cUxPYVUzc2Zad1NybjZrRnlhdFdNRnJrMUxrcFJRdmp0SFVySWN3N2dDTExCaUNXUXhfU2N6TmxBdmNhblNoX09iLU5KdXlaNV80VTAyNC1nUUV0aWVFUlN3bllnMVROSTRydV9Qa3cxM3R1NXl1aHVmVUw0R2RtaXhGaFB5elRCQXJBS2gwVEk3S3BTX0JCdWVhUFUzS2JuYlhZMHJUZnNudVNKUmNudGhVN3VlMTV4UHVzNVNYeEkxaWFLVUhWU3VvaE9od1pDT2pYekR3U0YyX1dvYWlHM3FOZlNoY0VDSGJWdWZsRUtGYm9ucWdNOXdvZEdjQ3k4NDhWTDltV2lLQXVkeGRzZlJvVGRWN1dQVmVKSk9SeEdlX0tLNXo1QWFGM3pIeHJwM0puR3l0Y25fZ0dIcURMRS03amVMUGpSWUE?oc=5)
+
+---
+
+### [الصحة العمانية توثق تجربته في القضاء على انتقال فيروس نقص المناعة البشرية والزهري من الأم إلى الطفل](https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZY1R1VVQ0OEI2dXpxOEFRNXdPM25tTzJTbV96UHoyRVhiOWs4UV9CWm5qRmNGSDhkY29lQmREOWlab2Rj?oc=5)
+
+2026-12-11
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZY1R1VVQ0OEI2dXpxOEFRNXdPM25tTzJTbV96UHoyRVhiOWs4UV9CWm5qRmNGSDhkY29lQmREOWlab2Rj?oc=5)
+
+---
 
 ### [اقتراح لإجراء اختبارات فيروس نقص المناعة البشرية مباشرة في المركز الصحي.](https://news.google.com/rss/articles/CBMidkFVX3lxTE9tVFJaQzV3b1ZDSmpsT2M5aE1LSVpnSUdxSUVRM2pPMURyTGlzR0tYSkpSUjlPZFBmTGI0dDJMMjQ5a3RiZlpZYktwcVZVTHhXUjZjZm1UMVRzN1BKZEx0UHRDeGdlNmJoRC1USmUtVmZkOWpUb2c?oc=5)
 

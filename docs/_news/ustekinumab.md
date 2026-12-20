@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ustekinumab. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Ustekinumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ustekinumab؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (15)
+
+### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+2026-12-19 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+---
+
+### [علماء كامبريدج يبتكرون «جلاً ذكياً» يطلق أدوية التهاب المفاصل بدقة - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ2k2MC1wNFc3MXRWUlh0MWpSVUN2VU9xQXpyeHJUOGdoNGdjakMzd2pyRzJBbkgtMXVldk5xNTBOREpLYUpucWUwRWpVM0E5NkNaTmhVNGpncWRBWTh5SFMzUENsRU9UaDg3V0c2d2wzOVJjTHpvaFpJZGVEY0hRQXFsY3JyZEVuYmVTYzBjcXNKYzdCUWtGbTd2dkpVZ05udWJseWI2c2NzcFJCMXNha2s4d0dvYTR4T1I4TDBoSUNCclhjeHVmNnFEMU1YYktqM0VuVmRHSmN0a2k3b3B4N1VHbEdTNERJbjFPVUFDUklQcTA1ZGdfLVdPX0hlLXlvbWJqTGdRVzNQQzh1emRxT05vQU1vNDZ5RG13Sm5RZUs0U2NUQ3c?oc=5)
+
+2026-12-18 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ2k2MC1wNFc3MXRWUlh0MWpSVUN2VU9xQXpyeHJUOGdoNGdjakMzd2pyRzJBbkgtMXVldk5xNTBOREpLYUpucWUwRWpVM0E5NkNaTmhVNGpncWRBWTh5SFMzUENsRU9UaDg3V0c2d2wzOVJjTHpvaFpJZGVEY0hRQXFsY3JyZEVuYmVTYzBjcXNKYzdCUWtGbTd2dkpVZ05udWJseWI2c2NzcFJCMXNha2s4d0dvYTR4T1I4TDBoSUNCclhjeHVmNnFEMU1YYktqM0VuVmRHSmN0a2k3b3B4N1VHbEdTNERJbjFPVUFDUklQcTA1ZGdfLVdPX0hlLXlvbWJqTGdRVzNQQzh1emRxT05vQU1vNDZ5RG13Sm5RZUs0U2NUQ3c?oc=5)
+
+---
+
+### [الروماتيزم في سن الطفولة.. أعراض مبكرة ومضاعفات قد تهدد نمو الأطفال - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sYXY0NXJlNzhnc0Q3ZWJ2VEN1M0lZNFk1bkgzdk10TWlPM1JKTnloQUFtTlZrWTh5QllpV0lJUy1Kc2w1OUVHTzBSNm83ODZFUDJqMjFn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">الروماتيزم</span>
+
+<span class="news-basis">الصلة: “الروماتيزم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sYXY0NXJlNzhnc0Q3ZWJ2VEN1M0lZNFk1bkgzdk10TWlPM1JKTnloQUFtTlZrWTh5QllpV0lJUy1Kc2w1OUVHTzBSNm83ODZFUDJqMjFn?oc=5)
+
+---
+
+### [وزارة الصحة تحذر من علامات الروماتيزم المبكرة لدى الأطفال - بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kYVlhRTdDZEdBQmVWd28tcUJVUTU1NVc4M21uSWxqRkJlWi1XRUFiS0ZVTmxHN2gwRHphTzlFeXNkdjBUMWtJUVZn?oc=5)
+
+2026-12-14 <span class="news-indication-tag">الروماتيزم</span>
+
+<span class="news-basis">الصلة: “الروماتيزم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kYVlhRTdDZEdBQmVWd28tcUJVUTU1NVc4M21uSWxqRkJlWi1XRUFiS0ZVTmxHN2gwRHphTzlFeXNkdjBUMWtJUVZn?oc=5)
+
+---
+
+### [تجربة تشير لتحسن الصدفية عند إضافة تيرزيباتيد إلى علاج بيولوجي - زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XdzRQLTNDN25vM0hEdnBpaUw1NmJreE5UX3BMUkh4X0kwTlR3R2pINS1YcGRDNEEtUU9vNTBjc01FT3Nfb0pKZjRYbU1kMWhpZlVMZHJkMDRNUXp1NUlIa0tQWkppYU1O?oc=5)
+
+2026-12-14 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XdzRQLTNDN25vM0hEdnBpaUw1NmJreE5UX3BMUkh4X0kwTlR3R2pINS1YcGRDNEEtUU9vNTBjc01FT3Nfb0pKZjRYbU1kMWhpZlVMZHJkMDRNUXp1NUlIa0tQWkppYU1O?oc=5)
+
+---
+
+### [بنسبة 90%.. الذكاء الاصطناعي يظهر تفوقاً بكشف الصدفية من الصور - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zc19sc0RQQXRjVmtCVFRqOTRzVWl6aTVmWUkyUkQ0RkZYbjRCYTlJUHNXQlFHZTNiNDVtNXpvODliZnQ2eGJqcW5kUk16M2cw?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zc19sc0RQQXRjVmtCVFRqOTRzVWl6aTVmWUkyUkQ0RkZYbjRCYTlJUHNXQlFHZTNiNDVtNXpvODliZnQ2eGJqcW5kUk16M2cw?oc=5)
+
+---
+
+### [الجمعية الجزائرية لأطباء الروماتيزم الخواص: الجزائر رائدة عربيا وإفريقيا في العلاجات البيولوجية الحديثة - جريدة النصر](https://news.google.com/rss/articles/CBMi7wZBVV95cUxPWDFEdm1nU1A2ZDJUSGN5MG9tZFJPZk1RdWw4bXpZRldaVm5CaTk5UFRiNlhQbV9lU2pqZ1JYYUgxUW9vbFRjRlRhc2ZnTHJMWlVMcFAzdzlSMmFLTnVta0QzcGRNTzcwRW12OVlWYlg4cGtyWjNpSUNxT2hIOW5mZ0RqX25Qbk5qZWRTLWJzUkxzX2ZCYTgyVFo2MDI0c2o5RVR2TThUa29sVTdYbmJqb1V1c3ZDZUZabXc1VG41dEpRbVYzUUMtaXFCcnpVdVVPRk9rS0V2dy1CcHZ5RDV3SFhRUXVjSjQ0bW9iMVdWUHJpOEJ1WHY2bjRUbS03dktvTDBrNXRmYWJOMlZVeExKMFlXYVVHenFENjU4RkdpVWpSOUQwOUJ1UDd1QlBtN2xYaWpLOWI5eDdNYjVnc1l4OVROaGEyR2JYMmpocnpFV2w4M09iaDEtRDV5VXY1TTJpd2UzZ1lZUXhwWmZmeG1LUV82UTFYcC16dm1uS3VHc3NUNkV3RFRhbmtTemhCbkh6Q3lIMEJfZ2pTanhGTkE4ZE14elRrWS1jclZNRXM1TWMxbThGeTdSUURMZVQ5aTJwVDZGdEFTOEpLc29WbEZmY0dGWUgzTE04bjJtOVhYRlpyTXVuY2l3Wk14QzlFVTA3VnBkQVhmSm9fLUdMUVc2UXIzV05SQ0h2V3AwR1M3WE9TUkJZUzRDQnFJQnpzaFJfOERSUjdFTkZrOEVVMTBPanVaVUowYUZKMEZGQ09ZRjJQNDVseEdGUnktZmQtbjc0Tmw3Uk9ucmRwT0R4aVNKek9sWWRtOUFmODBlOGxjcklfMTdCOWw4aHpTdm5jUU1HT1hqT24wN0dSVzRweEczaGtGZGJzSnIzZmtnTGo0NTJNZHZJWEdqMk9jaWdGLWpUSWItNXVrcThhcEt4RzVNRUVyeFJtbzJOZTMwck5KSEVWaTk0Wm9MM21JMnJRSWg2RC1QNHNyaE9raC1OOW5RMlRNVl8zaUptMXRybDVnNFlMaG0wUjRoSm1qQkdTWUlqWFB1ZmhzOGx6YWlieU1JTHNFX19RbW9jR0xnX0VNdmVCellXTHBQU1hucFd4SjdIcEktRi11LVN0bV9MamJPNWVuS0lvdWhsdFlRVzNfQnVMXzh3VFJabkhreUszT1k?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الروماتيزم</span>
+
+<span class="news-basis">الصلة: “الروماتيزم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة النصر](https://news.google.com/rss/articles/CBMi7wZBVV95cUxPWDFEdm1nU1A2ZDJUSGN5MG9tZFJPZk1RdWw4bXpZRldaVm5CaTk5UFRiNlhQbV9lU2pqZ1JYYUgxUW9vbFRjRlRhc2ZnTHJMWlVMcFAzdzlSMmFLTnVta0QzcGRNTzcwRW12OVlWYlg4cGtyWjNpSUNxT2hIOW5mZ0RqX25Qbk5qZWRTLWJzUkxzX2ZCYTgyVFo2MDI0c2o5RVR2TThUa29sVTdYbmJqb1V1c3ZDZUZabXc1VG41dEpRbVYzUUMtaXFCcnpVdVVPRk9rS0V2dy1CcHZ5RDV3SFhRUXVjSjQ0bW9iMVdWUHJpOEJ1WHY2bjRUbS03dktvTDBrNXRmYWJOMlZVeExKMFlXYVVHenFENjU4RkdpVWpSOUQwOUJ1UDd1QlBtN2xYaWpLOWI5eDdNYjVnc1l4OVROaGEyR2JYMmpocnpFV2w4M09iaDEtRDV5VXY1TTJpd2UzZ1lZUXhwWmZmeG1LUV82UTFYcC16dm1uS3VHc3NUNkV3RFRhbmtTemhCbkh6Q3lIMEJfZ2pTanhGTkE4ZE14elRrWS1jclZNRXM1TWMxbThGeTdSUURMZVQ5aTJwVDZGdEFTOEpLc29WbEZmY0dGWUgzTE04bjJtOVhYRlpyTXVuY2l3Wk14QzlFVTA3VnBkQVhmSm9fLUdMUVc2UXIzV05SQ0h2V3AwR1M3WE9TUkJZUzRDQnFJQnpzaFJfOERSUjdFTkZrOEVVMTBPanVaVUowYUZKMEZGQ09ZRjJQNDVseEdGUnktZmQtbjc0Tmw3Uk9ucmRwT0R4aVNKek9sWWRtOUFmODBlOGxjcklfMTdCOWw4aHpTdm5jUU1HT1hqT24wN0dSVzRweEczaGtGZGJzSnIzZmtnTGo0NTJNZHZJWEdqMk9jaWdGLWpUSWItNXVrcThhcEt4RzVNRUVyeFJtbzJOZTMwck5KSEVWaTk0Wm9MM21JMnJRSWg2RC1QNHNyaE9raC1OOW5RMlRNVl8zaUptMXRybDVnNFlMaG0wUjRoSm1qQkdTWUlqWFB1ZmhzOGx6YWlieU1JTHNFX19RbW9jR0xnX0VNdmVCellXTHBQU1hucFd4SjdIcEktRi11LVN0bV9MamJPNWVuS0lvdWhsdFlRVzNfQnVMXzh3VFJabkhreUszT1k?oc=5)
+
+---
+
+### [حقن إنقاص الوزن قد تخفف الصدفية.. دراسة تكشف نتائج مفاجئة](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQWndXN3kzdkZObzlyS1QzV1hJdU03cVQ5MmNMVmtVYWE2M3NhUXZRVXpFWC1XNWRJV01KVlpob1ZoMnNQejRXQThOWGJnRkgtM2hTQUdFWnNWTjNEMHFVT1E4Wm9LRXV0Ync2MEk2RUxlQXhqcldtMDdBV1BFVVpIYVBDdWZKM2NDeHdYbjBOSHFKbVpwMWJtYnAwak5pTXdSQXVHYm9ESWNOdGR0RnU2dEJLWS1NWmZQYm96aGVwaUJNR2RuUHZjdWFzREo1YWFoR21xaXRfc0hfa2Z4S2N1a3JDcTh3dlZPZHQxUnotS2V6VHVBNmlySDA4Zmk0UVBQU29TXzh2aEh6RXJmSDdUMC1ucGwwY1VXNkJSQVpkQ0c5VlRUZkxqR3VzMXRKXzZ4R3FjeVFKS3J6dlJJNDRTVkZzYjFjaWJyUUVQbjJHQjExbW15Q25RVzBJZjFDRGJLcDl4T3JIWmljOUg0RmllRnRvb0tZN1VnRGZKQmtvUWxFMDdpSDhURnJLNGVoZktraXBWaUxyaHpBWlZaZVBfNWQ2VnBaRVpFMHVubjZzQkxZNUlKd0o3SmFGak41UjJ5MXhmczdyUGQwaVZlR2JmT2RHcWE0NXR4LUIxMUU4UDJ1MUlz0gHqA0FVX3lxTE9iWHN2VVllZk1xUC13OUN4NjQ0TmZwd0k0dE5Ha3ZKazZacDdxT0NmYTkyWGxTRnBzVTNacExmYjR3S3o4YUxGdEdxOVFlRUp3ZEFqVzFzZG1uYjV3MWtwdzFaN2VJcXotdk16OG1KQ0pBWjBNQmNRUlBVMUQyQlBFNW8wRV8wMGdub2NQVE16SmcxdnQwT0hTVlZtaDh2eVE2OGVCdHFSdnd5bVdDQkxnVjRPYmZsZ1d1Z3Rsd2FfSHBkZXdHSUVTNUhTRldvUFRkcEphR1dYOGh2R0FJY05LR3BXUDRhVmNHbldueFZUUW1PYUIxeGVIVFQ0cXNSN1EyZXp5NTNESlNoMExhQkdsd3NfSm83V2p1Zlo4UXloY0ZUM3h6QlhvYm5oMElES2Y4V0NKZW9kVGRLNnVfWTJObXBnbG1KOFRBMUJlaWNsLVZZSEtPNEk0YTd1U2JRaDNhQW9MTmRmOUJXZVVfS2VDVFExZ1NwLTVfTklDaUpFSE9jeDdrcEs4cHJaVndXMGpjMVIyQWNzUS1reUU5X0ZzSjRVWUlVajlvNXRXQ24tanlDMlJaR2VKb0hQQUxMNzZkOVBqT09XMFdnQzRCV3dzVmU3Q0ZmVHUzMUk0R3hNbWt2R3VLQzVxR2c?oc=5)
+
+2026-12-13 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [العربية](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQWndXN3kzdkZObzlyS1QzV1hJdU03cVQ5MmNMVmtVYWE2M3NhUXZRVXpFWC1XNWRJV01KVlpob1ZoMnNQejRXQThOWGJnRkgtM2hTQUdFWnNWTjNEMHFVT1E4Wm9LRXV0Ync2MEk2RUxlQXhqcldtMDdBV1BFVVpIYVBDdWZKM2NDeHdYbjBOSHFKbVpwMWJtYnAwak5pTXdSQXVHYm9ESWNOdGR0RnU2dEJLWS1NWmZQYm96aGVwaUJNR2RuUHZjdWFzREo1YWFoR21xaXRfc0hfa2Z4S2N1a3JDcTh3dlZPZHQxUnotS2V6VHVBNmlySDA4Zmk0UVBQU29TXzh2aEh6RXJmSDdUMC1ucGwwY1VXNkJSQVpkQ0c5VlRUZkxqR3VzMXRKXzZ4R3FjeVFKS3J6dlJJNDRTVkZzYjFjaWJyUUVQbjJHQjExbW15Q25RVzBJZjFDRGJLcDl4T3JIWmljOUg0RmllRnRvb0tZN1VnRGZKQmtvUWxFMDdpSDhURnJLNGVoZktraXBWaUxyaHpBWlZaZVBfNWQ2VnBaRVpFMHVubjZzQkxZNUlKd0o3SmFGak41UjJ5MXhmczdyUGQwaVZlR2JmT2RHcWE0NXR4LUIxMUU4UDJ1MUlz0gHqA0FVX3lxTE9iWHN2VVllZk1xUC13OUN4NjQ0TmZwd0k0dE5Ha3ZKazZacDdxT0NmYTkyWGxTRnBzVTNacExmYjR3S3o4YUxGdEdxOVFlRUp3ZEFqVzFzZG1uYjV3MWtwdzFaN2VJcXotdk16OG1KQ0pBWjBNQmNRUlBVMUQyQlBFNW8wRV8wMGdub2NQVE16SmcxdnQwT0hTVlZtaDh2eVE2OGVCdHFSdnd5bVdDQkxnVjRPYmZsZ1d1Z3Rsd2FfSHBkZXdHSUVTNUhTRldvUFRkcEphR1dYOGh2R0FJY05LR3BXUDRhVmNHbldueFZUUW1PYUIxeGVIVFQ0cXNSN1EyZXp5NTNESlNoMExhQkdsd3NfSm83V2p1Zlo4UXloY0ZUM3h6QlhvYm5oMElES2Y4V0NKZW9kVGRLNnVfWTJObXBnbG1KOFRBMUJlaWNsLVZZSEtPNEk0YTd1U2JRaDNhQW9MTmRmOUJXZVVfS2VDVFExZ1NwLTVfTklDaUpFSE9jeDdrcEs4cHJaVndXMGpjMVIyQWNzUS1reUU5X0ZzSjRVWUlVajlvNXRXQ24tanlDMlJaR2VKb0hQQUxMNzZkOVBqT09XMFdnQzRCV3dzVmU3Q0ZmVHUzMUk0R3hNbWt2R3VLQzVxR2c?oc=5)
+
+---
 
 ### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
 

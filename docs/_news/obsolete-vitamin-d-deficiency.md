@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن نقص فيتامين د (obsolete vitamin d deficiency)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن نقص فيتامين د (obsolete vitamin d deficiency). 2 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن نقص فيتامين د (obsolete vitamin d deficiency). 3 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/obsolete-vitamin-d-deficiency/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن نقص فيتامين د (obsolete vitamin d deficiency)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ نقص فيتامين د (obsolete vitamin d deficiency)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>نقص فيتامين د (obsolete vitamin d deficiency)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>نقص فيتامين د (obsolete vitamin d deficiency)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-14
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [طرق علاج نقص فيتامين د - صدى البلد](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44eVprVUlHNFBRdmMwV0NqTWVXUjdSV1JjMlA4Q2VWeFhxbUhDMW03OE1NRFVGOVhXMENzUkxGckw1enJZVGhqTFFlTG1RSjVkQW80Y25LZXVaQQ?oc=5)
+
+2026-12-17
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44eVprVUlHNFBRdmMwV0NqTWVXUjdSV1JjMlA4Q2VWeFhxbUhDMW03OE1NRFVGOVhXMENzUkxGckw1enJZVGhqTFFlTG1RSjVkQW80Y25LZXVaQQ?oc=5)
+
+---
 
 ### [خطر صامت يهدد النساء في الشتاء.. دليلك الشامل لمواجهة نقص فيتامين د - الوقائع الإخبارية](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqZG9CU0ZuTzdrTjh2dVlNLTZWMkYzVmlZSVB5LVBPeDJsc0pOZXFrSk84VEhzSUNkZElBRmxGU1lCRDQzZTk4ejlSQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Vandetanib. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Vandetanib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Vandetanib؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Vandetanib</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Vandetanib</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (23)
+
+### [الذكاء الاصطناعي يرصد سرطان الكلى قبل ظهور أعراضه - أخبار 24](https://news.google.com/rss/articles/CBMiswNBVV95cUxPd3VzclBLQTRnQWU2cU9JS1YtZG9rLXJyZGZESTRIOWJOdFM2TnJGcE9LZzliMy1tRjlwdFVDT1MzalltUVZVQ2xsQTNIbUxPUmlyVFJKTVd3dGhRdWFlU3JKQWRkUTNIRXlfSlFMOUN2SE5fQ1hQdWR5bjd6bl9IZlRBb2Q5RGQyNjV5MkxiOExDUV9ma214a19hY1Q2eG5LVWJxZnVBdWRGSmpvdTc4MTBZUk1uQkNibEYxa0wyNE9LNnpyd0N2cGdzZTlSc3lNZzdwbzlmMzBRNjQ2d21WME80cFBfdnhkN1ZZWkpJT0Q0azNOVjhyV044TmlGamJybTRBRi1zUXlsYngzbHVWNGtGR2o3T3N6SldsNm1Sb2JaQXBMRWVGMFFEc2JvRENUOXE0cFI2UnZNUl9TRzhJRDEyRkdyWmt5emI4QXJTMFpmWjhCaW82NUZTdWt3VFB4Z1NpT2FhUE5YdGdwLVB5OXlCTktESDNhWFJLUzgwZUtPckRBUzR1ZUh1Mjh6UXo5N3E1MG01VmZZTnRRYVFteU5IRkYyZjZKQVhrN0RpMHl4VDA?oc=5)
+
+2026-12-18 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
+
+<span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
+
+المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMiswNBVV95cUxPd3VzclBLQTRnQWU2cU9JS1YtZG9rLXJyZGZESTRIOWJOdFM2TnJGcE9LZzliMy1tRjlwdFVDT1MzalltUVZVQ2xsQTNIbUxPUmlyVFJKTVd3dGhRdWFlU3JKQWRkUTNIRXlfSlFMOUN2SE5fQ1hQdWR5bjd6bl9IZlRBb2Q5RGQyNjV5MkxiOExDUV9ma214a19hY1Q2eG5LVWJxZnVBdWRGSmpvdTc4MTBZUk1uQkNibEYxa0wyNE9LNnpyd0N2cGdzZTlSc3lNZzdwbzlmMzBRNjQ2d21WME80cFBfdnhkN1ZZWkpJT0Q0azNOVjhyV044TmlGamJybTRBRi1zUXlsYngzbHVWNGtGR2o3T3N6SldsNm1Sb2JaQXBMRWVGMFFEc2JvRENUOXE0cFI2UnZNUl9TRzhJRDEyRkdyWmt5emI4QXJTMFpmWjhCaW82NUZTdWt3VFB4Z1NpT2FhUE5YdGdwLVB5OXlCTktESDNhWFJLUzgwZUtPckRBUzR1ZUh1Mjh6UXo5N3E1MG01VmZZTnRRYVFteU5IRkYyZjZKQVhrN0RpMHl4VDA?oc=5)
+
+---
+
+### [دواء جديد يوقف تقدُّم سرطان الكلى - الشرق الأوسط](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNYXZsX21mazZVYy1MNEJnMGNrRzNTTmphT3d1MWFzNlBNcmpVRWxRUjR3MllvNWhKR3BuYW9aM2RwVGV0bUY3ZlhOMkIzRmttQ09wM01keWR5TzBxak9LMTR4VXpzWFNLVXN4VlFkVmVKWWg0ZjYyaW5UQ3IyUFpEalVtSTV5QWRjdlJaUTIydDJ0MGo0RktHTW9lV19yVXp2Z3VpTktxS2FrVkNsZU1MY1BJVVFQd0RZV0pWM2NSZ25qRXp5WmRVZjYtbHEycHdCcVp5LW5VMzBVU3FmUW4wQ0FXWEJFMmdiT3k0SlRDbXcwVEpZY2tGaDIzR3oxZ2pXbGZTY1dfbE8xTVFmMWFRTkI1dHo1YURIa1JfRHZFVDFlQTAyb2ZYTG5JLVZvSERHZ1BZcWJqWFhEME91aFZ6b2dDNEJzWVZa?oc=5)
+
+2026-12-18 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
+
+<span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNYXZsX21mazZVYy1MNEJnMGNrRzNTTmphT3d1MWFzNlBNcmpVRWxRUjR3MllvNWhKR3BuYW9aM2RwVGV0bUY3ZlhOMkIzRmttQ09wM01keWR5TzBxak9LMTR4VXpzWFNLVXN4VlFkVmVKWWg0ZjYyaW5UQ3IyUFpEalVtSTV5QWRjdlJaUTIydDJ0MGo0RktHTW9lV19yVXp2Z3VpTktxS2FrVkNsZU1MY1BJVVFQd0RZV0pWM2NSZ25qRXp5WmRVZjYtbHEycHdCcVp5LW5VMzBVU3FmUW4wQ0FXWEJFMmdiT3k0SlRDbXcwVEpZY2tGaDIzR3oxZ2pXbGZTY1dfbE8xTVFmMWFRTkI1dHo1YURIa1JfRHZFVDFlQTAyb2ZYTG5JLVZvSERHZ1BZcWJqWFhEME91aFZ6b2dDNEJzWVZa?oc=5)
+
+---
+
+### [صحة وطب : أداة ذكاء اصطناعي فى بريطانيا تكشف عن 100% من حالات سرطان الكلى - نافذة على العالم](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pUG9tcTB2dkhKOWFtNW5wazZjQXNjTmc1NC01dDFoXzdOV0ZLNnN5X29kRTl5d2JHeXAxV3FXTDJyUVBLdVJ6ekFHeGxEOTBvUEHSAVdBVV95cUxOWmJ0b2JWRDZVa2V2WDd6U0FFZjJxNjg3bEZ6d1BFYjlhYjM3QUZRX0V6SzVRZmtrRkV6Q1hfbnBYQXNRTm9WNWpObzJ5MnNlWGdQdnVJa1k?oc=5)
+
+2026-12-17 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
+
+<span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
+
+المصدر: [نافذة على العالم](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1pUG9tcTB2dkhKOWFtNW5wazZjQXNjTmc1NC01dDFoXzdOV0ZLNnN5X29kRTl5d2JHeXAxV3FXTDJyUVBLdVJ6ekFHeGxEOTBvUEHSAVdBVV95cUxOWmJ0b2JWRDZVa2V2WDd6U0FFZjJxNjg3bEZ6d1BFYjlhYjM3QUZRX0V6SzVRZmtrRkV6Q1hfbnBYQXNRTm9WNWpObzJ5MnNlWGdQdnVJa1k?oc=5)
+
+---
+
+### [أداة ذكاء اصطناعي في بريطانيا تحدد جميع حالات سرطان الكلى - مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSUpYSmpXNXhDQnFza1hPVHgzQzR4LWRoNHBvOUpEM09scnZZdjd5MzF2YWZKZ3l2eG5TakhVNlc4OTFJUEZEbUZBcG91VVdUaVNpaXZVVmljVGNzbms2YnQtLWdQblRlUlZ4Zl9rYUZSQjZYMEMxUnVHT3B2aHJ0Z3VmazVPS1JhOXpCQ0g5Ny1zVG50WmtfN2dybTd2MkJGMUd1VnhFVHlaVEpMLW0zNXc1UExwTWtYYkpFcy1CNWI2YU44YzE0WHpaMkxXelBUVmVRNlBmQ2U2c2xOeWVWZmpnc1JFTGlYdllCSVZOYm85Qkg4SHdhUzB3UFpkcFd4Tkl1bjJBRktXeFdSbnBYaGk0clhKZVdjSGZWQzFKWmJJVzB0SV94WDR3SVBwZ0xqTUxqTVRkMnE2YmVLV3ExVQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
+
+<span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
+
+المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSUpYSmpXNXhDQnFza1hPVHgzQzR4LWRoNHBvOUpEM09scnZZdjd5MzF2YWZKZ3l2eG5TakhVNlc4OTFJUEZEbUZBcG91VVdUaVNpaXZVVmljVGNzbms2YnQtLWdQblRlUlZ4Zl9rYUZSQjZYMEMxUnVHT3B2aHJ0Z3VmazVPS1JhOXpCQ0g5Ny1zVG50WmtfN2dybTd2MkJGMUd1VnhFVHlaVEpMLW0zNXc1UExwTWtYYkpFcy1CNWI2YU44YzE0WHpaMkxXelBUVmVRNlBmQ2U2c2xOeWVWZmpnc1JFTGlYdllCSVZOYm85Qkg4SHdhUzB3UFpkcFd4Tkl1bjJBRktXeFdSbnBYaGk0clhKZVdjSGZWQzFKWmJJVzB0SV94WDR3SVBwZ0xqTUxqTVRkMnE2YmVLV3ExVQ?oc=5)
+
+---
+
+### [ذهبت فتاة تبلغ من العمر 17 عامًا إلى الطبيب بسبب وجود دم في بولها، وصُدمت عندما اكتشفت أنها مصابة بنوع نادر من سرطان الكلى.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVd2NXlaZk5hX2l0bWExNlJ3X2hUNEpfTnlJeURJNGd1TG10VkZDZU5qRkhoRFRrekdnbGZZQVo5YVF3c2hZY0Y2YWgzelRIRk4yaUczS3pLMFhCSGJPMmtUczBLVDI1TkxZMExjeHZlbUstMGpzZ2lfWHJLUm9HZDU5TXNYMmZmbXZpVGJLNGZ1VzBzeEs3R2ZMNVdhVi1WeUFCaTZMM3hlSG8?oc=5)
+
+2026-12-17 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
+
+<span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVd2NXlaZk5hX2l0bWExNlJ3X2hUNEpfTnlJeURJNGd1TG10VkZDZU5qRkhoRFRrekdnbGZZQVo5YVF3c2hZY0Y2YWgzelRIRk4yaUczS3pLMFhCSGJPMmtUczBLVDI1TkxZMExjeHZlbUstMGpzZ2lfWHJLUm9HZDU5TXNYMmZmbXZpVGJLNGZ1VzBzeEs3R2ZMNVdhVi1WeUFCaTZMM3hlSG8?oc=5)
+
+---
+
+### [الذكاء الاصطناعي يفتح باباً جديداً لاكتشاف سرطان الكلى من الأشعة دون صبغة](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HbDRSLWptUDhrWWdJT1V2SXFMa0hnLWlONmRWM01ieDZGcEFpeWRtWDdkRWFWUWRTS1Z3?oc=5)
+
+2026-12-16 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
+
+<span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
+
+المصدر: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9HbDRSLWptUDhrWWdJT1V2SXFMa0hnLWlONmRWM01ieDZGcEFpeWRtWDdkRWFWUWRTS1Z3?oc=5)
+
+---
+
+### [الذكاء الاصطناعي يكتشف سرطان الكلى من صور الأشعة دون صبغة - إرم نيوز](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wcGNlUkl1M2Q3NG52S2NMelppMWhSYmVEbGQ0OTBHYVQ5bVBJc3QxYzVXZ3pHbkRDbHZ5amU4QkR6VHNZdjZYNUFOd0xJZFhxQTh6VG5FbC1kcGVSSDM0LXNB?oc=5)
+
+2026-12-16 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
+
+<span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiYkFVX3lxTE4wcGNlUkl1M2Q3NG52S2NMelppMWhSYmVEbGQ0OTBHYVQ5bVBJc3QxYzVXZ3pHbkRDbHZ5amU4QkR6VHNZdjZYNUFOd0xJZFhxQTh6VG5FbC1kcGVSSDM0LXNB?oc=5)
+
+---
+
+### [بحث: أداة جديدة للذكاء الاصطناعي تساعد في الكشف عن سرطان الكلى من خلال فحوصات التصوير المقطعي المحوسب.](https://news.google.com/rss/articles/CBMingFBVV95cUxPX1paZ215MGNLRFhoMHlrdHB3MkFHOVg4MFg0dkVpVl9wUUNFNF9YTHltYmJ5QXowUFZVSnowZmk3bkx6MjJIMFpJZFhJRzJ6dTNVWEZlcWJxYS0zLXdVcWhxNDBPX0xsbHEzbWZwVjhtQklTWEVkTXdoYmhnVzQ5dmhlTkNRQzBQQjJpZ1NFY1Fmcm1fNkhxWG9rUDQydw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
+
+<span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPX1paZ215MGNLRFhoMHlrdHB3MkFHOVg4MFg0dkVpVl9wUUNFNF9YTHltYmJ5QXowUFZVSnowZmk3bkx6MjJIMFpJZFhJRzJ6dTNVWEZlcWJxYS0zLXdVcWhxNDBPX0xsbHEzbWZwVjhtQklTWEVkTXdoYmhnVzQ5dmhlTkNRQzBQQjJpZ1NFY1Fmcm1fNkhxWG9rUDQydw?oc=5)
+
+---
 
 ### [ذكاء اصطناعي يكتشف جميع حالات سرطان الكلى بين 4 آلاف شخص.. ماذا حدث في التجربة؟ - تليجراف مصر](https://news.google.com/rss/articles/CBMi-gJBVV95cUxQMlZ5Y0M0ZHNpX2RvU19pWlJNeks0a2Nta3dRLWJXZy12RjJ5MjVwM0RMdjJraGY5eXQzRGFzSUJuYVU4aDhvbDdvbjdXQUZSTjNLR0RNRU5POW5iQU9qQkxoNW1ZZHo3MXpIYXpzVkUtb04wajQxWnhxSXNGdE9nWVE4c1dzNDc2QTZ1Y0xXNTc1RURPaXplY1F5TUxadHlvazF1N3MtaW1mbkMyQnZycFMzcUx0ZXlVb2pPVFhwcWJHTW5rUTdaZ2NINGliajZfaHBoWXdZTlJLMVhiOXJmNk1fVHY5T3c4RzlqR1JlbTJwTjFGMklmMlNNeG10Sk13cFoyN1AzR25Dblk4RWtyM3U2eXdwcllRZ0xwaWk0Y1gwVEFrcmU3MVR4Y3JELWh6akt5dWlvRFc2V3ZMNGJNRGxkdjZLcnJOUUpGNnVUelVpcXJCT0ZkNUpOOVBseWU2cWo1RUgxRWlPSmVzSE4yUWNaaUhBdFlWdkE?oc=5)
 

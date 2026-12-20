@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن التهاب الكبد B (hepatitis b virus infection)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التهاب الكبد B (hepatitis b virus infection). 1 خبرًا، 15 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التهاب الكبد B (hepatitis b virus infection). 2 خبرًا، 15 من الأدوية ذات الصلة."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن التهاب الكبد B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التهاب الكبد B (hepatitis b virus infection)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>التهاب الكبد B (hepatitis b virus infection)</strong> و15 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>التهاب الكبد B (hepatitis b virus infection)</strong> و15 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ last_modified_at: 2026-12-08
 </ul>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [نقل إدارة وعلاج التهاب الكبد B و C إلى مستوى الرعاية الصحية الأولية: من المشاريع التجريبية إلى التوسع.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3VEODBRMXlPcGFFeFJ3bVhSMEZORm5XbTZiaUQzY2xXcmJJZGJBaU9YX1UxWlR3bU1tTXJlQlJJRURxQjFlUzJzTHJrOGNEYzJyV2tYb0JoUGVJZnVtNGFhTkh1MVZtaUdxYk9zMktZVVBLN1lIVmpzdTlvZzlMcGgtUFpDSnVTX3liUVBmUDlwMldCb3J2R2JtaXFtT1JoYS0wOU4wY0ppVEtyWlE?oc=5)
+
+2026-12-19
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3VEODBRMXlPcGFFeFJ3bVhSMEZORm5XbTZiaUQzY2xXcmJJZGJBaU9YX1UxWlR3bU1tTXJlQlJJRURxQjFlUzJzTHJrOGNEYzJyV2tYb0JoUGVJZnVtNGFhTkh1MVZtaUdxYk9zMktZVVBLN1lIVmpzdTlvZzlMcGgtUFpDSnVTX3liUVBmUDlwMldCb3J2R2JtaXFtT1JoYS0wOU4wY0ppVEtyWlE?oc=5)
+
+---
 
 ### [طبيب يحذر من خطر التهاب الكبد B الصامت عند الأطفال.. التطعيم خلال 24 ساعة من الولادة يحمي من مضاعفات خطيرة](https://news.google.com/rss/articles/CBMiREFVX3lxTE1MQmpfQ3E2WXFFMUM2R0tnZkZsNXlWS1doSUM1SUJsRVNXUUg4MnNmWHVsb1ZWWWtyX3NlN0ZYY3NQYWtJ?oc=5)
 

@@ -1,265 +1,915 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-14T06:31:42.994795+00:00",
-  "count": 15,
+  "fetched_at": "2026-12-20T06:34:42.481373+00:00",
+  "count": 65,
   "queries": [
-    "نقص حمض المعدة",
-    "نقص حمض اليوريك الكلوي",
-    "نقص فيتامين د",
-    "نقص فيتامين دال",
-    "نقص فيتامين ك عند المواليد",
-    "نقص مثبط C1",
-    "نقص هرمون النمو المعزول",
-    "نوبة الهوس",
-    "هبوط القلب الاحتقاني",
-    "هبوط ضغط الدم",
-    "هشاشة العظام الدوائية",
-    "هشاشة العظام الكلوية",
-    "هشاشة العظام المرتبطة بالحمل",
-    "هشاشة العظام الناجمة عن الأدوية",
-    "هشاشة العظام بعد انقطاع الطمث",
-    "هشاشة العظام بعد سن اليأس",
-    "هوس نتف الشعر",
-    "وحمة إيتو",
-    "ورم الأرومة العصبية العنقي",
-    "ورم الأرومة الغاذية الحملي",
-    "ورم الجلد الحبيبي الخلوي الخبيث",
-    "ورم الجهاز الهضمي والتنفسي العلوي",
-    "ورم الحمل الأصفري",
-    "ورم الخلايا البدائية العصبية",
-    "ورم الخلايا البدينة خارج الجلد",
-    "ورم الرئة الأرومي",
-    "ورم الرئة الحميد",
-    "ورم العصب الثلاثي التوائم",
-    "ورم العصب مثلث التوائم",
-    "ورم الغدة الكظرية الحميد",
-    "ورم القمة الرئوية",
-    "ورم المسالك الهوائية الهضمية العلوية",
-    "ورم بانكوست",
-    "ورم برينر",
-    "ورم حميد في الغدة الكظرية",
-    "ورم حميد في اللسان",
-    "ورم خلف الصفاق",
-    "ورم ذيل الفرس",
-    "ورم عضلي أملس في البروستاتا",
-    "ورم غضروفي حميد",
-    "ورم لسان المزمار",
-    "ورم مرتبط بالفيروس الهربسي البشري 8",
-    "ورم وعائي غضروفي",
-    "وهن الصفيحات غلانزمان",
-    "أحادية الصبغي X",
-    "أذن السباح",
-    "أعراض ما بعد كورونا",
-    "ألم العصب الثلاثي التوائم",
-    "ألم العصب مثلث التوائم",
-    "ألم العصعص",
-    "أم الدم الدماغية",
-    "أم الدم القلبية",
-    "أمراض اختزان الجليكوجين",
-    "أمراض الأذن الوسطى",
-    "أمراض الأوردة",
-    "أمراض الأوعية الدموية",
-    "أمراض الأوعية الدموية الدماغية",
-    "أمراض الأوعية الطرفية",
-    "أمراض الإحليل",
-    "أمراض التامور"
+    "التهاب التيه",
+    "التهاب الجفن والملتحمة",
+    "التهاب الجلد",
+    "التهاب الجلد التأتبي العنيد",
+    "التهاب الجلد التماسي",
+    "التهاب الجلد الدهني",
+    "التهاب الجلد الزهمي",
+    "التهاب الجلد الضوئي السمي",
+    "التهاب الجلد المهني",
+    "التهاب الجيوب الأنفية",
+    "التهاب الجيوب الأنفية المزمن",
+    "التهاب الجيوب الغربالية المزمن",
+    "التهاب الحليمة البصرية",
+    "التهاب الحنجرة",
+    "التهاب الحنجرة والرغامى",
+    "التهاب الحويضة والكلية",
+    "التهاب الحويضة والكلية الحبيبي الأصفري",
+    "التهاب الرحم",
+    "التهاب السحايا الفطري بالمستخفيات",
+    "التهاب السحايا بالمستخفيات",
+    "التهاب السحايا بالمكورات السحائية",
+    "التهاب الشعب الهوائية",
+    "التهاب الشفة الزاوي",
+    "التهاب الشفة الشعاعي",
+    "التهاب الشفة الشعّي",
+    "التهاب الشفة الضوئي",
+    "التهاب الصفاق",
+    "التهاب العصب الخامس",
+    "التهاب العضل ذو الأجسام الاشتمالية",
+    "التهاب العضلات بالأجسام المشتملة",
+    "التهاب العنبية",
+    "التهاب الغشاء البريتوني",
+    "التهاب الفرج",
+    "التهاب الفرج والمهبل",
+    "التهاب الفرج والمهبل الناجم عن المشعرات",
+    "التهاب الفرج والمهبل الهربسي",
+    "التهاب الفقار",
+    "التهاب الفقار القسطي",
+    "التهاب الفقار اللاصق",
+    "التهاب الفقرات",
+    "التهاب الفقرات اللاصق",
+    "التهاب الفم التقرحي",
+    "التهاب الفم الناتج عن طقم الأسنان",
+    "التهاب القرنية الانكشافي",
+    "التهاب القرنية النقطي",
+    "التهاب القرنية والملتحمة الظهاري النقطي",
+    "التهاب القرنية والملتحمة النقطي الظهاري",
+    "التهاب القرنية والملتحمة الوبائي",
+    "التهاب القزحية",
+    "التهاب القصبات",
+    "التهاب القصبات الهوائية",
+    "التهاب القنوات الصفراوية المصلب",
+    "التهاب الكبد A",
+    "التهاب الكبد B",
+    "التهاب الكبد B المزمن",
+    "التهاب الكبد C",
+    "التهاب الكبد C الفيروسي المزمن",
+    "التهاب الكبد C المزمن",
+    "التهاب الكبد E",
+    "التهاب الكبد الدوائي"
   ],
-  "failed": 11,
+  "failed": 2,
   "news": [
     {
-      "id": "1a6a6e632b50",
-      "title": "استشاري: تدليك أطراف المسن يهدده بهبوط ضغط الدم - جهات الإخبارية",
-      "published": "2026-12-12T14:04:39+00:00",
-      "summary": "استشاري: تدليك أطراف المسن يهدده بهبوط ضغط الدم&nbsp;&nbsp;جهات الإخبارية",
+      "id": "7876331539f3",
+      "title": "فرشاة شعرك قد تكون أكثر اتساخاً مما تتخيلين... كم مرة يجب تنظيفها؟ - الشرق الأوسط",
+      "published": "2026-12-18T12:25:08+00:00",
+      "summary": "فرشاة شعرك قد تكون أكثر اتساخاً مما تتخيلين... كم مرة يجب تنظيفها؟&nbsp;&nbsp;الشرق الأوسط",
       "sources": [
         {
-          "name": "جهات الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5oMC1XOVZrYl9DdWNjQjltR3R0REgwWjFETExWbmp5U0UxSHpFbS1hMUJ0cm41QnR4Z05NQ2doSTkwdTVpSjByOTFtVXp0UQ?oc=5"
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMikARBVV95cUxNSm5odjZydHZtaGotSXQtQzY0eFA3Y3pCbVJ5emQwWHVZTVdORW9Qb1BDbnpoMHI4LUxIWnJSaGhZcEJhaU1namg3UDJWWFBIY1dVOTBtRk5HV2VSUjN2R1h2NGhUY2dpR3hVX2Y2bHhRV1BURWF1NzBXQW5XbjdQWU52dDF4cWxsMlBTUHQ4ZzVuSldpMU54Q0xGSzlZT2RBbU42NDhMVlZxWnFGbU5LaDhmd0pTSnVXMUZmZlk3SGFfV3dLQnNJUHNsZHN2ZEVwSVBsVXdNeUtoVE5KQldWclZpUFptVnAzS3RhajN1a3J3dEpCZFJjZzZUdUh1QnF0VU0tQVFtcGZaelBpazZHd0ZxdEpRczgyeXZVT0s4SGpmNVA3eGxsNWlhVE5OYmliOUU1VWk3RXNGRE1OajZqMmVMMm1uZ1RuY0F1QTluX2tSb2pZdnhQSGsxSmFsbU5TZEl2N0JwZVZIN19GemtaNkt0WVE2cFpLMFE3cGRrM3ZvTWhmRDRFSUQ2dS1sSVQ0bmNOLVpzeWZoeG43SEduU3B4b3ZFejh3S2hyWWMzVUpXc0R1bFZjbjFJcnd5RnZ6Unk4MjhqV0d2dWdvZ0RvZWUwc2FxZ2phNjdrMmJFTkF0VlNtb2xncmVLWWtjMERORkxZZWh2RFd6clo4cFZUYW1KcjlZSVUzMTFRc1p1U1Y?oc=5"
         }
       ],
-      "query": "هبوط ضغط الدم"
+      "query": "التهاب الجلد"
     },
     {
-      "id": "f45b25b6463a",
-      "title": "الخبز قبل الرياضة.. خطر صحي لا يعرفه كثيرون - نافذة العرب",
-      "published": "2026-12-10T16:48:56+00:00",
-      "summary": "الخبز قبل الرياضة.. خطر صحي لا يعرفه كثيرون&nbsp;&nbsp;نافذة العرب",
+      "id": "7ef84adb824a",
+      "title": "ماذا تخفي الحكة المستمرة؟.. طبيبة تحذر من أمراض قد لا تخطر على البال - zaiocity.net | زايوسيتي.نت",
+      "published": "2026-12-18T11:19:32+00:00",
+      "summary": "ماذا تخفي الحكة المستمرة؟.. طبيبة تحذر من أمراض قد لا تخطر على البال&nbsp;&nbsp;zaiocity.net | زايوسيتي.نت",
       "sources": [
         {
-          "name": "نافذة العرب",
-          "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNVDhVSDliVTdCbm05ME1Wa0tMY2Z3TDJCTFhlM015YTFHbHZWMzlaOUtKVTgzNkF6Y2FsZUl1UnRHRVR5TW05OVZvNUVMTUlTRlhfaHFFdVRwaTJPTnpMYzBwUHRpWG1uWHp3RmdZeGNzZVhPU2tlVDZ0YUZET1pqMUloZXRkdk5Ba0RaaU5GLWJOUC1PaFRwaHpjYmVQY1RyV0JMRzFVNFNIVmlaeHU0ekNQQ1lsYXRDRk9uS0tpT1BKRHc3ZXFXMWZ1RV82aS1kUnQ3amg1U2RMYVlSN1dYaHZROUZTUDE5TnZSTlR1SVNzbFFDQ3c2aVhzYV9fNmx5Yzh6MFRGMmoxenBHdFRveUJXdXRDdXAzVFlpLTBPU0NsXzRVSkwyMUl4aHl5M1V6VHFRUDFQVTNPUXN5aENjLUZVcXltNklhZGl3bmZFalBGWVA1d2x3?oc=5"
+          "name": "zaiocity.net | زايوسيتي.نت",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNU2tsRDBpcmxWT09OUDVRbWN4VTdyREFFNTA3bHcwQ3l5Yk9LaE5aX25Xb3pKbVFoZGlILVhNczhoTThRSGRQT2YwMENMdjdHWHBTY1lRdzlnUG50b0h4Y0t3V0hXakRzN2lKZUpHRUpWMFFJbEZJUkgyam5NUHlqTGZCTC1jUkpJcEloM3BsbkMydWRrVGR5VjRpQ2JkQlVsYmVDcU5udWNyaHBjaGJHcFhmTF9sQUVwVDZkbVl0azM3NWM3MVZWbi1fVGFlWTJsWGo3UTJoN0tpODB1ald1V2NUQURrQUJFdVpITjNrUWQxajNLb1BqSnFWZlpSMXU5MjhmSmVUdW1JYnE1bUJVVFhCeHY0N3AxTklsZGFvNlhLYmFfMUF1c0U0WjlmQ19GUTM2LTJmQkZfeUplOFRqVUY2QW9QbHM5b002NUZ1cWs?oc=5"
         }
       ],
-      "query": "هبوط ضغط الدم"
+      "query": "التهاب الجلد"
     },
     {
-      "id": "fdf18028461d",
-      "title": "تركز المستشفيات على مؤشرات الأداء الرئيسية، ويعمل الأطباء كبائعين لتحقيق الأهداف، ولكن من المسؤول عن جودة العلاج المقدم للمرضى؟ - Vietnam.vn",
-      "published": "2026-12-08T03:28:58+00:00",
-      "summary": "تركز المستشفيات على مؤشرات الأداء الرئيسية، ويعمل الأطباء كبائعين لتحقيق الأهداف، ولكن من المسؤول عن جودة العلاج المقدم للمرضى؟&nbsp;&nbsp;Vietnam.vn",
+      "id": "648f6ce3c3ee",
+      "title": "مربو الماشية في إسبانيا يضغطون لاستئناف تصدير الأبقار إلى المغرب - Hespress",
+      "published": "2026-12-17T19:03:46+00:00",
+      "summary": "مربو الماشية في إسبانيا يضغطون لاستئناف تصدير الأبقار إلى المغرب&nbsp;&nbsp;Hespress",
+      "sources": [
+        {
+          "name": "Hespress",
+          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNemZ2TUhIWDhaNmxaWEdscWdhNGlVbDFFbWJaUTQzZkZTcXc3U2Znd21PUWg1V2FfbEhPT1F3LVlrVElzVVppUkhjcHpYMHBFUXJiek5lRnN3TUtkejBaLXZWb2E0NlFFcV93RlFHd2h3UUFBSjVLa2FDMXUtUzAyZWJLbGpYeE84N2hVbkdfaDJwTjJtcDRhcE1UQllJYmRSLXVDWVYwWi02aUZiQmZVeDM5SURramRSMFI4RHo0b0RBWVhURVhSTUFaR2IzdnRPaFZva0M1aXB5cWc0Rm1GbV9VdXkzOC1PRmhCWldYeXVMX0VEZjZYenBiN3VtUzlJNk45RnoxeDVTMVhaUEEycGllVWdsMDZRV05JRFpnNkRnYmszUm9NOHpwM2xUYmE5VzVhbU0xVm9xOUlaeGkyWjlLSTFmcS1jOHdWUEpFMWpURlg4aWc?oc=5"
+        }
+      ],
+      "query": "التهاب الجلد"
+    },
+    {
+      "id": "9011486cfe4f",
+      "title": "طبيبة: الحكة المستمرة قد تكون مؤشراً على أمراض داخلية خطيرة - المعلومة",
+      "published": "2026-12-17T14:53:38+00:00",
+      "summary": "طبيبة: الحكة المستمرة قد تكون مؤشراً على أمراض داخلية خطيرة&nbsp;&nbsp;المعلومة",
+      "sources": [
+        {
+          "name": "المعلومة",
+          "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPX1hRaXVvWndrams3LW5ub3BOUFN0VDRXTEd4REtqR3VYN1JYcVVaYUxMUUFjMjY4UFdCeU5XVVpNejBKU1BWMVhucGxuc2ZJbFlwRUZnZDJvbHZHLVJRMzlLaXJ5NDV4NkFUNkN4MkNiN2xyNm5lT2tyaUZEY1J6UG1CNVMtVzVzME5pX290VlN4VnZqNExiQ0xkNzFnVVNmX0JaYTI4LWlIZEFXT09lTEpIcU5zLWR2Y1JIUXVCTnJYUlF0NW82bVNKTlZwbG5nY0c1Z1NUSEhtRjFCQUpIRkRvTkVSd0xIN2JXTnRnMjh2eVM1cDVMZENaS241dE1MdDFSOGVjUHNWdEV3a0xRU0ZyMUZ4N3h4OXJ0bk1YZlR1aWxzbFVzSm1KdEpqeGNiUTNyLTRvZEFFbnN4WEdrcGJCOHV5ZnMxMEwxajVBSDZNYVA5VHdiTlIzSTNoa1Q2eTZCYUY5M2lQclpEYzIyWFVsMGVna3dEZkZ6TVdXTC1kbkV2TVRBMG9zTXBvMlFYQ0dhMklZMVhWaE9CX1lLZ3Z6dWdIODhtQ2ZNbU96U0ppRGtJNDIxWmFhNXJRaXZ5Y3FjMl9MZVJyY2d5TkhWUFAzc3VHQ1pQbDI4dko3bDc?oc=5"
+        }
+      ],
+      "query": "التهاب الجلد"
+    },
+    {
+      "id": "f0f367d8122b",
+      "title": "صحة وطب : دراسة تكشف صلة قوية بين الأكزيما لدى الأطفال والتهاب الجلد التحسسي - نافذة على العالم",
+      "published": "2026-12-17T00:30:20+00:00",
+      "summary": "صحة وطب : دراسة تكشف صلة قوية بين الأكزيما لدى الأطفال والتهاب الجلد التحسسي&nbsp;&nbsp;نافذة على العالم",
+      "sources": [
+        {
+          "name": "نافذة على العالم",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mQUc2alRPXzNMLWZTVDBVRUE0T2pwQlJWa3RHaE1JeTI1Z2haNk11cEkxa1hMWVZSbEVqX1F6MVVVX3cxc3JkQXpQQktWd2ZsbVHSAVdBVV95cUxOZ0lzZmFVQ0lRZWpXdmp1N1lBc01Ka192MFkwcjJWZFFZY1poNnE0M0ppRFNGaWxfWXk4cUlxNHRNMDA3NmtFQnNHUXRLc1NwajJ4X2h5M0E?oc=5"
+        }
+      ],
+      "query": "التهاب الجلد"
+    },
+    {
+      "id": "5ff36ddd80b1",
+      "title": "قمة آبفي أيكونز تجمع خبراء من 15 دولة لمناقشة الأمراض المناعية - سي نيوز",
+      "published": "2026-12-15T18:58:56+00:00",
+      "summary": "قمة آبفي أيكونز تجمع خبراء من 15 دولة لمناقشة الأمراض المناعية&nbsp;&nbsp;سي نيوز",
+      "sources": [
+        {
+          "name": "سي نيوز",
+          "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNS2N1YTYwWUlMazJRQW9SQ01jV3JIdktyRXZWVkFLUkhxOTdWbUZ6Z25Iek9lemNqeG8xWUpaRVdHVlhSbFhWLUxmemNuR09vTkJxQk1zNHlpN3c0eUltRWx4Rjg3dFhFNVZZWkN1WlZsSDdjOWJsUXhpamM4YjFjM1ZIUjhSai1pa2d4eEUwVVpNaEVqM0VwQnFWekZIdmtsYlR5SU8wVUFjVzYyb2JVUjNlNDdwWlVVVnFtUXFBZ2RtUmhEUTdOX2pQazJHdnl2SjBJSDhHR0UtUEw1T0wzNjJHNXBRSVpVZi04SVh0VlhVMXpDNzl6NDdOWFY2VWNmN1k5cGNMY2paYnRxSElwOXljY1phbGVKSmx5c0ZtSlpFdW52NURxejdqS2JhTWdZeWdTcU5OWFFvRjlOcF9HbmVfazNXQQ?oc=5"
+        }
+      ],
+      "query": "التهاب الجلد"
+    },
+    {
+      "id": "ace0daa8dc98",
+      "title": "مستشفى هاي فونغ للأطفال يفتتح عيادة متخصصة في الأمراض الجلدية. - Vietnam.vn",
+      "published": "2026-12-14T14:05:34+00:00",
+      "summary": "مستشفى هاي فونغ للأطفال يفتتح عيادة متخصصة في الأمراض الجلدية.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObVoyQTA4MGJVSlNLanNYY0ZfXzJGdnRDMDhodlJ3amFSeW5NYkswRHRnbkcxbWFFNWNxSWU0SkFRXy02RlFsek5LTV9VenpfcWVZM3FyQ0lmYUFOTE9sOHNIMnI4UGptOERFdjlBQnJfaGFZUzNSWW5RSEloM0d3dEJRb0tQMjB4alhLNF9nY2w3T2pjV2JXakRONVFEbGlsVjZKRlVaelNTd1M2ZTdXZ2Vn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQnI1YUUwM3BXWk8yYmFpcnk1cjdRZnFDc1ljWjk4Qy1vUk1tQzg0NFp4LVBsaWtJWXM2VVh4dUFtQWRxaVlnU1RoOTladjFvU1hWZXZrMm9tOFVXbDd4TG5UU0llTGdpbjBaZ1hQbGpfQ0VNSG8wMHhLekdQWmlEQWdVTEJLb21YODY0?oc=5"
         }
       ],
-      "query": "أمراض الأوردة"
+      "query": "التهاب الجلد"
     },
     {
-      "id": "3eb8cdf6e1c8",
-      "title": "وليد الدالي: الوقاية المبكرة من الجلطات تحمي المرضى.. والعناية بوصلة الغسيل الكلوي ضرورة - صدى الأمة",
-      "published": "2026-12-12T18:29:00+00:00",
-      "summary": "وليد الدالي: الوقاية المبكرة من الجلطات تحمي المرضى.. والعناية بوصلة الغسيل الكلوي ضرورة&nbsp;&nbsp;صدى الأمة",
+      "id": "1e3d088366f6",
+      "title": "سر عودة الإكزيما.. مخابئ خفية في الجلد تحمي خلايا المرض من العلاج - بوابة أخبار اليوم الإلكترونية",
+      "published": "2026-12-14T07:55:40+00:00",
+      "summary": "سر عودة الإكزيما.. مخابئ خفية في الجلد تحمي خلايا المرض من العلاج&nbsp;&nbsp;بوابة أخبار اليوم الإلكترونية",
       "sources": [
         {
-          "name": "صدى الأمة",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXUWE4YkRYVGZDcDdlUFYzUmd6cGlrNWlmT1NtZUZEWG13bnZQMU9GV3dfY3VaWU5SUlVEVmpHUk5uQ3J2TkNuRmN1MmtheFkxV0ItdWdqczN2blNSc0cwaXh3?oc=5"
+          "name": "بوابة أخبار اليوم الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOM1BZNmFBYVkwTzNraUlEaE1KSnd2dmtPRGJ0SXloVWVaeG1PS29fX2hxdHhxMGtZOHpPNGlGa0pVZWVRamR2dDdENm5WNC16eXVtQW54WE9TckNQQ01WekJQZjBXdjM2MHBneFNTT3AyWlY0WjlUM084NXpSYlE2aDdENWJjUHkxaVV1R2wtd2xWaXFnN3BMemlKRlN5Y1JqTUNtMTk0VXZRVTV3MC1YVnhHRFpFeTU5U2lVQXVmcGNhanlDNm1Za1ZKXzlnMUo2dDZaMGh4ZExBSUNpUFR0TUFTd2stRkZWM3I0dVAtdWhUNG1vNmhPOU9yVlROUXdmWVg5SUVyUEthUmJJMDhsSW5PeWJ0eWtuSFNTcHpXTjdzcldONEFUOEF3blRqVzNyVkgxOVVkb2dOR1p1c1JsMVV5YnpFUDhENmZsNHNOY2FobmpRVWxtamRiaDJWT1gyTWxzZ1BwcEY2a0dmcmF5V2JZUTllWV9E?oc=5"
         }
       ],
-      "query": "أمراض الأوعية الدموية"
+      "query": "التهاب الجلد"
     },
     {
-      "id": "100efe363ad4",
-      "title": "دراسة تكشف علاقة شرب الشاي يوميا بصحة القلب - الهيئة الوطنية للإعلام",
-      "published": "2026-12-12T12:07:00+00:00",
-      "summary": "دراسة تكشف علاقة شرب الشاي يوميا بصحة القلب&nbsp;&nbsp;الهيئة الوطنية للإعلام",
+      "id": "adf5622ea2e4",
+      "title": "جفاف الشفاه وتشقق اليدين في الشتاء.. طبيب جلدية يكشف 6 أخطاء يومية تزيد المشكلة - الوطن",
+      "published": "2026-12-18T14:53:04+00:00",
+      "summary": "جفاف الشفاه وتشقق اليدين في الشتاء.. طبيب جلدية يكشف 6 أخطاء يومية تزيد المشكلة&nbsp;&nbsp;الوطن",
+      "sources": [
+        {
+          "name": "الوطن",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4Vi1sdWZWeUJrUGtCaVk1czFNWjkwcEt0Z00wajNFOHBhWUkxd0pnbTlER3ZiamZDVm9UWGNINVhnR2FGa2JfU0tzYUxJYldFN00yUXc5YzREeHQ5?oc=5"
+        }
+      ],
+      "query": "التهاب الجلد التماسي"
+    },
+    {
+      "id": "a5661c7e535d",
+      "title": "حساسية أظافر الجل: مخاطر صحية خلف بريق الجمال - أخبار السعودية | saudi news",
+      "published": "2026-12-17T20:47:13+00:00",
+      "summary": "حساسية أظافر الجل: مخاطر صحية خلف بريق الجمال&nbsp;&nbsp;أخبار السعودية | saudi news",
+      "sources": [
+        {
+          "name": "أخبار السعودية | saudi news",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zbk5VaXJCTUNVdjh5SUFUZXdTVl85MzAyQlFzbDJBdW1XbEdJSnE4Mnd2Q2N4d2pzWHl0WU1EUjRnSzhEMjlybDd1VkdwUHlnMVh0SkpxSGgyYzRGX3RkekN1eE9xS2pLOGowMVhIZFplZw?oc=5"
+        }
+      ],
+      "query": "التهاب الجلد التماسي"
+    },
+    {
+      "id": "dc65cb6158cd",
+      "title": "تغيرات الطقس، وزيادة التلوث: احذر من الأمراض المتعددة. - Vietnam.vn",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "تغيرات الطقس، وزيادة التلوث: احذر من الأمراض المتعددة.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVENiaUJIWXZUZWUyaG8xdldwNDNJRnNsM0VVLVhqNWk2aHRMZzJWMENobWFzUGh0bGM1cm9PaGhsZmxYSmYxYkRXaDlBM09keVRJS3Utek9EblAyN0E1UndsVE5IdkdXcW1lR3QxUGtzbnZlbVNlbmhydTJxclljNi1ubmhUX1lERG1ITkVWbGxDUQ?oc=5"
+        }
+      ],
+      "query": "التهاب الجلد التماسي"
+    },
+    {
+      "id": "ccbea91b2c9b",
+      "title": "للعناية بالشعر .. 4 حلول فعالة للحد من تفاقم قشرة الشتاء - الهيئة الوطنية للإعلام",
+      "published": "2026-12-18T15:31:00+00:00",
+      "summary": "للعناية بالشعر .. 4 حلول فعالة للحد من تفاقم قشرة الشتاء&nbsp;&nbsp;الهيئة الوطنية للإعلام",
       "sources": [
         {
           "name": "الهيئة الوطنية للإعلام",
-          "link": "https://news.google.com/rss/articles/CBMinANBVV95cUxPc0M4QS1tS3A4Ynd0c0lCZVJFWjdUam9TSmNoV1ZSSVhMM1lfSjBTd3piMlNnRThlanpsMzFadmFrSUJ5NWc3LV9WV3F4TGQwRTh2WGFCRVo1cldFTG9FZ09pYVdNSldMeEMwWFhWUEVoQl8wdjVKa1lWWlZISFNmZ0hYVVJLRjJHZjVpRHc4TGlQZkc3dlhrT3Y2OFc3enhKanFsTno3X0llY3gtUERSSW8wVEg2Y3pVeDVUdXdoYzNUSjhIQWVXeHpDZkdMYjJSLWF6ZlJpMEhlTmx1eVdzTGtoWUU0VFhLNVlOdjhwZTRpUjZRS0JScEdRVlJrYk5sTk9Wd2VjMHU4RW9PdXBybGp5SDc0M2FFcjBTSmpmcjlZX3pFUGN2cFJVeUpEdmhGd0hyM2g3c1Z4M2tMT2t4UUVpMjlkejAtUHRVbDVKRU5pVVdLQWtlbnMxbHk4Ynluc19vZzFjNGRiM0tHbHl1dkF5dVZTdV9jR19Rd1FzbVhFbm9IWll6TWZCSXlqT2dVT0ZWVUZQeUJXMmt1?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxPWnpjb055SkJOb0NjcXJSYnh6U2Z5T3lBWF9WUHpwWi1GdWpQWkRqNElPd0dfMTBFT0VmaU1jTUtBWmdWcFRIMnZlRC11ZFpadjVydUVXeTAwUFRnRlVzNFRFYW8taXVFenJPQ1NLdjYzNVBMaUI1TXh6Z2hEWTh4bUhnbGNOeVd5VjZOcjZqTHlWZUFrbTE2VW5DS1N2eGdVVXp5c1hLY0tsU1dyWmowR01paVpVSl9WZ0VVWnN1WGpNZTc4SGxLOV9jdVJSNmxGQU1JMU9wWjhubWFzLUo3TlhwWXJnQ29YTEhPUjlvbXpJMU90bUFEZ3hRdEtHN0FyZHl1RkwzN21ya3hqbTRZUV9uc1FGaklLSk91dWFRMHdQQnVYZGFhYlNHSXQ0a2JpcjFRWG9EZThUel9ZVEZSNWdnSkt5akhCcjRWT01BWWhsdEp2ME1DVS1Nbzd3VjZkZUVQQ1VZZklJNE1NVlhaQXExeC00VnVicFZ0RXotdnY3OFhwVXVaU2lxcGtWOU5jNWY2MW1WWFI5MmpzQkZLcWhmejEwUHFHUVI1ZXN4dmlVb1dBeEFRd1VOUHpOTm5rZjdrd3lKRnlCWGUwMkdrMUZxWQ?oc=5"
         }
       ],
-      "query": "أمراض الأوعية الدموية"
+      "query": "التهاب الجلد الدهني"
     },
     {
-      "id": "a38ce4fb6fb9",
-      "title": "التدخل لعلاج تشوه وعائي دماغي نادر لدى طفل يبلغ من العمر 17 شهرًا باستخدام تقنية القسطرة المزدوجة. - Vietnam.vn",
-      "published": "2026-12-09T12:11:40+00:00",
-      "summary": "التدخل لعلاج تشوه وعائي دماغي نادر لدى طفل يبلغ من العمر 17 شهرًا باستخدام تقنية القسطرة المزدوجة.&nbsp;&nbsp;Vietnam.vn",
+      "id": "23a62a4c94ce",
+      "title": "الدخن اللؤلؤي يحارب فقر الدم ويحمي الأمعاء - صحيفة الخليج",
+      "published": "2026-12-17T18:45:21+00:00",
+      "summary": "الدخن اللؤلؤي يحارب فقر الدم ويحمي الأمعاء&nbsp;&nbsp;صحيفة الخليج",
+      "sources": [
+        {
+          "name": "صحيفة الخليج",
+          "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxPaXN3Z2ZXMm5iUW04TUJhTHlyOXlsc1AwVEY2XzFXNlJfby05TndnQ1RpZ21GUmNSZnhlN3RYQzhMVENWbzVVZlRIOFFnMmg0SGxySnJXX25HRndvYWVvNk40d0NaMWlLcXA1WmEzaUNmWThtbFFkdEFTNkpDWDBIUXU1bVFYbWxQVS1IZUFQZ2s4NUVQeHBkYWdXdVFpY3ZTTmFhMkZnYlJpM0cxVE9TYUV6Qi1BYUpiT3hHb3F2T2lyZlpqS19yQjc4c0p3UFI1a0FWc19Bb3o5YzE4dUpmVTFhVFhYU3N5a0ZjcnZDdGlpX3dQdElMS0lXMFRhUGZ0R2NsSUNMT0ZDMGVxR19VNWRKTVBsSHc2b19vWlpjOEpDcGVSXy1XVU5hU3laalcxUktwWTZkZWtrOTUyWndrY21MMVNpdkRORzFHRl83UFNWSGRzSndsbXBPWWszTmI4NWNlclZrWk5GNkNZWEFuRS1FWTNpa2NRc3g1NjRLdHJIYmVVTVhsZnBSR2lFZkFQNVVEWmU3YkNWOWx1dVhpSkU1bmtkcHF1WTg2UWp6blUwd3l6TDJzaDlmNm1JZjB1QUVfcnI3LVZuSTZrQ0FN?oc=5"
+        }
+      ],
+      "query": "التهاب الجلد الدهني"
+    },
+    {
+      "id": "ea64b6653e20",
+      "title": "عالم المرأة : الشامبو الجاف فى الشتاء.. منقذ لشعرك أم خطر على فروة رأسك؟ - نافذة على العالم",
+      "published": "2026-12-17T01:04:59+00:00",
+      "summary": "عالم المرأة : الشامبو الجاف فى الشتاء.. منقذ لشعرك أم خطر على فروة رأسك؟&nbsp;&nbsp;نافذة على العالم",
+      "sources": [
+        {
+          "name": "نافذة على العالم",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oWmhIYllmV3M3TGhNZzdaUjNIVUoyRldOSTdTelhkXzBFQXRHVEt5d05FRUhUMkhqckN2M1E4d1hwTVlhRVdhYk9GNjFnTk1qMnQ4WNIBWkFVX3lxTE1JRzV0RnZWcjNRR1pjY2JJdmkzU1RqUWxwci05VV9sYmUzWTl4OHZZNzUzdFBDSWJWb05NWGtyaVJEQU1YcFhXX3h5UW14Y2hTZGUwc1d2aDdWUQ?oc=5"
+        }
+      ],
+      "query": "التهاب الجلد الدهني"
+    },
+    {
+      "id": "f0f570a15731",
+      "title": "الأسباب الحقيقية وراء انسداد الأنف - بوابة دار الهلال",
+      "published": "2026-12-19T09:18:06+00:00",
+      "summary": "الأسباب الحقيقية وراء انسداد الأنف&nbsp;&nbsp;بوابة دار الهلال",
+      "sources": [
+        {
+          "name": "بوابة دار الهلال",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXelBnRGF3cnNsNFFXQi1idTY1R2VVRzByNmhLT0xvWVFmeENFV3dOdGNYbEhobDFXVkhOYkhEMklNbjJ0anFFVHFQQmswRWEwZFJiM0NhSE5hWlpWZ3hRN1NYbWM?oc=5"
+        }
+      ],
+      "query": "التهاب الجيوب الأنفية"
+    },
+    {
+      "id": "dc86b0be91c9",
+      "title": "«الكُحّة ليست دائماً عدوى».. أستاذ أمراض صدرية يُحذر من الاستخدام العشوائي للمضادات الحيوية - المصري اليوم",
+      "published": "2026-12-18T19:16:00+00:00",
+      "summary": "«الكُحّة ليست دائماً عدوى».. أستاذ أمراض صدرية يُحذر من الاستخدام العشوائي للمضادات الحيوية&nbsp;&nbsp;المصري اليوم",
+      "sources": [
+        {
+          "name": "المصري اليوم",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kbEJVNEJGeWxxNk4yZTJnd3cwZ0ZrUUYtdUpuZXNPaFNtMnF4Z2JmWXR2dGVodHg2MFdCU180N2REUC1qTHJmNllZbEt4QkpFMWpMUWVIenBFdWF4eDdJ?oc=5"
+        }
+      ],
+      "query": "التهاب الجيوب الأنفية"
+    },
+    {
+      "id": "96c4a1441a00",
+      "title": "طبيب يحذر من «مضادات السعال»: هذه الأعراض تستدعي التدخل الفوري - جريدة الدستور",
+      "published": "2026-12-18T18:47:02+00:00",
+      "summary": "طبيب يحذر من «مضادات السعال»: هذه الأعراض تستدعي التدخل الفوري&nbsp;&nbsp;جريدة الدستور",
+      "sources": [
+        {
+          "name": "جريدة الدستور",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9iMks1WGgzdzc4Y1FfZmtpTHFVcUREeldXc1BYMXh1ZzlNUVpxVlhMYW5iTlRLeWRNelhuYXJ2WE5PYm5y?oc=5"
+        }
+      ],
+      "query": "التهاب الجيوب الأنفية"
+    },
+    {
+      "id": "9524a0d20ac4",
+      "title": "نزلة برد طويلة - بوابة أخبار اليوم الإلكترونية",
+      "published": "2026-12-17T08:10:26+00:00",
+      "summary": "نزلة برد طويلة&nbsp;&nbsp;بوابة أخبار اليوم الإلكترونية",
+      "sources": [
+        {
+          "name": "بوابة أخبار اليوم الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN3ZrNE93akVJTlJFZ2RvTk5CaEJpUTB3c01Vb2RKdEgtYmowZnlCVTl1cUtoTW1NRjVHRHNIbUh3ZnZLXzFTcjdQLUZ2M0ZINVgzWVpNNTJCZjZ3SldMRXVMR0VUcy1EeTg3d3VBWjRlUGMwLUllQV9ENkJ4Smt4RWpZSWR1c1YyeVlxZDdkZ3hEZDZNbnFQZ0hnTTdaOHFLbVhRaEYzMGVzRWZtUmlWMHlsbXhWdFItVWRWcWlybFNtdk5iM0E?oc=5"
+        }
+      ],
+      "query": "التهاب الجيوب الأنفية"
+    },
+    {
+      "id": "4e5208facbb8",
+      "title": "تعاني من استمرار السعال وسيلان الأنف بعد الإصابة بنزلة برد.. نصائح للتعافى - اليوم السابع",
+      "published": "2026-12-16T10:00:00+00:00",
+      "summary": "تعاني من استمرار السعال وسيلان الأنف بعد الإصابة بنزلة برد.. نصائح للتعافى&nbsp;&nbsp;اليوم السابع",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMi7wNBVV95cUxNdTRyLVhEUFBRWUw4dTlpS3cyaENHdnZ3a0tTLTZwMV9kWDQzbEJVVVBCdjRKdVZFQjRJSkhod3c2NFNqcVNZMk5lUFlrZTRJZ243SFdmdjROYm5GZi1YLTk5N2hidDNPNzVBQzRGQ1hUYngwQVpUUVpEbGFoclM2YmNOTFFJT2c2ZGtvdlBaRDRqY1Z2WWpZeS1HUFlUQlB5bHdSaVJXOUp5QUR4bHYtaVYyQmgwamFQMmdBa3ZoRWZfRFZuNGJhdHJOUHZPUjdMZnVyMWtJYWFIRW5xVjEyM1FfZFNnWTI3dTVpN0IzdG1qVjEyVWxjaGRRbVF0cV9UQ3ZWaGhPTF9FOFF6c0llREJsSjZxbGRVTlpzX3o2SXBoMG0tanJRTzdwTXFUZ05GOHd5aFlON0VuSTNJbURJU080dDh6aGZSRjNiX3RnNXNnVmZRZzlZd0xuNVhwN0RsZDRENUx1Q0oxc01FbUVoYTlYY202WEJYMVN2WUYxRS1NNUJsXzU2X0dqWWUwLUhpR3V1aDlIOFZXWlNYMlYyd09jcVFxRGJ6Ni1CNVA2aHprWHowUDgwNzZJdXlDUGVpNS0zTnpsMGZtUk50TnA3TXFmSmpfZlZuYnFXN2RxSFVlcmJOaUE0eV9FbGh6blXSAeoDQVVfeXFMUEZweElKLXp4djVNZzMtZVpxUWZ1Tlp0UXg0Q2VVUjVZWnVNOFZDc2duUHdqUEd2QndJZzZTSHZES3NIYi13MS1LaWdRdGpEeTZFZ0duZ1lNOHhJOFcxZXlpLXhMQWsxZUwxRHJtTG5SQUVROEpncS1fcENkRTByc1dFOV9mcXB1VzdDa2w3S2owYVJLZ0xqYVNTaFJ1YUhOd05Lb0dTRlFhQTFNS1c1N3A3bEYwS2tRX2liaW91TE1HWmVDM0k4WEFCek1NNVNOeTFsSXVuOGg2SmJWUHVsRHBxSnBxV21acnlXcVYzaHZOeVJYNVYwRlNvM2NIcWhWLXNWaENKZWpuVEtES0RrdkVTX3k2OFZ0dTZWeGN0RndWeEp6aTFBOWx4ZHlVc2I0M3RXV0VaZEhoRFQ3XzN1SHVsZlhmejUxOHJfeUI4NUJiMzJ2OHVUeDk1MVVNZnZtM0VqNkZDNzhZWXlMQUJNTUJRS0pFZXBzYkIwZGs3MDRLSmZuM3d0ZzhRZXJfUzd3aU8xR0JuellZRnRvVVNDbFNPa2lhWTJkeE8xTE1naVJER1dOa0gtQ1o4ajFtbDl3bWNtTWdoZlJ3YlZncWN2RDFhb3hyMjJXeTZwdy1qNXpONFQwMm1fYW8tdw?oc=5"
+        }
+      ],
+      "query": "التهاب الجيوب الأنفية"
+    },
+    {
+      "id": "4cb55c607aae",
+      "title": "التقلبات الجوية تهدد مرضى حساسية الصدر والجيوب الأنفية.. كيف تحمي نفسك؟ - بوابة الأهرام",
+      "published": "2026-12-16T07:40:00+00:00",
+      "summary": "التقلبات الجوية تهدد مرضى حساسية الصدر والجيوب الأنفية.. كيف تحمي نفسك؟&nbsp;&nbsp;بوابة الأهرام",
+      "sources": [
+        {
+          "name": "بوابة الأهرام",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9mMW1sTEVqRDZBdHl6YWVMVU4yZk4xYW0xRC1WemhFQUo5QkR2QTRyWDlPZFZuWU5jeE9fd001T1F2Sk9yR3VOblhZcEJobFdlLTV0MXlB?oc=5"
+        }
+      ],
+      "query": "التهاب الجيوب الأنفية"
+    },
+    {
+      "id": "b4337bf64d7e",
+      "title": "كادت امرأة تبلغ من العمر 29 عاماً أن تفقد بصرها بسبب عادة شائعة. - Vietnam.vn",
+      "published": "2026-12-15T08:00:00+00:00",
+      "summary": "كادت امرأة تبلغ من العمر 29 عاماً أن تفقد بصرها بسبب عادة شائعة.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV0tMUGU4c2xReF8zQ2l1U1U3RDBVdlo2aGY5SGdKOXU3enU4d0tIek45UTJQSEtiUzdLazgxSmdoUklYQ21lWXgta3JHUmZ6WHpuYjJnemtHNGhrSUYzRDByeDFVSlo4V0ZSM3VUMHV0SFprNWp5TEk3eU1VdHZZV2xjdGswR2NTRVQ4cTFBd3YtQUpjX2NhY1NzZ3lCR3l1Y1FYbXNtS0dLQWE4QU50R0g1cw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOV9zUjhvWG02RHR4Q3JUVjJyYzBfUHRWdDZELWJKSW51Z2pwc1QzZVVQalp6NFBfVkpqSnBJaFZZRkI0NXJTUlduMU5xWm53M1R3M2hZdkk5QXdFZURwbkxQWWx2cm1NbTJyNVBuMUZXcy1Fekt0VFJqWTVJdkRlcTA1Q3l2UzJo?oc=5"
         }
       ],
-      "query": "أمراض الأوعية الدموية"
+      "query": "التهاب الجيوب الأنفية"
     },
     {
-      "id": "ddbe9cb09397",
-      "title": "التدخل لعلاج تشوه وعائي دماغي نادر لدى مريض يبلغ من العمر 17 شهرًا. - Vietnam.vn",
-      "published": "2026-12-09T05:46:22+00:00",
-      "summary": "التدخل لعلاج تشوه وعائي دماغي نادر لدى مريض يبلغ من العمر 17 شهرًا.&nbsp;&nbsp;Vietnam.vn",
+      "id": "636a68f3bfda",
+      "title": "صحتك بالدنيا.. ChatGPT والقلق ومتحور كورونا الجديد والخرف.. أهم ما يجب معرفته - اليوم السابع",
+      "published": "2026-12-14T18:00:00+00:00",
+      "summary": "صحتك بالدنيا.. ChatGPT والقلق ومتحور كورونا الجديد والخرف.. أهم ما يجب معرفته&nbsp;&nbsp;اليوم السابع",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQNEVhTUR0VTlzUTRCbmU3TVBydDNlRG9JM0tjb3ZrcHJmX044NUZUREVMeHJaVThJQzhQVVdxM3FFT2IyUEFEUVBIWFVRVHdkRHhQNEFQdWZQbEpDZUZDQVQ5WnllMVNRbHlQSTlrZEt1SVg5eUdHZnlONkNOcEZXakJ5N0tjejI5UVhWZ2phVktOVWtvS2VMcVgxTzlQTEVGMUhsSnB1b0ZjZDk1TDNqT3RWaHhrNkRZWkw2RG14TGxBX3ZVbWFEZ0JGUUVtdEN0cXV6bFgzTHl0aTBoWXZWd0VFNXp6TWhpc2gxLUt3dmoxUk1YRGFEeGFXVXJSSFVCbzRUSHo3dFJBTUdQMDZPQ1JDaTRRNzFIWGt4WkcydzI5a3VpU3AtNU1mVjNvc2pFc3ZQbkd2WHRaaG01UmdXcEhKblQ2d1hqOVFVWW9pTi15TDJva0FrU1JZV1o5RG5Lam9TTDdfX0dUNUh2Rzk3THhTNi0tdW5PckhnX1VXZnAzQjRhQ05yODRHVEprV3VZMU1zX09VUzlKdWVJMlNPaFRubWh3WDA3VTAtVXRNSTRHVkVxQU4wdGZVckdGc2lfX0ZYYzN6b3p0RXExdWNyUzU3b1ZKUUsxOVp0YmJWbTnSAdsDQVVfeXFMTnJWX180RXpOU1lKNGF1azZXMHRqdDgtR3NESGR0OVFtcFFXS2dET015UDAwWk5PNTk3MjRkTnBtVVQ4NkhFbzk5SXRGWnJ4RC1SOHpLODlSczhQMk10dl9CNmJjVy1vZDZPNkJVdTByYmYwTDItV3NaTTVmZkRWOThGeC1WRXItQmVPN29jOVg4TjdZZEZDQkxIaEhtVWVTZnpEUjVMMHQ1UkJfVjhGeXdqSzBBd1BhY3o4d0VHcGhndzZWQS1sbEE2eXpMbjY2MEhoRi0wdzJZeVVNTjA2RUE4amRrNUItX0VfR0pBaWpXRENsem9mWnd3WGhXRk5xTmlRZlZJWGFhNnZ3NVFYbWRjd2RYR0hMUU4xV0tpaWZzQmUzRTVwLUFKX0pFLTZzRW9ZcDR5TlFkdXZZTVUtVHdqNWpNWjBoYnVhRzRlVGd4bkxIRU55bEVGRGdfV2dGNDIzaDEtbHBkbGprQzZMakE5LUZnM2pTaTkweU9NejZ4U2hOa25oaEt4U2Y4TEhGTzlQRGJtbjJ3S0oyay1IM3d4QU9Cc1licC1yWlU1aEhoSjFYZGZOb0VSYk04bExrbWh5MGF6OEVid3I5cWxoQVNBN2RpN1VSNFJFdw?oc=5"
+        }
+      ],
+      "query": "التهاب الجيوب الأنفية"
+    },
+    {
+      "id": "65c4a59cc11f",
+      "title": "برد أم حساسية أم التهاب بالجيوب الأنفية؟.. استشاري يكشف الفروق والأعراض - صدى البلد",
+      "published": "2026-12-14T08:27:00+00:00",
+      "summary": "برد أم حساسية أم التهاب بالجيوب الأنفية؟.. استشاري يكشف الفروق والأعراض&nbsp;&nbsp;صدى البلد",
+      "sources": [
+        {
+          "name": "صدى البلد",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE40aDRLVHVWN21UOGljdnRwMDdJem9QWTFqZ01OLUs2YmlXMzQ4bU1VVkh1YXNhS1JOVmFrZTI1ZUNCbWR5UllZ?oc=5"
+        }
+      ],
+      "query": "التهاب الجيوب الأنفية"
+    },
+    {
+      "id": "de83f7f1e1a9",
+      "title": "ماذا يعني ارتفاع IgG؟ الأسباب والخطوات التالية - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "ماذا يعني ارتفاع IgG؟ الأسباب والخطوات التالية&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQM1U4djdIZmp1ZGg3cVB4dThmeFFGOFZzM1ZmanZmclNMbTlpWDlCTVlRMDZGTVVianpKMmpjbUxHYkUwNy04eEwyc1puYW1QeUNnT3lJWThBQWUteHUycjdJVFZrSk01QkFoM2k0cWZiNXZiXzZxRjYxZUtWV3pHa3NPLWFJU010NTcxWDRhZ1FtS21rNDZVU0hxRzk3ZWdxOVFHOVpJaTRqRkFkM28tbmRxM2RvbHFCcTNsWlRpdHJYQW82RVBNdHMyOWt5TUdDbmNLSFJiNnphUkxxeE8wRTBrQ1RxMnBlNUc4Z2VXOW01NktaVld4M25kcjhwNjA1X2hyLWlZWEMxeHRMb1RrVXRNN2tfVXJtbWZMLWo3VmJDNUxwX2hHbmd4M0xOdVhOMmpaZ21CQ2gzWERJMVhGQ0JiRDY0ak0?oc=5"
+        }
+      ],
+      "query": "التهاب الجيوب الأنفية المزمن"
+    },
+    {
+      "id": "05080c3710bd",
+      "title": "لماذا تتكرر نزلات البرد لدى بعض الأشخاص أكثر من غيرهم؟ - tayyar.org",
+      "published": "2026-12-14T13:00:17+00:00",
+      "summary": "لماذا تتكرر نزلات البرد لدى بعض الأشخاص أكثر من غيرهم؟&nbsp;&nbsp;tayyar.org",
+      "sources": [
+        {
+          "name": "tayyar.org",
+          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPeHR6N2hhSlk2c1dXOFU5aUJPQzY0SkRoYjhRNkhRbllYdF82eW1UTS1GcllyNUNfelk0R2dqbnFLMTAzNDdKaUFXdkFSSGZfQVJZeDJoZTFybTFGYWdZYy01WFAwS3RXUU95X0d5cnprODhJRy1yREYzUFBORHlRQ2t0cFZsMjNOTmdiVUlJUVB2em5wWWFLSlFLTlRBcHczXy1SOWVQV0hnUXhFa0VjN09UU3ZOMGNBRTBtN0t5SldSSVU5MmJYRktTQ0ZEcWtoZ05IaTQ3Sk1nQkoxRHRpU3ZpbzRHVHJNMDdtSm9qSm9IRGUzcW9Wdlk1NVFxTzRKQnZaQlRGUUhNRE1COF9FRUJJeW05MUszdGtMQ2wtUWRuVUJJMlNyM0FTWlFqakFZb0JzSzVaX3MxSGljSFFSdjVFc1ktQmk0WHRyeWdKYlRvRTh1S1ZpT1M1bUVRcllKX1NoSXgxNDNSclhDN2ZJajY0Tk9BQVppVGV4RV90QnhmWDhXLXlGemtCLVRPNFRiNUJNdmFaOXNnVnRGYkFNTU4wWmtTdGJBM18tUFF3eDI3TFZFQWhac0Rqd21SYllSa0dhZXZDb0M?oc=5"
+        }
+      ],
+      "query": "التهاب الجيوب الأنفية المزمن"
+    },
+    {
+      "id": "d1faadc5796f",
+      "title": "لماذا تتكرر نزلات البرد شتاءً؟ عوامل خفية تتجاوز “ضعف المناعة”..تعرف عليها..! - المصدر تونس",
+      "published": "2026-12-14T09:03:18+00:00",
+      "summary": "لماذا تتكرر نزلات البرد شتاءً؟ عوامل خفية تتجاوز “ضعف المناعة”..تعرف عليها..!&nbsp;&nbsp;المصدر تونس",
+      "sources": [
+        {
+          "name": "المصدر تونس",
+          "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxQblV0b1FGdG9jVTBpMDNXcUdLTTRFYUZiZENDWUxYZjFLTmZWQUhtdjl5RHdOeHZDcllVSGtrRDJfdUgyNUZJZWRFSkZGMWc4QTkxT0hkR2NLVks0eDBIZGxYUmZ0SDlHRkxCYktwT1pMS3dwUnRhY0xHNjVDMmFZclppLU5IUmhRaXdSS3M5aElLRGgtTmVuM2VZUjl1SURxeEFnMUpLU0lRRUJpUWlyQXFuQmh4X01UQVd3bVdsREl0UTJUZkw4U21PMHhITWRzeWtCUk03TlhSamhsWmlJaThzQUVCQnZIaE8ySU8yWDhibGZGMzJZZTl4YlMtVVp3NHR6ZmN4QVY4bFVNUlJqNzgtVWR5ckdqVnp0SVJKMnczY2x5Ym05S2tSMkxqeldkSmVjN19OQVNxNHpNdEIwVi1wakxRSEVGZ3d3dlo1cEVsOHFHYVBWRnp3VWlfTEwteFJDMGd1eEg?oc=5"
+        }
+      ],
+      "query": "التهاب الجيوب الأنفية المزمن"
+    },
+    {
+      "id": "2ad5b396cdce",
+      "title": "الفيروس المخلوي التنفسي (RSV) وراء موجة السعال الشتوية في بريطانيا.. الأعراض والمخاطر والوقاية - https://capsulah.com/",
+      "published": "2026-12-15T12:30:00+00:00",
+      "summary": "الفيروس المخلوي التنفسي (RSV) وراء موجة السعال الشتوية في بريطانيا.. الأعراض والمخاطر والوقاية&nbsp;&nbsp;https://capsulah.com/",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFA3RmsyMXFyM3lfR0lRX29YamlOQnV4Rjhxb3hGaGY1Sk1Icmh0czFXSW5wWlgwMVl0UlBlVHpzeG91eWtt?oc=5"
+        }
+      ],
+      "query": "التهاب الحنجرة"
+    },
+    {
+      "id": "16d7eb49263e",
+      "title": "هل تنفجر المثانة عند حبس البول فترة طويلة جدا | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
+      "published": "2026-12-14T13:18:00+00:00",
+      "summary": "هل تنفجر المثانة عند حبس البول فترة طويلة جدا | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء&nbsp;&nbsp;وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
+      "sources": [
+        {
+          "name": "وكالة أنباء سرايا الإخبارية - حرية سقفها السماء",
+          "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQMVJQTXBrT19hVXlrbUdMWXZreFdWU2RCY0Q3dkhnWWEzZHJYVXVQc2hwN0xGdzdxLUEwMW43bG50SEpJdWhFUG82U0xDQzlwN1J5bzk2RHFycG5aM1p3cHZsMjRxcXd6U2xER3BjQ0hGVnZiWGp3d21Xd3p1b3UwbVc0VDlYMFkybHJZZ3VaalVKQmZwTk9WckZ4ZFdRb2xEYVFwUVVJbHQ1bGVFN3R4bXA3X3ZMM2otVDFqOVRkNmRpTUxvV0E4aWgwaVVtOFdsS2JNdzN6QzJpRmk1RjZjRkoxTkpKazJ2dmJkR2gwUnRPYkNXbEpSSDJ5UnBhcHcxQXVEQlI4Z0FxV2paMlUtNDdBbVJQWVUxaEtvTGkydU5pbTNVQktJYXFqQWRDQzZ1cDZlSXJMOFNxMUtKdDlTVFJYc2pPMTJIVHFMbU5TeDNwOHNOaTUweGJpQlZlTjl2YWlXMlJtazVsbjBUSVRmVUpDLWw0bXdOdEFYQS1kdGpKSWxEYUNYZQ?oc=5"
+        }
+      ],
+      "query": "التهاب الحويضة والكلية"
+    },
+    {
+      "id": "a41c565305a9",
+      "title": "إنزيم إستيراز الكريات البيض في البول: التهاب بولي أم نتيجة إيجابية كاذبة؟ - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-13T08:00:00+00:00",
+      "summary": "إنزيم إستيراز الكريات البيض في البول: التهاب بولي أم نتيجة إيجابية كاذبة؟&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQT1Y5Y1FVc3hBYjNET09yT0NJNEI0Z3lTWnRFUVloQkVPdWloRTZEbUJLTmxpT18tNHJxLWpwbFoxc2taWk1fdTZodzdHblBGOHhpOEpvVlU4UENfbUdqdUMtTWRNb0U0REstOHhSNFYyTi1iMVJOUXZxb0JUWkFyaDVpcnRyREczZzhKZ3VIX1hIbFZRdDJ3N2l0ZmM4Q2FUdnJSMEp3N2hmQ0NteDRJWV9FaVp3RDZ2SmFRZ25aY2RScjg2b0lId25hMDhiNk1sLVVrTDNTQ0hpNUpRVzJJcnlUUlRjVHRNNlllTEFwWkNIbUQ0Z1JVU0E2ZG1PdFpGMk5KZFZ0dG9NT3RBMlJjOFMtTlBuMk5tQkVCT0tDVUdXU2JESlR1NXF6U2lDN0NaOUgzNUtEYWhUb2JSYmFQY05kblYweGZWMHdr?oc=5"
+        }
+      ],
+      "query": "التهاب الحويضة والكلية"
+    },
+    {
+      "id": "9ea54fcf7be1",
+      "title": "«الزراعة»: تقديم أكثر من 43 ألف خدمة بيطرية لتعزيز خصوبة الماشية خلال نوفمبر - جريدة الدستور",
+      "published": "2026-12-18T23:01:28+00:00",
+      "summary": "«الزراعة»: تقديم أكثر من 43 ألف خدمة بيطرية لتعزيز خصوبة الماشية خلال نوفمبر&nbsp;&nbsp;جريدة الدستور",
+      "sources": [
+        {
+          "name": "جريدة الدستور",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB3X0psVjQ0WW9HdHdReHJwLWs0Rm9ESkZIQVVhazRfbFJoZV95T2tnU1hJZXUwcTlKal9WNzlHbnBNZEVk?oc=5"
+        }
+      ],
+      "query": "التهاب الرحم"
+    },
+    {
+      "id": "8969cc3b313a",
+      "title": "«الزراعة»: 43 ألف خدمة بيطرية لتعزيز خصوبة الماشية وتنمية الثروة الحيوانية - تليجراف مصر",
+      "published": "2026-12-18T08:50:42+00:00",
+      "summary": "«الزراعة»: 43 ألف خدمة بيطرية لتعزيز خصوبة الماشية وتنمية الثروة الحيوانية&nbsp;&nbsp;تليجراف مصر",
+      "sources": [
+        {
+          "name": "تليجراف مصر",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2Ymc0WUEtTlV6X3BMeUhYXzREOEkyX2NJb2YxTmRRb01ibW5fU3VDRVUtSmtHczUyUmxZUnFTOG5HMFowOVplWENrbm1obDlmOWpnVw?oc=5"
+        }
+      ],
+      "query": "التهاب الرحم"
+    },
+    {
+      "id": "fa02697c6527",
+      "title": "الزراعة: تقديم أكثر من 43 ألف خدمة بيطرية لتعزيز خصوبة الماشية خلال نوفمبر - اليوم السابع",
+      "published": "2026-12-18T08:41:00+00:00",
+      "summary": "الزراعة: تقديم أكثر من 43 ألف خدمة بيطرية لتعزيز خصوبة الماشية خلال نوفمبر&nbsp;&nbsp;اليوم السابع",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOMk12MDlMbEIxNFJaWWh4S3diUllZT3YyaTh3MHNaYS0xZGN3RG9uNlpRejJESkNFc1B4TWlrb1ZVR2I4dURHbFBCQ29idDVjWFNrZVQwR280QWlKN1lzWExHcHQtZnc3U1JCaGtXcjIyWGM5ZmdmNlZ0c1dWVm4xaGJUanRoaHVaUXNNRW5qVmRIRjZRbXV2VDNOdklmMzBRelVsUzdmVFMyUERlbXVZOVBRcU8wdEJQVVFaYklzUlZVV3A3ZW9SamJaQndKOVBBNjJsZ1hZdzhQb0cwVkRBVmhReWNESm5Jd25uRXhQc0Ffbkc4bjZzNHYzRHRYb0ljWEQ5dFBMb0hndFZaVWROMnlPYVZra0dHemdOdC1lcnpNMmRrQWtTOURxSDZmYmhEaXp6ZThaQzhxV0Q3bFI2ODdDVUF4UjVEeXhlandIZkhqMEFRN2dYd0gyeWpWMHdTNnVlVHNqdWdCMmRYSmlyWWRTNGdDS1JFcWJHQnV3Mlg3ekhoT1pKUnZVb2M5dTZZVnY2MkZCMmR2UXM0cEFTbXFWb0xoVjZZZGo2Q3RVNFJMa0dNcUpXbzVn0gG0A0FVX3lxTE5mWi15Q2t5dmN6Zm5DcF96YjlFQV9PNGxOV3pCdVN1dV9QZ0hGcndMaWlBRzZ0amh4V3ZwdG96SFg1QWhQX0RGdXV2ZlNCbzRFNU85QzFJamxKdGpzbTFTejhPd1BiZlVOTDMzQUd3LWhwSVg5d184MmlLSjRad1BNNXFkcTVCaHNCb2V3TDJtSXNTdXNPS01wUnp4bDJHd3M0ZmpVUmNpcEpxblRKbExxQjRQd3diUUZCNlZOcm9WbDdBWWdJOVpGRkEzOUdUclVTMFMwOGdnaWxXaEM5X3BOeEQwNnBySEpKRGRhY0RlSTYzajA3NkIzWkNiSjROTDZaN041VmNKTXhzZGVJdTNUVnN3Uy1MQUgwQjBFRmJpTzNoSHU4c2E1Z1RvcVpROHUyV2pvT2NVc0hOSmp1cmYtVHdQMERGLWRMcEZKVEdlUzY3bU1pYlRIY2F0Um0wXzhCQ2pQX2ctRGdla1NKMDgwbjBrM21RNkJLaU9qQ0JDajZUUmhISVdVZk9oWTN2NmFvYVo3czh6RUF3V1d6SmJSS2ZycEtyYlVrN2hnR0dKaDhLeUE?oc=5"
+        }
+      ],
+      "query": "التهاب الرحم"
+    },
+    {
+      "id": "110a7c3b461b",
+      "title": "يُعد مرض المكورات السحائية خطيراً لأن أعراضه، مثل الحمى والصداع، يسهل تجاهلها. - Vietnam.vn",
+      "published": "2026-12-19T04:52:04+00:00",
+      "summary": "يُعد مرض المكورات السحائية خطيراً لأن أعراضه، مثل الحمى والصداع، يسهل تجاهلها.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdHRsLXVzY3ZINWJacmEzUzVYVEMyQWVPZzByVllJZVYxMUgyVHQwUWwzZFpIQmp3RmpyZWFiVTNzcjVJOTRyTFZhVzAySC15cUVORjJFSm1mOFc5MThGdmtweGRCSEdHcEVmZ1VoRzdNY2pFUUdPRDk1SkdrZHI1d0hwX3JrdDRkQzNmay11bDFJT1pZ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQX1NmcUZBMDllbFNScnUtS1U4X29jYkhneXBWUXA3NnFyWTRHbF9VTmw1aFZEdkZDVENkWHg0X1d4MS1mM2F4QUdndnpQY0QybHBwUXpUdHJCUjMyQ0JTb19jQ2dNMXozTWZyOEZmMmJGbVZrYWNxUDc2cm5RMHVTbENKVy14eC1xdVlUV0NLdlRvSDdFS1JGNA?oc=5"
         }
       ],
-      "query": "أمراض الأوعية الدموية"
+      "query": "التهاب السحايا بالمكورات السحائية"
     },
     {
-      "id": "1fece079831d",
-      "title": "ولد طفل يبلغ من العمر 17 شهراً مصاباً بتشوه وعائي دماغي نادر. - Vietnam.vn",
-      "published": "2026-12-09T05:41:44+00:00",
-      "summary": "ولد طفل يبلغ من العمر 17 شهراً مصاباً بتشوه وعائي دماغي نادر.&nbsp;&nbsp;Vietnam.vn",
+      "id": "39137a1e0cc3",
+      "title": "العديد من الأمراض المعدية لديها القدرة على التطور إلى حالات معقدة. - Vietnam.vn",
+      "published": "2026-12-18T18:53:38+00:00",
+      "summary": "العديد من الأمراض المعدية لديها القدرة على التطور إلى حالات معقدة.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY0wwSEpQYmI1cFBMSEQ1dUtzUU5fZDNva3VwaFhvREtRUkNFOGNSQUx1aWtpandsbjFxenY2MnVyRllJZUl5dlduVUZob1FzSnNfNmlSWEhjbUpHSEZVNV9XUDJsdnpXMkIwQ29qcVhSVFpud2NGRm1OeEhEaFNLNkl0WXNMemZIc210TUFlZVVudmFzU3J4TEk3bURPUEk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdldZUVlHdDBOWDJUSkdRZnNKUmw1WFNwbi1DRDB5SEhQb3dnb1ViZkRkVzVYajgwRkVJUTdFU0luOE81dXRfQXk5QjVVZDVEYzZROHRocmdNOWtIWnpOZFpCM0lLbjVPaWwtbk9OaXQzdmNpZVRjQ2ZSbmk2T3V3bVR5UHVLcVVrNl9HbA?oc=5"
         }
       ],
-      "query": "أمراض الأوعية الدموية"
+      "query": "التهاب السحايا بالمكورات السحائية"
     },
     {
-      "id": "3a4db033c017",
-      "title": "دراسات فرنسية تحذر من مواد كيميائية في الأغذية ترفع مخاطر السكري وأمراض القلب - جريدة القدس",
-      "published": "2026-12-08T15:29:23+00:00",
-      "summary": "دراسات فرنسية تحذر من مواد كيميائية في الأغذية ترفع مخاطر السكري وأمراض القلب&nbsp;&nbsp;جريدة القدس",
-      "sources": [
-        {
-          "name": "جريدة القدس",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMHJPZ1ZETjZPWE1HT1hHaHJWV3VhcFlmTUZNS2N1c1FEc3hKN29uN0xad1J6R3VXOTdveDM2MTdXeEVtZi1JUzZsbm5oWFc2QW1NWkQzQk51alRvM3cwQ0V4ZDBWRTI3eVpfQXJWb0VSRWpnbllXMkpsSzIzNFcxTjdIN0JrVS1PVng0ektB?oc=5"
-        }
-      ],
-      "query": "أمراض الأوعية الدموية"
-    },
-    {
-      "id": "f659ac1454ac",
-      "title": "هل تكشف الموجات فوق الصوتية تلف الكلى قبل تراجع وظائفها؟ - البيان",
-      "published": "2026-12-07T10:48:00+00:00",
-      "summary": "هل تكشف الموجات فوق الصوتية تلف الكلى قبل تراجع وظائفها؟&nbsp;&nbsp;البيان",
-      "sources": [
-        {
-          "name": "البيان",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0wS3RxS0tpbkQtVFFmekJjYTgyMEVhNlVFUXdEQURadXNGY2gxMU5wTGsyNVFjU2VmdEZjcmtiT0ZRampzMENMclJLWW9mc0ZQOWU1d0RoRmZFei1qTjZOS3NUZ0RKZTJJUFE?oc=5"
-        }
-      ],
-      "query": "أمراض الأوعية الدموية"
-    },
-    {
-      "id": "79acd5e49a91",
-      "title": "كفاءات أردنية تنجح في جراحة دماغية معقدة لطفلة - جفرا نيوز",
-      "published": "2026-12-12T05:50:01+00:00",
-      "summary": "كفاءات أردنية تنجح في جراحة دماغية معقدة لطفلة&nbsp;&nbsp;جفرا نيوز",
-      "sources": [
-        {
-          "name": "جفرا نيوز",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBUX2VIenF1Rno3SE5aVTZoQVJ6VDI0aFQybjhYd1ozbTRiNUE1d1JuNGtodFlfQi1GOUJmVnh2UWx3bmZOcV9JX091Q3RvX0E?oc=5"
-        }
-      ],
-      "query": "أمراض الأوعية الدموية الدماغية"
-    },
-    {
-      "id": "6a7cadf3ae2e",
-      "title": "يوجد ما يقرب من 200 وحدة طوارئ وعلاج للسكتة الدماغية على مستوى البلاد. - Vietnam.vn",
-      "published": "2026-12-11T20:51:34+00:00",
-      "summary": "يوجد ما يقرب من 200 وحدة طوارئ وعلاج للسكتة الدماغية على مستوى البلاد.&nbsp;&nbsp;Vietnam.vn",
+      "id": "200611382b39",
+      "title": "تتطور سلالات المكورات السحائية لتصبح مقاومة لأنواع عديدة من المضادات الحيوية. - Vietnam.vn",
+      "published": "2026-12-18T11:12:59+00:00",
+      "summary": "تتطور سلالات المكورات السحائية لتصبح مقاومة لأنواع عديدة من المضادات الحيوية.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUHg3cV9uWTJ1d21GTVJWNTgyakYtSms5WTViUXRBY3RaaF9JWUtEUkRXMUhvZnJOYTV1SXdaNEMwOEFIVnZMRGE4dzBoV0VBalVYVEVNUE1ub2FfR2RtQmRmaHBrLTh4Y0VTMm9SWDExR0JNeTRCUEFWb3NwTlg2bEMyMkdZUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0NXYjc1c3I2cFU5R0M4UWlhbzB1MWVlYzNVZFJDOFNoT1FMeHJIbUtZSEk3QzlHRmMzczRiakxDSEgwSXFCZmhyaklYOS1FOExsemJzQkZpM1BfWUIxZnQ1LUtCTElGWUg3Ym95Vl93OUlQNG1IQW9MTXVRQ3FOWW52dU5aZmo1ZFBxMEx3Zmx4NjU5bEltUlJER1VxOGs?oc=5"
         }
       ],
-      "query": "أمراض الأوعية الدموية الدماغية"
+      "query": "التهاب السحايا بالمكورات السحائية"
     },
     {
-      "id": "8a861bda2846",
-      "title": "يناقش العديد من الخبراء حلولاً لتطوير شبكة للوقاية من السكتة الدماغية في فيتنام. - Vietnam.vn",
-      "published": "2026-12-11T16:43:17+00:00",
-      "summary": "يناقش العديد من الخبراء حلولاً لتطوير شبكة للوقاية من السكتة الدماغية في فيتنام.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b3d198fb1f57",
+      "title": "التطعيم الاستباقي – درع يحمي صحة النساء في سن العمل. - Vietnam.vn",
+      "published": "2026-12-17T08:37:09+00:00",
+      "summary": "التطعيم الاستباقي – درع يحمي صحة النساء في سن العمل.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQjFqNnJrbkN5c29jNFBmdkd5WGNFZW40Z3dlbnZrNFJGbHhOTFI4VnE4a29wVk9ZWlJqb0VYa2NXYkpDdDJaMDdVRk12WTl2RlZUdG12MnE4UU5GamZyLW1GaVh4bVpfdUZlbTYtUlNXWV96U0duUzU1TnozaXZ0VWl3bkI5b3V6VlJILVZhakJFZ2dLTUhRcmUxaXZiUDR0dlNROV9xSTVMRThSTXlNMmh3WTN4QQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMTY4Y0MzcENKN0k3YlNMZF9wS0pKUnlwMFBNSEM1MGdZYjU4bkZ6LUtjN3J6aUMwbVA1VjNIODdfbmtER3hDTVBmMjJPX1VBZmJyNHQ4aXh6STA0RDZkRjFiWkdBYTZBYjBKOE8zcW5KQ3VPanJVcUhwZUhMbjJjUjdNTFVqQU9QLUw4cVo1ZC1ONmhubkxoVkFUa3VxNWtI?oc=5"
         }
       ],
-      "query": "أمراض الأوعية الدموية الدماغية"
+      "query": "التهاب السحايا بالمكورات السحائية"
     },
     {
-      "id": "604725e22b5c",
-      "title": "ينظم المستشفى العسكري رقم 103 مؤتمراً لجراحة الأعصاب. - Vietnam.vn",
-      "published": "2026-12-11T12:03:56+00:00",
-      "summary": "ينظم المستشفى العسكري رقم 103 مؤتمراً لجراحة الأعصاب.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2494270e5e61",
+      "title": "تتطور العديد من الأمراض في الجنوب بطريقة معقدة، مما يشكل مخاطر غير عادية. - Vietnam.vn",
+      "published": "2026-12-17T08:27:52+00:00",
+      "summary": "تتطور العديد من الأمراض في الجنوب بطريقة معقدة، مما يشكل مخاطر غير عادية.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTFZuUUdra2hMdjFNTXZhTXFnc1ctWDNGNDhDdXJDNjZPeFg0ek9hZnotUUFYWkw4XzNacHlQTF80Ym82S2QwYTZ5VG5IYlN1ZG1uRnptZ3NFV1ViaEcxd0dfTTA5aVpXeGZKZDVqdHNkeXJFSG9YWGJVYzMzQnRtWExvTjN1Ry1yckNDag?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObC1vZjVHMjkxc1Yxa2J1VWswNWdYTUpPQ1hhTkc3ckFNeVQyRDdhU2JkVElqaGFHN1g0Tk43ZWlkb2xERjh3UENjWlB3YllFeUo2NUxJd3NWNmlsb2d5QzVOdzA4MWJqVXZhMHE0MFVGb0tMcUZTVnhMWkQ4U2FfekFRT2o3dTNyMjE1LU8xQXZkdUR5?oc=5"
         }
       ],
-      "query": "أمراض الأوعية الدموية الدماغية"
+      "query": "التهاب السحايا بالمكورات السحائية"
     },
     {
-      "id": "eb1d78d2ed61",
-      "title": "تتمتع المرأة المعمرة، الملقبة بـ \"الجميلة النائمة\"، بعادة النوم لمدة 20 ساعة في اليوم. - Vietnam.vn",
-      "published": "2026-12-10T00:54:28+00:00",
-      "summary": "تتمتع المرأة المعمرة، الملقبة بـ \"الجميلة النائمة\"، بعادة النوم لمدة 20 ساعة في اليوم.&nbsp;&nbsp;Vietnam.vn",
+      "id": "43260434a1cf",
+      "title": "احمِ الأطفال بشكل استباقي من خطر الإصابة بمرض المكورات السحائية. - Vietnam.vn",
+      "published": "2026-12-15T22:22:28+00:00",
+      "summary": "احمِ الأطفال بشكل استباقي من خطر الإصابة بمرض المكورات السحائية.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSC02NVdUUFEtcjk3S2VfTmg4QXBkVzBYRmF3bVp0RUhrOURiQmwycE41LXdaWG9xaGFCVTRNb0pvelg3RXd1M0pkak84LXJWUnZWTVI4cFVMc2NneGxINC11bk9ILXdkWlVfQTd2eGphLTBuSm1RM2ZzMjdRUV9yUHpzdDQwMFY3N0c5ZjFpQ1EyQzZiU0VRaGV1Wmo?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSFp0Tlhaay1ZVlI4a0VtU0lwdVBMektYd2tVU0gyRHZJckhYSFlhMjFvVHQ2QUFLS0RscEZYdEp1V3FuWDBNSFhHWlVNQVp6SW45d0dqQmdldFAtMUhOVlhweUdQWTBya2lxcXo3SG8zUzRnMGNKV0lqT2Z4Vk8xcmVYQXpxdw?oc=5"
         }
       ],
-      "query": "أمراض الأوعية الدموية الدماغية"
+      "query": "التهاب السحايا بالمكورات السحائية"
+    },
+    {
+      "id": "f325a8935b81",
+      "title": "يساهم التطعيم الاستباقي في توسيع نطاق الحماية ضد مرض المكورات السحائية. - Vietnam.vn",
+      "published": "2026-12-15T12:18:03+00:00",
+      "summary": "يساهم التطعيم الاستباقي في توسيع نطاق الحماية ضد مرض المكورات السحائية.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPamJOZlhibUZpV0E5UXZEem9uSTNKcmo3YjFub2FMeHZsU2R3eFNweU01OGZaSFJORzdaNVRod29HT1hULXo0Uk1UT1g4dWJsbHg1VVY5TThPQjFpWHF3b0tueUJfRkN5dGphclo5WG4xZnBaSVowNmRyNVpyRDBOSlE4RXpYSkhhU0ZNenlB?oc=5"
+        }
+      ],
+      "query": "التهاب السحايا بالمكورات السحائية"
+    },
+    {
+      "id": "baa94462ebd6",
+      "title": "يقدم خبراء التغذية نصائح حول العادات الغذائية التي تحمي الجهاز التنفسي في الطقس البارد. - Vietnam.vn",
+      "published": "2026-12-18T09:16:52+00:00",
+      "summary": "يقدم خبراء التغذية نصائح حول العادات الغذائية التي تحمي الجهاز التنفسي في الطقس البارد.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOU0FRbkx4OXJ3SWY3U1R4N0tsMGUyZlJnZkpRWEVIOXNHYV9nUDFMNFpUSWU0RkdMR2ZVbkFQcmpCZjdHWU13NWk0ZXZDSUhXX1U3MUZMWnRXUGhuS19POVl2dTFfS1RSUTlVMWt3b19UVE1JRFkzVkllY0Q4Y0RpWWtsQlVQRTllWC1wRE1lQTJDNDZsMmh5YjdPVDVFZw?oc=5"
+        }
+      ],
+      "query": "التهاب الشعب الهوائية"
+    },
+    {
+      "id": "7a58c9834cd2",
+      "title": "ارتفاع الإصابات بالفيروس الغدي في الولايات المتحدة وسط تحذيرات من أعراض تشبه الإنفلونزا - الوقائع الإخبارية",
+      "published": "2026-12-17T22:39:53+00:00",
+      "summary": "ارتفاع الإصابات بالفيروس الغدي في الولايات المتحدة وسط تحذيرات من أعراض تشبه الإنفلونزا&nbsp;&nbsp;الوقائع الإخبارية",
+      "sources": [
+        {
+          "name": "الوقائع الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xdExmcGFhb2E1UjJCS25LVTJKeUNVT0NKN1lTRThBdjJNMzdPX0UzWW1kcHVvbjVITjF6cUhlOE1YNlRhRE5VOV9OVQ?oc=5"
+        }
+      ],
+      "query": "التهاب الشعب الهوائية"
+    },
+    {
+      "id": "53f3dd55163e",
+      "title": "شبح الفيروس الغامض يضرب أمريكا.. عدوى بلا لقاح ولا دواء تتفشى في صمت | مدار الساعة - مدار الساعة",
+      "published": "2026-12-17T17:41:14+00:00",
+      "summary": "شبح الفيروس الغامض يضرب أمريكا.. عدوى بلا لقاح ولا دواء تتفشى في صمت | مدار الساعة&nbsp;&nbsp;مدار الساعة",
+      "sources": [
+        {
+          "name": "مدار الساعة",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOd3pqU1dCYmhtajVuYXBrMTEtWmw5T05xMkFZV3dudWJabTNpaXBnR2VqODlkdmVNeWNHMGtFQzZyRDB4MHFVREtzT3Y1TFd1YTFtdlJoNWQxX0NNLTdmWmZpSkUzUlZIQzYyVjJEMWs4aXNxa1ExYzhRcVdvLVpSQXFTUS1DY2tPQlZzZENLM3NjamYtZzV3VldMMklLQ0w1N1pHV2dhMllFbThCWW9vcWhyVlRtTk1abzlUeXJoS0dWemJ0S3NCeFFSdTJIM0F0dkkxVGJzcml0MFdVQUppNHY3YkdWNG_SAecBQVVfeXFMTnd6alNXQmJobWo1bmFwazExLVpsOU9OcTJBWVd3bnViWm0zaWlwZ0dlajg5ZHZlTXljRzBrRUM2ckQweDBxVURLc092NUxXdWExbXZSaDVkMV9DTS03ZlpmaUpFM1JWSEM2MlYyRDFrOGlzcWtRMWM4UXFXby1aUkFxU1EtQ2NrT0JWc2RDSzNzY2pmLWc1d1ZXTDJJS0NMNTdaR1dnYTJZRW04Qllvb3FoclZUbU5NWm85VHlyaEtHVnpidEtzQnhRUnUySDNBdHZJMVRic3JpdDBXVUFKaTR2N2JHVjRv?oc=5"
+        }
+      ],
+      "query": "التهاب الشعب الهوائية"
+    },
+    {
+      "id": "f106e0c1dac8",
+      "title": "استشاري يكشف أسباب الإصابة بالتهاب العصب البصري وأعراضه - فيتو",
+      "published": "2026-12-16T22:00:39+00:00",
+      "summary": "استشاري يكشف أسباب الإصابة بالتهاب العصب البصري وأعراضه&nbsp;&nbsp;فيتو",
+      "sources": [
+        {
+          "name": "فيتو",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1lemVDOWNTX2FnVVF1Ny1uNzNzSWFGMnRpUUVhNHUyeTFuT2ZpaTF6N1RMd01MeDZRU1N1NU53a2FMUFdjQUlZ?oc=5"
+        }
+      ],
+      "query": "التهاب الشعب الهوائية"
+    },
+    {
+      "id": "ace04648faa0",
+      "title": "10 نصائح لتجنب مضاعفات حساسية الأنف والصدر في الشتاء.. تعرف عليها - البوابة نيوز",
+      "published": "2026-12-16T21:53:00+00:00",
+      "summary": "10 نصائح لتجنب مضاعفات حساسية الأنف والصدر في الشتاء.. تعرف عليها&nbsp;&nbsp;البوابة نيوز",
+      "sources": [
+        {
+          "name": "البوابة نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KS2JtbkRNU2d6SDB2bHczNERyb2tfU2hRQUg1TjZDWEt4c2FWZG9Dc2xZdmQtYXBENnl6ZEZfZFRCV0N0YktxMHhlV2Y?oc=5"
+        }
+      ],
+      "query": "التهاب الشعب الهوائية"
+    },
+    {
+      "id": "e42b0fd06e69",
+      "title": "10 نصائح لتجنب مضاعفات حساسية الأنف والصدر في الشتاء.. تعرف عليها - بوابة الأهرام",
+      "published": "2026-12-16T18:37:00+00:00",
+      "summary": "10 نصائح لتجنب مضاعفات حساسية الأنف والصدر في الشتاء.. تعرف عليها&nbsp;&nbsp;بوابة الأهرام",
+      "sources": [
+        {
+          "name": "بوابة الأهرام",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QX3hPT2RmLVIzdF9CbW14NDR2UGhFVl9iQlNhVDR3RjEtZXZzb2hVSEJaV3ZxTFBkMmxoeHRfQnFydW43Mjk0S3oyT0l0dmRSNk5mVE9R?oc=5"
+        }
+      ],
+      "query": "التهاب الشعب الهوائية"
+    },
+    {
+      "id": "1c68943c4023",
+      "title": "يقدم قسم الإمداد والتموين التابع لشرطة مقاطعة لام دونغ الرعاية الصحية بنشاط للمواطنين والضباط والجنود. - Vietnam.vn",
+      "published": "2026-12-16T06:09:19+00:00",
+      "summary": "يقدم قسم الإمداد والتموين التابع لشرطة مقاطعة لام دونغ الرعاية الصحية بنشاط للمواطنين والضباط والجنود.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR28wZ3RLU2w4aGlpMmZtV0F3VGdGS2otNGx4RnBONW5JZjFPQzg3QXdRbHlZMUVTMXhtTG9ucjI0X2tpdkpDcXBPSEwxUnFlVnRCXzVWYlRWWGt1Nk14SVdnYzl1SVlheUp6NlNaMmxDLWY5Q2lsVkZ1cklsZElVUVFGSXVVN0h0R2stZEotM3JXVGQ5RGR6ZzdUQnBHZm5mdDN4Z1ZoVVQ2bzdkVDBrc0RDdE9FeWs?oc=5"
+        }
+      ],
+      "query": "التهاب الشعب الهوائية"
+    },
+    {
+      "id": "a01ee28b0a6a",
+      "title": "الصدمة الإنتانية الناتجة عن ثقب المعدة: تحذير من مضاعفات خطيرة لدى كبار السن. - Vietnam.vn",
+      "published": "2026-12-17T08:46:36+00:00",
+      "summary": "الصدمة الإنتانية الناتجة عن ثقب المعدة: تحذير من مضاعفات خطيرة لدى كبار السن.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbzFBZFVWYUV1TjRnaWdObUNnQi1OR0x0bkpkNk95dF84dUwxS1p6N2NHaS13QldicUU0aWZYbUozckJiVENwa083c2s3R0tmang5LXl2LThLVnBldDQ1RHFOQlpqcWZvZG5zSW9CdDI0LTNwUVJ3SjlFcWFaNWtyU3BjUGFEcUtOd21SVGlWVTJ1WHZaWHpOX2llNmEwQUxh?oc=5"
+        }
+      ],
+      "query": "التهاب الصفاق"
+    },
+    {
+      "id": "1fa6c012a9f1",
+      "title": "عانى رجل يبلغ من العمر 45 عامًا من ألم مستمر في البطن؛ وقام الأطباء بإزالة جسم خطير من بطنه. - Vietnam.vn",
+      "published": "2026-12-15T05:06:52+00:00",
+      "summary": "عانى رجل يبلغ من العمر 45 عامًا من ألم مستمر في البطن؛ وقام الأطباء بإزالة جسم خطير من بطنه.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYVU5SVhVLUU4Y3czdngyRFBOQ2pTUmhTcGt3VWtNMmlNSWt6Rk1iQkZjbEREeEI5emx3QXRrMGh3LXNyQXRuVW94U3hGRWNVUkNDdDVwQnBZU19LSVpmcDJsWkd5dm14OUVVQ3JVTkFoaExWdExBTi1QQ0c5SjlMbHkzSm5kZ2NRRVlEOEQ5SXdRMXc?oc=5"
+        }
+      ],
+      "query": "التهاب الصفاق"
+    },
+    {
+      "id": "f76733644d19",
+      "title": "طفل يُصاب بثقب في الأمعاء الدقيقة بعد ابتلاعه سلسلة من المغناطيسات. - Vietnam.vn",
+      "published": "2026-12-14T06:06:47+00:00",
+      "summary": "طفل يُصاب بثقب في الأمعاء الدقيقة بعد ابتلاعه سلسلة من المغناطيسات.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ySkV4alUxZ21pbXM3ZlFscTNUVDJOTUdjcHRBdlRVMmp1aDhnWEhQM3BtZWpLT0JuODFCek5OUndEQXNWdDhMOENlSFNfQno2VlVDMmdpQVpoTU43OHZsZWtPaXJ0Nm9EYlNqX3kxVmZudG92bEgzQkVB?oc=5"
+        }
+      ],
+      "query": "التهاب الصفاق"
+    },
+    {
+      "id": "5544fb750cd1",
+      "title": "تحذير من أدوية البرد والإنفلونزا.. كثرة الباراسيتامول والإيبوبروفين يهدد الكبد - إقرأ نيوز",
+      "published": "2026-12-17T16:00:36+00:00",
+      "summary": "تحذير من أدوية البرد والإنفلونزا.. كثرة الباراسيتامول والإيبوبروفين يهدد الكبد&nbsp;&nbsp;إقرأ نيوز",
+      "sources": [
+        {
+          "name": "إقرأ نيوز",
+          "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNZ0pUUmhxcVllLTVaSDl2ZDZJTURJeVRwekdnMGwzcm9qdF9tLVpySXlYbDAzVk0yOUxKUER1NGxJSDREY2xtQ0FRd0F0RHk3a0pHaGhSazJhZnBocDNyZV85MWs4dVRfTy1YVW1WcUJGUzVZRHJrRVU2bE5uRVVZNzNLZGdpSXlIS1UxeFpzTGxreFpUdEh6SnpEbko1bmotV3F2SFF1M01peFRxUUZCY01EQUlYT2M2VHBHX01WUEVCY1M4Q2Zrb2JfSWJYSjZ4c1ZSbXFRLXJKUWE4S3JnY1VwT1Y4YkpzbjZFRXlscHMwMWtYU3ExTnowNzJCemVPUUdPMGxNWlFlX0lnaW1nZDc4MW94RFBWM0dld1Y4OGFHY1ZCcmdPMjF2MV9QRzRHbWR2OUlBenJNXzB0dHdHcTdKOGJQMU9SR2dlZA?oc=5"
+        }
+      ],
+      "query": "التهاب الغشاء البريتوني"
+    },
+    {
+      "id": "f1e44af39ab7",
+      "title": "خفض سعر دواء «هوميرا» تزامنا مع اختفائه من صيدليات مراكش ي?... - كِشـ24",
+      "published": "2026-12-18T14:22:46+00:00",
+      "summary": "خفض سعر دواء «هوميرا» تزامنا مع اختفائه من صيدليات مراكش ي?...&nbsp;&nbsp;كِشـ24",
+      "sources": [
+        {
+          "name": "كِشـ24",
+          "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxNTmJHNzRnQlZjLUR4MURwWWdvY2hWQ2NzSE15OGxneGZBZWFDWWhOa3F0U1FuTEt4aURQaFRWeEVHWUNvMm95S2NydlVBdlZ1c19TcTdUdV9GZXY5M0dPOHlIUGVabTUzb01Ib3ZtbE1ZcmVjMVdWR0N1SGdCdElzUGtkOUpXcDcyZjRnS05xWXVSSVNOY1lwUVE3M09oc21vSE9UWExoeXpud2RUYnVNNzNKbzBwYTM5RVFXZURrUUlOdm9sY0tpNGFGVHJhS3F5OHpCb3lMX0JkNVpYakJ0Umd5Z0NzSGxia0tDenNtb0haanpZMVJXWnMxaFdhZ0NFOTRWRDlRQWNGS1huQ0lMOFVrZzBrQXRIX3NvZkV5SnhROE0zR2lTVndDWjFaNVB4ak8yLVMwTXBqclVwUkFPUzN2ZUIwbG9TVDVLTDJRQzRkbUhveGR1ZVVlWElZUDVFNUJPM3FCZmFaOWNaWUlnbWdlSVU1SlZGU1daV2wycDFWYUpwbVo5VkJ3eFB2TS1TLVI0VGowMDY1Q0M1UlRHRE1uY056ZlplczF0ZkJ2VzlHd2hDajRKdDByRkdpdVpYV05iZ0pmTllBbjl4WEZIWkF0ampUN0hiRzE0WVVzR1hGZDJQVmFfM1hPck14ZDQwU0FFQjJzeU1BT2FiVlVUN3Q0X1NObVlySFhEYjBVRHdFQWNvMEdhOVdpRdIBoARBVV95cUxOODBDeTAwc2U3dUhabVl3SlpiV2xKUEthVVd2RG15Q2dtX2c1azZsX2x1Rm9fZjFfVTlDbWh6d1BsTW5oeHJwcDgxdnA5aFEtejZ5cFg3aGpmZXpXU2xDOGFGQ3ROVEhNckZPNzVsMXI0bkgwcTlDYjhBVEw2a3NORWRoZEdHYWItR2YwX25HYXhCWW9HRU9qZ3huWWtjd1lyc0pBcUVQamlHTmVpc3BNeHBSdnA0d3ZodEJHY2t2Q0s1S1ZfMHdLZURGVUZUamp0eUlPUUxIN3NOTE92VVlrSlEyeEYwZGFRbmFWMi1rTmZsb2xSSTdpOFVyTjc0U2llSmRESXJ4VWRqUWt5Zm1URktIU1RBTkpwWVVkNVVGd1djcEVHWEhTMVRmaG1PSVFoUEJTX0tlMWk0bmFmY2kxc3YxS1ZuSUh2eGFKcjFiRHp1dUtfMXNkM3lWb0luMzRlRzdnZHFEYlFwVGE5SjhRbWd4RjVPNjI0X2M2YkJrXzJvam1PdDRVbGhsNDc4VTlVU2phMnVuQktQMm9xNnk3TmpUSy15WFlLOWJqQjB4aDlMQUUtbWh1c1Y5V3ltUDl3S0hMbXJaUmI3aXV2Mno2b2U3aTdKd3NkaUVKWVE4amswbVhhdzl4N1NfVlNZYTE3alVMU1RqU1J0UzJ3djE1T1dpUjQ3UjlFM2UxS2RGeGFVV3pVeDk3Y1R3NThEcUNo?oc=5"
+        }
+      ],
+      "query": "التهاب الفقار"
+    },
+    {
+      "id": "d4a77c323a81",
+      "title": "الجمعية الجزائرية لأطباء الروماتيزم الخواص: الجزائر رائدة عربيا وإفريقيا في العلاجات البيولوجية الحديثة - جريدة النصر",
+      "published": "2026-12-13T20:36:01+00:00",
+      "summary": "الجمعية الجزائرية لأطباء الروماتيزم الخواص: الجزائر رائدة عربيا وإفريقيا في العلاجات البيولوجية الحديثة&nbsp;&nbsp;جريدة النصر",
+      "sources": [
+        {
+          "name": "جريدة النصر",
+          "link": "https://news.google.com/rss/articles/CBMi7wZBVV95cUxPWDFEdm1nU1A2ZDJUSGN5MG9tZFJPZk1RdWw4bXpZRldaVm5CaTk5UFRiNlhQbV9lU2pqZ1JYYUgxUW9vbFRjRlRhc2ZnTHJMWlVMcFAzdzlSMmFLTnVta0QzcGRNTzcwRW12OVlWYlg4cGtyWjNpSUNxT2hIOW5mZ0RqX25Qbk5qZWRTLWJzUkxzX2ZCYTgyVFo2MDI0c2o5RVR2TThUa29sVTdYbmJqb1V1c3ZDZUZabXc1VG41dEpRbVYzUUMtaXFCcnpVdVVPRk9rS0V2dy1CcHZ5RDV3SFhRUXVjSjQ0bW9iMVdWUHJpOEJ1WHY2bjRUbS03dktvTDBrNXRmYWJOMlZVeExKMFlXYVVHenFENjU4RkdpVWpSOUQwOUJ1UDd1QlBtN2xYaWpLOWI5eDdNYjVnc1l4OVROaGEyR2JYMmpocnpFV2w4M09iaDEtRDV5VXY1TTJpd2UzZ1lZUXhwWmZmeG1LUV82UTFYcC16dm1uS3VHc3NUNkV3RFRhbmtTemhCbkh6Q3lIMEJfZ2pTanhGTkE4ZE14elRrWS1jclZNRXM1TWMxbThGeTdSUURMZVQ5aTJwVDZGdEFTOEpLc29WbEZmY0dGWUgzTE04bjJtOVhYRlpyTXVuY2l3Wk14QzlFVTA3VnBkQVhmSm9fLUdMUVc2UXIzV05SQ0h2V3AwR1M3WE9TUkJZUzRDQnFJQnpzaFJfOERSUjdFTkZrOEVVMTBPanVaVUowYUZKMEZGQ09ZRjJQNDVseEdGUnktZmQtbjc0Tmw3Uk9ucmRwT0R4aVNKek9sWWRtOUFmODBlOGxjcklfMTdCOWw4aHpTdm5jUU1HT1hqT24wN0dSVzRweEczaGtGZGJzSnIzZmtnTGo0NTJNZHZJWEdqMk9jaWdGLWpUSWItNXVrcThhcEt4RzVNRUVyeFJtbzJOZTMwck5KSEVWaTk0Wm9MM21JMnJRSWg2RC1QNHNyaE9raC1OOW5RMlRNVl8zaUptMXRybDVnNFlMaG0wUjRoSm1qQkdTWUlqWFB1ZmhzOGx6YWlieU1JTHNFX19RbW9jR0xnX0VNdmVCellXTHBQU1hucFd4SjdIcEktRi11LVN0bV9MamJPNWVuS0lvdWhsdFlRVzNfQnVMXzh3VFJabkhreUszT1k?oc=5"
+        }
+      ],
+      "query": "التهاب الفقار"
+    },
+    {
+      "id": "c7ecad7d3532",
+      "title": "أزمة العراق في إدارة النفايات.. 35 ألف طن يوميا يتم حرقها وفقراؤه ينبشونها - شفقنا العربي",
+      "published": "2026-12-18T05:44:39+00:00",
+      "summary": "أزمة العراق في إدارة النفايات.. 35 ألف طن يوميا يتم حرقها وفقراؤه ينبشونها&nbsp;&nbsp;شفقنا العربي",
+      "sources": [
+        {
+          "name": "شفقنا العربي",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VeS16a2FnQzVhaEc4ejFGRGtJRDViQ013dE0ya0VRWkZmQkZjYlFpS2h6bTVOQjVNT3kxcWpDR21FRWVaNEhicHlR?oc=5"
+        }
+      ],
+      "query": "التهاب القصبات"
+    },
+    {
+      "id": "3d1faef0fda1",
+      "title": "الإبادة الجماعية السرّية المسكوت عنها (1-2) - وكالة عمان جو الاخبارية",
+      "published": "2026-12-17T06:40:59+00:00",
+      "summary": "الإبادة الجماعية السرّية المسكوت عنها (1-2)&nbsp;&nbsp;وكالة عمان جو الاخبارية",
+      "sources": [
+        {
+          "name": "وكالة عمان جو الاخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhTC1LUVlIZzYyX1dHMlFrWVNIMXRNWDBHSFJEYWNXa2s0azFHTXl6ZFBfZG85a0pYdDJYUmdkWGVUQzNiNlBVV0RnWGZsel9UcmxkbQ?oc=5"
+        }
+      ],
+      "query": "التهاب القصبات"
+    },
+    {
+      "id": "b67a39ccf3ca",
+      "title": "أحدث أخبار مصر والعالم - ekhbary24.com",
+      "published": "2026-12-19T09:05:35+00:00",
+      "summary": "أحدث أخبار مصر والعالم&nbsp;&nbsp;ekhbary24.com",
+      "sources": [
+        {
+          "name": "ekhbary24.com",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9ka1hCWmxGb2FGbDVJbVJpVGhsTVNUanpJa0ZzdDJXRnZjNG5fUHR2NWlPMVJURE9QTURvQ3dsZ21UOFBnQXctMWREYw?oc=5"
+        }
+      ],
+      "query": "التهاب الكبد B"
+    },
+    {
+      "id": "5a6a468a34e3",
+      "title": "يحتاج الكثير من الناس إلى عمليات زرع الكبد لأنهم يقللون من شأن مخاطر الإصابة بالتهاب الكبد ب. - Vietnam.vn",
+      "published": "2026-12-19T08:37:07+00:00",
+      "summary": "يحتاج الكثير من الناس إلى عمليات زرع الكبد لأنهم يقللون من شأن مخاطر الإصابة بالتهاب الكبد ب.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYndSUWtweDhscWQ3bkNLT0M5NzhsQ2ZmMW5NSmJKN21LX2J2RWNpNE53SnFCZDZ2bWpJNnI3UlF5TkRKeGd1WFl6Y21yUldLRWVFWFo4NGp0Q3VkeGlfRGpCeGxlZFJLcW1rYjBmQVJ4V2ZPV3lsejV6cmI2Zi1fMFIwOGg?oc=5"
+        }
+      ],
+      "query": "التهاب الكبد B"
+    },
+    {
+      "id": "b86653722908",
+      "title": "نقل إدارة وعلاج التهاب الكبد B و C إلى مستوى الرعاية الصحية الأولية: من المشاريع التجريبية إلى التوسع. - Vietnam.vn",
+      "published": "2026-12-19T04:54:43+00:00",
+      "summary": "نقل إدارة وعلاج التهاب الكبد B و C إلى مستوى الرعاية الصحية الأولية: من المشاريع التجريبية إلى التوسع.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOY3VEODBRMXlPcGFFeFJ3bVhSMEZORm5XbTZiaUQzY2xXcmJJZGJBaU9YX1UxWlR3bU1tTXJlQlJJRURxQjFlUzJzTHJrOGNEYzJyV2tYb0JoUGVJZnVtNGFhTkh1MVZtaUdxYk9zMktZVVBLN1lIVmpzdTlvZzlMcGgtUFpDSnVTX3liUVBmUDlwMldCb3J2R2JtaXFtT1JoYS0wOU4wY0ppVEtyWlE?oc=5"
+        }
+      ],
+      "query": "التهاب الكبد B"
+    },
+    {
+      "id": "2d7764becea0",
+      "title": "خبير: لا دواء مخفياً للسرطان و38% من حالاته يمكن تفاديها - تكنت",
+      "published": "2026-12-19T00:58:24+00:00",
+      "summary": "خبير: لا دواء مخفياً للسرطان و38% من حالاته يمكن تفاديها&nbsp;&nbsp;تكنت",
+      "sources": [
+        {
+          "name": "تكنت",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UMkNrRGI4ckxKYUl5QTdEX1U5bzFhdkhma3FCNGh5YXRSdlFrNVV5V2JJSURJQ0lKWHJMRndqV1RMaVZBOGJiWThYZjJmZw?oc=5"
+        }
+      ],
+      "query": "التهاب الكبد B"
+    },
+    {
+      "id": "e0482a9d1805",
+      "title": "خبير: أكثر من 500 ألف موريتاني مصابون بالتهاب الكبد B ومعظمهم يجهلون إصابتهم - تكنت",
+      "published": "2026-12-18T04:34:56+00:00",
+      "summary": "خبير: أكثر من 500 ألف موريتاني مصابون بالتهاب الكبد B ومعظمهم يجهلون إصابتهم&nbsp;&nbsp;تكنت",
+      "sources": [
+        {
+          "name": "تكنت",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yb3pFMUNQc1hsdXBFZDJFREVsS0oxRFV4THpyUUtqSUVzVnRSNGxfeTdaMm9FVlZqX2ZXRG5GYXgzeUJ2c0txM3RBYm14Zw?oc=5"
+        }
+      ],
+      "query": "التهاب الكبد B"
+    },
+    {
+      "id": "5f3158516d68",
+      "title": "رئيس قسم الأورام في مستشفى باخ ماي يحدد الفئات التي تحتاج إلى فحص سرطان الكبد. - Vietnam.vn",
+      "published": "2026-12-18T02:10:35+00:00",
+      "summary": "رئيس قسم الأورام في مستشفى باخ ماي يحدد الفئات التي تحتاج إلى فحص سرطان الكبد.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUM2LWdKQ3JndUFFS3lUTU9FcUVSM1VtYUJ6M0xmX3VUbDQway1qSFBCYUhGYzVpcEd1S3VMc2hlMnFtOXM1cGZQNk5jRFlqTUxRQlVCNW9zRXp0ejJwNUc1VVVQeHFPMEthVkkyNVZnelR1cFByMDNUOVdObjJkcWRUU1ZKRUtIZDRqRWhGNlgzT0wwM182R2xHQi1pT29tLWt6ZnA2TVhnQjg?oc=5"
+        }
+      ],
+      "query": "التهاب الكبد B"
+    },
+    {
+      "id": "9ffaa03e1f34",
+      "title": "مرضى الكلى المزمنة .. 6 تطعيمات مهمة لا يجب إهمالها - مصادر نت",
+      "published": "2026-12-18T02:06:33+00:00",
+      "summary": "مرضى الكلى المزمنة .. 6 تطعيمات مهمة لا يجب إهمالها&nbsp;&nbsp;مصادر نت",
+      "sources": [
+        {
+          "name": "مصادر نت",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBhbDFzNDd1M28tM1RFSzRGd0dhY19weXlQQk5wc1JmT3Q3RmpGLXdtdFd3dFpodzBBTDVMem1zTWtJcmFnVzY0SnoxMkJUOE13UEFv?oc=5"
+        }
+      ],
+      "query": "التهاب الكبد B"
+    },
+    {
+      "id": "7e9986f7aef6",
+      "title": "ولد أبوه: أكثر من 500 ألف موريتاني مصابون بالتهاب الكبد B والغالبية لا تعلم بإصابتها - ar.taqadoumy.mr",
+      "published": "2026-12-16T12:33:39+00:00",
+      "summary": "ولد أبوه: أكثر من 500 ألف موريتاني مصابون بالتهاب الكبد B والغالبية لا تعلم بإصابتها&nbsp;&nbsp;ar.taqadoumy.mr",
+      "sources": [
+        {
+          "name": "ar.taqadoumy.mr",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2Z2U0OUJ0Y0tWeUpuQ2xSeWRMRnMzOFdIc1o5ZHkzUFJiSnEwRmh0dkp0anN3Y0NPeC1jRlQtbGpHeTFlTFNjQk9oZFBHNDg?oc=5"
+        }
+      ],
+      "query": "التهاب الكبد B"
+    },
+    {
+      "id": "6e70542b015b",
+      "title": "أسباب البراز الشاحب: دلائل من الكبد والمرارة والبنكرياس - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "أسباب البراز الشاحب: دلائل من الكبد والمرارة والبنكرياس&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNLVo3T0JTV0pSM1I1cHVSZ0xBTTRhNmtsa2pmUDlreTRYUjkxX0pzZXlIQTJEczUtVVNXdl9mVWdhbzB4Q3Y1ZnozVVJ6Y0dSdGpvSWtQMkFvT211UGM0cjNwdmtwR1g0MlE3MzdTdnUyZzFiNDJmbUdSaDc0eVR3eWVtY0ZiMEhPQ0xNRG5FaVA4SWY1bk95WGpobG5ldHhmaWNtOEZvcXRkaFVuVGZ2ektlMmJybElaOEM4VWZ0ek9MMU1nMld0MmtxMURobFZPQ2dvc21JUktwUEZSVTdCcDkwTlRBRVIyRTBfbzNQYlV4UlozcVNoNjUxVXA0NDd3RGxNeDNQT2xPbU5xT3hqUU5hT3gzcWs0Qk1Sbm9fTDNUZndpOVhGV016YWdCOGdDNXBCcjJNN2psamczbVUwZGFlTk5mWjhpcW9j?oc=5"
+        }
+      ],
+      "query": "التهاب الكبد B"
+    },
+    {
+      "id": "0103fd9f2e5c",
+      "title": "تراجع النشاط الفيروسي لالتهاب الكبد ب بعد تغيير علاج فيروس نقص المناعة - https://capsulah.com/",
+      "published": "2026-12-19T13:15:00+00:00",
+      "summary": "تراجع النشاط الفيروسي لالتهاب الكبد ب بعد تغيير علاج فيروس نقص المناعة&nbsp;&nbsp;https://capsulah.com/",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE54YUZiV001M01HMjIzTGZBZlZLd3NWRmlEVnVRSUl4VG5OQWY3ZVR1MXpid1d2bE1sRjE1TkNLb2pCUmpk?oc=5"
+        }
+      ],
+      "query": "التهاب الكبد B المزمن"
+    },
+    {
+      "id": "3a39697c4428",
+      "title": "الكشف المبكر باستخدام التكنولوجيا المتقدمة والمعايير الدولية: - Vietnam.vn",
+      "published": "2026-12-19T12:47:54+00:00",
+      "summary": "الكشف المبكر باستخدام التكنولوجيا المتقدمة والمعايير الدولية:&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNzNEMFM3MU91N3pJVHVjemd5YU1UQWItRGpXdTM4bnJoTEg3Rm1pR25WVHRzQVpVZEc3TWQ3Qk9EYTd6aVIyVnhkbXVMZTJQdG5hcUdEQjdfdWdWOUJpMmZRcnpaM21VbERPU1otamxrd2hIbWl1UmpJNFZmMzZuLXBjank?oc=5"
+        }
+      ],
+      "query": "التهاب الكبد C"
     }
   ]
 }

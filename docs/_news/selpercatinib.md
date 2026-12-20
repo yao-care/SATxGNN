@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Selpercatinib. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/selpercatinib/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Selpercatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Selpercatinib؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Selpercatinib</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>27 خبرًا</strong> عن <strong>Selpercatinib</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,137 @@ last_modified_at: 2026-12-09
 <p><a href="{{ '/drugs/selpercatinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (27)
+
+### [مطار مسقط الدولي يحتفي باليوم الوطني لدولة قطر الشقيقة - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم](https://news.google.com/rss/articles/CBMixgNBVV95cUxOVm83NkJrR29McGhZZEZJeXNfZzVkZzVVUXMxeDVxNWtVeGxYRjQ4X3FVbVBQWW5DSDlwYUdmWFdIa3FpNjJ5QUZleWhsdDMyN1IyMVFqOGhTR0JSMll0VHZobDRsZkk3bFJ2dkd0enlhb181b1E3YjFDYVYtUVRselBhRlRYZkxJbVREZS0xQlZIc0s0MTN4SkQtNVA0aE5ZcjQwcnA5dTVLTXNRWEdLZVZmdVVpWDRHem9CMkJRQkRVQjVkZzhiaXZTNXBwbUl3WF84ZDh1ZEs5emgxLTJqWWkzVUpRRWpQcGh0cEhSRFNEUndEZGE3d05QYVpjd3VpRTJac3Q3VXE2VzZjQmlNdERhSU91TllJWkdfR3ZiM2hxbFdUcXMzcGRBMnVnZXlUNWxyRHlzSGN5Um05UTVYOVEwc0xYcUJzdnhFRXp4MDNodkhRVEczY1kxdkdid0drUk4zV3dMVkFJRlBWMmFKSVZ5VHBtalBkWHMtNnlxcEFQcURlZ1V5NnFrcndveEM3MXE1QkJhMm1iM3JnMXNLUTdwWHExd2dwWS15VGJkc3otUk5XcV9ITEdGY3dOaHVFemxnSkNB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [Shabiba](https://news.google.com/rss/articles/CBMixgNBVV95cUxOVm83NkJrR29McGhZZEZJeXNfZzVkZzVVUXMxeDVxNWtVeGxYRjQ4X3FVbVBQWW5DSDlwYUdmWFdIa3FpNjJ5QUZleWhsdDMyN1IyMVFqOGhTR0JSMll0VHZobDRsZkk3bFJ2dkd0enlhb181b1E3YjFDYVYtUVRselBhRlRYZkxJbVREZS0xQlZIc0s0MTN4SkQtNVA0aE5ZcjQwcnA5dTVLTXNRWEdLZVZmdVVpWDRHem9CMkJRQkRVQjVkZzhiaXZTNXBwbUl3WF84ZDh1ZEs5emgxLTJqWWkzVUpRRWpQcGh0cEhSRFNEUndEZGE3d05QYVpjd3VpRTJac3Q3VXE2VzZjQmlNdERhSU91TllJWkdfR3ZiM2hxbFdUcXMzcGRBMnVnZXlUNWxyRHlzSGN5Um05UTVYOVEwc0xYcUJzdnhFRXp4MDNodkhRVEczY1kxdkdid0drUk4zV3dMVkFJRlBWMmFKSVZ5VHBtalBkWHMtNnlxcEFQcURlZ1V5NnFrcndveEM3MXE1QkJhMm1iM3JnMXNLUTdwWHExd2dwWS15VGJkc3otUk5XcV9ITEdGY3dOaHVFemxnSkNB?oc=5)
+
+---
+
+### [الأردن يدين استمرار اعتداءات ميليشيا الحوثي الإرهابية على المملكة العربية السعودية الشقيقة - رؤيا الإخباري](https://news.google.com/rss/articles/CBMizgVBVV95cUxNbTl2MjBHZmllT2FYaFgzYU9xWGdIZVBSZWxiLUU2M3dJcXRGZncxQmQ1SmtndG5neHRSUWhNbXpLY1YxQjV3S0xLd0RqWHA1UDc1Z2s4VDgzZTZwbkk0cWRSanBweTNoOEI5SFhlcEFSaXVhaHhMUnNacXFCNnlETGZPTEJ0eHFEanpYSldfUWMyWGNLbTQ1eDg1WVhWMkdhOU9OYnphVmtFbkRESHVabTZZTFpvSDFjTWpnN3dXUnRiNTc4ZFUwdkVLSmEwLU10dDY1QjN1Tno1RG84ZkVDeVVfQXIwaHphTlZ5UHVEbVoxTEVFREpwbGx0VFJvaUpzZ3dmMHdPR0pVbEN4UEFjd3I5VzgyNDZzMjNUaWtrYkQ0bmwzeWpBVHB1N1FyaGVUdlBpUE11cjlFWkxWLWh3M3ZkQXI0ZTRIeHdTZlJuX1dWVnpJcEpiYWc0RHRybC1tQ2JaQlNMMkdxNDY5aE1Uc1ZaUENsa2luUGJ2MlJJNjlrWjRBem5PMEhLX2dCNER5Rk5zWEIxT2dyZVc1ZHdxeEVYVW1MU3BUZUw2SDB5emx4dkFJVHA1eWdwTkFFOTR5ZTVqYWctT01lVlFpRm9nbEpwSWlQNU1GOTlvbE1KNmxncTF3cWRPZFc4T0VuTG5nWW0xTlNnbTgwdE9oaWx5UzgteGl5VkZKSVVMRU9sUEhnOXlIdnp3LUhBUjRyOFpiMU5QTTdDYWQweC1xckdKR2VjRS1lSDBTd3lucXkxTjlOQUNLNlhXV0k5c2NRaHp3WWc4M2QzbTVwd1QyTHh4QjlQbGxEMWVjdlFhZlZ0c0tsSXI3UEdRUEFLSmsweUJmU2pJVWJnMG1SbktldC04RGI3bE5idDJoaXlKeEJWNExJSXlQVnB3Wk8waUJDU1NQTTEzQ0VVSzNJdk1JWENLeDBlYmpIQV9oVkZTT3ZR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [رؤيا الإخباري](https://news.google.com/rss/articles/CBMizgVBVV95cUxNbTl2MjBHZmllT2FYaFgzYU9xWGdIZVBSZWxiLUU2M3dJcXRGZncxQmQ1SmtndG5neHRSUWhNbXpLY1YxQjV3S0xLd0RqWHA1UDc1Z2s4VDgzZTZwbkk0cWRSanBweTNoOEI5SFhlcEFSaXVhaHhMUnNacXFCNnlETGZPTEJ0eHFEanpYSldfUWMyWGNLbTQ1eDg1WVhWMkdhOU9OYnphVmtFbkRESHVabTZZTFpvSDFjTWpnN3dXUnRiNTc4ZFUwdkVLSmEwLU10dDY1QjN1Tno1RG84ZkVDeVVfQXIwaHphTlZ5UHVEbVoxTEVFREpwbGx0VFJvaUpzZ3dmMHdPR0pVbEN4UEFjd3I5VzgyNDZzMjNUaWtrYkQ0bmwzeWpBVHB1N1FyaGVUdlBpUE11cjlFWkxWLWh3M3ZkQXI0ZTRIeHdTZlJuX1dWVnpJcEpiYWc0RHRybC1tQ2JaQlNMMkdxNDY5aE1Uc1ZaUENsa2luUGJ2MlJJNjlrWjRBem5PMEhLX2dCNER5Rk5zWEIxT2dyZVc1ZHdxeEVYVW1MU3BUZUw2SDB5emx4dkFJVHA1eWdwTkFFOTR5ZTVqYWctT01lVlFpRm9nbEpwSWlQNU1GOTlvbE1KNmxncTF3cWRPZFc4T0VuTG5nWW0xTlNnbTgwdE9oaWx5UzgteGl5VkZKSVVMRU9sUEhnOXlIdnp3LUhBUjRyOFpiMU5QTTdDYWQweC1xckdKR2VjRS1lSDBTd3lucXkxTjlOQUNLNlhXV0k5c2NRaHp3WWc4M2QzbTVwd1QyTHh4QjlQbGxEMWVjdlFhZlZ0c0tsSXI3UEdRUEFLSmsweUJmU2pJVWJnMG1SbktldC04RGI3bE5idDJoaXlKeEJWNExJSXlQVnB3Wk8waUJDU1NQTTEzQ0VVSzNJdk1JWENLeDBlYmpIQV9oVkZTT3ZR?oc=5)
+
+---
+
+### [الأمير يتلقى برقيات تهنئة من قادة الدول الشقيقة والصديقة بمناسبة مرور 3 أعوام على تولي سموه مقاليد الحكم](https://news.google.com/rss/articles/CBMimAZBVV95cUxObWp1QTV5TzliMzBmdFhDOTVtMThWakEtOGpuV0JBNW1VM1I1NWMyZkc3N25tMzY5cEk1a0VFSFB3eHgyN1NIcGhCUVVObWFscnVvSW1CWWdXN2dfeDJEbWdjVktCRFZ4MGROMlFtYmM0SGtfMlJ0M3o2SW5aUXdnM3lVRGRBMnlZd1NSNm1Db3B2UnltQmYyWERJZFNEbXh4NUl0R2lFZGpLSXhiWFo4N3lDamJ6X1k1Q0VHY1poNmZkNkI0dDZWakg1UjdzTFFtMVJWeFA0Nk8xSWpoTUZQZUZVMlZuT1ZMZTRtTVFreURqUWllX0ZnS21UdjB1Qk1CZnhLajEwRmhiV2lOcVJZdWZFZFRUNHF0ZTVJRnRBcXBrc1pidjlmSGpqb19SOW5RWGdBZnN0ZUpYSUZBekZVMGEyQXp3WTRpNnBEd09TNHJrQTJEYTBENW5VTjJKb1JFMUstUDlWN1hoMmx3aXhpSEpGUmRaU3BRTVFScWtnXzVsX1lZZnFYMzRDRENpRVJOWEI4d2lod1cwWGs4aGlEaklvQnpHbHJBMEx0TWY1YnNaMDdpQk5TTWhhcTgzZ2VWSEI2UGFRV1p0SzhkSDUzZUhlOU1uWHhQcnFud180c3FSVFNGTU5ubERnQlFsTDV2aVNKVGhFU2R6RUlCSUxfWW9abmVnX0tlNTF4NGF1U0xVWTF4cTdPUkctTHhEdmVhS21ndUVpTTFhSERlcEhha2RpVi00T1VvaEVrUzdwYjVUbklGa0g1a3lBMVZZeTRmdW9CaDluaHdZM1lOMTVhM3hMOTh1Ml83cUxjZHhpdHZXb2lqVGh4VW1YaXZjZWpqWEloTWVrb0tITWY5UFlUWmN5LVNSOHhEM0J1elVtZHJUblFpRnM0YlZMNktPMF9MVmxIenJZa0ZJRDh6UGtycnNlQmRxWjFpLWhqVWtWRXRGSFMwa1NYLUpldnlRYW52d2UxdnZsc0xmT0NrbkJoRE9JeTlIejhPMERMLU9COW1oTWk5bUZYaTN4OEo1S1RpUldUeW43LTQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [السياسة](https://news.google.com/rss/articles/CBMimAZBVV95cUxObWp1QTV5TzliMzBmdFhDOTVtMThWakEtOGpuV0JBNW1VM1I1NWMyZkc3N25tMzY5cEk1a0VFSFB3eHgyN1NIcGhCUVVObWFscnVvSW1CWWdXN2dfeDJEbWdjVktCRFZ4MGROMlFtYmM0SGtfMlJ0M3o2SW5aUXdnM3lVRGRBMnlZd1NSNm1Db3B2UnltQmYyWERJZFNEbXh4NUl0R2lFZGpLSXhiWFo4N3lDamJ6X1k1Q0VHY1poNmZkNkI0dDZWakg1UjdzTFFtMVJWeFA0Nk8xSWpoTUZQZUZVMlZuT1ZMZTRtTVFreURqUWllX0ZnS21UdjB1Qk1CZnhLajEwRmhiV2lOcVJZdWZFZFRUNHF0ZTVJRnRBcXBrc1pidjlmSGpqb19SOW5RWGdBZnN0ZUpYSUZBekZVMGEyQXp3WTRpNnBEd09TNHJrQTJEYTBENW5VTjJKb1JFMUstUDlWN1hoMmx3aXhpSEpGUmRaU3BRTVFScWtnXzVsX1lZZnFYMzRDRENpRVJOWEI4d2lod1cwWGs4aGlEaklvQnpHbHJBMEx0TWY1YnNaMDdpQk5TTWhhcTgzZ2VWSEI2UGFRV1p0SzhkSDUzZUhlOU1uWHhQcnFud180c3FSVFNGTU5ubERnQlFsTDV2aVNKVGhFU2R6RUlCSUxfWW9abmVnX0tlNTF4NGF1U0xVWTF4cTdPUkctTHhEdmVhS21ndUVpTTFhSERlcEhha2RpVi00T1VvaEVrUzdwYjVUbklGa0g1a3lBMVZZeTRmdW9CaDluaHdZM1lOMTVhM3hMOTh1Ml83cUxjZHhpdHZXb2lqVGh4VW1YaXZjZWpqWEloTWVrb0tITWY5UFlUWmN5LVNSOHhEM0J1elVtZHJUblFpRnM0YlZMNktPMF9MVmxIenJZa0ZJRDh6UGtycnNlQmRxWjFpLWhqVWtWRXRGSFMwa1NYLUpldnlRYW52d2UxdnZsc0xmT0NrbkJoRE9JeTlIejhPMERMLU9COW1oTWk5bUZYaTN4OEo1S1RpUldUeW43LTQ?oc=5) · [جريدة القبس](https://news.google.com/rss/articles/CBMilwdBVV95cUxOTjlWaWZ4LU5FX200dzlYd1NWTldoekJWS29kYnU4b21GOVA2aGQ3R2t4X01pUUVBakFfZFBfUHhWTDJTMEIzNEZaMV9ud0xTTldPNDVRQkpDUTdlVEZLby1HWENGSVJIVFhGR3VZdUd2bjZXN3haSXpKUVo5Z19Pc0lsaXczLXpKVUlKdFJSMndoQ3pOSHhjZ2ZjdXpoWlR4bm1vSUx3d2ItTl9sR2E3OHRvRVlLQmZuTVlERWlXbHRfTDg4RW5YWng2YkN4OU1xUkZYMVRNLXVOUnhIcDVrS29PLTE4TFMtVFpWVVVjdTRyejU5VFNwN05Id3Z5aG5IOUMzS3g0eVZDOFptTjdieEhCXzlvZFZVeGZ3c0RtMmR3T1BxVjJON3Q3QmJzdVR3RGVqOWhSM2tnVjRVS3NnRFJVcDBIYjVua0tfYTBoRlR6VDVZMjYteGtqMV9FRklMdnY1dnA4NlFRNGRYck5hak11c0FsLTF6c3hwQ25CNTVjYm9CSXcwM21EV0NOTFRNRm8zQzhWbXJXcHFOSmItMHpoQlFFa0VRdXJBLTJra2laeWxwWGtqbzk5WTdyR2Y3YnplSk5mRWJmTGRPNzNWdUx0OFo5RXJZTXJrdEpoLTFTMWZqdmNtc3ZnQkNMZ0RHc3BXekxjTUFVQ3ZzWml1YURWN1pXTHBJVGpJN3VlLUZuUWFhOW81YnIzTG1Bc1ZwUHpWWDhkbzExdENHWlh0M1I3LWVXdk9XNnd3YS1ISmZQNWVhRF9NNlJoRFhvVTBibzdzUV9ESXBrZlJrUnNQVFNSR0JvTk9nb3BfNXFZalhvOUhuM0F2Q2ZkVXVsQlg1MHZMRFFLbjNWSVZqSDBTbXAxeUxuX1JJTHcwQzFISmpMTHBkd0VCaEh6R1FrM1VWbXBGZGNIS0VpemVSbldQc25DM0pjN01GLTJKeEtiRGNwZ0VjNXh1VDlxYThmLV9uWmF6bDdJQ05ScGNxc0lhWjl1bTJ0Q2FHRmlGcy1LY2NDTUVFSmkzeFh0U215V1I2R1JzOW92VEU4Wk00ZUJQakk3TGJSNzU5cTNteUdBOUZmY3BMZjl0MVdsQkI5aXY1eHMtWHBybTVZanItSEdXbHZ1V0tuYVIwVmR4NzJ0S1Btd3dLOXpVZHJzM2Q4dkRyV1pEazNsVV84VkZjazFURzdiVDBZNjhGVzNPYS1veE92eENFaTM0?oc=5)
+
+---
+
+### [لحظة غضب قتلت الشقيقة - بوابة الأهرام](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOeE51MXFVZ2hCVjhmYUt6bjNBWWExc2NfeDYyc0Nsb1NIZDBVMGh5YlNqQ05PSEdWM0NaVERhN01YNkRRVlhOV2swdDYyWldGaUR3VnlDZlpJNWotYjFEa2c1dXpiSjhxM3VpN2VtcTlGeHVDUHc5cXhRV3ZUS0FZSHhBMkFETndnVE1iNjFqY3JYU1U1aUJhY0hkeFZnT1kybS0wQkI4NGd3YVQ2RlU5bmZrR3BlT2JsdXAzRDN1YlpjaEVsWk9ENlZ4d1B1WUlRRTJxWU1BQ1dWYXJTOE1iYV85UjVGdlBwOTdKdmk0elhiSVQ4a2JCSWk1MzEyM0dobGNtZ2paaEd6Y04wd29DR1pEZmE0QVlRSmk1Tk5KNHZfY05JYXdITm5R?oc=5)
+
+2026-12-18 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOeE51MXFVZ2hCVjhmYUt6bjNBWWExc2NfeDYyc0Nsb1NIZDBVMGh5YlNqQ05PSEdWM0NaVERhN01YNkRRVlhOV2swdDYyWldGaUR3VnlDZlpJNWotYjFEa2c1dXpiSjhxM3VpN2VtcTlGeHVDUHc5cXhRV3ZUS0FZSHhBMkFETndnVE1iNjFqY3JYU1U1aUJhY0hkeFZnT1kybS0wQkI4NGd3YVQ2RlU5bmZrR3BlT2JsdXAzRDN1YlpjaEVsWk9ENlZ4d1B1WUlRRTJxWU1BQ1dWYXJTOE1iYV85UjVGdlBwOTdKdmk0elhiSVQ4a2JCSWk1MzEyM0dobGNtZ2paaEd6Y04wd29DR1pEZmE0QVlRSmk1Tk5KNHZfY05JYXdITm5R?oc=5)
+
+---
+
+### [167 أسرة يتيمة تقترب من بيت جديد: حجر الأساس لمشروع «الأسرة الشقيقة» في إسطنبول - نيو ترك بوست](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXllR1JMZkd3YS1LcEhfbVdqRDlRelJTdnBtZnhMS2VFcGJMX2R2VEttZVE2eUlJVU9RT2llZF95OEkwcWhvT3IxYk9EYmkwT1NpWUlvcFpsZUR0YUh2RkpJYWtlSFpzaXhMbXBlUzdBbXBnU0xuUnBSSTFhUjZadnJIV1NPMFktWXNLS19xemMyVy04TWktNnZsSlhHLS12MEZxMFJpakljcTJsOUZTbTYxQkZaYkpfd1E?oc=5)
+
+2026-12-18 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXllR1JMZkd3YS1LcEhfbVdqRDlRelJTdnBtZnhMS2VFcGJMX2R2VEttZVE2eUlJVU9RT2llZF95OEkwcWhvT3IxYk9EYmkwT1NpWUlvcFpsZUR0YUh2RkpJYWtlSFpzaXhMbXBlUzdBbXBnU0xuUnBSSTFhUjZadnJIV1NPMFktWXNLS19xemMyVy04TWktNnZsSlhHLS12MEZxMFJpakljcTJsOUZTbTYxQkZaYkpfd1E?oc=5)
+
+---
+
+### [رئيس مجلس النواب يهنئ رئيسي مجلسي النواب والشورى بمملكة البحرين الشقيقة بمناسبة العيد الوطني للمملكة](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81cWVjbUNseGpiZmVBYmhDSjdBdUFVMDRsNkxRc2Nwc21aMlF1cGVrQVV6U29SWmlZSVNTZTlrWlhyRGhxdWhiMDBPLU1SRk9Y?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [https://www.sabanew.net/](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81cWVjbUNseGpiZmVBYmhDSjdBdUFVMDRsNkxRc2Nwc21aMlF1cGVrQVV6U29SWmlZSVNTZTlrWlhyRGhxdWhiMDBPLU1SRk9Y?oc=5) · [الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBQZXFSa0duQlhfd0VjaTdraTNpdFBneDV0clJ1aURUOWVmNFd4dHI0THRqSWhIbmxqb3pTU1hsYnhwNkpnUWc?oc=5)
+
+---
+
+### [الأردن يؤكد تضامنه الكامل مع البحرين الشقيقة - وكالة عمان جو الاخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mYjBIUmRLcjMxbXJoUjZEY3RWdTJoM3JiZmo0Y0ZkSlJaMEV5OV85Vk9wdDhVNUFMbWVhd3JGSVd6THNwT0ZPV2pzNjYwNl82NUpTZg?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [وكالة عمان جو الاخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mYjBIUmRLcjMxbXJoUjZEY3RWdTJoM3JiZmo0Y0ZkSlJaMEV5OV85Vk9wdDhVNUFMbWVhd3JGSVd6THNwT0ZPV2pzNjYwNl82NUpTZg?oc=5)
+
+---
+
+### [جلالة الملك المعظم يبعث رسالة خطية إلى سمو ولي العهد رئيس مجلس الوزراء بالمملكة العربية السعودية الشقيقة - جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTFBFWXJSbzBsdHN4WEkzN3NoSTVjaTF2TmFUNWFfbzBJY3M0RkVhRVphcTVERU1mMmllRU9VN3hCemVwalcwX2w2bV9KbVV6Wi1ndkM5ZkZXdXhLR2dmWGgyNjc4QW1oSy10ckJwTFRabmdsQQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTFBFWXJSbzBsdHN4WEkzN3NoSTVjaTF2TmFUNWFfbzBJY3M0RkVhRVphcTVERU1mMmllRU9VN3hCemVwalcwX2w2bV9KbVV6Wi1ndkM5ZkZXdXhLR2dmWGgyNjc4QW1oSy10ckJwTFRabmdsQQ?oc=5)
+
+---
+
+### [جلالة الملك المعظم يتلقى برقيات تهنئة من قادة الدول الشقيقة والصديقة بمناسبة الأعياد الوطنية - جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTE9zQlhsUXlFdDRJbUZERVZyUXBvMTdsRnlsMWplaXpNQnNFc0xPOER5XzJlNXAyUXFYOGRQOGJWTm9ZTEJvVV9BZ1NQYTYtZmtWZW5CVUlaRzB6d19LczRSOVZhUGRFR3lia1FyQ29QT3NkZw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTE9zQlhsUXlFdDRJbUZERVZyUXBvMTdsRnlsMWplaXpNQnNFc0xPOER5XzJlNXAyUXFYOGRQOGJWTm9ZTEJvVV9BZ1NQYTYtZmtWZW5CVUlaRzB6d19LczRSOVZhUGRFR3lia1FyQ29QT3NkZw?oc=5)
+
+---
+
+### [فخامة الرئيس يؤكد حرص مصر على دعم المشروعات التنموية بدول حوض النيل الشقيقة](https://news.google.com/rss/articles/CBMi1wRBVV95cUxPZnZ2UGlTQkYtMU1FS3A5Nk9vVENndFVBRzJFUFhfVlB0eEtfSm5ldzdYUkNIMFVyMng4NUM1NHR0VDliX0MyeDRzd2lWZ1hHTkxDdHZYcm10aF9pOG1yTGNWa2lCQ3JxVDhGY2oyLUxSMUF4WnhvU3liYkhaQTMxNjE1Vzcza1hFYzVjMHBoT0YweDVTUXVsd25reGpCeF9YS080SW0yZWlhREd1bUtGcm1WMG9LNFhnSUdnX1dVRDFQejRGUTRaZ1ZHZnpReXVwdUc2a3I4NTdwclVLc1JzUTBJTkZlNUZVelBBcHBoSXFSWXlQekFoVFNLZGpXaXcycHByeTZfbFdEN19NU3FlNjMwMG0wbDU4V1lHM2RMQkl3WGhkWU5tNjRrRF9VeTRtczZWcmFxWktfeVYxTXRSTmFmZXYwQWR5UjhXZWRNcHhMTmJUX2RqUU5vSmNQNHZDdWpic2lRNW9RWEZDeWNwMnpzTDJyaXF5ZENfSUJMaG1HRnIzREZFRFRLbHFQMlg3bGpQcjVQYzdFS3JubTNUWXFtZjk1RlVRNGlKRXdnVHM0ZGh0amZzaEJvdVZFTEJqRXpheTFELS1BNTR4ZFotMV9JdU1haUhKeUpFQVU2cU1TWl9SdzZrZnZLc1QzM1lPVC1Lb3prcnBsSTl5RzhSZlJJM2dPUXlNaUNSMFA2M0JtT3lFclVqam1ubTNWcEVYaXZvSmI1U090NzRXVUFYbW5RczhvWGo5VFBXa3NhQ2RCcXF6ZGRUZ1NSTGJVWmNRb2FfVGVtbw?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [مبتدا](https://news.google.com/rss/articles/CBMi1wRBVV95cUxPZnZ2UGlTQkYtMU1FS3A5Nk9vVENndFVBRzJFUFhfVlB0eEtfSm5ldzdYUkNIMFVyMng4NUM1NHR0VDliX0MyeDRzd2lWZ1hHTkxDdHZYcm10aF9pOG1yTGNWa2lCQ3JxVDhGY2oyLUxSMUF4WnhvU3liYkhaQTMxNjE1Vzcza1hFYzVjMHBoT0YweDVTUXVsd25reGpCeF9YS080SW0yZWlhREd1bUtGcm1WMG9LNFhnSUdnX1dVRDFQejRGUTRaZ1ZHZnpReXVwdUc2a3I4NTdwclVLc1JzUTBJTkZlNUZVelBBcHBoSXFSWXlQekFoVFNLZGpXaXcycHByeTZfbFdEN19NU3FlNjMwMG0wbDU4V1lHM2RMQkl3WGhkWU5tNjRrRF9VeTRtczZWcmFxWktfeVYxTXRSTmFmZXYwQWR5UjhXZWRNcHhMTmJUX2RqUU5vSmNQNHZDdWpic2lRNW9RWEZDeWNwMnpzTDJyaXF5ZENfSUJMaG1HRnIzREZFRFRLbHFQMlg3bGpQcjVQYzdFS3JubTNUWXFtZjk1RlVRNGlKRXdnVHM0ZGh0amZzaEJvdVZFTEJqRXpheTFELS1BNTR4ZFotMV9JdU1haUhKeUpFQVU2cU1TWl9SdzZrZnZLc1QzM1lPVC1Lb3prcnBsSTl5RzhSZlJJM2dPUXlNaUNSMFA2M0JtT3lFclVqam1ubTNWcEVYaXZvSmI1U090NzRXVUFYbW5RczhvWGo5VFBXa3NhQ2RCcXF6ZGRUZ1NSTGJVWmNRb2FfVGVtbw?oc=5)
+
+---
+
+### [مستشار جلالة الملك لشؤون الاعلام يستقبل وفداً من سلطنة عمان الشقيقة ويشيد بأواصر العلاقات البحرينية العمانية](https://news.google.com/rss/articles/CBMiY0FVX3lxTE95dVJrXzdDUjF1dU03T0R0TU5GVS1kblY0OGFQMnRPSlM3WFdiTFkxSmd5S2c1SjJSTjRpTk9YRGk3T3dqQVFkMWdwYVRqZ1lqQXB6T3V0SjFCOS1sZTdyUmZGTQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [Alayam.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE95dVJrXzdDUjF1dU03T0R0TU5GVS1kblY0OGFQMnRPSlM3WFdiTFkxSmd5S2c1SjJSTjRpTk9YRGk3T3dqQVFkMWdwYVRqZ1lqQXB6T3V0SjFCOS1sZTdyUmZGTQ?oc=5)
+
+---
+
+### [مملكة البحرين تُدين بشدة تجدد الاعتداءات الإيرانية على المنشآت الحيوية في دولة الكويت الشقيقة](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBak9VdUg2TFB6aHpjX0JobFp5WXBvVk1RRWJfaGZNbjhWSTZVTFVXeXE3eHJ0ME1wcHB4cnBXcUg4QW5mX0liSEpyOA?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [sabanew.net](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBBak9VdUg2TFB6aHpjX0JobFp5WXBvVk1RRWJfaGZNbjhWSTZVTFVXeXE3eHJ0ME1wcHB4cnBXcUg4QW5mX0liSEpyOA?oc=5)
+
+---
+
+### [آميدي يؤكد أهمية تعزيز العلاقات الدبلوماسية مع الدول الشقيقة والصديقة - موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jUVBMN2N5NktYNnJHVUdDcGR4U1c4TjEwTlAzMEYyUzRseXdDTk9Val9QRjVBd1ptNHZldC0zVGxnQUZEZ3g5RGhaeGhtLWpk?oc=5)
+
+2026-12-15 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5jUVBMN2N5NktYNnJHVUdDcGR4U1c4TjEwTlAzMEYyUzRseXdDTk9Val9QRjVBd1ptNHZldC0zVGxnQUZEZ3g5RGhaeGhtLWpk?oc=5)
+
+---
 
 ### [محافظ الدرعية يستقبل سفير مملكة البحرين لدى المملكة العربية السعودية الشقيقة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
 

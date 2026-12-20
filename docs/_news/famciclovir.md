@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Famciclovir. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Famciclovir؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (7)
+
+### [السويد تدرج لقاح جدري الماء ضمن برنامج التطعيم الوطني للأطفال - موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rNHNLTVhRZzdfc1FWUHJzc21kb29Pd005SEhxbkdvX05rVC1zREZHTWxMQ3g0U3U0d01FSUR6STNZNVNFcTE5eWl2LU03dW9j?oc=5)
+
+2026-12-15 <span class="news-indication-tag">جدري الماء</span>
+
+<span class="news-basis">الصلة: “جدري الماء” → داعي الاستعمال المتوقع «جدري الماء (chickenpox)» (L5)</span>
+
+المصدر: [موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rNHNLTVhRZzdfc1FWUHJzc21kb29Pd005SEhxbkdvX05rVC1zREZHTWxMQ3g0U3U0d01FSUR6STNZNVNFcTE5eWl2LU03dW9j?oc=5)
+
+---
+
+### [دراسة أميركية لاختبار فاعلية "سيماغلوتايد" في علاج كوفيد طويل الأمد](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yQ1pzZ2ZyWTN5dHFUMU5kLV9qWUhNeGlFMDFubjQtcUlURnVPQjZadlp6dHlkb2tsUUNYMjJ1d3A5SWRQZlE?oc=5)
+
+2026-12-14 <span class="news-indication-tag">كوفيد طويل الأمد</span>
+
+<span class="news-basis">الصلة: “كوفيد طويل الأمد” → داعي الاستعمال المتوقع «sequela of COVID-19» (L5)</span>
+
+المصدر: [JO24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yQ1pzZ2ZyWTN5dHFUMU5kLV9qWUhNeGlFMDFubjQtcUlURnVPQjZadlp6dHlkb2tsUUNYMjJ1d3A5SWRQZlE?oc=5)
+
+---
 
 ### [نوفو نورديسك تختبر عقار «أوزمبيك» لعلاج أعراض كوفيد طويل الأمد - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE02VGE3Qk1nRTRiU3gzenBxVkJMWDBzczc3SFF1MkZERTRJN1Bmb0hOVTcySTZUOGdBRlBtbnVlbVREejhaam52dDFyNi1NbEh4MGc0?oc=5)
 
@@ -60,6 +80,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">الصلة: “كوفيد طويل الأمد” → داعي الاستعمال المتوقع «sequela of COVID-19» (L5)</span>
 
 المصدر: [جريدة الغد](https://news.google.com/rss/articles/CBMi_wRBVV95cUxNenJRUHU2RTdhSGExa1l3WmJGdDVjSnhISHJpOXZoeVhabUhSd2FwQWxmVTFrbk5nemNzcDdGcFpxcHQyWjRPejEwX1dXRHNCYm5MNnlGckxNOEptTUlxZzJlRFdkT0dfZnFrSVhFNnlTOTY5d2FEZzYwZkRHR3daS05VQ29EUWFhZHA2WFZKbGp1SDZwRWxwYU9hd2xLOUc0bHBUMWFuUEt5Um42Wk1tMlFpMnRCLTd3WmZzOHRxWG9HNFlhVFhuakVOZl9UTUdqWTFFQjNFalBqLWVFZzhZTVh1TFZtMzVMVi1KaXM1TkQxbUt0bV9pYTFQeE1UNTl6RFBGQVBmWnVQTEtTTW5tOGpXNjRQSENVaUtJQUZnWDVRZFczWnpWcGI4RjdVSE1NTGdpYU1fM0ROT0hWR0txdzM2WThkVFl5ZDByUXN0eU1OVnhQX1l1VmlUbHNOUHVmcVdjRjUySEtVekllS09lZE9NbnRpYy1fXzBpWEllM1pQdWVERFBscC1jLWEzWEJVQW13SnNPTXlmZ3JaSGs4RW90NW1WMHBLS0pNSWpyY1Z5RjdBTGJoaHJTWWxvREQ2QlpMZkhvWHNMVmE5OXQ1SXhjMk4zT01qcUxNbjIyNUZsM0ttM1YySmlmamFYZzh5aHBfd3VvckNyMTBHTHV0Y0hfa0RNX2dPVUZ3X0ZEX1dsd0xuNEVETTJUUmV3LUhzRUtQa2tHU2ZyZmxrWUlwdEcteHdsUW9UazE5YnVGZ2xJenNEazFoNzRXcGZlNmwzc0F1TFgwVE04TlM3UHlsOUh6dTFSMFJIM1ZNSFAzUTItU3YwVGFUdk1HWGNNQlk?oc=5)
+
+---
+
+### [هل يساعد أوزمبيك في علاج تشوش الذهن والإرهاق الناتجين عن كوفيد طويل الأمد؟ تفاصيل صادمة - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pa19sUlpETUJyTmxObnFic3psNldaZmE0YkU1cHFzZHRCbjh1am9CSE9LbHJvREljRUVzREdjby05bG00ekhZ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">كوفيد طويل الأمد</span>
+
+<span class="news-basis">الصلة: “كوفيد طويل الأمد” → داعي الاستعمال المتوقع «sequela of COVID-19» (L5)</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pa19sUlpETUJyTmxObnFic3psNldaZmE0YkU1cHFzZHRCbjh1am9CSE9LbHJvREljRUVzREdjby05bG00ekhZ?oc=5)
 
 ---
 

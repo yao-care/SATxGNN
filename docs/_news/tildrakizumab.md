@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Tildrakizumab. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/tildrakizumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-16
 ---
 
 # أخبار عن Tildrakizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Tildrakizumab؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Tildrakizumab</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Tildrakizumab</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-08
 <p><a href="{{ '/drugs/tildrakizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [جمعية أطباء العيون الشباب تنظم يومها العلمي الثاني حول اعتلال الشبكية السكري - وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">اعتلال الشبكية السكري</span>
+
+<span class="news-basis">الصلة: “اعتلال الشبكية السكري” → داعي الاستعمال المتوقع «اعتلال الشبكية السكري (diabetic retinopathy)» (L5)</span>
+
+المصدر: [وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
+
+---
 
 ### [حملة مجانية للكشف المبكر عن اعتلال الشبكية السكري في مركز الروضة بدمشق](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FZ21qOXRaNzhfN3JDQ1ZaeFdjWkRlcUxrOHIxU2NaTnViT0hxdUZGZjJtT0lfZjY5em1MM0xERlptRGU4eHc?oc=5)
 

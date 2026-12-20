@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Hymecromone. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/hymecromone/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Hymecromone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hymecromone؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/hymecromone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (16)
+
+### [لمرضى النقرس.. الممنوع والمسموح به من الطعام لصحة أفضل](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [فيتو](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
+
+---
+
+### [«الموت في السرير».. متلازمة نادرة تهدد مرضى السكري من النوع الأول أثناء النوم - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNC15SkNwbUh0TlZjTVljNTBaZmhveU5NM2poSWg5cVFyQjdfQmNfN1BuZXFkY0ExaXBfV05uVXl6R082dGQ0WVI1QUo0UTctV2JJcWExbzZfdEMxS3Y5UlFQdEU3M1NhcGVVdmZZQXJsQktEcURjMlhSR016YkVpWUkxOE9UQkxLNlZ1a2p0X2VCb3N6RkhiNmVuMHh0TGE5cElVTU54OFhJRTg?oc=5)
+
+2026-12-19 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNC15SkNwbUh0TlZjTVljNTBaZmhveU5NM2poSWg5cVFyQjdfQmNfN1BuZXFkY0ExaXBfV05uVXl6R082dGQ0WVI1QUo0UTctV2JJcWExbzZfdEMxS3Y5UlFQdEU3M1NhcGVVdmZZQXJsQktEcURjMlhSR016YkVpWUkxOE9UQkxLNlZ1a2p0X2VCb3N6RkhiNmVuMHh0TGE5cElVTU54OFhJRTg?oc=5)
+
+---
+
+### [«الموت في السرير».. متلازمة نادرة تهدد مرضى السكري من النوع الأول أثناء النوم - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeG1TcGVRSC1Vd3JqWTlQNU9LdkZ1dEpTX1ptcm4xVmdmRl9iUzFzTEtvWG9QR05PUkEyVzdtWEY5Tm92N3VFeWhTS09iaXZfbHluZE53bWtJcFA4R1BtekQ1V29RRWNDMHlUaE9EMWRVal83ekhfalpuTDM1VHdJSEhLZEdjU1VYS29zNGt1Y0prUVc3LWFJT2YyWTNlNE4zUFhTYUhwNFA3LTlLRFhJZE00UVRZUUoyQ0dSaXpnMDNfYXh3SmwxeWtJTnpEcmFpRVNVa04tSkJPdnR6SnRza2NteFR0Q1FPZUh2ajVpVnlRWncwMXRfeWxqOHlOZUs3RkpLRllwRWJLTzEwdnVJUVJZQzhzenIzMEtyY1hSbl9Pa1BfYWtXcTktanJndFNWZWJNcUlwUVZRTFdueC1GMjlBZXcwOGNDdS1yUldpaHIxSXhMWVFYd0hkX3U1TnFFZHZPLUluczBVZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeG1TcGVRSC1Vd3JqWTlQNU9LdkZ1dEpTX1ptcm4xVmdmRl9iUzFzTEtvWG9QR05PUkEyVzdtWEY5Tm92N3VFeWhTS09iaXZfbHluZE53bWtJcFA4R1BtekQ1V29RRWNDMHlUaE9EMWRVal83ekhfalpuTDM1VHdJSEhLZEdjU1VYS29zNGt1Y0prUVc3LWFJT2YyWTNlNE4zUFhTYUhwNFA3LTlLRFhJZE00UVRZUUoyQ0dSaXpnMDNfYXh3SmwxeWtJTnpEcmFpRVNVa04tSkJPdnR6SnRza2NteFR0Q1FPZUh2ajVpVnlRWncwMXRfeWxqOHlOZUs3RkpLRllwRWJLTzEwdnVJUVJZQzhzenIzMEtyY1hSbl9Pa1BfYWtXcTktanJndFNWZWJNcUlwUVZRTFdueC1GMjlBZXcwOGNDdS1yUldpaHIxSXhMWVFYd0hkX3U1TnFFZHZPLUluczBVZw?oc=5)
+
+---
+
+### [الصحة العالمية تصدر أول إرشادات لعلاج السكري من النوع الأول لدى البالغين - إقرأ نيوز](https://news.google.com/rss/articles/CBMizAJBVV95cUxPeHFUQlVKcTl6TVpNaEtHYkVTczlaLVl0c1Bmc1dma0hKS2N4UmlDUzNoTlRGZnh0UHNpSjMtNjhNQU9pTzRJS1RuM1pZMUZnWFJOaEprOVZGcG9tZHZxcmtWMFlHRWRHM1lXcjhrRW5EcFdJSUlfRE1iY1BtOWh2NzZXSGs5TlVveUdFSnZkbmFNUi13UnNsSGFfWE5ENUQ3bU5wSldlZGtWY3FyS0p4MVZBOGhaRXNUbV9VTEo1Vi1rNnJoSDRvb3pCaU9pOEd0bDc0UFZIc1UxN1kyQXBJUHR1QjBQVG1rWFN1aVlURkhzZk0yUnNSdDBHWmxMdFJSUFl3NWVnT3Q4bnJKUEZuQlA4OTJaOXFMWTc2QlVNTjFvUENTd0tnTHYxNElRQktKbzhSYlVIYnZtWFJFbUplS0xRRWdZRXZNMnJnRg?oc=5)
+
+2026-12-18 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMizAJBVV95cUxPeHFUQlVKcTl6TVpNaEtHYkVTczlaLVl0c1Bmc1dma0hKS2N4UmlDUzNoTlRGZnh0UHNpSjMtNjhNQU9pTzRJS1RuM1pZMUZnWFJOaEprOVZGcG9tZHZxcmtWMFlHRWRHM1lXcjhrRW5EcFdJSUlfRE1iY1BtOWh2NzZXSGs5TlVveUdFSnZkbmFNUi13UnNsSGFfWE5ENUQ3bU5wSldlZGtWY3FyS0p4MVZBOGhaRXNUbV9VTEo1Vi1rNnJoSDRvb3pCaU9pOEd0bDc0UFZIc1UxN1kyQXBJUHR1QjBQVG1rWFN1aVlURkhzZk0yUnNSdDBHWmxMdFJSUFl3NWVnT3Q4bnJKUEZuQlA4OTJaOXFMWTc2QlVNTjFvUENTd0tnTHYxNElRQktKbzhSYlVIYnZtWFJFbUplS0xRRWdZRXZNMnJnRg?oc=5)
+
+---
+
+### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة استخدام أدوية غير خاضعة للرقابة.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
+
+---
+
+### [افتتاح مركز للتربية العلاجية لفائدة الأطفال المصابين بداء السكري من النوع الأول بمراكش | Page 2858 | MAP - | MapNews](https://news.google.com/rss/articles/CBMiqwVBVV95cUxONDV6UDQ4OHpCN2dKRW40endpZnpaaEFBNV9GVl9Fb01NMzFoSnVLMGhVYnVTX3hsYUNpeUJnSGJBZGM0dUg0eGM4YnNpbVlyRzFKZjhGUlpPQTBBTUhqZlRXRnh0dEV0dVlJNkt1Yk9MbmVvbzJaTmUwemtwRzJaaEhrVGlqNEpjd1NlRGdfYXVYalFsangxenc0NUVyd0FBeElTOUhFSmFSMHpQUndtc1YxSTV1aV9EazVKYU1vUTd2dld1Z19SeWJZLVZqdXEzdFp5Rk8tOTdBZFBBanZaYXZPZ1NDdmk1b2VzQ244SDdDQk5Bd1pfeWFiemZSN3dJR0ItMXhTVjJNc1NwODBTNE01R2ltTE9adWJHYlR4eEtzYWdWOUZLRzBGV2Uyc20ySjM1YXVyc3lvVUZtTS1FWXhrRHFQWlI3U0F5dnpYU0ZqWWh2aEVjT2VheG1DbW5DLTlRNTEyUHVXeUVTSGNzaWl4VGswRTA1VzIxUEgtMC1HQ1JUSjNta095MFpIQkdDUGhmZlVUSlVCNjZFM1diZ211bTJtYW9TSVIxTWhOczdRUHFsdTVOS1M3VVNXOG5QenF2anFyeHFGR2xjbzV1WE1xSmJQWTlFOUd4dFVMRTVvSV95cWhieUtPWk9yOFdTX3NkNWJoWjhlR2F5UDI5X2JFamxDX3hkZTlyWFVKNktNcm5PSVhlTXhpZHNHSDNPZjQ2TWlUMUlXUXRqcHlreWFKZEpsdjUwMG52MVpSSmlMVzRabGV5cHBEMm9zSWhPdzlMa3NRT1FDTWlPNTcyME5XZk83RFQzbUFGOHBRQWd3X1VEeGtPbl9HZ0NldVNpbUpHcXA5dGFmeUl2cHlZbzJDWU1yb01WbkpCRWNyVDJwRVZRLWRHZDNtUQ?oc=5)
+
+2026-12-15 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [| MapNews](https://news.google.com/rss/articles/CBMiqwVBVV95cUxONDV6UDQ4OHpCN2dKRW40endpZnpaaEFBNV9GVl9Fb01NMzFoSnVLMGhVYnVTX3hsYUNpeUJnSGJBZGM0dUg0eGM4YnNpbVlyRzFKZjhGUlpPQTBBTUhqZlRXRnh0dEV0dVlJNkt1Yk9MbmVvbzJaTmUwemtwRzJaaEhrVGlqNEpjd1NlRGdfYXVYalFsangxenc0NUVyd0FBeElTOUhFSmFSMHpQUndtc1YxSTV1aV9EazVKYU1vUTd2dld1Z19SeWJZLVZqdXEzdFp5Rk8tOTdBZFBBanZaYXZPZ1NDdmk1b2VzQ244SDdDQk5Bd1pfeWFiemZSN3dJR0ItMXhTVjJNc1NwODBTNE01R2ltTE9adWJHYlR4eEtzYWdWOUZLRzBGV2Uyc20ySjM1YXVyc3lvVUZtTS1FWXhrRHFQWlI3U0F5dnpYU0ZqWWh2aEVjT2VheG1DbW5DLTlRNTEyUHVXeUVTSGNzaWl4VGswRTA1VzIxUEgtMC1HQ1JUSjNta095MFpIQkdDUGhmZlVUSlVCNjZFM1diZ211bTJtYW9TSVIxTWhOczdRUHFsdTVOS1M3VVNXOG5QenF2anFyeHFGR2xjbzV1WE1xSmJQWTlFOUd4dFVMRTVvSV95cWhieUtPWk9yOFdTX3NkNWJoWjhlR2F5UDI5X2JFamxDX3hkZTlyWFVKNktNcm5PSVhlTXhpZHNHSDNPZjQ2TWlUMUlXUXRqcHlreWFKZEpsdjUwMG52MVpSSmlMVzRabGV5cHBEMm9zSWhPdzlMa3NRT1FDTWlPNTcyME5XZk83RFQzbUFGOHBRQWd3X1VEeGtPbl9HZ0NldVNpbUpHcXA5dGFmeUl2cHlZbzJDWU1yb01WbkpCRWNyVDJwRVZRLWRHZDNtUQ?oc=5)
+
+---
+
+### [أعراض اعتلال الكلى السكري - صدى البلد](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jYmVxWU1rbEQwb0t0M3RCZTUwV3k2M3N3ZXg0aEFFZUszNHR0NU5uS1gzY1kxS2pydlVDWUFJQ2dHNm1meTBUSlZIWG10ek83cEE?oc=5)
+
+2026-12-12 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">اعتلال الكلى السكري</span>
+
+<span class="news-basis">الصلة: “اعتلال الكلى السكري” → داعي الاستعمال المتوقع «اعتلال الكلية السكري (diabetic nephropathy)» (L5)</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jYmVxWU1rbEQwb0t0M3RCZTUwV3k2M3N3ZXg0aEFFZUszNHR0NU5uS1gzY1kxS2pydlVDWUFJQ2dHNm1meTBUSlZIWG10ek83cEE?oc=5)
+
+---
+
+### [الصحة العالمية تطلق إرشادات جديدة لعلاج السكري من النوع الأول](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hckpSUFhpR0JVaTh1SkRUU2NfSU1Zdkg0NE1icC1fYjB0Z0JPU0l6dkZqNmRLSnp4VU8tMWFrbm4tVnpQYXVXcw?oc=5)
+
+2026-12-12 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [RojNews.News](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hckpSUFhpR0JVaTh1SkRUU2NfSU1Zdkg0NE1icC1fYjB0Z0JPU0l6dkZqNmRLSnp4VU8tMWFrbm4tVnpQYXVXcw?oc=5)
+
+---
 
 ### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة للعلاج الذاتي.](https://news.google.com/rss/articles/CBMimwFBVV95cUxORDRnVzFjWk9TZFdEZW9INHhPbE1JMkQ5bC0wc012NU0wbklrUGIwS3kzZ1J2eDVIcnlWR20zWUhCOVdsU1J3MkZqUDRJeFhDR2RyblBPYWNxVmZZT2dvWWhoYmk0ZGQ0MC1wYmZhSHFWTWtwbExOc3pCY3BqcVFPNjJyRjBFQjRSdnA4Ym9HRU1MdUtnc0I5NElrbw?oc=5)
 

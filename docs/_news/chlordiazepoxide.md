@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Chlordiazepoxide. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/chlordiazepoxide/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Chlordiazepoxide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Chlordiazepoxide؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Chlordiazepoxide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>Chlordiazepoxide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,77 @@ last_modified_at: 2026-12-14
 <p><a href="{{ '/drugs/chlordiazepoxide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (25)
+
+### [ملامسة العشب الأخضر يساعد على خفض ضغط الدم ويخفف القلق](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yMXZnV0ItaDJHU1R3WXJfdG9UUk9pX1Q0WXFFUzNOaVhiWmhHbGlpTFdaNkIzaVZlU2l0YXhTMDczWXlTd0FxX2xkU3FzUzQ5NXc?oc=5)
+
+2026-12-17 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://www.akhbaralyawm.com/](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yMXZnV0ItaDJHU1R3WXJfdG9UUk9pX1Q0WXFFUzNOaVhiWmhHbGlpTFdaNkIzaVZlU2l0YXhTMDczWXlTd0FxX2xkU3FzUzQ5NXc?oc=5)
+
+---
+
+### [العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">الاكتئاب</span> <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
+
+---
+
+### [متحور كورونا الجديد «بيرجو» يثير القلق.. هل تتراجع فاعلية المناعة السابقة أمامه؟ - مقالات نيوز -](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qRXB6d195UUh4amNvMDhMZWtKOHRjQUNaY0hCUmhZOFhuTFdGVkxQOENiOElUOGRmTkhtbXNPS28?oc=5)
+
+2026-12-16 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [مقالات نيوز -](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1qRXB6d195UUh4amNvMDhMZWtKOHRjQUNaY0hCUmhZOFhuTFdGVkxQOENiOElUOGRmTkhtbXNPS28?oc=5)
+
+---
+
+### [سلالات مقاومة للمضادات الحيوية تثير القلق في مزارع دواجن بريطانية - قناة ومنصة المشهد - أخبار العالم اليوم](https://news.google.com/rss/articles/CBMiywRBVV95cUxQaVFPNVlfcThsYjdaTGtJZUdKU0c2SjRGVWlIN0xBb3ViTExsOHNENDkxM3JfYzNDd2pxbTdYTUxsa2JqQ05lT2hEVjlpUzRSaUxuMVZWc3dHVWdSZmxPQzE0QmlkSG10QVY0aFU0cmk0Zy1iYnZGT2VXT2RqVTROSVNzRHVnTTE4WmVtODJrVDJ2QXhPbWF2T2lsLXo5bkE5QjE5VGRVTjhzTmZoSk1ET3F5cHBGektMZnd0TmFyWk5lZUJtQVBCMWFIa0NnU1FXdTR3cWdMN1p0Vi1uak1QT3BiMUNvR0xTMVRRLXBmUVpwaU5qcDBGRnFQbnVpSi1aQ0F4MFNyYjNPMXVlWHF2djJrR1BPRVhhRF8xdjhRQ1RjX1V0Rmc5cXQ0N3BxYlptclhHbnM0TG9qVUVoOE8zMUlHNVl2OFZaYV9KQUNNZTZyYnpYSVktNUVIUkVxYWMyLVRFTkE4ZFFobFpaMnFVOWljeFRwdE9vemwyOGk2XzJxQXZudGIxSnFhQWpjSmRsbUF5RnpHM2tfU1l3ai02M1pEUmxyOUdwd1B1RThrOUpZZDB0U21oM0tFX3ZfM1RkRUM1MXZFazZrM3RnSmotYnhLb2xXSmliV2JNbWlSYjUxRDY2aVUtMTJQR2E1cFRvNlNRVVl1dGlPcTI4NEpNSVdHTGVRdEd2M2ZUSGNGX1RmVG5QUE9WSjk1WU1TTHpBSkwzVlFLWnJ3SVNvdmJtdC1QYmVPMW1DdlBCNWs0S2RRRmh0TkE5NFY5RdIB0ARBVV95cUxQWXE3cng5c2xCWmJXZVc2anhjTTFzb25CUjgtM2pPT3lpYVE4b1lYVHlyNTNsMUpKME01SWtqMVcwX0tmSmdaWjRRMUEwSkNBdkxBa1F6N2ZrbE1ZQWZyVnUycU5haXpocmxoMDBFa3pkeGZ3Y0FWcmtSdUFkLWpzOENLMnFzX1pNQTRTMFdXSGlFMC1FeUY2LWhiNG1WbHplTTMyZUdweVZUZDNOMFR6anQwVzZPek5KbjFKWTBhXzZfeExtNU1MSTFGV0FyTDV3Xy1tNTV2MXZRSWktdlNsOWR4cW84SlJZdE5MTkFCMW0tZ3JfUHBWbzNvdXlLaGJBQjh0ZkFwMTJCdXRvVjZfMzB4UVNVc0ZsMDBrcWFnd3Y3R2xSVmIzYXJXakYwZFhERWhqMm9RakJ6dHhGR2ZyMDlXNG9VdmxtM21KQnYtMGJ3OHdRdHpuMmpKUl9KdVRqdmxDZVkwSEZybEFybmg5Q1N4WU1OcTVHNEtNNG91bXI3ajRIZE4yWTV6RkVWQTFIUmhPOHRsYjdpVW9mbEwwSjZfd3FkcFQwN2RxMFJZcTBmMEVGM05nNGdlWUkwOHhYQUVfZ0RVUE9pOEdRdm1ELWFGN3c1RzU3LUN2aGpQQk51bVhmQnBtbW1ZdXRjZ2Q4bFVPeWU0N1lkdGdKYW9EUmZyR0FNTzFfbS1XcmY4cTFrUUpfT1ktQl9kTkhENmgwZEJCVGFnVXJ3ZkE5dFRNcnBmc1lId2ZrdEVoeUVPQ2dYcWNHSk9NQS04Y3hFWUJT?oc=5)
+
+2026-12-16 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [قناة ومنصة المشهد - أخبار العالم اليوم](https://news.google.com/rss/articles/CBMiywRBVV95cUxQaVFPNVlfcThsYjdaTGtJZUdKU0c2SjRGVWlIN0xBb3ViTExsOHNENDkxM3JfYzNDd2pxbTdYTUxsa2JqQ05lT2hEVjlpUzRSaUxuMVZWc3dHVWdSZmxPQzE0QmlkSG10QVY0aFU0cmk0Zy1iYnZGT2VXT2RqVTROSVNzRHVnTTE4WmVtODJrVDJ2QXhPbWF2T2lsLXo5bkE5QjE5VGRVTjhzTmZoSk1ET3F5cHBGektMZnd0TmFyWk5lZUJtQVBCMWFIa0NnU1FXdTR3cWdMN1p0Vi1uak1QT3BiMUNvR0xTMVRRLXBmUVpwaU5qcDBGRnFQbnVpSi1aQ0F4MFNyYjNPMXVlWHF2djJrR1BPRVhhRF8xdjhRQ1RjX1V0Rmc5cXQ0N3BxYlptclhHbnM0TG9qVUVoOE8zMUlHNVl2OFZaYV9KQUNNZTZyYnpYSVktNUVIUkVxYWMyLVRFTkE4ZFFobFpaMnFVOWljeFRwdE9vemwyOGk2XzJxQXZudGIxSnFhQWpjSmRsbUF5RnpHM2tfU1l3ai02M1pEUmxyOUdwd1B1RThrOUpZZDB0U21oM0tFX3ZfM1RkRUM1MXZFazZrM3RnSmotYnhLb2xXSmliV2JNbWlSYjUxRDY2aVUtMTJQR2E1cFRvNlNRVVl1dGlPcTI4NEpNSVdHTGVRdEd2M2ZUSGNGX1RmVG5QUE9WSjk1WU1TTHpBSkwzVlFLWnJ3SVNvdmJtdC1QYmVPMW1DdlBCNWs0S2RRRmh0TkE5NFY5RdIB0ARBVV95cUxQWXE3cng5c2xCWmJXZVc2anhjTTFzb25CUjgtM2pPT3lpYVE4b1lYVHlyNTNsMUpKME01SWtqMVcwX0tmSmdaWjRRMUEwSkNBdkxBa1F6N2ZrbE1ZQWZyVnUycU5haXpocmxoMDBFa3pkeGZ3Y0FWcmtSdUFkLWpzOENLMnFzX1pNQTRTMFdXSGlFMC1FeUY2LWhiNG1WbHplTTMyZUdweVZUZDNOMFR6anQwVzZPek5KbjFKWTBhXzZfeExtNU1MSTFGV0FyTDV3Xy1tNTV2MXZRSWktdlNsOWR4cW84SlJZdE5MTkFCMW0tZ3JfUHBWbzNvdXlLaGJBQjh0ZkFwMTJCdXRvVjZfMzB4UVNVc0ZsMDBrcWFnd3Y3R2xSVmIzYXJXakYwZFhERWhqMm9RakJ6dHhGR2ZyMDlXNG9VdmxtM21KQnYtMGJ3OHdRdHpuMmpKUl9KdVRqdmxDZVkwSEZybEFybmg5Q1N4WU1OcTVHNEtNNG91bXI3ajRIZE4yWTV6RkVWQTFIUmhPOHRsYjdpVW9mbEwwSjZfd3FkcFQwN2RxMFJZcTBmMEVGM05nNGdlWUkwOHhYQUVfZ0RVUE9pOEdRdm1ELWFGN3c1RzU3LUN2aGpQQk51bVhmQnBtbW1ZdXRjZ2Q4bFVPeWU0N1lkdGdKYW9EUmZyR0FNTzFfbS1XcmY4cTFrUUpfT1ktQl9kTkhENmgwZEJCVGFnVXJ3ZkE5dFRNcnBmc1lId2ZrdEVoeUVPQ2dYcWNHSk9NQS04Y3hFWUJT?oc=5)
+
+---
+
+### [سلالات مقاومة للمضادات الحيوية تثير القلق في مزارع دواجن بريطانية - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3Mmdtbms5Ujh3dU4ta2NwbFQ2MTNnclRIWjVRNHhWSWhPdWc2UUlSdWd1LWRNeEpmdFlhLUY0ZFlRWmRaLXRrRC1tSWVNMjVfTU4w?oc=5)
+
+2026-12-16 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3Mmdtbms5Ujh3dU4ta2NwbFQ2MTNnclRIWjVRNHhWSWhPdWc2UUlSdWd1LWRNeEpmdFlhLUY0ZFlRWmRaLXRrRC1tSWVNMjVfTU4w?oc=5)
+
+---
+
+### [استمرار الخوف بعد زوال الخطر.. دراسة تكشف اختلافات في النشاط العصبي للدماغ لدى مرضى القلق](https://news.google.com/rss/articles/CBMiREFVX3lxTFBuLWFsdElqUWpNcWN2Yi1FVmM5WmpIQ091QjhxZU82YTBYQzBoaEdYdVF5VUxmOW9lT2l5WmV0R1pPeWFm?oc=5)
+
+2026-12-15 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTFBuLWFsdElqUWpNcWN2Yi1FVmM5WmpIQ091QjhxZU82YTBYQzBoaEdYdVF5VUxmOW9lT2l5WmV0R1pPeWFm?oc=5)
+
+---
+
+### [أعراض الزكام تثير القلق.. حمضي يكشف للمغاربة أسباب انتشار الفيروسات التنفسية](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOS3hSTlh4M0djQ2RCQUltaVRVamdWZ0tzX1ItSTBnUlhrTy14QlYxMUVPY1h2ZnlwdXpCQ1BVdnBfUUlsVHdUU0VxQnh5amNwa2F3NjlnM3pqRm5VNk14SjBid3lKTmlqOVdNNGR3YlZCVTRVQjJIV0NyS2dpSkJZWE1sQ2k2Mmw4eW8yUzBuTkZyLXp5cm92azFIN2xuZm1PQUxhSUs2Sm40c3JjQ1c4NmQ2SnVzSnJjU21tQzd0bG5OMDc5UWxWLTdKcUJfRWJSdVdjRWNIN2hJaGJ6U1gxV0tTbHEwUkY2VVRWdjNZLVhseUpuc3BzTC1kUEdaWU5VSXB3TUtVSGwwN3VTMnFnck41MUctczIyTVBZYjZNX2FnX05xMHNIWnZfZ2Y4c2w4MTlFUkdYVXJIcFJVRWFNZnA5UjVMM21ka0pEY0dhMkpZa1RPYm04S05JWXgzZFV0?oc=5)
+
+2026-12-15 <span class="news-indication-tag">القلق</span> <span class="news-indication-tag">الزكام</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [LeSiteinfo.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOS3hSTlh4M0djQ2RCQUltaVRVamdWZ0tzX1ItSTBnUlhrTy14QlYxMUVPY1h2ZnlwdXpCQ1BVdnBfUUlsVHdUU0VxQnh5amNwa2F3NjlnM3pqRm5VNk14SjBid3lKTmlqOVdNNGR3YlZCVTRVQjJIV0NyS2dpSkJZWE1sQ2k2Mmw4eW8yUzBuTkZyLXp5cm92azFIN2xuZm1PQUxhSUs2Sm40c3JjQ1c4NmQ2SnVzSnJjU21tQzd0bG5OMDc5UWxWLTdKcUJfRWJSdVdjRWNIN2hJaGJ6U1gxV0tTbHEwUkY2VVRWdjNZLVhseUpuc3BzTC1kUEdaWU5VSXB3TUtVSGwwN3VTMnFnck41MUctczIyTVBZYjZNX2FnX05xMHNIWnZfZ2Y4c2w4MTlFUkdYVXJIcFJVRWFNZnA5UjVMM21ka0pEY0dhMkpZa1RPYm04S05JWXgzZFV0?oc=5)
+
+---
 
 ### [ليس كورونا ولا الإنفلونزا.. فيروس يثير القلق في بريطانيا - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BNVlQdDBhY0RLdVZSa2pMenJ2VE0wakFrdEpidWxuUGQ1WlY5ZlZqSFoyZnQ3bFh6RElScmJQUDY4WklvR1RvSWF5ai1CYUdWcHNR?oc=5)
 
@@ -61,16 +131,6 @@ last_modified_at: 2026-12-14
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiygJBVV95cUxPRkxUQlBEUjVfaWJ5ZnFGYUEyUXJIZzhKRHI0QUMyYWlZMGhnbU12amZrM19fTVVoeEpVbnhNNFNjcElTRW9hR3o0RzJJTWIxTnRMU1V0bzYyQmEyTFgxRlhBWl9PekNVZXpOWnplTGU4VUgzZlJKSThITzVOMEVhRk1XRWl0dmNDSW1JeW9MbkthM040SExtMElMcUdmVWMyRkc4MG1ZZ2hFX3luV2xWU3EtdDBkN1Y2V21LZXpXdWVnZzlJaTV5a1FiZzc1N1VtQ3FlVWhuVnYwQi0zdnZJQkxZSVFTZXZzQm1MeTFuRTRsVVZEUHhucEZUT19FbXR1TjdWN0U0aUxHaEpZZkc2MGRuV0djcUN6T29FOG54N2xjdDhrTnpCZnBBdzZmZnlEb21jSV9WRGMwRDBTV0RNNlctUU9PbFVhMUE?oc=5)
-
----
-
-### [العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
-
-2026-12-10 <span class="news-indication-tag">الاكتئاب</span> <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
 
 ---
 
@@ -121,6 +181,16 @@ last_modified_at: 2026-12-14
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KNnhXTjJiQjk0eVlTZWEyUGU5Uk1CblQ0WWFDclRxZUhjT3N2VVBhYnp4c2tDcFBpSURkSFhhNjVESnNqb0Zj?oc=5)
+
+---
+
+### [دراسة في مستشفيين أردنيين تكشف العلاقة بين القلق والقولون العصبي.. نتائج لافتة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51X3VTbWtQN0NyMWtXX1J1TUxSdXh5S3JtbXp4QkgycEZ6TkVfVERNZXRMQlFaN0hUZW5sMXMyZkRFelVDaWlxc1czdHdvSl9WMXo4?oc=5)
+
+2026-12-09 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51X3VTbWtQN0NyMWtXX1J1TUxSdXh5S3JtbXp4QkgycEZ6TkVfVERNZXRMQlFaN0hUZW5sMXMyZkRFelVDaWlxc1czdHdvSl9WMXo4?oc=5)
 
 ---
 

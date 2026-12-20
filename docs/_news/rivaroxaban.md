@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Rivaroxaban. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/rivaroxaban/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Rivaroxaban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivaroxaban؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Rivaroxaban</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Rivaroxaban</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/rivaroxaban/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (13)
+
+### [لمرضى النقرس.. الممنوع والمسموح به من الطعام لصحة أفضل](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [فيتو](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
+
+---
+
+### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة استخدام أدوية غير خاضعة للرقابة.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
+
+---
+
+### [ابتكار جهود الوقاية من عدوى فيروس نقص المناعة البشرية في المجتمع.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
+
+2026-12-17 <span class="news-indication-tag">عدوى فيروس نقص المناعة البشرية</span>
+
+<span class="news-basis">الصلة: “عدوى فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
+
+---
 
 ### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة للعلاج الذاتي.](https://news.google.com/rss/articles/CBMimwFBVV95cUxORDRnVzFjWk9TZFdEZW9INHhPbE1JMkQ5bC0wc012NU0wbklrUGIwS3kzZ1J2eDVIcnlWR20zWUhCOVdsU1J3MkZqUDRJeFhDR2RyblBPYWNxVmZZT2dvWWhoYmk0ZGQ0MC1wYmZhSHFWTWtwbExOc3pCY3BqcVFPNjJyRjBFQjRSdnA4Ym9HRU1MdUtnc0I5NElrbw?oc=5)
 
@@ -55,6 +85,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">الصلة: “التهاب المفاصل الروماتويدي” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
 
 المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+---
+
+### [هل تعاني من الروماتويد؟.. نصائح تساعدك على تحسين الحركة](https://news.google.com/rss/articles/CBMi4ANBVV95cUxOMjVsUjhMczloeFBBZWV4dV85UGlOU3JEUEtIOW9FZHpvb2J4dDZocXl2aXI0QmZ0UVRLRllyVk9kNkJGVHZtMDNsU0g0SFphY2FDTDFhQ0M0MktFTG9oeF8tOUdnUG1ucTlnT2Fvcm1JNUtBRlRlYlVjci10ZUd6M18yc2RyLVNCcXNFWTRxaHhHandRS3ZvWWZqYTFIN1FqRmJTX3RRcmVWM0wtenpsN1R6U1h4Q1JNOWlYc213OThZaUlxbTlBeE1EX25BZVJHaDRoc1hCM0VDNWlFdW1GMnFJckNTMW5VYzRyaDRlQnQ5bS1NaFR5Vmw1MEk2Y19sbjJvcVN1YUpNTWlEQ042bkJsNkVNQWU1RVRRWTNEenVmVFRLNllqTndlcEVRb0phV1BJdVBkUnBWbnFjdVR5eXNnYnJiU1J5QTdhZXJFTlppbHFYcEFUOGNRWGE2OTAyNXBXemRPeHFleTlnaUtoQ2sza1NmcU9oQldZMEN1RjdoR1BGbkw1a1lIY2o4UTRrM1JKY0Q4S2Qxb3BCNHcwcW13OEVPR29kRkNNaXA5ZFNUcUxHSlFoR0VIc3Y1MzBzMlNJOGRtWVhMOHRPUVRhZ0tRVGctSmZGb2czZnBaZ0nSAeYDQVVfeXFMT0JoNHg5Wl9mWG0yODNFcVZqcWRQR0toRGI1UUpDRjZoblUwYWlDcDV6NFlkMVZLLU93bFp2X3hCT01DOEExaGJLSjNvNklwV1VobmVqYVhmM1pzNXRIdVpFaDZrWGNkMHVBTUxNX0pyZlA4ZVVYdWhrdEctSzVwNHJLMnc3THdROWMxUE9CTEE3ZFp2d0UxNVRaUFJtdkpodFgyeDd6RU1XVVVXM1lRZkpTZXczenZJd3VTUTd5c1pWTjFaSG1JdlQ5d2ZsN2ZvWlZLcHUza3lXR0RlY3FhYVZndk8zVmpGdzdiNjF0dmxFNTFUUUFLRXpFVnNPTVBuNG9GTWdLM2dpVU9iSlN5aEdQQ1M3TWJwNkM0bmhBRHNFVkkxV3BVeHRDSExpa2lMSHlqOTlrSm9oMHhpZHE1NzRCZ0ZuWUU3QjJsLWRLNGVTSkxuUlYtOUYzdk9zMjk1MVVCbGlnRnk1eDdhTVFURlVkQTRxaFk4NDFUOVFFSFJhOExKaV9NNUpsN2pTZzEwa3NoZC1fUTVkVzlLOXpyN1dYWVhwczZCNGRNRWVCRXRqczRRVDBuRWxDY3o0bzY0Q1BCZmdfYVFpSlh6WTBwT0VoQXdCdThEY1NyMzFZQmxaaGthVlJB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">الروماتويد</span>
+
+<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
+
+المصدر: [Masrawy](https://news.google.com/rss/articles/CBMi4ANBVV95cUxOMjVsUjhMczloeFBBZWV4dV85UGlOU3JEUEtIOW9FZHpvb2J4dDZocXl2aXI0QmZ0UVRLRllyVk9kNkJGVHZtMDNsU0g0SFphY2FDTDFhQ0M0MktFTG9oeF8tOUdnUG1ucTlnT2Fvcm1JNUtBRlRlYlVjci10ZUd6M18yc2RyLVNCcXNFWTRxaHhHandRS3ZvWWZqYTFIN1FqRmJTX3RRcmVWM0wtenpsN1R6U1h4Q1JNOWlYc213OThZaUlxbTlBeE1EX25BZVJHaDRoc1hCM0VDNWlFdW1GMnFJckNTMW5VYzRyaDRlQnQ5bS1NaFR5Vmw1MEk2Y19sbjJvcVN1YUpNTWlEQ042bkJsNkVNQWU1RVRRWTNEenVmVFRLNllqTndlcEVRb0phV1BJdVBkUnBWbnFjdVR5eXNnYnJiU1J5QTdhZXJFTlppbHFYcEFUOGNRWGE2OTAyNXBXemRPeHFleTlnaUtoQ2sza1NmcU9oQldZMEN1RjdoR1BGbkw1a1lIY2o4UTRrM1JKY0Q4S2Qxb3BCNHcwcW13OEVPR29kRkNNaXA5ZFNUcUxHSlFoR0VIc3Y1MzBzMlNJOGRtWVhMOHRPUVRhZ0tRVGctSmZGb2czZnBaZ0nSAeYDQVVfeXFMT0JoNHg5Wl9mWG0yODNFcVZqcWRQR0toRGI1UUpDRjZoblUwYWlDcDV6NFlkMVZLLU93bFp2X3hCT01DOEExaGJLSjNvNklwV1VobmVqYVhmM1pzNXRIdVpFaDZrWGNkMHVBTUxNX0pyZlA4ZVVYdWhrdEctSzVwNHJLMnc3THdROWMxUE9CTEE3ZFp2d0UxNVRaUFJtdkpodFgyeDd6RU1XVVVXM1lRZkpTZXczenZJd3VTUTd5c1pWTjFaSG1JdlQ5d2ZsN2ZvWlZLcHUza3lXR0RlY3FhYVZndk8zVmpGdzdiNjF0dmxFNTFUUUFLRXpFVnNPTVBuNG9GTWdLM2dpVU9iSlN5aEdQQ1M3TWJwNkM0bmhBRHNFVkkxV3BVeHRDSExpa2lMSHlqOTlrSm9oMHhpZHE1NzRCZ0ZuWUU3QjJsLWRLNGVTSkxuUlYtOUYzdk9zMjk1MVVCbGlnRnk1eDdhTVFURlVkQTRxaFk4NDFUOVFFSFJhOExKaV9NNUpsN2pTZzEwa3NoZC1fUTVkVzlLOXpyN1dYWVhwczZCNGRNRWVCRXRqczRRVDBuRWxDY3o0bzY0Q1BCZmdfYVFpSlh6WTBwT0VoQXdCdThEY1NyMzFZQmxaaGthVlJB?oc=5)
 
 ---
 

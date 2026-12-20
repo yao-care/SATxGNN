@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Daptomycin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Daptomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Daptomycin؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Daptomycin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Daptomycin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/daptomycin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (15)
+
+### [لمرضى النقرس.. الممنوع والمسموح به من الطعام لصحة أفضل](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
+
+2026-12-19 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [فيتو](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
+
+---
+
+### [أمل جديد لمرضى خشونة المفاصل.. مركب دوائي يحمي الغضاريف - جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxONTdoR0JHbWpBOVRvR3RWXzhZSXVkZU5MTHFtYkY3SlNOTFNfcTVYTG5HdWRWSVZvUTdKQzFyUWlEczZJemdxdFpZbWJULVpTb1hQS0N6Rl85OG5mcnBnTUdvMlZ0US1INGR1bGRzNi1ET0dlaFVvQ1d0UWFWSXcwUVZNQjRzUXQ5VXYzMTJRcFBxd1Q1bENHQlA0dk0wdGJRMDRvdDRWaVpJbTFtOFEybkJqQ0NGcGUzVTM2ZW14SGhJNjVuT1A5blk4cTRUM2JUNFhQNzNhTjR0ckJWdVRrbWRveDdPSUM5b1ZBZU0tbDRsbXloWEU2cjEtUWk3akhZTTlkVU5lTzdaX25NQjY2TFdzb1Fxa2d0d1VFRnZxRjBYYk0takRwMlBUOVBlUFc1dTVQSnRwWEFtUU5JdDZUc1Qzbi0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxONTdoR0JHbWpBOVRvR3RWXzhZSXVkZU5MTHFtYkY3SlNOTFNfcTVYTG5HdWRWSVZvUTdKQzFyUWlEczZJemdxdFpZbWJULVpTb1hQS0N6Rl85OG5mcnBnTUdvMlZ0US1INGR1bGRzNi1ET0dlaFVvQ1d0UWFWSXcwUVZNQjRzUXQ5VXYzMTJRcFBxd1Q1bENHQlA0dk0wdGJRMDRvdDRWaVpJbTFtOFEybkJqQ0NGcGUzVTM2ZW14SGhJNjVuT1A5blk4cTRUM2JUNFhQNzNhTjR0ckJWdVRrbWRveDdPSUM5b1ZBZU0tbDRsbXloWEU2cjEtUWk3akhZTTlkVU5lTzdaX25NQjY2TFdzb1Fxa2d0d1VFRnZxRjBYYk0takRwMlBUOVBlUFc1dTVQSnRwWEFtUU5JdDZUc1Qzbi0?oc=5)
+
+---
+
+### [دواء تجريبي يفتح آفاقاً جديدة للحد من تآكل الغضاريف وعلاج خشونة المفاصل](https://news.google.com/rss/articles/CBMi9ANBVV95cUxOYnhMbi1CNlZYbThULXlpYm1zeHdQdE13YWQyOE52dlkxWXp2dGo0cGRiZ3dobVJwcVFYYlhvZVVJSGlVbnAxSmMzWHo1dTZieXlhLS05cDhsNllkRm9DR2FacEcwTHpPSFJVMWI5YXhQSG5NazVrc2c5eHpIaTJiVlJfN3ZLdkpPTHdxMERHZG5oUlVmZ0VJbzV4Z1dvTUtMZF84bWtudnN1Ukt5ajBGcTZPd0hSaDZ5MU9QWFc2NW9UbU5yMTJsamswZk1Ya1RHcXV2WTdRNmZYQVhjNW5ueGl1Sjg1aGIwVGFIbExLSXpqaXZlTHNIM2VqeEJHajVkR1dzeVAyYUh5bFNkMktwZHo1b3VWZnRjQVN6SkdYcllGTGFCUndCMjdqQjNpeWV1bTJYQmtDQ2hwUDVNb2dqcmg3MHAybEVTT3lyUzJoRjdjN1ExR1dPMEh0MWxGX2lVZ3lCek9OUUsxYVJSaVBYNC1pdm5aMGVoNV85YVVaWUJSR3ozWUxoMW9GeUMtSjZXRmg2dGFjbkpySFVXYUdEN1hrNmRyMDlCMWV4WkdkdVpHcEc4eldIMDZ0WjlDOHhFckFfVlByVkJXM2YzSEpqN1R6UUc2ZTNSUnRLanRiaFBSdUZlbU5PWFkzUFVxbnZIRThUcw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [المعلومة](https://news.google.com/rss/articles/CBMi9ANBVV95cUxOYnhMbi1CNlZYbThULXlpYm1zeHdQdE13YWQyOE52dlkxWXp2dGo0cGRiZ3dobVJwcVFYYlhvZVVJSGlVbnAxSmMzWHo1dTZieXlhLS05cDhsNllkRm9DR2FacEcwTHpPSFJVMWI5YXhQSG5NazVrc2c5eHpIaTJiVlJfN3ZLdkpPTHdxMERHZG5oUlVmZ0VJbzV4Z1dvTUtMZF84bWtudnN1Ukt5ajBGcTZPd0hSaDZ5MU9QWFc2NW9UbU5yMTJsamswZk1Ya1RHcXV2WTdRNmZYQVhjNW5ueGl1Sjg1aGIwVGFIbExLSXpqaXZlTHNIM2VqeEJHajVkR1dzeVAyYUh5bFNkMktwZHo1b3VWZnRjQVN6SkdYcllGTGFCUndCMjdqQjNpeWV1bTJYQmtDQ2hwUDVNb2dqcmg3MHAybEVTT3lyUzJoRjdjN1ExR1dPMEh0MWxGX2lVZ3lCek9OUUsxYVJSaVBYNC1pdm5aMGVoNV85YVVaWUJSR3ozWUxoMW9GeUMtSjZXRmg2dGFjbkpySFVXYUdEN1hrNmRyMDlCMWV4WkdkdVpHcEc4eldIMDZ0WjlDOHhFckFfVlByVkJXM2YzSEpqN1R6UUc2ZTNSUnRLanRiaFBSdUZlbU5PWFkzUFVxbnZIRThUcw?oc=5)
+
+---
+
+### [هل تنتهي معاناة خشونة المفاصل؟ علاج واعد - بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkYkJrMV9LU0hoMjI0RWxyalZUYndVV1BMN2xmbndkWFl2N3owNEJWeWJxNWtSc3E4VzBwaUFjeWMzYXI4cVE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkYkJrMV9LU0hoMjI0RWxyalZUYndVV1BMN2xmbndkWFl2N3owNEJWeWJxNWtSc3E4VzBwaUFjeWMzYXI4cVE?oc=5)
+
+---
+
+### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة استخدام أدوية غير خاضعة للرقابة.](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
+
+2026-12-17 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxNY1AyNE1mSkZDZkpBN2ZmcDhjb09faWEyUUlwd3RORXYtOFNLd0NQWElMRGc2bVp2LURwNHRtcGtEcExkLWM4VmZnN1ZSb1BHWTEya1NtLTJUTUpxLWVscVBkRzNObnRaY2JyMm5UVXVOeGQ1dGpBNWhlWXViOGRIQzYzQUNKc214TTZnZjN5QnJQRnM?oc=5)
+
+---
 
 ### [يُصاب مرضى النقرس بتشوهات في المفاصل وقصور في الغدة الكظرية نتيجة للعلاج الذاتي.](https://news.google.com/rss/articles/CBMimwFBVV95cUxORDRnVzFjWk9TZFdEZW9INHhPbE1JMkQ5bC0wc012NU0wbklrUGIwS3kzZ1J2eDVIcnlWR20zWUhCOVdsU1J3MkZqUDRJeFhDR2RyblBPYWNxVmZZT2dvWWhoYmk0ZGQ0MC1wYmZhSHFWTWtwbExOc3pCY3BqcVFPNjJyRjBFQjRSdnA4Ym9HRU1MdUtnc0I5NElrbw?oc=5)
 
@@ -60,6 +110,16 @@ last_modified_at: 2026-12-13
 <span class="news-basis">الصلة: “التهاب المفاصل الروماتويدي” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
 
 المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
+
+---
+
+### [هل تعاني من الروماتويد؟.. نصائح تساعدك على تحسين الحركة](https://news.google.com/rss/articles/CBMi4ANBVV95cUxOMjVsUjhMczloeFBBZWV4dV85UGlOU3JEUEtIOW9FZHpvb2J4dDZocXl2aXI0QmZ0UVRLRllyVk9kNkJGVHZtMDNsU0g0SFphY2FDTDFhQ0M0MktFTG9oeF8tOUdnUG1ucTlnT2Fvcm1JNUtBRlRlYlVjci10ZUd6M18yc2RyLVNCcXNFWTRxaHhHandRS3ZvWWZqYTFIN1FqRmJTX3RRcmVWM0wtenpsN1R6U1h4Q1JNOWlYc213OThZaUlxbTlBeE1EX25BZVJHaDRoc1hCM0VDNWlFdW1GMnFJckNTMW5VYzRyaDRlQnQ5bS1NaFR5Vmw1MEk2Y19sbjJvcVN1YUpNTWlEQ042bkJsNkVNQWU1RVRRWTNEenVmVFRLNllqTndlcEVRb0phV1BJdVBkUnBWbnFjdVR5eXNnYnJiU1J5QTdhZXJFTlppbHFYcEFUOGNRWGE2OTAyNXBXemRPeHFleTlnaUtoQ2sza1NmcU9oQldZMEN1RjdoR1BGbkw1a1lIY2o4UTRrM1JKY0Q4S2Qxb3BCNHcwcW13OEVPR29kRkNNaXA5ZFNUcUxHSlFoR0VIc3Y1MzBzMlNJOGRtWVhMOHRPUVRhZ0tRVGctSmZGb2czZnBaZ0nSAeYDQVVfeXFMT0JoNHg5Wl9mWG0yODNFcVZqcWRQR0toRGI1UUpDRjZoblUwYWlDcDV6NFlkMVZLLU93bFp2X3hCT01DOEExaGJLSjNvNklwV1VobmVqYVhmM1pzNXRIdVpFaDZrWGNkMHVBTUxNX0pyZlA4ZVVYdWhrdEctSzVwNHJLMnc3THdROWMxUE9CTEE3ZFp2d0UxNVRaUFJtdkpodFgyeDd6RU1XVVVXM1lRZkpTZXczenZJd3VTUTd5c1pWTjFaSG1JdlQ5d2ZsN2ZvWlZLcHUza3lXR0RlY3FhYVZndk8zVmpGdzdiNjF0dmxFNTFUUUFLRXpFVnNPTVBuNG9GTWdLM2dpVU9iSlN5aEdQQ1M3TWJwNkM0bmhBRHNFVkkxV3BVeHRDSExpa2lMSHlqOTlrSm9oMHhpZHE1NzRCZ0ZuWUU3QjJsLWRLNGVTSkxuUlYtOUYzdk9zMjk1MVVCbGlnRnk1eDdhTVFURlVkQTRxaFk4NDFUOVFFSFJhOExKaV9NNUpsN2pTZzEwa3NoZC1fUTVkVzlLOXpyN1dYWVhwczZCNGRNRWVCRXRqczRRVDBuRWxDY3o0bzY0Q1BCZmdfYVFpSlh6WTBwT0VoQXdCdThEY1NyMzFZQmxaaGthVlJB?oc=5)
+
+2026-12-11 <span class="news-indication-tag">الروماتويد</span>
+
+<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
+
+المصدر: [Masrawy](https://news.google.com/rss/articles/CBMi4ANBVV95cUxOMjVsUjhMczloeFBBZWV4dV85UGlOU3JEUEtIOW9FZHpvb2J4dDZocXl2aXI0QmZ0UVRLRllyVk9kNkJGVHZtMDNsU0g0SFphY2FDTDFhQ0M0MktFTG9oeF8tOUdnUG1ucTlnT2Fvcm1JNUtBRlRlYlVjci10ZUd6M18yc2RyLVNCcXNFWTRxaHhHandRS3ZvWWZqYTFIN1FqRmJTX3RRcmVWM0wtenpsN1R6U1h4Q1JNOWlYc213OThZaUlxbTlBeE1EX25BZVJHaDRoc1hCM0VDNWlFdW1GMnFJckNTMW5VYzRyaDRlQnQ5bS1NaFR5Vmw1MEk2Y19sbjJvcVN1YUpNTWlEQ042bkJsNkVNQWU1RVRRWTNEenVmVFRLNllqTndlcEVRb0phV1BJdVBkUnBWbnFjdVR5eXNnYnJiU1J5QTdhZXJFTlppbHFYcEFUOGNRWGE2OTAyNXBXemRPeHFleTlnaUtoQ2sza1NmcU9oQldZMEN1RjdoR1BGbkw1a1lIY2o4UTRrM1JKY0Q4S2Qxb3BCNHcwcW13OEVPR29kRkNNaXA5ZFNUcUxHSlFoR0VIc3Y1MzBzMlNJOGRtWVhMOHRPUVRhZ0tRVGctSmZGb2czZnBaZ0nSAeYDQVVfeXFMT0JoNHg5Wl9mWG0yODNFcVZqcWRQR0toRGI1UUpDRjZoblUwYWlDcDV6NFlkMVZLLU93bFp2X3hCT01DOEExaGJLSjNvNklwV1VobmVqYVhmM1pzNXRIdVpFaDZrWGNkMHVBTUxNX0pyZlA4ZVVYdWhrdEctSzVwNHJLMnc3THdROWMxUE9CTEE3ZFp2d0UxNVRaUFJtdkpodFgyeDd6RU1XVVVXM1lRZkpTZXczenZJd3VTUTd5c1pWTjFaSG1JdlQ5d2ZsN2ZvWlZLcHUza3lXR0RlY3FhYVZndk8zVmpGdzdiNjF0dmxFNTFUUUFLRXpFVnNPTVBuNG9GTWdLM2dpVU9iSlN5aEdQQ1M3TWJwNkM0bmhBRHNFVkkxV3BVeHRDSExpa2lMSHlqOTlrSm9oMHhpZHE1NzRCZ0ZuWUU3QjJsLWRLNGVTSkxuUlYtOUYzdk9zMjk1MVVCbGlnRnk1eDdhTVFURlVkQTRxaFk4NDFUOVFFSFJhOExKaV9NNUpsN2pTZzEwa3NoZC1fUTVkVzlLOXpyN1dYWVhwczZCNGRNRWVCRXRqczRRVDBuRWxDY3o0bzY0Q1BCZmdfYVFpSlh6WTBwT0VoQXdCdThEY1NyMzFZQmxaaGthVlJB?oc=5)
 
 ---
 

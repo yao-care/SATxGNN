@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Povidone. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/povidone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-19
 ---
 
 # أخبار عن Povidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Povidone؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Povidone</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Povidone</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,67 @@ last_modified_at: 2026-12-05
 <p><a href="{{ '/drugs/povidone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (7)
+
+### [جفاف العين في الشباب: أطباء يكشفون الأسباب الحقيقية - مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPZkIyOU5tc2VMWHkwV2ZHTGd5aTR0OHJ0NFk2Vy1kLVBBZmxVNkFhbkhTaXlza3hwYmxXLXB1THB3alRTUGxrT1Q2ZHNwRVgxZG5HRWNpYXdJeWVfa2o2Yk9YRm5TVFNmbHlvMElBR19aMnJFMHFqZGJ2Mjh5M0l6VEFCRDRGZnp2STJ3d3dTNUlYdnQtU2pzZV9oOVFhUVdwS1hYWk44eUtzaFF6UzhlalE0Sm0xcGR3N0hZVXh2MTduaEE5Uy1INm1USFJkRTFZa1UxUFI3SW9pN1BqNmo1ZFBBcHNRLUlnVmhzakpBbWhNek5abmZ3YXhWc2tQTkx1S044TzQ3TXE5MU5tTGNQM3czcXZMdkNSUFR2M21OeUhESkdhUzNFYmlXb09YQUktdDlVVEFaU3pmUTItdmhqZw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">جفاف العين</span>
+
+<span class="news-basis">الصلة: “جفاف العين” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPZkIyOU5tc2VMWHkwV2ZHTGd5aTR0OHJ0NFk2Vy1kLVBBZmxVNkFhbkhTaXlza3hwYmxXLXB1THB3alRTUGxrT1Q2ZHNwRVgxZG5HRWNpYXdJeWVfa2o2Yk9YRm5TVFNmbHlvMElBR19aMnJFMHFqZGJ2Mjh5M0l6VEFCRDRGZnp2STJ3d3dTNUlYdnQtU2pzZV9oOVFhUVdwS1hYWk44eUtzaFF6UzhlalE0Sm0xcGR3N0hZVXh2MTduaEE5Uy1INm1USFJkRTFZa1UxUFI3SW9pN1BqNmo1ZFBBcHNRLUlnVmhzakpBbWhNek5abmZ3YXhWc2tQTkx1S044TzQ3TXE5MU5tTGNQM3czcXZMdkNSUFR2M21OeUhESkdhUzNFYmlXb09YQUktdDlVVEFaU3pmUTItdmhqZw?oc=5)
+
+---
+
+### [جفاف العين: ظاهرة متزايدة بين الشباب بسبب الشاشات والمكياج - الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTE8ySG5jaE5YR1F1SHdWMlZORnZ0c1pDcTk1cy0zeUZCR28yNkZVRnBGNnhNNHYyaEdyY2UxUDJBRDJUbFgtVFE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">جفاف العين</span>
+
+<span class="news-basis">الصلة: “جفاف العين” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTE8ySG5jaE5YR1F1SHdWMlZORnZ0c1pDcTk1cy0zeUZCR28yNkZVRnBGNnhNNHYyaEdyY2UxUDJBRDJUbFgtVFE?oc=5)
+
+---
+
+### [صحة وطب : لماذا يحدث جفاف العين كثيرا فى عمر الشباب.. أطباء يجيبون - نافذة على العالم](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FUmxsSEpaRXFQOVJmclY4OTRRamR6dHVPLXVIWEU1UXNpam9NT0NNbndGMkxpajJMckdJaXNURWY3WmJaVGpMS21QaHFxLUNYYXfSAVdBVV95cUxOa2tJQU5ZSUxGMDJETFloTzJfTkFJejA4RFYtaGZaTjV0RlNWUzR3Wld6dG5maHpIcGRISHRDN1d5clZzYzRrLWlUTmhyYmhZZHlJT1h2RG8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">جفاف العين</span>
+
+<span class="news-basis">الصلة: “جفاف العين” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [نافذة على العالم](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FUmxsSEpaRXFQOVJmclY4OTRRamR6dHVPLXVIWEU1UXNpam9NT0NNbndGMkxpajJMckdJaXNURWY3WmJaVGpMS21QaHFxLUNYYXfSAVdBVV95cUxOa2tJQU5ZSUxGMDJETFloTzJfTkFJejA4RFYtaGZaTjV0RlNWUzR3Wld6dG5maHpIcGRISHRDN1d5clZzYzRrLWlUTmhyYmhZZHlJT1h2RG8?oc=5) · [اليوم السابع](https://news.google.com/rss/articles/CBMizwNBVV95cUxONDlaS0JGWlhLbTJZRUwtQUtHRGRhR3pGMEREeXh1ZTBQOWpzU2piTnFveHE0QVZNVlZMa0FvTEpGMG5XYkhkenM2Q0JpdWJ3WENSQWNYTWhTQkVWM09oaDk5SE1Ec1o0RlVVa0ZVZlAzQ0h6R052d1BjV0R1WkRzdFRlM3JtdldDS3NHdk1oN2FPdXcyTFYxQjVYUThoTEFqclNJN3lMQXRoa05lX1RkdG5xbnBkRXlEQXYwRnMycGVYWFhPWmY2LUg2dmpMZGlkb0otZmhkN2dQZmNjd3VTeWNyS0FUNjR3QmpRY19peV9OT3MtT0l5NndwNHB4ZDVVTDBzRTVBUjU2QmxzODdzUVdXdHl1ZW9YbjNoNG5OTjdnb2FITFNqUFdwS0EzeV90Y0pJZWxxZ08xRTlBTUhGdWIzckhoM2poUGoyMGFGVzd3eXBMTEc2Qk9RZ0hEcmtneFpZcU9pN05MN2hyc2NVdkkweWpoM0NqNTk2Sk9EVXV2Tmk5VUx5QVhiUFozUWhlWmQ2LWNmR1pwYkdxN1ZzWV9lLTJ4M0VncEp3ZkhYU2s4dWtXaVlkWnRKYTJReU9ESHFUMFUwWjBRQXNuMEhB0gHKA0FVX3lxTE9SYmZONmd4ZFFYRkNHajM5MGtHZV91Uk5KSDAxNlBpTFRKallPNTNkSWxrNmZVYjgtWFQzRzQxQnFwWlFndjkxUzZtcFdiQ1U1b1ppX2JwZkhHcXlnSDJsbC15Xzd6VW9YMmJELXc0Wk9nRmxZaGh6bjlvTjBSdFlzOXlWcjBVeWZNTDg3QVJfcXkyZS1XaFVsd0t0OGRqNEx3NGhlNlRaYnNMV0c2ZlhYaExYb2toSUNNcHFCMUtjeE9PY0t1bDVtNktWYWN0S3llanRMS185UW9UaXJYbnN3QUpscWZzLUJvT2VBNkQ5VERxVmNtZzZIMEdTVWxFM0ZKaElKekRfY05zeV81dklWOW5VZ3BUaFVpVDZCaFFNd2tCVi1aYk1LQkdvNG1tWHhXV2tYcENZbm5qR243cWs4SG11cDV1MFlNeGFrQ1c2Um9YN3RkdkRTMjNhYzBGUldzb3N3MDJWMzRxVXZDYXZxcEhUcXI5ZlBNY0trTEswQmlhemIybmV1dU1CWlBpSUJob3RRT1hxczhpa3VhUVFnZzhGWWJ6N1pxS255bUFkLUNMWDJrWDJubEg1dnMybmpHeFJrQURJN21n?oc=5)
+
+---
+
+### [غشاء مُطوَّر لعلاج جفاف العين - الشرق الأوسط](https://news.google.com/rss/articles/CBMirwJBVV95cUxNb0dUNko4SUVNTXpjM205Vnk5cXZqTDRGcXpRRlR1SW91YzJSalhuNDc0YjRwZUh3LWtGMUp1T1pGRTh2WmRqLWNaZDFBWlplX1RGcHhHTXVGUXR6bGxqWWxScGVZcnBZd1E0dlZlWjlNZ3EtejEyS2dmU2lsTjN1blh6SGxjaUpPV1l0VU9sejBaV1RJZVExMWlTS25RUE4wQzlsejM2anJmLUdRMnNSZlR4akJTeUVMdzdGOThNeXpsT3djTldJdVE1TmpheE50c3Q4VWFGUnA2bHctbjlfNTN2YVh0a0taSFZRSnp3RG1vQzlKMExPOTIxQVl2RkE1X1RvRUpJSDVYc0otTGdReVRjUWwtajdacFlQWDFrUTdmSW1mZmxtdl9WVlNzRlE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">جفاف العين</span>
+
+<span class="news-basis">الصلة: “جفاف العين” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMirwJBVV95cUxNb0dUNko4SUVNTXpjM205Vnk5cXZqTDRGcXpRRlR1SW91YzJSalhuNDc0YjRwZUh3LWtGMUp1T1pGRTh2WmRqLWNaZDFBWlplX1RGcHhHTXVGUXR6bGxqWWxScGVZcnBZd1E0dlZlWjlNZ3EtejEyS2dmU2lsTjN1blh6SGxjaUpPV1l0VU9sejBaV1RJZVExMWlTS25RUE4wQzlsejM2anJmLUdRMnNSZlR4akJTeUVMdzdGOThNeXpsT3djTldJdVE1TmpheE50c3Q4VWFGUnA2bHctbjlfNTN2YVh0a0taSFZRSnp3RG1vQzlKMExPOTIxQVl2RkE1X1RvRUpJSDVYc0otTGdReVRjUWwtajdacFlQWDFrUTdmSW1mZmxtdl9WVlNzRlE?oc=5)
+
+---
+
+### [إيفا فارما تعلن عن إطلاق «لاكريليفت» في السوق المصرية لعلاج علامات وأعراض مرض جفاف العين - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNNG5XcTBsckdUSE9RRnJnNU0zbFVZcEpoaXo5Njd1TzA3dUF0R1d2TjlncV9DWDUyaFlRdENzcjhXVThKZXMyajlUZFhIV1VSUG9FNE1zMDZ5dnFnTW5WXzhHc3RmQ1pkczc5UzAtamUwbXhGT3hmamdzMXl0UDdGVDhqZUp2RFFjTlYta3VXNnltQzI1c1N6UVNwZ2VuUDRvZDljLVBqbXQ4UlIzZmtfU2FUeWFQdXlFVEstcUswLWZkNE9aTV9LSnNDUEFkVGdtY0lHLWJhS3ZDR0hRdm5aQ0FHdFU3bmtTMWFENVBRbVRRc2YxdkhndFQyZkI0bHB4a2djNWJqa3dUQjA0azI0ZDFfaERadVVjcjNjRUluUG83UjJUV2VKam95V0FDaVRVMHpMSmN5R2FnVWNoMWVMTzhkOTQ2eHh2SlJJaFZza3Yydw?oc=5)
+
+2026-12-16 <span class="news-indication-tag">جفاف العين</span>
+
+<span class="news-basis">الصلة: “جفاف العين” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi0gJBVV95cUxNNG5XcTBsckdUSE9RRnJnNU0zbFVZcEpoaXo5Njd1TzA3dUF0R1d2TjlncV9DWDUyaFlRdENzcjhXVThKZXMyajlUZFhIV1VSUG9FNE1zMDZ5dnFnTW5WXzhHc3RmQ1pkczc5UzAtamUwbXhGT3hmamdzMXl0UDdGVDhqZUp2RFFjTlYta3VXNnltQzI1c1N6UVNwZ2VuUDRvZDljLVBqbXQ4UlIzZmtfU2FUeWFQdXlFVEstcUswLWZkNE9aTV9LSnNDUEFkVGdtY0lHLWJhS3ZDR0hRdm5aQ0FHdFU3bmtTMWFENVBRbVRRc2YxdkhndFQyZkI0bHB4a2djNWJqa3dUQjA0azI0ZDFfaERadVVjcjNjRUluUG83UjJUV2VKam95V0FDaVRVMHpMSmN5R2FnVWNoMWVMTzhkOTQ2eHh2SlJJaFZza3Yydw?oc=5)
+
+---
+
+### [إيفا فارما تطلق لاكريليفت في مصر لعلاج جفاف العين بتركيز 5% من ليفيتيجراست - Dawaa News MENA](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTC1wbk1kOWVQYmRKck1lbmc2eG10bkdFY0tlSFpqXzQ4bFQ5NC1FU3FpNG1fS3FtUDlVLXlWMWFHMmJxVHlRYTBTMEZTNURYTFlMd1lMZzJ5OW96c2VoV2VIOUdGY0Zick5sQV9DVDQ5QXYyaGZEa2kxWXJnYU1ZRmdRdXpQUlYyMFNF?oc=5)
+
+2026-12-15 <span class="news-indication-tag">جفاف العين</span>
+
+<span class="news-basis">الصلة: “جفاف العين” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Dawaa News MENA](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTC1wbk1kOWVQYmRKck1lbmc2eG10bkdFY0tlSFpqXzQ4bFQ5NC1FU3FpNG1fS3FtUDlVLXlWMWFHMmJxVHlRYTBTMEZTNURYTFlMd1lMZzJ5OW96c2VoV2VIOUdGY0Zick5sQV9DVDQ5QXYyaGZEa2kxWXJnYU1ZRmdRdXpQUlYyMFNF?oc=5)
+
+---
 
 ### [غشاء بيولوجي تحت عدسة لاصقة يقلص أعراض جفاف العين بنسبة 36% خلال ستة أيام](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOGl0MjItMlAwX3dNX1dlcG95VTBhY3ZZVjVTLVVkMmJMaVBfV1M0a3lycW1IM2NvRk8zTF9DOXVyemNr?oc=5)
 
