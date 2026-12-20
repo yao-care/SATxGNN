@@ -38,6 +38,16 @@ last_modified_at: 2026-12-20
 
 ## أخبار ذات صلة (50)
 
+### [دراسة: إضافة دواء رابع إلى علاج سرطان الدم قد تخفض خطر تفاقم المرض](https://news.google.com/rss/articles/CBMi5wNBVV95cUxQSi0zamlIX0ZsaTB0dFo2QVpvYU1QVHBsOTVYUHNqSG5pQkdleURFVEZmbjg5UHlMWV9rcjZxR1JSVFhJckpxd3F6ODVucG5GbXFDcVBoU0ZkU05hQ2ttN2gwN1A1ZUg5UWNZNVF1UVpjOW5SMmkwRjkxN1FUcVlkZktLenBtZ0xGRzR6eHdJNm1oTGZwS0lMM1F2NnVvMWdRQVBldm5EeElhZzRsLWp5RnBvcVhDcFlpR1V0M1E5bFBkcnpUUG5FV2dlckdhWDV1eWdhcnRRVTBxbk1CSDRxRGtzQ0oyaXMxQWlVN0JuSmdTU0ZfV21jQVNZU2RDdTU3VHB6a3NidzFBWDZESzN2SWdKc19ObE4xRWI1Um9JR2dQVDBneXZSVUlCNHRwdzZqd3RXS0dKTXkyeVJRQVRMVUlUa1hjdFRiMWZYZ0xCQVBJbk9ydEJORExUcDhFNlZvMHpVMGN0VVZDeGUxcXhwR2RiczhUYkFKc3VUc2JYdE5lYzZPMi1rX3JOeVpnNEZOcUtBcVdjRDRYeU5wQ3Itbm9oM19xbVh0ekxWMkU2dmNaZ01abmttRUl5bkFnNV9GZ0xhS3l0c3lxTkMtX2hMb2Vxb3cxTHlZMG9vb2huWk5HNVZNWW9z?oc=5)
+
+2026-12-20 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الورم المتوسطي الجنبي الخبيث (malignant pleural mesothelioma)» (L2)</span>
+
+المصدر: [المعلومة](https://news.google.com/rss/articles/CBMi5wNBVV95cUxQSi0zamlIX0ZsaTB0dFo2QVpvYU1QVHBsOTVYUHNqSG5pQkdleURFVEZmbjg5UHlMWV9rcjZxR1JSVFhJckpxd3F6ODVucG5GbXFDcVBoU0ZkU05hQ2ttN2gwN1A1ZUg5UWNZNVF1UVpjOW5SMmkwRjkxN1FUcVlkZktLenBtZ0xGRzR6eHdJNm1oTGZwS0lMM1F2NnVvMWdRQVBldm5EeElhZzRsLWp5RnBvcVhDcFlpR1V0M1E5bFBkcnpUUG5FV2dlckdhWDV1eWdhcnRRVTBxbk1CSDRxRGtzQ0oyaXMxQWlVN0JuSmdTU0ZfV21jQVNZU2RDdTU3VHB6a3NidzFBWDZESzN2SWdKc19ObE4xRWI1Um9JR2dQVDBneXZSVUlCNHRwdzZqd3RXS0dKTXkyeVJRQVRMVUlUa1hjdFRiMWZYZ0xCQVBJbk9ydEJORExUcDhFNlZvMHpVMGN0VVZDeGUxcXhwR2RiczhUYkFKc3VUc2JYdE5lYzZPMi1rX3JOeVpnNEZOcUtBcVdjRDRYeU5wQ3Itbm9oM19xbVh0ekxWMkU2dmNaZ01abmttRUl5bkFnNV9GZ0xhS3l0c3lxTkMtX2hMb2Vxb3cxTHlZMG9vb2huWk5HNVZNWW9z?oc=5)
+
+---
+
 ### [علاج المناعة يفتح نافذة أمل جديدة أمام مرضى سرطان المعدة المتقدم - نيو ترك بوست](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3N5aTR6UVFzRTVXZjN0emU4d2RPUGVaN0l6MUFhdXN6TXkya3BSd1d0RTVrQUswcGVld3dQempjblpLTGo2N1pjTGJSZUZxZk5sNnFPNVVvWEtHblVtU2pNZTZaOWR5QmRpU1pSU1dnaVdsYXk1ekkyMEprSGUwek5xSHZvNUptUTJLWEFhYy1YQmVRSm9mVFl4Njd2cnRMVS00bEFseDR2UQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">سرطان</span>
@@ -195,6 +205,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الورم المتوسطي الجنبي الخبيث (malignant pleural mesothelioma)» (L2)</span>
 
 المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMijgRBVV95cUxOZVgtY0pDN00wVllGSVY2akpOa2NlZ0ZubVJLZ21oNHI5bklJa3dNMzdGeEFYUG9Mc25QNFhhRkRDamFGS2ozcER3VVJUd1U1RDN5RHdDdHlLVmFJZjEwaGhsTEhmS2xYbnNneVVlYWdsbExiWUxwd3NPM1NGR2tUYVhBZWZoWXRoNmFLRXBTYkJ4UDY3VnhUVkc5WDZXVzE2RUtXajhEcXdsSk50VkN3UjNaejJtcVdRVHQwV2dZaWhIdnFaS2pjUmJVVGx0cGw2c0tuTWZFVkljLUVnX0F0N2wzSGFHMnQ1UGNISk42RWJ4eWN5bkhCejZmaHpyMGpBRHQ3WTlTY1pwUTJjVEtxSWtnSC1meHFQeks2Yjl6ek9zYnlNVGRfUTJLWERSNU5VLTdHMGZfNjlrWmV4QUsybUxva3BEbUZYQTd6R19FbUNqbEpoWEY5eGg3VzUzdjVtSDBjZ0pEYUFOenhvQVZhY0RSUjg3RERLSE1ZWmpKRy02amlZTVlHMURjNDJ2TEdlX0JzX1VDT2pVQm5Tcnc3aERkVXY4RHh5TmoyWDJuR3Vnb1hrV3JLN2RTOUFMa0Y0SHNaSEZRYUVwQ0xiR2tTTkQ1ZTQwcWJ1SlZrOHBtUmxYZklNZFoyYUs3UG55LXM1bFpjejNPMGd6MWg2aUR5WnVYak9zRUFfajZ1QWVB?oc=5)
+
+---
+
+### [جراحة دقيقة لإعادة بناء اللسان لمريض سرطان يبلغ من العمر 36 عامًا.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRU42WHJOdGhHTHVKUWI5TEpQaVJoYVpZOGhGeE5zM3k2TWlkWkRwNzRKUDhqYWZ4NS1ESTRicE40RUU5bFk3cUd5UDB6OW9raWRIWGR2Vl9LYkhjY2hkb0JITVdfNy1zSk9MbldOTzZxMk9DbC1ES2NybGcySmQtVFVZVmFvZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الورم المتوسطي الجنبي الخبيث (malignant pleural mesothelioma)» (L2)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRU42WHJOdGhHTHVKUWI5TEpQaVJoYVpZOGhGeE5zM3k2TWlkWkRwNzRKUDhqYWZ4NS1ESTRicE40RUU5bFk3cUd5UDB6OW9raWRIWGR2Vl9LYkhjY2hkb0JITVdfNy1zSk9MbldOTzZxMk9DbC1ES2NybGcySmQtVFVZVmFvZw?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الورم المتوسطي الجنبي الخبيث (malignant pleural mesothelioma)» (L2)</span>
 
 المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE9nNXFzS3IwZlhjc1ZlZUZRNnNnQ3BUT3B6OE45amwxVzdBYXVQNkgwQVo0eUhuNjdJRE9teGFVNk1SM3FEYzdILS1wTzRrN0Fx?oc=5)
-
----
-
-### [سرطان الرئة في سوريا.. 1900 إصابة وتعثر التشخيص المبكر - Ultra Syria](https://news.google.com/rss/articles/CBMinARBVV95cUxQYXNLeDhxVTBfaEFEdUdpaU5WcU9TYjlyc08tSDlLLVFnUHpsTnBtcUhBcDltSkNoWExHOW4ycVlCTkR4bjZ5TzkzSllxNHpGaVNBWEp4QjN5amFOUUVnZUp1ZmFjOWl2M3Q3WmtnTk56Y0YxUDFIVGJjVzdaQWVUVlZlTnZLaGppVFRJRkotSGFOdE5ULVZxSjZFbzZLVktQMHI4QzBiVkpUOVRtRVNPZFJ3aDNfaGphWjJPWHZhNGpkbVVHZlVmMEMxcmtDSF9qSm5ZcnpkbkcxZjFqeUd6UFRXNDBDNkZQTzZiUGRQa205QWQxM0g4V3hfYjItbTl2LWFza2JqeV9ucHpUYktQRTNYUzhRR0JKLUtaMkhPMjVFZV9Ecl81VW8zVVloNXdsU1V6cDkwMXBIdkFLSWVQMjhiOG1XZWdTY1RYdUhSSENtYVBKb1duVWpHa3F5c2g2Nndwa2RkY3B6QkZVZlVTMFRtS0RnMUJhOXF3TERaT04zbVpNTmtjWHRsM3p1dXNCTkljdHQ5SzBnUElUcmNfV1Z2RkR0MTEtWDJPNS10aHRZakFDZ1RqSUVhWTNCWlVuQThDdWxmdzBQeWdyZS00QWl0NzVjcFNVWXYtM1pmVUJEY0p5WHBha1N5NGdtc3BqTEU5Z0k2MFBNN0tTcmhxUjFhanJTYU1Sc3ZGdVFLVzJSVi1OYkNYaGduTU0?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الورم المتوسطي الجنبي الخبيث (malignant pleural mesothelioma)» (L2)</span>
-
-المصدر: [Ultra Syria](https://news.google.com/rss/articles/CBMinARBVV95cUxQYXNLeDhxVTBfaEFEdUdpaU5WcU9TYjlyc08tSDlLLVFnUHpsTnBtcUhBcDltSkNoWExHOW4ycVlCTkR4bjZ5TzkzSllxNHpGaVNBWEp4QjN5amFOUUVnZUp1ZmFjOWl2M3Q3WmtnTk56Y0YxUDFIVGJjVzdaQWVUVlZlTnZLaGppVFRJRkotSGFOdE5ULVZxSjZFbzZLVktQMHI4QzBiVkpUOVRtRVNPZFJ3aDNfaGphWjJPWHZhNGpkbVVHZlVmMEMxcmtDSF9qSm5ZcnpkbkcxZjFqeUd6UFRXNDBDNkZQTzZiUGRQa205QWQxM0g4V3hfYjItbTl2LWFza2JqeV9ucHpUYktQRTNYUzhRR0JKLUtaMkhPMjVFZV9Ecl81VW8zVVloNXdsU1V6cDkwMXBIdkFLSWVQMjhiOG1XZWdTY1RYdUhSSENtYVBKb1duVWpHa3F5c2g2Nndwa2RkY3B6QkZVZlVTMFRtS0RnMUJhOXF3TERaT04zbVpNTmtjWHRsM3p1dXNCTkljdHQ5SzBnUElUcmNfV1Z2RkR0MTEtWDJPNS10aHRZakFDZ1RqSUVhWTNCWlVuQThDdWxmdzBQeWdyZS00QWl0NzVjcFNVWXYtM1pmVUJEY0p5WHBha1N5NGdtc3BqTEU5Z0k2MFBNN0tTcmhxUjFhanJTYU1Sc3ZGdVFLVzJSVi1OYkNYaGduTU0?oc=5)
-
----
-
-### [سعال جاف مستمر، أعقبه فحص طبي كشف عن تشخيص متزامن لنوعين من سرطان الرئة.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZF9nYXladHYxMXZUWHZxWERPVm1YTlJVYUFiOXRvSEM1Y19tbk80X2ZPSWxEVWxzV1EyNUxIazdfM1IwZUZ2bDVvZnM1TEJlS05Iblo3VWFvR0ZJQkJ5dWV0OUdpYVNaTC13dlFIT3U4dVFmUTJ3bEtoOFkxbFVkSzBweVMxYmpPMkNYOHZ3c1Jhb3pmelhF?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الورم المتوسطي الجنبي الخبيث (malignant pleural mesothelioma)» (L2)</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOZF9nYXladHYxMXZUWHZxWERPVm1YTlJVYUFiOXRvSEM1Y19tbk80X2ZPSWxEVWxzV1EyNUxIazdfM1IwZUZ2bDVvZnM1TEJlS05Iblo3VWFvR0ZJQkJ5dWV0OUdpYVNaTC13dlFIT3U4dVFmUTJ3bEtoOFkxbFVkSzBweVMxYmpPMkNYOHZ3c1Jhb3pmelhF?oc=5)
 
 ---
 

@@ -184,6 +184,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [أمل جديد لعلاج الصلع.. عقار تجريبي يعزز نمو الشعر خلال 6 أشهر - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE11NVZjVVM1b01RYUFGRS1vbG00dDV2TGlyVnlhTFhlNmZma1N6LXhkOTViM0E2TjJVcENHcFo2dGY0YWFweUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE11NVZjVVM1b01RYUFGRS1vbG00dDV2TGlyVnlhTFhlNmZma1N6LXhkOTViM0E2TjJVcENHcFo2dGY0YWFweUE?oc=5)
+
+---
+
 ### [باحثون روس يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DMUlMWF9JcTFjczdYcDk5ME1Ka3BpMF8wUE5vZ19zeHdvYnBONVgya2gtanEwdV9LQkdSUGQ5YTQzQjdQeHYwdEhER0pZZEE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMi1ARBVV95cUxQWnV2eVNwb05US08wUmxOZmZua18wWGJuNXIwVVVBZ1FQNnFYdmNZckNVc1BzZzNhMzNBOW12ZmJoR0ZDeDJMMkY3dFQzUExUWUZGeGowZEJlbU5jdGxKcThyQ2o5eGJGTWtodzgzblkwZHh5SEJXaU1Ec2gzbGlkaEFaQnVFQlEyNFM2MkNsVmphTEhhOVkyQlZSb0xZOGdPVWpKaDBSTDU0c2luVE1CUDJzNmF4clVnR3pqM3dpTHNuWXFHM014N3FxYjl4dnNiUXF2bVZJdnczaDZHM3BYcmY2T3pjRkZWbml6MUdWUXozZ1EzN3NmbVQzdkhBSjRMOW5xdUpyaGc3Y3BSWUxGRjhnenhSQTJnYmdiT290ZXNCM0Qtb2RqdkFBRlVkUHVVN3hSZHRqZ2M1TktaUTVvb0h5cld6OHhRTUlXcUFqVVlBbUpSNFVic0hoSWpHb3piVzE4aktKZ2VVVmI1NGxlblFnVlRvVVhsQVVNRDdfcElDNGNmcWxCak5rSjNGajY4NHpxTlIyaUprNUpzSnZjY1N2bTY2eUdfay1RR0ZKUlBSTG5XYlpwc3dmY0lXMXZwMWgwdFh1Y2ZvMDNTQm83eEpFUFJyTUk2ei1RT0tXUkQ5empReVBHR2d2YmxnUEp6NGdnS2txRzdaNm55WU1ZTmRrZE1MYTYyVzM3MWREUHA2S09uczVqcmFzUlRodUx2NFFFVkx1Vkp1SDFfdjRBdGFLZFNXQm9La3VMMVd6Z2J1RENKWEZBcnlHZVBXYjNnX0hvaw?oc=5)
-
----
-
-### [تطبيق إلكتروني قد يساعد على تقليل نوبات الصداع النصفي - خبرگزاری آنا](https://news.google.com/rss/articles/CBMitgNBVV95cUxQdU93TFhXVWJQVndDdjFzREFKSldsa3A1T0NYbGlxT3RDZURKa1oyZjlPaWNYVW9URDB4c3JING9UcG51MnN3SDg2SGhRQlAyUEVhdjVFbWVON1FYVmRsZUZjTGRsU1Q2a3VmZHJoSG91dFJibG5tcEFrTEhHZU1DQWpaQTJKRlVOdjhuVk8ybDJObUlfQVI4Wl9vTWRMbl91Y0Ytb3NieTk5NDRaQkZCQXJIQzRkVjhSZlZqOUU3OE0tT0ZWSFV3X0gyWVVLNVI1bEZWcy1jb2NDeVBra0RyT1N6YW5IcVV2NVBZakxGaHNleFpPQWZKN1VKSTM4YjZoRWJ2MllxdmMwTl8xLTQ4dUZEYmt3dXJsbTVTeHRCcnNXLV9hTlNfNzd5NzMxTkZCeVJGY0l2dkhMNU9KczFoS0RkR0V6UmdUTkV6OTI0d2xYLVFVYW92T1J5Y2VDeFhSbk1vbGxXSktIdkxwYUZvZTVpMWVHM1lwb19GOUF1Z2RKVEFheTlvN2NtQ3NWNDdna2FqVXFhLU95cDFuZ1d4QUl1QXZKRUFyX1ZGMXR6UXlYWlRwaEE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMitgNBVV95cUxQdU93TFhXVWJQVndDdjFzREFKSldsa3A1T0NYbGlxT3RDZURKa1oyZjlPaWNYVW9URDB4c3JING9UcG51MnN3SDg2SGhRQlAyUEVhdjVFbWVON1FYVmRsZUZjTGRsU1Q2a3VmZHJoSG91dFJibG5tcEFrTEhHZU1DQWpaQTJKRlVOdjhuVk8ybDJObUlfQVI4Wl9vTWRMbl91Y0Ytb3NieTk5NDRaQkZCQXJIQzRkVjhSZlZqOUU3OE0tT0ZWSFV3X0gyWVVLNVI1bEZWcy1jb2NDeVBra0RyT1N6YW5IcVV2NVBZakxGaHNleFpPQWZKN1VKSTM4YjZoRWJ2MllxdmMwTl8xLTQ4dUZEYmt3dXJsbTVTeHRCcnNXLV9hTlNfNzd5NzMxTkZCeVJGY0l2dkhMNU9KczFoS0RkR0V6UmdUTkV6OTI0d2xYLVFVYW92T1J5Y2VDeFhSbk1vbGxXSktIdkxwYUZvZTVpMWVHM1lwb19GOUF1Z2RKVEFheTlvN2NtQ3NWNDdna2FqVXFhLU95cDFuZ1d4QUl1QXZKRUFyX1ZGMXR6UXlYWlRwaEE?oc=5)
 
 ---
 

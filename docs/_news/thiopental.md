@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Thiopental. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Thiopental؟">
-يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>34 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (31)
+## أخبار ذات صلة (34)
+
+### [صندوق مكافحة الإدمان ينفذ أكبر برنامج وقائي لرفع وعي طلاب المدارس بخطورة تعاطي المخدرات - بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE9Nb3FWdTgtdEUxd184Rk56NXU1T2Z4SThKbndXSm54cloxdHhnLV9wMlg2bXY3UzN3ay1sMnF1Z1o?oc=5)
+
+2026-12-20 <span class="news-indication-tag">تعاطي المخدرات</span>
+
+<span class="news-basis">الصلة: “تعاطي المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE9Nb3FWdTgtdEUxd184Rk56NXU1T2Z4SThKbndXSm54cloxdHhnLV9wMlg2bXY3UzN3ay1sMnF1Z1o?oc=5)
+
+---
+
+### [ضبط 125 ألف مخالفة مرورية وفحص 1278 سائقًا للكشف عن تعاطي المخدرات خلال 24 ساعة - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE85NkpqdGh4eWlTUG03WVNtSWVPbmxTd1ljMlF0cS1SSWJfWjJkbmNWMXU2R2R0NnZnSmtrS0taRDNlYVZvUlE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">تعاطي المخدرات</span>
+
+<span class="news-basis">الصلة: “تعاطي المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE85NkpqdGh4eWlTUG03WVNtSWVPbmxTd1ljMlF0cS1SSWJfWjJkbmNWMXU2R2R0NnZnSmtrS0taRDNlYVZvUlE?oc=5)
+
+---
+
+### [الخليل: الحكم بالسجن عامين على مدان بتكرار تعاطي المخدرات - أمد للإعلام](https://news.google.com/rss/articles/CBMizANBVV95cUxQaFQ3NGphV2VBZk5zcWo4ZWRBZE5CeVBHQ0U3RDc3djhuNEdYSHAtNmo1OHlqNms3ZVdYY3hlWGh6aUF3QWliWDF2cW1seFl4ZXlzMV94cGhXeEd1TUZ4Z2hXeS1YWDRFQVdFQmxfcVNGWnhkSkpGY1pYOW0zRlowc2NIMzl0VDJ3YVpsazBLc1B3TDdNM3BJM1lTRk1UaW1HSFRCQzVqMGtDMDJfcEM3dzdnQnZ6Wk9LYXFGclpEam50akpfb1RZZUJ2UGxMMGRKbzFZb205LWI3NXFuSkZWRTFMUjBzUlZMbzNzODY5bElOazQxUTZoc0NJY3Y4akt1NklrV2JyaTlYcFJwXy1sMGFVT1hteHBXVml0RXU0SWlPazcwZFhYRkNoMm0xTlRKZmFpWVhQWFRlMFNXZUtkRTJ5Vks4R0tGOF9BblkxZmVpM3M4NjNtM0tOYVhqVkxEQVh5THJ6Q0NxbE42czZVNUV0N1RoUnlMSGN6UDJ2LS10eFVhTkVmX1dlWjhBeXY4R2s2OFlSX0t6VnI1U1JzODlYN0VFVjNDSmpodndJNTBhRlk2ZWduZEY4WTZCMEVFWWpLSWttRl9kSjRH?oc=5)
+
+2026-12-20 <span class="news-indication-tag">تعاطي المخدرات</span>
+
+<span class="news-basis">الصلة: “تعاطي المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMizANBVV95cUxQaFQ3NGphV2VBZk5zcWo4ZWRBZE5CeVBHQ0U3RDc3djhuNEdYSHAtNmo1OHlqNms3ZVdYY3hlWGh6aUF3QWliWDF2cW1seFl4ZXlzMV94cGhXeEd1TUZ4Z2hXeS1YWDRFQVdFQmxfcVNGWnhkSkpGY1pYOW0zRlowc2NIMzl0VDJ3YVpsazBLc1B3TDdNM3BJM1lTRk1UaW1HSFRCQzVqMGtDMDJfcEM3dzdnQnZ6Wk9LYXFGclpEam50akpfb1RZZUJ2UGxMMGRKbzFZb205LWI3NXFuSkZWRTFMUjBzUlZMbzNzODY5bElOazQxUTZoc0NJY3Y4akt1NklrV2JyaTlYcFJwXy1sMGFVT1hteHBXVml0RXU0SWlPazcwZFhYRkNoMm0xTlRKZmFpWVhQWFRlMFNXZUtkRTJ5Vks4R0tGOF9BblkxZmVpM3M4NjNtM0tOYVhqVkxEQVh5THJ6Q0NxbE42czZVNUV0N1RoUnlMSGN6UDJ2LS10eFVhTkVmX1dlWjhBeXY4R2s2OFlSX0t6VnI1U1JzODlYN0VFVjNDSmpodndJNTBhRlk2ZWduZEY4WTZCMEVFWWpLSWttRl9kSjRH?oc=5)
+
+---
 
 ### [مطار مسقط الدولي يحتفي باليوم الوطني لدولة قطر الشقيقة - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم](https://news.google.com/rss/articles/CBMixgNBVV95cUxOVm83NkJrR29McGhZZEZJeXNfZzVkZzVVUXMxeDVxNWtVeGxYRjQ4X3FVbVBQWW5DSDlwYUdmWFdIa3FpNjJ5QUZleWhsdDMyN1IyMVFqOGhTR0JSMll0VHZobDRsZkk3bFJ2dkd0enlhb181b1E3YjFDYVYtUVRselBhRlRYZkxJbVREZS0xQlZIc0s0MTN4SkQtNVA0aE5ZcjQwcnA5dTVLTXNRWEdLZVZmdVVpWDRHem9CMkJRQkRVQjVkZzhiaXZTNXBwbUl3WF84ZDh1ZEs5emgxLTJqWWkzVUpRRWpQcGh0cEhSRFNEUndEZGE3d05QYVpjd3VpRTJac3Q3VXE2VzZjQmlNdERhSU91TllJWkdfR3ZiM2hxbFdUcXMzcGRBMnVnZXlUNWxyRHlzSGN5Um05UTVYOVEwc0xYcUJzdnhFRXp4MDNodkhRVEczY1kxdkdid0drUk4zV3dMVkFJRlBWMmFKSVZ5VHBtalBkWHMtNnlxcEFQcURlZ1V5NnFrcndveEM3MXE1QkJhMm1iM3JnMXNLUTdwWHExd2dwWS15VGJkc3otUk5XcV9ITEdGY3dOaHVFemxnSkNB?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Nicorandil؟">
-يوجد حاليًا <strong>35 خبرًا</strong> عن <strong>Nicorandil</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>38 خبرًا</strong> عن <strong>Nicorandil</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (35)
+## أخبار ذات صلة (38)
 
 ### [حبوب تؤخذ بالفم..دواء جديد لعلاج الصلع يعيد نمو الشعر خلال 6 أشهر - اليوم السابع](https://news.google.com/rss/articles/CBMiugNBVV95cUxOZ2VrQ21JZWhOQXJVT0NEdEdURElnaUlrNXRCWk5xRnpBeUxiWnMtMUtISC1kUDNPbm45SXZZZk40TGREUWI4aF9kVEUteWlfZ0Y0VnNQTnQzZnlDVU14UFRjSXJldTBSVWJTMmVvZk9TbnRtb3EwVXBUV2RydGpUSDdRQmF4b2NmTHg3cTY0bWpCdzhJUzg1QlVYTlVWM3BOdmV1Qm9xNGcteW1WMEU1M2NPbWNrSFAwd0RmSDVuQlluODczUENWeGNFSVZoOVNyZGdZS1pTQjZpTm1WNVNXczkwWnhtWEZPV043T0pvbE00LUt0M1hoMEkwMHlDZVptREpCUEZGdU4yenNDRVNiZHYtdjl1cXJYVVhSdnRjYWp6Z3ZJRTdsTWdnZVI2QXB0VjJ4dUQ5Ym9tSDlhRVNRbHVxb2tuR2dnUkt3Mk1BVDNULUtGeUx6VE95b29Nd0liVjg2T0Y5WDZZb0kyaXF0VUxSandFMEJUeDdlcFVCbHhOWnhEM0NCZUZ2UXVGQU04RWRDNTBJQmV1alhyVkRYWVIycUhtdHpaYjQyZUszUFZvNWdCQlFRa0ZR0gG6A0FVX3lxTE5nZWtDbUllaE5BclVPQ0R0R1RESWdpSWs1dEJaTnFGekF5TGJacy0xS0hILWRQM09ubjlJdllmTjRMZERRYjhoX2RURS15aV9nRjRWc1BOdDNmeUNVTXhQVGNJcmV1MFJVYlMyZW9mT1NudG1vcTBVcFRXZHJ0alRIN1FCYXhvY2ZMeDdxNjRtakJ3OElTODVCVVhOVVYzcE52ZXVCb3E0Zy15bVYwRTUzY09tY2tIUDB3RGZINW5CWW44NzNQQ1Z4Y0VJVmg5U3JkZ1lLWlNCNmlObVY1U1dzOTBaeG1YRk9XTjdPSm9sTTQtS3QzWGgwSTAweUNlWm1ESkJQRkZ1TjJ6c0NFU2Jkdi12OXVxclhVWFJ2dGNhanpndklFN2xNZ2dlUjZBcHRWMnh1RDlib21IOWFFU1FsdXFva25HZ2dSS3cyTUFUM1QtS0Z5THpUT3lvb013SWJWODZPRjlYNllvSTJpcXRVTFJqd0UwQlR4N2VwVUJseE5aeEQzQ0JlRnZRdUZBTThFZEM1MElCZXVqWHJWRFhZUjJxSG10elpiNDJlSzNQVm81Z0JCUVFrRlE?oc=5)
 
@@ -90,6 +90,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [هل الفطور على شاهي بالحليب يسبب تضخم البروستاتا؟.. خالد النمر يُجيب - صحيفة المرصد](https://news.google.com/rss/articles/CBMiiARBVV95cUxQb0VUU2JmRVRidldZUGYyaS1vaDNYekx3Y3VSUGhtSzBGSnk1bU01MnpTbmxJaXFGUnFnWGZNcTdYUmNONmcyalhDQm9YNjhheFFCZXJQUm45UnlsajViTGVIdl9QVl9ZeEpqRlZ6cExXX3pWLWJhZzZqNnVxX1JabDBGUVhrT3UxRXhSd1pUSDA4cnBjd0t1NDcwNHk3Q25fUm93TEREdGNCd3BXaUhZWHBLZW9xcE9jZ1dCSXNnR3JpUlR5aHl0TWpydGxIN0g0bzRXU2NTZ2dKb0hyd1o0eWt0a2Z2YjFCUjVtTDZDSG5tQTBSTFY2c21BV04zcjhQTlRrRGlQZVpFQ0VsejZkTWpWWWtBVi1jaVpFVm9BZUY1T1BBV003MEFNUE92N1FITmpRc0UzUkVmeFgwQnBqQ2pMRzBOS19pOTRzanlsdmtaUkx3VnUxQ0tnVFMwZWprc1E4U3NkS1BWQ3czNkI3MHlwdklnQW9tWVFjYlhhX2NMRWR6WFVyRWhQVzlMSWh6LXlKSGt1dHItbFFydnpmejJNZ19nWjc0aVpFZWNHb21VZUhOd09jSlBEeWxaTXFLSWg0RkZwSXpwRE56N0RjSTNqSkI2VjRDblVpekJUejU2T2RjZXdaX2pUbm01YnJKYkhjOG5mZVIycGpYMVcxR3pOUC1kWHZ4?oc=5)
+
+2026-12-19 <span class="news-indication-tag">تضخم البروستاتا</span>
+
+<span class="news-basis">الصلة: “تضخم البروستاتا” → داعي الاستعمال المتوقع «تضخم البروستاتا الحميد (benign prostatic hyperplasia (disease))» (L4)</span>
+
+المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMiiARBVV95cUxQb0VUU2JmRVRidldZUGYyaS1vaDNYekx3Y3VSUGhtSzBGSnk1bU01MnpTbmxJaXFGUnFnWGZNcTdYUmNONmcyalhDQm9YNjhheFFCZXJQUm45UnlsajViTGVIdl9QVl9ZeEpqRlZ6cExXX3pWLWJhZzZqNnVxX1JabDBGUVhrT3UxRXhSd1pUSDA4cnBjd0t1NDcwNHk3Q25fUm93TEREdGNCd3BXaUhZWHBLZW9xcE9jZ1dCSXNnR3JpUlR5aHl0TWpydGxIN0g0bzRXU2NTZ2dKb0hyd1o0eWt0a2Z2YjFCUjVtTDZDSG5tQTBSTFY2c21BV04zcjhQTlRrRGlQZVpFQ0VsejZkTWpWWWtBVi1jaVpFVm9BZUY1T1BBV003MEFNUE92N1FITmpRc0UzUkVmeFgwQnBqQ2pMRzBOS19pOTRzanlsdmtaUkx3VnUxQ0tnVFMwZWprc1E4U3NkS1BWQ3czNkI3MHlwdklnQW9tWVFjYlhhX2NMRWR6WFVyRWhQVzlMSWh6LXlKSGt1dHItbFFydnpmejJNZ19nWjc0aVpFZWNHb21VZUhOd09jSlBEeWxaTXFLSWg0RkZwSXpwRE56N0RjSTNqSkI2VjRDblVpekJUejU2T2RjZXdaX2pUbm01YnJKYkhjOG5mZVIycGpYMVcxR3pOUC1kWHZ4?oc=5)
+
+---
+
 ### [أمل جديد لمرضى خشونة المفاصل.. مركب دوائي يحمي الغضاريف - جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxONTdoR0JHbWpBOVRvR3RWXzhZSXVkZU5MTHFtYkY3SlNOTFNfcTVYTG5HdWRWSVZvUTdKQzFyUWlEczZJemdxdFpZbWJULVpTb1hQS0N6Rl85OG5mcnBnTUdvMlZ0US1INGR1bGRzNi1ET0dlaFVvQ1d0UWFWSXcwUVZNQjRzUXQ5VXYzMTJRcFBxd1Q1bENHQlA0dk0wdGJRMDRvdDRWaVpJbTFtOFEybkJqQ0NGcGUzVTM2ZW14SGhJNjVuT1A5blk4cTRUM2JUNFhQNzNhTjR0ckJWdVRrbWRveDdPSUM5b1ZBZU0tbDRsbXloWEU2cjEtUWk3akhZTTlkVU5lTzdaX25NQjY2TFdzb1Fxa2d0d1VFRnZxRjBYYk0takRwMlBUOVBlUFc1dTVQSnRwWEFtUU5JdDZUc1Qzbi0?oc=5)
 
 2026-12-18 <span class="news-indication-tag">خشونة المفاصل</span>
@@ -130,6 +140,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [أمل جديد لعلاج الصلع.. عقار تجريبي يعزز نمو الشعر خلال 6 أشهر - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE11NVZjVVM1b01RYUFGRS1vbG00dDV2TGlyVnlhTFhlNmZma1N6LXhkOTViM0E2TjJVcENHcFo2dGY0YWFweUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE11NVZjVVM1b01RYUFGRS1vbG00dDV2TGlyVnlhTFhlNmZma1N6LXhkOTViM0E2TjJVcENHcFo2dGY0YWFweUE?oc=5)
+
+---
+
 ### [نتائج واعدة لنمو الشعر لدى 80% من الرجال.. حبوب يومية جديدة لعلاج تساقط الشعر - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5)
 
 2026-12-17 <span class="news-indication-tag">تساقط الشعر</span>
@@ -137,6 +157,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5)
+
+---
+
+### [«أبوحمود» يحتاج إلى 85 ألف درهم لعلاج تضخم البروستاتا - الإمارات اليوم](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmJCQ0VJNDRWWmF0b09xMFhZaXVXTDUyN3FvZkhpMmZLUGY5eUFOc1duSUU4ODhvWktXTV9BNG5YblJ5M1hSOGRBX1A3dHM3eWpucWI4WXhXbktXOVI0YXNZbEdnekZoVVVFSFo1YWNXaDAtS2lnWV9xQ2tTXzc5dFY3SjZhVlRGVTFV?oc=5)
+
+2026-12-16 <span class="news-indication-tag">تضخم البروستاتا</span>
+
+<span class="news-basis">الصلة: “تضخم البروستاتا” → داعي الاستعمال المتوقع «تضخم البروستاتا الحميد (benign prostatic hyperplasia (disease))» (L4)</span>
+
+المصدر: [الإمارات اليوم](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmJCQ0VJNDRWWmF0b09xMFhZaXVXTDUyN3FvZkhpMmZLUGY5eUFOc1duSUU4ODhvWktXTV9BNG5YblJ5M1hSOGRBX1A3dHM3eWpucWI4WXhXbktXOVI0YXNZbEdnekZoVVVFSFo1YWNXaDAtS2lnWV9xQ2tTXzc5dFY3SjZhVlRGVTFV?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن تعاطي المخدرات (substance abuse/dependence)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تعاطي المخدرات (substance abuse/dependence). 4 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تعاطي المخدرات (substance abuse/dependence). 7 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن تعاطي المخدرات (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ تعاطي المخدرات (substance abuse/dependence)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>تعاطي المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>تعاطي المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-18
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (7)
+
+### [صندوق مكافحة الإدمان ينفذ أكبر برنامج وقائي لرفع وعي طلاب المدارس بخطورة تعاطي المخدرات - بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE9Nb3FWdTgtdEUxd184Rk56NXU1T2Z4SThKbndXSm54cloxdHhnLV9wMlg2bXY3UzN3ay1sMnF1Z1o?oc=5)
+
+2026-12-20
+
+المصدر: [بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE9Nb3FWdTgtdEUxd184Rk56NXU1T2Z4SThKbndXSm54cloxdHhnLV9wMlg2bXY3UzN3ay1sMnF1Z1o?oc=5)
+
+---
+
+### [ضبط 125 ألف مخالفة مرورية وفحص 1278 سائقًا للكشف عن تعاطي المخدرات خلال 24 ساعة - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE85NkpqdGh4eWlTUG03WVNtSWVPbmxTd1ljMlF0cS1SSWJfWjJkbmNWMXU2R2R0NnZnSmtrS0taRDNlYVZvUlE?oc=5)
+
+2026-12-20
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE85NkpqdGh4eWlTUG03WVNtSWVPbmxTd1ljMlF0cS1SSWJfWjJkbmNWMXU2R2R0NnZnSmtrS0taRDNlYVZvUlE?oc=5)
+
+---
+
+### [الخليل: الحكم بالسجن عامين على مدان بتكرار تعاطي المخدرات - أمد للإعلام](https://news.google.com/rss/articles/CBMizANBVV95cUxQaFQ3NGphV2VBZk5zcWo4ZWRBZE5CeVBHQ0U3RDc3djhuNEdYSHAtNmo1OHlqNms3ZVdYY3hlWGh6aUF3QWliWDF2cW1seFl4ZXlzMV94cGhXeEd1TUZ4Z2hXeS1YWDRFQVdFQmxfcVNGWnhkSkpGY1pYOW0zRlowc2NIMzl0VDJ3YVpsazBLc1B3TDdNM3BJM1lTRk1UaW1HSFRCQzVqMGtDMDJfcEM3dzdnQnZ6Wk9LYXFGclpEam50akpfb1RZZUJ2UGxMMGRKbzFZb205LWI3NXFuSkZWRTFMUjBzUlZMbzNzODY5bElOazQxUTZoc0NJY3Y4akt1NklrV2JyaTlYcFJwXy1sMGFVT1hteHBXVml0RXU0SWlPazcwZFhYRkNoMm0xTlRKZmFpWVhQWFRlMFNXZUtkRTJ5Vks4R0tGOF9BblkxZmVpM3M4NjNtM0tOYVhqVkxEQVh5THJ6Q0NxbE42czZVNUV0N1RoUnlMSGN6UDJ2LS10eFVhTkVmX1dlWjhBeXY4R2s2OFlSX0t6VnI1U1JzODlYN0VFVjNDSmpodndJNTBhRlk2ZWduZEY4WTZCMEVFWWpLSWttRl9kSjRH?oc=5)
+
+2026-12-20
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMizANBVV95cUxQaFQ3NGphV2VBZk5zcWo4ZWRBZE5CeVBHQ0U3RDc3djhuNEdYSHAtNmo1OHlqNms3ZVdYY3hlWGh6aUF3QWliWDF2cW1seFl4ZXlzMV94cGhXeEd1TUZ4Z2hXeS1YWDRFQVdFQmxfcVNGWnhkSkpGY1pYOW0zRlowc2NIMzl0VDJ3YVpsazBLc1B3TDdNM3BJM1lTRk1UaW1HSFRCQzVqMGtDMDJfcEM3dzdnQnZ6Wk9LYXFGclpEam50akpfb1RZZUJ2UGxMMGRKbzFZb205LWI3NXFuSkZWRTFMUjBzUlZMbzNzODY5bElOazQxUTZoc0NJY3Y4akt1NklrV2JyaTlYcFJwXy1sMGFVT1hteHBXVml0RXU0SWlPazcwZFhYRkNoMm0xTlRKZmFpWVhQWFRlMFNXZUtkRTJ5Vks4R0tGOF9BblkxZmVpM3M4NjNtM0tOYVhqVkxEQVh5THJ6Q0NxbE42czZVNUV0N1RoUnlMSGN6UDJ2LS10eFVhTkVmX1dlWjhBeXY4R2s2OFlSX0t6VnI1U1JzODlYN0VFVjNDSmpodndJNTBhRlk2ZWduZEY4WTZCMEVFWWpLSWttRl9kSjRH?oc=5)
+
+---
 
 ### [الحرب ضاعفت تعاطي المخدرات وسط شباب السودان - الشرق الأوسط](https://news.google.com/rss/articles/CBMirgRBVV95cUxQSklxRHJsTHc3bGVlUEdRMW5uQW50dFNUX25HM1F1cnN1bUppU2xuUjlUTG1sV1NabVowd09nV3RUb2piNVNLbDlFQ3ZHUFF6SnJQb3VUcUduU3Z6dzQ4dWRkc2tWM2trOXo5MDcwY1gtTV9pbG9sdmFXX1lNQVdYN2p3RU5sVk5EakNZeFpYcHhINm94Um4zUGgycTV2UGtEdFcyelBCRnB6aG91U3ZWSEVqS1JTYmNFSXlMUmhtRVd4V293VFJfWUpVcUpDVjRLeTRRb1pVMXJ6RDVEcUlWdUZ5MXBtUDlFOFZ5dmFQYkNRTUtBUjBGY1k5Q240aXlXaEhpaWgtMGxiMzJaTkE1VnJyN1d2Z01yWXdNSVJiU1dsbE5Qdm9OZmI2Q2trdlZtbENiT1pzWjNyYnB0QTloNVFRMkpKeDM1T0N0YnZsTFM3SUdTVUNTLWUzMF9ZVC1NX09qSXRxVzI4Rmg4N2t6alpFcVdpTVUtRks0cHJQZ3o0QV9zSExYZ01GakpqWUowTGhMbkFtbl96cEV0dHV3NGpod2o1ZkRtWFN3cmFnbDFfdVBUR2pfYVA1b2k1NldoUW5FV1FLbEV3WmZYZ280dG80LUMxdXcwdnVyQXhYamlrbnJjS19oa2ZKYUx2ejRHVFJiMXRnLUdjeC0xanZkdnlCMV9hMjZpRldDeTFxUm9acnFTaC1vX3ZDcWNpYTQ4blE1a0V0OXF5TlhvTUE?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Lisinopril. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/lisinopril/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Lisinopril
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
 
 المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPMkNXdU44V2h1a1p5ODlnNUlGNjlsQk9fUmtrZTJWbEtSd2lXd1lmRWRvTUQ0ajcyMFgwbkVFdDFkSnc3WWFTYnhyWnFfelVUUkQwdGJZLVBERnFHS1VJQURHSnU0NnRnOFNhTEhMVmhXQXdQUVEwMGZFN0V4amUya1lJWU9KXzdIc3NSOUhEZE03OFJyMDdiWjJJRE5ldERXX1h0TXJEaWM2c1JaSnhydzFaNS11RUpLYjg2Y2t2YkpZNjlseWF1YWpJb0VPeTA0S1JnbmRqeGZnX2RnY2wxTnhwVHNOeGU5REtUN0VsTFgxZDNTeWFIODB1amdKczlGU3RlUmlETFRUN1NoYnh1ZTRXSFRHWEF5QTBabFhxV21mZUt0UHE5OXhiM0o0ZW1tb2RvZlkxWUxHZHgwNmZOazRyRnpmRC1EVmxVVXNWbUJER0NfSno1MFlWQkpuOWVxQURFWjVfS2pxRlhkemVxbw?oc=5)
+
+---
+
+### [من ضعف الانتصاب إلى تسمم الحمل.. مشكلات جنسية وإنجابية قد تنذر بخطر أمراض القلب والسكتة الدماغية - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
+
+2026-12-19 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
 
 ---
 
@@ -137,16 +147,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBWNHBBcjdlQjdrU215aVRCazN2LU1oalpjMERTSzhJUG8xTGd1OFo1R0UtTVBmb1kza1ViNTlsN092YUnSAZIEQVVfeXFMTTJSeHZGMFNuTHVRZ19MODNPaF9BcUpibWkxM2JCbkdmc001MkZXc1FrbzlrVWg5cjBDVFlhWHowb0xOWk9kQWEzTkZ3WlVjRi1ZWFJFS3l3NEU1Y1B6S1pTZDdMYTUwQkt2YVd3ZG1LTkFJcFk1TUJHS1VVU0FuRGZLS2REZFh2Qm91eXRHREtIcFpJZktpbWduUno2ME5PV1ZwLUJjRzRzUUM5SnFXcnBMQ0FCak0tYWM4QjI2OUM1Q2ZWM3BtMXRhMmVmblNMMVNlYmFsUVZxVDVsVl9oNWtGelM4QkpWTEJ0c2hTV0sxMUVaTTJaRXRRTWhDZHNkUy0wMVNyOXF4cHoyYzYzdXJuTFNMay1BcHJab2xieVBfY1dVWFQxekQ2Q3Z4MFhtal9UakZVSXFHNzdNSkpzaGNuby1sNmlVQW9sc1JOZWp5eUowSTR5NGFVSUdCbFVmaVlCb0ZJRENnNU1kYmFJc0JVeFlSbGJySmhGRTZNTm1KUUpRWXdqaF9uY2NxaFdaOEtlTlJsak5OVmgzQ0R4TDcwYmxnSHh6YS1YUm5iVHIyRWFrLVpJb3Z3VjV0OHJjU2RGYUVJRzBvdmhOejBSLWpJZXkxalNLTEltTUp6ZjZsVWlzMkZ5d3hxNWhTZS1xYk1paUl4NmszWXFrTDdCaUdYQWlrR2x6YWNhdWpVMDlRUmc?oc=5)
-
----
-
-### [من ضعف الانتصاب إلى تسمم الحمل.. مشكلات جنسية وإنجابية قد تنذر بخطر أمراض القلب والسكتة الدماغية - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
-
-2026-12-16 <span class="news-indication-tag">أمراض القلب</span>
-
-<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «chronic pulmonary heart disease» (L3)</span>
-
-المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ndUtnQ3N0cFhkX1ZuVkRCaUlvRldKVjBpcDE4cGw4NTNvZDRqNk1fQlAxeVIxbGU1YkZPRUxpel81MkJMUm1ZTzdOZnJ1U1d5VVRObUZ5Q3p1a1ViMzU2TDNGMFY?oc=5)
 
 ---
 

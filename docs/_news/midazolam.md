@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Midazolam. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Midazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Midazolam؟">
-يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>Midazolam</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Midazolam</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (25)
+## أخبار ذات صلة (26)
 
 ### [ملامسة العشب الأخضر يساعد على خفض ضغط الدم ويخفف القلق](https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yMXZnV0ItaDJHU1R3WXJfdG9UUk9pX1Q0WXFFUzNOaVhiWmhHbGlpTFdaNkIzaVZlU2l0YXhTMDczWXlTd0FxX2xkU3FzUzQ5NXc?oc=5)
 
@@ -52,6 +52,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
+
+---
+
+### [القلق، خفقان القلب - ما الذي يمكن أن يكون هذا؟](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsRklvZG9fYlozcmpLeXJSaUFXaUlNeWZxaTRIQnUzbWZGSGJKYXBOZVFDTm01Ykx4QjdGVGZwSHlkVXJsY0RtSUxlQkt4cEtkNVBjQ1d4QkZ4N2dMU0pGbmhaOWNaNFR1?oc=5)
+
+2026-12-17 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsRklvZG9fYlozcmpLeXJSaUFXaUlNeWZxaTRIQnUzbWZGSGJKYXBOZVFDTm01Ykx4QjdGVGZwSHlkVXJsY0RtSUxlQkt4cEtkNVBjQ1d4QkZ4N2dMU0pGbmhaOWNaNFR1?oc=5)
 
 ---
 

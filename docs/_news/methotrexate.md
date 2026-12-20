@@ -41,6 +41,16 @@ last_modified_at: 2026-12-20
 
 ## أخبار ذات صلة (50)
 
+### [دراسة: إضافة دواء رابع إلى علاج سرطان الدم قد تخفض خطر تفاقم المرض](https://news.google.com/rss/articles/CBMi5wNBVV95cUxQSi0zamlIX0ZsaTB0dFo2QVpvYU1QVHBsOTVYUHNqSG5pQkdleURFVEZmbjg5UHlMWV9rcjZxR1JSVFhJckpxd3F6ODVucG5GbXFDcVBoU0ZkU05hQ2ttN2gwN1A1ZUg5UWNZNVF1UVpjOW5SMmkwRjkxN1FUcVlkZktLenBtZ0xGRzR6eHdJNm1oTGZwS0lMM1F2NnVvMWdRQVBldm5EeElhZzRsLWp5RnBvcVhDcFlpR1V0M1E5bFBkcnpUUG5FV2dlckdhWDV1eWdhcnRRVTBxbk1CSDRxRGtzQ0oyaXMxQWlVN0JuSmdTU0ZfV21jQVNZU2RDdTU3VHB6a3NidzFBWDZESzN2SWdKc19ObE4xRWI1Um9JR2dQVDBneXZSVUlCNHRwdzZqd3RXS0dKTXkyeVJRQVRMVUlUa1hjdFRiMWZYZ0xCQVBJbk9ydEJORExUcDhFNlZvMHpVMGN0VVZDeGUxcXhwR2RiczhUYkFKc3VUc2JYdE5lYzZPMi1rX3JOeVpnNEZOcUtBcVdjRDRYeU5wQ3Itbm9oM19xbVh0ekxWMkU2dmNaZ01abmttRUl5bkFnNV9GZ0xhS3l0c3lxTkMtX2hMb2Vxb3cxTHlZMG9vb2huWk5HNVZNWW9z?oc=5)
+
+2026-12-20 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [المعلومة](https://news.google.com/rss/articles/CBMi5wNBVV95cUxQSi0zamlIX0ZsaTB0dFo2QVpvYU1QVHBsOTVYUHNqSG5pQkdleURFVEZmbjg5UHlMWV9rcjZxR1JSVFhJckpxd3F6ODVucG5GbXFDcVBoU0ZkU05hQ2ttN2gwN1A1ZUg5UWNZNVF1UVpjOW5SMmkwRjkxN1FUcVlkZktLenBtZ0xGRzR6eHdJNm1oTGZwS0lMM1F2NnVvMWdRQVBldm5EeElhZzRsLWp5RnBvcVhDcFlpR1V0M1E5bFBkcnpUUG5FV2dlckdhWDV1eWdhcnRRVTBxbk1CSDRxRGtzQ0oyaXMxQWlVN0JuSmdTU0ZfV21jQVNZU2RDdTU3VHB6a3NidzFBWDZESzN2SWdKc19ObE4xRWI1Um9JR2dQVDBneXZSVUlCNHRwdzZqd3RXS0dKTXkyeVJRQVRMVUlUa1hjdFRiMWZYZ0xCQVBJbk9ydEJORExUcDhFNlZvMHpVMGN0VVZDeGUxcXhwR2RiczhUYkFKc3VUc2JYdE5lYzZPMi1rX3JOeVpnNEZOcUtBcVdjRDRYeU5wQ3Itbm9oM19xbVh0ekxWMkU2dmNaZ01abmttRUl5bkFnNV9GZ0xhS3l0c3lxTkMtX2hMb2Vxb3cxTHlZMG9vb2huWk5HNVZNWW9z?oc=5)
+
+---
+
 ### [علاج المناعة يفتح نافذة أمل جديدة أمام مرضى سرطان المعدة المتقدم - نيو ترك بوست](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3N5aTR6UVFzRTVXZjN0emU4d2RPUGVaN0l6MUFhdXN6TXkya3BSd1d0RTVrQUswcGVld3dQempjblpLTGo2N1pjTGJSZUZxZk5sNnFPNVVvWEtHblVtU2pNZTZaOWR5QmRpU1pSU1dnaVdsYXk1ekkyMEprSGUwek5xSHZvNUptUTJLWEFhYy1YQmVRSm9mVFl4Njd2cnRMVS00bEFseDR2UQ?oc=5)
 
 2026-12-20 <span class="news-indication-tag">سرطان</span>
@@ -218,6 +228,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMijgRBVV95cUxOZVgtY0pDN00wVllGSVY2akpOa2NlZ0ZubVJLZ21oNHI5bklJa3dNMzdGeEFYUG9Mc25QNFhhRkRDamFGS2ozcER3VVJUd1U1RDN5RHdDdHlLVmFJZjEwaGhsTEhmS2xYbnNneVVlYWdsbExiWUxwd3NPM1NGR2tUYVhBZWZoWXRoNmFLRXBTYkJ4UDY3VnhUVkc5WDZXVzE2RUtXajhEcXdsSk50VkN3UjNaejJtcVdRVHQwV2dZaWhIdnFaS2pjUmJVVGx0cGw2c0tuTWZFVkljLUVnX0F0N2wzSGFHMnQ1UGNISk42RWJ4eWN5bkhCejZmaHpyMGpBRHQ3WTlTY1pwUTJjVEtxSWtnSC1meHFQeks2Yjl6ek9zYnlNVGRfUTJLWERSNU5VLTdHMGZfNjlrWmV4QUsybUxva3BEbUZYQTd6R19FbUNqbEpoWEY5eGg3VzUzdjVtSDBjZ0pEYUFOenhvQVZhY0RSUjg3RERLSE1ZWmpKRy02amlZTVlHMURjNDJ2TEdlX0JzX1VDT2pVQm5Tcnc3aERkVXY4RHh5TmoyWDJuR3Vnb1hrV3JLN2RTOUFMa0Y0SHNaSEZRYUVwQ0xiR2tTTkQ1ZTQwcWJ1SlZrOHBtUmxYZklNZFoyYUs3UG55LXM1bFpjejNPMGd6MWg2aUR5WnVYak9zRUFfajZ1QWVB?oc=5)
+
+---
+
+### [جراحة دقيقة لإعادة بناء اللسان لمريض سرطان يبلغ من العمر 36 عامًا.](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRU42WHJOdGhHTHVKUWI5TEpQaVJoYVpZOGhGeE5zM3k2TWlkWkRwNzRKUDhqYWZ4NS1ESTRicE40RUU5bFk3cUd5UDB6OW9raWRIWGR2Vl9LYkhjY2hkb0JITVdfNy1zSk9MbldOTzZxMk9DbC1ES2NybGcySmQtVFVZVmFvZw?oc=5)
+
+2026-12-17 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxNRU42WHJOdGhHTHVKUWI5TEpQaVJoYVpZOGhGeE5zM3k2TWlkWkRwNzRKUDhqYWZ4NS1ESTRicE40RUU5bFk3cUd5UDB6OW9raWRIWGR2Vl9LYkhjY2hkb0JITVdfNy1zSk9MbldOTzZxMk9DbC1ES2NybGcySmQtVFVZVmFvZw?oc=5)
 
 ---
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [خبر صح](https://news.google.com/rss/articles/CBMirgRBVV95cUxNNEh6ckN2cm50SWJRYTB0a0lhakxJNlVqaFBFT0oxQnBBcHBKdG96T2pNTTF6TGtDd0labVRmWkp6LXVCNFVya084TlJiWGtKWW5BOXEtb0t5cm10cU5jVXlTaTdfR2p0dUo3YktKR2dvZUhlYlZJdVdwUkNuVmg1MEhhSGdOZFRSOUtaMVJNeHBtbHBVbFF5Q3Bfd2l6bVhmTEZjalAyN1F5OHNLUE90RzZEczhZVV9YXzUyNUpxT2RkT08wYXZ3dEpqY2FvbkVtNDJlTHNST0RsSURtd2REV3UwNVBWOEFmNm1jdEpDUXdRSTZDajczSmFJc3l5M1lGck96R2VJSnFqNEVITjN0ODY2UEpadTU4QXJJQmpQVHY3LVpqd0RVd0Mxa3VZMFFpaXJrN1ZXc2dDNF9rTHhRaVJOYzFEZ3kxclpqRF9TX1EzNWlpaVdQUUxXSjlLbk9UYUQ4RnJwRjV5TERDMUYzTWFDRlptYUlVRUNKcXQtUTcxbFRDSl84N2N1RHFLb19qZDVmank1enJ6M2l0d25JblJySWFiMERWS3U3U3hCeVdhMFRwcVczSWVGdFI2RmlpRGtXVC1GQnc1NW51TjRvMElTaWhOQk9mVGtJVFJ6c1Zmb1hQWmYzQnF1VDRkV1JXMzNMemtuVnZRLW9LZHlpdktWRW02NFQ3RWRaalowS29OVm5hQnRVTjBveGJsSDk1QUZlXzVWWF90VmlybXc?oc=5)
-
----
-
-### [بالتزامن مع وزارة الصحة.. 6 طرق للوقاية من سرطان الرئة والكشف المبكر - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RYnpNeHcyak4yY3JBdXQ1VlZlTnpzcXhYVkJGM2RDTFZGLUljYlhYWllQWjhoN1hfcVBKU1VmQkxpLVBP?oc=5)
-
-2026-12-13 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9RYnpNeHcyak4yY3JBdXQ1VlZlTnpzcXhYVkJGM2RDTFZGLUljYlhYWllQWjhoN1hfcVBKU1VmQkxpLVBP?oc=5)
-
----
-
-### [6 خطوات قد تساعدكِ على الحد من خطر عودة سرطان الثدي - الشرق الأوسط](https://news.google.com/rss/articles/CBMisANBVV95cUxQRmdNZXY3eUNEVG4yWUR6eWJKSXgzX2N1T2I1Yl82dm9jU2FGcW5TU2VSQjRiRlNGaGtrcHBTU0JWQXZaYWpTNGZianp5enJ3WWdyd0swQk9qUGlSaWFQRW1zMFN6S3BVV2xPbWpKWXI5azlndTh3UkZud1MwR3hsTDNCdVQyYldwQUtlZXVkaVZ5dkwwQ244anQwZjNuWkxMQno1NGVJcVkyWnBXX0dBUWdYV3gtNEl4aFBIU2ZyNk0wZTZnTDZKbEVYMUpKXzVEZ1FQTEU2MzVvQnJQamc1b214XzlJVTlDdUl1SWxGWFJpNENrQ2diamtMbUZ6LVRqdlluTmo5ZWlvLXV6VVNlekVpb01qVWkyWWFvbXFWczFseDBmZldXYWtJeG1uZG5jV1dmRkVBSEdyUzQ5aDV1WVdKenQ2TXNObWFXbUVuQUQ4ZjF2ckdkT2J6UmhLRGs3cjhOUGpMR1hndkk4RVB3MFktOUNtZmZrcEJsNmFSUTRIcnJCMEpvZHQ0SzdnenF2dHBMQk95eW9iRW1oSzcycXVfZWFNYXZkUG1XSV9wcWQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMisANBVV95cUxQRmdNZXY3eUNEVG4yWUR6eWJKSXgzX2N1T2I1Yl82dm9jU2FGcW5TU2VSQjRiRlNGaGtrcHBTU0JWQXZaYWpTNGZianp5enJ3WWdyd0swQk9qUGlSaWFQRW1zMFN6S3BVV2xPbWpKWXI5azlndTh3UkZud1MwR3hsTDNCdVQyYldwQUtlZXVkaVZ5dkwwQ244anQwZjNuWkxMQno1NGVJcVkyWnBXX0dBUWdYV3gtNEl4aFBIU2ZyNk0wZTZnTDZKbEVYMUpKXzVEZ1FQTEU2MzVvQnJQamc1b214XzlJVTlDdUl1SWxGWFJpNENrQ2diamtMbUZ6LVRqdlluTmo5ZWlvLXV6VVNlekVpb01qVWkyWWFvbXFWczFseDBmZldXYWtJeG1uZG5jV1dmRkVBSEdyUzQ5aDV1WVdKenQ2TXNObWFXbUVuQUQ4ZjF2ckdkT2J6UmhLRGs3cjhOUGpMR1hndkk4RVB3MFktOUNtZmZrcEJsNmFSUTRIcnJCMEpvZHQ0SzdnenF2dHBMQk95eW9iRW1oSzcycXVfZWFNYXZkUG1XSV9wcWQ?oc=5)
 
 ---
 

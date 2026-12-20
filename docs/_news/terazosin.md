@@ -154,6 +154,16 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [أمل جديد لعلاج الصلع.. عقار تجريبي يعزز نمو الشعر خلال 6 أشهر - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE11NVZjVVM1b01RYUFGRS1vbG00dDV2TGlyVnlhTFhlNmZma1N6LXhkOTViM0E2TjJVcENHcFo2dGY0YWFweUE?oc=5)
+
+2026-12-18 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE11NVZjVVM1b01RYUFGRS1vbG00dDV2TGlyVnlhTFhlNmZma1N6LXhkOTViM0E2TjJVcENHcFo2dGY0YWFweUE?oc=5)
+
+---
+
 ### [توصيات جديدة في علاج ارتفاع ضغط الدم وإعادة التأهيل بعد السكتة الدماغية.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGVEOG5CbU5jMUp5MlY5REFVUVdKc0wwTXdUUDVnS2RCS1RXclJQQXdYdFFld1YtME1SYkxIREdQZE9UNlNIS2Mtd3ZBTWw5cUx3ZHFkcmJFbTBuMmd1cm9JaDdJb3BxYlJnUEcwVjJGaTdUQUpUaHlldHBibXczVXRheUQ5czF2eDJVTzVKdTNLX0lLZENuY3g3dVpkYTE2VGc?oc=5)
 
 2026-12-18 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiogNBVV95cUxQZmdPVDR5d0IxZ0xuZlZCNDFDYlA0bTdsakRkZlVKOUN6WnFLSzh0M3NiME1Gd1VseFF1c2xVYVcxbWRGX09qbVNxOEk5SEpjZTJfSXRTY3YxR3JRaXI5enhydlM5S3IxejQ2ZmdaUXBxT0FZczJIRUF2bzZjNHVXcDkzcFRwOXBMUkVycDZYTWtIVFRacjFPSVJJTEx1cVd6eFg0VnRmcDNpRGlMcWVKVWR4b0ZYZ3dPWmFVeURrUTNFQi1QXy1jQWJvTGY0WjM5dmRXUUJnekRBemQ4Yjhkd0JsXzIxUV8weFUzYmxsWWZ4NE1yZDJxclBxWHF4WWE1emxoZzk1eWNGajV4ZkFKOUhrTHYxNDVWVlh2U3lERWNEOWEwdUR5SFJkVzcwZUpZUDctNVhMR0VIbXpHZnVxLWRMeXlFTVpxajVsV2h2TjhTZGZnWktnOEVFekJtZHlaS1ptOU8zcDFGNkV4eE0yTktUcEJkSm9IeUg3R1VxUndZVEpJeTZMd2lRRS1RbGRfTU03b05FQWNRdE1SM3NNTnd3?oc=5)
-
----
-
-### [تطبيق ذكي يخفف نوبات الشقيقة](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRmEwUVJmdGl3RlpNVUtIVzlQQ29FclRpZk5sczdLNGY0YmFvMUFFa3NUTTN5RzlwRFV6cUtGampENV9hVFFMN1VVdEJpc2EtRjEyUThMb0M3Wkw4dGwya3pEaG4xb2xjQUIzcUNTZ3N4N2NIeEJEUmxaZEl5cld1V0R3eURiTndPcEtZMHpVNTVtUDZCc0R2dmhva0JpQnZqamdtME1zdElBVWl0c0U2TzZyVF9fZEtwOThBZlJEZk9kNnlod01EVndYYVFzbkw1WW56UzVVYVVzcUhKOTVxQWZITE9wVDRfb1FaMVg4NmdUaWdJcTNFX1Q3cnFBaFVzSndpclRrbXZUNEIzT0REenV3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [الديار](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRmEwUVJmdGl3RlpNVUtIVzlQQ29FclRpZk5sczdLNGY0YmFvMUFFa3NUTTN5RzlwRFV6cUtGampENV9hVFFMN1VVdEJpc2EtRjEyUThMb0M3Wkw4dGwya3pEaG4xb2xjQUIzcUNTZ3N4N2NIeEJEUmxaZEl5cld1V0R3eURiTndPcEtZMHpVNTVtUDZCc0R2dmhva0JpQnZqamdtME1zdElBVWl0c0U2TzZyVF9fZEtwOThBZlJEZk9kNnlod01EVndYYVFzbkw1WW56UzVVYVVzcUhKOTVxQWZITE9wVDRfb1FaMVg4NmdUaWdJcTNFX1Q3cnFBaFVzSndpclRrbXZUNEIzT0REenV3?oc=5)
 
 ---
 
