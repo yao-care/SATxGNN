@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Nicorandil. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن Nicorandil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Nicorandil؟">
-يوجد حاليًا <strong>38 خبرًا</strong> عن <strong>Nicorandil</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>40 خبرًا</strong> عن <strong>Nicorandil</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/nicorandil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (38)
+## أخبار ذات صلة (40)
+
+### [آلام الركبة في الشتاء ليست مقصورة على كبار السن فقط: 3 خرافات عن خشونة المفاصل - مانكيش نت](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUk9zTEI4Rm9lWS1XU3hDc3J0WkVPd0J3bmZGZlRRMmNGYl9DRmpBVWhLSnA1OVp2UzNQMjFiTWhxNEJXSGdSQld0YUNHVjZIYWd0ZTNuTzRPUUdkYm54anlrejRGQnNZRExzLTNvUmpxVmhRNmxjQTBzdjhSR3hwSXZSMjdETlRueDQ5ZUMwTHNjM3Y5OWxLMWJScDUtUk9pcnNNdEl3WFdXVGg2TjNzOThjR0V2aXNnc284RGlRNUowWVo3c0NwWTUwc3F1Y1VTSEF1Q0lFTVJvQ3ZkRVVMTlVHWG5rTWozZG13cGxKRlJsOTVhbkRQQ19RTGxrSW9McWtnV3ZCMUtYOUNIU0E5WGtkeVN6NVY4bnVuYVpmbDI0RVZuM1VoblJyNXYyUjVCMHViMXRlOXZXbDdLdnpzSnNn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUk9zTEI4Rm9lWS1XU3hDc3J0WkVPd0J3bmZGZlRRMmNGYl9DRmpBVWhLSnA1OVp2UzNQMjFiTWhxNEJXSGdSQld0YUNHVjZIYWd0ZTNuTzRPUUdkYm54anlrejRGQnNZRExzLTNvUmpxVmhRNmxjQTBzdjhSR3hwSXZSMjdETlRueDQ5ZUMwTHNjM3Y5OWxLMWJScDUtUk9pcnNNdEl3WFdXVGg2TjNzOThjR0V2aXNnc284RGlRNUowWVo3c0NwWTUwc3F1Y1VTSEF1Q0lFTVJvQ3ZkRVVMTlVHWG5rTWozZG13cGxKRlJsOTVhbkRQQ19RTGxrSW9McWtnV3ZCMUtYOUNIU0E5WGtkeVN6NVY4bnVuYVpmbDI0RVZuM1VoblJyNXYyUjVCMHViMXRlOXZXbDdLdnpzSnNn?oc=5)
+
+---
 
 ### [حبوب تؤخذ بالفم..دواء جديد لعلاج الصلع يعيد نمو الشعر خلال 6 أشهر - اليوم السابع](https://news.google.com/rss/articles/CBMiugNBVV95cUxOZ2VrQ21JZWhOQXJVT0NEdEdURElnaUlrNXRCWk5xRnpBeUxiWnMtMUtISC1kUDNPbm45SXZZZk40TGREUWI4aF9kVEUteWlfZ0Y0VnNQTnQzZnlDVU14UFRjSXJldTBSVWJTMmVvZk9TbnRtb3EwVXBUV2RydGpUSDdRQmF4b2NmTHg3cTY0bWpCdzhJUzg1QlVYTlVWM3BOdmV1Qm9xNGcteW1WMEU1M2NPbWNrSFAwd0RmSDVuQlluODczUENWeGNFSVZoOVNyZGdZS1pTQjZpTm1WNVNXczkwWnhtWEZPV043T0pvbE00LUt0M1hoMEkwMHlDZVptREpCUEZGdU4yenNDRVNiZHYtdjl1cXJYVVhSdnRjYWp6Z3ZJRTdsTWdnZVI2QXB0VjJ4dUQ5Ym9tSDlhRVNRbHVxb2tuR2dnUkt3Mk1BVDNULUtGeUx6VE95b29Nd0liVjg2T0Y5WDZZb0kyaXF0VUxSandFMEJUeDdlcFVCbHhOWnhEM0NCZUZ2UXVGQU04RWRDNTBJQmV1alhyVkRYWVIycUhtdHpaYjQyZUszUFZvNWdCQlFRa0ZR0gG6A0FVX3lxTE5nZWtDbUllaE5BclVPQ0R0R1RESWdpSWs1dEJaTnFGekF5TGJacy0xS0hILWRQM09ubjlJdllmTjRMZERRYjhoX2RURS15aV9nRjRWc1BOdDNmeUNVTXhQVGNJcmV1MFJVYlMyZW9mT1NudG1vcTBVcFRXZHJ0alRIN1FCYXhvY2ZMeDdxNjRtakJ3OElTODVCVVhOVVYzcE52ZXVCb3E0Zy15bVYwRTUzY09tY2tIUDB3RGZINW5CWW44NzNQQ1Z4Y0VJVmg5U3JkZ1lLWlNCNmlObVY1U1dzOTBaeG1YRk9XTjdPSm9sTTQtS3QzWGgwSTAweUNlWm1ESkJQRkZ1TjJ6c0NFU2Jkdi12OXVxclhVWFJ2dGNhanpndklFN2xNZ2dlUjZBcHRWMnh1RDlib21IOWFFU1FsdXFva25HZ2dSS3cyTUFUM1QtS0Z5THpUT3lvb013SWJWODZPRjlYNllvSTJpcXRVTFJqd0UwQlR4N2VwVUJseE5aeEQzQ0JlRnZRdUZBTThFZEM1MElCZXVqWHJWRFhZUjJxSG10elpiNDJlSzNQVm81Z0JCUVFrRlE?oc=5)
 
@@ -97,6 +107,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “تضخم البروستاتا” → داعي الاستعمال المتوقع «تضخم البروستاتا الحميد (benign prostatic hyperplasia (disease))» (L4)</span>
 
 المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMiiARBVV95cUxQb0VUU2JmRVRidldZUGYyaS1vaDNYekx3Y3VSUGhtSzBGSnk1bU01MnpTbmxJaXFGUnFnWGZNcTdYUmNONmcyalhDQm9YNjhheFFCZXJQUm45UnlsajViTGVIdl9QVl9ZeEpqRlZ6cExXX3pWLWJhZzZqNnVxX1JabDBGUVhrT3UxRXhSd1pUSDA4cnBjd0t1NDcwNHk3Q25fUm93TEREdGNCd3BXaUhZWHBLZW9xcE9jZ1dCSXNnR3JpUlR5aHl0TWpydGxIN0g0bzRXU2NTZ2dKb0hyd1o0eWt0a2Z2YjFCUjVtTDZDSG5tQTBSTFY2c21BV04zcjhQTlRrRGlQZVpFQ0VsejZkTWpWWWtBVi1jaVpFVm9BZUY1T1BBV003MEFNUE92N1FITmpRc0UzUkVmeFgwQnBqQ2pMRzBOS19pOTRzanlsdmtaUkx3VnUxQ0tnVFMwZWprc1E4U3NkS1BWQ3czNkI3MHlwdklnQW9tWVFjYlhhX2NMRWR6WFVyRWhQVzlMSWh6LXlKSGt1dHItbFFydnpmejJNZ19nWjc0aVpFZWNHb21VZUhOd09jSlBEeWxaTXFLSWg0RkZwSXpwRE56N0RjSTNqSkI2VjRDblVpekJUejU2T2RjZXdaX2pUbm01YnJKYkhjOG5mZVIycGpYMVcxR3pOUC1kWHZ4?oc=5)
+
+---
+
+### ["أوزمبيك الشعر"! .. دواء واعد قد يحدث ثورة في علاج الصلع الوراثي | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMi3wJBVV95cUxPUHdJRTkxWTVwdU9hTE01bC1jNlZTNzdUNjNPcUl0OGllZ3VlWVJ2T2tGWXM1YnF2RUtUeU4xRnpKWjJRcXlZSjM1WHJoOXpkbm96YU1PQ0duS0lXd3YyMVdOcjBWM3ZRa3NfZk8yMnVCUDdCX0NsRkFXc1NQa3dLY3pFd1ZrMndjTWJDb0RjR3ZLYmVJZUZoem96TzZQT3JEcG9wRVZoOTliMkdTeEVfTVFFZkZ2VktYZjNyWXo4cUZ5MV9fOXlzVm0zaEx2a2laX1F2dmpzZzZZSFQ5OTRMOExFSjlTVG9fbTJYVEsza2RMUWRzcnQtZTZ1Qk1zbXc4UjQ0YWtxQndPWkpXTXhsSGJFT0otLWZsVmhRUEtnUzBwSVRrRVk4ZVBKM21QVnB1UXE0OHUybERkTU5aUVZ1QVBKY3FENWVZTFFtN2FEeGpDWkhNVDZiSG5oRllpcFk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الصلع</span> <span class="news-indication-tag">الصلع الوراثي</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMi3wJBVV95cUxPUHdJRTkxWTVwdU9hTE01bC1jNlZTNzdUNjNPcUl0OGllZ3VlWVJ2T2tGWXM1YnF2RUtUeU4xRnpKWjJRcXlZSjM1WHJoOXpkbm96YU1PQ0duS0lXd3YyMVdOcjBWM3ZRa3NfZk8yMnVCUDdCX0NsRkFXc1NQa3dLY3pFd1ZrMndjTWJDb0RjR3ZLYmVJZUZoem96TzZQT3JEcG9wRVZoOTliMkdTeEVfTVFFZkZ2VktYZjNyWXo4cUZ5MV9fOXlzVm0zaEx2a2laX1F2dmpzZzZZSFQ5OTRMOExFSjlTVG9fbTJYVEsza2RMUWRzcnQtZTZ1Qk1zbXc4UjQ0YWtxQndPWkpXTXhsSGJFT0otLWZsVmhRUEtnUzBwSVRrRVk4ZVBKM21QVnB1UXE0OHUybERkTU5aUVZ1QVBKY3FENWVZTFFtN2FEeGpDWkhNVDZiSG5oRllpcFk?oc=5)
 
 ---
 

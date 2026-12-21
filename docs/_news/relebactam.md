@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Relebactam. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/relebactam/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن Relebactam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Relebactam؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Relebactam</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Relebactam</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/relebactam/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [نتائج pH ديال البول: حمضي، قلوي و مؤشرات التهاب المسالك البولية - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMizAJBVV95cUxPd3pSc3lCTW5aUFdIQ2czV3FOR29PVFBkaXhDWWIxbGRWODJuZFcwei1ES2Z5Y25kYTlsenk5aUdDTGktY0VRYlZHU3B2TFh3UDNZVmZsRlQwVHBTMUNFNFVjdElhc3hOTjlOYURld2h5am9VM3JVT21IZ3k4d1hsTi1nNTFfZ2VHTjBGV0dlYW55ZUc0X192M2dSZHB0cXdzcWNTVm5Sbld5QVNsVG5vejdqaWJtS3VWTTh2dGtsTUVsMzNNSWlCZ0ZENUFsUXhxUG9IM2N1amZjY05zM0FKWEhpUTZpcTBzc3hJd21ELUsyT3dBbUYyRWg2MEQwTm5ZOGttanpNODRTQXJPVUFza0N5XzdESjQ3UnpRVjBkNl95TVR1ZEpXQ2pxb1E2MDk4TmcxVkw4NGdOVmRSQWM2OVdYU1dfWjhLUkhUZg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">التهاب المسالك البولية</span>
+
+<span class="news-basis">الصلة: “التهاب المسالك البولية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMizAJBVV95cUxPd3pSc3lCTW5aUFdIQ2czV3FOR29PVFBkaXhDWWIxbGRWODJuZFcwei1ES2Z5Y25kYTlsenk5aUdDTGktY0VRYlZHU3B2TFh3UDNZVmZsRlQwVHBTMUNFNFVjdElhc3hOTjlOYURld2h5am9VM3JVT21IZ3k4d1hsTi1nNTFfZ2VHTjBGV0dlYW55ZUc0X192M2dSZHB0cXdzcWNTVm5Sbld5QVNsVG5vejdqaWJtS3VWTTh2dGtsTUVsMzNNSWlCZ0ZENUFsUXhxUG9IM2N1amZjY05zM0FKWEhpUTZpcTBzc3hJd21ELUsyT3dBbUYyRWg2MEQwTm5ZOGttanpNODRTQXJPVUFza0N5XzdESjQ3UnpRVjBkNl95TVR1ZEpXQ2pxb1E2MDk4TmcxVkw4NGdOVmRSQWM2OVdYU1dfWjhLUkhUZg?oc=5)
+
+---
 
 ### [أطعمة ومشروبات تقلل تكرار التهاب المسالك البولية.. أبرزها التوت البري والتفاح - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpbEJMQkFXRTUwd1dTZXNYRTk2ajdUWk5IMkZMcERIWmlpQlBJbGo0djZNQXVhWlRab1FnZUl1dkdEQkZvLWNF?oc=5)
 

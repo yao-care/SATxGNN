@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الصلع الوراثي (genetic alopecia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الصلع الوراثي (genetic alopecia). 3 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الصلع الوراثي (genetic alopecia). 4 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/genetic-alopecia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن الصلع الوراثي (genetic alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الصلع الوراثي (genetic alopecia)؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>الصلع الوراثي (genetic alopecia)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الصلع الوراثي (genetic alopecia)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
 
 ### ["أوزمبيك الشعر"! .. دواء واعد قد يحدث ثورة في علاج الصلع الوراثي | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQa2RvaVhOeHhIT1NfQlhWS2x5ZUt0RlJwU3pFU0xmakNCUm0xNjZYdlFsbGJrTFJVWnRLUEdBYnZuMEc0OVBpa3RGcDZkNWdqdzd6SzdDMTNtMWIwVjJ3MHB1VFVxTFFheEZORXQ1QjVGQ3ZBWEFtYWM1cHpvUWxrR04tZHJZNDc5MjJPRVQtTENSZG1fcG8yektudDdmSFU4dXpfckU0c1Bkc0pNa29jU2kxQXZ6eS0xQTA5aWI1bDd4aHVvMnUwUHFPTmtvaXBNTzFHaE54WkVEeVJDSGs3T21GWTJkMTdNRnJFOW10NDBjcW55UkhhX3dUTUdCTGhUUWp1cE9jYTFoZ1FrM2RpTWhFOTlVa0o1bkxpTWRmNkFlbmd6aUVtSzZqZmFTSlo0TnZGQVRoeER1T0ZDc3FzdlAzQmxDc2Y4T1ZWcUVON0NKaDBfY3RURlB5T0pMeUk?oc=5)
 
@@ -45,6 +45,14 @@ last_modified_at: 2026-12-20
 2026-12-19
 
 المصدر: [خليجيون](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9BUl9wTWZBaThHajJIZFplbUdfM3YyZEVFdnR6dWlnOGZRcDVhbExFc2YwbFFwVmZ5N3pEQVJ2cFdKY201VDB6eTNR?oc=5)
+
+---
+
+### ["أوزمبيك الشعر"! .. دواء واعد قد يحدث ثورة في علاج الصلع الوراثي | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMi3wJBVV95cUxPUHdJRTkxWTVwdU9hTE01bC1jNlZTNzdUNjNPcUl0OGllZ3VlWVJ2T2tGWXM1YnF2RUtUeU4xRnpKWjJRcXlZSjM1WHJoOXpkbm96YU1PQ0duS0lXd3YyMVdOcjBWM3ZRa3NfZk8yMnVCUDdCX0NsRkFXc1NQa3dLY3pFd1ZrMndjTWJDb0RjR3ZLYmVJZUZoem96TzZQT3JEcG9wRVZoOTliMkdTeEVfTVFFZkZ2VktYZjNyWXo4cUZ5MV9fOXlzVm0zaEx2a2laX1F2dmpzZzZZSFQ5OTRMOExFSjlTVG9fbTJYVEsza2RMUWRzcnQtZTZ1Qk1zbXc4UjQ0YWtxQndPWkpXTXhsSGJFT0otLWZsVmhRUEtnUzBwSVRrRVk4ZVBKM21QVnB1UXE0OHUybERkTU5aUVZ1QVBKY3FENWVZTFFtN2FEeGpDWkhNVDZiSG5oRllpcFk?oc=5)
+
+2026-12-19
+
+المصدر: [وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMi3wJBVV95cUxPUHdJRTkxWTVwdU9hTE01bC1jNlZTNzdUNjNPcUl0OGllZ3VlWVJ2T2tGWXM1YnF2RUtUeU4xRnpKWjJRcXlZSjM1WHJoOXpkbm96YU1PQ0duS0lXd3YyMVdOcjBWM3ZRa3NfZk8yMnVCUDdCX0NsRkFXc1NQa3dLY3pFd1ZrMndjTWJDb0RjR3ZLYmVJZUZoem96TzZQT3JEcG9wRVZoOTliMkdTeEVfTVFFZkZ2VktYZjNyWXo4cUZ5MV9fOXlzVm0zaEx2a2laX1F2dmpzZzZZSFQ5OTRMOExFSjlTVG9fbTJYVEsza2RMUWRzcnQtZTZ1Qk1zbXc4UjQ0YWtxQndPWkpXTXhsSGJFT0otLWZsVmhRUEtnUzBwSVRrRVk4ZVBKM21QVnB1UXE0OHUybERkTU5aUVZ1QVBKY3FENWVZTFFtN2FEeGpDWkhNVDZiSG5oRllpcFk?oc=5)
 
 ---
 

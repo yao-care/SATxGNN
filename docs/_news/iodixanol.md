@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Iodixanol. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/iodixanol/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن Iodixanol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Iodixanol؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Iodixanol</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Iodixanol</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/iodixanol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [آلام الركبة في الشتاء ليست مقصورة على كبار السن فقط: 3 خرافات عن خشونة المفاصل - مانكيش نت](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUk9zTEI4Rm9lWS1XU3hDc3J0WkVPd0J3bmZGZlRRMmNGYl9DRmpBVWhLSnA1OVp2UzNQMjFiTWhxNEJXSGdSQld0YUNHVjZIYWd0ZTNuTzRPUUdkYm54anlrejRGQnNZRExzLTNvUmpxVmhRNmxjQTBzdjhSR3hwSXZSMjdETlRueDQ5ZUMwTHNjM3Y5OWxLMWJScDUtUk9pcnNNdEl3WFdXVGg2TjNzOThjR0V2aXNnc284RGlRNUowWVo3c0NwWTUwc3F1Y1VTSEF1Q0lFTVJvQ3ZkRVVMTlVHWG5rTWozZG13cGxKRlJsOTVhbkRQQ19RTGxrSW9McWtnV3ZCMUtYOUNIU0E5WGtkeVN6NVY4bnVuYVpmbDI0RVZuM1VoblJyNXYyUjVCMHViMXRlOXZXbDdLdnpzSnNn?oc=5)
+
+2026-12-20 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUk9zTEI4Rm9lWS1XU3hDc3J0WkVPd0J3bmZGZlRRMmNGYl9DRmpBVWhLSnA1OVp2UzNQMjFiTWhxNEJXSGdSQld0YUNHVjZIYWd0ZTNuTzRPUUdkYm54anlrejRGQnNZRExzLTNvUmpxVmhRNmxjQTBzdjhSR3hwSXZSMjdETlRueDQ5ZUMwTHNjM3Y5OWxLMWJScDUtUk9pcnNNdEl3WFdXVGg2TjNzOThjR0V2aXNnc284RGlRNUowWVo3c0NwWTUwc3F1Y1VTSEF1Q0lFTVJvQ3ZkRVVMTlVHWG5rTWozZG13cGxKRlJsOTVhbkRQQ19RTGxrSW9McWtnV3ZCMUtYOUNIU0E5WGtkeVN6NVY4bnVuYVpmbDI0RVZuM1VoblJyNXYyUjVCMHViMXRlOXZXbDdLdnpzSnNn?oc=5)
+
+---
 
 ### [أمل جديد لمرضى خشونة المفاصل.. مركب دوائي يحمي الغضاريف - جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxONTdoR0JHbWpBOVRvR3RWXzhZSXVkZU5MTHFtYkY3SlNOTFNfcTVYTG5HdWRWSVZvUTdKQzFyUWlEczZJemdxdFpZbWJULVpTb1hQS0N6Rl85OG5mcnBnTUdvMlZ0US1INGR1bGRzNi1ET0dlaFVvQ1d0UWFWSXcwUVZNQjRzUXQ5VXYzMTJRcFBxd1Q1bENHQlA0dk0wdGJRMDRvdDRWaVpJbTFtOFEybkJqQ0NGcGUzVTM2ZW14SGhJNjVuT1A5blk4cTRUM2JUNFhQNzNhTjR0ckJWdVRrbWRveDdPSUM5b1ZBZU0tbDRsbXloWEU2cjEtUWk3akhZTTlkVU5lTzdaX25NQjY2TFdzb1Fxa2d0d1VFRnZxRjBYYk0takRwMlBUOVBlUFc1dTVQSnRwWEFtUU5JdDZUc1Qzbi0?oc=5)
 

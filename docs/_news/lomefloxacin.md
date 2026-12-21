@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Lomefloxacin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/lomefloxacin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن Lomefloxacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Lomefloxacin؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Lomefloxacin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Lomefloxacin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/lomefloxacin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [نتائج pH ديال البول: حمضي، قلوي و مؤشرات التهاب المسالك البولية - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMizAJBVV95cUxPd3pSc3lCTW5aUFdIQ2czV3FOR29PVFBkaXhDWWIxbGRWODJuZFcwei1ES2Z5Y25kYTlsenk5aUdDTGktY0VRYlZHU3B2TFh3UDNZVmZsRlQwVHBTMUNFNFVjdElhc3hOTjlOYURld2h5am9VM3JVT21IZ3k4d1hsTi1nNTFfZ2VHTjBGV0dlYW55ZUc0X192M2dSZHB0cXdzcWNTVm5Sbld5QVNsVG5vejdqaWJtS3VWTTh2dGtsTUVsMzNNSWlCZ0ZENUFsUXhxUG9IM2N1amZjY05zM0FKWEhpUTZpcTBzc3hJd21ELUsyT3dBbUYyRWg2MEQwTm5ZOGttanpNODRTQXJPVUFza0N5XzdESjQ3UnpRVjBkNl95TVR1ZEpXQ2pxb1E2MDk4TmcxVkw4NGdOVmRSQWM2OVdYU1dfWjhLUkhUZg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">التهاب المسالك البولية</span>
+
+<span class="news-basis">الصلة: “التهاب المسالك البولية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMizAJBVV95cUxPd3pSc3lCTW5aUFdIQ2czV3FOR29PVFBkaXhDWWIxbGRWODJuZFcwei1ES2Z5Y25kYTlsenk5aUdDTGktY0VRYlZHU3B2TFh3UDNZVmZsRlQwVHBTMUNFNFVjdElhc3hOTjlOYURld2h5am9VM3JVT21IZ3k4d1hsTi1nNTFfZ2VHTjBGV0dlYW55ZUc0X192M2dSZHB0cXdzcWNTVm5Sbld5QVNsVG5vejdqaWJtS3VWTTh2dGtsTUVsMzNNSWlCZ0ZENUFsUXhxUG9IM2N1amZjY05zM0FKWEhpUTZpcTBzc3hJd21ELUsyT3dBbUYyRWg2MEQwTm5ZOGttanpNODRTQXJPVUFza0N5XzdESjQ3UnpRVjBkNl95TVR1ZEpXQ2pxb1E2MDk4TmcxVkw4NGdOVmRSQWM2OVdYU1dfWjhLUkhUZg?oc=5)
+
+---
 
 ### [مجدي يعقوب: أمراض صمامات القلب تنتشر بصورة كبيرة ولابد من تكاتف الجهود لمواجهتها - أهل مصر](https://news.google.com/rss/articles/CBMi7AJBVV95cUxOY2pmeHBCT0wwTmtxM1VYc3djaURDbEZHelB1a2c0U1NlSHpuaUVYNkM2U01RVU0zQ1BhQmZnTVpyWXZIdGVOMDhzaGxHbThOb19iYkhCbDJ2aWVPcnZUMG11ZjhOVXV1OWx0SE5QQ05qRmhDVHBtUDJOa2o0MEJRMGRLT28wajlEbHdnV0NBTDB4VG5OckhxYTFuMUdlbm54cDAzUWNKblhRUjhQNWJXeW1zZ0hxWllocTEydF9FZHNRVnE2RGY1cW5UanJTb1BRNnJDVHViN1BZQWE4Q0Q0U1ZkZWRndk9pTV9VSFdKRS1WeG1pZ21HZWtTSWFCc0M3ay1qWFQyYkd6T2wwTzZpdUN1QjVycmhEckl4Z0JBWWNBT09KWkhMVkp6UTVWdF93bGpwUm11Y3g4T1U1Y3RETGpYRWhEdEY1eFFrbWRCaTBkS0l6NVowc1NKNTd5el84UmFTTzU5Z0hQVGRW?oc=5)
 

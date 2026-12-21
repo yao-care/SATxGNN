@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Glycerin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن Glycerin
@@ -121,6 +121,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [السياسة](https://news.google.com/rss/articles/CBMimAZBVV95cUxObWp1QTV5TzliMzBmdFhDOTVtMThWakEtOGpuV0JBNW1VM1I1NWMyZkc3N25tMzY5cEk1a0VFSFB3eHgyN1NIcGhCUVVObWFscnVvSW1CWWdXN2dfeDJEbWdjVktCRFZ4MGROMlFtYmM0SGtfMlJ0M3o2SW5aUXdnM3lVRGRBMnlZd1NSNm1Db3B2UnltQmYyWERJZFNEbXh4NUl0R2lFZGpLSXhiWFo4N3lDamJ6X1k1Q0VHY1poNmZkNkI0dDZWakg1UjdzTFFtMVJWeFA0Nk8xSWpoTUZQZUZVMlZuT1ZMZTRtTVFreURqUWllX0ZnS21UdjB1Qk1CZnhLajEwRmhiV2lOcVJZdWZFZFRUNHF0ZTVJRnRBcXBrc1pidjlmSGpqb19SOW5RWGdBZnN0ZUpYSUZBekZVMGEyQXp3WTRpNnBEd09TNHJrQTJEYTBENW5VTjJKb1JFMUstUDlWN1hoMmx3aXhpSEpGUmRaU3BRTVFScWtnXzVsX1lZZnFYMzRDRENpRVJOWEI4d2lod1cwWGs4aGlEaklvQnpHbHJBMEx0TWY1YnNaMDdpQk5TTWhhcTgzZ2VWSEI2UGFRV1p0SzhkSDUzZUhlOU1uWHhQcnFud180c3FSVFNGTU5ubERnQlFsTDV2aVNKVGhFU2R6RUlCSUxfWW9abmVnX0tlNTF4NGF1U0xVWTF4cTdPUkctTHhEdmVhS21ndUVpTTFhSERlcEhha2RpVi00T1VvaEVrUzdwYjVUbklGa0g1a3lBMVZZeTRmdW9CaDluaHdZM1lOMTVhM3hMOTh1Ml83cUxjZHhpdHZXb2lqVGh4VW1YaXZjZWpqWEloTWVrb0tITWY5UFlUWmN5LVNSOHhEM0J1elVtZHJUblFpRnM0YlZMNktPMF9MVmxIenJZa0ZJRDh6UGtycnNlQmRxWjFpLWhqVWtWRXRGSFMwa1NYLUpldnlRYW52d2UxdnZsc0xmT0NrbkJoRE9JeTlIejhPMERMLU9COW1oTWk5bUZYaTN4OEo1S1RpUldUeW43LTQ?oc=5) · [جريدة القبس](https://news.google.com/rss/articles/CBMilwdBVV95cUxOTjlWaWZ4LU5FX200dzlYd1NWTldoekJWS29kYnU4b21GOVA2aGQ3R2t4X01pUUVBakFfZFBfUHhWTDJTMEIzNEZaMV9ud0xTTldPNDVRQkpDUTdlVEZLby1HWENGSVJIVFhGR3VZdUd2bjZXN3haSXpKUVo5Z19Pc0lsaXczLXpKVUlKdFJSMndoQ3pOSHhjZ2ZjdXpoWlR4bm1vSUx3d2ItTl9sR2E3OHRvRVlLQmZuTVlERWlXbHRfTDg4RW5YWng2YkN4OU1xUkZYMVRNLXVOUnhIcDVrS29PLTE4TFMtVFpWVVVjdTRyejU5VFNwN05Id3Z5aG5IOUMzS3g0eVZDOFptTjdieEhCXzlvZFZVeGZ3c0RtMmR3T1BxVjJON3Q3QmJzdVR3RGVqOWhSM2tnVjRVS3NnRFJVcDBIYjVua0tfYTBoRlR6VDVZMjYteGtqMV9FRklMdnY1dnA4NlFRNGRYck5hak11c0FsLTF6c3hwQ25CNTVjYm9CSXcwM21EV0NOTFRNRm8zQzhWbXJXcHFOSmItMHpoQlFFa0VRdXJBLTJra2laeWxwWGtqbzk5WTdyR2Y3YnplSk5mRWJmTGRPNzNWdUx0OFo5RXJZTXJrdEpoLTFTMWZqdmNtc3ZnQkNMZ0RHc3BXekxjTUFVQ3ZzWml1YURWN1pXTHBJVGpJN3VlLUZuUWFhOW81YnIzTG1Bc1ZwUHpWWDhkbzExdENHWlh0M1I3LWVXdk9XNnd3YS1ISmZQNWVhRF9NNlJoRFhvVTBibzdzUV9ESXBrZlJrUnNQVFNSR0JvTk9nb3BfNXFZalhvOUhuM0F2Q2ZkVXVsQlg1MHZMRFFLbjNWSVZqSDBTbXAxeUxuX1JJTHcwQzFISmpMTHBkd0VCaEh6R1FrM1VWbXBGZGNIS0VpemVSbldQc25DM0pjN01GLTJKeEtiRGNwZ0VjNXh1VDlxYThmLV9uWmF6bDdJQ05ScGNxc0lhWjl1bTJ0Q2FHRmlGcy1LY2NDTUVFSmkzeFh0U215V1I2R1JzOW92VEU4Wk00ZUJQakk3TGJSNzU5cTNteUdBOUZmY3BMZjl0MVdsQkI5aXY1eHMtWHBybTVZanItSEdXbHZ1V0tuYVIwVmR4NzJ0S1Btd3dLOXpVZHJzM2Q4dkRyV1pEazNsVV84VkZjazFURzdiVDBZNjhGVzNPYS1veE92eENFaTM0?oc=5)
+
+---
+
+### ["أوزمبيك الشعر"! .. دواء واعد قد يحدث ثورة في علاج الصلع الوراثي | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMi3wJBVV95cUxPUHdJRTkxWTVwdU9hTE01bC1jNlZTNzdUNjNPcUl0OGllZ3VlWVJ2T2tGWXM1YnF2RUtUeU4xRnpKWjJRcXlZSjM1WHJoOXpkbm96YU1PQ0duS0lXd3YyMVdOcjBWM3ZRa3NfZk8yMnVCUDdCX0NsRkFXc1NQa3dLY3pFd1ZrMndjTWJDb0RjR3ZLYmVJZUZoem96TzZQT3JEcG9wRVZoOTliMkdTeEVfTVFFZkZ2VktYZjNyWXo4cUZ5MV9fOXlzVm0zaEx2a2laX1F2dmpzZzZZSFQ5OTRMOExFSjlTVG9fbTJYVEsza2RMUWRzcnQtZTZ1Qk1zbXc4UjQ0YWtxQndPWkpXTXhsSGJFT0otLWZsVmhRUEtnUzBwSVRrRVk4ZVBKM21QVnB1UXE0OHUybERkTU5aUVZ1QVBKY3FENWVZTFFtN2FEeGpDWkhNVDZiSG5oRllpcFk?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الصلع</span> <span class="news-indication-tag">الصلع الوراثي</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMi3wJBVV95cUxPUHdJRTkxWTVwdU9hTE01bC1jNlZTNzdUNjNPcUl0OGllZ3VlWVJ2T2tGWXM1YnF2RUtUeU4xRnpKWjJRcXlZSjM1WHJoOXpkbm96YU1PQ0duS0lXd3YyMVdOcjBWM3ZRa3NfZk8yMnVCUDdCX0NsRkFXc1NQa3dLY3pFd1ZrMndjTWJDb0RjR3ZLYmVJZUZoem96TzZQT3JEcG9wRVZoOTliMkdTeEVfTVFFZkZ2VktYZjNyWXo4cUZ5MV9fOXlzVm0zaEx2a2laX1F2dmpzZzZZSFQ5OTRMOExFSjlTVG9fbTJYVEsza2RMUWRzcnQtZTZ1Qk1zbXc4UjQ0YWtxQndPWkpXTXhsSGJFT0otLWZsVmhRUEtnUzBwSVRrRVk4ZVBKM21QVnB1UXE0OHUybERkTU5aUVZ1QVBKY3FENWVZTFFtN2FEeGpDWkhNVDZiSG5oRllpcFk?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [https://ekhbary24.com/](https://news.google.com/rss/articles/CBMiS0FVX3lxTE12QlpIeFNpc2kzc2dpUUJ5Xy1EMFpDa3FlWnJjT1JXNXQ3ejZwY19IdFVKa0s5NmhfU1F2MXB6MmV1UUdyS1NFSG9hdw?oc=5)
-
----
-
-### [هل الفول بريء من تهمة القولون العصبي؟.. هاني جبران يكشف الأسباب الحقيقية للانتفاخ ويحذر من أعراض خطيرة - مصر تايمز](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5obFFaU3NsQjlnQjFtdUlrZ2luODVXR0lGamptYk5RdmotSVk4b3U5ZkFQZjlEckRFenpVWkFRNVNIZlBWS01J?oc=5)
-
-2026-12-07 <span class="news-indication-tag">القولون العصبي</span>
-
-<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
-
-المصدر: [مصر تايمز](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5obFFaU3NsQjlnQjFtdUlrZ2luODVXR0lGamptYk5RdmotSVk4b3U5ZkFQZjlEckRFenpVWkFRNVNIZlBWS01J?oc=5)
 
 ---
 
