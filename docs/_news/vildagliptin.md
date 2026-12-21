@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Vildagliptin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/vildagliptin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن Vildagliptin
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-20
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [متحدث الصحة يحذر من حقنة البرد.. تؤدي إلي ارتفاع ضغط الدم والإصابة بمرض السكري - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxOOHI3bmItc3JkaHUxRnhrZ1FFVnh4YUc2RWNZX1pvZ21ia2JFMFFpNU9DelZCMHd6RzA2NFRjTmpaTXBRVm56dVdYajZwUjBXN194UTdEUDY1Tjc2VnZLWnRtM0RDRzIxR3N0LUFVRUhXcC1RQXpub0ZDM0l5aWg1OFJadUR2RXFwNWcyQ3E4VE9uUVpicmQwd0pjakhsbEUycU1lbUFYS3Nyc0hFQVNMLWFkcy1oVTY4R2h4bDZ4Rm5LVk8tTkE3YnNyRmdKYkJKdGtVbkVOMHEwdVphUlY4cFMzTURRa1k2Q0ZvbzZ6YlQ2MmNHby1BZGdrZV9tTjA4aHpzSWZsenZqT2huTzlWT1BBcm95bmxLdi1lVGQ2Qkh1T1MyZWdxc0NMTXhseXFnSVk1RXA0VVJwWmJxTTJRODQ1akFzaVktNHB2dHNHXzhIUGlDQXAxU202aXlpTGN5aFNmaEJJQngybXVzSlBMbA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">ارتفاع ضغط الدم</span> <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxOOHI3bmItc3JkaHUxRnhrZ1FFVnh4YUc2RWNZX1pvZ21ia2JFMFFpNU9DelZCMHd6RzA2NFRjTmpaTXBRVm56dVdYajZwUjBXN194UTdEUDY1Tjc2VnZLWnRtM0RDRzIxR3N0LUFVRUhXcC1RQXpub0ZDM0l5aWg1OFJadUR2RXFwNWcyQ3E4VE9uUVpicmQwd0pjakhsbEUycU1lbUFYS3Nyc0hFQVNMLWFkcy1oVTY4R2h4bDZ4Rm5LVk8tTkE3YnNyRmdKYkJKdGtVbkVOMHEwdVphUlY4cFMzTURRa1k2Q0ZvbzZ6YlQ2MmNHby1BZGdrZV9tTjA4aHpzSWZsenZqT2huTzlWT1BBcm95bmxLdi1lVGQ2Qkh1T1MyZWdxc0NMTXhseXFnSVk1RXA0VVJwWmJxTTJRODQ1akFzaVktNHB2dHNHXzhIUGlDQXAxU202aXlpTGN5aFNmaEJJQngybXVzSlBMbA?oc=5)
+
+---
 
 ### [يقوم مستشفى تام مينه دوك العام بتحديث معلوماته حول التصوير التشخيصي وأمراض القلب والأوعية الدموية ومرض السكري.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYnlrSmlxczlsY2hWLUlPc2VSZDJjcjducnJqeV8xRHNKWkM4LU1hTGVmSFc4QXJhX1VTZldhTk5vUUcyZTd4QWxUSG1JVlF4X19JNmxZdkQ5dmkwZGNCeGp5S0MtYzNpSGlpNkdVQjY5WEx3eW5jM2ptNkswbW52bW1Jb1FzUmlmaFVnQnE4Q0JBTzJMeVdZYXpvUFp1b0l0REc4UEpvdHdhTUVuTm9EV2hFSmpSRHlUVmFqbW81TnBuTkFvU2puRg?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [العالم 24](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBQZDRVc1h3R29OVW9qT015RlFLbmtkaE1JRG5ZMVBjWlRMU2tvMVVWQmo0cEJWMy1rZVM5SFRpMlB3ZmM2V3FMZw?oc=5)
-
----
-
-### [النساء أكثر عرضة لمضاعفات نفسية بعد تشخيص السكري - الشرق الأوسط](https://news.google.com/rss/articles/CBMiswNBVV95cUxPdmFBOS1WMUFLaGt2SzdhMHNMcjBic1NSdlA4TDdsYVNncDF3Z1Y4Rnk3dWFraVFYNXRUc0p5dWptZzRNUHdDUHRWSGszUU9mbkZGdURkcmdHT3J4V0xJYUxsVWRvMDBKS3hkV1RscThZNUtmaGROU1JkTy1lLUVFMnhDMnZ2cHBqelpaWWpBLXdKZDZEdjNSSHdSZzQxaEpOOUttYURwUnQ2VC1FbGtZXzZmS1pTaG9hUkRfS1VHWHdtblYxSTBxdlpsRjB0ZlpQTTdXQnFNdzRLVlBhSVdFaE1lVkxZOU9ia2JzVjdaSHJRWW5OOWg1LVpOMDZPS18xWGVJV1FUUGJQMU11RTZhWUhlT25fOFVxS01wUEQ0SmFDSG5PVXN5eHpFTTFOX2JYRDJTQ290UzJwUVFCT0xPRWNJUGhNSlJuU3dKUEZldFRrMTg4RW0tOURUbTRHc2lZdnZsOWstd2V1NmhRNEZzbGIzR1U1RG4wb0tCcnktZnE1S211NU05WFlreFdVVFczX0lETjhUYllDaktZSlljYXJqSlExRnVuYzJMcVliN2pfYk0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiswNBVV95cUxPdmFBOS1WMUFLaGt2SzdhMHNMcjBic1NSdlA4TDdsYVNncDF3Z1Y4Rnk3dWFraVFYNXRUc0p5dWptZzRNUHdDUHRWSGszUU9mbkZGdURkcmdHT3J4V0xJYUxsVWRvMDBKS3hkV1RscThZNUtmaGROU1JkTy1lLUVFMnhDMnZ2cHBqelpaWWpBLXdKZDZEdjNSSHdSZzQxaEpOOUttYURwUnQ2VC1FbGtZXzZmS1pTaG9hUkRfS1VHWHdtblYxSTBxdlpsRjB0ZlpQTTdXQnFNdzRLVlBhSVdFaE1lVkxZOU9ia2JzVjdaSHJRWW5OOWg1LVpOMDZPS18xWGVJV1FUUGJQMU11RTZhWUhlT25fOFVxS01wUEQ0SmFDSG5PVXN5eHpFTTFOX2JYRDJTQ290UzJwUVFCT0xPRWNJUGhNSlJuU3dKUEZldFRrMTg4RW0tOURUbTRHc2lZdnZsOWstd2V1NmhRNEZzbGIzR1U1RG4wb0tCcnktZnE1S211NU05WFlreFdVVFczX0lETjhUYllDaktZSlljYXJqSlExRnVuYzJMcVliN2pfYk0?oc=5)
 
 ---
 

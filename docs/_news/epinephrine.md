@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Epinephrine؟">
-يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>27 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (25)
+## أخبار ذات صلة (27)
+
+### [حقيقة مرض الانسداد الرئوي المزمن ووفاة الفنان محمد منير](https://news.google.com/rss/articles/CBMiREFVX3lxTE1TMzJKbnZEYXBxc3BJRTl5aHhDNV9OMVZsR09vWnFMUXlEcW1nZkRoMmhTZmxTcmdmaEtkaTN5dm1GQTl0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
+
+المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE1TMzJKbnZEYXBxc3BJRTl5aHhDNV9OMVZsR09vWnFMUXlEcW1nZkRoMmhTZmxTcmdmaEtkaTN5dm1GQTl0?oc=5)
+
+---
+
+### [في الطقس البارد القارس، يواجه الأشخاص المصابون بمرض الانسداد الرئوي المزمن خطر الفشل التنفسي والوفاة.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzhmekxRU2lPbml6MTZvNHFNT3dzanhDVDVveS1McTNJMW9CcExSYThhS1gyRkE2RGZ4RVJ0OG5RZktoZmFUOEVRT29McWV3WmFIVGpZWERsanY3bDdTbHk2LU5GSUVNWk03dHpTb1YyNkNXZzM1U1pDdUZFZ1lOaXNkcW5tSUx5ZUZXRjUxaURwYl9OcHI3bThiUUZpNEFMaUt3NQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الفشل التنفسي</span> <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzhmekxRU2lPbml6MTZvNHFNT3dzanhDVDVveS1McTNJMW9CcExSYThhS1gyRkE2RGZ4RVJ0OG5RZktoZmFUOEVRT29McWV3WmFIVGpZWERsanY3bDdTbHk2LU5GSUVNWk03dHpTb1YyNkNXZzM1U1pDdUZFZ1lOaXNkcW5tSUx5ZUZXRjUxaURwYl9OcHI3bThiUUZpNEFMaUt3NQ?oc=5)
+
+---
 
 ### [عوض تاج الدين: التشخيص الدقيق أساس الاستفادة من علاجات الربو الحديثة](https://news.google.com/rss/articles/CBMiywRBVV95cUxQVWZ5SWZ1MGI1cFZPVmVHNkkxNEdBS1BBdnVpSnJhQTNPcEVpdmZlQld0aElMRkpXRzNIdHRZR3NPamxhbG04M1poeHhITENoV0Q5Sm1GbFkwbXFEYlNvUV84bS01TmZVSUxySVA0QTZCN19fT0JhU0tWaXlzcFVyNGlNZkZfZDROdTEtSnNLalotaTN4NUxFdFgtNVo4OEg4X2pjRHZNUS1qVkl6VDdYQWFJalZSenNEd0lYeWsySjNOUFBuSV9OZzlXTjNxbVJaN2FsdEhUcU5BNVFIRDkzSDBoX2VDeG1WNEtDcGo5REYyWXg0eFpxd1ZVbjlqelVSclJaeVpnWTBTcTBoalNmcVlLM1lxeXMzVHRUNzcwLXRISjJvcDlOZ0JHa1NnV2k2UWZZR3AzUnZXYTVBdi13TmJ1aTRKY0d6RFZ6S1Z1cnRnSDkwTGlRZG51V2g3a2c3NWl1N3ZreHo4MXdlQndMYld5R2NSaTNJSXNzREdhalhUVGNscE50Vl9EVEZIVWRkX2FZZzVOTE9IWHBPeXJON3hESmVkSlNXN3Q3N1BoQ0ZwUG03bTk3SHYzSThyVmk4bkM4QnNNUUctSlVXQVdYc295WWQ5RmZNNzl4Nzd0T2wyVWZuYzdNZVdjY3duRXoycXI1RndNZWRGRFVCbU84cXd2eGZLMWN3NUx1VnlyOVVmV3JhVENqS3RocnIzdVhPNDN3T1RlSGItWHpjWFZYbVBpdi1FWmh2WHpHdWsySzctOUhzZlZCTHRWZ9IB0ARBVV95cUxPcXVETjlhWkUybk9nWFFaZmxPOXkxQ2FfN1VtM2JvSjdEMTlFQ3VoSTFhc2o3ZU10ekRzU3FPdC1fQU5md2VZR2dLX24ybW0wTWw3U2JBY19xSHhkTDdWdG1RWVhEMFktVlhBTW9INjBWNU4tNXBHUnpFNG1xVFVrb1dkS2VLSEpVNXlYOHEwR2x2X0xFcktUMmxqTnV6SHZRbnJaalJ3TWs0VXJpUU9iZnFRaGpuVVlGUjRQbWhpLWY0SW14QkNnYkpwejhkTVVoTHV4SF9xUU0yTVVKVWpiZ1hZUVNZaldOb3MtcDU0a0t5clVvRVRFMmxfbklMbkxoNUs4c1VZR1BjZ3lBQTNRSTBGYjhoVFg0aFE3eHpldnp2T0UtUlJpaGR4THFkcE1pRDFXaUxaSUg1OGl1d091R01Ob1VmcVFPMHZyZzBmR093VzRadkpkMjduMFV4dkhtTjEtaDREdUVfeDZZYU9zUnBlNF9rRzVMZzBtMHUxLU5NVnMtQ1h3MnlhNmZjaHRWbXo3QUNtY3Z4ZDk3bDhRV3pKaG9pNXhXbzNPT3RXbDBycWVpZFY5Nm5GZTc2ZGNVMVhOS2gyMW4tYTQyUVZObmlUelZDTHFCb3pPV0Y2MWJYNlRuTU83QnpTaGZabWNSRkRCc3cwYkppQUI2ZmNWOVdIdS1ZMVBZVkVoUVlBNXU2VGFEdW1zN0pfdDFGeExubGQyLWV4V2RmeTZEc2szSHN0eUduNWJYbnJpdTNlVkdjMjhqU3BTd1g4cWpCLVZE?oc=5)
 

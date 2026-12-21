@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Orlistat. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/orlistat/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن Orlistat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Orlistat؟">
-يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Orlistat</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/orlistat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (22)
+## أخبار ذات صلة (23)
+
+### [حقنة جديدة لعلاج السمنة .. متى تطرح في الصيدليات الأميركية؟ - صحيفة السوسنة الأردنية](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UV0RmSFFuTVQwU2VPVHg3Y2loVkN6MXhqSzMzTGViNFVwY3dJdmtzb3ZmTWdsTDA3bGs2Y3hTZll1QkR1TWNtV1ZzYjJTS0ZNOFE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">السمنة</span>
+
+<span class="news-basis">الصلة: “السمنة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صحيفة السوسنة الأردنية](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UV0RmSFFuTVQwU2VPVHg3Y2loVkN6MXhqSzMzTGViNFVwY3dJdmtzb3ZmTWdsTDA3bGs2Y3hTZll1QkR1TWNtV1ZzYjJTS0ZNOFE?oc=5)
+
+---
 
 ### [دراسة دولية تربط السمنة بزيادة خطر الإصابة بأورام المعدة - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBiQmZFYng3Z3JrVFhNNmUtU1BCNi1oczkxTk1ZRXh5UEd2b19sNmNGeXRheXRPeGxudS1ndi1QY2lHMFpWYmc?oc=5)
 

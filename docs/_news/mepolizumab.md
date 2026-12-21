@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Mepolizumab. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/mepolizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن Mepolizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Mepolizumab؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Mepolizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Mepolizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/mepolizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (9)
+
+### [تحذير: فيروس RSV يسبب الالتهاب الرئوي والفشل التنفسي الحاد: أكثر من 80% من الأطفال معرضون للإصابة.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWJUU2NhbDFmODd1aG05OXZQc0hNbE9iOGI4MUNTTkpIU3Y2U0lUVGtQLUszdnlud3VFX3VrRzRsVlZoUG9CekRpanRQTWZyNnBLalZzOHo3ZjQxRXg4eTBVdl9LbzNSMHhLY3EzZktKb3QxYXRKVXIyakF0a2pPQ3A2N1k5VmQxLWhHWk5jaEluUGJxeXdR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWJUU2NhbDFmODd1aG05OXZQc0hNbE9iOGI4MUNTTkpIU3Y2U0lUVGtQLUszdnlud3VFX3VrRzRsVlZoUG9CekRpanRQTWZyNnBLalZzOHo3ZjQxRXg4eTBVdl9LbzNSMHhLY3EzZktKb3QxYXRKVXIyakF0a2pPQ3A2N1k5VmQxLWhHWk5jaEluUGJxeXdR?oc=5)
+
+---
+
+### [غزة: وفاة 7 مسنين جراء الالتهاب الرئوي والجهاز التنفسي منذ بداية المنخفضات الجوية - فلسطين اليوم](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTl9Jd0FlWG45QlA4QjZYUDEwc1VZVTJuOTYxVXN2T2JHX3Z1bWcySE1nTFhMeG0tZVRJZFJmOGJydUxfQlRlVDRDSTJTQ0FmMVJmLVN2aUpFMEVCUDN4R1BZSnF5bC1xSkdrRlZEc29hRk56RHNIeE5KWklXTnpsNmkwSGh4dzZTVzhqNlM2QXJVQTRTVzcwLXZkOXdqY3RiWUo2a09heWxnR3VEenVHY09HMzNNeHJHWjRxb0NUcFJHSG8xbmlTVVVFOVU5cWJ4d0tFZi13cnJzc3J1OFFMUjlOSlNJSXI2ejdTeTdDMk9DN1c1SDVfLU9QM01wNldENEJoNXpGb0JLOTJiSVFoNlpERQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [فلسطين اليوم](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTl9Jd0FlWG45QlA4QjZYUDEwc1VZVTJuOTYxVXN2T2JHX3Z1bWcySE1nTFhMeG0tZVRJZFJmOGJydUxfQlRlVDRDSTJTQ0FmMVJmLVN2aUpFMEVCUDN4R1BZSnF5bC1xSkdrRlZEc29hRk56RHNIeE5KWklXTnpsNmkwSGh4dzZTVzhqNlM2QXJVQTRTVzcwLXZkOXdqY3RiWUo2a09heWxnR3VEenVHY09HMzNNeHJHWjRxb0NUcFJHSG8xbmlTVVVFOVU5cWJ4d0tFZi13cnJzc3J1OFFMUjlOSlNJSXI2ejdTeTdDMk9DN1c1SDVfLU9QM01wNldENEJoNXpGb0JLOTJiSVFoNlpERQ?oc=5)
+
+---
 
 ### [تضاعف مخاطر الالتهاب الرئوي في الشتاء بالاعتماد على الأنماط المعيشية والتواجد بالمناطق المغلقة](https://news.google.com/rss/articles/CBMiREFVX3lxTE1rdHhieWNrbmM2RW91N0sycTZ5S3dmYWN0RVNfLVBKVDRoQVBrYWNHWUVEUnRwNGhJY1FGXzhaYXJsSkp4?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Dorzolamide؟">
-يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>Dorzolamide</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>33 خبرًا</strong> عن <strong>Dorzolamide</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (32)
+## أخبار ذات صلة (33)
+
+### [في الطقس البارد القارس، يواجه الأشخاص المصابون بمرض الانسداد الرئوي المزمن خطر الفشل التنفسي والوفاة.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzhmekxRU2lPbml6MTZvNHFNT3dzanhDVDVveS1McTNJMW9CcExSYThhS1gyRkE2RGZ4RVJ0OG5RZktoZmFUOEVRT29McWV3WmFIVGpZWERsanY3bDdTbHk2LU5GSUVNWk03dHpTb1YyNkNXZzM1U1pDdUZFZ1lOaXNkcW5tSUx5ZUZXRjUxaURwYl9OcHI3bThiUUZpNEFMaUt3NQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الفشل التنفسي</span> <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الفشل التنفسي” → داعي الاستعمال المتوقع «respiratory failure» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzhmekxRU2lPbml6MTZvNHFNT3dzanhDVDVveS1McTNJMW9CcExSYThhS1gyRkE2RGZ4RVJ0OG5RZktoZmFUOEVRT29McWV3WmFIVGpZWERsanY3bDdTbHk2LU5GSUVNWk03dHpTb1YyNkNXZzM1U1pDdUZFZ1lOaXNkcW5tSUx5ZUZXRjUxaURwYl9OcHI3bThiUUZpNEFMaUt3NQ?oc=5)
+
+---
 
 ### [حبوب تؤخذ بالفم..دواء جديد لعلاج الصلع يعيد نمو الشعر خلال 6 أشهر - اليوم السابع](https://news.google.com/rss/articles/CBMiugNBVV95cUxOZ2VrQ21JZWhOQXJVT0NEdEdURElnaUlrNXRCWk5xRnpBeUxiWnMtMUtISC1kUDNPbm45SXZZZk40TGREUWI4aF9kVEUteWlfZ0Y0VnNQTnQzZnlDVU14UFRjSXJldTBSVWJTMmVvZk9TbnRtb3EwVXBUV2RydGpUSDdRQmF4b2NmTHg3cTY0bWpCdzhJUzg1QlVYTlVWM3BOdmV1Qm9xNGcteW1WMEU1M2NPbWNrSFAwd0RmSDVuQlluODczUENWeGNFSVZoOVNyZGdZS1pTQjZpTm1WNVNXczkwWnhtWEZPV043T0pvbE00LUt0M1hoMEkwMHlDZVptREpCUEZGdU4yenNDRVNiZHYtdjl1cXJYVVhSdnRjYWp6Z3ZJRTdsTWdnZVI2QXB0VjJ4dUQ5Ym9tSDlhRVNRbHVxb2tuR2dnUkt3Mk1BVDNULUtGeUx6VE95b29Nd0liVjg2T0Y5WDZZb0kyaXF0VUxSandFMEJUeDdlcFVCbHhOWnhEM0NCZUZ2UXVGQU04RWRDNTBJQmV1alhyVkRYWVIycUhtdHpaYjQyZUszUFZvNWdCQlFRa0ZR0gG6A0FVX3lxTE5nZWtDbUllaE5BclVPQ0R0R1RESWdpSWs1dEJaTnFGekF5TGJacy0xS0hILWRQM09ubjlJdllmTjRMZERRYjhoX2RURS15aV9nRjRWc1BOdDNmeUNVTXhQVGNJcmV1MFJVYlMyZW9mT1NudG1vcTBVcFRXZHJ0alRIN1FCYXhvY2ZMeDdxNjRtakJ3OElTODVCVVhOVVYzcE52ZXVCb3E0Zy15bVYwRTUzY09tY2tIUDB3RGZINW5CWW44NzNQQ1Z4Y0VJVmg5U3JkZ1lLWlNCNmlObVY1U1dzOTBaeG1YRk9XTjdPSm9sTTQtS3QzWGgwSTAweUNlWm1ESkJQRkZ1TjJ6c0NFU2Jkdi12OXVxclhVWFJ2dGNhanpndklFN2xNZ2dlUjZBcHRWMnh1RDlib21IOWFFU1FsdXFva25HZ2dSS3cyTUFUM1QtS0Z5THpUT3lvb013SWJWODZPRjlYNllvSTJpcXRVTFJqd0UwQlR4N2VwVUJseE5aeEQzQ0JlRnZRdUZBTThFZEM1MElCZXVqWHJWRFhZUjJxSG10elpiNDJlSzNQVm81Z0JCUVFrRlE?oc=5)
 

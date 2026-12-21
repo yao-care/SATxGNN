@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Chlorthalidone؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Chlorthalidone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Chlorthalidone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/chlorthalidone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (7)
+
+### [الولايات المتحدة تعتمد دواء جديدا لعلاج ارتفاع ضغط الدم غير المنضبط - قناة المملكة](https://news.google.com/rss/articles/CBMinARBVV95cUxQYXhEcElNZGEwemZnZ0h0S3lJS0h6X1RjUXJOS1kySkJHLXRDeFNMeE0wckFUcWc2bGpiWXpQRUNmMGg3SjNSZjZ2VHNTMEh6WjFNY3F5NnlzdFp0QXJ0Wm9NZUpsQnp4VnFrdkZWLWJnQWM4TWUxZzFtQzRKa2N3ZUNRdmQ5eHo5YUJkU1JpXzJhMkpSZGJzUDNmR3Z4NmdsVGN6SWx6TEx0elFZS3VrY1lJR0ZoY2dFaVR1OXd1cU1EaHpkcW5ObTRZZDBzeVdWUXEwbnhacmhUd2FNWGlBOGdFTTlaLWtrNEtwa0ZYUUpaYmk1azFlUjJXdzRJbW80XzBWN2FMQ2lsLVl5dUlmMExhVC1GamZ2SWVxcFJuYU8yOUtjT0xTVzhOUTRydGxWYUkxU2FlSm9POG5pdjRlLWdONG5JMlZyYzNpMk9VcFZlSW9vLWhjcElfWUM1MnU4Z2U4bWVLUHp0dG9jVUdTeXJXdGVIb0R5WmtUdzV4UUttTjBDWGFnZDl3U3B3Qm5xbTFmZ2FLcnZ3TG4wVVQwYk5DOUtDQlVaMmhQVVJWbWs0N0hUckJib3piaXV6eVFsSGo3OHMwR2RVd3dHcWg0YVJqWmFZY25xbURENUVHQV9neElEQlR4WU9EZlpKLXBVbmdtd3AtQWVRcFl6VlZlM2RtOUZrTWVFdzkyNWZVQlFyVlQ2SEZ0M05vaFQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [قناة المملكة](https://news.google.com/rss/articles/CBMinARBVV95cUxQYXhEcElNZGEwemZnZ0h0S3lJS0h6X1RjUXJOS1kySkJHLXRDeFNMeE0wckFUcWc2bGpiWXpQRUNmMGg3SjNSZjZ2VHNTMEh6WjFNY3F5NnlzdFp0QXJ0Wm9NZUpsQnp4VnFrdkZWLWJnQWM4TWUxZzFtQzRKa2N3ZUNRdmQ5eHo5YUJkU1JpXzJhMkpSZGJzUDNmR3Z4NmdsVGN6SWx6TEx0elFZS3VrY1lJR0ZoY2dFaVR1OXd1cU1EaHpkcW5ObTRZZDBzeVdWUXEwbnhacmhUd2FNWGlBOGdFTTlaLWtrNEtwa0ZYUUpaYmk1azFlUjJXdzRJbW80XzBWN2FMQ2lsLVl5dUlmMExhVC1GamZ2SWVxcFJuYU8yOUtjT0xTVzhOUTRydGxWYUkxU2FlSm9POG5pdjRlLWdONG5JMlZyYzNpMk9VcFZlSW9vLWhjcElfWUM1MnU4Z2U4bWVLUHp0dG9jVUdTeXJXdGVIb0R5WmtUdzV4UUttTjBDWGFnZDl3U3B3Qm5xbTFmZ2FLcnZ3TG4wVVQwYk5DOUtDQlVaMmhQVVJWbWs0N0hUckJib3piaXV6eVFsSGo3OHMwR2RVd3dHcWg0YVJqWmFZY25xbURENUVHQV9neElEQlR4WU9EZlpKLXBVbmdtd3AtQWVRcFl6VlZlM2RtOUZrTWVFdzkyNWZVQlFyVlQ2SEZ0M05vaFQ?oc=5)
+
+---
+
+### [متحدث الصحة يحذر من حقنة البرد.. تؤدي إلي ارتفاع ضغط الدم والإصابة بمرض السكري - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxOOHI3bmItc3JkaHUxRnhrZ1FFVnh4YUc2RWNZX1pvZ21ia2JFMFFpNU9DelZCMHd6RzA2NFRjTmpaTXBRVm56dVdYajZwUjBXN194UTdEUDY1Tjc2VnZLWnRtM0RDRzIxR3N0LUFVRUhXcC1RQXpub0ZDM0l5aWg1OFJadUR2RXFwNWcyQ3E4VE9uUVpicmQwd0pjakhsbEUycU1lbUFYS3Nyc0hFQVNMLWFkcy1oVTY4R2h4bDZ4Rm5LVk8tTkE3YnNyRmdKYkJKdGtVbkVOMHEwdVphUlY4cFMzTURRa1k2Q0ZvbzZ6YlQ2MmNHby1BZGdrZV9tTjA4aHpzSWZsenZqT2huTzlWT1BBcm95bmxLdi1lVGQ2Qkh1T1MyZWdxc0NMTXhseXFnSVk1RXA0VVJwWmJxTTJRODQ1akFzaVktNHB2dHNHXzhIUGlDQXAxU202aXlpTGN5aFNmaEJJQngybXVzSlBMbA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">ارتفاع ضغط الدم</span> <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxOOHI3bmItc3JkaHUxRnhrZ1FFVnh4YUc2RWNZX1pvZ21ia2JFMFFpNU9DelZCMHd6RzA2NFRjTmpaTXBRVm56dVdYajZwUjBXN194UTdEUDY1Tjc2VnZLWnRtM0RDRzIxR3N0LUFVRUhXcC1RQXpub0ZDM0l5aWg1OFJadUR2RXFwNWcyQ3E4VE9uUVpicmQwd0pjakhsbEUycU1lbUFYS3Nyc0hFQVNMLWFkcy1oVTY4R2h4bDZ4Rm5LVk8tTkE3YnNyRmdKYkJKdGtVbkVOMHEwdVphUlY4cFMzTURRa1k2Q0ZvbzZ6YlQ2MmNHby1BZGdrZV9tTjA4aHpzSWZsenZqT2huTzlWT1BBcm95bmxLdi1lVGQ2Qkh1T1MyZWdxc0NMTXhseXFnSVk1RXA0VVJwWmJxTTJRODQ1akFzaVktNHB2dHNHXzhIUGlDQXAxU202aXlpTGN5aFNmaEJJQngybXVzSlBMbA?oc=5)
+
+---
 
 ### [توصيات جديدة في علاج ارتفاع ضغط الدم وإعادة التأهيل بعد السكتة الدماغية.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQUGVEOG5CbU5jMUp5MlY5REFVUVdKc0wwTXdUUDVnS2RCS1RXclJQQXdYdFFld1YtME1SYkxIREdQZE9UNlNIS2Mtd3ZBTWw5cUx3ZHFkcmJFbTBuMmd1cm9JaDdJb3BxYlJnUEcwVjJGaTdUQUpUaHlldHBibXczVXRheUQ5czF2eDJVTzVKdTNLX0lLZENuY3g3dVpkYTE2VGc?oc=5)
 

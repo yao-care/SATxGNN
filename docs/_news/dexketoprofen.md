@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Dexketoprofen. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/dexketoprofen/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن Dexketoprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Dexketoprofen؟">
-يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>Dexketoprofen</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>Dexketoprofen</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/dexketoprofen/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (31)
+## أخبار ذات صلة (32)
+
+### [ALIVE ٢٠٢٦ د. حنينا أبي نادر - الألم العضلي الليفي - MTV Lebanon](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4dk91ell5UThYdWExenp1WWRWeWpqZjBCNGZja1l4WWNqejZGTXpISEdiT3ZrRVhqZy10ZTNjRWU1dFJSUW40bVVTWlNwTHJJb0hDS0NRdDZXMEh0SlNyQg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الألم العضلي الليفي</span>
+
+<span class="news-basis">الصلة: “الألم العضلي الليفي” → داعي الاستعمال المتوقع «الألم العضلي الليفي (fibromyalgia)» (L5)</span>
+
+المصدر: [MTV Lebanon](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4dk91ell5UThYdWExenp1WWRWeWpqZjBCNGZja1l4WWNqejZGTXpISEdiT3ZrRVhqZy10ZTNjRWU1dFJSUW40bVVTWlNwTHJJb0hDS0NRdDZXMEh0SlNyQg?oc=5)
+
+---
 
 ### [مطار مسقط الدولي يحتفي باليوم الوطني لدولة قطر الشقيقة - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم](https://news.google.com/rss/articles/CBMixgNBVV95cUxOVm83NkJrR29McGhZZEZJeXNfZzVkZzVVUXMxeDVxNWtVeGxYRjQ4X3FVbVBQWW5DSDlwYUdmWFdIa3FpNjJ5QUZleWhsdDMyN1IyMVFqOGhTR0JSMll0VHZobDRsZkk3bFJ2dkd0enlhb181b1E3YjFDYVYtUVRselBhRlRYZkxJbVREZS0xQlZIc0s0MTN4SkQtNVA0aE5ZcjQwcnA5dTVLTXNRWEdLZVZmdVVpWDRHem9CMkJRQkRVQjVkZzhiaXZTNXBwbUl3WF84ZDh1ZEs5emgxLTJqWWkzVUpRRWpQcGh0cEhSRFNEUndEZGE3d05QYVpjd3VpRTJac3Q3VXE2VzZjQmlNdERhSU91TllJWkdfR3ZiM2hxbFdUcXMzcGRBMnVnZXlUNWxyRHlzSGN5Um05UTVYOVEwc0xYcUJzdnhFRXp4MDNodkhRVEczY1kxdkdid0drUk4zV3dMVkFJRlBWMmFKSVZ5VHBtalBkWHMtNnlxcEFQcURlZ1V5NnFrcndveEM3MXE1QkJhMm1iM3JnMXNLUTdwWHExd2dwWS15VGJkc3otUk5XcV9ITEdGY3dOaHVFemxnSkNB?oc=5)
 

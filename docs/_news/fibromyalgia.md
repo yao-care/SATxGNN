@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن الفيبروميالجيا (fibromyalgia)"
+title: "أخبار عن الألم العضلي الليفي (fibromyalgia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الفيبروميالجيا (fibromyalgia). 1 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الألم العضلي الليفي (fibromyalgia). 2 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/fibromyalgia/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-21
 ---
 
-# أخبار عن الفيبروميالجيا (fibromyalgia)
+# أخبار عن الألم العضلي الليفي (fibromyalgia)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الفيبروميالجيا (fibromyalgia)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>الفيبروميالجيا (fibromyalgia)</strong> و3 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الألم العضلي الليفي (fibromyalgia)؟">
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>الألم العضلي الليفي (fibromyalgia)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «الفيبروميالجيا» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الألم العضلي الليفي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [ALIVE ٢٠٢٦ د. حنينا أبي نادر - الألم العضلي الليفي - MTV Lebanon](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4dk91ell5UThYdWExenp1WWRWeWpqZjBCNGZja1l4WWNqejZGTXpISEdiT3ZrRVhqZy10ZTNjRWU1dFJSUW40bVVTWlNwTHJJb0hDS0NRdDZXMEh0SlNyQg?oc=5)
+
+2026-12-21
+
+المصدر: [MTV Lebanon](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4dk91ell5UThYdWExenp1WWRWeWpqZjBCNGZja1l4WWNqejZGTXpISEdiT3ZrRVhqZy10ZTNjRWU1dFJSUW40bVVTWlNwTHJJb0hDS0NRdDZXMEh0SlNyQg?oc=5)
+
+---
 
 ### [الفيبروميالجيا...حين يبالغ الجهاز العصبي في قراءة الألم](https://news.google.com/rss/articles/CBMiygNBVV95cUxPM3JmczdtOU44emNfWTRlUFM5YTFHbTVkb0diTGFmc2QzY1ZUYjY5SF9LYW5rMEQtdG9OZkVwZnl1WWhOSUZ2U3NCRlg5UnlUMkI2WnIwNTNMdW1uVUxiUVZyMDRDUi10OWc1Mm1mV1JLTnF5UlM4R0IxcWpJbTlNckRoMl9NdjdlbnRzNFFGSndPSmhsS0QtREd2b0lvNnpxOWFFRWU2MVdiSklGcU1ZbXVCMG9EblF4TkptQTk0SFM4dVd4YjVXamhNN2dqMkc1WC1NMmxaSVBxMHFRQ2dmTUg5N1BTSjYxQkJuVFcwRHd4UXk0WWZITDlGa3JpdnBNRXRsYTlrR280by1vOTFOeW92NU41XzJCcUtpaF9HUDdjOERianJmcW9ueVVJUmRhQTNRQUZlZU1LZDAydlJQY2NxNkNFLU10WGE2Y3VKN3puOTBlTEsxRUt2M1lmQ0RudEhrWHVrcm5aYjNSZFVFQ0ZaZEFmRFRrN2JydUZMUlpPRDZ6TWhPSHdQZ0FmQm0zZm5aWTZIT0Y4U0x0eGRtMXVBZ282SmxBTU95OWFYbG9BS29oUmxEVzNVT2tSd2xDVHRlSm1ZT0tmUQ?oc=5)
 
