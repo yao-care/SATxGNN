@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Amlodipine. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن Amlodipine
