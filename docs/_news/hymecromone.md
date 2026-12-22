@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Hymecromone. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/hymecromone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Hymecromone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hymecromone؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/hymecromone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (18)
+
+### [متلازمة الموت في السرير: تهدد مرضى السكري من النوع الأول ليلاً دون إنذار](https://news.google.com/rss/articles/CBMiREFVX3lxTE1OOGEzQXhPLTVPNHJydUtTRUJfZ2JvYkFSWjlpbUZZMHJobXBhckJvSE03cmk5Q3ZQZVVFUm1oTUdzRG9S?oc=5)
+
+2026-12-21 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1OOGEzQXhPLTVPNHJydUtTRUJfZ2JvYkFSWjlpbUZZMHJobXBhckJvSE03cmk5Q3ZQZVVFUm1oTUdzRG9S?oc=5)
+
+---
+
+### [أسهم Sana Biotechnology ترتفع 20% بعد موافقة إدارة الغذاء والدواء على تجربة علاج السكري من النوع الأول](https://news.google.com/rss/articles/CBMicEFVX3lxTE9PRlNSUHBnX2NBUmk5Nkx6LVNpbzlFdGZ5WFhnZ0pudmVMQmZiQ2RqZXB1YlIzT21GOUM3WGRvc0gtUGplbHZDVlpPMWhhbXRBeHlSX1Z6QnFOTDFmdTY5RkRsbUpwMERYUDkzNW5GVDA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [Investing.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE9PRlNSUHBnX2NBUmk5Nkx6LVNpbzlFdGZ5WFhnZ0pudmVMQmZiQ2RqZXB1YlIzT21GOUM3WGRvc0gtUGplbHZDVlpPMWhhbXRBeHlSX1Z6QnFOTDFmdTY5RkRsbUpwMERYUDkzNW5GVDA?oc=5)
+
+---
 
 ### [لمرضى النقرس.. الممنوع والمسموح به من الطعام لصحة أفضل](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
 

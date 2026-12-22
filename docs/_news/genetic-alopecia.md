@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الصلع الوراثي (genetic alopecia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الصلع الوراثي (genetic alopecia). 4 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الصلع الوراثي (genetic alopecia). 6 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/genetic-alopecia/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن الصلع الوراثي (genetic alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الصلع الوراثي (genetic alopecia)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الصلع الوراثي (genetic alopecia)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>الصلع الوراثي (genetic alopecia)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (6)
+
+### [علاج الصلع الوراثي.. حبوب جديدة تحقق نتائج واعدة (إنفوجراف) - شبكة رؤية الإخبارية](https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0x0ODFGRGx2VzFmSGpmU0lUb2dmUG4wY1hGT003NlRHSGFqTTNtY1ZHeTFVcy1IV1VVV1dVRHk1eTlhazV6RXdsb3JCUHc2QUZrVGN1cmgtMHhGMUU4N0hscTJOWFJfYkNBcGR2MGoxeUlLVTZITVJfQXpXeDJvRGpUdWlneDhhU0lQbGlObVhYOWp5cnJuQ3ZSWmZBaENIUkItNXY4Nk5hQlFBc3lSclY4Y1BudzFaTmZUejAtQndJMW9JMkVuWG1CMWlxVkhqYlFjZDkyUDhia0x2bGR2Nk9qMVk0VVdoY2RmclpYal9TWVdhSmxqZjBDUmVBQXEwUG12RzJETE9DV3dGOEQtRy0zSzFic3gzRVcyQmRyaDA3LXMwN0VSZ0VJZm5OR05IcU9NQVhLM2JlN0IwVXhCWE5KY1o?oc=5)
+
+2026-12-21
+
+المصدر: [شبكة رؤية الإخبارية](https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0x0ODFGRGx2VzFmSGpmU0lUb2dmUG4wY1hGT003NlRHSGFqTTNtY1ZHeTFVcy1IV1VVV1dVRHk1eTlhazV6RXdsb3JCUHc2QUZrVGN1cmgtMHhGMUU4N0hscTJOWFJfYkNBcGR2MGoxeUlLVTZITVJfQXpXeDJvRGpUdWlneDhhU0lQbGlObVhYOWp5cnJuQ3ZSWmZBaENIUkItNXY4Nk5hQlFBc3lSclY4Y1BudzFaTmZUejAtQndJMW9JMkVuWG1CMWlxVkhqYlFjZDkyUDhia0x2bGR2Nk9qMVk0VVdoY2RmclpYal9TWVdhSmxqZjBDUmVBQXEwUG12RzJETE9DV3dGOEQtRy0zSzFic3gzRVcyQmRyaDA3LXMwN0VSZ0VJZm5OR05IcU9NQVhLM2JlN0IwVXhCWE5KY1o?oc=5)
+
+---
+
+### [«أوزمبيك الشعر».. أقراص تجريبية واعدة تعالج الصلع الوراثي دون مضاعفات قلبية](https://news.google.com/rss/articles/CBMiREFVX3lxTE53d0pXbEJqWDY0ZXYwc1RackFUa0RHTGhoZzZyVVV6WnVWSW9ueWlnMlVHaV9GS1AtdWlzTUEzV2FpR3B0?oc=5)
+
+2026-12-21
+
+المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE53d0pXbEJqWDY0ZXYwc1RackFUa0RHTGhoZzZyVVV6WnVWSW9ueWlnMlVHaV9GS1AtdWlzTUEzV2FpR3B0?oc=5)
+
+---
 
 ### ["أوزمبيك الشعر"! .. دواء واعد قد يحدث ثورة في علاج الصلع الوراثي | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQa2RvaVhOeHhIT1NfQlhWS2x5ZUt0RlJwU3pFU0xmakNCUm0xNjZYdlFsbGJrTFJVWnRLUEdBYnZuMEc0OVBpa3RGcDZkNWdqdzd6SzdDMTNtMWIwVjJ3MHB1VFVxTFFheEZORXQ1QjVGQ3ZBWEFtYWM1cHpvUWxrR04tZHJZNDc5MjJPRVQtTENSZG1fcG8yektudDdmSFU4dXpfckU0c1Bkc0pNa29jU2kxQXZ6eS0xQTA5aWI1bDd4aHVvMnUwUHFPTmtvaXBNTzFHaE54WkVEeVJDSGs3T21GWTJkMTdNRnJFOW10NDBjcW55UkhhX3dUTUdCTGhUUWp1cE9jYTFoZ1FrM2RpTWhFOTlVa0o1bkxpTWRmNkFlbmd6aUVtSzZqZmFTSlo0TnZGQVRoeER1T0ZDc3FzdlAzQmxDc2Y4T1ZWcUVON0NKaDBfY3RURlB5T0pMeUk?oc=5)
 

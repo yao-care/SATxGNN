@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن السالمونيلا (salmonellosis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السالمونيلا (salmonellosis). 9 خبرًا، 5 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السالمونيلا (salmonellosis). 12 خبرًا، 5 من الأدوية ذات الصلة."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن السالمونيلا (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السالمونيلا (salmonellosis)؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>السالمونيلا (salmonellosis)</strong> و5 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>السالمونيلا (salmonellosis)</strong> و5 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,31 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (12)
+
+### [مهندسة غذاء تربط وفاة طبيب بجبن مكشوف.. وتحذر من السالمونيلا في تركيا - تركيا عاجل](https://news.google.com/rss/articles/CBMilgJBVV95cUxQdGl1WDFPTjUycU42dlJjLXN3QUZkZklTb0JZTjMxVkJhTjVoZ3BRZ1lLamZvazFBem8tc2xleTFHOVVnSlFGNUFTdnJDTS0zMF9UZGhwMHVaSXFnWkh4SXMxb1RXaEc2S0JaUTRZdTQzVlhDSWRwOWNWYkFkRjZVVUpvVEp3OWRjNmY3UVdScm9zSElGdWxKakF0RmQ5YWJ3WEdUdU1NZjFjTHpsd3JJdEhzMVZHZU9mblMxekEwUjRXRUxTeXdYZWliaWdRdUwyeVRnMWp1Qkp4cnhiYTlXWFlwd0xRZGY3azU0eXpkdUlSQmpQaGJab0FYdHNRVVpzZFN1SnhTeTRKOGVpTVk5LTJWdFdLZw?oc=5)
+
+2026-12-22
+
+المصدر: [تركيا عاجل](https://news.google.com/rss/articles/CBMilgJBVV95cUxQdGl1WDFPTjUycU42dlJjLXN3QUZkZklTb0JZTjMxVkJhTjVoZ3BRZ1lLamZvazFBem8tc2xleTFHOVVnSlFGNUFTdnJDTS0zMF9UZGhwMHVaSXFnWkh4SXMxb1RXaEc2S0JaUTRZdTQzVlhDSWRwOWNWYkFkRjZVVUpvVEp3OWRjNmY3UVdScm9zSElGdWxKakF0RmQ5YWJ3WEdUdU1NZjFjTHpsd3JJdEhzMVZHZU9mblMxekEwUjRXRUxTeXdYZWliaWdRdUwyeVRnMWp1Qkp4cnhiYTlXWFlwd0xRZGY3azU0eXpkdUlSQmpQaGJab0FYdHNRVVpzZFN1SnhTeTRKOGVpTVk5LTJWdFdLZw?oc=5)
+
+---
+
+### [سوسة: تواصل تعقيم المياه المعالجة بالثريات لمكافحة بكتيريا السالمونيلا - Mosaique FM](https://news.google.com/rss/articles/CBMirgVBVV95cUxPQmI2X3BfZUlXWmJGcjc2OEJ3cnhlaGdBV0dlcEhaN2JQU19PSmxOdHhSWG1ZZHhYeVdrZ1ZDbXZiNXl1S3hfVEdGNzZVTnNHSEdyTVNKR2E2dFhoZU0tRGJ0T05FUTktdzhucTZQU0l3NVdPZlFpTElUdFJJNU5TSWFUblNzeXB6cWl3bTBjT0daNDlMcHFfSVRGUk10TUxCcWh3MlJiYjQ2Q3J4TDFFWkFwTjkzdVB5NjdOdkRiY1U5a2VqdndjaUFaRk9vcEpYaG1rQzg0WF9IdEN0eEJCYjgxWlFkdjM2TE10ajl2cnFwMGZzNWgwMlJzRjM3TUZXb2NRWjhqeVdVRHJPLWhFSGVoNGhoUmhPTDBhOXd2NjM5WXo1XzJpWllxN2liZjExX3MzUWU4c21ob2F4MGZEUkVDeUZNVU90WEh2aTE1Y1g1Y2lCbHltOUFWTVZhTmdZZEJjQlQtNnhNbnlXVHJfNDluNmhlUE1wbmVkTW43dVFxOVBiV3c0QzV3RFRaNG9Kb0tQakRWM1pNRFdwUXF0cW5tQU5QemprQUt0ZDFObUVsakVGTWw5NnR1OTJ6c2djYXNEWUw3bFJfRnVTZ3RwcmFzRGQwZGdob3BsbzF5M2FWd2hiV1Z3SEc0Q2Rsa0FFYko2eTZ0cGxhWUhSdmlxaDlvWVIxRUw4V0dCdTl6Z2NuOEV2US1leDcxYTlIbVFDMW5lbENFM1VCNVNrQ21RRHI1YVhRaklZdmRKWnFoNVRPcmVGVnNnNl9yaklzU3dWSXNGaXN6WHpELXFqeXFlQzE4RnR0SWp2QlQzY0xKSU94aXdRamZyV0wwQ0VkSWhPQ0lfcnRnVVplNFRtRTFySW12b0FKdlZXRzRyLXd3VDlYUEo0eHNSa1c4b2dzUQ?oc=5)
+
+2026-12-21
+
+المصدر: [Mosaique FM](https://news.google.com/rss/articles/CBMirgVBVV95cUxPQmI2X3BfZUlXWmJGcjc2OEJ3cnhlaGdBV0dlcEhaN2JQU19PSmxOdHhSWG1ZZHhYeVdrZ1ZDbXZiNXl1S3hfVEdGNzZVTnNHSEdyTVNKR2E2dFhoZU0tRGJ0T05FUTktdzhucTZQU0l3NVdPZlFpTElUdFJJNU5TSWFUblNzeXB6cWl3bTBjT0daNDlMcHFfSVRGUk10TUxCcWh3MlJiYjQ2Q3J4TDFFWkFwTjkzdVB5NjdOdkRiY1U5a2VqdndjaUFaRk9vcEpYaG1rQzg0WF9IdEN0eEJCYjgxWlFkdjM2TE10ajl2cnFwMGZzNWgwMlJzRjM3TUZXb2NRWjhqeVdVRHJPLWhFSGVoNGhoUmhPTDBhOXd2NjM5WXo1XzJpWllxN2liZjExX3MzUWU4c21ob2F4MGZEUkVDeUZNVU90WEh2aTE1Y1g1Y2lCbHltOUFWTVZhTmdZZEJjQlQtNnhNbnlXVHJfNDluNmhlUE1wbmVkTW43dVFxOVBiV3c0QzV3RFRaNG9Kb0tQakRWM1pNRFdwUXF0cW5tQU5QemprQUt0ZDFObUVsakVGTWw5NnR1OTJ6c2djYXNEWUw3bFJfRnVTZ3RwcmFzRGQwZGdob3BsbzF5M2FWd2hiV1Z3SEc0Q2Rsa0FFYko2eTZ0cGxhWUhSdmlxaDlvWVIxRUw4V0dCdTl6Z2NuOEV2US1leDcxYTlIbVFDMW5lbENFM1VCNVNrQ21RRHI1YVhRaklZdmRKWnFoNVRPcmVGVnNnNl9yaklzU3dWSXNGaXN6WHpELXFqeXFlQzE4RnR0SWp2QlQzY0xKSU94aXdRamZyV0wwQ0VkSWhPQ0lfcnRnVVplNFRtRTFySW12b0FKdlZXRzRyLXd3VDlYUEo0eHNSa1c4b2dzUQ?oc=5)
+
+---
+
+### [خبراء يحذّرون من مخاطر السالمونيلا والليستيريا في الحليب الخام](https://news.google.com/rss/articles/CBMiREFVX3lxTE5YQlJ0N0lEcDlQLVdrSGpLcG5DcDJFcjM5aDJHZlRyZzViTHoxb0Vhc1oyMkNDUkJzRlExOVRjLVZQZkh2?oc=5)
+
+2026-12-19
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5YQlJ0N0lEcDlQLVdrSGpLcG5DcDJFcjM5aDJHZlRyZzViTHoxb0Vhc1oyMkNDUkJzRlExOVRjLVZQZkh2?oc=5)
+
+---
 
 ### [السالمونيلا... عدوى قديمة تعود بفاشِيات جديدة - الشرق الأوسط](https://news.google.com/rss/articles/CBMikANBVV95cUxOckFMWE5kWDJqREczMkJ2TnQydlFxZmRqSnlEei1xdjJpbl9XSmUxakdoLV9NZFR3Vkxkd05STFZyb2JIMjE1TlhGZDduWHdwdFFEeFZidlNIdEFnM25ibDZfcXd0VTdUOEhNTVhtRGpJM252bVJ5TXFyNi1NV2FXWHVPLVhBeE1wd3ZwZmE1bXpzX1psVmFMZWpqclVyYjMwOW5XZG5TWXpmdFJEYjFvbXZ1OEx2bWQxWGZGMWZQV1d4Xzc5bThCb0tZdkdMd2hXRWhKQ1RFZlZBT2Jic243aVBxeU5FWVFOUEtySE5WcFhmVVQ1blJTYmlpTkZEbURwOEFDdFh1ejIyVEFFMUZKMDB6bjBFT2cwbWhhbUVLZlE3VU5LSnFzQ3VRZC15VWZ5NS0xa3p3UXFUdHVON1VvTV8tQnU2alNQQkpIcW9lNklGdXlScHdwWHB2UDFjY05pcW4ydmRtTU9ZdGpTM3l1WkczcE5LTWQ4SEVRUXM3Ry1YeDRmdWRuczdwd1FnTEhH?oc=5)
 

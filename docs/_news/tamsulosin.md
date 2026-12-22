@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Tamsulosin؟">
-يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>Tamsulosin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>40 خبرًا</strong> عن <strong>Tamsulosin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/tamsulosin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (31)
+## أخبار ذات صلة (40)
+
+### [يتفوق على علاجات الصلع... مشط كهربائي يعيد نمو الشعر - الشرق الأوسط](https://news.google.com/rss/articles/CBMitANBVV95cUxNQWozYkp5bmhFSzAwbGcyUHlyNVZLZGNSLVhnZU1RX0RDdXUxcll4RFJBTTJTaVg5SzVVdEFxaHROVHFJTzhhZlhTaF9IZ3dDMGp0UVVsT29sTXlHdGdieE01WEtqMEp3bFhZaFphNGN6alpnNEZHZXVSWkktaHhnbVRxdkpBbU12RjlpUE1DMktkaDdzMDhTVHVTWTlNeHZDOU5DXzV6TVJFdWg5UWhfRU9GWDVYaW80N3RTWmVzZGFUWWI0c2EydnYyZnFmSzlhQWZzWHlRbmNwZUlVRTBNdko4RGlsd0p6VFF5LW16UXN1cGl6VkZwdnBjX0szV21HTnZHb0tuRDM0RmV0bG5wZlFWNWszUWMxZkkyTTFHbkZSNVhvWXFfdEpUWGtHeGExaWlFa1g3elBXVUdIZ3BsSllmZ2cxUVMtRnl1dkd4c3AyY0FmY1NBb3duaVJHVVFJdk9WdFQzSEs1UFRsbmNnMXI1SFhPVWd4NE15VXNRZjhDdE1wWFdXLWdQcmQtU2plc0VsUGk4WGZ6bktTX080bEdYd0xKQmdtelRSZ3lXSnAzMk4z?oc=5)
+
+2026-12-22 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitANBVV95cUxNQWozYkp5bmhFSzAwbGcyUHlyNVZLZGNSLVhnZU1RX0RDdXUxcll4RFJBTTJTaVg5SzVVdEFxaHROVHFJTzhhZlhTaF9IZ3dDMGp0UVVsT29sTXlHdGdieE01WEtqMEp3bFhZaFphNGN6alpnNEZHZXVSWkktaHhnbVRxdkpBbU12RjlpUE1DMktkaDdzMDhTVHVTWTlNeHZDOU5DXzV6TVJFdWg5UWhfRU9GWDVYaW80N3RTWmVzZGFUWWI0c2EydnYyZnFmSzlhQWZzWHlRbmNwZUlVRTBNdko4RGlsd0p6VFF5LW16UXN1cGl6VkZwdnBjX0szV21HTnZHb0tuRDM0RmV0bG5wZlFWNWszUWMxZkkyTTFHbkZSNVhvWXFfdEpUWGtHeGExaWlFa1g3elBXVUdIZ3BsSllmZ2cxUVMtRnl1dkd4c3AyY0FmY1NBb3duaVJHVVFJdk9WdFQzSEs1UFRsbmNnMXI1SFhPVWd4NE15VXNRZjhDdE1wWFdXLWdQcmQtU2plc0VsUGk4WGZ6bktTX080bEdYd0xKQmdtelRSZ3lXSnAzMk4z?oc=5)
+
+---
+
+### [محاربة تساقط الشعر دون أدوية.. قبعة بالآشعة تحت الحمراء تنشط الخلايا بنسبة 92% - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YSTFpR0hrdlBsODRUSTd3MHc1eWx1THhMdGN5enJwN1RtaUNCaUNWT1BZeUpPWUVWWEFSMDdQQVl5bDZNNm5waWRzRnpOWE9kWGtmaw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">تساقط الشعر</span>
+
+<span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YSTFpR0hrdlBsODRUSTd3MHc1eWx1THhMdGN5enJwN1RtaUNCaUNWT1BZeUpPWUVWWEFSMDdQQVl5bDZNNm5waWRzRnpOWE9kWGtmaw?oc=5)
+
+---
+
+### [علاج الصلع الوراثي.. حبوب جديدة تحقق نتائج واعدة (إنفوجراف) - شبكة رؤية الإخبارية](https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0x0ODFGRGx2VzFmSGpmU0lUb2dmUG4wY1hGT003NlRHSGFqTTNtY1ZHeTFVcy1IV1VVV1dVRHk1eTlhazV6RXdsb3JCUHc2QUZrVGN1cmgtMHhGMUU4N0hscTJOWFJfYkNBcGR2MGoxeUlLVTZITVJfQXpXeDJvRGpUdWlneDhhU0lQbGlObVhYOWp5cnJuQ3ZSWmZBaENIUkItNXY4Nk5hQlFBc3lSclY4Y1BudzFaTmZUejAtQndJMW9JMkVuWG1CMWlxVkhqYlFjZDkyUDhia0x2bGR2Nk9qMVk0VVdoY2RmclpYal9TWVdhSmxqZjBDUmVBQXEwUG12RzJETE9DV3dGOEQtRy0zSzFic3gzRVcyQmRyaDA3LXMwN0VSZ0VJZm5OR05IcU9NQVhLM2JlN0IwVXhCWE5KY1o?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الصلع</span> <span class="news-indication-tag">الصلع الوراثي</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [شبكة رؤية الإخبارية](https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0x0ODFGRGx2VzFmSGpmU0lUb2dmUG4wY1hGT003NlRHSGFqTTNtY1ZHeTFVcy1IV1VVV1dVRHk1eTlhazV6RXdsb3JCUHc2QUZrVGN1cmgtMHhGMUU4N0hscTJOWFJfYkNBcGR2MGoxeUlLVTZITVJfQXpXeDJvRGpUdWlneDhhU0lQbGlObVhYOWp5cnJuQ3ZSWmZBaENIUkItNXY4Nk5hQlFBc3lSclY4Y1BudzFaTmZUejAtQndJMW9JMkVuWG1CMWlxVkhqYlFjZDkyUDhia0x2bGR2Nk9qMVk0VVdoY2RmclpYal9TWVdhSmxqZjBDUmVBQXEwUG12RzJETE9DV3dGOEQtRy0zSzFic3gzRVcyQmRyaDA3LXMwN0VSZ0VJZm5OR05IcU9NQVhLM2JlN0IwVXhCWE5KY1o?oc=5)
+
+---
+
+### [علماء صينيون يبتكرون مشطاً كهربائياً قد يعيد نمو الشعر ويعالج الصلع - شبكة الساعة](https://news.google.com/rss/articles/CBMikARBVV95cUxNTWczSGoyT3pNdXBhbE50cHRwdlU3V2w2YTkyNjFnWHdfS3FUNF93RnpLSzU5cTZJNnlUWDBNTzVmNVZ0SFd1LTN2d0dUZUZLQTFhV2ZlVURqeG5URjZGX1R4dHFZYlYwZ2cyd1M5TTlOTmdZN1BDekc1cTEwUlVvSldsNkhxTkh6eTRvUFBvVVZMTTJKdHppVG5tOFZoa3pwUFlfM3NnVjhfV1NfNFRfX0NDbzdvLUxXX2pqU0pzUUM5Zk9LMlkwdTVhV3RDeEE2aVRmREphN2RfOFM5MEoyTzhFMmUtejBGbG02SnVKTm43LVUycERhbDBfRFhTSGpraC1lWXBJYXU3UFNyM20xRXBlWXhOeE54Wko5ekN0UGhaUmt1RkdSYnViYjJlbDk1T2FMOGViQzJ1Q1BEb0dKRHQyZHVoR2t4NWprX2hvTGl4NkFxN20yOHl3U2IxUUtjaUpHLXBjcHB1VjV0X1pHSVFhZGtUdlBhaUMzYVpremVtZ0tWOE1DZFVJNzZTWVRydmN5aEZVaTRRVlo1Yl95azFSVmtKOVUwMVgwalpQV3hnY3Z0TDhBbGR1OHJEdzVNc1pIVkR3LUQza2gxNFVJSFg4VHlMRnRGY1JBeEd6SWVWa0FjUnhJcXV4WU8tZ2t4THRiWTdZUEJock1OVkl6TE1nQy0zdTZCZlJ3X29BTlc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [شبكة الساعة](https://news.google.com/rss/articles/CBMikARBVV95cUxNTWczSGoyT3pNdXBhbE50cHRwdlU3V2w2YTkyNjFnWHdfS3FUNF93RnpLSzU5cTZJNnlUWDBNTzVmNVZ0SFd1LTN2d0dUZUZLQTFhV2ZlVURqeG5URjZGX1R4dHFZYlYwZ2cyd1M5TTlOTmdZN1BDekc1cTEwUlVvSldsNkhxTkh6eTRvUFBvVVZMTTJKdHppVG5tOFZoa3pwUFlfM3NnVjhfV1NfNFRfX0NDbzdvLUxXX2pqU0pzUUM5Zk9LMlkwdTVhV3RDeEE2aVRmREphN2RfOFM5MEoyTzhFMmUtejBGbG02SnVKTm43LVUycERhbDBfRFhTSGpraC1lWXBJYXU3UFNyM20xRXBlWXhOeE54Wko5ekN0UGhaUmt1RkdSYnViYjJlbDk1T2FMOGViQzJ1Q1BEb0dKRHQyZHVoR2t4NWprX2hvTGl4NkFxN20yOHl3U2IxUUtjaUpHLXBjcHB1VjV0X1pHSVFhZGtUdlBhaUMzYVpremVtZ0tWOE1DZFVJNzZTWVRydmN5aEZVaTRRVlo1Yl95azFSVmtKOVUwMVgwalpQV3hnY3Z0TDhBbGR1OHJEdzVNc1pIVkR3LUQza2gxNFVJSFg4VHlMRnRGY1JBeEd6SWVWa0FjUnhJcXV4WU8tZ2t4THRiWTdZUEJock1OVkl6TE1nQy0zdTZCZlJ3X29BTlc?oc=5)
+
+---
 
 ### [بعد تجربة نور الغندور.. ما أنواع مرض الثعلبة؟ - سكاي نيوز عربية](https://news.google.com/rss/articles/CBMivgNBVV95cUxNZ1hSVFhfTnAtZFpuUldUVEVzRmk0eVNTWEo5LWhqbWd5YlRkbXNWMTZQanVFZE5qNmxpT0tXMGRBT1BESWNrdlRral85X2Y0SUlKNC1wOUhjT3Y5WWNuZmhfVWtadTd2UktNZ3hJck16a3cyWUV3ejJ1VG5FUnZ1M1hXYTUtRUxiU0lZczNZMTd6ZXNBZHFlc0hjbEN4QUU1NUJhN2tyZzYzNnRvdGlxalUwdEtodHhaUTMwYkhwSkJtWVlMSEtqVWRMVjJKT0JIci0zdmVkSk9IaFVxeEh2VkwxcjlOODFKdG5wTVdCa1JlX3JlNHJhUXl4c09pNi1uaW5jU3d3MDRUM2pFTUdsa3VwMjN2TlBpYmw3bGo0cno5X1N6SHFwYTdUZFA5VndqaDVpMi0xNW9QS3FhbDJuVU5TbXJqSF9vSVZYWms0ZjFXbi1QbUgwRmtUdkRXNWZ3LVh5MnZxeXVIaVNLU1FOY2g1MmkzNmNzRWNmR0dnd1VhU0x5ZHZlRms3emVLbW52dHZHMk1pbl9CX3VBUEdPeGtTN2otZWo3cDI5QmQxQ0hFTl9sWGJWdkJrNVJvQQ?oc=5)
 
@@ -51,6 +91,46 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [سكاي نيوز عربية](https://news.google.com/rss/articles/CBMivgNBVV95cUxNZ1hSVFhfTnAtZFpuUldUVEVzRmk0eVNTWEo5LWhqbWd5YlRkbXNWMTZQanVFZE5qNmxpT0tXMGRBT1BESWNrdlRral85X2Y0SUlKNC1wOUhjT3Y5WWNuZmhfVWtadTd2UktNZ3hJck16a3cyWUV3ejJ1VG5FUnZ1M1hXYTUtRUxiU0lZczNZMTd6ZXNBZHFlc0hjbEN4QUU1NUJhN2tyZzYzNnRvdGlxalUwdEtodHhaUTMwYkhwSkJtWVlMSEtqVWRMVjJKT0JIci0zdmVkSk9IaFVxeEh2VkwxcjlOODFKdG5wTVdCa1JlX3JlNHJhUXl4c09pNi1uaW5jU3d3MDRUM2pFTUdsa3VwMjN2TlBpYmw3bGo0cno5X1N6SHFwYTdUZFA5VndqaDVpMi0xNW9QS3FhbDJuVU5TbXJqSF9vSVZYWms0ZjFXbi1QbUgwRmtUdkRXNWZ3LVh5MnZxeXVIaVNLU1FOY2g1MmkzNmNzRWNmR0dnd1VhU0x5ZHZlRms3emVLbW52dHZHMk1pbl9CX3VBUEdPeGtTN2otZWo3cDI5QmQxQ0hFTl9sWGJWdkJrNVJvQQ?oc=5)
+
+---
+
+### [هل يكون الصلع أحد الآثار المرتبطة بأدوية إنقاص الوزن؟.. دراسة تكشف التفاصيل](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJXzRPUmdQUHB6NzdmcTNTeWpoNWdHYlZEOGwtWmdHQXYyMlZRUGl0SVFvSW1sdFpDQ2V5cHJldU84WW1iaHdkdnZvaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [Shabiba](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJXzRPUmdQUHB6NzdmcTNTeWpoNWdHYlZEOGwtWmdHQXYyMlZRUGl0SVFvSW1sdFpDQ2V5cHJldU84WW1iaHdkdnZvaw?oc=5)
+
+---
+
+### [«أوزمبيك الشعر».. أقراص تجريبية واعدة تعالج الصلع الوراثي دون مضاعفات قلبية](https://news.google.com/rss/articles/CBMiREFVX3lxTE53d0pXbEJqWDY0ZXYwc1RackFUa0RHTGhoZzZyVVV6WnVWSW9ueWlnMlVHaV9GS1AtdWlzTUEzV2FpR3B0?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الصلع</span> <span class="news-indication-tag">الصلع الوراثي</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE53d0pXbEJqWDY0ZXYwc1RackFUa0RHTGhoZzZyVVV6WnVWSW9ueWlnMlVHaV9GS1AtdWlzTUEzV2FpR3B0?oc=5)
+
+---
+
+### [جل تجريبي قد يعيد تنشيط بصيلات الشعر.. هل يفتح آفاقاً جديدة لعلاج الصلع؟ - رأي اليوم](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOckJQa1RoXzN4amRBeF9UaVBtOVU2Rko5QzNnMk9ld1V0al92Y1J2cV9pdmFjLW5zR0J6YjNmbkhGckE1amNhY0c3d0JTUmV4QktCdFRVOTNlazh4OGtzTzZRQmhweE5MbU11OWZjVFplYzlKd2tZOUYzaC1ZNi1qQVpVU0wxWElET2s0TDdPTHJzWXVNa1ZUNFhCZl9JM29SNjRHTEVPTFBSd1dWVm1kU0c1bUs3VGV0NHZZaGJ4ejdsUlZadEVWRXptS3ItWE1FWU9VT0lpX2dKNHpmZGtmUDdFRGRUMjhVajVYc2hPY1FhZ082UGRXVkZXeUp2RUxXM3Jqa1J0TW15UmVQaXJwVmVqU09zcjVNd2trQmdNcWZwdHZFWDRNZ2pfaGVuajJPaFNDdlprSGNkZHRnSWJ6QW9B?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [رأي اليوم](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOckJQa1RoXzN4amRBeF9UaVBtOVU2Rko5QzNnMk9ld1V0al92Y1J2cV9pdmFjLW5zR0J6YjNmbkhGckE1amNhY0c3d0JTUmV4QktCdFRVOTNlazh4OGtzTzZRQmhweE5MbU11OWZjVFplYzlKd2tZOUYzaC1ZNi1qQVpVU0wxWElET2s0TDdPTHJzWXVNa1ZUNFhCZl9JM29SNjRHTEVPTFBSd1dWVm1kU0c1bUs3VGV0NHZZaGJ4ejdsUlZadEVWRXptS3ItWE1FWU9VT0lpX2dKNHpmZGtmUDdFRGRUMjhVajVYc2hPY1FhZ082UGRXVkZXeUp2RUxXM3Jqa1J0TW15UmVQaXJwVmVqU09zcjVNd2trQmdNcWZwdHZFWDRNZ2pfaGVuajJPaFNDdlprSGNkZHRnSWJ6QW9B?oc=5)
+
+---
+
+### [خلال 6 شهور.. أقراص فموية تفتح بابًا جديدًا لعلاج الصلع](https://news.google.com/rss/articles/CBMikgRBVV95cUxOdnplbkVPUENNYk9pZ0Z6empvcWx6TVBhUU5HTGU5eW43azQwemlEdDdMc0U1X05TYkxuZ0FCVlpyQk94bkNDUnRVUzYzdDF0ZURMUm94cDZ5OEtDZ3lBZlYwSzc2Qmg3VE1YZmRocy1hQWxtTDAzMEtKblZjWWNEeW5uSktnUGtjUjdBWkpJcF9VNjlCeWs1bFJqUGdlWno5Q3BOUXBieWNlczl5U2JWOXZjUnI1SzRGc1ptdmhSSmNMNU1jZVpJUGdmc2Y5TG5nS0FhMi1KalhkckdQZ2JZcnkwem1GcS02Xy1zMkFGMjMwUElIek9zTGVFaFhBSHI0b2ROTHQzbnoxUGt4SHB5R1dZbUNTTWhzM1NYajMyY3RRYjJoeTl2bGNCSV91OXlQZkY4SHkyR1cxLTVWNWUyN1dHUmJBSU1mNnFDZ2RlcW55QnBrQ0doVEtQaGlYN2k0eHQtVnloeXRKdFRCSkZzUUpFRGZlQWF6ODdBWUM1TFcwTnZFVFYwUlZ6S0R0c1VXQ3BvTzVlVEwyT050OVpHaUcxWFFLbG9BOTJ1ZGtYQWlMMTF6OS1ya2lBam1ycl95b1pvbHdZdl9hcFZWcjRuRnluVEdUX190cGtPNmhpdTlHZE5tb2ZRc3h1VXZYUnNxT21Nd0hGRUVQdTNaNmhpOVRCUUJXT0JhcWVQcjZKcEs4Z9IBU0FVX3lxTE9jMi16MUI5X240M0ZxbmxNcndDZm5TSV9Ka2pYQ1BLVHpKMEVWRU83M0otZnlKSkU2YXNMV0xYdU1rdUJUMHh5UE9zWkhiR3pYS0xN?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [alyaum](https://news.google.com/rss/articles/CBMikgRBVV95cUxOdnplbkVPUENNYk9pZ0Z6empvcWx6TVBhUU5HTGU5eW43azQwemlEdDdMc0U1X05TYkxuZ0FCVlpyQk94bkNDUnRVUzYzdDF0ZURMUm94cDZ5OEtDZ3lBZlYwSzc2Qmg3VE1YZmRocy1hQWxtTDAzMEtKblZjWWNEeW5uSktnUGtjUjdBWkpJcF9VNjlCeWs1bFJqUGdlWno5Q3BOUXBieWNlczl5U2JWOXZjUnI1SzRGc1ptdmhSSmNMNU1jZVpJUGdmc2Y5TG5nS0FhMi1KalhkckdQZ2JZcnkwem1GcS02Xy1zMkFGMjMwUElIek9zTGVFaFhBSHI0b2ROTHQzbnoxUGt4SHB5R1dZbUNTTWhzM1NYajMyY3RRYjJoeTl2bGNCSV91OXlQZkY4SHkyR1cxLTVWNWUyN1dHUmJBSU1mNnFDZ2RlcW55QnBrQ0doVEtQaGlYN2k0eHQtVnloeXRKdFRCSkZzUUpFRGZlQWF6ODdBWUM1TFcwTnZFVFYwUlZ6S0R0c1VXQ3BvTzVlVEwyT050OVpHaUcxWFFLbG9BOTJ1ZGtYQWlMMTF6OS1ya2lBam1ycl95b1pvbHdZdl9hcFZWcjRuRnluVEdUX190cGtPNmhpdTlHZE5tb2ZRc3h1VXZYUnNxT21Nd0hGRUVQdTNaNmhpOVRCUUJXT0JhcWVQcjZKcEs4Z9IBU0FVX3lxTE9jMi16MUI5X240M0ZxbmxNcndDZm5TSV9Ka2pYQ1BLVHpKMEVWRU83M0otZnlKSkU2YXNMV0xYdU1rdUJUMHh5UE9zWkhiR3pYS0xN?oc=5)
 
 ---
 
@@ -221,6 +301,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [ET بالعربي](https://news.google.com/rss/articles/CBMiygRBVV95cUxPTVlzMnJ5V3dnSmhtMVBaYzM3ckFDRUd2Wm5hWWFnVUx6RGdFak1JMVRWYlNFRVZsc2dHaEo3bzFYeGR0RkxZUDZabmJXOXN0cUtVcl81OXJWWU0tZlpVZ0lvdkdtenVXdnA5VXl6R0tjRmI0d2JtS0loZUxDVlk0dkNLMXZlcldTd0pzMWdISVgzLVhNV3J4bGhDcVhOeVZ0SU1acUVoUDJ4QXJCaUdHeXlRVkNSMFQ1WmtiUnZYRVktRnpfNTlPbGQwOFl4UkZpWEU5eGVhZDlnTjhhOVhkaE1hbW84b3NBZzBWemJDQ19QMzFBZmVCN1dCdVliLUFwZmpPT1JlSFhWVWR6X0ctT1NUTVBfNVJzekpKVlBrbDlVZGZ3QnAyTmZHbFJyYjJBRDNBS3RTWFgxdHpoaV9jVWw2Rk5ONDBIc1NyQUxtMm1RZDVQeEZRSGZpTFFGYTJfUEhiU25oUG9JYnFXYzVnS00yemFCQ3IwY25XeFd6MkgwN3hXTVRraUNOTmhzdEhCZW1leFZIUzlVVGpfWVlsdW5jS3ZvdzhFYVlyV3NPNnhuVkx3Y3RhTW84MXFuY2ZqQnVkMms2dXQxeGFCU1p2R081X2ZtVEthdzdudzlzVUgzbHpKOXpGeUU3RkJFYzFqbUJkRFVCaWdNU2N6WGxNdnBseTZIR3l4bGpEQTZUeW9HSk1mbzRYYlNzeVpZXzA5Y29kaXlKVFVWeXhSQ0VDODR0T2YzeWRJdkxGcmgyb0NWYXgwOVdZM3VB?oc=5)
+
+---
+
+### [عاصم فرج يوضح الفرق بين تساقط الشعر الطبيعي والمرضي - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTFBrQnRzdzROV096UlRtVXJFOFZXeG9vNlBkck1mSHIyaC1WdHFZR05Ca0lSYUNfMTV2a0k1WnJ3NnA5MU0z?oc=5)
+
+2026-12-15 <span class="news-indication-tag">تساقط الشعر</span>
+
+<span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTFBrQnRzdzROV096UlRtVXJFOFZXeG9vNlBkck1mSHIyaC1WdHFZR05Ca0lSYUNfMTV2a0k1WnJ3NnA5MU0z?oc=5)
 
 ---
 

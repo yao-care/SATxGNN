@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Methotrexate. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Methotrexate
@@ -40,6 +40,26 @@ last_modified_at: 2026-12-21
 </div>
 
 ## أخبار ذات صلة (50)
+
+### ["الغذاء والدواء" تعتمد تسجيل مستحضر نوعي للحالات المتقدمة من سرطان المعدة أو سرطان الوصلة الـمَعِدِيّة المريئية - جريدة المدينة - صحيفة المدينة](https://news.google.com/rss/articles/CBMiygZBVV95cUxQVHlYTEpYQXBpclRnM2FncFE0aks3bnpNSThCRVphQlNCS29DdVNEemhDM2VUZzJyeHVBM3hMZURjVkluRHZqWkF0NUtFNDFJUjVVN1dybUF2ZjB4VFN1N2xjWktuaThSYzM3OFRlX0xFNlhoZENqOWd2cW9FU3piWkhveHRWUUl0VGt2UFgtbVZtdHFJeE1lNXlHd2lXVFVacXh0T0tFcWlzWklZZk5LNzczTmVSOUF5Yk1EanZFQXpvSG81VFVIbDJGa1RDTDRtWkdBeEhyRldhVDkwUmZPRXJHclEzZ0ZhN29oTGx5OWVVS09VYWdFS0FaaUo1SU5wcmNJdURxcDkwRmFwWUo2VWRNUEJ0M0NFU2hmQ3Z0ZDlMbUVoSEcxcS11ZU94VXN0Q1JRdERuRTdpdk8xUEVTRi1CdGJ5ZkplQ3dTOC13NU9VRFUzS1F5TXg1M2E2Ynh3S0d3OTNJUW5RdnM4NFVuLXI1OUVtSmRadTZObjRuZ0dINUtXdFhLb3FsSmx5ZUh4MlBsQ3hMUEQ0b0ZLVEVyVFY4WGxLM25qeHdJU29OdzZSWkpGb09NaDBwTXV0LWJuWWlxU1UxY29RbkpCWlN6bTh0ajJXeHl3VlBTWW5DcU1NeTUtWWo3NWdmMFI0ZF9HNlVhZllBbzh4WFV6aUJlbklLMHMzVWFzM0xVNW0yTHRDZDZrYm9ZSU40OHc2dHVNTDU5Q3V1NFlPNW9xbVRJVG0xaU1GTHFHd2hheEk0MDI1T2tQTkxFRGdZamZZaUxlazNQUGVSUkxLVzAxNG5vcnU1S0Z0b2sza1VTY2VZRXhjMU9TWGJ2djc0cmxYSUpjelU3Z2xMTzhCUFR3dHZOcjg0V2xTdmxZeXZFdEJqTXo2WHdlQlk2Umt5cUcwWmJ5Vnl5NU5MbnZVNEFtV1phNFRma3FnOTdoS05sVS1OdUxrNkp0M2tZUkdSYlVIbXpsVzVmZHBKNlB5VDZrU0poOFYzY1FYMFFydGk5bExFVkY5ZlM3OHFpMTZNcC1ocDNLNU1KZ1dpek9SOWFMZ2lfZzhfcWx0OVlkOXQ5LUcyTExiRjlBS0g1NWhhUGxvZjNpMkhkcEszb09NQdIBV0FVX3lxTFBsd3IxZTBHaTkyX0ZiM3BjbVRpeEczNkhBQWdpTzdqQkVsT0N3VFhXNGowVlVMQVZjQ2NyVjdydTJIZ2NhMUgzZEJDVzJKZVNXbVNzYnRIRQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [جريدة المدينة - صحيفة المدينة](https://news.google.com/rss/articles/CBMiygZBVV95cUxQVHlYTEpYQXBpclRnM2FncFE0aks3bnpNSThCRVphQlNCS29DdVNEemhDM2VUZzJyeHVBM3hMZURjVkluRHZqWkF0NUtFNDFJUjVVN1dybUF2ZjB4VFN1N2xjWktuaThSYzM3OFRlX0xFNlhoZENqOWd2cW9FU3piWkhveHRWUUl0VGt2UFgtbVZtdHFJeE1lNXlHd2lXVFVacXh0T0tFcWlzWklZZk5LNzczTmVSOUF5Yk1EanZFQXpvSG81VFVIbDJGa1RDTDRtWkdBeEhyRldhVDkwUmZPRXJHclEzZ0ZhN29oTGx5OWVVS09VYWdFS0FaaUo1SU5wcmNJdURxcDkwRmFwWUo2VWRNUEJ0M0NFU2hmQ3Z0ZDlMbUVoSEcxcS11ZU94VXN0Q1JRdERuRTdpdk8xUEVTRi1CdGJ5ZkplQ3dTOC13NU9VRFUzS1F5TXg1M2E2Ynh3S0d3OTNJUW5RdnM4NFVuLXI1OUVtSmRadTZObjRuZ0dINUtXdFhLb3FsSmx5ZUh4MlBsQ3hMUEQ0b0ZLVEVyVFY4WGxLM25qeHdJU29OdzZSWkpGb09NaDBwTXV0LWJuWWlxU1UxY29RbkpCWlN6bTh0ajJXeHl3VlBTWW5DcU1NeTUtWWo3NWdmMFI0ZF9HNlVhZllBbzh4WFV6aUJlbklLMHMzVWFzM0xVNW0yTHRDZDZrYm9ZSU40OHc2dHVNTDU5Q3V1NFlPNW9xbVRJVG0xaU1GTHFHd2hheEk0MDI1T2tQTkxFRGdZamZZaUxlazNQUGVSUkxLVzAxNG5vcnU1S0Z0b2sza1VTY2VZRXhjMU9TWGJ2djc0cmxYSUpjelU3Z2xMTzhCUFR3dHZOcjg0V2xTdmxZeXZFdEJqTXo2WHdlQlk2Umt5cUcwWmJ5Vnl5NU5MbnZVNEFtV1phNFRma3FnOTdoS05sVS1OdUxrNkp0M2tZUkdSYlVIbXpsVzVmZHBKNlB5VDZrU0poOFYzY1FYMFFydGk5bExFVkY5ZlM3OHFpMTZNcC1ocDNLNU1KZ1dpek9SOWFMZ2lfZzhfcWx0OVlkOXQ5LUcyTExiRjlBS0g1NWhhUGxvZjNpMkhkcEszb09NQdIBV0FVX3lxTFBsd3IxZTBHaTkyX0ZiM3BjbVRpeEczNkhBQWdpTzdqQkVsT0N3VFhXNGowVlVMQVZjQ2NyVjdydTJIZ2NhMUgzZEJDVzJKZVNXbVNzYnRIRQ?oc=5)
+
+---
+
+### [«الدواء الأمريكية» تعتمد اختبار دم يكشف أكثر من 50 نوع سرطان - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lUFBvakNKeUp4UjlPLTZpeUFkSDBMWXRTaUdWd0dhU3V1amFPNV9sd1pVNkNUcVlGRWFTbkU5UkRTclJJbUEzbnJZYzNsU2FEbktwRUZUcUw4MENrcEx3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lUFBvakNKeUp4UjlPLTZpeUFkSDBMWXRTaUdWd0dhU3V1amFPNV9sd1pVNkNUcVlGRWFTbkU5UkRTclJJbUEzbnJZYzNsU2FEbktwRUZUcUw4MENrcEx3?oc=5)
+
+---
 
 ### [4 تغيرات في الشامة قد تكشف الإصابة بأحد أخطر أنواع سرطان الجلد - الشرق الأوسط](https://news.google.com/rss/articles/CBMiggRBVV95cUxQTTF1NFBqR2h6TkxRWVBIcmFkT1ZIMUM5RXRHUFAzU2xFLVl0MnpOeHRCeFpmdGZmbGdEVzZSUG1KUTVHc2llaDMtU2MxNENIWlJYb01JNnV6V0gxbk1GYkVORlhmcTNNMUJEeUJmNTlNbGM2R2w3amoyb29QR1RXdkJRb3JlY05JSktONFpXUnZXTU9WLWJxQmVRUHA4NFZ3OUhPSldNMkxLRERRV1NTTzc3djdtOHpHMDZzZHNqQjNSdTBGNUN4UnhBUEJhS0VESGRSTEZnWG1TSHBtb2ZlRkNDTGhRcnpUWGhWOFpKS3RtVXFWWGItUWhEMmE2cm5Oc3hBT3hremVlUkZDc2FJZUdwUkZqR2tiZTdyaVRKZno5cUtwalBabU9YSWU0cFlYdTdmZ1lvSkRBc09OMzkwbXNjNHdjX3JaMjRMY0tWc3JJZWZCazhBc3N1UXJFSzRkc0Zabm5fZ0owX3NaOXl0RGRYbUZ6VXR0SURBeWM0cVh0bk1QdzhZOXktWmExTVlRZnFSdXpJUU0zalB1ZWVpeTJ4N0RmclBWa1BHOTAzQjg0WDZRbVhYV0EtWXpmd1ZQVlU1ZEVCallvdWVYNk9zNXV6MTVmaFdxNWY4NVJaZEpfQ3BiRzNXamlyY1d1VzF6U2dyNVdfWTJub3JILVZHaU9B?oc=5)
 
@@ -518,26 +538,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [اخبارك نت](https://news.google.com/rss/articles/CBMivwNBVV95cUxQa0YyWnVkQjVJZU9Da1A3SV9WT3EtNm9PT0dLVGpCSEJ4aXQzYm5Qbkg1VFR4ZHBwRk9Da25JY1JaZnhLeWxzY1VQckQzNW9YRng0eFE1NHpRd0pwWHVKRlNDYm13OWpJOUNUdHNGZTl4WFM1OGJMMEZrWlpXY1R0N3M0YnlVNnUwQTVhb3dvaDVmdGFucFFIQWtxT0VHOS1qYnJGZU5FRlJ2Qmctby0wUVJ2VDYyT3hlWS04aTNjS2hYX2dlRTlRNTA0Qy1PV25hZXBjY0FZWmRtenJFMUVuNHUtNkd0N0pBeHYwT2FFVlk2UDE0X29rVUJLWWppZlJXS2ZNUmJMUTFZS290LTA3RHN0OEtZc3JIZ0h0aHdxblJGWUtfRGdMajBqa3Iyci1BSUhmWDNQR3ZONFNQcERtZEtKTnRQamtvOGhKWFA1S2ZGUHpZSFZKNHFic29vdlZWNHM0S1pQLWpkY0JvMEUzX1JaMThvbC1VV2xFa1NMU2FrSXRkRWJmLUhuQXYwUFhXeWw3Z0lfaGI2RnhuREJReXpyVEJOaXhvTUYxLUNsX2xyN2RUMGlJSzN4RXk3R0E?oc=5)
-
----
-
-### [الروماتيزم في سن الطفولة.. أعراض مبكرة ومضاعفات قد تهدد نمو الأطفال - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sYXY0NXJlNzhnc0Q3ZWJ2VEN1M0lZNFk1bkgzdk10TWlPM1JKTnloQUFtTlZrWTh5QllpV0lJUy1Kc2w1OUVHTzBSNm83ODZFUDJqMjFn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">الروماتيزم</span>
-
-<span class="news-basis">الصلة: “الروماتيزم” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sYXY0NXJlNzhnc0Q3ZWJ2VEN1M0lZNFk1bkgzdk10TWlPM1JKTnloQUFtTlZrWTh5QllpV0lJUy1Kc2w1OUVHTzBSNm83ODZFUDJqMjFn?oc=5)
-
----
-
-### [وزارة الصحة تحذر من علامات الروماتيزم المبكرة لدى الأطفال - بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kYVlhRTdDZEdBQmVWd28tcUJVUTU1NVc4M21uSWxqRkJlWi1XRUFiS0ZVTmxHN2gwRHphTzlFeXNkdjBUMWtJUVZn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">الروماتيزم</span>
-
-<span class="news-basis">الصلة: “الروماتيزم” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1kYVlhRTdDZEdBQmVWd28tcUJVUTU1NVc4M21uSWxqRkJlWi1XRUFiS0ZVTmxHN2gwRHphTzlFeXNkdjBUMWtJUVZn?oc=5)
 
 ---
 

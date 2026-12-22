@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ocrelizumab. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Ocrelizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ocrelizumab؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
+
+### [تقنية روسية جديدة لإنتاج مادة فعالة تدخل في علاج التصلب المتعدد والصدفية - البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxZkF2WFJXVl9TMmduVFNiZGZ4VW9WMmg3amV3eXNhVUI1S1RkOVFRVXV5cWxLM2ZnTF9BTUsxaFY2RzRaTlJjaS1IbGY?oc=5)
+
+2026-12-22 <span class="news-indication-tag">التصلب المتعدد</span>
+
+<span class="news-basis">الصلة: “التصلب المتعدد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxZkF2WFJXVl9TMmduVFNiZGZ4VW9WMmg3amV3eXNhVUI1S1RkOVFRVXV5cWxLM2ZnTF9BTUsxaFY2RzRaTlJjaS1IbGY?oc=5)
+
+---
 
 ### [افتتاح المرحلة الأولى من تطوير العناية المركزة ووحدة التصلب المتعدد بمستشفى المحلة - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YWmp5TXBLRGRKcTltNk9Vcl8ySnlIcHpMSi1Qa1pZUU9LVkhJMFRDYWI1TjFqNDFQR3N6S2hkdndQOE5BUlNj?oc=5)
 

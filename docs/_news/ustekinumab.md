@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ustekinumab. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Ustekinumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ustekinumab؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (17)
 
 ### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
 
@@ -54,6 +54,16 @@ last_modified_at: 2026-12-19
 
 ---
 
+### [دراسة أمريكية تكشف علاقة محتملة بين زيوت الطبخ وإثارة حكّة الصدفية والأكزيما - صحيفة المرصد](https://news.google.com/rss/articles/CBMi4wZBVV95cUxONXFjU0tnN043Z0pMMU5FY0Rvb3VJcC04V3FaWnFESm1IaFdCUjBfUWJEZzFKRlFKNDhPOXdvTXdNeEdlQmk2dUplbHU1TmpGa2lUODBqSG92YVJhcURwWGNVTVdDbnJBTEczSFI1cGFVSlJEMnlNdzdXU2ZiX2lVTExFa0IyRFp3VVktbFRUZ0ZOVnFGdUpxR3NnOXVmdWJkQ0l5c1ZBbUxVN1V4WkZ0OF81SUtPV1B1M2dhcmEydXhidFJmdkdLSDE1VXdKcHhPUTh5LUZMZ3hqaFhWbmMzZUctLXZTU3U1S2JNSWRiMTR6WTVmSzhZenF2VkFGYTBMdk4zTXIxdFFVLXlqQVJjV1otQzdmTGVVWlFSMlRMTWhUSWlRalJQalQ3Qnl6c1hxTkhZLUlMcmw2VTVTSHVRN1p6YXQxU3FoNE00VXJLY2F1dkd1NWRjTzRaQkUtbk1pM0RDbzNYZTFKZkpKVVBXUjNVT1N6NHBlSF9mQWNlQWMtdWxEakVFaWM2XzFwV1ZiS2hFN1hlMC1TRG9tOGYzaGI2QndTdTNSZ3RhUmhtdUhKeGg2eTJETVA0T19OUFFjajF3X185SkpNaVptNWtnQnJxVkJ4TlFMTlA1YlExUkJBMnRKY1JWa2pHS1h3SDk3N19LQ1d4NXJvaWFyOUJlNm9ELUM1WHVIcURmaVB1Q3M2aEZNUW1xNVNlSnlPeW5zdGIzNkk3TWFoZVFCaXZYLVdEMXBKUmhWak8tUWU2QnFmM3VfY3dYVzdvR1FBVFpzOXk5UXJkTnB1ODNWN2t5UUlZT25YYk1xUzM0LVpoNEswX04wM01fN2hpYzg1R1NHLXdjeGRnWTNnQnU1MFRQbFVsMDhuU2FhZFF6MVV1OGlKbnl4cWJ2WU9Qa09IcHpKRUc0eDBJN05BaDJwaHB4ZW9HcWl3NF9Rb2trQ2N6MndDYmpKdjR1Q3RZYkpxa2lCeXpvZGRYWEpVMElCRVFndTB1Mjc5a1h3cmc4Q3dIZUVEVElnUldIZjZ2ZXVVU0QxZ051QTRrN3l2THp0Z0dKbWxfU3lTTVNXTXNlbTQ1Ykd3eV9WSzBrZzhmRkZ0TUtwbWRMcU9xWjdvUGtoR2NDUTl3V3lFeTR2Rk14Ym9wdTBVeVE?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMi4wZBVV95cUxONXFjU0tnN043Z0pMMU5FY0Rvb3VJcC04V3FaWnFESm1IaFdCUjBfUWJEZzFKRlFKNDhPOXdvTXdNeEdlQmk2dUplbHU1TmpGa2lUODBqSG92YVJhcURwWGNVTVdDbnJBTEczSFI1cGFVSlJEMnlNdzdXU2ZiX2lVTExFa0IyRFp3VVktbFRUZ0ZOVnFGdUpxR3NnOXVmdWJkQ0l5c1ZBbUxVN1V4WkZ0OF81SUtPV1B1M2dhcmEydXhidFJmdkdLSDE1VXdKcHhPUTh5LUZMZ3hqaFhWbmMzZUctLXZTU3U1S2JNSWRiMTR6WTVmSzhZenF2VkFGYTBMdk4zTXIxdFFVLXlqQVJjV1otQzdmTGVVWlFSMlRMTWhUSWlRalJQalQ3Qnl6c1hxTkhZLUlMcmw2VTVTSHVRN1p6YXQxU3FoNE00VXJLY2F1dkd1NWRjTzRaQkUtbk1pM0RDbzNYZTFKZkpKVVBXUjNVT1N6NHBlSF9mQWNlQWMtdWxEakVFaWM2XzFwV1ZiS2hFN1hlMC1TRG9tOGYzaGI2QndTdTNSZ3RhUmhtdUhKeGg2eTJETVA0T19OUFFjajF3X185SkpNaVptNWtnQnJxVkJ4TlFMTlA1YlExUkJBMnRKY1JWa2pHS1h3SDk3N19LQ1d4NXJvaWFyOUJlNm9ELUM1WHVIcURmaVB1Q3M2aEZNUW1xNVNlSnlPeW5zdGIzNkk3TWFoZVFCaXZYLVdEMXBKUmhWak8tUWU2QnFmM3VfY3dYVzdvR1FBVFpzOXk5UXJkTnB1ODNWN2t5UUlZT25YYk1xUzM0LVpoNEswX04wM01fN2hpYzg1R1NHLXdjeGRnWTNnQnU1MFRQbFVsMDhuU2FhZFF6MVV1OGlKbnl4cWJ2WU9Qa09IcHpKRUc0eDBJN05BaDJwaHB4ZW9HcWl3NF9Rb2trQ2N6MndDYmpKdjR1Q3RZYkpxa2lCeXpvZGRYWEpVMElCRVFndTB1Mjc5a1h3cmc4Q3dIZUVEVElnUldIZjZ2ZXVVU0QxZ051QTRrN3l2THp0Z0dKbWxfU3lTTVNXTXNlbTQ1Ykd3eV9WSzBrZzhmRkZ0TUtwbWRMcU9xWjdvUGtoR2NDUTl3V3lFeTR2Rk14Ym9wdTBVeVE?oc=5)
+
+---
+
 ### [علماء كامبريدج يبتكرون «جلاً ذكياً» يطلق أدوية التهاب المفاصل بدقة - وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ2k2MC1wNFc3MXRWUlh0MWpSVUN2VU9xQXpyeHJUOGdoNGdjakMzd2pyRzJBbkgtMXVldk5xNTBOREpLYUpucWUwRWpVM0E5NkNaTmhVNGpncWRBWTh5SFMzUENsRU9UaDg3V0c2d2wzOVJjTHpvaFpJZGVEY0hRQXFsY3JyZEVuYmVTYzBjcXNKYzdCUWtGbTd2dkpVZ05udWJseWI2c2NzcFJCMXNha2s4d0dvYTR4T1I4TDBoSUNCclhjeHVmNnFEMU1YYktqM0VuVmRHSmN0a2k3b3B4N1VHbEdTNERJbjFPVUFDUklQcTA1ZGdfLVdPX0hlLXlvbWJqTGdRVzNQQzh1emRxT05vQU1vNDZ5RG13Sm5RZUs0U2NUQ3c?oc=5)
 
 2026-12-18 <span class="news-indication-tag">التهاب المفاصل</span>
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [وكالة سوا الإخبارية](https://news.google.com/rss/articles/CBMipgJBVV95cUxPQ2k2MC1wNFc3MXRWUlh0MWpSVUN2VU9xQXpyeHJUOGdoNGdjakMzd2pyRzJBbkgtMXVldk5xNTBOREpLYUpucWUwRWpVM0E5NkNaTmhVNGpncWRBWTh5SFMzUENsRU9UaDg3V0c2d2wzOVJjTHpvaFpJZGVEY0hRQXFsY3JyZEVuYmVTYzBjcXNKYzdCUWtGbTd2dkpVZ05udWJseWI2c2NzcFJCMXNha2s4d0dvYTR4T1I4TDBoSUNCclhjeHVmNnFEMU1YYktqM0VuVmRHSmN0a2k3b3B4N1VHbEdTNERJbjFPVUFDUklQcTA1ZGdfLVdPX0hlLXlvbWJqTGdRVzNQQzh1emRxT05vQU1vNDZ5RG13Sm5RZUs0U2NUQ3c?oc=5)
+
+---
+
+### ["إل باييس": مراجعة لنحو مئة دراسة تكشف اختلاف الآثار الجانبية لعلاجات الصدفية بين النساء والرجال](https://news.google.com/rss/articles/CBMisANBVV95cUxQVkZOYlBpUFJvVy1FYUNpYkRDSTBDeDE2OUJweW9odmJDWXpQSlZVN3AzZllmcEhic2FnclVkbVFuazF1VkpoZmVValRkTnBMMklFaEpUYWdXN21wSmxkQjFQZ0J3Y1NOUDlqOElwNGdZY0FxLVN1ZjYxZE53UFBSYmJUWU9ZWHJ4aXpYT1VLTHV0TS01N0RPSHFvVi05RTgwQkRBTXhpSnFPU2I4UTBsSHJ6TWxLMU5yQWVNVWxKTkpUcXd5aE9VY2pLN2MtazZ4SkxFOFlncHlMV1B0bEJvUUJWc2FkNV9YM085cVVPZkRyQ2ZTMjJNRWNMNVZzcnFneVpJZnF3UVR5a3U4Smt4TkR5ZXliS0pLN1JsbElwdk12VEF6VWdXaHA3b0lKNUZPTk5Va2xFdUg5TmVFYlJ5d1FHbF9yZ0NEcFU5UEhIdXhBMTFDa3FJdjNaWm1LTUJSM00tVlkzMnFGSkU3aWxTdWg1djh0VmU0NjdkVXhEQzh4WVd6Z0xuakJNeGF0Yi12N0UtNktGTWo4UXpGSVliblFwcGR2Z3pFZlVqbU1iZ0s?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Elnashra](https://news.google.com/rss/articles/CBMisANBVV95cUxQVkZOYlBpUFJvVy1FYUNpYkRDSTBDeDE2OUJweW9odmJDWXpQSlZVN3AzZllmcEhic2FnclVkbVFuazF1VkpoZmVValRkTnBMMklFaEpUYWdXN21wSmxkQjFQZ0J3Y1NOUDlqOElwNGdZY0FxLVN1ZjYxZE53UFBSYmJUWU9ZWHJ4aXpYT1VLTHV0TS01N0RPSHFvVi05RTgwQkRBTXhpSnFPU2I4UTBsSHJ6TWxLMU5yQWVNVWxKTkpUcXd5aE9VY2pLN2MtazZ4SkxFOFlncHlMV1B0bEJvUUJWc2FkNV9YM085cVVPZkRyQ2ZTMjJNRWNMNVZzcnFneVpJZnF3UVR5a3U4Smt4TkR5ZXliS0pLN1JsbElwdk12VEF6VWdXaHA3b0lKNUZPTk5Va2xFdUg5TmVFYlJ5d1FHbF9yZ0NEcFU5UEhIdXhBMTFDa3FJdjNaWm1LTUJSM00tVlkzMnFGSkU3aWxTdWg1djh0VmU0NjdkVXhEQzh4WVd6Z0xuakJNeGF0Yi12N0UtNktGTWo4UXpGSVliblFwcGR2Z3pFZlVqbU1iZ0s?oc=5)
 
 ---
 

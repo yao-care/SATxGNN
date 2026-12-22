@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السكري من النوع الأول (type 1 diabetes mellitus). 6 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السكري من النوع الأول (type 1 diabetes mellitus). 8 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/type-1-diabetes-mellitus/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السكري من النوع الأول (type 1 diabetes mellitus)؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>السكري من النوع الأول (type 1 diabetes mellitus)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>السكري من النوع الأول (type 1 diabetes mellitus)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (8)
+
+### [متلازمة الموت في السرير: تهدد مرضى السكري من النوع الأول ليلاً دون إنذار](https://news.google.com/rss/articles/CBMiREFVX3lxTE1OOGEzQXhPLTVPNHJydUtTRUJfZ2JvYkFSWjlpbUZZMHJobXBhckJvSE03cmk5Q3ZQZVVFUm1oTUdzRG9S?oc=5)
+
+2026-12-21
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1OOGEzQXhPLTVPNHJydUtTRUJfZ2JvYkFSWjlpbUZZMHJobXBhckJvSE03cmk5Q3ZQZVVFUm1oTUdzRG9S?oc=5)
+
+---
+
+### [أسهم Sana Biotechnology ترتفع 20% بعد موافقة إدارة الغذاء والدواء على تجربة علاج السكري من النوع الأول](https://news.google.com/rss/articles/CBMicEFVX3lxTE9PRlNSUHBnX2NBUmk5Nkx6LVNpbzlFdGZ5WFhnZ0pudmVMQmZiQ2RqZXB1YlIzT21GOUM3WGRvc0gtUGplbHZDVlpPMWhhbXRBeHlSX1Z6QnFOTDFmdTY5RkRsbUpwMERYUDkzNW5GVDA?oc=5)
+
+2026-12-21
+
+المصدر: [Investing.com](https://news.google.com/rss/articles/CBMicEFVX3lxTE9PRlNSUHBnX2NBUmk5Nkx6LVNpbzlFdGZ5WFhnZ0pudmVMQmZiQ2RqZXB1YlIzT21GOUM3WGRvc0gtUGplbHZDVlpPMWhhbXRBeHlSX1Z6QnFOTDFmdTY5RkRsbUpwMERYUDkzNW5GVDA?oc=5)
+
+---
 
 ### [«الموت في السرير».. متلازمة نادرة تهدد مرضى السكري من النوع الأول أثناء النوم - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNC15SkNwbUh0TlZjTVljNTBaZmhveU5NM2poSWg5cVFyQjdfQmNfN1BuZXFkY0ExaXBfV05uVXl6R082dGQ0WVI1QUo0UTctV2JJcWExbzZfdEMxS3Y5UlFQdEU3M1NhcGVVdmZZQXJsQktEcURjMlhSR016YkVpWUkxOE9UQkxLNlZ1a2p0X2VCb3N6RkhiNmVuMHh0TGE5cElVTU54OFhJRTg?oc=5)
 

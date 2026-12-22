@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن التصلب المتعدد (multiple sclerosis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التصلب المتعدد (multiple sclerosis). 16 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التصلب المتعدد (multiple sclerosis). 17 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/multiple-sclerosis/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن التصلب المتعدد (multiple sclerosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التصلب المتعدد (multiple sclerosis)؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>التصلب المتعدد (multiple sclerosis)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>التصلب المتعدد (multiple sclerosis)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-16
 </ul>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
+
+### [تقنية روسية جديدة لإنتاج مادة فعالة تدخل في علاج التصلب المتعدد والصدفية - البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxZkF2WFJXVl9TMmduVFNiZGZ4VW9WMmg3amV3eXNhVUI1S1RkOVFRVXV5cWxLM2ZnTF9BTUsxaFY2RzRaTlJjaS1IbGY?oc=5)
+
+2026-12-22
+
+المصدر: [البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxZkF2WFJXVl9TMmduVFNiZGZ4VW9WMmg3amV3eXNhVUI1S1RkOVFRVXV5cWxLM2ZnTF9BTUsxaFY2RzRaTlJjaS1IbGY?oc=5)
+
+---
 
 ### [افتتاح المرحلة الأولى من تطوير العناية المركزة ووحدة التصلب المتعدد بمستشفى المحلة - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YWmp5TXBLRGRKcTltNk9Vcl8ySnlIcHpMSi1Qa1pZUU9LVkhJMFRDYWI1TjFqNDFQR3N6S2hkdndQOE5BUlNj?oc=5)
 
