@@ -5,7 +5,7 @@
   "version": "1.0.0",
   "name": "SATxGNNFHIRServer",
   "title": "SATxGNN FHIR Server - Saudi Arabia Drug Repurposing",
-  "description": "FHIR R4 server for Saudi Arabia TxGNN drug repurposing predictions. Contains 911 drugs and 5059 predicted indications.",
+  "description": "FHIR R4 server for Saudi Arabia TxGNN drug repurposing predictions. Contains 911 drugs and 5061 predicted indications.",
   "status": "active",
   "date": "2026-12-23",
   "publisher": "TxGNN Project",
@@ -47,7 +47,7 @@
         },
         {
           "url": "ClinicalUseDefinition",
-          "valueInteger": 5059
+          "valueInteger": 5061
         },
         {
           "url": "countedAt",
