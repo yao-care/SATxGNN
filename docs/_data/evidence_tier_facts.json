@@ -1904,11 +1904,11 @@
   }
  },
  "low": {
-  "count": 725,
+  "count": 724,
   "by_level": {
-   "L5": 725
+   "L5": 724
   },
-  "with_current": 725,
+  "with_current": 724,
   "none_current": 0,
   "without_data": 48,
   "with_reviews": 696,
@@ -3408,17 +3408,6 @@
     "r": 4,
     "rs": "«- الدواء مسوّق في هذا البلد، وجميع التراخيص التسعة سارية (9 تراخيص صالحة من أصل 9).» ← «- الأعداد الحالية…",
     "x": 0
-   },
-   {
-    "t": "Ferrous Sulfate",
-    "u": "/drugs/ferrous-sulfate/",
-    "l": "L5",
-    "i": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
-    "lt": 9,
-    "lv": 9,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Ferrous Sulfate Anhydrous",

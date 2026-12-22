@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Ferrous Sulfate Anhydrous
+drugbank_id: DB13257
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 351
 evidence_level: L5
