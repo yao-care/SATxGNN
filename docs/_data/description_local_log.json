@@ -826,6 +826,11 @@
       "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
       "date": "2026-11-19"
     },
+    "esomeprazole_sodium": {
+      "tail": "المنتجات المسجلة لدى SFDA: 17 على الأقل",
+      "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
+      "date": "2026-12-22"
+    },
     "etanercept": {
       "tail": "المنتجات المسجلة لدى SFDA: 2 (السارية: 2)",
       "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
@@ -5485,6 +5490,13 @@
       "date": "2026-12-22",
       "from": "\"Mepivacaine Hydrochloride: الاستطباب الجديد المتوقع التهاب المعدة والاثني عشر (gastroduodenitis) (مستوى الدليل L5). الاستطباب الأصلي: غير مسجل في البيانات المحلية\"",
       "to": "\"Mepivacaine Hydrochloride: الاستطباب الجديد المتوقع التهاب المعدة والاثني عشر (gastroduodenitis) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 5 (السارية: 5)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/esomeprazole_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Esomeprazole Sodium: الاستطباب الجديد المتوقع انسداد الاثني عشر (duodenal obstruction) (مستوى الدليل L5). الاستطباب الأصلي: غير مسجل في البيانات المحلية\"",
+      "to": "\"Esomeprazole Sodium: الاستطباب الجديد المتوقع انسداد الاثني عشر (duodenal obstruction) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 17 على الأقل\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
