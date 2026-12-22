@@ -54,6 +54,7 @@
         "AuTxGNN",
         "CHTxGNN",
         "CaTxGNN",
+        "EuTxGNN",
         "HkTxGNN",
         "KrTxGNN",
         "UkTxGNN"
@@ -213,7 +214,7 @@
       ]
     },
     "db00152": {
-      "page": "vitamin_b1",
+      "page": "thiamine",
       "how": "drugbank_id"
     },
     "db00156": {
@@ -1304,6 +1305,7 @@
         "HkTxGNN",
         "KrTxGNN",
         "MyTxGNN",
+        "SgTxGNN",
         "UkTxGNN"
       ]
     },
@@ -2020,6 +2022,7 @@
       "sources": [
         "CHTxGNN",
         "DkTxGNN",
+        "EuTxGNN",
         "HkTxGNN",
         "KrTxGNN"
       ]
@@ -2564,7 +2567,7 @@
       "how": "drugbank_id"
     },
     "db13158": {
-      "page": "clobetasone_butyrate",
+      "page": "clobetasone",
       "how": "drugbank_id"
     },
     "db13169": {

@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-22",
-  "total_drugs": 1018,
+  "total_drugs": 1016,
   "level_counts": {
     "L1": 17,
     "L2": 46,
     "L3": 38,
     "L4": 79,
-    "L5": 801
+    "L5": 799
   },
   "all_drugs": [
     {
@@ -1332,12 +1332,6 @@
     {
       "name": "Clobetasone",
       "slug": "clobetasone",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
-      "name": "Clobetasone Butyrate",
-      "slug": "clobetasone_butyrate",
       "level": "L5",
       "indication_count": 10
     },
@@ -5996,12 +5990,6 @@
       "slug": "vitamin_a",
       "level": "L5",
       "indication_count": 10
-    },
-    {
-      "name": "Vitamin B1",
-      "slug": "vitamin_b1",
-      "level": "L5",
-      "indication_count": 3
     },
     {
       "name": "Vitamin E",

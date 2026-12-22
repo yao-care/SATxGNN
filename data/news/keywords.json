@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 1018,
+  "drug_count": 1016,
   "drugs": [
     {
       "slug": "abacavir",
@@ -2432,17 +2432,6 @@
         "ar": []
       },
       "url": "/drugs/clobetasone/"
-    },
-    {
-      "slug": "clobetasone-butyrate",
-      "name": "Clobetasone Butyrate",
-      "keywords": {
-        "en": [
-          "clobetasone butyrate"
-        ],
-        "ar": []
-      },
-      "url": "/drugs/clobetasone-butyrate/"
     },
     {
       "slug": "clofarabine",
@@ -10979,17 +10968,6 @@
         "ar": []
       },
       "url": "/drugs/vitamin-a/"
-    },
-    {
-      "slug": "vitamin-b1",
-      "name": "Vitamin B1",
-      "keywords": {
-        "en": [
-          "vitamin b1"
-        ],
-        "ar": []
-      },
-      "url": "/drugs/vitamin-b1/"
     },
     {
       "slug": "vitamin-e",
@@ -38428,8 +38406,7 @@
         "sennosides",
         "thiamine",
         "tryptophan",
-        "varenicline",
-        "vitamin-b1"
+        "varenicline"
       ],
       "related_basis": {
         "atosiban": [
@@ -38515,12 +38492,6 @@
             "name": "الزرق الوراثي الأولي (primary hereditary glaucoma)",
             "level": "L5"
           }
-        ],
-        "vitamin-b1": [
-          {
-            "name": "primary hereditary glaucoma",
-            "level": "L5"
-          }
         ]
       },
       "original_drugs": []
@@ -38553,8 +38524,7 @@
         "sennosides",
         "thiamine",
         "tryptophan",
-        "varenicline",
-        "vitamin-b1"
+        "varenicline"
       ],
       "related_basis": {
         "atosiban": [
@@ -38618,12 +38588,6 @@
           }
         ],
         "varenicline": [
-          {
-            "name": "open-angle glaucoma",
-            "level": "L5"
-          }
-        ],
-        "vitamin-b1": [
           {
             "name": "open-angle glaucoma",
             "level": "L5"
@@ -48449,8 +48413,7 @@
         "propylthiouracil",
         "thiamine",
         "tyrosine",
-        "valine",
-        "vitamin-b1"
+        "valine"
       ],
       "related_basis": {
         "carbimazole": [
@@ -48496,12 +48459,6 @@
           }
         ],
         "valine": [
-          {
-            "name": "مقاومة هرمون الغدة الدرقية الناتجة عن طفرة في مستقبل الهرمون بيتا (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta)",
-            "level": "L5"
-          }
-        ],
-        "vitamin-b1": [
           {
             "name": "مقاومة هرمون الغدة الدرقية الناتجة عن طفرة في مستقبل الهرمون بيتا (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta)",
             "level": "L5"
@@ -53389,19 +53346,12 @@
       ],
       "related_drugs": [
         "clobetasone",
-        "clobetasone-butyrate",
         "maraviroc"
       ],
       "related_basis": {
         "clobetasone": [
           {
             "name": "الورم اللمفاوي الجلدي التائي الأولي (primary cutaneous T-cell lymphoma)",
-            "level": "L5"
-          }
-        ],
-        "clobetasone-butyrate": [
-          {
-            "name": "لمفوما الخلايا التائية الجلدية الأولية (primary cutaneous T-cell lymphoma)",
             "level": "L5"
           }
         ],
@@ -53428,17 +53378,10 @@
         "متلازمة سيزاري"
       ],
       "related_drugs": [
-        "clobetasone",
-        "clobetasone-butyrate"
+        "clobetasone"
       ],
       "related_basis": {
         "clobetasone": [
-          {
-            "name": "Sezary syndrome",
-            "level": "L5"
-          }
-        ],
-        "clobetasone-butyrate": [
           {
             "name": "Sezary syndrome",
             "level": "L5"
@@ -53462,17 +53405,10 @@
       ],
       "related_drugs": [
         "clobetasone",
-        "clobetasone-butyrate",
         "maraviroc"
       ],
       "related_basis": {
         "clobetasone": [
-          {
-            "name": "primary cutaneous B-cell lymphoma",
-            "level": "L5"
-          }
-        ],
-        "clobetasone-butyrate": [
           {
             "name": "primary cutaneous B-cell lymphoma",
             "level": "L5"
@@ -53496,17 +53432,10 @@
         "ar": []
       },
       "related_drugs": [
-        "clobetasone",
-        "clobetasone-butyrate"
+        "clobetasone"
       ],
       "related_basis": {
         "clobetasone": [
-          {
-            "name": "granulomatous slack skin disease",
-            "level": "L5"
-          }
-        ],
-        "clobetasone-butyrate": [
           {
             "name": "granulomatous slack skin disease",
             "level": "L5"
@@ -53524,17 +53453,10 @@
         "ar": []
       },
       "related_drugs": [
-        "clobetasone",
-        "clobetasone-butyrate"
+        "clobetasone"
       ],
       "related_basis": {
         "clobetasone": [
-          {
-            "name": "Crohn's colitis",
-            "level": "L5"
-          }
-        ],
-        "clobetasone-butyrate": [
           {
             "name": "Crohn's colitis",
             "level": "L5"
@@ -53561,17 +53483,10 @@
         "مرض أديسون"
       ],
       "related_drugs": [
-        "clobetasone",
-        "clobetasone-butyrate"
+        "clobetasone"
       ],
       "related_basis": {
         "clobetasone": [
-          {
-            "name": "adrenocortical insufficiency",
-            "level": "L5"
-          }
-        ],
-        "clobetasone-butyrate": [
           {
             "name": "adrenocortical insufficiency",
             "level": "L5"
@@ -53590,17 +53505,10 @@
       },
       "related_drugs": [
         "clobetasone",
-        "clobetasone-butyrate",
         "maraviroc"
       ],
       "related_basis": {
         "clobetasone": [
-          {
-            "name": "primary cutaneous T-cell non-Hodgkin lymphoma",
-            "level": "L5"
-          }
-        ],
-        "clobetasone-butyrate": [
           {
             "name": "primary cutaneous T-cell non-Hodgkin lymphoma",
             "level": "L5"
@@ -53632,18 +53540,11 @@
       ],
       "related_drugs": [
         "clobetasone",
-        "clobetasone-butyrate",
         "lidocaine",
         "lidocaine-hydrochloride"
       ],
       "related_basis": {
         "clobetasone": [
-          {
-            "name": "nephrotic syndrome",
-            "level": "L5"
-          }
-        ],
-        "clobetasone-butyrate": [
           {
             "name": "nephrotic syndrome",
             "level": "L5"
@@ -53679,17 +53580,10 @@
       ],
       "related_drugs": [
         "clobetasone",
-        "clobetasone-butyrate",
         "nystatin"
       ],
       "related_basis": {
         "clobetasone": [
-          {
-            "name": "cystic teratoma",
-            "level": "L5"
-          }
-        ],
-        "clobetasone-butyrate": [
           {
             "name": "cystic teratoma",
             "level": "L5"
@@ -53714,17 +53608,10 @@
       },
       "related_drugs": [
         "clobetasone",
-        "clobetasone-butyrate",
         "nystatin"
       ],
       "related_basis": {
         "clobetasone": [
-          {
-            "name": "spinal cord dermoid cyst",
-            "level": "L5"
-          }
-        ],
-        "clobetasone-butyrate": [
           {
             "name": "spinal cord dermoid cyst",
             "level": "L5"

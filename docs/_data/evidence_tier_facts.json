@@ -2025,11 +2025,11 @@
   }
  },
  "low": {
-  "count": 801,
+  "count": 799,
   "by_level": {
-   "L5": 801
+   "L5": 799
   },
-  "with_current": 801,
+  "with_current": 799,
   "none_current": 0,
   "without_data": 55,
   "with_reviews": 758,
@@ -4851,17 +4851,6 @@
     "x": 0
    },
    {
-    "t": "Clobetasone Butyrate",
-    "u": "/drugs/clobetasone-butyrate/",
-    "l": "L5",
-    "i": "لمفوما الخلايا التائية الجلدية الأولية",
-    "lt": 5,
-    "lv": 5,
-    "r": 0,
-    "rs": "",
-    "x": null
-   },
-   {
     "t": "Dexmedetomidine",
     "u": "/drugs/dexmedetomidine/",
     "l": "L5",
@@ -6411,17 +6400,6 @@
     "r": 2,
     "rs": "«- جميع التراخيص الثلاثة سارية، وكلها لمنتجات أحادية المكوّن.» ← «- التراخيص المدرجة لهذا الدواء لمنتجات…",
     "x": 0
-   },
-   {
-    "t": "Vitamin B1",
-    "u": "/drugs/vitamin-b1/",
-    "l": "L5",
-    "i": "مقاومة هرمون الغدة الدرقية الناتجة عن طفرة في مستقبل الهرمون بيتا",
-    "lt": 3,
-    "lv": 3,
-    "r": 0,
-    "rs": "",
-    "x": null
    },
    {
     "t": "Vitamin E",

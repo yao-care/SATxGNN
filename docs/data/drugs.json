@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 1018,
+  "total_count": 1016,
   "source": "SATxGNN",
   "drugs": [
     {
@@ -2212,16 +2212,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/clobetasone/"
-    },
-    {
-      "slug": "clobetasone-butyrate",
-      "name": "Clobetasone Butyrate",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/clobetasone-butyrate/"
     },
     {
       "slug": "clofarabine",
@@ -9982,16 +9972,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/vitamin-a/"
-    },
-    {
-      "slug": "vitamin-b1",
-      "name": "Vitamin B1",
-      "evidence_level": "L5",
-      "indication_count": 3,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/vitamin-b1/"
     },
     {
       "slug": "vitamin-e",

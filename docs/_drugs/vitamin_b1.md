@@ -1,122 +1,16 @@
 ---
-layout: default
-title: Vitamin B1
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 1009
-evidence_level: L5
-indication_count: 3
-drugbank_id: DB00152
-monitor_inn: "Thiamine"
-predicted_indications: ["resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "primary hereditary glaucoma", "open-angle glaucoma"]
-last_modified_at: 2026-12-22
-description: "Vitamin B1: الاستطباب الجديد المتوقع مقاومة هرمون الغدة الدرقية الناتجة عن طفرة في مستقبل الهرمون بيتا (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta) (مستوى الدليل L5)."
+layout: id_redirect
+permalink: /drugs/vitamin-b1/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Vitamin B1
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **3** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Vitamin B1: مقاومة هرمون الغدة الدرقية الناتجة عن طفرة في مستقبل الهرمون بيتا (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta)
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-فيتامين ب1 (الثيامين) عامل مساعد أساسي في استقلاب الطاقة الخلوية، ويتوفر في السعودية في مستحضرات أحادية المكوّن مرخصة.
-يتوقع نموذج TxGNN أنه قد يكون مفيداً في **مقاومة هرمون الغدة الدرقية الناتجة عن طفرة في مستقبل الهرمون بيتا (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta)** بدرجة 0.9943، لكن **لا توجد أي تجارب سريرية ولا منشورات** تدعم هذا الاتجاه حالياً، فهو تنبؤ حاسوبي فقط.
-
----
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتوقع | مقاومة هرمون الغدة الدرقية الناتجة عن طفرة في مستقبل الهرمون بيتا (resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta) |
-| درجة تنبؤ TxGNN | 0.9943 |
-| مستوى الأدلة | L5 |
-| حالة التسويق في السعودية | مُسوَّق (التراخيص السارية: 3 من 3) |
-| عدد التراخيص | 3 (السارية: 3) |
-| القرار الموصى به | إيقاف مؤقت |
-
----
-
-## لماذا قد يكون هذا التنبؤ معقولاً؟
-
-لا تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء ضمن البيانات المجمعة لهذا التقرير. المعروف عموماً أن الثيامين عامل مساعد لإنزيمات في استقلاب الطاقة داخل الميتوكوندريا، مثل بيروفات ديهيدروجينيز وألفا-كيتوغلوتارات ديهيدروجينيز وترانسكيتولاز.
-
-أما مقاومة هرمون الغدة الدرقية في هذه الحالة فهي اضطراب وراثي أحادي الجين سببه طفرة في مستقبل الهرمون بيتا (THRB). لا يوجد أساس بيولوجي معروف يفسّر كيف يمكن للثيامين أن يعدّل وظيفة هذا المستقبل، ولذلك لا يمكن استنتاج مسار آلية عمل مدعوم بالبيانات المتاحة.
-
-الدرجة المرتفعة (0.9943) ناتجة عن النموذج الحاسوبي وحده، ولا ينبغي تفسيرها بوصفها دليلاً سريرياً. يجب التعامل مع هذا التنبؤ على أنه فرضية بحثية فقط.
-
----
-
-## الأدلة من التجارب السريرية
-
-لا توجد حالياً تجارب سريرية مسجلة ذات صلة.
-
----
-
-## الأدلة من المنشورات العلمية
-
-لا توجد حالياً منشورات ذات صلة.
-
----
-
-## معلومات السوق في السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| THIAVIT 100MG TAB | THIAMINE | Gulf Pharmaceutical Industries (Julphar) | ساري |
-| TRIPLEX B Film Coated Tab | VITAMIN B1 (THIAMINE), VITAMIN B6 (PYRIDOXINE), VITAMIN B12 (CYANOCOBALAMIN) | JAMJOOM PHARMACEUTICALS COMPANY | ساري |
-| VITA-B TAB | VITAMIN B1 (THIAMINE), VITAMIN B6 (PYRIDOXINE), VITAMIN B12 (CYANOCOBALAMIN) | TABUK PHARMACEUTICAL MANUFACTURING CO. | ساري |
-
-<!-- licenses:end -->
-
-جميع التراخيص الثلاثة سارية ولمنتجات أحادية المكوّن.
-
----
-
-## اعتبارات السلامة
-
-يرجى الرجوع إلى النشرة الدوائية للاطلاع على معلومات السلامة.
-
----
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- التنبؤ حاسوبي بحت، ولا توجد تجارب سريرية ولا منشورات تتناول هذا المرض مباشرة (مستوى الأدلة L5)، ولا يوجد أساس بيولوجي معروف يربط الثيامين بوظيفة مستقبل الهرمون بيتا.
-
-**للمضي قدماً يلزم ما يلي:**
-- استكمال بيانات آلية العمل للدواء.
-- الحصول على نشرات المستحضرات المرخصة محلياً وتحليل تحذيراتها وموانع استعمالها، وهو شرط لازم قبل أي تقييم للسلامة.
-- إجراء دراسات مخبرية أو سريرية أولية تبحث وجود علاقة بيولوجية بين الثيامين ومستقبل هرمون الغدة الدرقية بيتا.
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/thiamine/">
+<meta http-equiv="refresh" content="0; url=/drugs/thiamine/">
+<script>location="/drugs/thiamine/"</script>
+<a href="/drugs/thiamine/">/drugs/thiamine/</a>
+</html>
