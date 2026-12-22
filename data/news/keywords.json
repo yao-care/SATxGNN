@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 924,
+  "drug_count": 923,
   "drugs": [
     {
       "slug": "abacavir",
@@ -3884,17 +3884,6 @@
         "ar": []
       },
       "url": "/drugs/ferrous-gluconate/"
-    },
-    {
-      "slug": "ferrous-sulfate",
-      "name": "Ferrous Sulfate",
-      "keywords": {
-        "en": [
-          "ferrous sulfate"
-        ],
-        "ar": []
-      },
-      "url": "/drugs/ferrous-sulfate/"
     },
     {
       "slug": "ferrous-sulfate-anhydrous",
@@ -33526,7 +33515,6 @@
         "ascorbic-acid",
         "ferrous-fumarate",
         "ferrous-gluconate",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "hyaluronidase",
         "inclisiran",
@@ -33553,12 +33541,6 @@
         "ferrous-gluconate": [
           {
             "name": "تشوه المريء غير المتلازمي (non-syndromic esophageal malformation)",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
-          {
-            "name": "non-syndromic esophageal malformation",
             "level": "L5"
           }
         ],
@@ -33805,7 +33787,6 @@
         "ascorbic-acid",
         "cyanocobalamin",
         "ferrous-gluconate",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "folic-acid",
         "iron",
@@ -33830,12 +33811,6 @@
         "ferrous-gluconate": [
           {
             "name": "مرض أيض البيوتين (biotin metabolic disease)",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
-          {
-            "name": "biotin metabolic disease",
             "level": "L5"
           }
         ],
@@ -54261,19 +54236,12 @@
       ],
       "related_drugs": [
         "docusate",
-        "ferrous-sulfate",
         "succinic-acid"
       ],
       "related_basis": {
         "docusate": [
           {
             "name": "متلازمة بلامر-فينسون (Plummer-Vinson syndrome)",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
-          {
-            "name": "Plummer-Vinson syndrome",
             "level": "L5"
           }
         ],
@@ -54297,7 +54265,6 @@
       "related_drugs": [
         "docusate",
         "ferrous-gluconate",
-        "ferrous-sulfate",
         "ferrous-sulfate-anhydrous",
         "iron",
         "succinic-acid"
@@ -54312,12 +54279,6 @@
         "ferrous-gluconate": [
           {
             "name": "vitamin B12- and folate-independent constitutional megaloblastic anemia",
-            "level": "L5"
-          }
-        ],
-        "ferrous-sulfate": [
-          {
-            "name": "Vitamin B12- and folate-independent constitutional megaloblastic anemia",
             "level": "L5"
           }
         ],
