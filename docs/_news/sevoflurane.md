@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Sevoflurane. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/sevoflurane/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Sevoflurane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Sevoflurane؟">
-يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>Sevoflurane</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>Sevoflurane</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/sevoflurane/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (29)
+## أخبار ذات صلة (22)
 
 ### [ALIVE ٢٠٢٦ د. حنينا أبي نادر - الألم العضلي الليفي - MTV Lebanon](https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4dk91ell5UThYdWExenp1WWRWeWpqZjBCNGZja1l4WWNqejZGTXpISEdiT3ZrRVhqZy10ZTNjRWU1dFJSUW40bVVTWlNwTHJJb0hDS0NRdDZXMEh0SlNyQg?oc=5)
 
@@ -204,26 +204,6 @@ last_modified_at: 2026-12-21
 
 ---
 
-### [اجتماع الصداع النصفي والتدخين لدى النساء يرفع خطر السكتة الدماغية - جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxSjA0SFNGN0xiSEF4cVpueEFGWlJtczIzeXR1SzdBb3FJMkN4QjdZWXhERFhBSTF2SmxMMHFoQ2EzdkkyVjY3Y3lRNzRfcFhDZDB4c9IBWEFVX3lxTE1zQ09hcUFXVDFKaTR6V2JOOWhsMlF0T091di1zZjYtSV9UUHc2YkR0cmJqc2l1YVV4MGJPRnJSTXh2Q2l4WDR3RUVabVNCaVBZVWxpOUd4NC0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxSjA0SFNGN0xiSEF4cVpueEFGWlJtczIzeXR1SzdBb3FJMkN4QjdZWXhERFhBSTF2SmxMMHFoQ2EzdkkyVjY3Y3lRNzRfcFhDZDB4c9IBWEFVX3lxTE1zQ09hcUFXVDFKaTR6V2JOOWhsMlF0T091di1zZjYtSV9UUHc2YkR0cmJqc2l1YVV4MGJPRnJSTXh2Q2l4WDR3RUVabVNCaVBZVWxpOUd4NC0?oc=5)
-
----
-
-### [دراسة: الصداع النصفي والتدخين يضاعفان خطر السكتة الدماغية المبكرة لدى النساء](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVRiU1ZzQjN0amYwRXM3N1ZUdWJlSk1YMHZCYzFiTkRKZVJkVkdrZnJsbS1NbkFLejdYWnpsQUFySE1TZmQ1WTBWQVIxMXQ1MjNqUFliWXJZbFMxTFZqZG1OQ1h1YVprNUlxaHg5ckRCeGFOeVJubjRIdl9WaWsyNFZBU0I0WjdMR2FEc1pLSkFmQktYSVlvMXRIQmpheHJWR1ppVHhWRkxKQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVRiU1ZzQjN0amYwRXM3N1ZUdWJlSk1YMHZCYzFiTkRKZVJkVkdrZnJsbS1NbkFLejdYWnpsQUFySE1TZmQ1WTBWQVIxMXQ1MjNqUFliWXJZbFMxTFZqZG1OQ1h1YVprNUlxaHg5ckRCeGFOeVJubjRIdl9WaWsyNFZBU0I0WjdMR2FEc1pLSkFmQktYSVlvMXRIQmpheHJWR1ppVHhWRkxKQQ?oc=5)
-
----
-
 ### [مصر تدين الاعتداءات على أراضي الكويت الشقيقة](https://news.google.com/rss/articles/CBMiS0FVX3lxTE12QlpIeFNpc2kzc2dpUUJ5Xy1EMFpDa3FlWnJjT1JXNXQ3ejZwY19IdFVKa0s5NmhfU1F2MXB6MmV1UUdyS1NFSG9hdw?oc=5)
 
 2026-12-08 <span class="news-indication-tag">الشقيقة</span>
@@ -244,26 +224,6 @@ last_modified_at: 2026-12-21
 
 ---
 
-### [تطبيق إلكتروني قد يساعد على تقليل نوبات الصداع النصفي - خبرگزاری آنا](https://news.google.com/rss/articles/CBMitgNBVV95cUxQdU93TFhXVWJQVndDdjFzREFKSldsa3A1T0NYbGlxT3RDZURKa1oyZjlPaWNYVW9URDB4c3JING9UcG51MnN3SDg2SGhRQlAyUEVhdjVFbWVON1FYVmRsZUZjTGRsU1Q2a3VmZHJoSG91dFJibG5tcEFrTEhHZU1DQWpaQTJKRlVOdjhuVk8ybDJObUlfQVI4Wl9vTWRMbl91Y0Ytb3NieTk5NDRaQkZCQXJIQzRkVjhSZlZqOUU3OE0tT0ZWSFV3X0gyWVVLNVI1bEZWcy1jb2NDeVBra0RyT1N6YW5IcVV2NVBZakxGaHNleFpPQWZKN1VKSTM4YjZoRWJ2MllxdmMwTl8xLTQ4dUZEYmt3dXJsbTVTeHRCcnNXLV9hTlNfNzd5NzMxTkZCeVJGY0l2dkhMNU9KczFoS0RkR0V6UmdUTkV6OTI0d2xYLVFVYW92T1J5Y2VDeFhSbk1vbGxXSktIdkxwYUZvZTVpMWVHM1lwb19GOUF1Z2RKVEFheTlvN2NtQ3NWNDdna2FqVXFhLU95cDFuZ1d4QUl1QXZKRUFyX1ZGMXR6UXlYWlRwaEE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [خبرگزاری آنا](https://news.google.com/rss/articles/CBMitgNBVV95cUxQdU93TFhXVWJQVndDdjFzREFKSldsa3A1T0NYbGlxT3RDZURKa1oyZjlPaWNYVW9URDB4c3JING9UcG51MnN3SDg2SGhRQlAyUEVhdjVFbWVON1FYVmRsZUZjTGRsU1Q2a3VmZHJoSG91dFJibG5tcEFrTEhHZU1DQWpaQTJKRlVOdjhuVk8ybDJObUlfQVI4Wl9vTWRMbl91Y0Ytb3NieTk5NDRaQkZCQXJIQzRkVjhSZlZqOUU3OE0tT0ZWSFV3X0gyWVVLNVI1bEZWcy1jb2NDeVBra0RyT1N6YW5IcVV2NVBZakxGaHNleFpPQWZKN1VKSTM4YjZoRWJ2MllxdmMwTl8xLTQ4dUZEYmt3dXJsbTVTeHRCcnNXLV9hTlNfNzd5NzMxTkZCeVJGY0l2dkhMNU9KczFoS0RkR0V6UmdUTkV6OTI0d2xYLVFVYW92T1J5Y2VDeFhSbk1vbGxXSktIdkxwYUZvZTVpMWVHM1lwb19GOUF1Z2RKVEFheTlvN2NtQ3NWNDdna2FqVXFhLU95cDFuZ1d4QUl1QXZKRUFyX1ZGMXR6UXlYWlRwaEE?oc=5)
-
----
-
-### [دراسة: التدريب عبر الهواتف قد يساعد في الوقاية من الصداع النصفي - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZjFud3d0TGJaUUEyUUl0Mm5zMEdlNklZQjNyWTNaalFjdW8zdmkwMzlsdWhQLVhkVnJSN1V1MjFUbW40U0d0NHBPVGlOcC1PNjZndFhsUnFjaTdtMTBr?oc=5)
-
-2026-12-06 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZjFud3d0TGJaUUEyUUl0Mm5zMEdlNklZQjNyWTNaalFjdW8zdmkwMzlsdWhQLVhkVnJSN1V1MjFUbW40U0d0NHBPVGlOcC1PNjZndFhsUnFjaTdtMTBr?oc=5)
-
----
-
 ### [من الفخامة إلى المأساة: بريتانيك.. الشقيقة المنسية للتيتانيك التي ابتلعها بحر إيجة في أقل من ساعة - البحر انفو](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvUzFCZll0SUhwaThhMTdyZFpqOTBjblJGZW5HN1dkeW9MUmRJUzJOX2pKSHAwaWxfQjl0N19hRXZqNGJQOXc?oc=5)
 
 2026-12-06 <span class="news-indication-tag">الشقيقة</span>
@@ -271,16 +231,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [البحر انفو](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvUzFCZll0SUhwaThhMTdyZFpqOTBjblJGZW5HN1dkeW9MUmRJUzJOX2pKSHAwaWxfQjl0N19hRXZqNGJQOXc?oc=5)
-
----
-
-### [تمارين يومية تقلل نوبات الصداع النصفي - الشرق الأوسط](https://news.google.com/rss/articles/CBMiogNBVV95cUxQZmdPVDR5d0IxZ0xuZlZCNDFDYlA0bTdsakRkZlVKOUN6WnFLSzh0M3NiME1Gd1VseFF1c2xVYVcxbWRGX09qbVNxOEk5SEpjZTJfSXRTY3YxR3JRaXI5enhydlM5S3IxejQ2ZmdaUXBxT0FZczJIRUF2bzZjNHVXcDkzcFRwOXBMUkVycDZYTWtIVFRacjFPSVJJTEx1cVd6eFg0VnRmcDNpRGlMcWVKVWR4b0ZYZ3dPWmFVeURrUTNFQi1QXy1jQWJvTGY0WjM5dmRXUUJnekRBemQ4Yjhkd0JsXzIxUV8weFUzYmxsWWZ4NE1yZDJxclBxWHF4WWE1emxoZzk1eWNGajV4ZkFKOUhrTHYxNDVWVlh2U3lERWNEOWEwdUR5SFJkVzcwZUpZUDctNVhMR0VIbXpHZnVxLWRMeXlFTVpxajVsV2h2TjhTZGZnWktnOEVFekJtZHlaS1ptOU8zcDFGNkV4eE0yTktUcEJkSm9IeUg3R1VxUndZVEpJeTZMd2lRRS1RbGRfTU03b05FQWNRdE1SM3NNTnd3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiogNBVV95cUxQZmdPVDR5d0IxZ0xuZlZCNDFDYlA0bTdsakRkZlVKOUN6WnFLSzh0M3NiME1Gd1VseFF1c2xVYVcxbWRGX09qbVNxOEk5SEpjZTJfSXRTY3YxR3JRaXI5enhydlM5S3IxejQ2ZmdaUXBxT0FZczJIRUF2bzZjNHVXcDkzcFRwOXBMUkVycDZYTWtIVFRacjFPSVJJTEx1cVd6eFg0VnRmcDNpRGlMcWVKVWR4b0ZYZ3dPWmFVeURrUTNFQi1QXy1jQWJvTGY0WjM5dmRXUUJnekRBemQ4Yjhkd0JsXzIxUV8weFUzYmxsWWZ4NE1yZDJxclBxWHF4WWE1emxoZzk1eWNGajV4ZkFKOUhrTHYxNDVWVlh2U3lERWNEOWEwdUR5SFJkVzcwZUpZUDctNVhMR0VIbXpHZnVxLWRMeXlFTVpxajVsV2h2TjhTZGZnWktnOEVFekJtZHlaS1ptOU8zcDFGNkV4eE0yTktUcEJkSm9IeUg3R1VxUndZVEpJeTZMd2lRRS1RbGRfTU03b05FQWNRdE1SM3NNTnd3?oc=5)
 
 ---
 
@@ -311,26 +261,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMiqgVBVV95cUxNSHpDT2gyQzJCbk1VVnhIcXF3UkdwdWRPRURtM0w2MUtGWVZFdVNfY2FoNDBIdGRwVFpiR3FGUllNcUhhX0YtSnBuRE1TNFBuWXlURS1NMmtYNnNOMHBBeUEweFRnMlhQSlk2NWZ5b0dSa1JNUUlEdktyYnZUdXdWMEs2bl82VmNnUDVidGV3R2ctbUdZWm5OTmRfT1VzS25FbWhCdUo4cWk0akw5czE5ekpsMXRlTWtYQUFYSVNnUFBLZFFDR2VvOHh3QjhocVlvR2tRbmEzSm5yajJnc0tIcUZKd05KSnM1MFNQYVg0RWlId1llTnVKY3pyTTJ4RDhzSVZiTVpqbmZrSEVoanZUSE9Bb2RDeUYzYkVfMVQzWkZUVXhsSXZvd2toTVUyV3UzZkxuQXFyNUFmbVhjc29WWE8wM2JGVmgwZHhiZWZkMlJwQXJGR196OG5kYjYwY21ld2hSRzJZalpJMDNnRENkSy13OTVMZ3o5U29NV1VfX2tnTGNYZmRoZ1ZnLU9zcFU1R1d0a1JjSEU1Z2szN0hob3BkVUhKUXVUREMyODZDMVN4VFFuOUgtSEdKN1N4NXZwOVM3ZnNtYkl1T0o5VjdyVGFRNTJqWjNQQ0hob1oxQWd2TkExczUzeU1ZNnRGZXota0JIWW91ZlZPZExyQUh5LUtvVWd5QjNGNWZFbnd1MHc0VkxINGpnNktvc1N0ZmFQT2c2a3duOGk2VUs0OU9jVmdRN0pSano5U0hXUUpmcENCb25pa2xjN1BfVi1jcmhwbnIxUVN6YWc4aHU4bTM0d2pHQ2xIVlhZS25LX3dfNFczQVRoWm9xN3hxaEJzck5MU3BDcnV6TnNEWE5MRFVvRVBoNm05WXpFelA0NWVBVE1LMUhPVHk2VE5n?oc=5)
-
----
-
-### [10 دقائق يومياً.."تدريب هاتفي" لتخفيف نوبات الصداع النصفي - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5clFkOUJfZVRvMWRpT0ZabHgtSUxNQ1cyU2lyNHVXZWlOSXpyTTF3QXNTeDZqeGtmR3VBdWVvc0N4RU0walBJdVpsZVltcVZC?oc=5)
-
-2026-12-05 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5clFkOUJfZVRvMWRpT0ZabHgtSUxNQ1cyU2lyNHVXZWlOSXpyTTF3QXNTeDZqeGtmR3VBdWVvc0N4RU0walBJdVpsZVltcVZC?oc=5)
-
----
-
-### [تجربة نرويجية: التغذية الراجعة الحيوية عبر تطبيق تقلّل أيام الصداع النصفي - الأخبار والإحصاءات](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT19FUlJsenZXVUVpb2t2QTNjQkJaVG5RVjNGXzJpVENtbDlsVGk5TXZTTFpROUxGWmdvQmdBWFNfaVdwanc4bkY5bHMxYU0zNUp1RG01LWV0M2p0X1dLWGh6b2ltNGNieGJHV2JhRlZRRnBDc3RKelVZWDJDTGNMcjR0ZVptd2xqQ1k5b0lFVVA4Uk8yejNtZm0xUFZ3Y1NfQjRz?oc=5)
-
-2026-12-05 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT19FUlJsenZXVUVpb2t2QTNjQkJaVG5RVjNGXzJpVENtbDlsVGk5TXZTTFpROUxGWmdvQmdBWFNfaVdwanc4bkY5bHMxYU0zNUp1RG01LWV0M2p0X1dLWGh6b2ltNGNieGJHV2JhRlZRRnBDc3RKelVZWDJDTGNMcjR0ZVptd2xqQ1k5b0lFVVA4Uk8yejNtZm0xUFZ3Y1NfQjRz?oc=5)
 
 ---
 

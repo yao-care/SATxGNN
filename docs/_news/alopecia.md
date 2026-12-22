@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن الثعلبة (alopecia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الثعلبة (alopecia). 31 خبرًا، 19 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الثعلبة (alopecia). 31 خبرًا، 23 من الأدوية ذات الصلة."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الثعلبة (alopecia)؟">
-يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>الثعلبة (alopecia)</strong> و19 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>الثعلبة (alopecia)</strong> و23 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

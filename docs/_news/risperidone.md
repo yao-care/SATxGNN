@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Risperidone. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/risperidone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Risperidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Risperidone؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Risperidone</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Risperidone</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (12)
+
+### [اضطراب ثنائي القطب (la bipolarité)... شنوة هو؟ - Mosaique FM](https://news.google.com/rss/articles/CBMib0FVX3lxTFBNczN2aXRWcXR1Q1QwMjRjc3V4X0R2N1ViTXlwUHBDNUdaQm1Ia3JqUWE3dlQ1MzZQU0NfSXJnZVBHRmdqS0VFNTBkb2tGbmlMei0xcjdwUmtIVnVTLVRVeFRMcVFoejAtd3Y4T0RRaw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">اضطراب ثنائي القطب</span>
+
+<span class="news-basis">الصلة: “اضطراب ثنائي القطب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Mosaique FM](https://news.google.com/rss/articles/CBMib0FVX3lxTFBNczN2aXRWcXR1Q1QwMjRjc3V4X0R2N1ViTXlwUHBDNUdaQm1Ia3JqUWE3dlQ1MzZQU0NfSXJnZVBHRmdqS0VFNTBkb2tGbmlMei0xcjdwUmtIVnVTLVRVeFRMcVFoejAtd3Y4T0RRaw?oc=5)
+
+---
+
+### [خبراء يدعون إلى تدريب أفضل لأطباء العموم بشأن الاضطراب ثنائي القطب - Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPMkJadXR1TVM5bG9RLXNLMlNMODRoLVcyRzNKeXVnOWJ4aXNSTXFRVERRUXNSMEloR1JLRkJPTHViZU56YUNYZHItWnhmVzY2Unh2QXhqX1dSMlpTRXBhUGFTbE52Y3JIU0wyaWpTM0o0ekJtM2RlYjctUFZWZ0V5TGZSZmo5RXBVZHRLdzl6eWNFTXV5OGVuRE1wTUYzanlqa3RkTUFXa3NWWUpmZ3BxdUtQdnFocUZ3UVYtdzFzTlBMY2k2cDZpSVBRN0JkQjZZNWJjQ1FHQm9wd3RPanVocEpEb2tyYThMSWJIS1VldkhZdlQ1NlRQcEE3YWFuMk9YMjU1alZtNWZyeHJOUng0U05HVXN4QWNOV3FMNDF5X0Q4Ni1JSGlZSWlSajhPUndqNnR5RGlhMVRybjhpUUJRbk13?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الاضطراب ثنائي القطب</span>
+
+<span class="news-basis">الصلة: “الاضطراب ثنائي القطب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxPMkJadXR1TVM5bG9RLXNLMlNMODRoLVcyRzNKeXVnOWJ4aXNSTXFRVERRUXNSMEloR1JLRkJPTHViZU56YUNYZHItWnhmVzY2Unh2QXhqX1dSMlpTRXBhUGFTbE52Y3JIU0wyaWpTM0o0ekJtM2RlYjctUFZWZ0V5TGZSZmo5RXBVZHRLdzl6eWNFTXV5OGVuRE1wTUYzanlqa3RkTUFXa3NWWUpmZ3BxdUtQdnFocUZ3UVYtdzFzTlBMY2k2cDZpSVBRN0JkQjZZNWJjQ1FHQm9wd3RPanVocEpEb2tyYThMSWJIS1VldkhZdlQ1NlRQcEE3YWFuMk9YMjU1alZtNWZyeHJOUng0U05HVXN4QWNOV3FMNDF5X0Q4Ni1JSGlZSWlSajhPUndqNnR5RGlhMVRybjhpUUJRbk13?oc=5)
+
+---
 
 ### [الحمل لمريضة اضطراب ثنائي القطب.. إليك ما يفعله بالأم والجنين](https://news.google.com/rss/articles/CBMiogRBVV95cUxOY0hSYTVhVEMtc3BfVzNwbmIzc1RNb194LUlPMTVsalgtMDJSdllJd3ZKUHYwb3FYOFRQTGtHZVUycWVuZTIxcFNaVEZKVFp0U1ZTNW1sT3hvcDNLT2t3bC1YSEt0VnRkRlJQOUdNRXdHNzE0amt0SE1nNEkwdkpKc0k5V21GY09DSEJFT2dGMHBNdl9XQmhiNVRFQlctUVkwNGh0M185a3RNZHFPX0RzMHpjdFRiUkU1OGJJaG1vVkFHTFloT0ttSWtpcDZrMnFEOW0xMVpGS0Y4T2MwOHhwVDdIMk9oaEdIa2oyaWdWOFJjMUJucmc2dlM2MEpuUVJKN3ZwbHpZZlBCa0tFYW5yb28tSVMxSW1SdTJLS1NLLWJDbDBWYnZBTUNqZHFNN1pJUWdyeVF1QXlZTHJfMV8wZ2ROZGUySWRGeHFUS3BIX3I0ei1IQmFDZGlhMVNLeDRqUEExT3FMYlB0T3FraDIxV3FuS04ycnJnNzV2UmxDdEY1WFd6aWlpMkI0ZGxDWFgxalpVcGZzeGRVWE5sRnoyeFNScUFkNXNjMGFReTJQQWNIV3pUOVBxUVRtWXlVcll5aGpYZ0IzbjJfaTRQMmw4b1JIVXFsaEltbC02MnJQMW1EeWFuX3lBTF9HcTVfRGVmd21TSnQ5MFRxZWlsU3NPM1g1SXI1cmtFX0F0U3oxQXNHRzQxdkR2eml3ZGl3ZzFZYmfSAacEQVVfeXFMTnVtczJ6eW8zTUNwd1R0WlZHQ1Jyak5Fcko4aWhIUTVzQUs1ZWsyRWJTRGozSE00MUo0dEZVbGl0bDU3OHN5LVEwVzJGRWI5Z0puZDdkYUZfaDIwYkhibzRDbDNCd2lhQ1BoT2dMWHQ3X1JLVDd3bWpZZk9pdkVOQkdyWWhCb2VYMWZLMzctejVMRzduVVRYREZ1b3VBdXZqLWhON0hpb2NzcTA0ZGJpeDVzUHV2Q09JTnVvaUFBOXh0b3E5UXc2YXZrVWVQYnRHRGlwTF9hWjZqRllTYkh6Y3FJYU1FWXc0bG1GMm5LWDR6cktFdWNZaklrcWtMazFKb0VyX0tLNk5Ca1d4b0tTVHc4WWh3bGxaeWU0blJ0SVZuaDdOWm5Ebi1lbE5XR0l6aUZLUkVUd0t2aFktV1JZalZibWhlRnFRNE1teEFfZUFaelJYamFodGhONm05NXdfNDBkWkxKQjN5QU1XT0puOWRPUXZ2aW5RUVVWanR2UDNaS2Vid0pjenlhYS1CZWQ2SVR1OVlGZXhMM3JuSkRvQXFBdkRmeHZPVTdPel9YaGpZNDRTa3NOcEF2ZVd4QTVMRDdBUWFqTGlPUWNucWdqdXNHdlVKcEdOLW9NZ1pQNW1DTjk3UnI2YWtTSUxIR3hGWGVFUllBOFZSOWQ4OExlNUZUbXhXNHpnVkZOMV8tR3FHaTl5UjlOVkVRN3ZIZEVUeXhFY2s3TUU?oc=5)
 

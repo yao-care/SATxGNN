@@ -484,26 +484,6 @@ last_modified_at: 2026-12-22
 
 ---
 
-### [اجتماع الصداع النصفي والتدخين لدى النساء يرفع خطر السكتة الدماغية - جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxSjA0SFNGN0xiSEF4cVpueEFGWlJtczIzeXR1SzdBb3FJMkN4QjdZWXhERFhBSTF2SmxMMHFoQ2EzdkkyVjY3Y3lRNzRfcFhDZDB4c9IBWEFVX3lxTE1zQ09hcUFXVDFKaTR6V2JOOWhsMlF0T091di1zZjYtSV9UUHc2YkR0cmJqc2l1YVV4MGJPRnJSTXh2Q2l4WDR3RUVabVNCaVBZVWxpOUd4NC0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxSjA0SFNGN0xiSEF4cVpueEFGWlJtczIzeXR1SzdBb3FJMkN4QjdZWXhERFhBSTF2SmxMMHFoQ2EzdkkyVjY3Y3lRNzRfcFhDZDB4c9IBWEFVX3lxTE1zQ09hcUFXVDFKaTR6V2JOOWhsMlF0T091di1zZjYtSV9UUHc2YkR0cmJqc2l1YVV4MGJPRnJSTXh2Q2l4WDR3RUVabVNCaVBZVWxpOUd4NC0?oc=5)
-
----
-
-### [دراسة: الصداع النصفي والتدخين يضاعفان خطر السكتة الدماغية المبكرة لدى النساء](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVRiU1ZzQjN0amYwRXM3N1ZUdWJlSk1YMHZCYzFiTkRKZVJkVkdrZnJsbS1NbkFLejdYWnpsQUFySE1TZmQ1WTBWQVIxMXQ1MjNqUFliWXJZbFMxTFZqZG1OQ1h1YVprNUlxaHg5ckRCeGFOeVJubjRIdl9WaWsyNFZBU0I0WjdMR2FEc1pLSkFmQktYSVlvMXRIQmpheHJWR1ppVHhWRkxKQQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVRiU1ZzQjN0amYwRXM3N1ZUdWJlSk1YMHZCYzFiTkRKZVJkVkdrZnJsbS1NbkFLejdYWnpsQUFySE1TZmQ1WTBWQVIxMXQ1MjNqUFliWXJZbFMxTFZqZG1OQ1h1YVprNUlxaHg5ckRCeGFOeVJubjRIdl9WaWsyNFZBU0I0WjdMR2FEc1pLSkFmQktYSVlvMXRIQmpheHJWR1ppVHhWRkxKQQ?oc=5)
-
----
-
 ### [أستاذ أمراض جلدية يكشف أحدث تطورات علاج الثعلبة ويحذر من عودة الإصابة - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWngtVkJTWno5UzRWbkQzbU02bTZKT2QzMGdXdFl3cnZhak5rdjNMTTZqMWJxMVdxc0liNUR4LTFfcGxGdXZUcGhWVXlaOXVqMktOSWZjUGswdkM1U3M0?oc=5)
 
 2026-12-08 <span class="news-indication-tag">الثعلبة</span>
@@ -541,6 +521,26 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMi1ARBVV95cUxQWnV2eVNwb05US08wUmxOZmZua18wWGJuNXIwVVVBZ1FQNnFYdmNZckNVc1BzZzNhMzNBOW12ZmJoR0ZDeDJMMkY3dFQzUExUWUZGeGowZEJlbU5jdGxKcThyQ2o5eGJGTWtodzgzblkwZHh5SEJXaU1Ec2gzbGlkaEFaQnVFQlEyNFM2MkNsVmphTEhhOVkyQlZSb0xZOGdPVWpKaDBSTDU0c2luVE1CUDJzNmF4clVnR3pqM3dpTHNuWXFHM014N3FxYjl4dnNiUXF2bVZJdnczaDZHM3BYcmY2T3pjRkZWbml6MUdWUXozZ1EzN3NmbVQzdkhBSjRMOW5xdUpyaGc3Y3BSWUxGRjhnenhSQTJnYmdiT290ZXNCM0Qtb2RqdkFBRlVkUHVVN3hSZHRqZ2M1TktaUTVvb0h5cld6OHhRTUlXcUFqVVlBbUpSNFVic0hoSWpHb3piVzE4aktKZ2VVVmI1NGxlblFnVlRvVVhsQVVNRDdfcElDNGNmcWxCak5rSjNGajY4NHpxTlIyaUprNUpzSnZjY1N2bTY2eUdfay1RR0ZKUlBSTG5XYlpwc3dmY0lXMXZwMWgwdFh1Y2ZvMDNTQm83eEpFUFJyTUk2ei1RT0tXUkQ5empReVBHR2d2YmxnUEp6NGdnS2txRzdaNm55WU1ZTmRrZE1MYTYyVzM3MWREUHA2S09uczVqcmFzUlRodUx2NFFFVkx1Vkp1SDFfdjRBdGFLZFNXQm9La3VMMVd6Z2J1RENKWEZBcnlHZVBXYjNnX0hvaw?oc=5)
+
+---
+
+### [من الفخامة إلى المأساة: بريتانيك.. الشقيقة المنسية للتيتانيك التي ابتلعها بحر إيجة في أقل من ساعة - البحر انفو](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvUzFCZll0SUhwaThhMTdyZFpqOTBjblJGZW5HN1dkeW9MUmRJUzJOX2pKSHAwaWxfQjl0N19hRXZqNGJQOXc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [البحر انفو](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvUzFCZll0SUhwaThhMTdyZFpqOTBjblJGZW5HN1dkeW9MUmRJUzJOX2pKSHAwaWxfQjl0N19hRXZqNGJQOXc?oc=5)
+
+---
+
+### [تطبيق ذكي يخفف نوبات الشقيقة](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRmEwUVJmdGl3RlpNVUtIVzlQQ29FclRpZk5sczdLNGY0YmFvMUFFa3NUTTN5RzlwRFV6cUtGampENV9hVFFMN1VVdEJpc2EtRjEyUThMb0M3Wkw4dGwya3pEaG4xb2xjQUIzcUNTZ3N4N2NIeEJEUmxaZEl5cld1V0R3eURiTndPcEtZMHpVNTVtUDZCc0R2dmhva0JpQnZqamdtME1zdElBVWl0c0U2TzZyVF9fZEtwOThBZlJEZk9kNnlod01EVndYYVFzbkw1WW56UzVVYVVzcUhKOTVxQWZITE9wVDRfb1FaMVg4NmdUaWdJcTNFX1Q3cnFBaFVzSndpclRrbXZUNEIzT0REenV3?oc=5)
+
+2026-12-06 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [الديار](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRmEwUVJmdGl3RlpNVUtIVzlQQ29FclRpZk5sczdLNGY0YmFvMUFFa3NUTTN5RzlwRFV6cUtGampENV9hVFFMN1VVdEJpc2EtRjEyUThMb0M3Wkw4dGwya3pEaG4xb2xjQUIzcUNTZ3N4N2NIeEJEUmxaZEl5cld1V0R3eURiTndPcEtZMHpVNTVtUDZCc0R2dmhva0JpQnZqamdtME1zdElBVWl0c0U2TzZyVF9fZEtwOThBZlJEZk9kNnlod01EVndYYVFzbkw1WW56UzVVYVVzcUhKOTVxQWZITE9wVDRfb1FaMVg4NmdUaWdJcTNFX1Q3cnFBaFVzSndpclRrbXZUNEIzT0REenV3?oc=5)
 
 ---
 

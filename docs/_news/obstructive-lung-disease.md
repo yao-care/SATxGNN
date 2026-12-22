@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الانسداد الرئوي (obstructive lung disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الانسداد الرئوي (obstructive lung disease). 17 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الانسداد الرئوي (obstructive lung disease). 17 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن الانسداد الرئوي (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الانسداد الرئوي (obstructive lung disease)؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>الانسداد الرئوي (obstructive lung disease)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>الانسداد الرئوي (obstructive lung disease)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ last_modified_at: 2026-12-21
 <strong>أدوية لها داعٍ متوقع ذو صلة</strong>
 <p>تشمل دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي للأدوية التالية هذا المرض. لم يتم التحقق من التنبؤات سريريًا:</p>
 <ul>
+<li><a href="{{ '/drugs/adrenaline/' | relative_url }}">Adrenaline</a></li>
 <li><a href="{{ '/drugs/epinephrine/' | relative_url }}">Epinephrine</a></li>
 <li><a href="{{ '/drugs/norepinephrine/' | relative_url }}">Norepinephrine</a></li>
 </ul>

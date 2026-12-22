@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن تمدد الأوعية الدموية الدماغية (brain aneurysm)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تمدد الأوعية الدموية الدماغية (brain aneurysm). 2 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تمدد الأوعية الدموية الدماغية (brain aneurysm). 2 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/brain-aneurysm/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن تمدد الأوعية الدموية الدماغية (brain aneurysm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ تمدد الأوعية الدموية الدماغية (brain aneurysm)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>تمدد الأوعية الدموية الدماغية (brain aneurysm)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>تمدد الأوعية الدموية الدماغية (brain aneurysm)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ last_modified_at: 2026-12-21
 <strong>أدوية لها داعٍ متوقع ذو صلة</strong>
 <p>تشمل دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي للأدوية التالية هذا المرض. لم يتم التحقق من التنبؤات سريريًا:</p>
 <ul>
+<li><a href="{{ '/drugs/ciclosporin/' | relative_url }}">Ciclosporin</a></li>
 <li><a href="{{ '/drugs/cyclosporine/' | relative_url }}">Cyclosporine</a></li>
 </ul>
 </div>

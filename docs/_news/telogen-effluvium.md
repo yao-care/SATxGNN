@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن تساقط الشعر الكربي (telogen effluvium)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تساقط الشعر الكربي (telogen effluvium). 2 خبرًا، 8 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تساقط الشعر الكربي (telogen effluvium). 2 خبرًا، 13 من الأدوية ذات الصلة."
 permalink: /news/telogen-effluvium/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن تساقط الشعر الكربي (telogen effluvium)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ تساقط الشعر الكربي (telogen effluvium)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>تساقط الشعر الكربي (telogen effluvium)</strong> و8 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>تساقط الشعر الكربي (telogen effluvium)</strong> و13 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

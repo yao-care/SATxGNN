@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن نقص الصفائح الدموية (thrombocytopenia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن نقص الصفائح الدموية (thrombocytopenia). 1 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن نقص الصفائح الدموية (thrombocytopenia). 1 خبرًا، 5 من الأدوية ذات الصلة."
 permalink: /news/thrombocytopenia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ نقص الصفائح الدموية (thrombocytopenia)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>نقص الصفائح الدموية (thrombocytopenia)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>نقص الصفائح الدموية (thrombocytopenia)</strong> و5 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

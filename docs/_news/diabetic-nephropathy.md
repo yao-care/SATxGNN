@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن اعتلال الكلى السكري (diabetic nephropathy)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن اعتلال الكلى السكري (diabetic nephropathy). 1 خبرًا، 6 من الأدوية ذات الصلة."
+description: "أخبار صحية عن اعتلال الكلى السكري (diabetic nephropathy). 1 خبرًا، 7 من الأدوية ذات الصلة."
 permalink: /news/diabetic-nephropathy/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن اعتلال الكلى السكري (diabetic nephropathy)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ اعتلال الكلى السكري (diabetic nephropathy)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>اعتلال الكلى السكري (diabetic nephropathy)</strong> و6 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>اعتلال الكلى السكري (diabetic nephropathy)</strong> و7 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

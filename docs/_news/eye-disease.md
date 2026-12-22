@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن أمراض العين (eye disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن أمراض العين (eye disease). 11 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن أمراض العين (eye disease). 11 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن أمراض العين (eye disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ أمراض العين (eye disease)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>أمراض العين (eye disease)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>أمراض العين (eye disease)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

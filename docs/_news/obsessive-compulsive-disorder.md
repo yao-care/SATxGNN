@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الوسواس القهري (obsessive-compulsive disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الوسواس القهري (obsessive-compulsive disorder). 2 خبرًا، 5 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الوسواس القهري (obsessive-compulsive disorder). 2 خبرًا، 7 من الأدوية ذات الصلة."
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن الوسواس القهري (obsessive-compulsive disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الوسواس القهري (obsessive-compulsive disorder)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>الوسواس القهري (obsessive-compulsive disorder)</strong> و5 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>الوسواس القهري (obsessive-compulsive disorder)</strong> و7 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

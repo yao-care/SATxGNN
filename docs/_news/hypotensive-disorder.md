@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن هبوط ضغط الدم (hypotensive disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن هبوط ضغط الدم (hypotensive disorder). 1 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن هبوط ضغط الدم (hypotensive disorder). 1 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/hypotensive-disorder/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن هبوط ضغط الدم (hypotensive disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ هبوط ضغط الدم (hypotensive disorder)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>هبوط ضغط الدم (hypotensive disorder)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>هبوط ضغط الدم (hypotensive disorder)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

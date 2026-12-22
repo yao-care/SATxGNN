@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن ابيضاض الدم النقوي (myeloid leukemia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن ابيضاض الدم النقوي (myeloid leukemia). 1 خبرًا، 12 من الأدوية ذات الصلة."
+description: "أخبار صحية عن ابيضاض الدم النقوي (myeloid leukemia). 1 خبرًا، 13 من الأدوية ذات الصلة."
 permalink: /news/myeloid-leukemia/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن ابيضاض الدم النقوي (myeloid leukemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ ابيضاض الدم النقوي (myeloid leukemia)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>ابيضاض الدم النقوي (myeloid leukemia)</strong> و12 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>ابيضاض الدم النقوي (myeloid leukemia)</strong> و13 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

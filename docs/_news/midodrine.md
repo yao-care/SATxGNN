@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Midodrine. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/midodrine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Midodrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Midodrine؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Midodrine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Midodrine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,25 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/midodrine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (9)
 
-### [طلب إحاطة لإطلاق حملة قومية للكشف المبكر وعلاج اضطراب فرط الحركة وتشتت الانتباه - قناة صدى البلد](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUDM0YVg5Mzc3aDFzZFNYRGJVT2FqYmVYaUZ5cy1kWTgtVXRuMEN0Qzd0ejA2OXhDODhBZ0lpakI3VW53V3MtSFdjaEZvQlk2RzBQMXNXTUZDZk5NWlk2YTcxdW1uUkJaNXc5Y0xZRThvQWNTdHdWam5xeHhoMWdPUTFKYjhkb0RYamZZMFNwUVQ5TUpaRFp5QlA0OXZoakpZcjVvWjR1cWt2bUtDRmlPbGxMaHcxVGR3RjEwU3FzWGM1RXZKY2d4dWpiQjVQcy01WG45Qm1QVGVkQ19RZ0xaM19VU3c2bkF5TlYtclZGNHVILWkwLXJRWWxleGVONFpEU1BOVkpIcmRBSTJPamR3VFVCNm56UU16dFB5a2g5UkZjcFhJQUkxRmFlY2c1X2huZlBIZ1FEaHZOMlJHU3hWNElB?oc=5)
+### [سارة النحاس تقترح مبادرة وطنية للكشف المبكر عن اضطراب فرط الحركة وتشتت الانتباه بالمدارس - بوابة دار المعارف](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZT29ZZUctV21UT3p5SUQ1Z0FxVUl4NGo5VnVaSEYwZkx0WHhjWllTZTEtT2VwTWNkQUFkaTNVdHBMYmZqbmItWnZhek9MX2xLTXc?oc=5)
 
 2026-12-20 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
 
 <span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L5)</span>
 
-المصدر: [قناة صدى البلد](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUDM0YVg5Mzc3aDFzZFNYRGJVT2FqYmVYaUZ5cy1kWTgtVXRuMEN0Qzd0ejA2OXhDODhBZ0lpakI3VW53V3MtSFdjaEZvQlk2RzBQMXNXTUZDZk5NWlk2YTcxdW1uUkJaNXc5Y0xZRThvQWNTdHdWam5xeHhoMWdPUTFKYjhkb0RYamZZMFNwUVQ5TUpaRFp5QlA0OXZoakpZcjVvWjR1cWt2bUtDRmlPbGxMaHcxVGR3RjEwU3FzWGM1RXZKY2d4dWpiQjVQcy01WG45Qm1QVGVkQ19RZ0xaM19VU3c2bkF5TlYtclZGNHVILWkwLXJRWWxleGVONFpEU1BOVkpIcmRBSTJPamR3VFVCNm56UU16dFB5a2g5UkZjcFhJQUkxRmFlY2c1X2huZlBIZ1FEaHZOMlJHU3hWNElB?oc=5)
+المصدر: [بوابة دار المعارف](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZT29ZZUctV21UT3p5SUQ1Z0FxVUl4NGo5VnVaSEYwZkx0WHhjWllTZTEtT2VwTWNkQUFkaTNVdHBMYmZqbmItWnZhek9MX2xLTXc?oc=5) · [بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTE03ajBLWHBkbUI1Q196NExzeWJNdy1NbGd1bEtza3FmVXgyUGo0YXp1dUNlcTJ5SFpzV3pQT09nd2lLUUVyUnlrSURKaW1aSzA?oc=5)
+
+---
+
+### [برلمانية تطالب بحملة قومية للكشف المبكر وعلاج اضطراب فرط الحركة ونقص الانتباه - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE05a1ppalZtTWRfWjRVMldCOEc2d3FJOTcxM25CQWRfcF9pQmdibG0tZkVVUExfQXNlWTlSZ2ZXZmFBcU5uWkFR?oc=5)
+
+2026-12-20 <span class="news-indication-tag">اضطراب فرط الحركة ونقص الانتباه</span>
+
+<span class="news-basis">الصلة: “اضطراب فرط الحركة ونقص الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L5)</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE05a1ppalZtTWRfWjRVMldCOEc2d3FJOTcxM25CQWRfcF9pQmdibG0tZkVVUExfQXNlWTlSZ2ZXZmFBcU5uWkFR?oc=5) · [قناة صدى البلد](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUDM0YVg5Mzc3aDFzZFNYRGJVT2FqYmVYaUZ5cy1kWTgtVXRuMEN0Qzd0ejA2OXhDODhBZ0lpakI3VW53V3MtSFdjaEZvQlk2RzBQMXNXTUZDZk5NWlk2YTcxdW1uUkJaNXc5Y0xZRThvQWNTdHdWam5xeHhoMWdPUTFKYjhkb0RYamZZMFNwUVQ5TUpaRFp5QlA0OXZoakpZcjVvWjR1cWt2bUtDRmlPbGxMaHcxVGR3RjEwU3FzWGM1RXZKY2d4dWpiQjVQcy01WG45Qm1QVGVkQ19RZ0xaM19VU3c2bkF5TlYtclZGNHVILWkwLXJRWWxleGVONFpEU1BOVkpIcmRBSTJPamR3VFVCNm56UU16dFB5a2g5UkZjcFhJQUkxRmFlY2c1X2huZlBIZ1FEaHZOMlJHU3hWNElB?oc=5)
 
 ---
 

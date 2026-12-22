@@ -534,13 +534,13 @@ last_modified_at: 2026-12-22
 
 ---
 
-### [اجتماع الصداع النصفي والتدخين لدى النساء يرفع خطر السكتة الدماغية - جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxSjA0SFNGN0xiSEF4cVpueEFGWlJtczIzeXR1SzdBb3FJMkN4QjdZWXhERFhBSTF2SmxMMHFoQ2EzdkkyVjY3Y3lRNzRfcFhDZDB4c9IBWEFVX3lxTE1zQ09hcUFXVDFKaTR6V2JOOWhsMlF0T091di1zZjYtSV9UUHc2YkR0cmJqc2l1YVV4MGJPRnJSTXh2Q2l4WDR3RUVabVNCaVBZVWxpOUd4NC0?oc=5)
+### [أستاذ أمراض جلدية يكشف أحدث تطورات علاج الثعلبة ويحذر من عودة الإصابة - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWngtVkJTWno5UzRWbkQzbU02bTZKT2QzMGdXdFl3cnZhak5rdjNMTTZqMWJxMVdxc0liNUR4LTFfcGxGdXZUcGhWVXlaOXVqMktOSWZjUGswdkM1U3M0?oc=5)
 
-2026-12-09 <span class="news-indication-tag">الصداع النصفي</span>
+2026-12-08 <span class="news-indication-tag">الثعلبة</span>
 
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
-المصدر: [جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxSjA0SFNGN0xiSEF4cVpueEFGWlJtczIzeXR1SzdBb3FJMkN4QjdZWXhERFhBSTF2SmxMMHFoQ2EzdkkyVjY3Y3lRNzRfcFhDZDB4c9IBWEFVX3lxTE1zQ09hcUFXVDFKaTR6V2JOOWhsMlF0T091di1zZjYtSV9UUHc2YkR0cmJqc2l1YVV4MGJPRnJSTXh2Q2l4WDR3RUVabVNCaVBZVWxpOUd4NC0?oc=5)
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWngtVkJTWno5UzRWbkQzbU02bTZKT2QzMGdXdFl3cnZhak5rdjNMTTZqMWJxMVdxc0liNUR4LTFfcGxGdXZUcGhWVXlaOXVqMktOSWZjUGswdkM1U3M0?oc=5)
 
 ---
 

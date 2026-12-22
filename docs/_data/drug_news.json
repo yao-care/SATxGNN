@@ -64,6 +64,18 @@
       "count": 4
     }
   ],
+  "/drugs/adrenaline/": [
+    {
+      "url": "/news/adrenaline/",
+      "title": "أخبار عن Adrenaline",
+      "count": 17
+    },
+    {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
+      "count": 17
+    }
+  ],
   "/drugs/aflibercept/": [
     {
       "url": "/news/aflibercept/",
@@ -167,14 +179,14 @@
   ],
   "/drugs/aminophylline/": [
     {
-      "url": "/news/aminophylline/",
-      "title": "أخبار عن Aminophylline",
-      "count": 28
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/aminophylline/",
+      "title": "أخبار عن Aminophylline",
+      "count": 21
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -218,14 +230,14 @@
   ],
   "/drugs/amodiaquine/": [
     {
-      "url": "/news/amodiaquine/",
-      "title": "أخبار عن Amodiaquine",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/amodiaquine/",
+      "title": "أخبار عن Amodiaquine",
+      "count": 20
     }
   ],
   "/drugs/amoxicillin/": [
@@ -283,14 +295,14 @@
   ],
   "/drugs/apixaban/": [
     {
-      "url": "/news/apixaban/",
-      "title": "أخبار عن Apixaban",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/apixaban/",
+      "title": "أخبار عن Apixaban",
+      "count": 20
     }
   ],
   "/drugs/apomorphine/": [
@@ -411,13 +423,13 @@
   "/drugs/baclofen/": [
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/baclofen/",
       "title": "أخبار عن Baclofen",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/nicotine-dependence/",
@@ -551,20 +563,20 @@
   "/drugs/biperiden/": [
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/biperiden/",
       "title": "أخبار عن Biperiden",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "أخبار عن Bosentan",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/gout/",
@@ -575,23 +587,18 @@
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)",
       "count": 3
-    },
-    {
-      "url": "/news/pulmonary-arterial-hypertension/",
-      "title": "أخبار عن ارتفاع ضغط الشريان الرئوي (pulmonary arterial hypertension)",
-      "count": 1
     }
   ],
   "/drugs/bromazepam/": [
     {
-      "url": "/news/bromazepam/",
-      "title": "أخبار عن Bromazepam",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/bromazepam/",
+      "title": "أخبار عن Bromazepam",
+      "count": 20
     }
   ],
   "/drugs/bromocriptine/": [
@@ -628,13 +635,13 @@
   "/drugs/bupropion/": [
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/bupropion/",
       "title": "أخبار عن Bupropion",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/busulfan/": [
@@ -726,14 +733,14 @@
   ],
   "/drugs/camphor/": [
     {
-      "url": "/news/camphor/",
-      "title": "أخبار عن Camphor",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/camphor/",
+      "title": "أخبار عن Camphor",
+      "count": 20
     }
   ],
   "/drugs/caplacizumab/": [
@@ -892,12 +899,12 @@
     {
       "url": "/news/chlordiazepoxide/",
       "title": "أخبار عن Chlordiazepoxide",
-      "count": 34
+      "count": 43
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 34
+      "count": 43
     }
   ],
   "/drugs/chloroquine/": [
@@ -931,14 +938,14 @@
   ],
   "/drugs/chlorzoxazone/": [
     {
-      "url": "/news/chlorzoxazone/",
-      "title": "أخبار عن Chlorzoxazone",
-      "count": 30
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/chlorzoxazone/",
+      "title": "أخبار عن Chlorzoxazone",
+      "count": 23
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -956,6 +963,18 @@
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
       "count": 11
+    }
+  ],
+  "/drugs/ciclosporin/": [
+    {
+      "url": "/news/ciclosporin/",
+      "title": "أخبار عن Ciclosporin",
+      "count": 2
+    },
+    {
+      "url": "/news/brain-aneurysm/",
+      "title": "أخبار عن تمدد الأوعية الدموية الدماغية (brain aneurysm)",
+      "count": 2
     }
   ],
   "/drugs/cilastatin/": [
@@ -981,7 +1000,7 @@
     {
       "url": "/news/cisatracurium/",
       "title": "أخبار عن Cisatracurium",
-      "count": 41
+      "count": 34
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1043,20 +1062,25 @@
   "/drugs/clomipramine/": [
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/clomipramine/",
       "title": "أخبار عن Clomipramine",
-      "count": 7
+      "count": 9
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "أخبار عن اضطرابات القلق (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/clopidogrel/": [
     {
       "url": "/news/clopidogrel/",
       "title": "أخبار عن Clopidogrel",
-      "count": 34
+      "count": 27
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1078,17 +1102,17 @@
     {
       "url": "/news/clozapine/",
       "title": "أخبار عن Clozapine",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/bipolar-disorder/",
       "title": "أخبار عن اضطراب ثنائي القطب (bipolar disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/cobimetinib/": [
@@ -1217,14 +1241,14 @@
   ],
   "/drugs/dapoxetine/": [
     {
-      "url": "/news/dapoxetine/",
-      "title": "أخبار عن Dapoxetine",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/dapoxetine/",
+      "title": "أخبار عن Dapoxetine",
+      "count": 20
     }
   ],
   "/drugs/daptomycin/": [
@@ -1379,14 +1403,14 @@
   ],
   "/drugs/dexketoprofen/": [
     {
-      "url": "/news/dexketoprofen/",
-      "title": "أخبار عن Dexketoprofen",
-      "count": 32
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/dexketoprofen/",
+      "title": "أخبار عن Dexketoprofen",
+      "count": 25
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1401,14 +1425,14 @@
   ],
   "/drugs/dexmedetomidine/": [
     {
-      "url": "/news/dexmedetomidine/",
-      "title": "أخبار عن Dexmedetomidine",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/dexmedetomidine/",
+      "title": "أخبار عن Dexmedetomidine",
+      "count": 20
     }
   ],
   "/drugs/diatrizoate/": [
@@ -1426,13 +1450,13 @@
   "/drugs/diazepam/": [
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/diazepam/",
       "title": "أخبار عن Diazepam",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/diclofenac/": [
@@ -1468,12 +1492,12 @@
     {
       "url": "/news/dihydralazine/",
       "title": "أخبار عن Dihydralazine",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن قصور القلب (heart disease)",
-      "count": 42
+      "count": 43
     }
   ],
   "/drugs/diosmin/": [
@@ -1620,12 +1644,12 @@
     {
       "url": "/news/droperidol/",
       "title": "أخبار عن Droperidol",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     }
   ],
   "/drugs/duloxetine/": [
@@ -1750,7 +1774,7 @@
     {
       "url": "/news/enflurane/",
       "title": "أخبار عن Enflurane",
-      "count": 32
+      "count": 27
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1760,7 +1784,7 @@
     {
       "url": "/news/bipolar-disorder/",
       "title": "أخبار عن اضطراب ثنائي القطب (bipolar disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/entecavir/": [
@@ -1845,12 +1869,17 @@
     {
       "url": "/news/esketamine/",
       "title": "أخبار عن Esketamine",
-      "count": 34
+      "count": 43
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 34
+      "count": 43
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "أخبار عن اضطرابات القلق (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/etelcalcetide/": [
@@ -1903,14 +1932,14 @@
   ],
   "/drugs/etoricoxib/": [
     {
-      "url": "/news/etoricoxib/",
-      "title": "أخبار عن Etoricoxib",
-      "count": 29
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/etoricoxib/",
+      "title": "أخبار عن Etoricoxib",
+      "count": 22
     },
     {
       "url": "/news/benign-prostatic-hyperplasia/",
@@ -1934,7 +1963,7 @@
     {
       "url": "/news/exemestane/",
       "title": "أخبار عن Exemestane",
-      "count": 37
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
@@ -2062,6 +2091,23 @@
     {
       "url": "/news/fluvastatin/",
       "title": "أخبار عن Fluvastatin",
+      "count": 1
+    }
+  ],
+  "/drugs/fluvoxamine/": [
+    {
+      "url": "/news/fluvoxamine/",
+      "title": "أخبار عن Fluvoxamine",
+      "count": 2
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "أخبار عن اضطرابات القلق (anxiety disorder)",
+      "count": 1
+    },
+    {
+      "url": "/news/narcissistic-personality-disorder/",
+      "title": "أخبار عن اضطراب الشخصية النرجسية (narcissistic personality disorder)",
       "count": 1
     }
   ],
@@ -2309,12 +2355,12 @@
     {
       "url": "/news/guanfacine/",
       "title": "أخبار عن Guanfacine",
-      "count": 18
+      "count": 21
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/hypertension/",
@@ -2500,34 +2546,39 @@
     {
       "url": "/news/imipramine/",
       "title": "أخبار عن Imipramine",
-      "count": 41
+      "count": 50
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 34
+      "count": 43
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "أخبار عن الوسواس القهري (obsessive-compulsive disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "أخبار عن اضطرابات القلق (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/inclisiran/": [
     {
-      "url": "/news/inclisiran/",
-      "title": "أخبار عن Inclisiran",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/inclisiran/",
+      "title": "أخبار عن Inclisiran",
+      "count": 20
     }
   ],
   "/drugs/iodixanol/": [
@@ -2551,12 +2602,12 @@
     {
       "url": "/news/iohexol/",
       "title": "أخبار عن Iohexol",
-      "count": 34
+      "count": 43
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 34
+      "count": 43
     }
   ],
   "/drugs/iopromide/": [
@@ -2641,14 +2692,14 @@
   ],
   "/drugs/isoflurane/": [
     {
-      "url": "/news/isoflurane/",
-      "title": "أخبار عن Isoflurane",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/isoflurane/",
+      "title": "أخبار عن Isoflurane",
+      "count": 20
     }
   ],
   "/drugs/isoleucine/": [
@@ -2684,14 +2735,14 @@
   ],
   "/drugs/lacosamide/": [
     {
-      "url": "/news/lacosamide/",
-      "title": "أخبار عن Lacosamide",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/lacosamide/",
+      "title": "أخبار عن Lacosamide",
+      "count": 20
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
@@ -2848,12 +2899,12 @@
     {
       "url": "/news/lisinopril/",
       "title": "أخبار عن Lisinopril",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن قصور القلب (heart disease)",
-      "count": 42
+      "count": 43
     }
   ],
   "/drugs/lomefloxacin/": [
@@ -2889,24 +2940,29 @@
     {
       "url": "/news/lorazepam/",
       "title": "أخبار عن Lorazepam",
-      "count": 34
+      "count": 43
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 34
+      "count": 43
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "أخبار عن اضطرابات القلق (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/lornoxicam/": [
     {
-      "url": "/news/lornoxicam/",
-      "title": "أخبار عن Lornoxicam",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/lornoxicam/",
+      "title": "أخبار عن Lornoxicam",
+      "count": 20
     }
   ],
   "/drugs/loxoprofen/": [
@@ -3087,24 +3143,24 @@
     {
       "url": "/news/midazolam/",
       "title": "أخبار عن Midazolam",
-      "count": 34
+      "count": 43
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 34
+      "count": 43
     }
   ],
   "/drugs/midodrine/": [
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/midodrine/",
       "title": "أخبار عن Midodrine",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/hypotensive-disorder/",
@@ -3133,7 +3189,7 @@
     {
       "url": "/news/minoxidil/",
       "title": "أخبار عن Minoxidil",
-      "count": 39
+      "count": 38
     },
     {
       "url": "/news/alopecia/",
@@ -3144,11 +3200,6 @@
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
       "count": 7
-    },
-    {
-      "url": "/news/pulmonary-arterial-hypertension/",
-      "title": "أخبار عن ارتفاع ضغط الشريان الرئوي (pulmonary arterial hypertension)",
-      "count": 1
     }
   ],
   "/drugs/mirtazapine/": [
@@ -3179,24 +3230,29 @@
     {
       "url": "/news/moclobemide/",
       "title": "أخبار عن Moclobemide",
-      "count": 34
+      "count": 43
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 34
+      "count": 43
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "أخبار عن اضطرابات القلق (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/morphine/": [
     {
-      "url": "/news/morphine/",
-      "title": "أخبار عن Morphine",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/morphine/",
+      "title": "أخبار عن Morphine",
+      "count": 20
     }
   ],
   "/drugs/moxifloxacin/": [
@@ -3271,14 +3327,14 @@
   ],
   "/drugs/nicergoline/": [
     {
-      "url": "/news/nicergoline/",
-      "title": "أخبار عن Nicergoline",
-      "count": 29
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/nicergoline/",
+      "title": "أخبار عن Nicergoline",
+      "count": 22
     },
     {
       "url": "/news/benign-prostatic-hyperplasia/",
@@ -3290,12 +3346,12 @@
     {
       "url": "/news/niclosamide/",
       "title": "أخبار عن Niclosamide",
-      "count": 42
+      "count": 43
     },
     {
       "url": "/news/heart-disease/",
       "title": "أخبار عن قصور القلب (heart disease)",
-      "count": 42
+      "count": 43
     }
   ],
   "/drugs/nicorandil/": [
@@ -3416,17 +3472,22 @@
     {
       "url": "/news/nortriptyline/",
       "title": "أخبار عن Nortriptyline",
-      "count": 45
+      "count": 50
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 34
+      "count": 43
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "أخبار عن اضطرابات القلق (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/ocrelizumab/": [
@@ -3515,31 +3576,36 @@
   ],
   "/drugs/parecoxib/": [
     {
-      "url": "/news/parecoxib/",
-      "title": "أخبار عن Parecoxib",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/parecoxib/",
+      "title": "أخبار عن Parecoxib",
+      "count": 20
     }
   ],
   "/drugs/paroxetine/": [
     {
       "url": "/news/paroxetine/",
       "title": "أخبار عن Paroxetine",
-      "count": 42
+      "count": 50
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 34
+      "count": 43
     },
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
       "count": 9
+    },
+    {
+      "url": "/news/anxiety-disorder/",
+      "title": "أخبار عن اضطرابات القلق (anxiety disorder)",
+      "count": 1
     }
   ],
   "/drugs/pazopanib/": [
@@ -3603,13 +3669,13 @@
   "/drugs/pimozide/": [
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/pimozide/",
       "title": "أخبار عن Pimozide",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/pioglitazone/": [
@@ -3685,13 +3751,13 @@
   "/drugs/pramipexole/": [
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/pramipexole/",
       "title": "أخبار عن Pramipexole",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
@@ -3701,14 +3767,14 @@
   ],
   "/drugs/prasugrel/": [
     {
-      "url": "/news/prasugrel/",
-      "title": "أخبار عن Prasugrel",
-      "count": 31
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/prasugrel/",
+      "title": "أخبار عن Prasugrel",
+      "count": 24
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3769,26 +3835,26 @@
   ],
   "/drugs/pregabalin/": [
     {
-      "url": "/news/pregabalin/",
-      "title": "أخبار عن Pregabalin",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/pregabalin/",
+      "title": "أخبار عن Pregabalin",
+      "count": 20
     }
   ],
   "/drugs/prilocaine/": [
     {
-      "url": "/news/prilocaine/",
-      "title": "أخبار عن Prilocaine",
-      "count": 29
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/prilocaine/",
+      "title": "أخبار عن Prilocaine",
+      "count": 22
     },
     {
       "url": "/news/neuralgia/",
@@ -3799,13 +3865,13 @@
   "/drugs/procyclidine/": [
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/procyclidine/",
       "title": "أخبار عن Procyclidine",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/propantheline/": [
@@ -4019,16 +4085,16 @@
     {
       "url": "/news/risperidone/",
       "title": "أخبار عن Risperidone",
-      "count": 10
-    },
-    {
-      "url": "/news/schizophrenia/",
-      "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 5
+      "count": 12
     },
     {
       "url": "/news/bipolar-disorder/",
       "title": "أخبار عن اضطراب ثنائي القطب (bipolar disorder)",
+      "count": 7
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "أخبار عن الفصام (schizophrenia)",
       "count": 5
     }
   ],
@@ -4075,12 +4141,12 @@
     {
       "url": "/news/ropinirole/",
       "title": "أخبار عن Ropinirole",
-      "count": 11
+      "count": 14
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/schizophrenia/",
@@ -4115,13 +4181,13 @@
   "/drugs/rotigotine/": [
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/rotigotine/",
       "title": "أخبار عن Rotigotine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/schizophrenia/",
@@ -4201,14 +4267,14 @@
   ],
   "/drugs/selpercatinib/": [
     {
-      "url": "/news/selpercatinib/",
-      "title": "أخبار عن Selpercatinib",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/selpercatinib/",
+      "title": "أخبار عن Selpercatinib",
+      "count": 20
     }
   ],
   "/drugs/sennosides/": [
@@ -4235,16 +4301,28 @@
       "count": 6
     }
   ],
-  "/drugs/sevoflurane/": [
+  "/drugs/sertraline/": [
     {
-      "url": "/news/sevoflurane/",
-      "title": "أخبار عن Sevoflurane",
-      "count": 29
+      "url": "/news/sertraline/",
+      "title": "أخبار عن Sertraline",
+      "count": 1
     },
+    {
+      "url": "/news/narcissistic-personality-disorder/",
+      "title": "أخبار عن اضطراب الشخصية النرجسية (narcissistic personality disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/sevoflurane/": [
     {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/sevoflurane/",
+      "title": "أخبار عن Sevoflurane",
+      "count": 22
     },
     {
       "url": "/news/fibromyalgia/",
@@ -4300,14 +4378,14 @@
   ],
   "/drugs/siponimod/": [
     {
-      "url": "/news/siponimod/",
-      "title": "أخبار عن Siponimod",
-      "count": 30
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/siponimod/",
+      "title": "أخبار عن Siponimod",
+      "count": 23
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4553,7 +4631,7 @@
     {
       "url": "/news/thiopental/",
       "title": "أخبار عن Thiopental",
-      "count": 37
+      "count": 30
     },
     {
       "url": "/news/migraine-disorder/",
@@ -4693,26 +4771,26 @@
   ],
   "/drugs/triclocarban/": [
     {
-      "url": "/news/triclocarban/",
-      "title": "أخبار عن Triclocarban",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/triclocarban/",
+      "title": "أخبار عن Triclocarban",
+      "count": 20
     }
   ],
   "/drugs/trifluoperazine/": [
     {
       "url": "/news/trifluoperazine/",
       "title": "أخبار عن Trifluoperazine",
-      "count": 39
+      "count": 48
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 34
+      "count": 43
     },
     {
       "url": "/news/schizophrenia/",
@@ -4723,13 +4801,13 @@
   "/drugs/trihexyphenidyl/": [
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
-      "title": "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)",
-      "count": 11
+      "title": "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)",
+      "count": 14
     },
     {
       "url": "/news/trihexyphenidyl/",
       "title": "أخبار عن Trihexyphenidyl",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/trimebutine/": [
@@ -4758,14 +4836,14 @@
   ],
   "/drugs/tropisetron/": [
     {
-      "url": "/news/tropisetron/",
-      "title": "أخبار عن Tropisetron",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/tropisetron/",
+      "title": "أخبار عن Tropisetron",
+      "count": 20
     }
   ],
   "/drugs/tubocurarine/": [
@@ -4811,14 +4889,14 @@
   ],
   "/drugs/urofollitropin/": [
     {
-      "url": "/news/urofollitropin/",
-      "title": "أخبار عن Urofollitropin",
-      "count": 27
-    },
-    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 27
+    },
+    {
+      "url": "/news/urofollitropin/",
+      "title": "أخبار عن Urofollitropin",
+      "count": 20
     }
   ],
   "/drugs/ustekinumab/": [

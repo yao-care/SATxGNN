@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن سرطان (cancer)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن سرطان (cancer). 50 خبرًا، 17 من الأدوية ذات الصلة."
+description: "أخبار صحية عن سرطان (cancer). 50 خبرًا، 21 من الأدوية ذات الصلة."
 permalink: /news/cancer/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن سرطان (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان (cancer)؟">
-يوجد حاليًا <strong>50 خبرًا</strong> عن <strong>سرطان (cancer)</strong> و17 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>50 خبرًا</strong> عن <strong>سرطان (cancer)</strong> و21 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

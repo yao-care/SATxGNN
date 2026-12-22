@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Bosentan. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Bosentan؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Bosentan</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Bosentan</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (12)
 
 ### [لمرضى النقرس.. الممنوع والمسموح به من الطعام لصحة أفضل](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pUHUwcC1aTlpMeU1BNzRQOVUzRlkzZ3lfT09RXzU2MHd6a25sSER1cWM5eUdKSWQ5d3VTVHZNR2lzOG1wQ1hV?oc=5)
 
@@ -149,16 +149,6 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
 
 المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
-
----
-
-### [ستيفل تبدأ تغطية سهم Alaunos Therapeutics بتوصية "شراء" على خلفية آفاق خط أنابيب ارتفاع ضغط الشريان الرئوي](https://news.google.com/rss/articles/CBMidEFVX3lxTE1KcmNGMTE3aFpoTzZ5Wk84TmR2R1RNbmFnLXlVR0h6V1ZKM0ZBc203LV9SWmk1RnN2dTJoMmpuSVNfdm53dU1QeDRkQjR1TVRsV0xwZGpmc2Z6aTVOYUh1aWp6a1JHSXVxanJ4VW1tTHhvOEIz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ارتفاع ضغط الشريان الرئوي</span>
-
-<span class="news-basis">الصلة: “ارتفاع ضغط الشريان الرئوي” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Investing.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE1KcmNGMTE3aFpoTzZ5Wk84TmR2R1RNbmFnLXlVR0h6V1ZKM0ZBc203LV9SWmk1RnN2dTJoMmpuSVNfdm53dU1QeDRkQjR1TVRsV0xwZGpmc2Z6aTVOYUh1aWp6a1JHSXVxanJ4VW1tTHhvOEIz?oc=5)
 
 ---
 

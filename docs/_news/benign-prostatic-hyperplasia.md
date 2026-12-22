@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن تضخم البروستاتا (benign prostatic hyperplasia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تضخم البروستاتا (benign prostatic hyperplasia). 6 خبرًا، 6 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تضخم البروستاتا (benign prostatic hyperplasia). 6 خبرًا، 8 من الأدوية ذات الصلة."
 permalink: /news/benign-prostatic-hyperplasia/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن تضخم البروستاتا (benign prostatic hyperplasia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ تضخم البروستاتا (benign prostatic hyperplasia)؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>تضخم البروستاتا (benign prostatic hyperplasia)</strong> و6 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>تضخم البروستاتا (benign prostatic hyperplasia)</strong> و8 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

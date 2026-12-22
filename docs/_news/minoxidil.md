@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Minoxidil؟">
-يوجد حاليًا <strong>39 خبرًا</strong> عن <strong>Minoxidil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>38 خبرًا</strong> عن <strong>Minoxidil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ last_modified_at: 2026-12-22
 <li>نقص الشعر الخلقي المصحوب بالميليا (congenital hypotrichosis milia)</li>
 <li>diffuse alopecia areata</li>
 <li>pseudopelade of Brocq</li>
-<li class="indication-matched">pulmonary arterial hypertension<span class="indication-tag">📰 ارتفاع ضغط الشريان الرئوي</span></li>
+<li>pulmonary arterial hypertension</li>
 <li>pulmonary arteriovenous malformation (disease)</li>
 <li>pulmonary arterial hypertension associated with congenital heart disease</li>
 <li>الزرق الوراثي الأولي (primary hereditary glaucoma)</li>
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/minoxidil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (39)
+## أخبار ذات صلة (38)
 
 ### [الولايات المتحدة تعتمد دواء جديدا لعلاج ارتفاع ضغط الدم غير المنضبط - قناة المملكة](https://news.google.com/rss/articles/CBMinARBVV95cUxQYXhEcElNZGEwemZnZ0h0S3lJS0h6X1RjUXJOS1kySkJHLXRDeFNMeE0wckFUcWc2bGpiWXpQRUNmMGg3SjNSZjZ2VHNTMEh6WjFNY3F5NnlzdFp0QXJ0Wm9NZUpsQnp4VnFrdkZWLWJnQWM4TWUxZzFtQzRKa2N3ZUNRdmQ5eHo5YUJkU1JpXzJhMkpSZGJzUDNmR3Z4NmdsVGN6SWx6TEx0elFZS3VrY1lJR0ZoY2dFaVR1OXd1cU1EaHpkcW5ObTRZZDBzeVdWUXEwbnhacmhUd2FNWGlBOGdFTTlaLWtrNEtwa0ZYUUpaYmk1azFlUjJXdzRJbW80XzBWN2FMQ2lsLVl5dUlmMExhVC1GamZ2SWVxcFJuYU8yOUtjT0xTVzhOUTRydGxWYUkxU2FlSm9POG5pdjRlLWdONG5JMlZyYzNpMk9VcFZlSW9vLWhjcElfWUM1MnU4Z2U4bWVLUHp0dG9jVUdTeXJXdGVIb0R5WmtUdzV4UUttTjBDWGFnZDl3U3B3Qm5xbTFmZ2FLcnZ3TG4wVVQwYk5DOUtDQlVaMmhQVVJWbWs0N0hUckJib3piaXV6eVFsSGo3OHMwR2RVd3dHcWg0YVJqWmFZY25xbURENUVHQV9neElEQlR4WU9EZlpKLXBVbmdtd3AtQWVRcFl6VlZlM2RtOUZrTWVFdzkyNWZVQlFyVlQ2SEZ0M05vaFQ?oc=5)
 
@@ -401,16 +401,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “الصلع” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [العالم 24](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hbkFHTUtISzFIcHhYMmJGUFg5TUJBUnZfbThKUjYyclg3S3F5UFpiZWVlTzIzSEZGTnFZNjJjRHdKNUlpZlNaXw?oc=5)
-
----
-
-### [ستيفل تبدأ تغطية سهم Alaunos Therapeutics بتوصية "شراء" على خلفية آفاق خط أنابيب ارتفاع ضغط الشريان الرئوي](https://news.google.com/rss/articles/CBMidEFVX3lxTE1KcmNGMTE3aFpoTzZ5Wk84TmR2R1RNbmFnLXlVR0h6V1ZKM0ZBc203LV9SWmk1RnN2dTJoMmpuSVNfdm53dU1QeDRkQjR1TVRsV0xwZGpmc2Z6aTVOYUh1aWp6a1JHSXVxanJ4VW1tTHhvOEIz?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ارتفاع ضغط الشريان الرئوي</span>
-
-<span class="news-basis">الصلة: “ارتفاع ضغط الشريان الرئوي” → داعي الاستعمال المتوقع «pulmonary arterial hypertension» (L5)</span>
-
-المصدر: [Investing.com](https://news.google.com/rss/articles/CBMidEFVX3lxTE1KcmNGMTE3aFpoTzZ5Wk84TmR2R1RNbmFnLXlVR0h6V1ZKM0ZBc203LV9SWmk1RnN2dTJoMmpuSVNfdm53dU1QeDRkQjR1TVRsV0xwZGpmc2Z6aTVOYUh1aWp6a1JHSXVxanJ4VW1tTHhvOEIz?oc=5)
 
 ---
 

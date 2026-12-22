@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن القلق (anxiety)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن القلق (anxiety). 34 خبرًا، 11 من الأدوية ذات الصلة."
+description: "أخبار صحية عن القلق (anxiety). 43 خبرًا، 11 من الأدوية ذات الصلة."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ القلق (anxiety)؟">
-يوجد حاليًا <strong>34 خبرًا</strong> عن <strong>القلق (anxiety)</strong> و11 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>43 خبرًا</strong> عن <strong>القلق (anxiety)</strong> و11 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (34)
+## أخبار ذات صلة (43)
+
+### [470 مليون شخص حول العالم يعانون اضطرابات القلق وسط مؤشّرات مقلقة في العراق](https://news.google.com/rss/articles/CBMi5wJBVV95cUxPTGtEVkQ1NUF3ZGFMalFHcXRpYTlPcWczcVBoeE4zcUJsdWtERmczUmFSRkRCSnFzdG4yMEZTRXgzSHZuR1BycHhWY1dvcm41UE1LNHFpSlVDb1A0NG80Ul8xQTl4OG8xa1FTWUQzekdvbEhpUmJBRElrUG9NU0VrRHZOenl1NUwxNEFXbkhTRUFROTVPQVFCTFl4djBoX1JaTDNhSmpzRUx4ZXB5SW1hT3B5SkdQNXBZdVZlczZ5TTdRMllNNGpPczY0TW5RMWxJUXB5TU1ST3VBWDAtUTVFR3NtazhWcDF2aERab1Q5MW9TTEdEQ1RKU0F3WHc5TW00NEYwV2ZRUklDT3J4WDVHVWE5WFVWNU1zVXlfaHZ3UlFPdDdVLVp5YkppSWlqYmtvVGltcEViMFItWDV5dlpnOFJMR2lkMHBfYkJqeFJ6ZTNOaU9Ldm41OEY1Q3Z5cFZkYXJzaGZzQQ?oc=5)
+
+2026-12-22
+
+المصدر: [ShiaWaves](https://news.google.com/rss/articles/CBMi5wJBVV95cUxPTGtEVkQ1NUF3ZGFMalFHcXRpYTlPcWczcVBoeE4zcUJsdWtERmczUmFSRkRCSnFzdG4yMEZTRXgzSHZuR1BycHhWY1dvcm41UE1LNHFpSlVDb1A0NG80Ul8xQTl4OG8xa1FTWUQzekdvbEhpUmJBRElrUG9NU0VrRHZOenl1NUwxNEFXbkhTRUFROTVPQVFCTFl4djBoX1JaTDNhSmpzRUx4ZXB5SW1hT3B5SkdQNXBZdVZlczZ5TTdRMllNNGpPczY0TW5RMWxJUXB5TU1ST3VBWDAtUTVFR3NtazhWcDF2aERab1Q5MW9TTEdEQ1RKU0F3WHc5TW00NEYwV2ZRUklDT3J4WDVHVWE5WFVWNU1zVXlfaHZ3UlFPdDdVLVp5YkppSWlqYmtvVGltcEViMFItWDV5dlpnOFJMR2lkMHBfYkJqeFJ6ZTNOaU9Ldm41OEY1Q3Z5cFZkYXJzaGZzQQ?oc=5)
+
+---
 
 ### [دراسة تربط الاستهلاك المتكرر لمشروبات الطاقة بأعراض القلق والاكتئاب](https://news.google.com/rss/articles/CBMisARBVV95cUxOMkRiWW8xLTlpeTNidnpDOWdzZm5ZQVpfRk9CMVdXQzhhdUVDTDczcGFGS09oc3BzcXQ4M1VXdWxmUWtnOHBfQm9lcVhpcDNjdDhvTkhRRXpTM0JlN1FlRXRnUXRXbktkcFFaWlVrSWdib2QwWVdOWkx6alFibFlDME9yRDNxZkZ0R1F4dWdBbVk3bFRxcnltdTIyYkZScGxyMmNla2MwUVUybGhiRDQtZ2Q3MWRRQ1l3b1RpNkMwOWg1STBEUWNmZF9wSGlFN1JKWUpWR0d2c3A4UjFfRThXYlFmT2JuSzB4Ry16UEJYdkNQQk1VYWNKRXl3RWc3OXp2VXRKcUVlZE9BZnpEenNYNHZ1WGYzbWVmbEQ5eGExNC1ndXU3dlVVSHh2VDRnMFIwM0pZMEUyNjBzcHBhLWdHbXhPVjFGWTNrMTRSWjVEM2VEY3NxTktJMTdBRkMtVEFqbFVLR3VuYzlmc1RDZm1ZX1dxbXNIcmNMMnZpQzFURXRkel9TZmQ2aHBaMVgxdW4xbEtzWVduS003YWtTMi1Gd1JGV3ZKNHVuLUptdldfYnBqb2FkUkpMX2VVakc1UWRxYWpEMHl6LTdXZTQ5b0hUcnA4TWc3U21sRERMNUVKdUFsLVJfUDlSSkZ2bjgtMmhhaGhsZ0NkMC03ZUNEUkRfOE5GUlViOEdpY2k0LVpLVW0yOEpId2QwelIxTlZaM3ZNOUozYVh3cHNZSnlWQWM1dQ?oc=5)
 
@@ -117,6 +125,70 @@ last_modified_at: 2026-12-22
 2026-12-20
 
 المصدر: [i24NEWS](https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDVldWlWYlp0a3d4RHFvaS1oZWJhblFIcFFwRlR3di1KYUJwQjlVWEFaOFdRNWwwektpVjdJWV92aHp6SFB6ZEJOUF9fdDJGdTBCYVppb19MamhVeDRvNExIZ19HdDBiTl8xUXRDUk95T2V2Q3picnRnY00yZjd6MkswaHhmY0treUp0VFdITGJNRl9FSnRZUG5Kcw?oc=5)
+
+---
+
+### [مركز حقوقي يحذر من ارتفاع مستويات القلق بين العراقيين - جريدة المدى](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pTUZMMkJfMHRYbWY4VGdkN2R4VHZEak1LSGp4bG5rSjhfdlMwaFphdTdIYmkyNTRLdXNKRElHcm1KczNzYXc?oc=5)
+
+2026-12-20
+
+المصدر: [جريدة المدى](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pTUZMMkJfMHRYbWY4VGdkN2R4VHZEak1LSGp4bG5rSjhfdlMwaFphdTdIYmkyNTRLdXNKRElHcm1KczNzYXc?oc=5)
+
+---
+
+### [12% من البالغين في العراق يعانون القلق الشديد.. والوسط والجنوب يسجلان النسبة الأعلى - شفقنا العربي](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YVEktMUVXcG1GSjNwTnNYZ0NXTlJTc1cxTElCRzBoWl9hMFZqNFZ3ZUtyTE9PTDRDbC1VSlpDYVNTYll3d3A3Y2RB?oc=5)
+
+2026-12-20
+
+المصدر: [شفقنا العربي](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YVEktMUVXcG1GSjNwTnNYZ0NXTlJTc1cxTElCRzBoWl9hMFZqNFZ3ZUtyTE9PTDRDbC1VSlpDYVNTYll3d3A3Y2RB?oc=5)
+
+---
+
+### [تحذير من تداعيات نفسية واجتماعية لاضطرابات القلق في العراق - شفقنا العراق](https://news.google.com/rss/articles/CBMiTEFVX3lxTE10TlRzdnV2R2RhMm5KeG8zN1I5WmVmRlBoUnlib2RLNXRaUG9FZS1Tb2lOd3c1R0JpZ3lNdzNZR1pJWDNVN0pNellqZ2s?oc=5)
+
+2026-12-20
+
+المصدر: [شفقنا العراق](https://news.google.com/rss/articles/CBMiTEFVX3lxTE10TlRzdnV2R2RhMm5KeG8zN1I5WmVmRlBoUnlib2RLNXRaUG9FZS1Tb2lOd3c1R0JpZ3lNdzNZR1pJWDNVN0pNellqZ2s?oc=5)
+
+---
+
+### [ارتفاع مستويات القلق الشديد بين البالغين إلى 14.5% في الوسط والجنوب](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FM2xnVVZQdWwxMzc2N3AyRUgyMEw2ZklLMmtMRUZKcDdQMWNfbFdfYXJrTF9UNGlTY0Q2aEVNZXFfWW56clJoeA?oc=5)
+
+2026-12-20
+
+المصدر: [RojNews.News](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FM2xnVVZQdWwxMzc2N3AyRUgyMEw2ZklLMmtMRUZKcDdQMWNfbFdfYXJrTF9UNGlTY0Q2aEVNZXFfWW56clJoeA?oc=5)
+
+---
+
+### [تقرير حقوقي يدق ناقوس الخطر: تفاقم معدلات القلق الشديد في العراق](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKSEt1TDJxVnhWbXM2bmp6bWgyckdmcjB1OC1Vb0tFQnF2RC1ualFjN1FpYXVyVkh6NGRSUEdiN3o2QzdlbnBndHA2bWZ5VV93ZU5MeDJn?oc=5)
+
+2026-12-20
+
+المصدر: [Kurdistan24](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKSEt1TDJxVnhWbXM2bmp6bWgyckdmcjB1OC1Vb0tFQnF2RC1ualFjN1FpYXVyVkh6NGRSUEdiN3o2QzdlbnBndHA2bWZ5VV93ZU5MeDJn?oc=5)
+
+---
+
+### [مركز حقوقي: “القلق الشديد” يُصيب 12% من البالغين في العراق والوسط والجنوب 14.5% - ارض اشور الاخبارية](https://news.google.com/rss/articles/CBMizwJBVV95cUxPZVpvazBESWNqUFZWaGtJdzBfOG1tcXY3S0o5LTBKZEZ0ckRjV0xYblZic3A4bGh5ZERxZFNpcXhwTnR5MUV1aUlaUVRpS2x5RGFrV1ZjUTVhcVNCMl94bV9uMXRPVDlmcjRUaE1hRGFZQS1sc1IwOFVURWFTaDlmZ21WaWVXMWFnMm5Na0xvRk0tNGFOZ1FMY1QwbzZuOEtuNU5GeU1BSUFQcnI0RUozY2NXX2tXTlB3QUJ5Y2xfX3ZVTGVjdHlIQlFTcDRDeDhIUFAzbWJnQ3BkUWN2TEJNMF94ZUR4NWJpcDdoOUszQ2tDNy1ha3ozWVNhcGluN0k2RXd1enk1MXE0MTBqWVloZDN4R0Z1R0ExRS1tTU1Ta2lvTUsxdmVjaFd3RzRzRTJGMWVqZS11TmczX0hXUmhwTVJVeW0zOEtzbGFXNWs5bw?oc=5)
+
+2026-12-20
+
+المصدر: [ارض اشور الاخبارية](https://news.google.com/rss/articles/CBMizwJBVV95cUxPZVpvazBESWNqUFZWaGtJdzBfOG1tcXY3S0o5LTBKZEZ0ckRjV0xYblZic3A4bGh5ZERxZFNpcXhwTnR5MUV1aUlaUVRpS2x5RGFrV1ZjUTVhcVNCMl94bV9uMXRPVDlmcjRUaE1hRGFZQS1sc1IwOFVURWFTaDlmZ21WaWVXMWFnMm5Na0xvRk0tNGFOZ1FMY1QwbzZuOEtuNU5GeU1BSUFQcnI0RUozY2NXX2tXTlB3QUJ5Y2xfX3ZVTGVjdHlIQlFTcDRDeDhIUFAzbWJnQ3BkUWN2TEJNMF94ZUR4NWJpcDdoOUszQ2tDNy1ha3ozWVNhcGluN0k2RXd1enk1MXE0MTBqWVloZDN4R0Z1R0ExRS1tTU1Ta2lvTUsxdmVjaFd3RzRzRTJGMWVqZS11TmczX0hXUmhwTVJVeW0zOEtzbGFXNWs5bw?oc=5)
+
+---
+
+### [مركز حقوقي: القلق الشديد يصيب 12% من البالغين في العراق - شبكة الساعة](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQWUFvNU13QWFLaV8xSi1Nd3VJaEgxM2JzZVhwVjNTRUp3S0htUlVYTkNJd1dKeThKQWs2S3lkb3NSQ0lnX1hjcUtacE56bXY5YkpGckExaWwzU3RYWUxJSWVvRkRiVG5pTDA1ZXlveVhTQ3pSVG45RVVJMnR6SFQ3LXZwZmI2NWNtV092NVVKdjZ6X01XTGtmM3FOZHJvWnBRRnZmeWNNeUhTdnNiMXlmNjZJYUhNZk5DSXhxQU9oRDRDbjlpX2M2am1aczRNVTE1UlE2N0dFdU1KMnlld2dtZEpKemcyZERlYTlKQ19FcVdLdVlrbVUyRHZKa19FRGgtdTFJVThaUXViaGNwWkhueDRyUEJQeTdMcHJWSEFBS2NMSFJ4aW91YlFwMEZIWkVxNmJ6czRiNE45ZjAwSF83bFl1WkpzSDZCWWY0cWtpVE42NUc0em9WV1JxbHRXeTczRHloaGY5ano2b1lkUm1JQ3lsXzhrQVo0TWZtZTF6R0NhWHJwWDlraExZWXBneFowQUFtQlRwLVgzbkR2a2l6WjhBOWc2LWoxWHc?oc=5)
+
+2026-12-20
+
+المصدر: [شبكة الساعة](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQWUFvNU13QWFLaV8xSi1Nd3VJaEgxM2JzZVhwVjNTRUp3S0htUlVYTkNJd1dKeThKQWs2S3lkb3NSQ0lnX1hjcUtacE56bXY5YkpGckExaWwzU3RYWUxJSWVvRkRiVG5pTDA1ZXlveVhTQ3pSVG45RVVJMnR6SFQ3LXZwZmI2NWNtV092NVVKdjZ6X01XTGtmM3FOZHJvWnBRRnZmeWNNeUhTdnNiMXlmNjZJYUhNZk5DSXhxQU9oRDRDbjlpX2M2am1aczRNVTE1UlE2N0dFdU1KMnlld2dtZEpKemcyZERlYTlKQ19FcVdLdVlrbVUyRHZKa19FRGgtdTFJVThaUXViaGNwWkhueDRyUEJQeTdMcHJWSEFBS2NMSFJ4aW91YlFwMEZIWkVxNmJ6czRiNE45ZjAwSF83bFl1WkpzSDZCWWY0cWtpVE42NUc0em9WV1JxbHRXeTczRHloaGY5ano2b1lkUm1JQ3lsXzhrQVo0TWZtZTF6R0NhWHJwWDlraExZWXBneFowQUFtQlRwLVgzbkR2a2l6WjhBOWc2LWoxWHc?oc=5)
+
+---
+
+### [470 مليون شخص حول العالم يعانون القلق والخوف المرضي.. ومؤشرات مقلقة في العراق - وكالة بغداد اليوم الاخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHZFBZV1ItX2hjRVlEbzJKU21rdGZxWnJtU3Y1OUtrVTZ4YjJ5TXFsb29xbmVPNjdOT2dyVzJlMWNGUGU0bXNXcXpmNm02cWNQeEVz?oc=5)
+
+2026-12-20
+
+المصدر: [وكالة بغداد اليوم الاخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHZFBZV1ItX2hjRVlEbzJKU21rdGZxWnJtU3Y1OUtrVTZ4YjJ5TXFsb29xbmVPNjdOT2dyVzJlMWNGUGU0bXNXcXpmNm02cWNQeEVz?oc=5)
 
 ---
 

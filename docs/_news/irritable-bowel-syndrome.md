@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن القولون العصبي (irritable bowel syndrome)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 14 خبرًا، 10 من الأدوية ذات الصلة."
+description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 14 خبرًا، 16 من الأدوية ذات الصلة."
 permalink: /news/irritable-bowel-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ القولون العصبي (irritable bowel syndrome)؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و10 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و16 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

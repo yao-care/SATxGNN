@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن عدوى فيروس نقص المناعة البشرية (hiv infectious disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن عدوى فيروس نقص المناعة البشرية (hiv infectious disease). 13 خبرًا، 40 من الأدوية ذات الصلة."
+description: "أخبار صحية عن عدوى فيروس نقص المناعة البشرية (hiv infectious disease). 13 خبرًا، 42 من الأدوية ذات الصلة."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن عدوى فيروس نقص المناعة البشرية (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ عدوى فيروس نقص المناعة البشرية (hiv infectious disease)؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>عدوى فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و40 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>عدوى فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و42 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

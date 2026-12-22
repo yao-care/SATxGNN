@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن سرطان الرئة صغير الخلايا (small cell lung carcinoma). 1 خبرًا، 6 من الأدوية ذات الصلة."
+description: "أخبار صحية عن سرطان الرئة صغير الخلايا (small cell lung carcinoma). 1 خبرًا، 8 من الأدوية ذات الصلة."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان الرئة صغير الخلايا (small cell lung carcinoma)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>سرطان الرئة صغير الخلايا (small cell lung carcinoma)</strong> و6 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>سرطان الرئة صغير الخلايا (small cell lung carcinoma)</strong> و8 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

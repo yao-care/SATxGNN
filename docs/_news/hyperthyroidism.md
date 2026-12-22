@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن فرط نشاط الغدة الدرقية (hyperthyroidism)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن فرط نشاط الغدة الدرقية (hyperthyroidism). 1 خبرًا، 7 من الأدوية ذات الصلة."
+description: "أخبار صحية عن فرط نشاط الغدة الدرقية (hyperthyroidism). 1 خبرًا، 9 من الأدوية ذات الصلة."
 permalink: /news/hyperthyroidism/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن فرط نشاط الغدة الدرقية (hyperthyroidism)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ فرط نشاط الغدة الدرقية (hyperthyroidism)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>فرط نشاط الغدة الدرقية (hyperthyroidism)</strong> و7 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>فرط نشاط الغدة الدرقية (hyperthyroidism)</strong> و9 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

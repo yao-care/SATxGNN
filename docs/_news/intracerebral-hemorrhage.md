@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن نزيف المخ (intracerebral hemorrhage)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن نزيف المخ (intracerebral hemorrhage). 11 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن نزيف المخ (intracerebral hemorrhage). 11 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن نزيف المخ (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ نزيف المخ (intracerebral hemorrhage)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>نزيف المخ (intracerebral hemorrhage)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>نزيف المخ (intracerebral hemorrhage)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

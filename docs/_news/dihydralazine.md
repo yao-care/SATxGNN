@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Dihydralazine. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/dihydralazine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Dihydralazine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Dihydralazine؟">
-يوجد حاليًا <strong>42 خبرًا</strong> عن <strong>Dihydralazine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>43 خبرًا</strong> عن <strong>Dihydralazine</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/dihydralazine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (42)
+## أخبار ذات صلة (43)
 
 ### [بنحو عُشر الثمن.. أول مثيل مصري لدواء قصور القلب](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNRGo1aFN2a25HenNrYVpXSWttaGw3VnplRnV0SXFLb3hZTlh3bHVEQ1RDNVZmenctSjhzZjFSZVJySVBBck4xaWE4NVc2aXNrY1F0SXkzTnhXUFVtZWpiZ0E3WHNGMDBYYUFVVHBvWXFsbHcyLWREWUtWX3hVd1ozTFc2NjFGTkJCV09wakdUcG1ZS3BsNkVCSXBpVi1sZXBZMjAweGw4VFZ5T2FLc3ZKS2xseVdFMDA5R2U1bmJxTmM5YzVDSzlzOS03YVlMLVI5cVpMVTFFUXpUTEhydTRNX2ZRc1FmM2pPcFZUN1dVYUpySXZCa1hRRERFdkdyLU9JelhwRkZ5WnBVaWhOTlA5UnU2emJDdGczZEd6dHlMWF9YSERRbExOcHphOVM0cHdudXlTNExZQ1p3QVg1MEgyUHNzNA?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
 
 المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPMkNXdU44V2h1a1p5ODlnNUlGNjlsQk9fUmtrZTJWbEtSd2lXd1lmRWRvTUQ0ajcyMFgwbkVFdDFkSnc3WWFTYnhyWnFfelVUUkQwdGJZLVBERnFHS1VJQURHSnU0NnRnOFNhTEhMVmhXQXdQUVEwMGZFN0V4amUya1lJWU9KXzdIc3NSOUhEZE03OFJyMDdiWjJJRE5ldERXX1h0TXJEaWM2c1JaSnhydzFaNS11RUpLYjg2Y2t2YkpZNjlseWF1YWpJb0VPeTA0S1JnbmRqeGZnX2RnY2wxTnhwVHNOeGU5REtUN0VsTFgxZDNTeWFIODB1amdKczlGU3RlUmlETFRUN1NoYnh1ZTRXSFRHWEF5QTBabFhxV21mZUt0UHE5OXhiM0o0ZW1tb2RvZlkxWUxHZHgwNmZOazRyRnpmRC1EVmxVVXNWbUJER0NfSno1MFlWQkpuOWVxQURFWjVfS2pxRlhkemVxbw?oc=5)
+
+---
+
+### [صحة وطب : تكريم الباحثين بالدراسة.. استراتيجية علاجية جديدة لعلاج قصور القلب المرتبط بالحمل - نافذة على العالم](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OZ3o5ajFpU3dtd1B1VDhmaXFFdWpZNHNmd05jNGFqTWI0UklpT0N1SWZQRGs0TVZoY1B1dzFQQ21oUnVWQUJvdDVfMmNiTFFQOVIyS0xOa9IBV0FVX3lxTE9OZ3o5ajFpU3dtd1B1VDhmaXFFdWpZNHNmd05jNGFqTWI0UklpT0N1SWZQRGs0TVZoY1B1dzFQQ21oUnVWQUJvdDVfMmNiTFFQOVIyS0xOaw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">قصور القلب</span>
+
+<span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [نافذة على العالم](https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OZ3o5ajFpU3dtd1B1VDhmaXFFdWpZNHNmd05jNGFqTWI0UklpT0N1SWZQRGs0TVZoY1B1dzFQQ21oUnVWQUJvdDVfMmNiTFFQOVIyS0xOa9IBV0FVX3lxTE9OZ3o5ajFpU3dtd1B1VDhmaXFFdWpZNHNmd05jNGFqTWI0UklpT0N1SWZQRGs0TVZoY1B1dzFQQ21oUnVWQUJvdDVfMmNiTFFQOVIyS0xOaw?oc=5)
 
 ---
 

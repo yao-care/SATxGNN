@@ -1,7 +1,1094 @@
 {
-  "generated": "2026-12-22T02:47:19.253260+00:00",
-  "count": 777,
+  "generated": "2026-12-22T10:31:27.397757+00:00",
+  "count": 794,
   "news": [
+    {
+      "id": "03fd2a47e674",
+      "title": "470 مليون شخص حول العالم يعانون اضطرابات القلق وسط مؤشّرات مقلقة في العراق",
+      "published": "2026-12-22T09:43:34+00:00",
+      "sources": [
+        {
+          "name": "ShiaWaves",
+          "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPTGtEVkQ1NUF3ZGFMalFHcXRpYTlPcWczcVBoeE4zcUJsdWtERmczUmFSRkRCSnFzdG4yMEZTRXgzSHZuR1BycHhWY1dvcm41UE1LNHFpSlVDb1A0NG80Ul8xQTl4OG8xa1FTWUQzekdvbEhpUmJBRElrUG9NU0VrRHZOenl1NUwxNEFXbkhTRUFROTVPQVFCTFl4djBoX1JaTDNhSmpzRUx4ZXB5SW1hT3B5SkdQNXBZdVZlczZ5TTdRMllNNGpPczY0TW5RMWxJUXB5TU1ST3VBWDAtUTVFR3NtazhWcDF2aERab1Q5MW9TTEdEQ1RKU0F3WHc5TW00NEYwV2ZRUklDT3J4WDVHVWE5WFVWNU1zVXlfaHZ3UlFPdDdVLVp5YkppSWlqYmtvVGltcEViMFItWDV5dlpnOFJMR2lkMHBfYkJqeFJ6ZTNOaU9Ldm41OEY1Q3Z5cFZkYXJzaGZzQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety disorder",
+          "keyword": "اضطرابات القلق",
+          "related_drugs": [
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "51ce151a398b",
+      "title": "عقار تجريبي لعلاج نقص الصفائح الدموية المناعي يخفق في تحقيق هدفه - قناة المملكة",
+      "published": "2026-12-21T20:37:10+00:00",
+      "sources": [
+        {
+          "name": "قناة المملكة",
+          "link": "https://news.google.com/rss/articles/CBMivgRBVV95cUxNeUE0YzJFZ29YYWVDVkRXY3JPb1VyOTZzejVkUG9lOWY3VWFzRTQtSlBSQXo2Wl9Wbi1ENHl6aXc2VjExb3ozM3FwSHZMWDRpNFlyekFVVXEwNWtKWjFUbktqRFZqN0hHWThYVUM4ejRTalJiU3M4VTNPOVRBUmhCS3c5dGIyRFE5RC10TTc1MjV0VjRxWWQwVE5ZaUtrMC1LdHRXVVBnclBrb2NzNHd4cUR4V2hJb0NDY3Y1cG9hZ0RtQndTdExoTWtoQ2t4aVB4RTE0TkRJZTNRcWhnb1QwWnpCRk82c2JqMFNHSzRrYTRGNXFuZGw4clhFSmhCVDdLZmQtc2l6Z2ZEREt1TEg2ZXZwUXBocjZ4YWcxTm9hZkNHeHE5TG1iMkR1OTByQl9LWTJYZzFmMEh0YXBTUDRheWl4bFRURWZZZXRCLXpkQWNBd3h2UUYwZVRYeWJiX3lyUkExM3F2WFVleGhNX24wMi1nNUdpSzFPU09mNTg4b1UzNW9BQzU1MFVsUWdNWWNOZm5WalVsZmtDeTFhMHdjYlpZa3l5azNmZ25DQ0hCUTNkNmx1b3NsRVNHREpjUXE3Y1o2U3hVaVY0QmZZTUdYQjdiOGxRMldTUExmTUgtbVdwX29WZ0hLYW0zbEhfZm9PRGtkcDdfdTd2TUxOZ2ZKZ2lVbUMzYWtuZzVVSXVZeG9xQWNwT1I1SWszcDhPUWJpdXBuLVBzdTZlSFlDcDdSc3pDUlYxWVhySWJ6dnl3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "thrombocytopenia due to immune destruction",
+          "keyword": "نقص الصفائح الدموية المناعي",
+          "related_drugs": [
+            {
+              "slug": "benralizumab",
+              "name": "Benralizumab",
+              "url": "/drugs/benralizumab/"
+            },
+            {
+              "slug": "mepolizumab",
+              "name": "Mepolizumab",
+              "url": "/drugs/mepolizumab/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "thrombocytopenia",
+          "keyword": "نقص الصفائح الدموية",
+          "related_drugs": [
+            {
+              "slug": "lomitapide",
+              "name": "Lomitapide",
+              "url": "/drugs/lomitapide/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "voxelotor",
+              "name": "Voxelotor",
+              "url": "/drugs/voxelotor/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ffe70440f5d3",
+      "title": "اضطراب ثنائي القطب (la bipolarité)... شنوة هو؟ - Mosaique FM",
+      "published": "2026-12-21T16:12:32+00:00",
+      "sources": [
+        {
+          "name": "Mosaique FM",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNczN2aXRWcXR1Q1QwMjRjc3V4X0R2N1ViTXlwUHBDNUdaQm1Ia3JqUWE3dlQ1MzZQU0NfSXJnZVBHRmdqS0VFNTBkb2tGbmlMei0xcjdwUmtIVnVTLVRVeFRMcVFoejAtd3Y4T0RRaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "اضطراب ثنائي القطب",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "enflurane",
+              "name": "Enflurane",
+              "url": "/drugs/enflurane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b47c2abd09c",
+      "title": "خبراء يدعون إلى تدريب أفضل لأطباء العموم بشأن الاضطراب ثنائي القطب - Oz Arab Media",
+      "published": "2026-12-21T14:30:41+00:00",
+      "sources": [
+        {
+          "name": "Oz Arab Media",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPMkJadXR1TVM5bG9RLXNLMlNMODRoLVcyRzNKeXVnOWJ4aXNSTXFRVERRUXNSMEloR1JLRkJPTHViZU56YUNYZHItWnhmVzY2Unh2QXhqX1dSMlpTRXBhUGFTbE52Y3JIU0wyaWpTM0o0ekJtM2RlYjctUFZWZ0V5TGZSZmo5RXBVZHRLdzl6eWNFTXV5OGVuRE1wTUYzanlqa3RkTUFXa3NWWUpmZ3BxdUtQdnFocUZ3UVYtdzFzTlBMY2k2cDZpSVBRN0JkQjZZNWJjQ1FHQm9wd3RPanVocEpEb2tyYThMSWJIS1VldkhZdlQ1NlRQcEE3YWFuMk9YMjU1alZtNWZyeHJOUng0U05HVXN4QWNOV3FMNDF5X0Q4Ni1JSGlZSWlSajhPUndqNnR5RGlhMVRybjhpUUJRbk13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "bipolar disorder",
+          "keyword": "الاضطراب ثنائي القطب",
+          "related_drugs": [
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "enflurane",
+              "name": "Enflurane",
+              "url": "/drugs/enflurane/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "17fed9003ad1",
+      "title": "لماذا يعرف دواء «فيفانس» لعلاج فرط الحركة ونقص الانتباه باسم «دواء الطلاق»؟ - بوابة أخبار اليوم الإلكترونية",
+      "published": "2026-12-21T09:54:40+00:00",
+      "sources": [
+        {
+          "name": "بوابة أخبار اليوم الإلكترونية",
+          "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQblQ2MjlZSlEtbVFyUmt0bmllTGVqOU8zbDEwZnRLMUNiUVBVSXdVNU9vQW1DYnR6Q1FFWkQtemtETHRSMEZpNjIwbWwxVDB1TzBuSV9VcXRCSUJsRzRDaHFpR1NqV2EyVUpsWVhEbFlwRjBYbzd3dnFqLVRpYjdnRmhGWHhKUUFQT3RobERxVkJZc3dFck50MUkxMmVvaWhZVUFta0JQSUFRcVFsWkNOeDc5ZXJ1MndCYl9HQ1luM1B5bXhoNmwzR2hFaHRtcWM5RThCalBxNWZoS1EtWkU0WjlYa3JwdHlUTVIzSWVzSTlPX2NhNW9OdGo5WFJJVlRTN1p0cmRBZ2pxM0tlRmRnQy1UV3poSkR6eXFVN0dzaGpCenV5aDdQem90N00td0cxUmJRVzJHYjg0eEZCV29sRkJzRktVRGFWaklIekw0WXNwUUk1WWRqQ01QcE41WkVBZHYwTWEwbDUxZDMtMkVKSw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "فرط الحركة ونقص الانتباه",
+          "related_drugs": [
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da454605cd67",
+      "title": "مركز حقوقي يحذر من ارتفاع مستويات القلق بين العراقيين - جريدة المدى",
+      "published": "2026-12-20T18:44:10+00:00",
+      "sources": [
+        {
+          "name": "جريدة المدى",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pTUZMMkJfMHRYbWY4VGdkN2R4VHZEak1LSGp4bG5rSjhfdlMwaFphdTdIYmkyNTRLdXNKRElHcm1KczNzYXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea2d99319ea2",
+      "title": "12% من البالغين في العراق يعانون القلق الشديد.. والوسط والجنوب يسجلان النسبة الأعلى - شفقنا العربي",
+      "published": "2026-12-20T18:00:31+00:00",
+      "sources": [
+        {
+          "name": "شفقنا العربي",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1YVEktMUVXcG1GSjNwTnNYZ0NXTlJTc1cxTElCRzBoWl9hMFZqNFZ3ZUtyTE9PTDRDbC1VSlpDYVNTYll3d3A3Y2RB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fcdb2f2ed90e",
+      "title": "تحذير من تداعيات نفسية واجتماعية لاضطرابات القلق في العراق - شفقنا العراق",
+      "published": "2026-12-20T15:08:22+00:00",
+      "sources": [
+        {
+          "name": "شفقنا العراق",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE10TlRzdnV2R2RhMm5KeG8zN1I5WmVmRlBoUnlib2RLNXRaUG9FZS1Tb2lOd3c1R0JpZ3lNdzNZR1pJWDNVN0pNellqZ2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b16b09f03478",
+      "title": "سارة النحاس تقترح مبادرة وطنية للكشف المبكر عن اضطراب فرط الحركة وتشتت الانتباه بالمدارس - بوابة دار المعارف",
+      "published": "2026-12-20T13:56:19+00:00",
+      "sources": [
+        {
+          "name": "بوابة دار المعارف",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZT29ZZUctV21UT3p5SUQ1Z0FxVUl4NGo5VnVaSEYwZkx0WHhjWllTZTEtT2VwTWNkQUFkaTNVdHBMYmZqbmItWnZhek9MX2xLTXc?oc=5"
+        },
+        {
+          "name": "بوابة الجمهورية",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE03ajBLWHBkbUI1Q196NExzeWJNdy1NbGd1bEtza3FmVXgyUGo0YXp1dUNlcTJ5SFpzV3pQT09nd2lLUUVyUnlrSURKaW1aSzA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "اضطراب فرط الحركة وتشتت الانتباه",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "630d85b55361",
+      "title": "النائبة سارة النحاس تقترح إجراء فحص دوري لاضطراب فرط الحركة وتشتت الانتباه بالمدارس وإعادة التقييم قبل الجامعة - تحيا مصر",
+      "published": "2026-12-20T13:42:52+00:00",
+      "sources": [
+        {
+          "name": "تحيا مصر",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE84LWVCV3JsdlVTWEZVMEd2VFZqVElZdEZqVEdHT2d3aWZpa2lURDFsSk95enJLaHFGWTdxaWNhWS1IbV9SejlLcA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "فرط الحركة وتشتت الانتباه",
+          "related_drugs": [
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "57175e841520",
+      "title": "برلمانية تطالب بحملة قومية للكشف المبكر وعلاج اضطراب فرط الحركة ونقص الانتباه - صدى البلد",
+      "published": "2026-12-20T10:29:00+00:00",
+      "sources": [
+        {
+          "name": "صدى البلد",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE05a1ppalZtTWRfWjRVMldCOEc2d3FJOTcxM25CQWRfcF9pQmdibG0tZkVVUExfQXNlWTlSZ2ZXZmFBcU5uWkFR?oc=5"
+        },
+        {
+          "name": "قناة صدى البلد",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUDM0YVg5Mzc3aDFzZFNYRGJVT2FqYmVYaUZ5cy1kWTgtVXRuMEN0Qzd0ejA2OXhDODhBZ0lpakI3VW53V3MtSFdjaEZvQlk2RzBQMXNXTUZDZk5NWlk2YTcxdW1uUkJaNXc5Y0xZRThvQWNTdHdWam5xeHhoMWdPUTFKYjhkb0RYamZZMFNwUVQ5TUpaRFp5QlA0OXZoakpZcjVvWjR1cWt2bUtDRmlPbGxMaHcxVGR3RjEwU3FzWGM1RXZKY2d4dWpiQjVQcy01WG45Qm1QVGVkQ19RZ0xaM19VU3c2bkF5TlYtclZGNHVILWkwLXJRWWxleGVONFpEU1BOVkpIcmRBSTJPamR3VFVCNm56UU16dFB5a2g5UkZjcFhJQUkxRmFlY2c1X2huZlBIZ1FEaHZOMlJHU3hWNElB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "اضطراب فرط الحركة ونقص الانتباه",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dd30860e6c92",
+      "title": "ارتفاع مستويات القلق الشديد بين البالغين إلى 14.5% في الوسط والجنوب",
+      "published": "2026-12-20T09:58:10+00:00",
+      "sources": [
+        {
+          "name": "RojNews.News",
+          "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FM2xnVVZQdWwxMzc2N3AyRUgyMEw2ZklLMmtMRUZKcDdQMWNfbFdfYXJrTF9UNGlTY0Q2aEVNZXFfWW56clJoeA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4ed42c799fcc",
+      "title": "تقرير حقوقي يدق ناقوس الخطر: تفاقم معدلات القلق الشديد في العراق",
+      "published": "2026-12-20T08:53:37+00:00",
+      "sources": [
+        {
+          "name": "Kurdistan24",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKSEt1TDJxVnhWbXM2bmp6bWgyckdmcjB1OC1Vb0tFQnF2RC1ualFjN1FpYXVyVkh6NGRSUEdiN3o2QzdlbnBndHA2bWZ5VV93ZU5MeDJn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae947f856ed9",
+      "title": "مركز حقوقي: “القلق الشديد” يُصيب 12% من البالغين في العراق والوسط والجنوب 14.5% - ارض اشور الاخبارية",
+      "published": "2026-12-20T07:44:29+00:00",
+      "sources": [
+        {
+          "name": "ارض اشور الاخبارية",
+          "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPZVpvazBESWNqUFZWaGtJdzBfOG1tcXY3S0o5LTBKZEZ0ckRjV0xYblZic3A4bGh5ZERxZFNpcXhwTnR5MUV1aUlaUVRpS2x5RGFrV1ZjUTVhcVNCMl94bV9uMXRPVDlmcjRUaE1hRGFZQS1sc1IwOFVURWFTaDlmZ21WaWVXMWFnMm5Na0xvRk0tNGFOZ1FMY1QwbzZuOEtuNU5GeU1BSUFQcnI0RUozY2NXX2tXTlB3QUJ5Y2xfX3ZVTGVjdHlIQlFTcDRDeDhIUFAzbWJnQ3BkUWN2TEJNMF94ZUR4NWJpcDdoOUszQ2tDNy1ha3ozWVNhcGluN0k2RXd1enk1MXE0MTBqWVloZDN4R0Z1R0ExRS1tTU1Ta2lvTUsxdmVjaFd3RzRzRTJGMWVqZS11TmczX0hXUmhwTVJVeW0zOEtzbGFXNWs5bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3b1eddf7d8bc",
+      "title": "مركز حقوقي: القلق الشديد يصيب 12% من البالغين في العراق - شبكة الساعة",
+      "published": "2026-12-20T07:41:19+00:00",
+      "sources": [
+        {
+          "name": "شبكة الساعة",
+          "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQWUFvNU13QWFLaV8xSi1Nd3VJaEgxM2JzZVhwVjNTRUp3S0htUlVYTkNJd1dKeThKQWs2S3lkb3NSQ0lnX1hjcUtacE56bXY5YkpGckExaWwzU3RYWUxJSWVvRkRiVG5pTDA1ZXlveVhTQ3pSVG45RVVJMnR6SFQ3LXZwZmI2NWNtV092NVVKdjZ6X01XTGtmM3FOZHJvWnBRRnZmeWNNeUhTdnNiMXlmNjZJYUhNZk5DSXhxQU9oRDRDbjlpX2M2am1aczRNVTE1UlE2N0dFdU1KMnlld2dtZEpKemcyZERlYTlKQ19FcVdLdVlrbVUyRHZKa19FRGgtdTFJVThaUXViaGNwWkhueDRyUEJQeTdMcHJWSEFBS2NMSFJ4aW91YlFwMEZIWkVxNmJ6czRiNE45ZjAwSF83bFl1WkpzSDZCWWY0cWtpVE42NUc0em9WV1JxbHRXeTczRHloaGY5ano2b1lkUm1JQ3lsXzhrQVo0TWZtZTF6R0NhWHJwWDlraExZWXBneFowQUFtQlRwLVgzbkR2a2l6WjhBOWc2LWoxWHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22aa0825ba8b",
+      "title": "470 مليون شخص حول العالم يعانون القلق والخوف المرضي.. ومؤشرات مقلقة في العراق - وكالة بغداد اليوم الاخبارية",
+      "published": "2026-12-20T07:26:00+00:00",
+      "sources": [
+        {
+          "name": "وكالة بغداد اليوم الاخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHZFBZV1ItX2hjRVlEbzJKU21rdGZxWnJtU3Y1OUtrVTZ4YjJ5TXFsb29xbmVPNjdOT2dyVzJlMWNGUGU0bXNXcXpmNm02cWNQeEVz?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anxiety",
+          "keyword": "القلق",
+          "related_drugs": [
+            {
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "621e4b73e80f",
+      "title": "طبيب يحذر من 5 أعضاء حيوية يهددها السكري غير المنضبط.. تعرف عليها - إقرأ نيوز",
+      "published": "2026-12-20T03:15:08+00:00",
+      "sources": [
+        {
+          "name": "إقرأ نيوز",
+          "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNUlkwc3RjRGRXVEFJbGtHQ3YxWlJZb3pWcUVGZ2d6aFdTOU5lR1RVN3d6VnIyWGxpMEdPbVpxdEUtMzhxNGY3Qm1PMjlqWktOLXk3VC1DNXNReldObEZSVTFSS0VxWFJUQWh4OS1kSlk5NWh2eVYzSE02THc4OWwtN2FYUk5lTEtjVWJpTXVuN0tuMUFXcTJqSkRoLTdZRzdBTFB5MUg3amJKR1pjSFZXUjBZZXh1WXVRaVNSRmxUWFpabFRwbTNqUE1sT3NLVnlocktCTTJOdDd5Zy1GRkd0NHUza3NDSXZ6TVBpbTIyVE5yWnpnLURfZFh1SDRmSGNHdHoyYXYtTlYwWjRrYTBuY0V0eXhSRldUbXo2bm9KeUljeWo0REpoUUk2VW1oYi1LWjZxaXVVbnZBMkUxcVpLS3hIdUZ3bzljdUpqa2hWMFU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ff1e905fcbd6",
+      "title": "صحة وطب : تكريم الباحثين بالدراسة.. استراتيجية علاجية جديدة لعلاج قصور القلب المرتبط بالحمل - نافذة على العالم",
+      "published": "2026-12-19T21:50:44+00:00",
+      "sources": [
+        {
+          "name": "نافذة على العالم",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9OZ3o5ajFpU3dtd1B1VDhmaXFFdWpZNHNmd05jNGFqTWI0UklpT0N1SWZQRGs0TVZoY1B1dzFQQ21oUnVWQUJvdDVfMmNiTFFQOVIyS0xOa9IBV0FVX3lxTE9OZ3o5ajFpU3dtd1B1VDhmaXFFdWpZNHNmd05jNGFqTWI0UklpT0N1SWZQRGs0TVZoY1B1dzFQQ21oUnVWQUJvdDVfMmNiTFFQOVIyS0xOaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "قصور القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59bc12a86126",
+      "title": "ولاء حسني: اضطراب فرط الحركة وتشتت الانتباه يؤثر على التحكم في السلوك والوظائف التنفيذية - جريدة الدستور",
+      "published": "2026-12-19T21:39:16+00:00",
+      "sources": [
+        {
+          "name": "جريدة الدستور",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOVJVVDFuNFkwR0pYQk9FYTJIekUtWWFnTHh4cTRjRGl1anlvdTFjWmUwck1IVEt1a0dMM0RTLXFXYzQ1?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "اضطراب فرط الحركة وتشتت الانتباه",
+          "related_drugs": [
+            {
+              "slug": "baclofen",
+              "name": "Baclofen",
+              "url": "/drugs/baclofen/"
+            },
+            {
+              "slug": "biperiden",
+              "name": "Biperiden",
+              "url": "/drugs/biperiden/"
+            },
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "clomipramine",
+              "name": "Clomipramine",
+              "url": "/drugs/clomipramine/"
+            },
+            {
+              "slug": "clozapine",
+              "name": "Clozapine",
+              "url": "/drugs/clozapine/"
+            },
+            {
+              "slug": "diazepam",
+              "name": "Diazepam",
+              "url": "/drugs/diazepam/"
+            },
+            {
+              "slug": "droperidol",
+              "name": "Droperidol",
+              "url": "/drugs/droperidol/"
+            },
+            {
+              "slug": "imipramine",
+              "name": "Imipramine",
+              "url": "/drugs/imipramine/"
+            },
+            {
+              "slug": "midodrine",
+              "name": "Midodrine",
+              "url": "/drugs/midodrine/"
+            },
+            {
+              "slug": "nortriptyline",
+              "name": "Nortriptyline",
+              "url": "/drugs/nortriptyline/"
+            },
+            {
+              "slug": "pimozide",
+              "name": "Pimozide",
+              "url": "/drugs/pimozide/"
+            },
+            {
+              "slug": "pramipexole",
+              "name": "Pramipexole",
+              "url": "/drugs/pramipexole/"
+            },
+            {
+              "slug": "procyclidine",
+              "name": "Procyclidine",
+              "url": "/drugs/procyclidine/"
+            },
+            {
+              "slug": "ropinirole",
+              "name": "Ropinirole",
+              "url": "/drugs/ropinirole/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "trihexyphenidyl",
+              "name": "Trihexyphenidyl",
+              "url": "/drugs/trihexyphenidyl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ea84cd026cd9",
+      "title": "ALIVE ٢٠٢٦ رودولف رزق - اضطراب الشخصية النرجسية عند الرجل - MTV Lebanon",
+      "published": "2026-12-19T21:03:09+00:00",
+      "sources": [
+        {
+          "name": "MTV Lebanon",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1heTFrN19vQ0N4RVZVTy1XOTQ1TDRTU1dCbjdSMlBnaG54Zmh4M2F1aU1IeWdOcExDOEZJa1RrY1FSU2ZuMzVydk5Td2lpbm50ZlRtMTlGMVVhd3J5dl9zcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "narcissistic personality disorder",
+          "keyword": "اضطراب الشخصية النرجسية",
+          "related_drugs": [
+            {
+              "slug": "fluvoxamine",
+              "name": "Fluvoxamine",
+              "url": "/drugs/fluvoxamine/"
+            },
+            {
+              "slug": "sertraline",
+              "name": "Sertraline",
+              "url": "/drugs/sertraline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dda7f2ecbc04",
+      "title": "د. أسامة حمدي يكشف 10 تطورات علمية واعدة في علاج مرض السكري في 2026",
+      "published": "2026-12-19T10:24:00+00:00",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxPYnNUQ0FxNkR0Z3ppZl9BWEhHS1hXY3RkSVF2MTlQc0pVMklPRHdKbXdQVjNOdkluSEdDX2xkWmNhWjJvcDRSMVUwbUxKT09sM0pXNDdFUmtVdkNzalkzWVNmWkZEY2Z0ZWFkTm05VGNmQXhVV2lKVHQ4V0hBT3ZWS1Nxc0RSNWR5dmZUTDBkR2ZGaVFmR1pzV3lqMEhGVVEyeFZpMWZuTV83ZUlHTjFobm8tQVZIZmhlR19OQ1pMdWU4Zy03OGtpRjFWTktkVnBGRDVhbVhvcnNOSEFXX1Q0TXZJSWg5XzRnelItRlFPcWdhc1RNdy0xNG9vckNPVmxHUUJCTTZyU1poNDM2eWdSZ00xMmlja1YySjJvNTF2SUkxYTM0VWJ6blp1UEd3WUV3V1AycUc3NlpxdTlYOU5yaDN4WXdVUi1nb1dreS1ZZTZxUlhRSVdjN3pQaEV3ajNUM0lMTEVzT1lOQWhYRzllVWhCMEhXbTIwUGZhcS13TkJidWZvRkR5NjVFWWRDYktsY1VaOUxHbXYxN3dDREdpV2RTTU90TlAyd0pZcDd0TzNCY3RCa0tkbXE3UXd6OHFtU0FoU0hTMlNSWm9VM1lYMFNVZUpNdE9FMmdSYmhEUUtSaDdJOVc5TTdFQlJwQWZzbEFRVFJ0ZllVaG1JYVJkUTJJMjBKblZxZzBRNGdoRFE2M2tJSXo3RGVQZDB6Wlp0bXfSAacEQVVfeXFMT24yeFAwQmcyN3lBakJES0ZnYlgzRkt3SmJDRnFVeVF6V3gweDhCZEVUbjFOVmNtUVVERWkxNHdBQzhrRUQxYnd2X2FpSkdFdHBmMVMtWW5PSHFpcDV1bkZHdS0wb3UxZ0VMQjRVY3lXS1M3bUhINmdSUU9pcTZqTzF2TlROTjhQNDJyV2hYdHdXZjhNdF8xUldxRkJiRU5NU3hhX0V2OFZYZ3lUXzNaRTZpY3RnQ1dlRGJVOHhIcGlod3hSVVdkaGdSdG5rc0VoXy1HTlVWOERKMWgxSmxLZGIwSk1KTWRIeU9Ock1CUl92V1hxQ2VDWG5yMUVydmpuVno0c3h4UlQ5ZnU1blprcWVNT1hGdjU5MzJ6cjdRUms5STVTdDk4WUFyZjhDc0VWb2JpRU5xVTU2WnhtUXpJNlpzbkZOZm9sTldqQzVRWElRVHFlUnJYakM3bDRhZGZtaE1XQzBzN19pMDVfMWVZc3hIck9rSXBscHJoQzdxa0hud0pPS2VkX2RJUzFaRTZfdzdhRGVxUDc5dGVjWlQtWlQyX1ItUzdiMy1sSGRZN2ROT1RSbG4ybEJkQVhkN1BnMk9NMkdfbDRBU3UwUU9ORHJ5V3U5LVJ4RUd2UWg5QkZNUnNpZ1hLdXBiQWpGM1JkM0pocHBLM1gxeGhYbHBzcm84LVlGQnNTYzMtX3Rka2RweE1IZ2hMVWttNEZsZHJ1OWxLT0xteFE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ade086046cae",
+      "title": "بالذكاء الاصطناعي.. رمد المنصورة أول مستشفى يبدأ الكشف المبكر عن الجلوكوما واعتلال الشبكية السكري - بوابة الغد",
+      "published": "2026-12-19T08:28:47+00:00",
+      "sources": [
+        {
+          "name": "بوابة الغد",
+          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1pTXpyUXA5dUU5d1lHejZ2YWV5Q2hrcUtkTW5WakhOS3hfNWVNLThrYkNHa2Zod0Fac2VTRWtBM2s?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "glaucoma",
+          "keyword": "الجلوكوما",
+          "related_drugs": [
+            {
+              "slug": "cabergoline",
+              "name": "Cabergoline",
+              "url": "/drugs/cabergoline/"
+            },
+            {
+              "slug": "rivastigmine",
+              "name": "Rivastigmine",
+              "url": "/drugs/rivastigmine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fb2cc1e4e697",
+      "title": "للكشف المبكر عن أمراض العيون.. مستشفى رمد المنصورة يبدأ استخدام الذكاء الاصطناعي - بوابة دار المعارف",
+      "published": "2026-12-19T07:00:34+00:00",
+      "sources": [
+        {
+          "name": "بوابة دار المعارف",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaUVA3TGNUSXo4NnBmV01wd3JGVEVkY09WanRFckxiYWZvcmVDN0t5THpXMkc2cFNuMzZ5SGhEaWtJR0R4dy0zMEEyMnpkUGdjZHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "أمراض العيون",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b22558fce53b",
+      "title": "مستشفى رمد المنصورة يبدأ استخدام الذكاء الاصطناعي للكشف المبكر عن أمراض العيون - بوابة الأهرام",
+      "published": "2026-12-18T20:55:00+00:00",
+      "sources": [
+        {
+          "name": "بوابة الأهرام",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BNlE1M1JKNi1ONnZwS2k3V3dOeEF4Q2YzY2pqUENOY1pkU0ZlZWFSS1dNREVTdnBVVTZlcWRaNFppeFZVZWttTGZfZ0hGb2tPVF9oc3RB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "أمراض العيون",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f656952f5e4",
+      "title": "دراسة تكشف تراجع سن تشخيص السكري 5 سنوات",
+      "published": "2026-12-18T12:26:00+00:00",
+      "sources": [
+        {
+          "name": "عكاظ",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SaEExQkVqSHhqTTY0NWtCM3NsNllLTjM1Um5uLVlib0tjMWh4ZDkwZHUwR1N5cUJRTDVxX2hsd3pqTkZNYXlrZ0EwMjZjazhoSFpMYdIBVEFVX3lxTE5SR29YMzBrYWNwQ1RzbXNyZE01T0VsbzBxb1F0RGRzTy0zQmtMcmpEREpwejNxY0JxY1puVzZLdzBsOW51NkZtT1d4Y3pSamdTQUxnSQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "159a5b6994d8",
+      "title": "السكري وتأثيره على العيون- طبيب يجيب: هل يسبب العمى؟",
+      "published": "2026-12-16T15:30:00+00:00",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPYkJrRGxwd05nMUctQXVlMmR0VWkyTWdCRWh4MHJZOEJHVnNvSmJ6UkpSZkE1ZjdPWW1WSmFKeWxpN2pYSmthS0M5VXJKVy1sVGVTdWdZN0dzLWc0ZlA3Unlkc3ZLQTNUbGZJUkJhZE5YTjJaUHNQNTgxV3dfazcyUl85Q0ctQ1AtSXREdHNZZjJmZlFzdWhKQ3k3WnVFSHpoWmduVDliUGRBSVhlZDNxM0szTmhhM0xwQXI0ek1MY09FbDRHbU9GWnBFX0xKY0hlZWZRaXpLZ2RMWm41ckFrVVMyZ1ljOXJETEdtWGlZZXdYeHdXU2FodkJGaGU4MW5ha290bXIyNVBzenlrVkJkMnVkS1FqZ0RtdVdYVVd4N2tGa3lfTTA2bHQwdVBtTVNXMTZsZ2g4MHlXSnlJemV0YkJEVjJJUDVtd0RtcTk4UlVQYVdnRFZ2dHRCLXdIUExQdWo1c1l1RThYYVAtMTBYMmF1NHg1YW93Q3NfRnpRNWstN2laQ3dpX1Y1UnR4eDBtMXhJc3o4bGJINUkwMzd3WFdFeWowQnpQZTB5cEV0R29ZYXkxLUJZRkFUa01ueE9uZGdEdm8xdWVpLWJpX2FYdURTOHlfcEtTQ0RxVdIB4gNBVV95cUxQRFdCVlM2Yk1ESHlfQ0tmNll0cGRLMXNYVGdPcWVSNkJaNlF1clg4NUg5cFlhV1F0RXRwX1UwWWh1MWY3OUp0M0FrdlMyQU9uVHN2a2lHRWpBRGhqNUw1TXktdzlhbWR3MFBxV3J4aE02QVZEWVdvVG4wXzdfekxGclhxaGl4QjZ1bGVHbWhtVzNKYVN3R2ZmTXBPRjB6RHp0YWVXbGlRQ0o2ZW1XejY4NHpGNW1OYXVsV1VQTHBJem41M1kzWmRtZnJTWVl6Mm9mYXJ4NDFPWEM2U2Vud2hzSFc5SV8taE1EaXJfaWNFdTc5TUxMT3doeDJndzJGVzYyMV9qbkZ6UEppWVVrVlVSQUo3S0szLVNfQlk4c3JLNmpxUVpTM1EwV0x4V044NEVZYkJ3QlR5QXZMV2YtUlpRMjhqYnhPVDE4Z3lNa1lfaXNTSkpraFNzUm5QMnM4TFdMMGZJenk5VG10Y1h2bFpCUkI1T0dyUmswcTF1WE01MU1CcEZ2bnZ1eklVX1FKN1ZPN09zb2piNlJmSUJHNnZNREtnSGVjY24tanVtXzVPZXdzNFlobDhXQjY1Y0s5MEFQazFMVzB2dC1kWHpWV1kxRzJ1T0FVUXRKdE1nOG1MbE5Jdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f199c9bdd7dc",
+      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
+      "published": "2026-12-16T14:41:28+00:00",
+      "sources": [
+        {
+          "name": "France 24",
+          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "c7c9e0c03359",
+      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
+      "published": "2026-12-15T11:34:00+00:00",
+      "sources": [
+        {
+          "name": "العربية",
+          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "d979e1962ceb",
+      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
+      "published": "2026-11-30T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "الشرق",
+          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "fada74e0cd59",
       "title": "دراسة تربط الاستهلاك المتكرر لمشروبات الطاقة بأعراض القلق والاكتئاب",
@@ -55,58 +1142,6 @@
           "name": "common cold",
           "keyword": "البرد",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "51ce151a398b",
-      "title": "عقار تجريبي لعلاج نقص الصفائح الدموية المناعي يخفق في تحقيق هدفه - قناة المملكة",
-      "published": "2026-12-21T20:37:10+00:00",
-      "sources": [
-        {
-          "name": "قناة المملكة",
-          "link": "https://news.google.com/rss/articles/CBMivgRBVV95cUxNeUE0YzJFZ29YYWVDVkRXY3JPb1VyOTZzejVkUG9lOWY3VWFzRTQtSlBSQXo2Wl9Wbi1ENHl6aXc2VjExb3ozM3FwSHZMWDRpNFlyekFVVXEwNWtKWjFUbktqRFZqN0hHWThYVUM4ejRTalJiU3M4VTNPOVRBUmhCS3c5dGIyRFE5RC10TTc1MjV0VjRxWWQwVE5ZaUtrMC1LdHRXVVBnclBrb2NzNHd4cUR4V2hJb0NDY3Y1cG9hZ0RtQndTdExoTWtoQ2t4aVB4RTE0TkRJZTNRcWhnb1QwWnpCRk82c2JqMFNHSzRrYTRGNXFuZGw4clhFSmhCVDdLZmQtc2l6Z2ZEREt1TEg2ZXZwUXBocjZ4YWcxTm9hZkNHeHE5TG1iMkR1OTByQl9LWTJYZzFmMEh0YXBTUDRheWl4bFRURWZZZXRCLXpkQWNBd3h2UUYwZVRYeWJiX3lyUkExM3F2WFVleGhNX24wMi1nNUdpSzFPU09mNTg4b1UzNW9BQzU1MFVsUWdNWWNOZm5WalVsZmtDeTFhMHdjYlpZa3l5azNmZ25DQ0hCUTNkNmx1b3NsRVNHREpjUXE3Y1o2U3hVaVY0QmZZTUdYQjdiOGxRMldTUExmTUgtbVdwX29WZ0hLYW0zbEhfZm9PRGtkcDdfdTd2TUxOZ2ZKZ2lVbUMzYWtuZzVVSXVZeG9xQWNwT1I1SWszcDhPUWJpdXBuLVBzdTZlSFlDcDdSc3pDUlYxWVhySWJ6dnl3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "thrombocytopenia due to immune destruction",
-          "keyword": "نقص الصفائح الدموية المناعي",
-          "related_drugs": [
-            {
-              "slug": "benralizumab",
-              "name": "Benralizumab",
-              "url": "/drugs/benralizumab/"
-            },
-            {
-              "slug": "mepolizumab",
-              "name": "Mepolizumab",
-              "url": "/drugs/mepolizumab/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "thrombocytopenia",
-          "keyword": "نقص الصفائح الدموية",
-          "related_drugs": [
-            {
-              "slug": "lomitapide",
-              "name": "Lomitapide",
-              "url": "/drugs/lomitapide/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "voxelotor",
-              "name": "Voxelotor",
-              "url": "/drugs/voxelotor/"
-            }
-          ]
         }
       ]
     },
@@ -461,21 +1496,14 @@
       "keywords": [
         {
           "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "الفشل التنفسي",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
           "name": "obstructive lung disease",
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
             {
               "slug": "epinephrine",
               "name": "Epinephrine",
@@ -485,6 +1513,18 @@
               "slug": "norepinephrine",
               "name": "Norepinephrine",
               "url": "/drugs/norepinephrine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "الفشل التنفسي",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
             }
           ]
         }
@@ -681,25 +1721,6 @@
               "url": "/drugs/clofazimine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "dda7f2ecbc04",
-      "title": "د. أسامة حمدي يكشف 10 تطورات علمية واعدة في علاج مرض السكري في 2026",
-      "published": "2026-12-19T10:24:00+00:00",
-      "sources": [
-        {
-          "name": "الكونسلتو",
-          "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxPYnNUQ0FxNkR0Z3ppZl9BWEhHS1hXY3RkSVF2MTlQc0pVMklPRHdKbXdQVjNOdkluSEdDX2xkWmNhWjJvcDRSMVUwbUxKT09sM0pXNDdFUmtVdkNzalkzWVNmWkZEY2Z0ZWFkTm05VGNmQXhVV2lKVHQ4V0hBT3ZWS1Nxc0RSNWR5dmZUTDBkR2ZGaVFmR1pzV3lqMEhGVVEyeFZpMWZuTV83ZUlHTjFobm8tQVZIZmhlR19OQ1pMdWU4Zy03OGtpRjFWTktkVnBGRDVhbVhvcnNOSEFXX1Q0TXZJSWg5XzRnelItRlFPcWdhc1RNdy0xNG9vckNPVmxHUUJCTTZyU1poNDM2eWdSZ00xMmlja1YySjJvNTF2SUkxYTM0VWJ6blp1UEd3WUV3V1AycUc3NlpxdTlYOU5yaDN4WXdVUi1nb1dreS1ZZTZxUlhRSVdjN3pQaEV3ajNUM0lMTEVzT1lOQWhYRzllVWhCMEhXbTIwUGZhcS13TkJidWZvRkR5NjVFWWRDYktsY1VaOUxHbXYxN3dDREdpV2RTTU90TlAyd0pZcDd0TzNCY3RCa0tkbXE3UXd6OHFtU0FoU0hTMlNSWm9VM1lYMFNVZUpNdE9FMmdSYmhEUUtSaDdJOVc5TTdFQlJwQWZzbEFRVFJ0ZllVaG1JYVJkUTJJMjBKblZxZzBRNGdoRFE2M2tJSXo3RGVQZDB6Wlp0bXfSAacEQVVfeXFMT24yeFAwQmcyN3lBakJES0ZnYlgzRkt3SmJDRnFVeVF6V3gweDhCZEVUbjFOVmNtUVVERWkxNHdBQzhrRUQxYnd2X2FpSkdFdHBmMVMtWW5PSHFpcDV1bkZHdS0wb3UxZ0VMQjRVY3lXS1M3bUhINmdSUU9pcTZqTzF2TlROTjhQNDJyV2hYdHdXZjhNdF8xUldxRkJiRU5NU3hhX0V2OFZYZ3lUXzNaRTZpY3RnQ1dlRGJVOHhIcGlod3hSVVdkaGdSdG5rc0VoXy1HTlVWOERKMWgxSmxLZGIwSk1KTWRIeU9Ock1CUl92V1hxQ2VDWG5yMUVydmpuVno0c3h4UlQ5ZnU1blprcWVNT1hGdjU5MzJ6cjdRUms5STVTdDk4WUFyZjhDc0VWb2JpRU5xVTU2WnhtUXpJNlpzbkZOZm9sTldqQzVRWElRVHFlUnJYakM3bDRhZGZtaE1XQzBzN19pMDVfMWVZc3hIck9rSXBscHJoQzdxa0hud0pPS2VkX2RJUzFaRTZfdzdhRGVxUDc5dGVjWlQtWlQyX1ItUzdiMy1sSGRZN2ROT1RSbG4ybEJkQVhkN1BnMk9NMkdfbDRBU3UwUU9ORHJ5V3U5LVJ4RUd2UWg5QkZNUnNpZ1hLdXBiQWpGM1JkM0pocHBLM1gxeGhYbHBzcm84LVlGQnNTYzMtX3Rka2RweE1IZ2hMVWttNEZsZHJ1OWxLT0xteFE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
         }
       ]
     },
@@ -989,25 +2010,6 @@
       ]
     },
     {
-      "id": "f199c9bdd7dc",
-      "title": "أخبار الصحة - أدوية علاج السمنة.. هل تغيّر عادات الأكل في الولايات المتحدة؟ - France 24",
-      "published": "2026-12-16T14:41:28+00:00",
-      "sources": [
-        {
-          "name": "France 24",
-          "link": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxNMDdJZ05kYTUwYzFUdkNqak14TTRBdVNaTjVmc0NPUTYxcmppOW5nUlZWQXZyelJTNWhCZnBYRmEzYzFCWUU1WWhUaVFzZGdULTl0aWdtaTJLbklwZ2hhLVJXWFBQeUxmVjBwMXFEdEVRdTNRQzVoQVZYVURRWmNYMmduRV9helVjZm9vZW9MemU3N2xHTllNTUNFdEhJLXVRTXh4RUhtc3FxeTdMNE1ib3ZlZlFhUHZ2VHUwUkdMN0FaQ0UxY0p3QWp3dnktWlY2ZEJQOURmeThWcndfZGVVdTNEX3FxWXlSVjlXQlhvSERrNnRkRk5JdzZNSzhsY0lkQnpoMUNEQkVXRDl1eXEzRVo4dUZqckRCRVA4aVJBcWplNWdSd24zdmdmdVNSa0RQNTBvY2dadldDSmNJZzVJdk9va05DMHJVQTFpSW1LN1B2Zjg5YkphczdhbkkwZGdkWVFYUVVsYkdpSFZIbDlxdWpxb1pIMERGdkF6dVZRUXpaLWpTME4yX1A1R0hEcjRNcm9JTG5QVldEY0I2LTVKUDlBcmsxdHBkOWwxYkNJR3pGOVJNajM4dnBmOUQ3dnNFTDRnVXBGOFNyOEZpV3RxelJ4Z3BkdDFSTHhiTFVzWmg2OWFBX2RuTEVwYnpKYVdDOVZnRS1xZVlYU0lQcHVSR1NvaW5heHlDUlpKS1lsUnJFQUItbjA4TDJCaHRlYVk0ZzZOWGtLVG43RzNMem4yMXdoc2xNOUJBankycFhDX3MzVm85ckN2UFFBS2JxNnJzVFlINkhmV2pRR0VtMEE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obesity",
-          "keyword": "السمنة",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "38d40d65f549",
       "title": "الحاكم بين الفصام والعجرفة",
       "published": "2026-12-15T19:45:00+00:00",
@@ -1023,125 +2025,6 @@
           "name": "schizophrenia",
           "keyword": "الفصام",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "c7c9e0c03359",
-      "title": "سر داخل الدماغ قد ينهي معاناة مرضى الاكتئاب مع الأدوية",
-      "published": "2026-12-15T11:34:00+00:00",
-      "sources": [
-        {
-          "name": "العربية",
-          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQS3lpR2FxdzdDOEpPWTRZOGlNZW1uTDJNeklvSnN2UHI4aktKckVuc3pMaThTVUJpVmtwMWdTVkQwMDd3VG85ZnpZWnhzbDlmdXdUSkxtTjZ0c1huWjdRbF9oT3I0YllXaFRlYU1Ccmk2RjNUeWNaTU9vU1REaVpEOVJ5SlE0anphMEg3UVhUT2hjdnMxbHROd3FSR3VlZDFWQ1czaXNKZFRib1ZkNE56WUlVOEpKTS1iWHZVYWpzc2JjdnVDZEJaOXJIc3E5NF9DNml2enp0Wjk3bFMwMnc4SlhqVmxzWDYzNVBpTUVsTW1oTU5LVnJQZDNES21YZEdNUmdOUlZnZDRqb0RvX25yaEdxYjlYeDYzcU5kMkxMRVJqZ0JJV1pjR1hKTEpUTFhjUERfWGYtZEptVWEtcFl3bW40c1JOR1VHeS1TNi1RVWZNenZWakVtbW9yYlNCWTA1WkFLbUZsYkpLdDBSVDVUUkNUd3FuZ1N4NGs5N05YNEFDN0t2cjAxcVAxV3JTQ0JDV1FNNEVwaUZIUWZRWlBXdUh6eVhGR1hUazl2RTg0eUFZdEFyTENCUHEtajFEVUdMdmhTTGktYmR6VDVObm9ZYXhBTE5GaGQ3UkFyS9IB4gNBVV95cUxNWmdHYjBwdXVaY1Q1WENldVVzdkdqeGJZSUd1NnZjYUd6YXA2ZGZnVkJZRnFiaGtWdVZIWGw5dFF4NFRtT3F5Zm9wNmo4dVhLR2xYTGEyZnoxVWRNWmU5RDhoTlp4N3o3aEhrVE50U294dXFZbVJ5Yy0xaHdMWWptUW1LSVpGUk8tZkxKS3dOQUJFcWFvV1pJaFlBLUVjdVpRZlphUEdlWTk2RS1QQlBjWWFxWUZucHp6WTl3LTlCU3k1UFJFbERVZU9qRlVXTEE1alAyaWk1NlctWGN3X2k1a09sRHZFRmxRaGRVU3BjUUxlb0RyQU5QQmp4b2ZOTmpsNDlST1QxYkh0bXBfaUx5M1RKbjhuOTBUdzBoel93dUctM2ctVjhVUzctOHNNOWFyMUR5aHVoUDV4THhncjYzSVdLN0NPSVBTZ0ZCUVhXY2x1QjBpYnNsY2pxb2hxZmRrbk52bWZ1aEtCUnBRTk80TVhGU0MwQWpIdmhXR3g5UldrTGhFRk1YQ3BlbVN5WEtDUmR1Y05Ed2c0ZDlYNU9idXEwQ2dLOWZfWUxvNmlYVDU4cEN0QVBkU0NzbVpuWkdZbG9Yb2NGT1lZekdZOERZWFAyaUxwR2Q0RG5OckZGdV94dw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "الاكتئاب",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "d979e1962ceb",
-      "title": "أدوية إنقاص الوزن ربما تقلل احتمالات عودة سرطان الثدي بعد الجراحة",
-      "published": "2026-11-30T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "الشرق",
-          "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxQT1NwUXVQcGJlcTg3WWQ1eUEyN1JteWp2YVJLdEY2TXpGSEthTFNvSmNNcWJkdl80ZmJ3ZnVQSkNqdlJsZXl3UUpxU0E4TUN3OGRLNTZaSHdxZGwtMVF4Q1pXUEFjbDRBOXRMQ2FPM2I4NG9GX3luTC04VjctckJrRzVlVEFkMUxGRlBNOHdzTGNOZlVWZWdEUlI4NjdidklZLXlWSEV4WDFlbTJ3QjF3R25LcTJnRjY0bVNHVldXQ1YwaUI2OWk5SXdScDJVTXZJMTlIWEVWWldXN1hwT0Q3S2xac0ZHTWhneGVISGUtS3cxWUZqUmNRQ3h6UGdadmVxN2w3X2k4SGhoTDdSeUluQzEteXoxelk4TVc1aEZ4cGszQnFwWFBCWEdJV0QyR0xXLXBnYkZTQXhmdjNuV1N5UzB1N25oTElwYnFjdVVPbmdydEoyNVQ2YWtUZ0dUc044V0gweVJaVTlOcnBZc3hjTmJTaDNwcURGRVF5aEhBSXFzREI0R1FZZ3ZfOFl0cnlDc2lOd2NuWlNDS1N1aTdITFpmTHdoX2FFeGVZeVhPUkNuWnFBSllDa1l0V2lWOWxpaWhlbzNnR2lERVRzNXRQMEx3eHpiQkhmLXY0NGlWbmZKbGhlLU12ZXVhaVN5Zw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
         }
       ]
     },
@@ -1237,6 +2120,11 @@
           "name": "obstructive lung disease",
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
             {
               "slug": "epinephrine",
               "name": "Epinephrine",
@@ -1642,6 +2530,11 @@
           "name": "brain aneurysm",
           "keyword": "تمدد الأوعية الدموية الدماغية",
           "related_drugs": [
+            {
+              "slug": "ciclosporin",
+              "name": "Ciclosporin",
+              "url": "/drugs/ciclosporin/"
+            },
             {
               "slug": "cyclosporine",
               "name": "Cyclosporine",
@@ -4405,67 +5298,6 @@
       ]
     },
     {
-      "id": "ade086046cae",
-      "title": "بالذكاء الاصطناعي.. رمد المنصورة أول مستشفى يبدأ الكشف المبكر عن الجلوكوما واعتلال الشبكية السكري - بوابة الغد",
-      "published": "2026-12-19T08:28:47+00:00",
-      "sources": [
-        {
-          "name": "بوابة الغد",
-          "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1pTXpyUXA5dUU5d1lHejZ2YWV5Q2hrcUtkTW5WakhOS3hfNWVNLThrYkNHa2Zod0Fac2VTRWtBM2s?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "glaucoma",
-          "keyword": "الجلوكوما",
-          "related_drugs": [
-            {
-              "slug": "cabergoline",
-              "name": "Cabergoline",
-              "url": "/drugs/cabergoline/"
-            },
-            {
-              "slug": "rivastigmine",
-              "name": "Rivastigmine",
-              "url": "/drugs/rivastigmine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fb2cc1e4e697",
-      "title": "للكشف المبكر عن أمراض العيون.. مستشفى رمد المنصورة يبدأ استخدام الذكاء الاصطناعي - بوابة دار المعارف",
-      "published": "2026-12-19T07:00:34+00:00",
-      "sources": [
-        {
-          "name": "بوابة دار المعارف",
-          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBaUVA3TGNUSXo4NnBmV01wd3JGVEVkY09WanRFckxiYWZvcmVDN0t5THpXMkc2cFNuMzZ5SGhEaWtJR0R4dy0zMEEyMnpkUGdjZHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "أمراض العيون",
-          "related_drugs": [
-            {
-              "slug": "nepafenac",
-              "name": "Nepafenac",
-              "url": "/drugs/nepafenac/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6cb4f31f70c3",
       "title": "نواكشوط: مؤتمر أمراض القلب يدعو إلى الوقاية والكشف المبكر",
       "published": "2026-12-19T02:58:48+00:00",
@@ -4630,31 +5462,6 @@
               "slug": "niclosamide",
               "name": "Niclosamide",
               "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b22558fce53b",
-      "title": "مستشفى رمد المنصورة يبدأ استخدام الذكاء الاصطناعي للكشف المبكر عن أمراض العيون - بوابة الأهرام",
-      "published": "2026-12-18T20:55:00+00:00",
-      "sources": [
-        {
-          "name": "بوابة الأهرام",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BNlE1M1JKNi1ONnZwS2k3V3dOeEF4Q2YzY2pqUENOY1pkU0ZlZWFSS1dNREVTdnBVVTZlcWRaNFppeFZVZWttTGZfZ0hGb2tPVF9oc3RB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "أمراض العيون",
-          "related_drugs": [
-            {
-              "slug": "nepafenac",
-              "name": "Nepafenac",
-              "url": "/drugs/nepafenac/"
             }
           ]
         }
@@ -5000,6 +5807,11 @@
           "keyword": "تمدد الأوعية الدموية الدماغية",
           "related_drugs": [
             {
+              "slug": "ciclosporin",
+              "name": "Ciclosporin",
+              "url": "/drugs/ciclosporin/"
+            },
+            {
               "slug": "cyclosporine",
               "name": "Cyclosporine",
               "url": "/drugs/cyclosporine/"
@@ -5259,106 +6071,6 @@
       ]
     },
     {
-      "id": "502b115fa747",
-      "title": "طلب إحاطة لإطلاق حملة قومية للكشف المبكر وعلاج اضطراب فرط الحركة وتشتت الانتباه - قناة صدى البلد",
-      "published": "2026-12-20T10:29:00+00:00",
-      "sources": [
-        {
-          "name": "قناة صدى البلد",
-          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUDM0YVg5Mzc3aDFzZFNYRGJVT2FqYmVYaUZ5cy1kWTgtVXRuMEN0Qzd0ejA2OXhDODhBZ0lpakI3VW53V3MtSFdjaEZvQlk2RzBQMXNXTUZDZk5NWlk2YTcxdW1uUkJaNXc5Y0xZRThvQWNTdHdWam5xeHhoMWdPUTFKYjhkb0RYamZZMFNwUVQ5TUpaRFp5QlA0OXZoakpZcjVvWjR1cWt2bUtDRmlPbGxMaHcxVGR3RjEwU3FzWGM1RXZKY2d4dWpiQjVQcy01WG45Qm1QVGVkQ19RZ0xaM19VU3c2bkF5TlYtclZGNHVILWkwLXJRWWxleGVONFpEU1BOVkpIcmRBSTJPamR3VFVCNm56UU16dFB5a2g5UkZjcFhJQUkxRmFlY2c1X2huZlBIZ1FEaHZOMlJHU3hWNElB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "اضطراب فرط الحركة وتشتت الانتباه",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "cfcc66809a68",
       "title": "ضبط 125 ألف مخالفة مرورية وفحص 1278 سائقًا للكشف عن تعاطي المخدرات خلال 24 ساعة - القاهرة 24",
       "published": "2026-12-20T10:24:08+00:00",
@@ -5438,106 +6150,6 @@
               "slug": "niclosamide",
               "name": "Niclosamide",
               "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "59bc12a86126",
-      "title": "ولاء حسني: اضطراب فرط الحركة وتشتت الانتباه يؤثر على التحكم في السلوك والوظائف التنفيذية - جريدة الدستور",
-      "published": "2026-12-19T21:39:16+00:00",
-      "sources": [
-        {
-          "name": "جريدة الدستور",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOVJVVDFuNFkwR0pYQk9FYTJIekUtWWFnTHh4cTRjRGl1anlvdTFjWmUwck1IVEt1a0dMM0RTLXFXYzQ1?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "اضطراب فرط الحركة وتشتت الانتباه",
-          "related_drugs": [
-            {
-              "slug": "baclofen",
-              "name": "Baclofen",
-              "url": "/drugs/baclofen/"
-            },
-            {
-              "slug": "biperiden",
-              "name": "Biperiden",
-              "url": "/drugs/biperiden/"
-            },
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "clomipramine",
-              "name": "Clomipramine",
-              "url": "/drugs/clomipramine/"
-            },
-            {
-              "slug": "clozapine",
-              "name": "Clozapine",
-              "url": "/drugs/clozapine/"
-            },
-            {
-              "slug": "diazepam",
-              "name": "Diazepam",
-              "url": "/drugs/diazepam/"
-            },
-            {
-              "slug": "droperidol",
-              "name": "Droperidol",
-              "url": "/drugs/droperidol/"
-            },
-            {
-              "slug": "imipramine",
-              "name": "Imipramine",
-              "url": "/drugs/imipramine/"
-            },
-            {
-              "slug": "midodrine",
-              "name": "Midodrine",
-              "url": "/drugs/midodrine/"
-            },
-            {
-              "slug": "nortriptyline",
-              "name": "Nortriptyline",
-              "url": "/drugs/nortriptyline/"
-            },
-            {
-              "slug": "pimozide",
-              "name": "Pimozide",
-              "url": "/drugs/pimozide/"
-            },
-            {
-              "slug": "pramipexole",
-              "name": "Pramipexole",
-              "url": "/drugs/pramipexole/"
-            },
-            {
-              "slug": "procyclidine",
-              "name": "Procyclidine",
-              "url": "/drugs/procyclidine/"
-            },
-            {
-              "slug": "ropinirole",
-              "name": "Ropinirole",
-              "url": "/drugs/ropinirole/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "trihexyphenidyl",
-              "name": "Trihexyphenidyl",
-              "url": "/drugs/trihexyphenidyl/"
             }
           ]
         }
@@ -12630,6 +13242,11 @@
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
             {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
               "slug": "epinephrine",
               "name": "Epinephrine",
               "url": "/drugs/epinephrine/"
@@ -12897,6 +13514,11 @@
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
             {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
               "slug": "epinephrine",
               "name": "Epinephrine",
               "url": "/drugs/epinephrine/"
@@ -12926,6 +13548,11 @@
           "name": "obstructive lung disease",
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
             {
               "slug": "epinephrine",
               "name": "Epinephrine",
@@ -12991,6 +13618,11 @@
           "name": "obstructive lung disease",
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
             {
               "slug": "epinephrine",
               "name": "Epinephrine",
@@ -13164,6 +13796,11 @@
           "name": "obstructive lung disease",
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
             {
               "slug": "epinephrine",
               "name": "Epinephrine",
@@ -14450,25 +15087,6 @@
               "url": "/drugs/vinorelbine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "159a5b6994d8",
-      "title": "السكري وتأثيره على العيون- طبيب يجيب: هل يسبب العمى؟",
-      "published": "2026-12-16T15:30:00+00:00",
-      "sources": [
-        {
-          "name": "الكونسلتو",
-          "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxPYkJrRGxwd05nMUctQXVlMmR0VWkyTWdCRWh4MHJZOEJHVnNvSmJ6UkpSZkE1ZjdPWW1WSmFKeWxpN2pYSmthS0M5VXJKVy1sVGVTdWdZN0dzLWc0ZlA3Unlkc3ZLQTNUbGZJUkJhZE5YTjJaUHNQNTgxV3dfazcyUl85Q0ctQ1AtSXREdHNZZjJmZlFzdWhKQ3k3WnVFSHpoWmduVDliUGRBSVhlZDNxM0szTmhhM0xwQXI0ek1MY09FbDRHbU9GWnBFX0xKY0hlZWZRaXpLZ2RMWm41ckFrVVMyZ1ljOXJETEdtWGlZZXdYeHdXU2FodkJGaGU4MW5ha290bXIyNVBzenlrVkJkMnVkS1FqZ0RtdVdYVVd4N2tGa3lfTTA2bHQwdVBtTVNXMTZsZ2g4MHlXSnlJemV0YkJEVjJJUDVtd0RtcTk4UlVQYVdnRFZ2dHRCLXdIUExQdWo1c1l1RThYYVAtMTBYMmF1NHg1YW93Q3NfRnpRNWstN2laQ3dpX1Y1UnR4eDBtMXhJc3o4bGJINUkwMzd3WFdFeWowQnpQZTB5cEV0R29ZYXkxLUJZRkFUa01ueE9uZGdEdm8xdWVpLWJpX2FYdURTOHlfcEtTQ0RxVdIB4gNBVV95cUxQRFdCVlM2Yk1ESHlfQ0tmNll0cGRLMXNYVGdPcWVSNkJaNlF1clg4NUg5cFlhV1F0RXRwX1UwWWh1MWY3OUp0M0FrdlMyQU9uVHN2a2lHRWpBRGhqNUw1TXktdzlhbWR3MFBxV3J4aE02QVZEWVdvVG4wXzdfekxGclhxaGl4QjZ1bGVHbWhtVzNKYVN3R2ZmTXBPRjB6RHp0YWVXbGlRQ0o2ZW1XejY4NHpGNW1OYXVsV1VQTHBJem41M1kzWmRtZnJTWVl6Mm9mYXJ4NDFPWEM2U2Vud2hzSFc5SV8taE1EaXJfaWNFdTc5TUxMT3doeDJndzJGVzYyMV9qbkZ6UEppWVVrVlVSQUo3S0szLVNfQlk4c3JLNmpxUVpTM1EwV0x4V044NEVZYkJ3QlR5QXZMV2YtUlpRMjhqYnhPVDE4Z3lNa1lfaXNTSkpraFNzUm5QMnM4TFdMMGZJenk5VG10Y1h2bFpCUkI1T0dyUmswcTF1WE01MU1CcEZ2bnZ1eklVX1FKN1ZPN09zb2piNlJmSUJHNnZNREtnSGVjY24tanVtXzVPZXdzNFlobDhXQjY1Y0s5MEFQazFMVzB2dC1kWHpWV1kxRzJ1T0FVUXRKdE1nOG1MbE5Jdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
         }
       ]
     },
@@ -19240,6 +19858,11 @@
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
             {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
               "slug": "epinephrine",
               "name": "Epinephrine",
               "url": "/drugs/epinephrine/"
@@ -22878,6 +23501,11 @@
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
             {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
               "slug": "epinephrine",
               "name": "Epinephrine",
               "url": "/drugs/epinephrine/"
@@ -22911,6 +23539,11 @@
           "name": "obstructive lung disease",
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
             {
               "slug": "epinephrine",
               "name": "Epinephrine",
@@ -28370,6 +29003,11 @@
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
             {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
               "slug": "epinephrine",
               "name": "Epinephrine",
               "url": "/drugs/epinephrine/"
@@ -28459,6 +29097,11 @@
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
             {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
               "slug": "epinephrine",
               "name": "Epinephrine",
               "url": "/drugs/epinephrine/"
@@ -28495,6 +29138,11 @@
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
             {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
               "slug": "epinephrine",
               "name": "Epinephrine",
               "url": "/drugs/epinephrine/"
@@ -28524,6 +29172,11 @@
           "name": "obstructive lung disease",
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
             {
               "slug": "epinephrine",
               "name": "Epinephrine",
@@ -29772,109 +30425,9 @@
           "keyword": "الصداع النصفي",
           "related_drugs": [
             {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "amodiaquine",
-              "name": "Amodiaquine",
-              "url": "/drugs/amodiaquine/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
               "slug": "doxazosin",
               "name": "Doxazosin",
               "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "enflurane",
-              "name": "Enflurane",
-              "url": "/drugs/enflurane/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
             },
             {
               "slug": "lynestrenol",
@@ -29882,44 +30435,9 @@
               "url": "/drugs/lynestrenol/"
             },
             {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergoline",
-              "name": "Nicergoline",
-              "url": "/drugs/nicergoline/"
-            },
-            {
               "slug": "nitroprusside",
               "name": "Nitroprusside",
               "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
             },
             {
               "slug": "propofol",
@@ -29932,31 +30450,6 @@
               "url": "/drugs/ropivacaine/"
             },
             {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
               "slug": "tiapride",
               "name": "Tiapride",
               "url": "/drugs/tiapride/"
@@ -29967,29 +30460,9 @@
               "url": "/drugs/tizanidine/"
             },
             {
-              "slug": "triclocarban",
-              "name": "Triclocarban",
-              "url": "/drugs/triclocarban/"
-            },
-            {
               "slug": "trimebutine",
               "name": "Trimebutine",
               "url": "/drugs/trimebutine/"
-            },
-            {
-              "slug": "tropisetron",
-              "name": "Tropisetron",
-              "url": "/drugs/tropisetron/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -30012,109 +30485,9 @@
           "keyword": "الصداع النصفي",
           "related_drugs": [
             {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "amodiaquine",
-              "name": "Amodiaquine",
-              "url": "/drugs/amodiaquine/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
               "slug": "doxazosin",
               "name": "Doxazosin",
               "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "enflurane",
-              "name": "Enflurane",
-              "url": "/drugs/enflurane/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
             },
             {
               "slug": "lynestrenol",
@@ -30122,44 +30495,9 @@
               "url": "/drugs/lynestrenol/"
             },
             {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergoline",
-              "name": "Nicergoline",
-              "url": "/drugs/nicergoline/"
-            },
-            {
               "slug": "nitroprusside",
               "name": "Nitroprusside",
               "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
             },
             {
               "slug": "propofol",
@@ -30172,31 +30510,6 @@
               "url": "/drugs/ropivacaine/"
             },
             {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
               "slug": "tiapride",
               "name": "Tiapride",
               "url": "/drugs/tiapride/"
@@ -30207,29 +30520,9 @@
               "url": "/drugs/tizanidine/"
             },
             {
-              "slug": "triclocarban",
-              "name": "Triclocarban",
-              "url": "/drugs/triclocarban/"
-            },
-            {
               "slug": "trimebutine",
               "name": "Trimebutine",
               "url": "/drugs/trimebutine/"
-            },
-            {
-              "slug": "tropisetron",
-              "name": "Tropisetron",
-              "url": "/drugs/tropisetron/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -30839,109 +31132,9 @@
           "keyword": "الصداع النصفي",
           "related_drugs": [
             {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "amodiaquine",
-              "name": "Amodiaquine",
-              "url": "/drugs/amodiaquine/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
               "slug": "doxazosin",
               "name": "Doxazosin",
               "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "enflurane",
-              "name": "Enflurane",
-              "url": "/drugs/enflurane/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
             },
             {
               "slug": "lynestrenol",
@@ -30949,44 +31142,9 @@
               "url": "/drugs/lynestrenol/"
             },
             {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergoline",
-              "name": "Nicergoline",
-              "url": "/drugs/nicergoline/"
-            },
-            {
               "slug": "nitroprusside",
               "name": "Nitroprusside",
               "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
             },
             {
               "slug": "propofol",
@@ -30999,31 +31157,6 @@
               "url": "/drugs/ropivacaine/"
             },
             {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
               "slug": "tiapride",
               "name": "Tiapride",
               "url": "/drugs/tiapride/"
@@ -31034,29 +31167,9 @@
               "url": "/drugs/tizanidine/"
             },
             {
-              "slug": "triclocarban",
-              "name": "Triclocarban",
-              "url": "/drugs/triclocarban/"
-            },
-            {
               "slug": "trimebutine",
               "name": "Trimebutine",
               "url": "/drugs/trimebutine/"
-            },
-            {
-              "slug": "tropisetron",
-              "name": "Tropisetron",
-              "url": "/drugs/tropisetron/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -31098,109 +31211,9 @@
           "keyword": "الصداع النصفي",
           "related_drugs": [
             {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "amodiaquine",
-              "name": "Amodiaquine",
-              "url": "/drugs/amodiaquine/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
               "slug": "doxazosin",
               "name": "Doxazosin",
               "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "enflurane",
-              "name": "Enflurane",
-              "url": "/drugs/enflurane/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
             },
             {
               "slug": "lynestrenol",
@@ -31208,44 +31221,9 @@
               "url": "/drugs/lynestrenol/"
             },
             {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergoline",
-              "name": "Nicergoline",
-              "url": "/drugs/nicergoline/"
-            },
-            {
               "slug": "nitroprusside",
               "name": "Nitroprusside",
               "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
             },
             {
               "slug": "propofol",
@@ -31258,31 +31236,6 @@
               "url": "/drugs/ropivacaine/"
             },
             {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
               "slug": "tiapride",
               "name": "Tiapride",
               "url": "/drugs/tiapride/"
@@ -31293,29 +31246,9 @@
               "url": "/drugs/tizanidine/"
             },
             {
-              "slug": "triclocarban",
-              "name": "Triclocarban",
-              "url": "/drugs/triclocarban/"
-            },
-            {
               "slug": "trimebutine",
               "name": "Trimebutine",
               "url": "/drugs/trimebutine/"
-            },
-            {
-              "slug": "tropisetron",
-              "name": "Tropisetron",
-              "url": "/drugs/tropisetron/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -36490,109 +36423,9 @@
           "keyword": "الصداع النصفي",
           "related_drugs": [
             {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "amodiaquine",
-              "name": "Amodiaquine",
-              "url": "/drugs/amodiaquine/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
               "slug": "doxazosin",
               "name": "Doxazosin",
               "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "enflurane",
-              "name": "Enflurane",
-              "url": "/drugs/enflurane/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
             },
             {
               "slug": "lynestrenol",
@@ -36600,44 +36433,9 @@
               "url": "/drugs/lynestrenol/"
             },
             {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergoline",
-              "name": "Nicergoline",
-              "url": "/drugs/nicergoline/"
-            },
-            {
               "slug": "nitroprusside",
               "name": "Nitroprusside",
               "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
             },
             {
               "slug": "propofol",
@@ -36650,31 +36448,6 @@
               "url": "/drugs/ropivacaine/"
             },
             {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
               "slug": "tiapride",
               "name": "Tiapride",
               "url": "/drugs/tiapride/"
@@ -36685,29 +36458,9 @@
               "url": "/drugs/tizanidine/"
             },
             {
-              "slug": "triclocarban",
-              "name": "Triclocarban",
-              "url": "/drugs/triclocarban/"
-            },
-            {
               "slug": "trimebutine",
               "name": "Trimebutine",
               "url": "/drugs/trimebutine/"
-            },
-            {
-              "slug": "tropisetron",
-              "name": "Tropisetron",
-              "url": "/drugs/tropisetron/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -37450,109 +37203,9 @@
           "keyword": "الصداع النصفي",
           "related_drugs": [
             {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "amodiaquine",
-              "name": "Amodiaquine",
-              "url": "/drugs/amodiaquine/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
               "slug": "doxazosin",
               "name": "Doxazosin",
               "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "enflurane",
-              "name": "Enflurane",
-              "url": "/drugs/enflurane/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
             },
             {
               "slug": "lynestrenol",
@@ -37560,44 +37213,9 @@
               "url": "/drugs/lynestrenol/"
             },
             {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergoline",
-              "name": "Nicergoline",
-              "url": "/drugs/nicergoline/"
-            },
-            {
               "slug": "nitroprusside",
               "name": "Nitroprusside",
               "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
             },
             {
               "slug": "propofol",
@@ -37610,31 +37228,6 @@
               "url": "/drugs/ropivacaine/"
             },
             {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
               "slug": "tiapride",
               "name": "Tiapride",
               "url": "/drugs/tiapride/"
@@ -37645,29 +37238,9 @@
               "url": "/drugs/tizanidine/"
             },
             {
-              "slug": "triclocarban",
-              "name": "Triclocarban",
-              "url": "/drugs/triclocarban/"
-            },
-            {
               "slug": "trimebutine",
               "name": "Trimebutine",
               "url": "/drugs/trimebutine/"
-            },
-            {
-              "slug": "tropisetron",
-              "name": "Tropisetron",
-              "url": "/drugs/tropisetron/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -37690,109 +37263,9 @@
           "keyword": "الصداع النصفي",
           "related_drugs": [
             {
-              "slug": "aminophylline",
-              "name": "Aminophylline",
-              "url": "/drugs/aminophylline/"
-            },
-            {
-              "slug": "amodiaquine",
-              "name": "Amodiaquine",
-              "url": "/drugs/amodiaquine/"
-            },
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "bromazepam",
-              "name": "Bromazepam",
-              "url": "/drugs/bromazepam/"
-            },
-            {
-              "slug": "camphor",
-              "name": "Camphor",
-              "url": "/drugs/camphor/"
-            },
-            {
-              "slug": "chlorzoxazone",
-              "name": "Chlorzoxazone",
-              "url": "/drugs/chlorzoxazone/"
-            },
-            {
-              "slug": "cisatracurium",
-              "name": "Cisatracurium",
-              "url": "/drugs/cisatracurium/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "dapoxetine",
-              "name": "Dapoxetine",
-              "url": "/drugs/dapoxetine/"
-            },
-            {
-              "slug": "dexketoprofen",
-              "name": "Dexketoprofen",
-              "url": "/drugs/dexketoprofen/"
-            },
-            {
-              "slug": "dexmedetomidine",
-              "name": "Dexmedetomidine",
-              "url": "/drugs/dexmedetomidine/"
-            },
-            {
-              "slug": "dobutamine",
-              "name": "Dobutamine",
-              "url": "/drugs/dobutamine/"
-            },
-            {
               "slug": "doxazosin",
               "name": "Doxazosin",
               "url": "/drugs/doxazosin/"
-            },
-            {
-              "slug": "enflurane",
-              "name": "Enflurane",
-              "url": "/drugs/enflurane/"
-            },
-            {
-              "slug": "etoricoxib",
-              "name": "Etoricoxib",
-              "url": "/drugs/etoricoxib/"
-            },
-            {
-              "slug": "exemestane",
-              "name": "Exemestane",
-              "url": "/drugs/exemestane/"
-            },
-            {
-              "slug": "glycerin",
-              "name": "Glycerin",
-              "url": "/drugs/glycerin/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "isoflurane",
-              "name": "Isoflurane",
-              "url": "/drugs/isoflurane/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "lornoxicam",
-              "name": "Lornoxicam",
-              "url": "/drugs/lornoxicam/"
             },
             {
               "slug": "lynestrenol",
@@ -37800,44 +37273,9 @@
               "url": "/drugs/lynestrenol/"
             },
             {
-              "slug": "milrinone",
-              "name": "Milrinone",
-              "url": "/drugs/milrinone/"
-            },
-            {
-              "slug": "morphine",
-              "name": "Morphine",
-              "url": "/drugs/morphine/"
-            },
-            {
-              "slug": "nicergoline",
-              "name": "Nicergoline",
-              "url": "/drugs/nicergoline/"
-            },
-            {
               "slug": "nitroprusside",
               "name": "Nitroprusside",
               "url": "/drugs/nitroprusside/"
-            },
-            {
-              "slug": "parecoxib",
-              "name": "Parecoxib",
-              "url": "/drugs/parecoxib/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
             },
             {
               "slug": "propofol",
@@ -37850,31 +37288,6 @@
               "url": "/drugs/ropivacaine/"
             },
             {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "sevoflurane",
-              "name": "Sevoflurane",
-              "url": "/drugs/sevoflurane/"
-            },
-            {
-              "slug": "siponimod",
-              "name": "Siponimod",
-              "url": "/drugs/siponimod/"
-            },
-            {
-              "slug": "terazosin",
-              "name": "Terazosin",
-              "url": "/drugs/terazosin/"
-            },
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            },
-            {
               "slug": "tiapride",
               "name": "Tiapride",
               "url": "/drugs/tiapride/"
@@ -37885,29 +37298,9 @@
               "url": "/drugs/tizanidine/"
             },
             {
-              "slug": "triclocarban",
-              "name": "Triclocarban",
-              "url": "/drugs/triclocarban/"
-            },
-            {
               "slug": "trimebutine",
               "name": "Trimebutine",
               "url": "/drugs/trimebutine/"
-            },
-            {
-              "slug": "tropisetron",
-              "name": "Tropisetron",
-              "url": "/drugs/tropisetron/"
-            },
-            {
-              "slug": "urofollitropin",
-              "name": "Urofollitropin",
-              "url": "/drugs/urofollitropin/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -38151,31 +37544,6 @@
           "name": "depression",
           "keyword": "الاكتئاب",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "6ea08b59ddaf",
-      "title": "ستيفل تبدأ تغطية سهم Alaunos Therapeutics بتوصية \"شراء\" على خلفية آفاق خط أنابيب ارتفاع ضغط الشريان الرئوي",
-      "published": "2026-12-02T06:41:00+00:00",
-      "sources": [
-        {
-          "name": "Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KcmNGMTE3aFpoTzZ5Wk84TmR2R1RNbmFnLXlVR0h6V1ZKM0ZBc203LV9SWmk1RnN2dTJoMmpuSVNfdm53dU1QeDRkQjR1TVRsV0xwZGpmc2Z6aTVOYUh1aWp6a1JHSXVxanJ4VW1tTHhvOEIz?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pulmonary arterial hypertension",
-          "keyword": "ارتفاع ضغط الشريان الرئوي",
-          "related_drugs": [
-            {
-              "slug": "minoxidil",
-              "name": "Minoxidil",
-              "url": "/drugs/minoxidil/"
-            }
-          ]
         }
       ]
     },
@@ -39370,6 +38738,11 @@
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
             {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
               "slug": "epinephrine",
               "name": "Epinephrine",
               "url": "/drugs/epinephrine/"
@@ -39400,6 +38773,11 @@
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
             {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
               "slug": "epinephrine",
               "name": "Epinephrine",
               "url": "/drugs/epinephrine/"
@@ -39429,6 +38807,11 @@
           "name": "obstructive lung disease",
           "keyword": "الانسداد الرئوي",
           "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
             {
               "slug": "epinephrine",
               "name": "Epinephrine",

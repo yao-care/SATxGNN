@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن عسر الهضم (dyspepsia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن عسر الهضم (dyspepsia). 2 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن عسر الهضم (dyspepsia). 2 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن عسر الهضم (dyspepsia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ عسر الهضم (dyspepsia)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>عسر الهضم (dyspepsia)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>عسر الهضم (dyspepsia)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

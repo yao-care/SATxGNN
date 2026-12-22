@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Norepinephrine. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/norepinephrine/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Norepinephrine
@@ -49,7 +49,7 @@ last_modified_at: 2026-12-21
 
 ### [في الطقس البارد القارس، يواجه الأشخاص المصابون بمرض الانسداد الرئوي المزمن خطر الفشل التنفسي والوفاة.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzhmekxRU2lPbml6MTZvNHFNT3dzanhDVDVveS1McTNJMW9CcExSYThhS1gyRkE2RGZ4RVJ0OG5RZktoZmFUOEVRT29McWV3WmFIVGpZWERsanY3bDdTbHk2LU5GSUVNWk03dHpTb1YyNkNXZzM1U1pDdUZFZ1lOaXNkcW5tSUx5ZUZXRjUxaURwYl9OcHI3bThiUUZpNEFMaUt3NQ?oc=5)
 
-2026-12-21 <span class="news-indication-tag">الفشل التنفسي</span> <span class="news-indication-tag">الانسداد الرئوي</span>
+2026-12-21 <span class="news-indication-tag">الانسداد الرئوي</span> <span class="news-indication-tag">الفشل التنفسي</span>
 
 <span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L4)</span>
 

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الحساسية المفرطة (anaphylaxis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الحساسية المفرطة (anaphylaxis). 1 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الحساسية المفرطة (anaphylaxis). 1 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-02
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن الحساسية المفرطة (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-02
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الحساسية المفرطة (anaphylaxis)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>الحساسية المفرطة (anaphylaxis)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>الحساسية المفرطة (anaphylaxis)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
