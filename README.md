@@ -24,18 +24,18 @@ Drug repurposing predictions for Saudi Arabia SFDA-approved drugs using the TxGN
 | **Unique Drugs** | 1,102 |
 | **Unique Indications** | 17,041 |
 | **DDI Data** | 160,235 |
-| **FHIR Resources** | 882 MK / 4,894 CUD |
+| **FHIR Resources** | 911 MK / 5,060 CUD |
 
 ### Evidence Level Distribution
 
 | Evidence Level | Report Count | Description |
 |---------|-------|------|
-| **L1** | 13 | Multiple Phase 3 RCTs |
-| **L2** | 39 | Single RCT or multiple Phase 2 |
-| **L3** | 33 | Observational studies |
-| **L4** | 76 | Preclinical / mechanistic studies |
-| **L5** | 692 | Computational prediction only |
-| **N/A** | 29 | Known uses only (no new prediction) |
+| **L1** | 17 | Multiple Phase 3 RCTs |
+| **L2** | 46 | Single RCT or multiple Phase 2 |
+| **L3** | 38 | Observational studies |
+| **L4** | 79 | Preclinical / mechanistic studies |
+| **L5** | 801 | Computational prediction only |
+| **N/A** | 37 | Known uses only (no new prediction) |
 
 ### By Source
 
