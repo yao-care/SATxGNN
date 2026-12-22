@@ -103,9 +103,9 @@
         "BrTxGNN",
         "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "ZaTxGNN"
       ]
@@ -117,7 +117,6 @@
         "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
@@ -133,9 +132,8 @@
         "CaTxGNN",
         "DETxGNN",
         "FITxGNN",
+        "FRTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
         "NOTxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -159,7 +157,6 @@
         "CaTxGNN",
         "HkTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "ZaTxGNN"
       ]
@@ -172,8 +169,6 @@
         "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
@@ -185,8 +180,8 @@
         "BrTxGNN",
         "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
@@ -201,7 +196,6 @@
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
         "SgTxGNN",
         "ZaTxGNN"
       ]
@@ -213,8 +207,6 @@
         "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
@@ -231,7 +223,6 @@
         "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "ZaTxGNN"
       ]
@@ -242,9 +233,9 @@
         "BrTxGNN",
         "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "ZaTxGNN"
       ]
@@ -254,8 +245,8 @@
       "sources": [
         "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "ZaTxGNN"
       ]
@@ -278,9 +269,9 @@
         "BrTxGNN",
         "COTxGNN",
         "CaTxGNN",
+        "FRTxGNN",
         "HkTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "ZaTxGNN"
       ]
@@ -433,7 +424,6 @@
         "CaTxGNN",
         "HkTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "SgTxGNN"
       ]
     },
@@ -506,7 +496,6 @@
         "HkTxGNN",
         "InTxGNN",
         "KrTxGNN",
-        "SgTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
       ]
@@ -552,7 +541,6 @@
         "HkTxGNN",
         "KrTxGNN",
         "MyTxGNN",
-        "SgTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
       ]
@@ -632,7 +620,6 @@
         "BrTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "UsTxGNN"
       ]
@@ -711,7 +698,6 @@
         "CaTxGNN",
         "DETxGNN",
         "ESTxGNN",
-        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "KrTxGNN",
@@ -835,7 +821,6 @@
         "FITxGNN",
         "HkTxGNN",
         "InTxGNN",
-        "MyTxGNN",
         "NOTxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -871,8 +856,7 @@
         "HkTxGNN",
         "InTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
-        "SgTxGNN"
+        "MyTxGNN"
       ]
     },
     "db00778": {
@@ -899,7 +883,6 @@
         "HkTxGNN",
         "KrTxGNN",
         "MyTxGNN",
-        "SgTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -966,7 +949,6 @@
         "FITxGNN",
         "HkTxGNN",
         "ITTxGNN",
-        "KrTxGNN",
         "MyTxGNN",
         "NOTxGNN",
         "NlTxGNN",
@@ -1058,7 +1040,6 @@
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
         "MyTxGNN",
         "SgTxGNN",
         "UkTxGNN"
@@ -1291,8 +1272,6 @@
         "CaTxGNN",
         "ESTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
@@ -1334,7 +1313,6 @@
         "COTxGNN",
         "CaTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
         "MyTxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -1492,7 +1470,6 @@
         "InTxGNN",
         "JpTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "NOTxGNN",
         "SgTxGNN"
       ]
@@ -1562,7 +1539,6 @@
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
         "MyTxGNN",
         "UkTxGNN"
       ]
@@ -1573,7 +1549,6 @@
         "CaTxGNN",
         "HkTxGNN",
         "KrTxGNN",
-        "MyTxGNN",
         "ZaTxGNN"
       ]
     },
@@ -1596,8 +1571,6 @@
         "CaTxGNN",
         "DkTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
         "NlTxGNN",
         "SgTxGNN",
         "UkTxGNN",
@@ -1640,7 +1613,6 @@
         "CaTxGNN",
         "HkTxGNN",
         "InTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
@@ -1655,7 +1627,6 @@
         "COTxGNN",
         "ESTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
         "SgTxGNN",
         "UkTxGNN",
         "ZaTxGNN"
@@ -1803,7 +1774,6 @@
       "sources": [
         "CaTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
         "UkTxGNN",
         "UsTxGNN",
         "ZaTxGNN"
@@ -1970,7 +1940,6 @@
         "HkTxGNN",
         "KrTxGNN",
         "NOTxGNN",
-        "SgTxGNN",
         "UsTxGNN"
       ]
     },
@@ -2042,8 +2011,6 @@
         "CHTxGNN",
         "ESTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "UkTxGNN"
       ]
@@ -2066,8 +2033,7 @@
         "FITxGNN",
         "HkTxGNN",
         "MyTxGNN",
-        "NOTxGNN",
-        "SgTxGNN"
+        "NOTxGNN"
       ]
     },
     "db09065": {
@@ -2166,7 +2132,6 @@
         "CaTxGNN",
         "ESTxGNN",
         "HkTxGNN",
-        "KrTxGNN",
         "SgTxGNN"
       ]
     },
@@ -2232,7 +2197,6 @@
         "CaTxGNN",
         "HkTxGNN",
         "InTxGNN",
-        "MyTxGNN",
         "SgTxGNN",
         "ZaTxGNN"
       ]
@@ -2473,7 +2437,6 @@
         "CaTxGNN",
         "DETxGNN",
         "DkTxGNN",
-        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
         "KrTxGNN",
@@ -2716,10 +2679,8 @@
         "CHTxGNN",
         "CaTxGNN",
         "DETxGNN",
-        "EuTxGNN",
         "FITxGNN",
         "HkTxGNN",
-        "KrTxGNN",
         "NOTxGNN"
       ]
     },
@@ -2748,9 +2709,7 @@
         "AuTxGNN",
         "CaTxGNN",
         "DkTxGNN",
-        "HkTxGNN",
-        "KrTxGNN",
-        "MyTxGNN"
+        "HkTxGNN"
       ]
     },
     "db15305": {
