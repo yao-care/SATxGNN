@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية عن الفشل التنفسي (respiratory failure). 3 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن الفشل التنفسي (respiratory failure)
@@ -44,7 +44,7 @@ last_modified_at: 2026-12-21
 
 2026-12-16
 
-المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkRXcGQ4UVNXbmV4SFIxUGtQVlRoOW9HQkFLdllCeFlBSG45ZzE5SVVTNW9yWm5OampyOGxUSVo2NUlnWk5JN1lHOVFKU19CWUgxYWRzLUdEbHRuODhGdlFrcVJIZU1oa1UtSGZDeng3NkxIRmMtSXNKY1RtV2hTRHBMS1BsQzF4d0dFY19PbVpaQ0VqRmFEVW5VUmZWd21icFZFMUV5WEZQOHNMNTNyZGh6TTRieDE5?oc=5) · [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBaS1VDUUZxcmx4d041ZnhDYmUyRUNyTGVSUUx6Rl9FMGF4MDZkQzdnY196WV82Sm1xMEFMZVJZeWlIcjZzWlkwMTNKUlpxRE9BYmVv?oc=5)
+المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkRXcGQ4UVNXbmV4SFIxUGtQVlRoOW9HQkFLdllCeFlBSG45ZzE5SVVTNW9yWm5OampyOGxUSVo2NUlnWk5JN1lHOVFKU19CWUgxYWRzLUdEbHRuODhGdlFrcVJIZU1oa1UtSGZDeng3NkxIRmMtSXNKY1RtV2hTRHBMS1BsQzF4d0dFY19PbVpaQ0VqRmFEVW5VUmZWd21icFZFMUV5WEZQOHNMNTNyZGh6TTRieDE5?oc=5)
 
 ---
 

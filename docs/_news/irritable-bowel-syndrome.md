@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن القولون العصبي (irritable bowel syndrome)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 11 خبرًا، 10 من الأدوية ذات الصلة."
+description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 14 خبرًا، 10 من الأدوية ذات الصلة."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن القولون العصبي (irritable bowel syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ القولون العصبي (irritable bowel syndrome)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و10 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و10 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,31 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (14)
+
+### [سرّ بسيط في طريقة أكلك قد يخفف آلام القولون العصبي - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgNBVV95cUxNZGFJUXo2NUxhTnVnY05NeWhvWFpldGRNYVl3aGJmTW9nRWlXZ2IwRGpMR0hwZW9ib2haeTAwb0ZvcjIyUks5c25VXzVrQUNYUS1mRW5XZ1pGUmgxb3NnNnFmbWktallpUGs3d2tXVnQ3VG1CSW5DR0V5UHpjQ0hPMDBYSGxsU1FqTTNUZjdCbzBNUE5KWXRfYWxHd2lVZDZSN2Q1c0tHMWtNWUFqN2hnaW01MDNqRGVtTkhsTFV2OG5oVDBmOTE5bi0xRVJHUW5haXB1Zk82aE45TVQ3bEk3TXBSRjFEaklwSzZGZ1J6S1BUVG4wRDhTRWJnRFRsMmwtc3FYOU5DWDduUVZLbmhFV3Y2b1hmeHhEN0pMY2dmOWhYVF9xand2aFJtWlNmSjNyVHI4ak5ReUQyVzRvY0xXWXJyOWZONHk5d2dnaDhLMmU3WldBdmF1eWkxZmNQaHJqZjJGeVdhUy1obFJXRGg0c05yaWhYTWlxaHVoRUVSdDJQRGd6R2ZmVlIwRU9tX09SeTZwNmV3cjVUR0ZaaUF3Sk9tcTN2UzYwcGhBZ0gzTnk1UV9KV1E?oc=5)
+
+2026-12-20
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitgNBVV95cUxNZGFJUXo2NUxhTnVnY05NeWhvWFpldGRNYVl3aGJmTW9nRWlXZ2IwRGpMR0hwZW9ib2haeTAwb0ZvcjIyUks5c25VXzVrQUNYUS1mRW5XZ1pGUmgxb3NnNnFmbWktallpUGs3d2tXVnQ3VG1CSW5DR0V5UHpjQ0hPMDBYSGxsU1FqTTNUZjdCbzBNUE5KWXRfYWxHd2lVZDZSN2Q1c0tHMWtNWUFqN2hnaW01MDNqRGVtTkhsTFV2OG5oVDBmOTE5bi0xRVJHUW5haXB1Zk82aE45TVQ3bEk3TXBSRjFEaklwSzZGZ1J6S1BUVG4wRDhTRWJnRFRsMmwtc3FYOU5DWDduUVZLbmhFV3Y2b1hmeHhEN0pMY2dmOWhYVF9xand2aFJtWlNmSjNyVHI4ak5ReUQyVzRvY0xXWXJyOWZONHk5d2dnaDhLMmU3WldBdmF1eWkxZmNQaHJqZjJGeVdhUy1obFJXRGg0c05yaWhYTWlxaHVoRUVSdDJQRGd6R2ZmVlIwRU9tX09SeTZwNmV3cjVUR0ZaaUF3Sk9tcTN2UzYwcGhBZ0gzTnk1UV9KV1E?oc=5)
+
+---
+
+### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - تليكسبريس](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KV0RKQ0JVY0lmMG5DTkdWMmQxandFeDR3TE5NNndLbEZkcWJGb1FkbXlpUS0ySTR3bWlLVXZPTnNzZFZRR0E2RHo1SdIBU0FVX3lxTE9UUkdYVmMyVkRtUTZzalNZa194d2hMQUxWaFJpY2NyS2N2TDBIa3JGazkwU0ZDSWZSRUtwWmZaRklMbENVZ0lRN0VaRzJwVFVlNnkw?oc=5)
+
+2026-12-19
+
+المصدر: [Telexpresse](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KV0RKQ0JVY0lmMG5DTkdWMmQxandFeDR3TE5NNndLbEZkcWJGb1FkbXlpUS0ySTR3bWlLVXZPTnNzZFZRR0E2RHo1SdIBU0FVX3lxTE9UUkdYVmMyVkRtUTZzalNZa194d2hMQUxWaFJpY2NyS2N2TDBIa3JGazkwU0ZDSWZSRUtwWmZaRklMbENVZ0lRN0VaRzJwVFVlNnkw?oc=5)
+
+---
+
+### [الخضيري يكشف 5 طرق لتخفيف أعراض القولون العصبي دون أدوية - صحيفة المرصد](https://news.google.com/rss/articles/CBMi0gVBVV95cUxNN3JyeFZLNVJ4MmtweFNfY0dKQnQ1N3J1cndueHNVTllYbGpnVlRzVUhpN2JpYTZrazlGbUUzMlVNWUVIVzBzcXBXS3Y2X2ZWb3NpNG81NV9BY24yWWJmcW1lMG4yRDZZd0NYNFpGNXczeTFHRkNjUDZKTWNkWGdUZWI2NW9nLWdCTXpMMUdJWkkxOHNEUGdCcTJTZ05nVEprd3RIREJRNVZhNXNjYnhMSWtZTU5rYlRra3ZZalQ0LS1Fd1U2ODQzUmxOX3FvYnhicHlCdFRyeEdzRm0tVHhfVHM5YmxDZWZPazNlQmhfOVV3ZlBGTDU1c2dJeWpPU1NkbG5udmlkRDg4R1Y4T3B6bVZLZWdiLUQyWkRJMF9vUXhJdWEtZUMwNkU1V21rencwUGg2bEYwWEQ1T3o2WFQxeFVRWkM0clZVMm9JX3ZuUkpEUjFWaFhOUFZ5dWpwYUFFYzhXQ3VHV3ZPZElQLTgyM2dYdHk4ZjR2Mk5CaEJGWGZJeDJpRkNWNzZJMWlBLVBLZTMtVDhFWTBDZWdFdV9VV044RFR6WENlMHNsMXQ2cjRtSHZXTlJjNzJrX3hPREpHc2RnMUR3RjA4elF0MkNMb2s0SGt5MEZJYjVSY1VEN2hmU1ZqUlJsc3c1QnoxQ29BR2hHenhiRnRlV29DeVF3bExfUDd5WWczQi12SGdLWWFwOTEtcEItTmttNEJ6ckJPYml5UEJ6UWR5cGx0bERDNlB2Zms2ZlA2TjlSaTZFa3Z4cm9vZk1VZnVJN0ltT3A2WW9NTlpHZFMzRm5IU1BJdUJESU0xNkdpOFgyYVdCQlZqZFVnWGw3UndPLVQzM3l4YTBNazM1RXptaUhIaHBSOVVmaEIza3Z6NWtUeS1LVmxsMHlhdUZXWkFNQTJSZDFMVV9Eekh0YkQxVHZIYWVBR1laVk4yRDczb2Z5VEZtRnJrUQ?oc=5)
+
+2026-12-19
+
+المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMi0gVBVV95cUxNN3JyeFZLNVJ4MmtweFNfY0dKQnQ1N3J1cndueHNVTllYbGpnVlRzVUhpN2JpYTZrazlGbUUzMlVNWUVIVzBzcXBXS3Y2X2ZWb3NpNG81NV9BY24yWWJmcW1lMG4yRDZZd0NYNFpGNXczeTFHRkNjUDZKTWNkWGdUZWI2NW9nLWdCTXpMMUdJWkkxOHNEUGdCcTJTZ05nVEprd3RIREJRNVZhNXNjYnhMSWtZTU5rYlRra3ZZalQ0LS1Fd1U2ODQzUmxOX3FvYnhicHlCdFRyeEdzRm0tVHhfVHM5YmxDZWZPazNlQmhfOVV3ZlBGTDU1c2dJeWpPU1NkbG5udmlkRDg4R1Y4T3B6bVZLZWdiLUQyWkRJMF9vUXhJdWEtZUMwNkU1V21rencwUGg2bEYwWEQ1T3o2WFQxeFVRWkM0clZVMm9JX3ZuUkpEUjFWaFhOUFZ5dWpwYUFFYzhXQ3VHV3ZPZElQLTgyM2dYdHk4ZjR2Mk5CaEJGWGZJeDJpRkNWNzZJMWlBLVBLZTMtVDhFWTBDZWdFdV9VV044RFR6WENlMHNsMXQ2cjRtSHZXTlJjNzJrX3hPREpHc2RnMUR3RjA4elF0MkNMb2s0SGt5MEZJYjVSY1VEN2hmU1ZqUlJsc3c1QnoxQ29BR2hHenhiRnRlV29DeVF3bExfUDd5WWczQi12SGdLWWFwOTEtcEItTmttNEJ6ckJPYml5UEJ6UWR5cGx0bERDNlB2Zms2ZlA2TjlSaTZFa3Z4cm9vZk1VZnVJN0ltT3A2WW9NTlpHZFMzRm5IU1BJdUJESU0xNkdpOFgyYVdCQlZqZFVnWGw3UndPLVQzM3l4YTBNazM1RXptaUhIaHBSOVVmaEIza3Z6NWtUeS1LVmxsMHlhdUZXWkFNQTJSZDFMVV9Eekh0YkQxVHZIYWVBR1laVk4yRDczb2Z5VEZtRnJrUQ?oc=5)
+
+---
 
 ### [أربع عادات في عطلة نهاية الأسبوع قد تفاقم أعراض القولون العصبي - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
 
@@ -56,19 +80,19 @@ last_modified_at: 2026-12-20
 
 ---
 
+### [#علاج القولون العصبي - مرسال قطر](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZlNSTzNkUTFkX1lLaFNFOVNhZXdyM0hTZW5nUnFrczB1NEYyOFp3S2psYU0yNzRCUDhITXZSSmRNNktTSVd0SzgxbXh4bVdKRVE3Qlpsd0hiWFg1S0lKTjg3ZkQtTGdzTFJCTENyMm4zSnkwZF9YZTlMbGhQbEhLWXl6QmdqYXZXTThzVHFUZEpKLW01SDVNTndxVkpyb042SXYzVVI0Rk5LbWZJM2FaTF9JZlVDbkRHclRkcmctUklaa1R0REZ0NGF6RkhxTU5KQmRlUU5TZ2c?oc=5)
+
+2026-12-18
+
+المصدر: [مرسال قطر](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZlNSTzNkUTFkX1lLaFNFOVNhZXdyM0hTZW5nUnFrczB1NEYyOFp3S2psYU0yNzRCUDhITXZSSmRNNktTSVd0SzgxbXh4bVdKRVE3Qlpsd0hiWFg1S0lKTjg3ZkQtTGdzTFJCTENyMm4zSnkwZF9YZTlMbGhQbEhLWXl6QmdqYXZXTThzVHFUZEpKLW01SDVNTndxVkpyb042SXYzVVI0Rk5LbWZJM2FaTF9JZlVDbkRHclRkcmctUklaa1R0REZ0NGF6RkhxTU5KQmRlUU5TZ2c?oc=5)
+
+---
+
 ### [العلاج السلوكي المعرفي يخفف أعراض القولون العصبي وعسر الهضم - بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE96LUhCUWhpOWIxQVJWa281N0lYRFROcmI4QUlpWjlsSlVVRV8yekRfMXVPbXc1M0VqZEticGQ2azk3Xy1KVEE?oc=5)
 
 2026-12-18
 
 المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE96LUhCUWhpOWIxQVJWa281N0lYRFROcmI4QUlpWjlsSlVVRV8yekRfMXVPbXc1M0VqZEticGQ2azk3Xy1KVEE?oc=5)
-
----
-
-### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - تليكسبريس](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KV0RKQ0JVY0lmMG5DTkdWMmQxandFeDR3TE5NNndLbEZkcWJGb1FkbXlpUS0ySTR3bWlLVXZPTnNzZFZRR0E2RHo1SdIBU0FVX3lxTE9UUkdYVmMyVkRtUTZzalNZa194d2hMQUxWaFJpY2NyS2N2TDBIa3JGazkwU0ZDSWZSRUtwWmZaRklMbENVZ0lRN0VaRzJwVFVlNnkw?oc=5)
-
-2026-12-18
-
-المصدر: [تليكسبريس](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KV0RKQ0JVY0lmMG5DTkdWMmQxandFeDR3TE5NNndLbEZkcWJGb1FkbXlpUS0ySTR3bWlLVXZPTnNzZFZRR0E2RHo1SdIBU0FVX3lxTE9UUkdYVmMyVkRtUTZzalNZa194d2hMQUxWaFJpY2NyS2N2TDBIa3JGazkwU0ZDSWZSRUtwWmZaRklMbENVZ0lRN0VaRzJwVFVlNnkw?oc=5) · [صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
 
 ---
 

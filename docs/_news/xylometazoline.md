@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Xylometazoline. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/xylometazoline/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Xylometazoline
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-21
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [السعال بعد نزلات البرد.. متى يصبح علامة تستدعى القلق؟ - اليوم السابع](https://news.google.com/rss/articles/CBMitgNBVV95cUxOc0F6elYxbkhJX1FGNmVkdF9wU0FZaXZweVpEYm9iTWR1UGdhMGlGMmY5S0xRdFBmbkNFZXBmd0Nyal9SemRMU1p6aVdLNlBZUkZMSTBLNnlzZDkwNEZkbUJkNldMYjkyTjhRTXpLTjJOODRrYms4Uy04cEtSc1pNWDljNWYtSEp4SHZZNXctd196dEhBUFBCR2dHOWdjakpLWU12Yi1jR0tva1pPTDNYMXh4WTNWaGhMbjdkbTZDNTZjZkMzeFBKV1gydVFjckZ0eHZPLVE5VV9XMGIybjlJcUNRQ1l4OWxuMjZYUTM2NkZMR3dIelBtcjRnSVhDSEotajZ3UlRHSWpzU2ltWC0ydThDZjZxRk56SFFrRFR2WlVwVGdjeWFXejIzS0E0c2dwU2prNWlXYWFtYkNISDV1MURocGNTeXhHQkdHNGN6ZEVsQ3NVeHNrRFR5VGgwd0NDczNXbHVaNmZUdzBjNmNFelY1VlFmR0FJanNLMUc5OVNSQ1Nvcko3THhGSlhPaFA2aC16emFyQnRCLUJKcHdfenhPbHRqclRXZ2JGT1hhamI4NGRKS0HSAbADQVVfeXFMTVBpbjdYLXp0SVRDS0l5aVB6UUFneHN3SjUxSGlBa3p5bGpYcFNFTGh5enN5SnRKdGc3N3l2dVd2NWU1TkExYlBEMTU4S2xQZllrekNtLTFIV09uS0NkcXhGcXUwMlV0VG96Y1FTVW4yb0ZXX2ZOZDdpX3ItYnNmTDBCS3p5X01vc0FJOW1GZ2phdURocTRRQzZoOGxhcDc4Y010c0RQa2xwWGxwRGpRVWNDQ1Y2Q1NIMDhITW9vVTB4ZW5zclZtZnZWNC1LVW41ZzdZcWZxRDI2SmtQUk9nMXZoZjltQTdRaENsUmJ1dTVCN3R3enZUQzV1WkZxRzRILWRKRG5KZ2NOWi0wX0FJZG5zcU84dWxDTGRCMFFiTUI3U09wS0FBUHJJWUI1c3kzM0dvVWh2VjJzazZIYVpSWEM4RTB0NDJNT053dW1BTHZfR2lxMGkxZHZzcTF2aENZOTUyWTd3NnJRNFZoZDA2dmdnVF9Hc002aGgyay0yRUFVUUxTRlBpUy0xaVpJbjdaWmQ0XzZvRlp3OWFqS3hyeDBYQ3lCeE1rZG1uVkNzbDR6?oc=5)
+
+2026-12-21 <span class="news-indication-tag">القلق</span> <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMitgNBVV95cUxOc0F6elYxbkhJX1FGNmVkdF9wU0FZaXZweVpEYm9iTWR1UGdhMGlGMmY5S0xRdFBmbkNFZXBmd0Nyal9SemRMU1p6aVdLNlBZUkZMSTBLNnlzZDkwNEZkbUJkNldMYjkyTjhRTXpLTjJOODRrYms4Uy04cEtSc1pNWDljNWYtSEp4SHZZNXctd196dEhBUFBCR2dHOWdjakpLWU12Yi1jR0tva1pPTDNYMXh4WTNWaGhMbjdkbTZDNTZjZkMzeFBKV1gydVFjckZ0eHZPLVE5VV9XMGIybjlJcUNRQ1l4OWxuMjZYUTM2NkZMR3dIelBtcjRnSVhDSEotajZ3UlRHSWpzU2ltWC0ydThDZjZxRk56SFFrRFR2WlVwVGdjeWFXejIzS0E0c2dwU2prNWlXYWFtYkNISDV1MURocGNTeXhHQkdHNGN6ZEVsQ3NVeHNrRFR5VGgwd0NDczNXbHVaNmZUdzBjNmNFelY1VlFmR0FJanNLMUc5OVNSQ1Nvcko3THhGSlhPaFA2aC16emFyQnRCLUJKcHdfenhPbHRqclRXZ2JGT1hhamI4NGRKS0HSAbADQVVfeXFMTVBpbjdYLXp0SVRDS0l5aVB6UUFneHN3SjUxSGlBa3p5bGpYcFNFTGh5enN5SnRKdGc3N3l2dVd2NWU1TkExYlBEMTU4S2xQZllrekNtLTFIV09uS0NkcXhGcXUwMlV0VG96Y1FTVW4yb0ZXX2ZOZDdpX3ItYnNmTDBCS3p5X01vc0FJOW1GZ2phdURocTRRQzZoOGxhcDc4Y010c0RQa2xwWGxwRGpRVWNDQ1Y2Q1NIMDhITW9vVTB4ZW5zclZtZnZWNC1LVW41ZzdZcWZxRDI2SmtQUk9nMXZoZjltQTdRaENsUmJ1dTVCN3R3enZUQzV1WkZxRzRILWRKRG5KZ2NOWi0wX0FJZG5zcU84dWxDTGRCMFFiTUI3U09wS0FBUHJJWUI1c3kzM0dvVWh2VjJzazZIYVpSWEM4RTB0NDJNT053dW1BTHZfR2lxMGkxZHZzcTF2aENZOTUyWTd3NnJRNFZoZDA2dmdnVF9Hc002aGgyay0yRUFVUUxTRlBpUy0xaVpJbjdaWmQ0XzZvRlp3OWFqS3hyeDBYQ3lCeE1rZG1uVkNzbDR6?oc=5)
+
+---
 
 ### [وفاة رضيعة رابعة بسبب البرد في غزة.. وتحرك فرنسي لكسر قيود دخول المساعدات للقطاع - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xY192R3VpZXJkWU9ST052WDFjZm00akNNY3c1bHBESXp5U0hIMU5SbXFBVEhHS0xYNzJxZzFMbFNWdDNHQVRNbUdHT1dtbV9Vc1pPSmVQMXpKcnN0MzM0?oc=5)
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-21
 <span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5WZVRzaE4td1k4UkRRUUZCSU5CWXNaaE5KZlFGWjFqaE4yTWQ3MGdMSnUwcjh0eU9UQjJQaGQwSE1NVmNiMWIzVE9MbWFPS1M5?oc=5)
-
----
-
-### [صيدلي يحذر من مخاطر جرعات زائدة لأدوية البرد والإنفلونزا تؤثر سلباً على الكبد](https://news.google.com/rss/articles/CBMiREFVX3lxTE96SDZWQzJScTF4ZXl1VnVWM3RhMVY3T2dQek5Fbld1b0ZGUUR4TzNpNFJtcDhQSDhYbmtqR01yUko4eUFB?oc=5)
-
-2026-12-07 <span class="news-indication-tag">البرد</span>
-
-<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE96SDZWQzJScTF4ZXl1VnVWM3RhMVY3T2dQek5Fbld1b0ZGUUR4TzNpNFJtcDhQSDhYbmtqR01yUko4eUFB?oc=5)
 
 ---
 
