@@ -1,41 +1,41 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 882,
+ "drugs_total": 1018,
  "level_counts": {
-  "L1": 13,
-  "L2": 39,
-  "L3": 33,
-  "L4": 76,
-  "L5": 692
+  "L1": 17,
+  "L2": 46,
+  "L3": 38,
+  "L4": 79,
+  "L5": 801
  },
- "level_na": 29,
- "public_pages": 882,
+ "level_na": 37,
+ "public_pages": 1018,
  "licence_snapshot": "sa_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 827,
-  "drugs_with_current": 827,
+  "drugs_with_data": 951,
+  "drugs_with_current": 951,
   "drugs_none_current": 0,
-  "drugs_without_data": 55,
+  "drugs_without_data": 67,
   "drugs_partial": 0,
-  "items_total": 3504,
-  "items_current": 3504
+  "items_total": 4184,
+  "items_current": 4184
  },
  "reviews": {
-  "records": 2049,
-  "pages": 836,
-  "public_pages_with_records": 836,
+  "records": 2214,
+  "pages": 932,
+  "public_pages_with_records": 932,
   "by_action": {
    "correct": 1352,
    "description_level": 2,
    "header_level": 2,
-   "mechanism": 681,
+   "mechanism": 846,
    "rereview": 6,
    "rereview_result": 6
   }
  },
  "fhir": {
-  "medication_knowledge": 882,
-  "clinical_use_definition": 4894
+  "medication_knowledge": 911,
+  "clinical_use_definition": 5060
  },
  "top_licensed": [
   {
@@ -75,6 +75,15 @@
    "i": "HIV infectious disease"
   },
   {
+   "t": "Memantine Hydrochloride",
+   "u": "/drugs/memantine-hydrochloride/",
+   "l": "L5",
+   "lt": 19,
+   "lv": 19,
+   "r": 1,
+   "i": "ارتفاع ضغط الشريان الرئوي"
+  },
+  {
    "t": "Moxifloxacin",
    "u": "/drugs/moxifloxacin/",
    "l": "L5",
@@ -84,6 +93,15 @@
    "i": "hyperamylasemia"
   },
   {
+   "t": "Moxifloxacin Hydrochloride",
+   "u": "/drugs/moxifloxacin-hydrochloride/",
+   "l": "L5",
+   "lt": 19,
+   "lv": 19,
+   "r": 1,
+   "i": "فرط الأميلاز في الدم"
+  },
+  {
    "t": "Prednisolone",
    "u": "/drugs/prednisolone/",
    "l": "L2",
@@ -91,24 +109,6 @@
    "lv": 19,
    "r": 3,
    "i": "alopecia areata"
-  },
-  {
-   "t": "Xylometazoline",
-   "u": "/drugs/xylometazoline/",
-   "l": "L3",
-   "lt": 19,
-   "lv": 19,
-   "r": 4,
-   "i": "أمراض التجويف الأنفي"
-  },
-  {
-   "t": "Budesonide",
-   "u": "/drugs/budesonide/",
-   "l": "L5",
-   "lt": 18,
-   "lv": 18,
-   "r": 3,
-   "i": "الإكزيما التأتبية"
   }
  ],
  "no_current": [],
@@ -170,13 +170,13 @@
   }
  ],
  "example": {
-  "t": "Peginterferon Alfa-2B",
-  "u": "/drugs/peginterferon-alfa-2b/",
+  "t": "Adrenaline",
+  "u": "/drugs/adrenaline/",
   "l": "L1",
-  "lt": 10,
-  "lv": 10,
-  "r": 3,
-  "i": "hepatitis B virus infection"
+  "lt": 13,
+  "lv": 13,
+  "r": 2,
+  "i": "مرض الرئة الانسدادي"
  },
  "recent_reviews": [
   {
@@ -375,29 +375,29 @@
   }
  ],
  "files": {
-  "search_index": 882,
-  "drugs_json": 882
+  "search_index": 1018,
+  "drugs_json": 1018
  },
  "by_level": {
   "L1": {
-   "n": 13,
-   "current": 13
+   "n": 17,
+   "current": 17
   },
   "L2": {
-   "n": 39,
-   "current": 39
+   "n": 46,
+   "current": 46
   },
   "L3": {
-   "n": 33,
-   "current": 33
+   "n": 38,
+   "current": 38
   },
   "L4": {
-   "n": 76,
-   "current": 76
+   "n": 79,
+   "current": 79
   },
   "L5": {
-   "n": 692,
-   "current": 692
+   "n": 801,
+   "current": 801
   }
  },
  "cross": {

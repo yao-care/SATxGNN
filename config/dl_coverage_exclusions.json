@@ -1,0 +1,12 @@
+{
+  "_note": "證據包的 DL 預測對到別的藥或已有同 DrugBank ID 的公開頁，check_dl_coverage 不檢查（每筆附理由）",
+  "exclusions": {
+    "betamethasone_dipropionate": "同一 DrugBank ID（DB00443）在本批已開 betamethasone_valerate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "biperiden_hydrochloride": "同一 DrugBank ID（DB00810）在本批已開 biperiden_lactate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "clindamycin_hydrochloride": "同一 DrugBank ID（DB01190）在本批已開 clindamycin_phosphate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "diclofenac_potassium": "同一 DrugBank ID（DB00586）在本批已開 diclofenac_sodium 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "esomeprazole_magnesium": "同一 DrugBank ID（DB00736）在本批已開 esomeprazole_sodium 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "metoprolol_succinate": "同一 DrugBank ID（DB00264）在本批已開 metoprolol_tartrate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "morphine_hydrochloride": "同一 DrugBank ID（DB00295）在本批已開 morphine_sulfate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21"
+  }
+}
