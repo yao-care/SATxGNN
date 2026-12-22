@@ -1,126 +1,16 @@
 ---
-layout: default
-title: Desvenlafaxine Succinate
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 283
-evidence_level: L5
-indication_count: 8
-drugbank_id: DB06700
-monitor_inn: "Desvenlafaxine"
-predicted_indications: ["obsessive-compulsive disorder", "histrionic personality disorder (disease)", "paranoid personality disorder", "schizotypal personality disorder", "schizoid personality disorder", "Ohdo syndrome and variants", "benign paroxysmal torticollis of infancy", "agoraphobia"]
-last_modified_at: 2026-12-23
-description: "Desvenlafaxine Succinate: الاستطباب الجديد المتوقع اضطراب الوسواس القهري (obsessive-compulsive disorder) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 2 (السارية: 2)"
+layout: id_redirect
+permalink: /drugs/desvenlafaxine-succinate/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Desvenlafaxine Succinate
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **8** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Desvenlafaxine Succinate: اضطراب الوسواس القهري (obsessive-compulsive disorder)
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-ديسفينلافاكسين سكسينات دواء مسجّل في المملكة العربية السعودية، ويُصنَّف ضمن مثبطات إعادة امتصاص السيروتونين والنورإبينفرين.
-يتوقع نموذج TxGNN أن يكون مفيداً في **اضطراب الوسواس القهري (obsessive-compulsive disorder)**.
-لا توجد حالياً تجارب سريرية مسجلة لهذا الاستخدام. توجد **3 منشورات** في المصادر المجمّعة، وهي تتناول الاضطراب أو الحالات المرتبطة به بصورة غير مباشرة ولا تقيّم الدواء نفسه.
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتوقع | اضطراب الوسواس القهري (obsessive-compulsive disorder) |
-| درجة تنبؤ TxGNN | 0.9991 |
-| مستوى الأدلة | L5 |
-| حالة السوق في السعودية | مُسوَّق (التراخيص السارية: 2 من 2) |
-| عدد التراخيص | 2 (السارية: 2) |
-| القرار الموصى به | إيقاف مؤقت |
-
-## لماذا يبدو هذا التنبؤ معقولاً؟
-
-وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Desvenlafaxine Succinate (ترجمة غير رسمية): «الآلية الدقيقة للتأثير المضاد للاكتئاب للديسفينلافاكسين غير معروفة، ولكن يُعتقد أنها مرتبطة بتعزيز السيروتونين والنورإبينفرين في الجهاز العصبي المركزي، من خلال تثبيط إعادة امتصاصهما. وقد أظهرت الدراسات غير السريرية أن الديسفينلافاكسين مثبط SNRI قوي وانتقائي.» النص الأصلي بالإنجليزية: "The exact mechanism of the antidepressant action of desvenlafaxine is unknown, but is thought to be related to the potentiation of serotonin and norepinephrine in the central nervous system, through inhibition of their reuptake. Non-clinical studies have shown that desvenlafaxine is a potent and selective SNRI." ([DailyMed: Pristiq Extended-Release (desvenlafaxine succinate) prescribing information, Wyeth Pharmaceuticals LLC, a subsidiary of Pfizer Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce)، إصدار 2026-04-28؛ تاريخ الاطلاع 2026-12-22). وبحسب المعروف عن فئته الدوائية، فإن ديسفينلافاكسين من مثبطات إعادة امتصاص السيروتونين والنورإبينفرين، ومن الناحية الآلية قد ينطبق على اضطراب الوسواس القهري.
-
-يدعم هذا التوجه من حيث المبدأ أن الجهاز السيروتونيني يؤدي دوراً محورياً في الفيزيولوجيا المرضية للوسواس القهري. وتشير مراجعة منشورة عام 2014 إلى ذلك، وتستعرض الدراسات مزدوجة التعمية لمضادات الاكتئاب ذات التأثير السيروتونيني الواضح في هذا الاضطراب.
-
-غير أن هذه المراجعة تتناول فئة مضادات الاكتئاب السيروتونينية عموماً، ولا تقيّم ديسفينلافاكسين بذاته. لذلك يبقى الربط الآلي فرضية تحتاج إلى تحقق، وهو لا يثبت فعالية هذا الدواء في الوسواس القهري.
-
-## أدلة التجارب السريرية
-
-لا توجد حالياً تجارب سريرية ذات صلة مسجّلة.
-
-## أدلة الأدبيات العلمية
-
-| PMID | السنة | النوع | المجلة | أبرز النتائج |
-|------|-----|------|------|---------|
-| [24766145](https://pubmed.ncbi.nlm.nih.gov/24766145/) | 2014 | مراجعة | Expert Opinion on Pharmacotherapy | مراجعة محدّثة للدراسات مزدوجة التعمية التي اختبرت مضادات الاكتئاب السيروتونينية في الوسواس القهري، وتؤكد الدور المحوري للجهاز السيروتونيني في فيزيولوجيته المرضية. لا تقيّم ديسفينلافاكسين تحديداً |
-| [40224942](https://pubmed.ncbi.nlm.nih.gov/40224942/) | 2025 | غير مصنّف | Psychiatry and Clinical Psychopharmacology | يتناول إضافة ريسبيريدون لعلاج اضطراب الأعراض الجسدية المقاوم لمضادات الاكتئاب. يذكر أن الريسبيريدون عامل مساعد فعّال في الوسواس القهري والاكتئاب المقاوم للعلاج، وصلته بالدواء موضوع التقرير غير مباشرة |
-| [36686097](https://pubmed.ncbi.nlm.nih.gov/36686097/) | 2022 | مراجعة | Cureus | مراجعة شاملة لاكتئاب ما بعد الولادة، وتذكر أنه قد يؤدي لاحقاً إلى الوسواس القهري والقلق لدى الأم. صلتها بالدواء غير مباشرة |
-
-## معلومات السوق في المملكة العربية السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| DAVLEX | DESVENLAFAXINE SUCCINATE | UNITED INTERNATIONAL COMPANY | ساري |
-| PRISTIQ 50MG EXTENDED RELEASE TABLETS | DESVENLAFAXINE SUCCINATE | PFIZER | ساري |
-
-<!-- licenses:end -->
-
-## اعتبارات السلامة
-
-يرجى الرجوع إلى النشرة الدوائية للاطلاع على معلومات السلامة.
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- درجة التنبؤ مرتفعة (0.9991)، لكن لا توجد تجارب سريرية، ولا دراسة في الأدبيات تقيّم ديسفينلافاكسين نفسه في اضطراب الوسواس القهري. لذلك يبقى مستوى الأدلة L5 أي تنبؤاً نموذجياً فقط.
-- بيانات السلامة وآلية العمل غير متوفرة حالياً، ولا يمكن الانتقال إلى مرحلة تقييم السلامة قبل استكمالها.
-
-**للمضي قدماً يلزم:**
-- الحصول على النشرة الدوائية المعتمدة من هيئة الغذاء والدواء السعودية وتحليل التحذيرات وموانع الاستعمال.
-- استكمال بيانات آلية العمل من مصدر دوائي مرجعي.
-- البحث عن دراسات سريرية أو دراسات مراقبة تقيّم ديسفينلافاكسين مباشرة في اضطراب الوسواس القهري، أو تصميم تجربة استكشافية.
-- مراجعة التداخلات الدوائية المحتملة، إذ لم تُسترجع أي بيانات عنها حتى الآن.
-
-<!-- review:begin log -->
-
-## سجل المراجعة
-
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
-
-| تاريخ المراجعة | البند | الإجراء | المصدر |
-|------|------|------|------|
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Pristiq Extended-Release (desvenlafaxine succinate) prescribing information, Wyeth Pharmaceuticals LLC, a subsidiary of Pfizer Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce) |
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Pristiq Extended-Release (desvenlafaxine succinate) prescribing information, Wyeth Pharmaceuticals LLC, a subsidiary of Pfizer Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f43610c-f290-46ea-d186-4f998ed99fce) |
-
-<!-- review:end log -->
-
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/desvenlafaxine/">
+<meta http-equiv="refresh" content="0; url=/drugs/desvenlafaxine/">
+<script>location="/drugs/desvenlafaxine/"</script>
+<a href="/drugs/desvenlafaxine/">/drugs/desvenlafaxine/</a>
+</html>

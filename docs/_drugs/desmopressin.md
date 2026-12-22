@@ -3,6 +3,7 @@ layout: default
 title: Desmopressin
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 243
+drugbank_id: DB00035
 evidence_level: L5
 indication_count: 6
 monitor_inn: "Desmopressin"

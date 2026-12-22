@@ -1,132 +1,16 @@
 ---
-layout: default
-title: Fexofenadine Hydrochloride
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 410
-evidence_level: L5
-indication_count: 1
-drugbank_id: DB00950
-monitor_inn: "Fexofenadine"
-predicted_indications: ["rosacea conjunctivitis"]
-last_modified_at: 2026-12-22
-description: "Fexofenadine Hydrochloride: الاستطباب الجديد المتوقع التهاب الملتحمة الوردي (rosacea conjunctivitis) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 11 (السارية: 11)"
+layout: id_redirect
+permalink: /drugs/fexofenadine-hydrochloride/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Fexofenadine Hydrochloride
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **1** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Fexofenadine Hydrochloride: التهاب الملتحمة الوردي (rosacea conjunctivitis)
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-فيكسوفينادين هيدروكلوريد مضاد انتقائي لمستقبلات الهيستامين H1 المحيطية. يتنبأ نموذج TxGNN بأنه قد يكون فعالاً في **التهاب الملتحمة الوردي (rosacea conjunctivitis)**، لكن البيانات المجمّعة لهذا التقرير لا تتضمن **أي تجربة سريرية ولا أي منشور علمي** يدعم هذا الاتجاه حالياً، فالتنبؤ قائم على النموذج وحده.
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتنبأ به | التهاب الملتحمة الوردي (rosacea conjunctivitis) |
-| درجة تنبؤ TxGNN | 0.9985 |
-| مستوى الأدلة | L5 |
-| حالة السوق في المملكة العربية السعودية | مُسوَّق (التراخيص السارية: 11 من 11) |
-| عدد التراخيص | 11 (السارية: 11) |
-| القرار الموصى به | إيقاف مؤقت |
-
-## لماذا قد يبدو هذا التنبؤ معقولاً، ولماذا يبقى ضعيفاً؟
-
-فيكسوفينادين مضاد انتقائي (ناهض عكسي) لمستقبلات الهيستامين H1 المحيطية. الرابط المحتمل أنه قد يخفف التهاب سطح العين والحكة وزيادة نفاذية الأوعية التي يسببها الهيستامين، كما يحدث في التهاب الملتحمة التحسسي. وفقًا لقاعدة بيانات ChEMBL (EMBL-EBI)، فإن آلية العمل المسجلة لـ Fexofenadine Hydrochloride هي (ترجمة غير رسمية): «مضاد لمستقبلات الهيستامين H1». النص الأصلي بالإنجليزية: "Histamine H1 receptor antagonist" ([ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618)، CC BY-SA 3.0؛ تاريخ الاطلاع 2026-12-22).
-
-لكن الملاءمة الآلية هنا ضعيفة وتخمينية. فالتهاب الملتحمة المصاحب للوردية (الوردية العينية) ينتج أساساً عن:
-
-- خلل غدد ميبوميوس وعدم استقرار طبقة الدموع.
-- عوامل مثل العُثّة الجلدية (Demodex) والاستعمار الميكروبي.
-- تنشيط المناعة الفطرية (مثل مساري كاليكرين-5 وLL-37).
-- الالتهاب الذي تتوسطه إنزيمات MMP.
-
-ودور الهيستامين في هذه الحالة محدود. كما أن مضادات الهيستامين الفموية من الجيل الثاني تخترق سطح العين بشكل محدود، وقد تزيد جفاف العين بتأثير شبيه بمضادات الكولين، وهذا قد يكون عكسياً في حالة تتميز أصلاً بعدم استقرار طبقة الدموع. والدرجة المرتفعة جداً (0.9985) نتيجة نموذج حسابي فقط ولا تسندها أي دراسة.
-
-## الأدلة من التجارب السريرية
-
-لا توجد حالياً تجارب سريرية مسجّلة ذات صلة.
-
-## الأدلة من الأدبيات العلمية
-
-لا توجد حالياً أدبيات ذات صلة.
-
-## معلومات السوق في المملكة العربية السعودية
-
-حالة السوق: مسوّق. جميع التراخيص الـ11 المسجّلة سارية، وكلها لمستحضرات أحادية المكوّن. لا يتوفر نص الاستطباب المعتمد في البيانات المحلية.
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| FENADEX 120 MG F- CTABLETS | FEXOFENADINE HYDROCHLORIDE | The Jordanian Pharmaceutical Manufacturing Medical Equipment Co. Ltd.… | ساري |
-| FENADEX 180MG F.C. TABLETS | FEXOFENADINE HYDROCHLORIDE | The Jordanian Pharmaceutical Manufacturing Medical Equipment Co. Ltd.… | ساري |
-| FENADEX 60 MG F-C TABLETS | FEXOFENADINE HYDROCHLORIDE | The Jordanian Pharmaceutical Manufacturing Medical Equipment Co. Ltd.… | ساري |
-| FEXODINE 120MG TABLET | FEXOFENADINE HYDROCHLORIDE | TABUK PHARMACEUTICAL MANUFACTURING CO. | ساري |
-| FEXODINE 180MG TABLET | FEXOFENADINE HYDROCHLORIDE | TABUK PHARMACEUTICAL MANUFACTURING CO. | ساري |
-
-يعرض الجدول أعلاه 5 من أصل 11 من المنتجات المسجلة في البيانات.
-
-<!-- licenses:end -->
-
-## اعتبارات السلامة
-
-يُرجى الرجوع إلى النشرة الدوائية للاطلاع على معلومات السلامة.
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- التنبؤ قائم على نموذج TxGNN وحده دون أي تجربة سريرية أو منشور يدرس هذا المرض مباشرة، والملاءمة الآلية ضعيفة، لذلك يبقى مستوى الأدلة L5.
-
-**للمضي قدماً يلزم ما يلي:**
-- بيانات آلية العمل التفصيلية (MOA) للدواء.
-- مراجعة منهجية للأدبيات حول دور الهيستامين في التهاب الملتحمة المصاحب للوردية.
-- دراسات مخبرية أو استكشافية صغيرة تختبر الجدوى قبل أي تجربة سريرية.
-- الحصول على نص النشرة الدوائية المعتمدة من الهيئة العامة للغذاء والدواء لمراجعة التحذيرات وموانع الاستعمال.
-- تقييم خطر جفاف العين لدى هذه الفئة من المرضى.
-
-<!-- review:begin log -->
-
-## سجل المراجعة
-
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
-
-| تاريخ المراجعة | البند | الإجراء | المصدر |
-|------|------|------|------|
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL1200618 (fexofenadine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200618) |
-
-<!-- review:end log -->
-
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/fexofenadine/">
+<meta http-equiv="refresh" content="0; url=/drugs/fexofenadine/">
+<script>location="/drugs/fexofenadine/"</script>
+<a href="/drugs/fexofenadine/">/drugs/fexofenadine/</a>
+</html>

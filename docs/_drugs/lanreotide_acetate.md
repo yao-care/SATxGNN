@@ -1,120 +1,16 @@
 ---
-layout: default
-title: Lanreotide Acetate
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 558
-evidence_level: L5
-indication_count: 5
-drugbank_id: DB06791
-monitor_inn: "Lanreotide"
-predicted_indications: ["hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "Ambras type hypertrichosis universalis congenita"]
-last_modified_at: 2026-12-22
-description: "Lanreotide Acetate: الاستطباب الجديد المتوقع فرط الشعر (hypertrichosis (disease)) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 3 (السارية: 3)"
+layout: id_redirect
+permalink: /drugs/lanreotide-acetate/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Lanreotide Acetate
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **5** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Lanreotide Acetate: فرط الشعر (hypertrichosis (disease))
-{: .text-alpha }
-
-## ملخص بجملة واحدة
-
-لانريوتيد أسيتات دواء من نظائر السوماتوستاتين يثبّط إفراز هرمون النمو وعامل النمو الشبيه بالإنسولين-1 (IGF-1) وهرمونات أخرى. يتوقع نموذج TxGNN أنه قد يكون مفيداً في **فرط الشعر (hypertrichosis (disease))** بدرجة 0.9997، لكن البيانات المجمّعة لهذا التقرير لا تتضمن **أي تجربة سريرية ولا أي منشور علمي** يدعم هذا الاتجاه، فالتوقع نتيجة نموذج حاسوبي فقط.
-
----
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتوقع | فرط الشعر (hypertrichosis (disease)) |
-| درجة توقع TxGNN | 0.9997 |
-| مستوى الأدلة | L5 |
-| حالة السوق في السعودية | مُسوَّق (التراخيص السارية: 3 من 3) |
-| عدد التراخيص | 3 (السارية: 3) |
-| القرار الموصى به | إيقاف مؤقت |
-
----
-
-## لماذا قد يبدو هذا التوقع معقولاً؟
-
-لانريوتيد نظير للسوماتوستاتين يعمل على مستقبلات السوماتوستاتين من النوع SSTR2 وSSTR5، ويخفض إفراز هرمون النمو وIGF-1. بيانات آلية العمل التفصيلية غير متوفرة حالياً ضمن المعطيات المجمّعة لهذا التقرير، لذلك لا يمكن التحقق من الصلة الآلية بصورة مستقلة.
-
-الصلة الوحيدة الممكنة نظرية وضعيفة: تغيّرات نمو الشعر ترتبط بإشارات هرمون النمو وIGF-1 (كما في ضخامة الأطراف)، وفرط الشعر يُعرف كأثر جانبي لبعض الأدوية. لكن اتجاه التأثير غير واضح، فقد يزيد خفض هذه الإشارات الشعر أو يقلله، ولا يوجد ما يثبت فائدة علاجية.
-
-درجة TxGNN المرتفعة مخرَج من النموذج فقط، ولا تسندها أي دراسة سريرية أو منشور.
-
----
-
-## الأدلة من التجارب السريرية
-
-لا توجد حالياً تجارب سريرية مسجلة ذات صلة.
-
-## الأدلة من الأدبيات العلمية
-
-لا توجد حالياً منشورات ذات صلة.
-
----
-
-## معلومات السوق في السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| SOMATULINE AUTOGEL 120 MG SOLUTION FOR INJECTION IN PRE-FILLE | LANREOTIDE ACETATE | IPSEN PHARMA BIOTECH | ساري |
-| SOMATULINE AUTOGEL 60 MG SOLUTION FOR INJECTION IN PRE-FILLE | LANREOTIDE ACETATE | IPSEN PHARMA BIOTECH | ساري |
-| SOMATULINE AUTOGEL 90 MG SOLUTION FOR INJECTION IN PRE-FILLE | LANREOTIDE ACETATE | IPSEN PHARMA BIOTECH | ساري |
-
-<!-- licenses:end -->
-
-جميع التراخيص الثلاثة سارية، والمنتجات من إنتاج شركة IPSEN PHARMA BIOTECH.
-
----
-
-## اعتبارات السلامة
-
-يُرجى الرجوع إلى النشرة الدوائية للاطلاع على معلومات السلامة.
-
----
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- لا توجد أي تجربة سريرية أو منشور يدرس لانريوتيد في فرط الشعر، ولا تتوفر صلة آلية مثبتة، والتوقع قائم على النموذج الحاسوبي فقط (مستوى الأدلة L5).
-
-**للمضي قدماً يلزم ما يلي:**
-- الحصول على بيانات آلية العمل من DrugBank لتحليل الصلة الآلية.
-- تنزيل النشرة الدوائية من موقع الهيئة العامة للغذاء والدواء وتحليل التحذيرات وموانع الاستعمال، فغيابها يمنع الانتقال إلى مرحلة فحص السلامة.
-- إجراء مراجعة منهجية للأدبيات ودراسات ما قبل سريرية تبيّن اتجاه تأثير مسار هرمون النمو/IGF-1 على بصيلات الشعر.
-- تقدير جدوى إجراء تجارب، مع مراعاة ندرة المرضى في بعض أشكال فرط الشعر الوراثية.
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/lanreotide/">
+<meta http-equiv="refresh" content="0; url=/drugs/lanreotide/">
+<script>location="/drugs/lanreotide/"</script>
+<a href="/drugs/lanreotide/">/drugs/lanreotide/</a>
+</html>

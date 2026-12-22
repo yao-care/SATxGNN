@@ -3,6 +3,7 @@ layout: default
 title: Desvenlafaxine
 parent: أدلة متوسطة (L3-L4)
 nav_order: 245
+drugbank_id: DB06700
 evidence_level: L4
 indication_count: 8
 last_modified_at: 2026-11-24

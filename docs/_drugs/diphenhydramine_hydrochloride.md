@@ -1,108 +1,16 @@
 ---
-layout: default
-title: Diphenhydramine Hydrochloride
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 309
-evidence_level: L5
-indication_count: 1
-drugbank_id: DB01075
-monitor_inn: "Diphenhydramine"
-predicted_indications: ["rosacea conjunctivitis"]
-last_modified_at: 2026-12-22
-description: "Diphenhydramine Hydrochloride: الاستطباب الجديد المتوقع التهاب الملتحمة الوردي (rosacea conjunctivitis) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 4 (السارية: 4)"
+layout: id_redirect
+permalink: /drugs/diphenhydramine-hydrochloride/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Diphenhydramine Hydrochloride
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **1** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Diphenhydramine Hydrochloride: التهاب الملتحمة الوردي (rosacea conjunctivitis)
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-ديفينهيدرامين هيدروكلوريد مضاد هيستامين من الجيل الأول يحجب مستقبلات H1 وله نشاط مضاد للكولين ملحوظ.
-يتوقع نموذج TxGNN أنه قد يكون مفيداً في **التهاب الملتحمة الوردي (rosacea conjunctivitis)**،
-لكن البيانات المجمّعة لهذا التقرير لا تتضمن **أي تجربة سريرية ولا أي منشور علمي** يدرس هذا المرض مباشرة، فالتوقع قائم على النموذج وحده.
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتوقع | التهاب الملتحمة الوردي (rosacea conjunctivitis) |
-| درجة توقع TxGNN | 0.9920 |
-| مستوى الدليل | L5 |
-| حالة السوق في السعودية | مُسوَّق (التراخيص السارية: 4 من 4) |
-| عدد التراخيص | 4 (السارية: 4) |
-| القرار الموصى به | إيقاف مؤقت |
-
-## لماذا قد يبدو هذا التوقع معقولاً؟
-
-لا تتوافر حالياً بيانات تفصيلية عن آلية عمل الدواء ضمن البيانات المجمّعة لهذا التقرير. واستناداً إلى المعرفة الدوائية العامة، ديفينهيدرامين مضاد هيستامين من الجيل الأول يحجب مستقبلات H1 وله نشاط مضاد للكولين. وقد يخفف حجب H1 الحكة المصاحبة لالتهاب الملتحمة.
-
-غير أن الصلة الآلية هنا **ضعيفة وغير مباشرة**. فالوردية العينية ترتبط أساساً باضطراب المناعة الفطرية، وخلل غدد ميبوميوس، والتهاب حافة الجفن، وربما عوامل مرتبطة بالعثّ (Demodex) أو الميكروبات، ولا يُعد حجب H1 هدفاً رئيسياً في أي منها.
-
-كما أن النشاط المضاد للكولين قد يقلل إفراز الدموع ويزيد جفاف العين الذي يصاحب الوردية العينية كثيراً، ولذلك قد يكون الأثر الصافي ضاراً.
-
-## الأدلة من التجارب السريرية
-
-لا توجد حالياً تجارب سريرية مسجلة ذات صلة.
-
-## الأدلة من الأدبيات العلمية
-
-لا توجد حالياً أدبيات ذات صلة.
-
-## معلومات السوق في السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| AMYDRAMINE II SUGAR FREE SYRUP | DIPHENHYDRAMINE HYDROCHLORIDE | Gulf Pharmaceutical Industries (Julphar) | ساري |
-| BENADRYL ELIXIR 12.5MG-5ML | DIPHENHYDRAMINE HYDROCHLORIDE | PARK-DAVIS | ساري |
-| EXYLIN SYRUP 14MG-5ML | DIPHENHYDRAMINE HYDROCHLORIDE | SPIMACO | ساري |
-| EZIPECT 12.5MG-5ML SYRUP | DIPHENHYDRAMINE HYDROCHLORIDE | TABUK PHARMACEUTICAL MANUFACTURING CO. | ساري |
-
-<!-- licenses:end -->
-
-## اعتبارات السلامة
-
-يرجى الرجوع إلى النشرة الدوائية للاطلاع على معلومات السلامة.
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- مستوى الدليل L5، إذ لا توجد تجارب سريرية ولا منشورات تدرس التهاب الملتحمة الوردي مباشرة. والصلة الآلية ضعيفة، وقد يزيد النشاط المضاد للكولين جفاف العين فيكون الأثر الصافي ضاراً.
-
-**للمضي قدماً يلزم ما يلي:**
-- الحصول على تحذيرات النشرة الدوائية وموانع الاستعمال من الهيئة العامة للغذاء والدواء، وهي بيانات ضرورية قبل أي فحص للسلامة.
-- استكمال بيانات آلية العمل من DrugBank.
-- إجراء دراسات أولية أو سريرية تدرس الدواء في التهاب الملتحمة الوردي مباشرة، مع تقييم أثره على جفاف العين.
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/diphenhydramine/">
+<meta http-equiv="refresh" content="0; url=/drugs/diphenhydramine/">
+<script>location="/drugs/diphenhydramine/"</script>
+<a href="/drugs/diphenhydramine/">/drugs/diphenhydramine/</a>
+</html>

@@ -3,6 +3,7 @@ layout: default
 title: Bendamustine
 parent: أدلة مرتفعة (L1-L2)
 nav_order: 98
+drugbank_id: DB06769
 evidence_level: L1
 indication_count: 10
 last_modified_at: 2026-11-24

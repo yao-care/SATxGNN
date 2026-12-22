@@ -1,112 +1,16 @@
 ---
-layout: default
-title: Cefuroxime Sodium
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 189
-evidence_level: L5
-indication_count: 8
-drugbank_id: DB01112
-monitor_inn: "Cefuroxime"
-predicted_indications: ["polyclonal hyperviscosity syndrome", "hyperamylasemia", "congenital analbuminemia", "Peptostreptococcus infectious disease", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy"]
-last_modified_at: 2026-12-22
-description: "Cefuroxime Sodium: الاستطباب الجديد المتوقع متلازمة فرط اللزوجة متعددة النسائل (polyclonal hyperviscosity syndrome) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 17 (السارية: 17)"
+layout: id_redirect
+permalink: /drugs/cefuroxime-sodium/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Cefuroxime Sodium
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **8** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Cefuroxime Sodium: متلازمة فرط اللزوجة متعددة النسائل (polyclonal hyperviscosity syndrome)
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-سيفوروكسيم الصوديوم مضاد حيوي من فئة السيفالوسبورينات من الجيل الثاني، ويُعطى حقناً. يتنبأ نموذج TxGNN بأنه قد يكون ذا فائدة في **متلازمة فرط اللزوجة متعددة النسائل (polyclonal hyperviscosity syndrome)**. لا توجد **أي تجارب سريرية** ولا **منشورات علمية** تدرس هذا المرض مباشرة مع الدواء، لذا فالتنبؤ قائم على النموذج وحده.
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتوقع | متلازمة فرط اللزوجة متعددة النسائل (polyclonal hyperviscosity syndrome) |
-| درجة تنبؤ TxGNN | 0.9976 |
-| مستوى الأدلة | L5 |
-| حالة السوق في السعودية | مُسوَّق (التراخيص السارية: 17 من 17) |
-| عدد التراخيص | 17 (السارية: 17) |
-| القرار الموصى به | إيقاف مؤقت |
-
-## لماذا يبدو هذا التنبؤ محل نظر؟
-
-تتوفر حالياً بيانات تفصيلية عن آلية عمل الدواء. المعروف عن هذه الفئة أن السيفالوسبورينات تثبّط تصنيع جدار الخلية البكتيرية، فتعطي تأثيراً مضاداً للبكتيريا.
-
-أما متلازمة فرط اللزوجة متعددة النسائل فهي حالة تنشأ عن ارتفاع الغلوبولينات المناعية في المصل، وليست عملية بكتيرية. وبما أن الدواء ليس له هدف دوائي معروف في هذه الآلية، فلا تظهر صلة آلية معقولة بين الدواء وهذا المرض.
-
-الدرجة المرتفعة التي أعطاها النموذج (0.9976) ناتجة عن التقارب في شبكة العلاقات الحسابية. وهي لا تدل على فعالية سريرية، ولا يدعمها أي دليل تجريبي أو سريري.
-
-## الأدلة من التجارب السريرية
-
-لا توجد حالياً تجارب سريرية مسجلة ذات صلة.
-
-## الأدلة من الأدبيات العلمية
-
-لا توجد حالياً أدبيات علمية ذات صلة.
-
-## معلومات السوق في السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| CEFOFIX 1.5 GM VIAL | CEFUROXIME SODIUM | Al Hikma Pharmaceutical Portugal Lda | ساري |
-| CEFOFIX 750 MG VIALS | CEFUROXIME SODIUM | Al Hikma Pharmaceutical Portugal Lda | ساري |
-| Cefuroxime-Venus | CEFUROXIME SODIUM | VENUS REMEDIES LIMITED | ساري |
-| Cefuzime | CEFUROXIME SODIUM | GULF PHARMACEUTICAL INDUSTIRES- JULPHAR | ساري |
-| CEFUZIME 750 MG INJECTION,I.M - I.V VIAL | CEFUROXIME SODIUM | Gulf Pharmaceutical Industries (Julphar) | ساري |
-
-يعرض الجدول أعلاه 5 من أصل 17 من المنتجات المسجلة في البيانات.
-
-<!-- licenses:end -->
-
-الدواء مسوّق في المملكة العربية السعودية، وجميع التراخيص المحلية المسجلة للمادة الفعالة المفردة سارية. تتوفر منتجات متعددة من عدة شركات مصنّعة بأشكال حقن وريدية وعضلية. والبيانات المحلية المتاحة لا تتضمن نصاً للاستطبابات المعتمدة.
-
-## اعتبارات السلامة
-
-يرجى الرجوع إلى نشرة العبوة للاطلاع على معلومات السلامة.
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- لا توجد أي تجارب سريرية أو منشورات تدرس هذا المرض مع الدواء، وبالتالي يبقى مستوى الأدلة L5.
-- لا توجد صلة آلية معقولة بين دواء مضاد للبكتيريا ومرض ناتج عن ارتفاع الغلوبولينات المناعية، ويُرجَّح أن الدرجة المرتفعة ناتجة عن قرب الشبكة الحسابي.
-
-**للمضي قدماً يلزم ما يلي:**
-- الحصول على بيانات آلية العمل التفصيلية للدواء من مصدر مرجعي موثوق.
-- تحليل نشرة العبوة المعتمدة لدى هيئة الغذاء والدواء السعودية لاستخراج التحذيرات وموانع الاستعمال.
-- إيجاد مبرر آلي أو دليل مخبري أو سريري يربط الدواء بهذا المرض قبل أي تقييم إضافي.
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/cefuroxime/">
+<meta http-equiv="refresh" content="0; url=/drugs/cefuroxime/">
+<script>location="/drugs/cefuroxime/"</script>
+<a href="/drugs/cefuroxime/">/drugs/cefuroxime/</a>
+</html>

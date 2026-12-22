@@ -1,108 +1,16 @@
 ---
-layout: default
-title: Chloroquine Phosphate
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 202
-evidence_level: L5
-indication_count: 4
-drugbank_id: DB00608
-monitor_inn: "Chloroquine"
-predicted_indications: ["rheumatoid factor-positive polyarticular juvenile idiopathic arthritis", "rheumatoid nodulosis", "juvenile chronic polyarthritis", "juvenile idiopathic arthritis"]
-last_modified_at: 2026-12-22
-description: "Chloroquine Phosphate: الاستطباب الجديد المتوقع التهاب المفاصل الشبابي مجهول السبب المصحوب بعامل روماتويدي إيجابي في عدة مفاصل (rheumatoid factor-positive polyarticular juvenile idiopathic arthritis) (مستوى الدليل L5)."
+layout: id_redirect
+permalink: /drugs/chloroquine-phosphate/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Chloroquine Phosphate
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **4** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Chloroquine Phosphate: التهاب المفاصل الشبابي مجهول السبب المصحوب بعامل روماتويدي إيجابي في عدة مفاصل (rheumatoid factor-positive polyarticular juvenile idiopathic arthritis)
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-الكلوروكين فوسفات دواء مضاد للملاريا له تأثيرات مناعية معدِّلة. يتنبأ نموذج TxGNN بأنه قد يكون مفيداً في **التهاب المفاصل الشبابي مجهول السبب المصحوب بعامل روماتويدي إيجابي في عدة مفاصل (rheumatoid factor-positive polyarticular juvenile idiopathic arthritis)**. الأدلة الحالية ضعيفة: لا توجد تجارب سريرية مسجلة، وتوجد دراسة منشورة واحدة غير مباشرة عن هذا النوع الفرعي، وهي عن ليفلونوميد وليس الكلوروكين.
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتوقع | التهاب المفاصل الشبابي مجهول السبب المصحوب بعامل روماتويدي إيجابي في عدة مفاصل (rheumatoid factor-positive polyarticular juvenile idiopathic arthritis) |
-| درجة تنبؤ TxGNN | 0.9941 |
-| مستوى الأدلة | L5 |
-| حالة السوق في السعودية | مُسوَّق (التراخيص السارية: 5 من 5) |
-| عدد التراخيص | 5 (السارية: 5) |
-| القرار الموصى به | إيقاف مؤقت |
-
-## لماذا يبدو هذا التنبؤ معقولاً؟
-
-لا تتوافر حالياً بيانات تفصيلية عن آلية العمل الأصلية. وبحسب المعروف، فإن الكلوروكين مضاد للملاريا له تأثيرات مناعية معدِّلة، منها رفع قلوية الليزوزومات، وتثبيط معالجة المستضدات وعرضها عبر جزيئات MHC من الفئة الثانية، وتقليل إشارات المستقبلات الشبيهة بتول (Toll-like) وإطلاق السيتوكينات الالتهابية.
-
-قد تتقاطع هذه الآليات نظرياً مع المسارات المناعية الذاتية في هذا النوع الفرعي من التهاب المفاصل الشبابي. لكن البيانات المجمعة لهذا التقرير لا تتضمن دليلاً مباشراً على استخدام الكلوروكين في هذا النوع الفرعي، والدرجة العالية هي تنبؤ حسابي فقط.
-
-## الأدلة من التجارب السريرية
-
-لا توجد حالياً تجارب سريرية مسجلة ذات صلة.
-
-## الأدلة من المنشورات العلمية
-
-| PMID | السنة | النوع | المجلة | أهم النتائج |
-|------|-----|------|------|---------|
-| [24334641](https://pubmed.ncbi.nlm.nih.gov/24334641/) | 2014 | دراسة أترابية | The Journal of Rheumatology | وصف تجربة سريرية طويلة الأمد مع ليفلونوميد في التهاب المفاصل الشبابي مجهول السبب؛ الدراسة لا تتناول الكلوروكين |
-
-## معلومات السوق في السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| CHLOROQUIN PHOSPHATE 80MG/5ML SYRUR | CHLOROQUINE PHOSPHATE | PHARCO PHARMACEUTICAL | ساري |
-| CHLOROQUINE | CHLOROQUINE PHOSPHATE | RIYADH PHARMA | ساري |
-| MALAREX SYRUP 120MG-5ML | CHLOROQUINE PHOSPHATE | XELLIA PHARMACEUTICAL APS | ساري |
-| MALAREX TABLETS 250mg | CHLOROQUINE PHOSPHATE | XELLIA PHARMACEUTICAL APS | ساري |
-| RESOCHIN TAB 250MG | CHLOROQUINE PHOSPHATE | BAYER AG | ساري |
-
-<!-- licenses:end -->
-
-## اعتبارات السلامة
-
-لا تتوافر بيانات سلامة في المعلومات المجمعة لهذا التقرير، يرجى الرجوع إلى النشرة الداخلية للدواء. وتجدر الإشارة إلى أن المنشورات المتعلقة بالتهاب المفاصل الشبابي تتضمن تقرير حالة عن إحصار أذيني بطيني من الدرجة الثالثة أثناء العلاج بالكلوروكين، وهو إشارة سلامة قلبية تستدعي التقييم قبل أي توسيع للاستخدام.
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- التنبؤ حسابي فقط (المستوى L5)، ولا توجد تجارب سريرية، والدراسة الوحيدة المتعلقة بهذا النوع الفرعي لا تتناول الكلوروكين.
-
-**للمضي قدماً يلزم:**
-- استخراج تحذيرات وموانع الاستعمال من النشرة الداخلية المعتمدة لدى هيئة الغذاء والدواء السعودية.
-- استكمال بيانات آلية العمل من DrugBank.
-- مراجعة منهجية أو دراسات مباشرة عن الكلوروكين في التهاب المفاصل الشبابي مجهول السبب.
-- تقييم السلامة القلبية في الأطفال والمراهقين.
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/chloroquine/">
+<meta http-equiv="refresh" content="0; url=/drugs/chloroquine/">
+<script>location="/drugs/chloroquine/"</script>
+<a href="/drugs/chloroquine/">/drugs/chloroquine/</a>
+</html>

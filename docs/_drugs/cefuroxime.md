@@ -3,6 +3,7 @@ layout: default
 title: Cefuroxime
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 163
+drugbank_id: DB01112
 evidence_level: L5
 indication_count: 8
 monitor_inn: "Cefuroxime"

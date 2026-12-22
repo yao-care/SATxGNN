@@ -3,6 +3,7 @@ layout: default
 title: Bupropion
 parent: أدلة مرتفعة (L1-L2)
 nav_order: 127
+drugbank_id: DB01156
 evidence_level: L2
 indication_count: 10
 monitor_inn: "Bupropion"

@@ -3,6 +3,7 @@ layout: default
 title: Xylometazoline
 parent: أدلة متوسطة (L3-L4)
 nav_order: 881
+drugbank_id: DB06694
 evidence_level: L3
 indication_count: 1
 last_modified_at: 2026-11-24

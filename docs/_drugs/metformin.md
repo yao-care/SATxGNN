@@ -3,6 +3,7 @@ layout: default
 title: Metformin
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 543
+drugbank_id: DB00331
 evidence_level: L5
 indication_count: 5
 last_modified_at: 2026-11-24

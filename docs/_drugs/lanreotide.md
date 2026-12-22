@@ -3,6 +3,7 @@ layout: default
 title: Lanreotide
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 479
+drugbank_id: DB06791
 evidence_level: L5
 indication_count: 5
 last_modified_at: 2026-11-24

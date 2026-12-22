@@ -1,130 +1,16 @@
 ---
-layout: default
-title: Amantadine Sulfate
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 51
-evidence_level: L5
-indication_count: 4
-drugbank_id: DB00915
-monitor_inn: "Amantadine"
-predicted_indications: ["Rasmussen subacute encephalitis", "transaldolase deficiency", "myelitis", "PLA2G6-associated neurodegeneration"]
-last_modified_at: 2026-12-22
-description: "Amantadine Sulfate: الاستطباب الجديد المتوقع التهاب الدماغ تحت الحاد لراسموسن (Rasmussen subacute encephalitis) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 1 (السارية: 1)"
+layout: id_redirect
+permalink: /drugs/amantadine-sulfate/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Amantadine Sulfate
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **4** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Amantadine Sulfate: التهاب الدماغ تحت الحاد لراسموسن (Rasmussen subacute encephalitis)
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-أمانتادين سلفات دواء مُرخَّص في المملكة العربية السعودية بمنتج واحد أحادي المكوّن. يتنبأ نموذج TxGNN بأنه قد يكون فعالاً في **التهاب الدماغ تحت الحاد لراسموسن (Rasmussen subacute encephalitis)**، لكن البيانات المجمَّعة لهذا التقرير لا تتضمن **أي تجارب سريرية ولا أي منشورات** تدعم هذا الاتجاه، فالتنبؤ قائم على النموذج الحاسوبي وحده.
-
----
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتنبأ به | التهاب الدماغ تحت الحاد لراسموسن (Rasmussen subacute encephalitis) |
-| درجة تنبؤ TxGNN | 0.9948 |
-| مستوى الأدلة | L5 |
-| حالة السوق في السعودية | مُسوَّق (التراخيص السارية: 1 من 1) |
-| عدد التراخيص | 1 (السارية: 1) |
-| القرار الموصى به | إيقاف مؤقت |
-
----
-
-## لماذا يُعدّ هذا التنبؤ معقولاً؟
-
-وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Amantadine Sulfate (ترجمة غير رسمية): «إن الآلية التي يمارس بها الأمانتادين فعاليته في علاج خلل الحركة لدى المرضى المصابين بداء باركنسون أو كعلاج مساعد للليفودوبا/كاربيدوبا لدى المرضى المصابين بداء باركنسون الذين يعانون من نوبات 'الانطفاء' (off) غير معروفة. والأمانتادين مضادّ ضعيف غير تنافسي لمستقبل NMDA.» النص الأصلي بالإنجليزية: "The mechanism by which amantadine exerts efficacy in the treatment of dyskinesia in patients with Parkinson's disease or as adjunctive treatment to levodopa/carbidopa in patients with Parkinson's disease experiencing 'off' episodes is unknown. Amantadine is a weak uncompetitive antagonist of the NMDA receptor." ([DailyMed: Gocovri (amantadine) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2bee0631-0028-1314-e063-6394a90aaaed)، إصدار 2026-10-05؛ تاريخ الاطلاع 2026-12-22). المعروف عن الأمانتادين أنه مضاد لمستقبلات NMDA ويؤثر في النقل الدوباميني.
-
-الرابط الآلي المحتمل، وهو غير مُثبَت، أن حصر مستقبلات NMDA قد يخفف نظرياً السمية الاستثارية الناجمة عن الغلوتامات في متلازمة صرعية التهابية عصبية مثل التهاب دماغ راسموسن. لم تُقدَّم أي بيانات تدعم هذا الافتراض، لذا يبقى فرضية نظرية فقط.
-
----
-
-## الأدلة من التجارب السريرية
-
-لا توجد حالياً تجارب سريرية مسجلة ذات صلة.
-
----
-
-## الأدلة من الأدبيات
-
-لا توجد حالياً أدبيات ذات صلة.
-
----
-
-## معلومات السوق في المملكة العربية السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| PK-MERZ | AMANTADINE SULFATE | MERZ PHARMACEUTICAL | ساري |
-
-<!-- licenses:end -->
-
----
-
-## اعتبارات السلامة
-
-يُرجى الرجوع إلى النشرة الدوائية للاطلاع على معلومات السلامة.
-
----
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- التنبؤ نموذجي فقط (L5) دون أي تجارب سريرية أو منشورات تتناول هذا المرض، والرابط الآلي المقترح نظري وغير مدعوم ببيانات.
-
-**للمضي قدماً يلزم ما يلي:**
-- بيانات آلية العمل التفصيلية للدواء.
-- نص النشرة الدوائية المعتمدة من هيئة الغذاء والدواء السعودية (التحذيرات وموانع الاستعمال) لإجراء فحص السلامة.
-- مراجعة منهجية للأدبيات حول الأمانتادين أو مضادات NMDA في التهاب دماغ راسموسن.
-- دراسات أولية (ما قبل سريرية أو حالات سريرية) تدعم الفرضية قبل التفكير في تجربة سريرية.
-
-<!-- review:begin log -->
-
-## سجل المراجعة
-
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
-
-| تاريخ المراجعة | البند | الإجراء | المصدر |
-|------|------|------|------|
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Gocovri (amantadine) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2bee0631-0028-1314-e063-6394a90aaaed) |
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Gocovri (amantadine) prescribing information, Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2bee0631-0028-1314-e063-6394a90aaaed) |
-
-<!-- review:end log -->
-
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/amantadine/">
+<meta http-equiv="refresh" content="0; url=/drugs/amantadine/">
+<script>location="/drugs/amantadine/"</script>
+<a href="/drugs/amantadine/">/drugs/amantadine/</a>
+</html>

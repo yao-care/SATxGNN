@@ -3,6 +3,7 @@ layout: default
 title: Chlorpheniramine
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 175
+drugbank_id: DB01114
 evidence_level: L5
 indication_count: 1
 monitor_inn: "Chlorpheniramine"

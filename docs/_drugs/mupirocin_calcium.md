@@ -1,123 +1,16 @@
 ---
-layout: default
-title: Mupirocin Calcium
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 670
-evidence_level: L5
-indication_count: 2
-drugbank_id: DB00410
-monitor_inn: "Mupirocin"
-predicted_indications: ["pleural empyema (disease)", "punctate epithelial keratoconjunctivitis"]
-last_modified_at: 2026-12-22
-description: "Mupirocin Calcium: الاستطباب الجديد المتوقع دبيلة الجنب (pleural empyema (disease)) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 5 (السارية: 5)"
+layout: id_redirect
+permalink: /drugs/mupirocin-calcium/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Mupirocin Calcium
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **2** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Mupirocin Calcium: دبيلة الجنب (pleural empyema (disease))
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-الموبيروسين (كالسيوم) مضاد حيوي موضعي مرخّص محليًا في عدة مستحضرات. يتوقع نموذج TxGNN أن يكون له فائدة في **دبيلة الجنب (pleural empyema (disease))** بدرجة تنبؤ **0.9949**. غير أنه لا توجد حاليًا تجارب سريرية ولا منشورات تدرس هذا المرض مباشرة، فالدليل الحالي هو التنبؤ النموذجي وحده.
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتوقع | دبيلة الجنب (pleural empyema (disease)) |
-| درجة تنبؤ TxGNN | 0.9949 |
-| مستوى الأدلة | L5 |
-| حالة السوق في السعودية | مُسوَّق (التراخيص السارية: 5 من 5) |
-| عدد التراخيص | 5 (السارية: 5) |
-| القرار الموصى به | إيقاف مؤقت |
-
-## لماذا يبدو هذا التنبؤ معقولًا؟
-
-وفقًا لقسمي «Mechanism of Action» و«Microbiology» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Mupirocin Calcium (ترجمة غير رسمية): «الموبيروسين مضاد للبكتيريا مثبط لإنزيم RNA سينثيتاز. […] يثبط الموبيروسين تخليق البروتين البكتيري عن طريق الارتباط بشكل عكوس ونوعي بإنزيم إيزوليوسيل-الحمض النووي الريبي الناقل (tRNA) سينثيتاز البكتيري. والموبيروسين مبيد للبكتيريا عند التراكيز التي تتحقق بالإعطاء الموضعي.» النص الأصلي بالإنجليزية: "Mupirocin is an RNA synthetase inhibitor antibacterial. […] Mupirocin inhibits bacterial protein synthesis by reversibly and specifically binding to bacterial isoleucyl-transfer RNA (tRNA) synthetase. Mupirocin is bactericidal at concentrations achieved by topical administration." ([DailyMed: mupirocin prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1692855a-c6c1-4c30-aaa8-a761d635d931)، إصدار 2026-10-29؛ تاريخ الاطلاع 2026-12-22). استنادًا إلى المعلومات المعروفة، يُصنَّف الموبيروسين مضادًا حيويًا موضعيًا، ومن حيث المبدأ قد يكون لنشاطه المضاد للبكتيريا صلة بمرض التهابي بكتيري مثل دبيلة الجنب.
-
-دبيلة الجنب تجمّع قيحي في الحيز الجنبي ينتج غالبًا عن عدوى بكتيرية. هذا يمنح التنبؤ منطقًا بيولوجيًا عامًا، لكنه لا يكفي وحده. المستحضرات المرخّصة محليًا مراهم موضعية وأنفية، ولم يُحدَّد بعدُ كيف يمكن أن تصل هذه الأشكال إلى الحيز الجنبي. توافق طريقة الإعطاء مع المرض الجديد لم يُقيَّم بعد، وهو عائق جوهري أمام المضي في هذا المسار.
-
-## الأدلة من التجارب السريرية
-
-لا توجد حاليًا تجارب سريرية مسجلة ذات صلة.
-
-## الأدلة من الأدبيات العلمية
-
-لا توجد حاليًا أدبيات ذات صلة.
-
-## معلومات السوق في السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| Avoban | MUPIROCIN CALCIUM | Middle East Pharmaceutical Industries Co. Ltd. (MECP) | ساري |
-| AVOBAN 2% nasal ointment | MUPIROCIN CALCIUM | Middle East Pharmaceutical Industries Co. Ltd. (MECP) | ساري |
-| AVOBAN 2% W-W OINTMENT | MUPIROCIN CALCIUM | Middle East Pharmaceutical Industries Co. Ltd. (MECP) | ساري |
-| BACTROBAN NASAL OINTMENT 2% | MUPIROCIN CALCIUM | GLAXO | ساري |
-| BACTROBAN OINT 2% | MUPIROCIN CALCIUM | GLAXO | ساري |
-
-<!-- licenses:end -->
-
-الدواء متوفر في السوق، ولدى الشركات المصنِّعة (GLAXO وشركة الشرق الأوسط للصناعات الدوائية MECP) تراخيص سارية لمستحضرات أحادية المكوّن، تشمل مراهم موضعية ومراهم أنفية بتركيز 2%. لا توجد تراخيص ملغاة أو غير مسوَّقة في البيانات المتاحة.
-
-## اعتبارات السلامة
-
-يرجى الرجوع إلى النشرة الدوائية للاطلاع على معلومات السلامة.
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- التنبؤ قائم على النموذج فقط (مستوى الأدلة L5)، ولا توجد تجارب سريرية أو منشورات تدرس دبيلة الجنب مباشرة.
-- الأشكال الصيدلانية المرخّصة موضعية، ولم يثبت أنها تصلح لعلاج عدوى في الحيز الجنبي.
-
-**للمضي قدمًا يلزم ما يلي:**
-- الحصول على تحذيرات وموانع الاستعمال من النشرة الدوائية المعتمدة لدى هيئة الغذاء والدواء السعودية (SFDA)، وهو شرط لازم قبل أي فحص للسلامة.
-- استكمال بيانات آلية العمل لتحليل الصلة الآلية بالمرض الجديد.
-- مراجعة منهجية للأدبيات والتجارب المسجلة لتحديد وجود أي دراسة مباشرة عن دبيلة الجنب.
-- تقييم جدوى طريقة الإعطاء، أي هل يوجد شكل دوائي أو مسار إعطاء مناسب لهذا الاستطباب.
-
-<!-- review:begin log -->
-
-## سجل المراجعة
-
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
-
-| تاريخ المراجعة | البند | الإجراء | المصدر |
-|------|------|------|------|
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: mupirocin prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1692855a-c6c1-4c30-aaa8-a761d635d931) |
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: mupirocin prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1692855a-c6c1-4c30-aaa8-a761d635d931) |
-
-<!-- review:end log -->
-
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/mupirocin/">
+<meta http-equiv="refresh" content="0; url=/drugs/mupirocin/">
+<script>location="/drugs/mupirocin/"</script>
+<a href="/drugs/mupirocin/">/drugs/mupirocin/</a>
+</html>

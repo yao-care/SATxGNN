@@ -3,6 +3,7 @@ layout: default
 title: Betamethasone
 parent: أدلة متوسطة (L3-L4)
 nav_order: 104
+drugbank_id: DB00443
 evidence_level: L4
 indication_count: 7
 monitor_inn: "Betamethasone"

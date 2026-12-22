@@ -3,6 +3,7 @@ layout: default
 title: Donepezil
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 275
+drugbank_id: DB00843
 evidence_level: L5
 indication_count: 8
 last_modified_at: 2026-11-24

@@ -3,6 +3,7 @@ layout: default
 title: Hydroxyzine
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 421
+drugbank_id: DB00557
 evidence_level: L5
 indication_count: 1
 last_modified_at: 2026-11-24

@@ -1,110 +1,16 @@
 ---
-layout: default
-title: Quinidine Sulfate
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 818
-evidence_level: L5
-indication_count: 1
-drugbank_id: DB00908
-monitor_inn: "Quinidine"
-predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-12-22
-description: "Quinidine Sulfate: الاستطباب الجديد المتوقع متلازمة عدم الإدرار الكلوي غير الملائم لمضاد إدرار البول (nephrogenic syndrome of inappropriate antidiuresis) (مستوى الدليل L5)."
+layout: id_redirect
+permalink: /drugs/quinidine-sulfate/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Quinidine Sulfate
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **1** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Quinidine Sulfate: متلازمة عدم الإدرار الكلوي غير الملائم لمضاد إدرار البول (nephrogenic syndrome of inappropriate antidiuresis)
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-كينيدين سلفات دواء مضاد لاضطراب نظم القلب من الفئة Ia. يتنبأ نموذج TxGNN بأنه قد يكون مفيداً في **متلازمة عدم الإدرار الكلوي غير الملائم لمضاد إدرار البول (nephrogenic syndrome of inappropriate antidiuresis)** بدرجة 0.9927، ولكن لا توجد حالياً أي تجارب سريرية أو منشورات علمية تدعم هذا الاتجاه، فالتنبؤ قائم على النموذج وحده.
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتوقع | متلازمة عدم الإدرار الكلوي غير الملائم لمضاد إدرار البول (nephrogenic syndrome of inappropriate antidiuresis) |
-| درجة تنبؤ TxGNN | 0.9927 |
-| مستوى الدليل | L5 |
-| حالة السوق في السعودية | مُسوَّق (التراخيص السارية: 1 من 1) |
-| عدد التراخيص | 1 (السارية: 1) |
-| القرار الموصى به | إيقاف مؤقت |
-
-## لماذا يبدو هذا التنبؤ معقولاً؟
-
-وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Quinidine Sulfate (ترجمة غير رسمية): «لدى المرضى المصابين بالملاريا، يعمل كينيدين بشكل رئيسي كقاتل للمتقسّمات داخل كريات الدم الحمراء، مع تأثير ضئيل على الحيوانات البوغية أو على الطفيليات في المرحلة السابقة لكريات الدم الحمراء. وكينيدين قاتل للخلايا المشيجية لـ Plasmodium vivax وP. malariae، ولكن ليس لـ P. falciparum.» النص الأصلي بالإنجليزية: "In patients with malaria, quinidine acts primarily as an intra-erythrocytic schizonticide, with little effect upon sporozites or upon pre-erythrocytic parasites. Quinidine is gametocidal to Plasmodium vivax and P. malariae, but not to P. falciparum." ([DailyMed: quinidine gluconate prescribing information, Golden State Medical Supply](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ad2ad985-cca2-25b5-e053-2995a90a402f)، إصدار 2024-08-27؛ تاريخ الاطلاع 2026-12-22). المعروف أن الكينيدين من مضادات اضطراب النظم من الفئة Ia، ويحصر قنوات الصوديوم والبوتاسيوم، وله نشاط مضاد للمسكارين وحاصر لمستقبلات ألفا الأدرينالية.
-
-أما هذه المتلازمة فتنشأ عن طفرات مكتسبة للوظيفة في مستقبل الفازوبريسين V2 (AVPR2)، ما يسبب نشاطاً دائماً للمستقبل وإشارات cAMP في القناة الجامعة بالكلية، بمعزل عن مستوى الفازوبريسين في الدم. ولا توجد آلية دوائرية معروفة تربط تأثيرات الكينيدين بإشارات هذا المستقبل، لذا فأي آلية مقترحة تبقى افتراضية.
-
-الدرجة المرتفعة دون أي تجارب أو منشورات داعمة يرجَّح أنها نتيجة قصور في بيانات النموذج، ولا ينبغي اعتبارها دليلاً سريرياً. ومن الفرضيات الممكنة تعديل نقل الأيونات في الكلى أو تأثيرات خارج الهدف على إشارات المستقبلات المقترنة بالبروتين G، وهي تحتاج إلى تحقق في الدراسات قبل السريرية.
-
-## معلومات السوق في السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| QUINIDINE SULPHATE 200MG TAB | QUINIDINE SULFATE | WYETH | ساري |
-
-<!-- licenses:end -->
-
-## الاعتبارات السلامية
-
-يرجى الرجوع إلى النشرة الدوائية للاطلاع على معلومات السلامة.
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- لا توجد تجارب سريرية ولا منشورات تتناول هذه المتلازمة، ولا رابط دوائياً معروفاً بين آلية الكينيدين ومستقبل AVPR2، فالتنبؤ قائم على النموذج وحده (مستوى الدليل L5).
-
-**للمضي قدماً يلزم ما يلي:**
-- الحصول على بيانات آلية العمل الأصلية للدواء.
-- الحصول على تحذيرات وموانع الاستعمال من النشرة الدوائية المعتمدة لدى هيئة الغذاء والدواء السعودية.
-- إجراء دراسات قبل سريرية تختبر تأثير الكينيدين على نشاط مستقبل AVPR2 وإشارات cAMP.
-- مراجعة الأدبيات المتخصصة في هذه المتلازمة النادرة للتأكد من عدم وجود تقارير حالات ذات صلة.
-
-<!-- review:begin log -->
-
-## سجل المراجعة
-
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
-
-| تاريخ المراجعة | البند | الإجراء | المصدر |
-|------|------|------|------|
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: quinidine gluconate prescribing information, Golden State Medical Supply](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ad2ad985-cca2-25b5-e053-2995a90a402f) |
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: quinidine gluconate prescribing information, Golden State Medical Supply](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ad2ad985-cca2-25b5-e053-2995a90a402f) |
-
-<!-- review:end log -->
-
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/quinidine/">
+<meta http-equiv="refresh" content="0; url=/drugs/quinidine/">
+<script>location="/drugs/quinidine/"</script>
+<a href="/drugs/quinidine/">/drugs/quinidine/</a>
+</html>

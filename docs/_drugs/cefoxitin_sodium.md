@@ -1,119 +1,16 @@
 ---
-layout: default
-title: Cefoxitin Sodium
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 181
-evidence_level: L5
-indication_count: 8
-drugbank_id: DB01331
-monitor_inn: "Cefoxitin"
-predicted_indications: ["infectious otitis media", "chronic otitis media", "suppurative otitis media", "middle ear disease", "Ureaplasma urethritis", "toxocariasis", "otosalpingitis", "non-suppurative otitis media"]
-last_modified_at: 2026-12-22
-description: "Cefoxitin Sodium: الاستطباب الجديد المتوقع التهاب الأذن الوسطى الإنتاني (infectious otitis media) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 1 (السارية: 1)"
+layout: id_redirect
+permalink: /drugs/cefoxitin-sodium/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Cefoxitin Sodium
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **8** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Cefoxitin Sodium: التهاب الأذن الوسطى الإنتاني (infectious otitis media)
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-سيفوكسيتين الصوديوم مضاد حيوي بيتا-لاكتام من فئة السيفاميسين يُعطى بالحقن. يتوقع نموذج TxGNN أنه قد يكون مفيداً في **التهاب الأذن الوسطى الإنتاني (infectious otitis media)**، لكن البيانات المجمّعة لهذا التقرير لا تتضمن أي تجارب سريرية، وتتضمن منشوراً واحداً عاماً مرتبطاً بهذا المرض بصورة غير مباشرة.
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتوقع | التهاب الأذن الوسطى الإنتاني (infectious otitis media) |
-| درجة تنبؤ TxGNN | 0.9930 |
-| مستوى الأدلة | L5 |
-| حالة التسويق في السعودية | مُسوَّق (التراخيص السارية: 1 من 1) |
-| عدد التراخيص | 1 (السارية: 1) |
-| القرار الموصى به | إيقاف مؤقت |
-
-## لماذا يبدو هذا التنبؤ معقولاً؟
-
-وفقًا لقسمي «Mechanism of Action» و«Microbiology» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Cefoxitin Sodium (ترجمة غير رسمية): «سيفوكسيتين دواء مضاد للبكتيريا. […] سيفوكسيتين عامل قاتل للجراثيم يعمل عن طريق تثبيط تخليق جدار الخلية البكتيرية. يمتلك سيفوكسيتين نشاطًا في وجود بعض إنزيمات بيتا لاكتاماز، سواء البنسليناز أو السيفالوسبوريناز، لدى البكتيريا سالبة الغرام وموجبة الغرام.» النص الأصلي بالإنجليزية: "Cefoxitin is an antibacterial drug. […] Cefoxitin is a bactericidal agent that acts by inhibition of bacterial cell wall synthesis. Cefoxitin has activity in the presence of some beta-lactamases, both penicillinases and cephalosporinases, of Gram-negative and Gram-positive bacteria." ([DailyMed: Cefoxitin And Dextrose (cefoxitin sodium) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6c7e9485-1ede-411c-8c46-911439332864)، إصدار 2019-07-29؛ تاريخ الاطلاع 2026-12-22). ومن المعروف أن سيفوكسيتين ينتمي إلى مضادات بيتا-لاكتام الواسعة الطيف، وهي تعمل عموماً بتثبيط تخليق جدار الخلية البكتيرية، وبالتالي قد تكون ملائمة نظرياً لعدوى بكتيرية في الأذن الوسطى.
-
-غير أن هذا استدلال عام على مستوى الفئة الدوائية، ولا تدعمه في البيانات المتاحة دراسة تناولت سيفوكسيتين في التهاب الأذن الوسطى الإنتاني نفسه. لذلك يبقى التنبؤ قائماً على النموذج الحاسوبي وحده.
-
-## الأدلة من التجارب السريرية
-
-لا توجد حالياً تجارب سريرية مسجلة ذات صلة.
-
-## الأدلة من الأدبيات
-
-| PMID | السنة | النوع | المجلة | أبرز النتائج |
-|------|-----|------|------|---------|
-| [33061472](https://pubmed.ncbi.nlm.nih.gov/33061472/) | 2020 | مراجعة | Infection and Drug Resistance | مراجعة عن المكورات العنقودية الذهبية المقاومة للميثيسيلين (MRSA) من منظور «الصحة الواحدة»، وتذكر التهاب الأذن الوسطى ضمن الأمراض التي قد تسببها لدى البشر. لا تدرس سيفوكسيتين في هذا المرض. |
-
-## معلومات السوق في السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| FOXITIN 1GM VIAL I.V OR I.M ADMINISTRATI | CEFOXITIN SODIUM | TABUK PHARMACEUTICAL MANUFACTURING CO. | ساري |
-
-<!-- licenses:end -->
-
-## اعتبارات السلامة
-
-يُرجى الرجوع إلى النشرة الدوائية للاطلاع على معلومات السلامة.
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- لا توجد تجارب سريرية، والمنشور الوحيد المرتبط بالمرض المتوقع لا يدرس سيفوكسيتين مباشرة، لذا يبقى مستوى الأدلة L5 والتنبؤ قائماً على النموذج فقط.
-- بيانات السلامة وآلية العمل غير متوفرة في البيانات المجمّعة.
-
-**للمضي قدماً يلزم ما يلي:**
-- الحصول على النشرة الدوائية المعتمدة من هيئة الغذاء والدواء السعودية وتحليل التحذيرات وموانع الاستعمال.
-- استكمال بيانات آلية العمل من مصدر دوائي موثوق.
-- إجراء بحث منهجي عن دراسات سريرية تقيّم سيفوكسيتين تحديداً في التهاب الأذن الوسطى الإنتاني.
-- تقييم الملاءمة من حيث طريق الإعطاء (حقن وريدي/عضلي) مقابل متطلبات علاج التهاب الأذن الوسطى.
-
-<!-- review:begin log -->
-
-## سجل المراجعة
-
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
-
-| تاريخ المراجعة | البند | الإجراء | المصدر |
-|------|------|------|------|
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Cefoxitin And Dextrose (cefoxitin sodium) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6c7e9485-1ede-411c-8c46-911439332864) |
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Cefoxitin And Dextrose (cefoxitin sodium) prescribing information, B. Braun Medical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6c7e9485-1ede-411c-8c46-911439332864) |
-
-<!-- review:end log -->
-
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/cefoxitin/">
+<meta http-equiv="refresh" content="0; url=/drugs/cefoxitin/">
+<script>location="/drugs/cefoxitin/"</script>
+<a href="/drugs/cefoxitin/">/drugs/cefoxitin/</a>
+</html>

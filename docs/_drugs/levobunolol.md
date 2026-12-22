@@ -7,6 +7,7 @@ last_modified_at: 2026-11-24
 description: "Levobunolol: الاستخدامات المعروفة وحالة التسويق في المملكة العربية السعودية؛ لا يوجد حاليًا مؤشر جديد مرشح"
 predicted_indications: []
 indication_count: 0
+drugbank_id: DB01210
 evidence_level: N/A
 ---
 

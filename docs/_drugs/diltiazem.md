@@ -3,6 +3,7 @@ layout: default
 title: Diltiazem
 parent: الاستخدامات المعروفة فقط (لا توجد تنبؤات جديدة)
 nav_order: 262
+drugbank_id: DB00343
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-24

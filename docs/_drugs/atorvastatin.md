@@ -3,6 +3,7 @@ layout: default
 title: Atorvastatin
 parent: أدلة مرتفعة (L1-L2)
 nav_order: 81
+drugbank_id: DB01076
 evidence_level: L2
 indication_count: 4
 last_modified_at: 2026-11-24

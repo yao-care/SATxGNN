@@ -1,119 +1,16 @@
 ---
-layout: default
-title: Fluvoxamine Maleate
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 434
-evidence_level: L5
-indication_count: 9
-drugbank_id: DB00176
-monitor_inn: "Fluvoxamine"
-predicted_indications: ["histrionic personality disorder (disease)", "schizotypal personality disorder", "schizoid personality disorder", "paranoid personality disorder", "anxiety disorder", "agoraphobia", "benign paroxysmal torticollis of infancy", "dependent personality disorder", "narcissistic personality disorder"]
-last_modified_at: 2026-12-22
-description: "Fluvoxamine Maleate: الاستطباب الجديد المتوقع اضطراب الشخصية الهستيرية (histrionic personality disorder (disease)) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 2 (السارية: 2)"
+layout: id_redirect
+permalink: /drugs/fluvoxamine-maleate/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Fluvoxamine Maleate
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **9** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Fluvoxamine Maleate: اضطراب الشخصية الهستيرية (histrionic personality disorder (disease))
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-فلوفوكسامين مالئات دواء من فئة مثبطات إعادة امتصاص السيروتونين الانتقائية، ومرخّص محلياً بمنتجين. يتنبأ نموذج TxGNN بأنه قد يكون مفيداً في **اضطراب الشخصية الهستيرية (histrionic personality disorder (disease))**. لا توجد حالياً أي تجارب سريرية أو منشورات في البيانات المجمّعة لهذا التقرير تدرس هذا المرض مباشرة، لذلك يبقى التنبؤ قائماً على النموذج وحده.
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتوقع | اضطراب الشخصية الهستيرية (histrionic personality disorder (disease)) |
-| درجة التنبؤ في TxGNN | 1.0000 |
-| مستوى الأدلة | L5 |
-| حالة السوق في السعودية | مُسوَّق (التراخيص السارية: 2 من 2) |
-| عدد التراخيص | 2 (السارية: 2) |
-| القرار الموصى به | إيقاف مؤقت |
-
-## لماذا يبدو هذا التنبؤ معقولاً؟
-
-وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Fluvoxamine Maleate (ترجمة غير رسمية): «يُفترض أن آلية عمل ماليات الفلوفوكسامين في اضطراب الوسواس القهري مرتبطة بتثبيطه النوعي لإعادة قبط السيروتونين في عصبونات الدماغ. وقد ثبت أن الفلوفوكسامين مثبط قوي لناقل إعادة قبط السيروتونين في الدراسات قبل السريرية، سواء في المختبر أو في الجسم الحي.» النص الأصلي بالإنجليزية: "The mechanism of action of fluvoxamine maleate in obsessive compulsive disorder is presumed to be linked to its specific serotonin reuptake inhibition in brain neurons. Fluvoxamine has been shown to be a potent inhibitor of the serotonin reuptake transporter in preclinical studies, both in vitro and in vivo." ([DailyMed: fluvoxamine maleate prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4239fc32-e5cb-4393-b90c-742db42b5d07)، إصدار 2026-12-15؛ تاريخ الاطلاع 2026-12-22). وبحسب المعروف عموماً، ينتمي فلوفوكسامين إلى فئة مثبطات إعادة امتصاص السيروتونين الانتقائية، وهي تؤثر في الإشارات السيروتونينية في الدماغ. ومن الناحية النظرية قد يكون لذلك صلة بأعراض بعض الاضطرابات النفسية، ومنها اضطرابات الشخصية.
-
-هذه الصلة افتراض أولي فقط. لا تتضمن البيانات المجمّعة ما يربط آلية الدواء باضطراب الشخصية الهستيرية تحديداً، ولا دراسة سريرية أو منشوراً يتناول هذا المرض بالذات. لذلك ينبغي التعامل مع التنبؤ على أنه فرضية تحتاج إلى تحقق، وليس نتيجة مثبتة.
-
-## الأدلة من التجارب السريرية
-
-لا توجد حالياً تجارب سريرية مسجلة ذات صلة باضطراب الشخصية الهستيرية.
-
-## الأدلة من الأدبيات العلمية
-
-لا توجد حالياً أدبيات ذات صلة باضطراب الشخصية الهستيرية.
-
-## معلومات السوق في السعودية
-
-حالة السوق: مسوّق، وكلا الترخيصين ساريان ومخصصان لمنتجات أحادية المكوّن.
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| FAVERIN 100MG EC TABS | FLUVOXAMINE MALEATE | Mylan Laboratories SAS | ساري |
-| FAVERIN 50MG EC TABS | FLUVOXAMINE MALEATE | Mylan Laboratories SAS | ساري |
-
-<!-- licenses:end -->
-
-## اعتبارات السلامة
-
-لا تتوفر في البيانات المجمّعة معلومات عن التحذيرات الرئيسية أو موانع الاستعمال من نشرة العبوة المعتمدة. كما لم يُعثر على تداخلات دوائية مسجلة. يُرجى الرجوع إلى نشرة العبوة للاطلاع على معلومات السلامة.
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- درجة التنبؤ مرتفعة، لكن لا توجد تجارب سريرية أو منشورات تدرس هذا المرض مباشرة، ولذلك يقع مستوى الأدلة عند L5.
-- بيانات السلامة وآلية العمل غير مكتملة، وهذا يمنع الانتقال إلى مرحلة فحص السلامة.
-
-**للمضي قدماً يلزم ما يلي:**
-- تنزيل نشرة العبوة من موقع هيئة الغذاء والدواء السعودية وتحليل التحذيرات وموانع الاستعمال فيها، وهذه فجوة حاسمة.
-- استكمال بيانات آلية العمل من DrugBank لتقييم الصلة الآلياتية بالمرض المتوقع.
-- البحث عن دراسات سريرية أو منشورات تتناول اضطراب الشخصية الهستيرية مباشرة، أو تسجيل دراسة استكشافية.
-- مراجعة تقييم السلامة في هذه الفئة العلاجية قبل أي توسع في الاستطباب.
-
-<!-- review:begin log -->
-
-## سجل المراجعة
-
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
-
-| تاريخ المراجعة | البند | الإجراء | المصدر |
-|------|------|------|------|
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: fluvoxamine maleate prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4239fc32-e5cb-4393-b90c-742db42b5d07) |
-
-<!-- review:end log -->
-
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/fluvoxamine/">
+<meta http-equiv="refresh" content="0; url=/drugs/fluvoxamine/">
+<script>location="/drugs/fluvoxamine/"</script>
+<a href="/drugs/fluvoxamine/">/drugs/fluvoxamine/</a>
+</html>

@@ -1,115 +1,16 @@
 ---
-layout: default
-title: Epinastine Hydrochloride
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 360
-evidence_level: L5
-indication_count: 2
-drugbank_id: DB00751
-monitor_inn: "Epinastine"
-predicted_indications: ["rosacea conjunctivitis", "allergic urticaria"]
-last_modified_at: 2026-12-22
-description: "Epinastine Hydrochloride: الاستطباب الجديد المتوقع التهاب الملتحمة الوردي (rosacea conjunctivitis) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 1 (السارية: 1)"
+layout: id_redirect
+permalink: /drugs/epinastine-hydrochloride/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Epinastine Hydrochloride
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **2** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Epinastine Hydrochloride: التهاب الملتحمة الوردي (rosacea conjunctivitis)
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-إيبيناستين هيدروكلوريد دواء مضاد للحساسية يُسوَّق في المملكة العربية السعودية على شكل قطرة عين. يتنبأ نموذج TxGNN بأنه قد يكون مفيداً في **التهاب الملتحمة الوردي (rosacea conjunctivitis)** بدرجة تنبؤ 0.9957، لكن البيانات المجمّعة لهذا التقرير لا تتضمن أي تجارب سريرية أو منشورات تدرس هذا المرض مباشرة.
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| الاستطباب الأصلي | غير مسجل في البيانات المحلية |
-| الاستطباب الجديد المتوقع | التهاب الملتحمة الوردي (rosacea conjunctivitis) |
-| درجة تنبؤ TxGNN | 0.9957 |
-| مستوى الدليل | L5 |
-| حالة التسويق في السعودية | مُسوَّق (التراخيص السارية: 1 من 1) |
-| عدد التراخيص | 1 (السارية: 1) |
-| القرار الموصى به | إيقاف مؤقت |
-
-## لماذا يبدو هذا التنبؤ معقولاً؟
-
-وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Epinastine Hydrochloride (ترجمة غير رسمية): «الإبيناستين مضاد مباشر لمستقبلات H 1 فعّال موضعيًا، ومثبط لتحرر الهيستامين من الخلية البدينة. والإبيناستين انتقائي لمستقبل الهيستامين H 1 وله ألفة لمستقبل الهيستامين H 2.» النص الأصلي بالإنجليزية: "Epinastine is a topically active, direct H 1 -receptor antagonist and an inhibitor of the release of histamine from the mast cell. Epinastine is selective for the histamine H 1 -receptor and has affinity for the histamine H 2 -receptor." ([DailyMed: epinastine hydrochloride prescribing information, Somerset Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d4ee45c-e58f-4b7c-b389-898f5c27f54d)، إصدار 2025-03-22؛ تاريخ الاطلاع 2026-12-22). وبحسب المعروف عموماً، فإن إيبيناستين مضاد للهيستامين من نوع H1 يُستخدم موضعياً في العين، ويمكن نظرياً أن يخفف أعراض الالتهاب والحكة في الملتحمة.
-
-تتناول المنشورات المتاحة في البيانات المجمّعة أنشطة إيبيناستين المضادة للحساسية، ومنها تثبيط إفراز وسائط الالتهاب من الخلايا البدينة، لكنها لا تتناول التهاب الملتحمة الوردي بحد ذاته. لذلك يظل هذا الربط الآلي فرضية تحتاج إلى دراسة مباشرة.
-
-## الأدلة من التجارب السريرية
-
-لا توجد حالياً تجارب سريرية مسجلة ذات صلة بالتهاب الملتحمة الوردي.
-
-## الأدلة من الأدبيات العلمية
-
-لا توجد حالياً أدبيات ذات صلة مباشرة بالتهاب الملتحمة الوردي. أما المنشورات المرتبطة بالتنبؤ الثاني (الشرى التحسسي) فتخص مرضاً آخر ولا تُعدّ دليلاً على التنبؤ الرئيسي، لذلك لم تُدرج هنا.
-
-## معلومات السوق في المملكة العربية السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| RELESTAT 0.05% EYE DROPS | EPINASTINE HYDROCHLORIDE | ALLERGAN PHARMACEUTICALS LTD | ساري |
-
-<!-- licenses:end -->
-
-## اعتبارات السلامة
-
-يرجى الرجوع إلى النشرة الدوائية للاطلاع على معلومات السلامة.
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- التنبؤ قائم على النموذج الحاسوبي فقط، ولا توجد تجارب سريرية أو منشورات تدرس التهاب الملتحمة الوردي مباشرة، ولذلك يبقى مستوى الدليل L5.
-
-**للمضي قدماً يلزم ما يلي:**
-- استكمال بيانات آلية العمل.
-- الحصول على النشرة الدوائية المعتمدة من هيئة الغذاء والدواء السعودية، وتحليل التحذيرات وموانع الاستعمال فيها.
-- البحث عن دراسات سريرية أو منشورات تتناول إيبيناستين في التهاب الملتحمة الوردي، أو تصميم دراسة استكشافية.
-
-<!-- review:begin log -->
-
-## سجل المراجعة
-
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
-
-| تاريخ المراجعة | البند | الإجراء | المصدر |
-|------|------|------|------|
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: epinastine hydrochloride prescribing information, Somerset Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d4ee45c-e58f-4b7c-b389-898f5c27f54d) |
-| 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: epinastine hydrochloride prescribing information, Somerset Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d4ee45c-e58f-4b7c-b389-898f5c27f54d) |
-
-<!-- review:end log -->
-
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/epinastine/">
+<meta http-equiv="refresh" content="0; url=/drugs/epinastine/">
+<script>location="/drugs/epinastine/"</script>
+<a href="/drugs/epinastine/">/drugs/epinastine/</a>
+</html>

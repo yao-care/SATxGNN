@@ -3,6 +3,7 @@ layout: default
 title: Metoprolol
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 554
+drugbank_id: DB00264
 evidence_level: L5
 indication_count: 6
 monitor_inn: "Metoprolol"

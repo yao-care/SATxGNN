@@ -1,31 +1,31 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
- "drugs_total": 1016,
+ "drugs_total": 924,
  "level_counts": {
-  "L1": 17,
-  "L2": 46,
-  "L3": 38,
-  "L4": 79,
-  "L5": 799
+  "L1": 15,
+  "L2": 42,
+  "L3": 35,
+  "L4": 77,
+  "L5": 725
  },
- "level_na": 37,
- "public_pages": 1016,
+ "level_na": 30,
+ "public_pages": 924,
  "licence_snapshot": "sa_licenses.json.gz",
  "licence": {
-  "drugs_with_data": 949,
-  "drugs_with_current": 949,
+  "drugs_with_data": 866,
+  "drugs_with_current": 866,
   "drugs_none_current": 0,
-  "drugs_without_data": 67,
+  "drugs_without_data": 58,
   "drugs_partial": 0,
-  "items_total": 4176,
-  "items_current": 4176
+  "items_total": 3704,
+  "items_current": 3704
  },
  "reviews": {
-  "records": 2214,
+  "records": 2215,
   "pages": 932,
-  "public_pages_with_records": 932,
+  "public_pages_with_records": 861,
   "by_action": {
-   "correct": 1352,
+   "correct": 1353,
    "description_level": 2,
    "header_level": 2,
    "mechanism": 846,
@@ -93,15 +93,6 @@
    "i": "hyperamylasemia"
   },
   {
-   "t": "Moxifloxacin Hydrochloride",
-   "u": "/drugs/moxifloxacin-hydrochloride/",
-   "l": "L5",
-   "lt": 19,
-   "lv": 19,
-   "r": 1,
-   "i": "فرط الأميلاز في الدم"
-  },
-  {
    "t": "Prednisolone",
    "u": "/drugs/prednisolone/",
    "l": "L2",
@@ -109,6 +100,15 @@
    "lv": 19,
    "r": 3,
    "i": "alopecia areata"
+  },
+  {
+   "t": "Prednisolone Sodium Phosphate",
+   "u": "/drugs/prednisolone-sodium-phosphate/",
+   "l": "L2",
+   "lt": 19,
+   "lv": 19,
+   "r": 2,
+   "i": "الثعلبة البقعية"
   }
  ],
  "no_current": [],
@@ -179,6 +179,12 @@
   "i": "مرض الرئة الانسدادي"
  },
  "recent_reviews": [
+  {
+   "t": "Colecalciferol",
+   "u": "/drugs/colecalciferol/",
+   "s": "刪除重複的報告標題",
+   "d": "2026-12-22"
+  },
   {
    "t": "Zuclopenthixol",
    "u": "/drugs/zuclopenthixol/",
@@ -316,12 +322,6 @@
    "u": "/drugs/tropicamide/",
    "s": "«جميع التراخيص الأربعة سارية المفعول حالياً، والدواء مسوَّق في هذا البلد.» ← «الأعداد الحالية للتراخيص…",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Triptorelin",
-   "u": "/drugs/triptorelin/",
-   "s": "«جميع التراخيص الستة سارية، وهي لمنتجات أحادية المكوّن.» ← «التراخيص المدرجة لهذا الدواء لمنتجات أحادية…",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
@@ -375,29 +375,29 @@
   }
  ],
  "files": {
-  "search_index": 1016,
-  "drugs_json": 1016
+  "search_index": 924,
+  "drugs_json": 924
  },
  "by_level": {
   "L1": {
-   "n": 17,
-   "current": 17
+   "n": 15,
+   "current": 15
   },
   "L2": {
-   "n": 46,
-   "current": 46
+   "n": 42,
+   "current": 42
   },
   "L3": {
-   "n": 38,
-   "current": 38
+   "n": 35,
+   "current": 35
   },
   "L4": {
-   "n": 79,
-   "current": 79
+   "n": 77,
+   "current": 77
   },
   "L5": {
-   "n": 799,
-   "current": 799
+   "n": 725,
+   "current": 725
   }
  },
  "cross": {

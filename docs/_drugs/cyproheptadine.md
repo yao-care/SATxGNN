@@ -3,6 +3,7 @@ layout: default
 title: Cyproheptadine
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 220
+drugbank_id: DB00434
 evidence_level: L5
 indication_count: 1
 monitor_inn: "Cyproheptadine"

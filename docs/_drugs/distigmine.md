@@ -3,6 +3,7 @@ layout: default
 title: Distigmine
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 269
+drugbank_id: DB13694
 evidence_level: L5
 indication_count: 7
 monitor_inn: "Distigmine"

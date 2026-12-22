@@ -3,6 +3,7 @@ layout: default
 title: Cetirizine
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 168
+drugbank_id: DB00341
 evidence_level: L5
 indication_count: 3
 monitor_inn: "Cetirizine"

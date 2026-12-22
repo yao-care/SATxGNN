@@ -16,6 +16,11 @@
       "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
       "date": "2026-11-19"
     },
+    "aciclovir": {
+      "tail": "المنتجات المسجلة لدى SFDA: 19 على الأقل",
+      "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
+      "date": "2026-12-22"
+    },
     "acyclovir": {
       "tail": "المنتجات المسجلة لدى SFDA: 19 على الأقل",
       "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
@@ -5497,6 +5502,13 @@
       "date": "2026-12-22",
       "from": "\"Esomeprazole Sodium: الاستطباب الجديد المتوقع انسداد الاثني عشر (duodenal obstruction) (مستوى الدليل L5). الاستطباب الأصلي: غير مسجل في البيانات المحلية\"",
       "to": "\"Esomeprazole Sodium: الاستطباب الجديد المتوقع انسداد الاثني عشر (duodenal obstruction) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 17 على الأقل\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/aciclovir.md",
+      "date": "2026-12-22",
+      "from": "\"Aciclovir: الاستطباب الجديد المتوقع التهاب القرنية والملتحمة النقطي الظهاري (punctate epithelial keratoconjunctivitis) (مستوى الدليل L5). الاستطباب الأصلي: غير مسجل في البيانات المحلية\"",
+      "to": "\"Aciclovir: الاستطباب الجديد المتوقع التهاب القرنية والملتحمة النقطي الظهاري (punctate epithelial keratoconjunctivitis) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 19 على الأقل\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

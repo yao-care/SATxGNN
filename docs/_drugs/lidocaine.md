@@ -3,6 +3,7 @@ layout: default
 title: Lidocaine
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 500
+drugbank_id: DB00281
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Lidocaine"

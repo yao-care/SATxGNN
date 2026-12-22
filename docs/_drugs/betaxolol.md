@@ -3,6 +3,7 @@ layout: default
 title: Betaxolol
 parent: الاستخدامات المعروفة فقط (لا توجد تنبؤات جديدة)
 nav_order: 105
+drugbank_id: DB00195
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-24

@@ -1,111 +1,16 @@
 ---
-layout: default
-title: Donepezil Hydrochloride
-parent: تنبؤ نموذجي فقط (L5)
-nav_order: 322
-evidence_level: L5
-indication_count: 8
-drugbank_id: DB00843
-monitor_inn: "Donepezil"
-predicted_indications: ["psychogenic movement disorders", "chronic tic disorder", "primary orthostatic tremor", "extrapyramidal and movement disease", "benign shuddering attacks", "tremor-nystagmus-duodenal ulcer syndrome", "benign paroxysmal tonic upgaze of childhood with ataxia", "lingual-facial-buccal dyskinesia"]
-last_modified_at: 2026-12-22
-description: "Donepezil Hydrochloride: الاستطباب الجديد المتوقع اضطرابات الحركة النفسية المنشأ (psychogenic movement disorders) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 5 (السارية: 5)"
+layout: id_redirect
+permalink: /drugs/donepezil-hydrochloride/
+sitemap: false
+search_exclude: true
+nav_exclude: true
 ---
-
-# Donepezil Hydrochloride
-{: .fs-9 }
-
-مستوى الأدلة: **L5** | دواعي الاستعمال المتوقعة: **8** 
-{: .fs-6 .fw-300 }
-
----
-
-## جدول المحتويات
-{: .no_toc .text-delta }
-
-1. TOC
-{:toc}
-
----
-
-<div id="pharmacist" markdown="1">
-
-## تقرير التقييم الصيدلاني
-
-</div>
-
-## Donepezil Hydrochloride: اضطرابات الحركة النفسية المنشأ (psychogenic movement disorders)
-{: .text-alpha }
-
-## ملخص في جملة واحدة
-
-دونيبيزيل هيدروكلوريد دواء من فئة مثبطات أسيتيل كولين إستراز، ويتنبأ نموذج TxGNN بأنه قد يكون مفيداً في **اضطرابات الحركة النفسية المنشأ (psychogenic movement disorders)**.
-غير أن البيانات المجمّعة لهذا التقرير لا تتضمن أي تجربة سريرية مسجلة، وتضم **دراستين فقط (تقريرا حالة)** تصفان الدواء كمسبب لاضطرابات حركية لا كعلاج لها، أي أن الدليل الداعم شبه معدوم بل يشير نحو الضرر.
-
-## نظرة سريعة
-
-| البند | المحتوى |
-|------|------|
-| المؤشر الأصلي | غير مسجل في البيانات المحلية |
-| المؤشر الجديد المتنبأ به | اضطرابات الحركة النفسية المنشأ (psychogenic movement disorders) |
-| درجة تنبؤ TxGNN | 0.9923 |
-| مستوى الدليل | L5 |
-| حالة السوق في السعودية | مُسوَّق (التراخيص السارية: 5 من 5) |
-| عدد التراخيص | 5 (السارية: 5) |
-| القرار الموصى به | إيقاف مؤقت |
-
-## لماذا يبدو هذا التنبؤ معقولاً (أو غير معقول)؟
-
-لا تتوافر حالياً بيانات تفصيلية عن آلية العمل. وبحسب المعروف، ينتمي دونيبيزيل إلى فئة مثبطات أسيتيل كولين إستراز التي ترفع مستوى الأسيتيل كولين في الجهاز العصبي المركزي.
-
-الدراستان المسترجعتان تصفان دونيبيزيل كسبب لاضطرابات حركية، وهما متلازمة بيزا (Pisa syndrome) وخلل التوتر العضلي العنقي (cervical dystonia)، وليس كعلاج. ويُرجَّح أن زيادة النشاط الكولينيرجي تخل بالتوازن بين الدوبامين والأسيتيل كولين في الجسم المخطط، ما يشير إلى إشارة خطر لا إلى مبرر علاجي. لذلك فإن الدرجة العالية للنموذج غير مدعومة بأدلة سريرية، والأدبيات المتاحة تتجه نحو الضرر.
-
-## الأدلة من التجارب السريرية
-
-لا توجد حالياً تجارب سريرية مسجلة ذات صلة.
-
-## الأدلة من الأدبيات
-
-| PMID | السنة | النوع | المجلة | أبرز النتائج |
-|------|-----|------|------|---------|
-| [28104598](https://pubmed.ncbi.nlm.nih.gov/28104598/) | 2017 | تقرير حالة | Age and Ageing | متلازمة بيزا بسبب دونيبيزيل، ربما تفاقمت بتداخلات دوائية حركية؛ زالت الأعراض بالإيقاف |
-| [20235482](https://pubmed.ncbi.nlm.nih.gov/20235482/) | 2010 | تقرير حالة | Rinsho Shinkeigaku | مريضة بخرف أجسام ليوي ظهر لديها خلل توتر عنقي بعد دونيبيزيل واختفى بعد إيقافه |
-
-لا تدرس أي من الدراستين الاضطرابات الحركية النفسية المنشأ كمؤشر علاجي.
-
-## الاعتبارات الأمنية
-
-تشير الأدبيات المسترجعة إلى أن الدواء قد يسبب اضطرابات حركية مثل متلازمة بيزا وخلل التوتر العنقي. يُرجى الرجوع إلى نشرة العبوة للاطلاع على بقية معلومات السلامة.
-
-## معلومات السوق في السعودية
-
-<!-- licenses:begin -->
-
-| اسم المنتج المسجل (بالإنجليزية كما في SFDA) | المادة الفعالة (بالإنجليزية) | الشركة المصنّعة | الحالة |
-|------|------|------|------|
-| ALZAMED 5MG F.C.TABLET | DONEPEZIL HYDROCHLORIDE | World Medicine İlaç San. ve Tic. A.Ş. | ساري |
-| DEMENTILE 10MG TABLET | DONEPEZIL HYDROCHLORIDE | TABUK PHARMACEUTICAL MANUFACTURING CO. | ساري |
-| DEMENTILE 5MG TABLET | DONEPEZIL HYDROCHLORIDE | TABUK PHARMACEUTICAL MANUFACTURING CO. | ساري |
-| DONECEPT 5MG TABLET | DONEPEZIL HYDROCHLORIDE | ACTAVIS | ساري |
-| Poliza | DONEPEZIL HYDROCHLORIDE | UNITED PHARMACEUTICAL COMPANY | ساري |
-
-<!-- licenses:end -->
-
-## الخلاصة والخطوات التالية
-
-**القرار: إيقاف مؤقت**
-
-**المبررات:**
-- لا توجد تجارب سريرية، والأدبيات المتاحة تصف الدواء كمسبب لاضطرابات حركية، ولا توجد دراسة تتناول هذا المرض مباشرة؛ لذا فمستوى الدليل L5 ولا يدعم الدرجة المرتفعة للنموذج.
-
-**للمضي قدماً يلزم:**
-- بيانات آلية العمل التفصيلية.
-- تحليل شامل لتحذيرات السلامة وموانع الاستعمال من نشرة العبوة المعتمدة.
-- دراسات سريرية أو سلاسل حالات تتناول هذا المرض تحديداً قبل أي إعادة تقييم.
-## إخلاء المسؤولية
-
-هذا المحتوى لأغراض البحث فقط ولا يشكل نصيحة طبية.
-يلزم التحقق السريري قبل أي تطبيق سريري.
-
----
-
+<!DOCTYPE html>
+<html lang="ar">
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/donepezil/">
+<meta http-equiv="refresh" content="0; url=/drugs/donepezil/">
+<script>location="/drugs/donepezil/"</script>
+<a href="/drugs/donepezil/">/drugs/donepezil/</a>
+</html>

@@ -73994,6 +73994,26 @@
    ],
    "checked": "2026-12-22",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "sa-fix-20261222-colecalciferol-1",
+   "drug": "colecalciferol",
+   "file": "colecalciferol.md",
+   "action": "correct",
+   "claim": "## Colecalciferol: خلل التنسج الأكرومزومي، نوع كامبايا مارتينيلي (acromesomelic dysplasia, Campailla Martinelli type)\n{: .text-alpha }\n\n> ملاحظة: التنبؤ الأول في البيانات المجمّعة لهذا التقرير هو «acromesomelic dysplasia, Campailla Martinelli type»، وتنص القواعد على اعتماده تنبؤاً رئيسياً. لذلك تُعرض أدناه بياناته أولاً، ثم يرد تنبؤ الاعتلال العظمي الكلوي بوصفه تنبؤاً مدرجاً آخر.\n\n**تصحيح البنية وفق القواعد الإلزامية:** يجب أن يعتمد العنوان التنبؤ الأول. وبذلك يكون العنوان الصحيح كما يلي:",
+   "replacement": "",
+   "note": "刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。",
+   "finding": "一頁 2 份報告標題（D1）",
+   "sources": [
+    {
+     "title": "TxGNN 藥師報告產線（本站頁面）",
+     "url": "https://satxgnn.yao.care/drugs/colecalciferol/",
+     "accessed": "2026-12-22"
+    }
+   ],
+   "checked": "2026-12-22",
+   "summary": "刪除重複的報告標題",
+   "anchor": "## كوليكالسيفيرول: فيتامين د₃ (طليعة هرمون ستيرويدي) → خلل التنسج الأكرومزومي، نوع كامبايا مارتينيلي (acromesomelic dysplasia, Campailla Martinelli type)"
   }
  ]
 }

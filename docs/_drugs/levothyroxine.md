@@ -3,6 +3,7 @@ layout: default
 title: Levothyroxine
 parent: تنبؤ نموذجي فقط (L5)
 nav_order: 499
+drugbank_id: DB00451
 evidence_level: L5
 indication_count: 4
 monitor_inn: "Levothyroxine"

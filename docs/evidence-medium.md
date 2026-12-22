@@ -3,7 +3,7 @@ layout: default
 title: أدلة متوسطة (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "117 دواءً بمستوى الدليل L3–L4 في هذا الموقع (المملكة العربية السعودية)، مثل Acitretin, Alprazolam, Beclomethasone Dipropionate، مع الاستطباب المتوقع الرئيسي ومنتجات مسجلة لدى الهيئة العامة للغذاء والدواء وسجل المراجعة لكل دواء."
+description: "112 دواءً بمستوى الدليل L3–L4 في هذا الموقع (المملكة العربية السعودية)، مثل Acitretin, Alprazolam, Beclomethasone Dipropionate، مع الاستطباب المتوقع الرئيسي ومنتجات مسجلة لدى الهيئة العامة للغذاء والدواء وسجل المراجعة لكل دواء."
 ---
 
 # أدلة متوسطة (L3-L4)
