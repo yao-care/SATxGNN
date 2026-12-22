@@ -39,7 +39,7 @@ description: "Colecalciferol: الاستطباب الجديد المتوقع خ�
 
 <!-- review:begin sa-fix-20261222-colecalciferol-1 -->
 
-> **تصحيح بعد المراجعة (2026-12-22)**: كان النص الأصلي: «## Colecalciferol: خلل التنسج الأكرومزومي، نوع كامبايا مارتينيلي (acromesomelic dysplasia, Campailla Martinelli type) / {: .text-alpha } / > ملاحظة: التنبؤ الأول في البيانات المجمّعة لهذا التقرير هو «acromesomelic dysplasia, Campailla Martinelli type»، وتنص القواعد على اعتماده تنبؤاً رئيسياً. لذلك تُعرض أدناه بياناته أولاً، ثم يرد تنبؤ الاعتلال العظمي الكلوي بوصفه تنبؤاً مدرجاً آخر. / **تصحيح البنية وفق القواعد الإلزامية:** يجب أن يعتمد العنوان التنبؤ الأول. وبذلك يكون العنوان الصحيح كما يلي:» 刪除：產線自我更正留下的錯誤報告標題與說明；正確標題保留在下方。模型預測內容不動。. المصدر: [TxGNN 藥師報告產線（本站頁面）](https://satxgnn.yao.care/drugs/colecalciferol/).
+> **تصحيح بعد المراجعة (2026-12-22)**: كان النص الأصلي: «## Colecalciferol: خلل التنسج الأكرومزومي، نوع كامبايا مارتينيلي (acromesomelic dysplasia, Campailla Martinelli type) / {: .text-alpha } / > ملاحظة: التنبؤ الأول في البيانات المجمّعة لهذا التقرير هو «acromesomelic dysplasia, Campailla Martinelli type»، وتنص القواعد على اعتماده تنبؤاً رئيسياً. لذلك تُعرض أدناه بياناته أولاً، ثم يرد تنبؤ الاعتلال العظمي الكلوي بوصفه تنبؤاً مدرجاً آخر. / **تصحيح البنية وفق القواعد الإلزامية:** يجب أن يعتمد العنوان التنبؤ الأول. وبذلك يكون العنوان الصحيح كما يلي:» حُذف: عنوان تقرير مكرر مع ملاحظته نتج عن تصحيح ذاتي أثناء التوليد؛ العنوان الصحيح مذكور أدناه. لم تُغيَّر تنبؤات النموذج. المصدر: [توليد تقارير TxGNN (صفحة هذا الموقع)](https://satxgnn.yao.care/drugs/colecalciferol/).
 
 <!-- review:end sa-fix-20261222-colecalciferol-1 -->
 
@@ -132,7 +132,7 @@ description: "Colecalciferol: الاستطباب الجديد المتوقع خ�
 |------|------|------|------|
 | 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
 | 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
-| 2026-12-22 | 刪除重複的報告標題 | صُحّح | [TxGNN 藥師報告產線（本站頁面）](https://satxgnn.yao.care/drugs/colecalciferol/) |
+| 2026-12-22 | حذف عنوان التقرير المكرر | صُحّح | [توليد تقارير TxGNN (صفحة هذا الموقع)](https://satxgnn.yao.care/drugs/colecalciferol/) |
 
 <!-- review:end log -->
 
