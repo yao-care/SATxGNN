@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Exemestane. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/exemestane/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Exemestane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Exemestane؟">
-يوجد حاليًا <strong>34 خبرًا</strong> عن <strong>Exemestane</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>37 خبرًا</strong> عن <strong>Exemestane</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/exemestane/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (34)
+## أخبار ذات صلة (37)
+
+### [دراسة: المبيض يستمر في العمل بعد انقطاع الطمث - الشرق الأوسط](https://news.google.com/rss/articles/CBMikwNBVV95cUxObVEtLXJ1VmE5bG1nQTdZRDFveS1jVXMwZE9CRk43U3duUFNvcFE1aXRCUWFJTTBpczgxVHVnR19JLUtBRkpDZ1pub3NudVFKSHB0b2x0LUtFWmMtanI4YWxsQWNCd3A1aEhhbHhwNTRjcEJVSGotSmFxNVlVX3UtR0VjSlVFMk5LYllMMWRBeGZOaXg0NlFyN3FYSUxQRjlTYWZPMjFpV2tDM25UYl8zZVZ3emFkQUF6bGh1dnMzanNwUjFzaEN2VkJEdEVvdk9EY1JIWmdodTVfTldiclBFbjNGSDNzMmVXYlNudk1oeDAtUm1zRXJXMV9Xb0h2eVFOQ09lMnFGclBxbjd4V3JvZmhWcEJ3enVGV05YZG5pVlRneEFzZ1dHOWcxWGVTbDVaMm56blhWcV93alUwTEd2Sllxd3hUcWo5czRJZ1AwSENfY3VfVHJoaXQ5STVERmNZUWxZWm5fX09VNUZ6WVN0amctYUZ6aHpmcG44andhaUxXTlNwa2RldUNHeS1lWWtpZlUw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMikwNBVV95cUxObVEtLXJ1VmE5bG1nQTdZRDFveS1jVXMwZE9CRk43U3duUFNvcFE1aXRCUWFJTTBpczgxVHVnR19JLUtBRkpDZ1pub3NudVFKSHB0b2x0LUtFWmMtanI4YWxsQWNCd3A1aEhhbHhwNTRjcEJVSGotSmFxNVlVX3UtR0VjSlVFMk5LYllMMWRBeGZOaXg0NlFyN3FYSUxQRjlTYWZPMjFpV2tDM25UYl8zZVZ3emFkQUF6bGh1dnMzanNwUjFzaEN2VkJEdEVvdk9EY1JIWmdodTVfTldiclBFbjNGSDNzMmVXYlNudk1oeDAtUm1zRXJXMV9Xb0h2eVFOQ09lMnFGclBxbjd4V3JvZmhWcEJ3enVGV05YZG5pVlRneEFzZ1dHOWcxWGVTbDVaMm56blhWcV93alUwTEd2Sllxd3hUcWo5czRJZ1AwSENfY3VfVHJoaXQ5STVERmNZUWxZWm5fX09VNUZ6WVN0amctYUZ6aHpmcG44andhaUxXTlNwa2RldUNHeS1lWWtpZlUw?oc=5)
+
+---
 
 ### [مطار مسقط الدولي يحتفي باليوم الوطني لدولة قطر الشقيقة - الشبيبة | آخر أخبار سلطنة عمان المحلية وأخبار العالم](https://news.google.com/rss/articles/CBMixgNBVV95cUxOVm83NkJrR29McGhZZEZJeXNfZzVkZzVVUXMxeDVxNWtVeGxYRjQ4X3FVbVBQWW5DSDlwYUdmWFdIa3FpNjJ5QUZleWhsdDMyN1IyMVFqOGhTR0JSMll0VHZobDRsZkk3bFJ2dkd0enlhb181b1E3YjFDYVYtUVRselBhRlRYZkxJbVREZS0xQlZIc0s0MTN4SkQtNVA0aE5ZcjQwcnA5dTVLTXNRWEdLZVZmdVVpWDRHem9CMkJRQkRVQjVkZzhiaXZTNXBwbUl3WF84ZDh1ZEs5emgxLTJqWWkzVUpRRWpQcGh0cEhSRFNEUndEZGE3d05QYVpjd3VpRTJac3Q3VXE2VzZjQmlNdERhSU91TllJWkdfR3ZiM2hxbFdUcXMzcGRBMnVnZXlUNWxyRHlzSGN5Um05UTVYOVEwc0xYcUJzdnhFRXp4MDNodkhRVEczY1kxdkdid0drUk4zV3dMVkFJRlBWMmFKSVZ5VHBtalBkWHMtNnlxcEFQcURlZ1V5NnFrcndveEM3MXE1QkJhMm1iM3JnMXNLUTdwWHExd2dwWS15VGJkc3otUk5XcV9ITEdGY3dOaHVFemxnSkNB?oc=5)
 
@@ -88,6 +98,26 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXllR1JMZkd3YS1LcEhfbVdqRDlRelJTdnBtZnhMS2VFcGJMX2R2VEttZVE2eUlJVU9RT2llZF95OEkwcWhvT3IxYk9EYmkwT1NpWUlvcFpsZUR0YUh2RkpJYWtlSFpzaXhMbXBlUzdBbXBnU0xuUnBSSTFhUjZadnJIV1NPMFktWXNLS19xemMyVy04TWktNnZsSlhHLS12MEZxMFJpakljcTJsOUZTbTYxQkZaYkpfd1E?oc=5)
+
+---
+
+### [علاقة النشاط البدني بزيادة النوم العميق لدى النساء بعد انقطاع الطمث - النهضة نيوز](https://news.google.com/rss/articles/CBMiogNBVV95cUxQajhOazlqWVlFUXBlVXAwaG9qcjh4YWZOc2tycGJsVGEyS0R4ZDhQd01yNzFKbkdVNjlTRDM5a2k1STdwZlFLMjlrUVA3VFNpT00wWjhaTnpWZjgtUWtyY0I1ZXZ1UVRXMnVIRWtIYkdXbWVvVVpmQnpOT1RnSmNUNEZ3TE5mVF9KRUJ4VWg5T01oc0VmUjBvU3gxZFlyQy1hRmhSLWFkOHR5OVpyRmlXeXFCdG9ocHlNVTZJSWwtQUVVUlJJaS1JMWl1dW5lSC1jRGNTUzgxX3dTb3A5N0lTRDN1LS1tLXlPN3ZpMTdGeHBfUnBHQmJtaDhWUDY4SnhrQ2k5RXI4TXJqd2o2S01MRDA4OTFfbGpQUU1nRXJIa0ZqQURiOXlwekhDR05DdWNkRW9aTHJEVmQyRURHeVBTckwzcjRySDlzOTJtV0E2c2x4aFp1c1NrMXB1NE9KV2FLT0ZacmsyY0dnWHAxX3kwQjN3UUZTSTFTX1BBU1ZGN2E2b0RwcEwwQ29qNzFFRkM3ZXkzYmRpdGloZVAyUktSUVV3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [النهضة نيوز](https://news.google.com/rss/articles/CBMiogNBVV95cUxQajhOazlqWVlFUXBlVXAwaG9qcjh4YWZOc2tycGJsVGEyS0R4ZDhQd01yNzFKbkdVNjlTRDM5a2k1STdwZlFLMjlrUVA3VFNpT00wWjhaTnpWZjgtUWtyY0I1ZXZ1UVRXMnVIRWtIYkdXbWVvVVpmQnpOT1RnSmNUNEZ3TE5mVF9KRUJ4VWg5T01oc0VmUjBvU3gxZFlyQy1hRmhSLWFkOHR5OVpyRmlXeXFCdG9ocHlNVTZJSWwtQUVVUlJJaS1JMWl1dW5lSC1jRGNTUzgxX3dTb3A5N0lTRDN1LS1tLXlPN3ZpMTdGeHBfUnBHQmJtaDhWUDY4SnhrQ2k5RXI4TXJqd2o2S01MRDA4OTFfbGpQUU1nRXJIa0ZqQURiOXlwekhDR05DdWNkRW9aTHJEVmQyRURHeVBTckwzcjRySDlzOTJtV0E2c2x4aFp1c1NrMXB1NE9KV2FLT0ZacmsyY0dnWHAxX3kwQjN3UUZTSTFTX1BBU1ZGN2E2b0RwcEwwQ29qNzFFRkM3ZXkzYmRpdGloZVAyUktSUVV3?oc=5)
+
+---
+
+### [أطعمة ومشروبات تزيد أعراض انقطاع الطمث لدى النساء احذري الكافيين والأكلات الحارة - صدى البلد](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Rc2ptVzNwRDE0VzFuTFF5UWxNZzZwR3RlSWdXejNjNnFTaXpObFZ5NWlsckFIZDFxWVhOb1JXdm4yb2lTNThoeTkyUmtSVllGenBQWUdoOFZjQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Rc2ptVzNwRDE0VzFuTFF5UWxNZzZwR3RlSWdXejNjNnFTaXpObFZ5NWlsckFIZDFxWVhOb1JXdm4yb2lTNThoeTkyUmtSVllGenBQWUdoOFZjQQ?oc=5)
 
 ---
 

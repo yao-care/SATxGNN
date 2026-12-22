@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Galantamine. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Galantamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Galantamine؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Galantamine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Galantamine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (6)
+
+### [هل يحمي الأسبرين من الخرف؟ دراسة على 347 ألف شخص تكشف العلاقة بصحة القلب| إنفوجراف - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tUlNfWHJhMmlvalNQeEFpME01LXQtekpvMU5GOWxHWF9YZHR5SmdqNFJOSEk1MHNlN3cxRTdtNDdZM0FmdjB4WWxwV2ZzajdWamd6Xy1B?oc=5)
+
+2026-12-20 <span class="news-indication-tag">الخرف</span>
+
+<span class="news-basis">الصلة: “الخرف” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tUlNfWHJhMmlvalNQeEFpME01LXQtekpvMU5GOWxHWF9YZHR5SmdqNFJOSEk1MHNlN3cxRTdtNDdZM0FmdjB4WWxwV2ZzajdWamd6Xy1B?oc=5)
+
+---
 
 ### [هل يحمي النوم الجيد من الخرف لدى مرضى السكري والقلب؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMixgNBVV95cUxNb2d4M1IxWXZBZUZjUnNvVFJObFhsWTZTWEVraHBPaWU0cFZuak5VUkcxendRemFSazVObmxOcHZfN0lRTUt1SFRZTW9ub3R4bHp6OTRnenU5bU5kSFZzT3YxaXF3akhSNm1zVDBVMlh1YWRmWlpLNkRVdHpjSlBfX29mR2xGTU1EX0RZbVlwd0c2VGNwNkI5NjNJV1lJQ1M4OUUwU1UtZS11VEZMRC12YzNKNUhCMy0yNHBDOVl2MW9lc0EwMnp3OVJ5QVdIcXlNdVBGa19uWDRDVVdycFpfX2RnS0xXSXE0UXBQRHlpMnpSdm1vOFR2dG4tdnJXZjhHVDFRQTJFSGVhZ1RGNDZwbncxSFJVVnoyVkpGUGFudHNCQTJrVG9YMURkQ2Rrc1VuczZjbVhKZWtObzV2UEhPWWFqTlVpcXRHYXMzem50TEo3bkhucWprQU5RUS1GUzdSbVJnTVBqQUw3RjZmMFh1QkZ3aF9pTmtWQjVDVVpuQmpKUmNrRHVjbnlaSlNrSUJqRy1QcERYa0JuNWJjWnczRDhYS3lmeGlZSEhWeVlabWFOZm9qM2ZlRjNWOVFiVE1mZ0pxZzVn?oc=5)
 

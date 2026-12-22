@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Rivastigmine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivastigmine؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,27 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (10)
+
+### [هل يحمي الأسبرين من الخرف؟ دراسة على 347 ألف شخص تكشف العلاقة بصحة القلب| إنفوجراف - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tUlNfWHJhMmlvalNQeEFpME01LXQtekpvMU5GOWxHWF9YZHR5SmdqNFJOSEk1MHNlN3cxRTdtNDdZM0FmdjB4WWxwV2ZzajdWamd6Xy1B?oc=5)
+
+2026-12-20 <span class="news-indication-tag">الخرف</span>
+
+<span class="news-basis">الصلة: “الخرف” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tUlNfWHJhMmlvalNQeEFpME01LXQtekpvMU5GOWxHWF9YZHR5SmdqNFJOSEk1MHNlN3cxRTdtNDdZM0FmdjB4WWxwV2ZzajdWamd6Xy1B?oc=5)
+
+---
+
+### [بالذكاء الاصطناعي.. رمد المنصورة أول مستشفى يبدأ الكشف المبكر عن الجلوكوما واعتلال الشبكية السكري - بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1pTXpyUXA5dUU5d1lHejZ2YWV5Q2hrcUtkTW5WakhOS3hfNWVNLThrYkNHa2Zod0Fac2VTRWtBM2s?oc=5)
+
+2026-12-19 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">الجلوكوما</span>
+
+<span class="news-basis">الصلة: “الجلوكوما” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1pTXpyUXA5dUU5d1lHejZ2YWV5Q2hrcUtkTW5WakhOS3hfNWVNLThrYkNHa2Zod0Fac2VTRWtBM2s?oc=5)
+
+---
 
 ### [تقرير أممي يكشف ما تغيّر في الجولان منذ سقوط الأسد... ماذا يراقب أصحاب القبعات الزرق؟](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xTjJKYlNPd252STVzbnpEa3d2ZndfT1hsTVFZUGs5TUpOUDBQRFZ2MzBYeFYxd1JiR1NMQU5SVjdoLWhjcFJFSXJDRVVZOEFDMUR5Mk9MeFZWUWM?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Desogestrel. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-20
 ---
 
 # أخبار عن Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Desogestrel؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Desogestrel</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Desogestrel</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-16
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (10)
+
+### [دراسة: المبيض يستمر في العمل بعد انقطاع الطمث - الشرق الأوسط](https://news.google.com/rss/articles/CBMikwNBVV95cUxObVEtLXJ1VmE5bG1nQTdZRDFveS1jVXMwZE9CRk43U3duUFNvcFE1aXRCUWFJTTBpczgxVHVnR19JLUtBRkpDZ1pub3NudVFKSHB0b2x0LUtFWmMtanI4YWxsQWNCd3A1aEhhbHhwNTRjcEJVSGotSmFxNVlVX3UtR0VjSlVFMk5LYllMMWRBeGZOaXg0NlFyN3FYSUxQRjlTYWZPMjFpV2tDM25UYl8zZVZ3emFkQUF6bGh1dnMzanNwUjFzaEN2VkJEdEVvdk9EY1JIWmdodTVfTldiclBFbjNGSDNzMmVXYlNudk1oeDAtUm1zRXJXMV9Xb0h2eVFOQ09lMnFGclBxbjd4V3JvZmhWcEJ3enVGV05YZG5pVlRneEFzZ1dHOWcxWGVTbDVaMm56blhWcV93alUwTEd2Sllxd3hUcWo5czRJZ1AwSENfY3VfVHJoaXQ5STVERmNZUWxZWm5fX09VNUZ6WVN0amctYUZ6aHpmcG44andhaUxXTlNwa2RldUNHeS1lWWtpZlUw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMikwNBVV95cUxObVEtLXJ1VmE5bG1nQTdZRDFveS1jVXMwZE9CRk43U3duUFNvcFE1aXRCUWFJTTBpczgxVHVnR19JLUtBRkpDZ1pub3NudVFKSHB0b2x0LUtFWmMtanI4YWxsQWNCd3A1aEhhbHhwNTRjcEJVSGotSmFxNVlVX3UtR0VjSlVFMk5LYllMMWRBeGZOaXg0NlFyN3FYSUxQRjlTYWZPMjFpV2tDM25UYl8zZVZ3emFkQUF6bGh1dnMzanNwUjFzaEN2VkJEdEVvdk9EY1JIWmdodTVfTldiclBFbjNGSDNzMmVXYlNudk1oeDAtUm1zRXJXMV9Xb0h2eVFOQ09lMnFGclBxbjd4V3JvZmhWcEJ3enVGV05YZG5pVlRneEFzZ1dHOWcxWGVTbDVaMm56blhWcV93alUwTEd2Sllxd3hUcWo5czRJZ1AwSENfY3VfVHJoaXQ5STVERmNZUWxZWm5fX09VNUZ6WVN0amctYUZ6aHpmcG44andhaUxXTlNwa2RldUNHeS1lWWtpZlUw?oc=5)
+
+---
+
+### [علاقة النشاط البدني بزيادة النوم العميق لدى النساء بعد انقطاع الطمث - النهضة نيوز](https://news.google.com/rss/articles/CBMiogNBVV95cUxQajhOazlqWVlFUXBlVXAwaG9qcjh4YWZOc2tycGJsVGEyS0R4ZDhQd01yNzFKbkdVNjlTRDM5a2k1STdwZlFLMjlrUVA3VFNpT00wWjhaTnpWZjgtUWtyY0I1ZXZ1UVRXMnVIRWtIYkdXbWVvVVpmQnpOT1RnSmNUNEZ3TE5mVF9KRUJ4VWg5T01oc0VmUjBvU3gxZFlyQy1hRmhSLWFkOHR5OVpyRmlXeXFCdG9ocHlNVTZJSWwtQUVVUlJJaS1JMWl1dW5lSC1jRGNTUzgxX3dTb3A5N0lTRDN1LS1tLXlPN3ZpMTdGeHBfUnBHQmJtaDhWUDY4SnhrQ2k5RXI4TXJqd2o2S01MRDA4OTFfbGpQUU1nRXJIa0ZqQURiOXlwekhDR05DdWNkRW9aTHJEVmQyRURHeVBTckwzcjRySDlzOTJtV0E2c2x4aFp1c1NrMXB1NE9KV2FLT0ZacmsyY0dnWHAxX3kwQjN3UUZTSTFTX1BBU1ZGN2E2b0RwcEwwQ29qNzFFRkM3ZXkzYmRpdGloZVAyUktSUVV3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [النهضة نيوز](https://news.google.com/rss/articles/CBMiogNBVV95cUxQajhOazlqWVlFUXBlVXAwaG9qcjh4YWZOc2tycGJsVGEyS0R4ZDhQd01yNzFKbkdVNjlTRDM5a2k1STdwZlFLMjlrUVA3VFNpT00wWjhaTnpWZjgtUWtyY0I1ZXZ1UVRXMnVIRWtIYkdXbWVvVVpmQnpOT1RnSmNUNEZ3TE5mVF9KRUJ4VWg5T01oc0VmUjBvU3gxZFlyQy1hRmhSLWFkOHR5OVpyRmlXeXFCdG9ocHlNVTZJSWwtQUVVUlJJaS1JMWl1dW5lSC1jRGNTUzgxX3dTb3A5N0lTRDN1LS1tLXlPN3ZpMTdGeHBfUnBHQmJtaDhWUDY4SnhrQ2k5RXI4TXJqd2o2S01MRDA4OTFfbGpQUU1nRXJIa0ZqQURiOXlwekhDR05DdWNkRW9aTHJEVmQyRURHeVBTckwzcjRySDlzOTJtV0E2c2x4aFp1c1NrMXB1NE9KV2FLT0ZacmsyY0dnWHAxX3kwQjN3UUZTSTFTX1BBU1ZGN2E2b0RwcEwwQ29qNzFFRkM3ZXkzYmRpdGloZVAyUktSUVV3?oc=5)
+
+---
+
+### [أطعمة ومشروبات تزيد أعراض انقطاع الطمث لدى النساء احذري الكافيين والأكلات الحارة - صدى البلد](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Rc2ptVzNwRDE0VzFuTFF5UWxNZzZwR3RlSWdXejNjNnFTaXpObFZ5NWlsckFIZDFxWVhOb1JXdm4yb2lTNThoeTkyUmtSVllGenBQWUdoOFZjQQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Rc2ptVzNwRDE0VzFuTFF5UWxNZzZwR3RlSWdXejNjNnFTaXpObFZ5NWlsckFIZDFxWVhOb1JXdm4yb2lTNThoeTkyUmtSVllGenBQWUdoOFZjQQ?oc=5)
+
+---
 
 ### [المشي البطيء والمنتظم يتفوق في حرق دهون البطن بعد انقطاع الطمث](https://news.google.com/rss/articles/CBMiREFVX3lxTE50VGljRFp0Q2JBc1c4YU9DQlE0dkhkRHZTUTdscDBHSjZKeHRsRE56eFlWUzF3a090RmZMUTljUmxaeVZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cefprozil. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/cefprozil/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-21
 ---
 
 # أخبار عن Cefprozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cefprozil؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Cefprozil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Cefprozil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (11)
+
+### [تحذير: فيروس RSV يسبب الالتهاب الرئوي والفشل التنفسي الحاد: أكثر من 80% من الأطفال معرضون للإصابة.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWJUU2NhbDFmODd1aG05OXZQc0hNbE9iOGI4MUNTTkpIU3Y2U0lUVGtQLUszdnlud3VFX3VrRzRsVlZoUG9CekRpanRQTWZyNnBLalZzOHo3ZjQxRXg4eTBVdl9LbzNSMHhLY3EzZktKb3QxYXRKVXIyakF0a2pPQ3A2N1k5VmQxLWhHWk5jaEluUGJxeXdR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → داعي الاستعمال المتوقع «الالتهاب الرئوي (pneumonia)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWJUU2NhbDFmODd1aG05OXZQc0hNbE9iOGI4MUNTTkpIU3Y2U0lUVGtQLUszdnlud3VFX3VrRzRsVlZoUG9CekRpanRQTWZyNnBLalZzOHo3ZjQxRXg4eTBVdl9LbzNSMHhLY3EzZktKb3QxYXRKVXIyakF0a2pPQ3A2N1k5VmQxLWhHWk5jaEluUGJxeXdR?oc=5)
+
+---
+
+### [غزة: وفاة 7 مسنين جراء الالتهاب الرئوي والجهاز التنفسي منذ بداية المنخفضات الجوية - فلسطين اليوم](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTl9Jd0FlWG45QlA4QjZYUDEwc1VZVTJuOTYxVXN2T2JHX3Z1bWcySE1nTFhMeG0tZVRJZFJmOGJydUxfQlRlVDRDSTJTQ0FmMVJmLVN2aUpFMEVCUDN4R1BZSnF5bC1xSkdrRlZEc29hRk56RHNIeE5KWklXTnpsNmkwSGh4dzZTVzhqNlM2QXJVQTRTVzcwLXZkOXdqY3RiWUo2a09heWxnR3VEenVHY09HMzNNeHJHWjRxb0NUcFJHSG8xbmlTVVVFOVU5cWJ4d0tFZi13cnJzc3J1OFFMUjlOSlNJSXI2ejdTeTdDMk9DN1c1SDVfLU9QM01wNldENEJoNXpGb0JLOTJiSVFoNlpERQ?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → داعي الاستعمال المتوقع «الالتهاب الرئوي (pneumonia)» (L5)</span>
+
+المصدر: [فلسطين اليوم](https://news.google.com/rss/articles/CBMikwJBVV95cUxPTl9Jd0FlWG45QlA4QjZYUDEwc1VZVTJuOTYxVXN2T2JHX3Z1bWcySE1nTFhMeG0tZVRJZFJmOGJydUxfQlRlVDRDSTJTQ0FmMVJmLVN2aUpFMEVCUDN4R1BZSnF5bC1xSkdrRlZEc29hRk56RHNIeE5KWklXTnpsNmkwSGh4dzZTVzhqNlM2QXJVQTRTVzcwLXZkOXdqY3RiWUo2a09heWxnR3VEenVHY09HMzNNeHJHWjRxb0NUcFJHSG8xbmlTVVVFOVU5cWJ4d0tFZi13cnJzc3J1OFFMUjlOSlNJSXI2ejdTeTdDMk9DN1c1SDVfLU9QM01wNldENEJoNXpGb0JLOTJiSVFoNlpERQ?oc=5)
+
+---
+
+### [نتائج pH ديال البول: حمضي، قلوي و مؤشرات التهاب المسالك البولية - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMizAJBVV95cUxPd3pSc3lCTW5aUFdIQ2czV3FOR29PVFBkaXhDWWIxbGRWODJuZFcwei1ES2Z5Y25kYTlsenk5aUdDTGktY0VRYlZHU3B2TFh3UDNZVmZsRlQwVHBTMUNFNFVjdElhc3hOTjlOYURld2h5am9VM3JVT21IZ3k4d1hsTi1nNTFfZ2VHTjBGV0dlYW55ZUc0X192M2dSZHB0cXdzcWNTVm5Sbld5QVNsVG5vejdqaWJtS3VWTTh2dGtsTUVsMzNNSWlCZ0ZENUFsUXhxUG9IM2N1amZjY05zM0FKWEhpUTZpcTBzc3hJd21ELUsyT3dBbUYyRWg2MEQwTm5ZOGttanpNODRTQXJPVUFza0N5XzdESjQ3UnpRVjBkNl95TVR1ZEpXQ2pxb1E2MDk4TmcxVkw4NGdOVmRSQWM2OVdYU1dfWjhLUkhUZg?oc=5)
+
+2026-12-17 <span class="news-indication-tag">التهاب المسالك البولية</span>
+
+<span class="news-basis">الصلة: “التهاب المسالك البولية” → داعي الاستعمال المتوقع «التهاب المسالك البولية (urinary tract infection (disease))» (L5)</span>
+
+المصدر: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMizAJBVV95cUxPd3pSc3lCTW5aUFdIQ2czV3FOR29PVFBkaXhDWWIxbGRWODJuZFcwei1ES2Z5Y25kYTlsenk5aUdDTGktY0VRYlZHU3B2TFh3UDNZVmZsRlQwVHBTMUNFNFVjdElhc3hOTjlOYURld2h5am9VM3JVT21IZ3k4d1hsTi1nNTFfZ2VHTjBGV0dlYW55ZUc0X192M2dSZHB0cXdzcWNTVm5Sbld5QVNsVG5vejdqaWJtS3VWTTh2dGtsTUVsMzNNSWlCZ0ZENUFsUXhxUG9IM2N1amZjY05zM0FKWEhpUTZpcTBzc3hJd21ELUsyT3dBbUYyRWg2MEQwTm5ZOGttanpNODRTQXJPVUFza0N5XzdESjQ3UnpRVjBkNl95TVR1ZEpXQ2pxb1E2MDk4TmcxVkw4NGdOVmRSQWM2OVdYU1dfWjhLUkhUZg?oc=5)
+
+---
 
 ### [تضاعف مخاطر الالتهاب الرئوي في الشتاء بالاعتماد على الأنماط المعيشية والتواجد بالمناطق المغلقة](https://news.google.com/rss/articles/CBMiREFVX3lxTE1rdHhieWNrbmM2RW91N0sycTZ5S3dmYWN0RVNfLVBKVDRoQVBrYWNHWUVEUnRwNGhJY1FGXzhaYXJsSkp4?oc=5)
 

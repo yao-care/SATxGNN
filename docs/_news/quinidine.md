@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Quinidine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/quinidine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Quinidine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Quinidine؟">
-يوجد حاليًا <strong>20 خبرًا</strong> عن <strong>Quinidine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Quinidine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,77 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/quinidine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (20)
+## أخبار ذات صلة (26)
+
+### [انطلاق الاجتماع السنوي لمتطوعات مكافحة الملاريا في المسيمير - صحيفة الأيام عدن](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBSUdrUUZPeFduS3NXX2kzeWE0WlZOSWZQYjlfNFUyVFR1MEphbzJtbDNWQ1VqaDVHb2Nmekg4MTZBQ3pKeWN1aERqNnNtR3RVZm5qME1yTV9reDZhTlJB?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صحيفة الأيام عدن](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBSUdrUUZPeFduS3NXX2kzeWE0WlZOSWZQYjlfNFUyVFR1MEphbzJtbDNWQ1VqaDVHb2Nmekg4MTZBQ3pKeWN1aERqNnNtR3RVZm5qME1yTV9reDZhTlJB?oc=5)
+
+---
+
+### [تفشي الملاريا في السودان... هل يهدد مصر؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxORFM3YmM5ZW5xbEoxcnlVU2Z5d05VZDY2X1BMY3ZfSmVlUmpieVI3RHpzZlZjSWJvY29jZC1lX0p3cG5MRk5YSzZqY09YUWh0UEtWZTlUazMzQ2lIN1ZuNEU2SFJSdjg5elRLV2tFM1dpSEFZN2tNaWV4bDFvZW9vcUtubkJOYjg1dlJ3N1o1bl92MHFuNXA2dVFWcERqUVI2SUdLQm5OWDVYUHpwSFBja0loTUM1dmJlOThVSVZUOHY5VEV0OHFPdWF4S1FuWjBpMzZkS3Z6dlViM2lNMFl6b1ctR3VMSWlJbXUzLVdXOFpLamItaWV2ekZvUEdidGk0OHJieFJSS3dYUHRXNzMyNTZWbzJqZEN4Y0dyMHQ1a2hDenh5X1NRanc0LXJiTzJyZGljRXhmZTIzZ3o0dUxmZzRCU0JzNHloNkN0MThwdXdveTlhVVk1czV5NzFiZUJVU1pvTzhLYms1NTZDZ1ljeThiVXh3NHl1V2xLOTUtYS0zS25xVDd5cjFDVmd0aTBIWXEwenpTemtZaWR6d3dxREV3QlBzckVaMGZiWmk3UHU5YWNlV3k3d1lLeUQ1S1RSOGdjb3RIQzRaQkRXcVhTMkNNTlRGaDV0cnQ0Y2tKOHB4dHlIS3BWRUhWME5ad09Xb3A4Z3NMSHNLNXlJWlE?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxORFM3YmM5ZW5xbEoxcnlVU2Z5d05VZDY2X1BMY3ZfSmVlUmpieVI3RHpzZlZjSWJvY29jZC1lX0p3cG5MRk5YSzZqY09YUWh0UEtWZTlUazMzQ2lIN1ZuNEU2SFJSdjg5elRLV2tFM1dpSEFZN2tNaWV4bDFvZW9vcUtubkJOYjg1dlJ3N1o1bl92MHFuNXA2dVFWcERqUVI2SUdLQm5OWDVYUHpwSFBja0loTUM1dmJlOThVSVZUOHY5VEV0OHFPdWF4S1FuWjBpMzZkS3Z6dlViM2lNMFl6b1ctR3VMSWlJbXUzLVdXOFpLamItaWV2ekZvUEdidGk0OHJieFJSS3dYUHRXNzMyNTZWbzJqZEN4Y0dyMHQ1a2hDenh5X1NRanc0LXJiTzJyZGljRXhmZTIzZ3o0dUxmZzRCU0JzNHloNkN0MThwdXdveTlhVVk1czV5NzFiZUJVU1pvTzhLYms1NTZDZ1ljeThiVXh3NHl1V2xLOTUtYS0zS25xVDd5cjFDVmd0aTBIWXEwenpTemtZaWR6d3dxREV3QlBzckVaMGZiWmk3UHU5YWNlV3k3d1lLeUQ1S1RSOGdjb3RIQzRaQkRXcVhTMkNNTlRGaDV0cnQ0Y2tKOHB4dHlIS3BWRUhWME5ad09Xb3A4Z3NMSHNLNXlJWlE?oc=5)
+
+---
+
+### [وكيل أول محافظة سقطرى يدشّن حملة توزيع الناموسيات المشبعة بالمبيدات لمكافحة الملاريا - مصادر نت](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mcHhMdnlweWlDX3ZWQm4xVjg2bXItQVJQSnBDSW5zVWxUX0R4UVE0N1JURHVWTWdOR1lweGhQelYxNnFDN0xoQkhYOGxHbmV6R19V?oc=5)
+
+2026-12-20 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [مصادر نت](https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mcHhMdnlweWlDX3ZWQm4xVjg2bXItQVJQSnBDSW5zVWxUX0R4UVE0N1JURHVWTWdOR1lweGhQelYxNnFDN0xoQkhYOGxHbmV6R19V?oc=5)
+
+---
+
+### [تدشين حملة توزيع الناموسيات المشبعة بالمبيدات لمكافحة الملاريا في محافظة ارخبيل سقطرى - الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTE01MXI1bXZoR0hNRWcxODlpeHJHZEIyVkhHTTF4YUhUVWxsUkVBUVlUOUxaczdsRksybERVSVJYdlllaHFWNnc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTE01MXI1bXZoR0hNRWcxODlpeHJHZEIyVkhHTTF4YUhUVWxsUkVBUVlUOUxaczdsRksybERVSVJYdlllaHFWNnc?oc=5) · [https://www.sabanew.net/](https://news.google.com/rss/articles/CBMiS0FVX3lxTE56Ry02WnpHT0tYVXdidGFaTzZhOXh1Y3dDcFNoWHZ0OERJblVqa3RGV0xmQmdBV1lWOHRwLUQ4RGFpLUYxUXJGVmUzZw?oc=5)
+
+---
+
+### [الصحة العالمية: تسجيل 287 مليون إصابة و634 ألف حالة وفاة بسبب الملاريا عام 2025 - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKREhIdFRuLXlFa3NsMW5xZ1RicHJKVlk3bEQ4cnB3RHliRFFKYjRUdFZkMWR1Qk9SbWJfenduSEZDWmd5NGR1ZTNNTHpEMHNDZnZTMk01VjhueHlx?oc=5)
+
+2026-12-20 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKREhIdFRuLXlFa3NsMW5xZ1RicHJKVlk3bEQ4cnB3RHliRFFKYjRUdFZkMWR1Qk9SbWJfenduSEZDWmd5NGR1ZTNNTHpEMHNDZnZTMk01VjhueHlx?oc=5)
+
+---
+
+### [مركز الملك سلمان والصحة العالمية يستعدان لإطلاق حملة وقاية من الملاريا - الخلاصة نت](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLZi16REkySk80cndHUjFxdlhHSkQ3NXhJU1lVcDBLbzhiTUtnTy1MejliVm1sS1cyT3F0enlMRGo1aEVoZmZybWRlYVB1SXRi?oc=5)
+
+2026-12-20 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الخلاصة نت](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLZi16REkySk80cndHUjFxdlhHSkQ3NXhJU1lVcDBLbzhiTUtnTy1MejliVm1sS1cyT3F0enlMRGo1aEVoZmZybWRlYVB1SXRi?oc=5)
+
+---
+
+### [حملة واسعة ضد الملاريا في موريتانيا تزامنا انطلاق البطولة الدولية لكرة السلة](https://news.google.com/rss/articles/CBMivwJBVV95cUxOZVRKSW5QWnlKZWxBTXJVUHNucUJzbnlrcG9GWEh6TG5wN2xWVkotaVdzbUtHdVNpVEdqWlpiVExoTnFURndwd254TVN3WnYwLUgwcllJNEJiajYtVDhRZlhvVmY3Y2JpTnNmOC1KaUMtNkM2U3N5d0ROU2dRMGhPRjUtV1QwOEQ4aTdKS095c0Zld1NYVUR2eW1ac0JJUHJvV1dobVp2YkdaMmRsTTR5VW50Y3pLQ3pBZDdUTkpYV0kyOHVkWnJyM01MTnVpREVHcC0tWWJveDhCRWtQZ2ktZXlwYUxoeHhxRDV2WXA3YjBmV0ZMakdSUDNDeXpqOS1lSi0xaHQ0bENpRGVmYWRwYTJsS0JMVWdCSnV5NDdlTi1vazIwNFdXQm5nRExIb0hHYk1WSE9JV2NwTVo3U1o0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الملاريا</span>
+
+<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [mithak.com](https://news.google.com/rss/articles/CBMivwJBVV95cUxOZVRKSW5QWnlKZWxBTXJVUHNucUJzbnlrcG9GWEh6TG5wN2xWVkotaVdzbUtHdVNpVEdqWlpiVExoTnFURndwd254TVN3WnYwLUgwcllJNEJiajYtVDhRZlhvVmY3Y2JpTnNmOC1KaUMtNkM2U3N5d0ROU2dRMGhPRjUtV1QwOEQ4aTdKS095c0Zld1NYVUR2eW1ac0JJUHJvV1dobVp2YkdaMmRsTTR5VW50Y3pLQ3pBZDdUTkpYV0kyOHVkWnJyM01MTnVpREVHcC0tWWJveDhCRWtQZ2ktZXlwYUxoeHhxRDV2WXA3YjBmV0ZMakdSUDNDeXpqOS1lSi0xaHQ0bENpRGVmYWRwYTJsS0JMVWdCSnV5NDdlTi1vazIwNFdXQm5nRExIb0hHYk1WSE9JV2NwTVo3U1o0?oc=5)
+
+---
 
 ### [لقاح جديد يقي من عدوى الملاريا بنسبة 87 % - الشرق الأوسط](https://news.google.com/rss/articles/CBMi3gJBVV95cUxPRGRsSS1ycjZyNHBwNlBrdjd0TWttcE1zTG1ZWHJ6NGlfQlVjdUk4d0VaVXZhcklmSFU2SHkwT0E0bzdRSVd4aXZNeERTajRhY3hPc3hqcDhYZW1QcTdTSHZFVk1nM281Y2swcHJ6Y2RfeGpGeWxMbWYzRTN5VW9kYS1UWVV0cmU1UkVZVUwyZGdGMjg1SGRZc3REQUxoeEJESWhlTHphS0J2cmo4SG41Q0dNQTgzZl9VZ1h5U1N3bXROTE9zQWNwTUxyMGlvYVgyZFVsdEo2YUdrU3dhbGhaTDBlbGdUSDBvamp5MEpxMS1GSmZJRHpjWWRIUF9TLTR3VzBlN3ZIYTN4RkFIYzFCVHozbk5CcHEtZ081cE55eTlxckFWMXZKU1BOM3huVUVsWWRHRVhlcU1QckRrTzBMT1NIYk9NRTYxR2hrcjc0N1RaWV8tZVBHQ2oxb1BTUQ?oc=5)
 
@@ -192,16 +262,6 @@ last_modified_at: 2026-12-13
 <span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4NF9uMFc1bGVpX1NNdzBmcmY0bXplZ0ZFUzJaSGNrcE53THREbmhDLTJHS0Y4SVo2TlBwV0lnN21YNi1QZ3duVHh1Zw?oc=5)
-
----
-
-### [تفشي الملاريا في السودان... هل يهدد مصر؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxORFM3YmM5ZW5xbEoxcnlVU2Z5d05VZDY2X1BMY3ZfSmVlUmpieVI3RHpzZlZjSWJvY29jZC1lX0p3cG5MRk5YSzZqY09YUWh0UEtWZTlUazMzQ2lIN1ZuNEU2SFJSdjg5elRLV2tFM1dpSEFZN2tNaWV4bDFvZW9vcUtubkJOYjg1dlJ3N1o1bl92MHFuNXA2dVFWcERqUVI2SUdLQm5OWDVYUHpwSFBja0loTUM1dmJlOThVSVZUOHY5VEV0OHFPdWF4S1FuWjBpMzZkS3Z6dlViM2lNMFl6b1ctR3VMSWlJbXUzLVdXOFpLamItaWV2ekZvUEdidGk0OHJieFJSS3dYUHRXNzMyNTZWbzJqZEN4Y0dyMHQ1a2hDenh5X1NRanc0LXJiTzJyZGljRXhmZTIzZ3o0dUxmZzRCU0JzNHloNkN0MThwdXdveTlhVVk1czV5NzFiZUJVU1pvTzhLYms1NTZDZ1ljeThiVXh3NHl1V2xLOTUtYS0zS25xVDd5cjFDVmd0aTBIWXEwenpTemtZaWR6d3dxREV3QlBzckVaMGZiWmk3UHU5YWNlV3k3d1lLeUQ1S1RSOGdjb3RIQzRaQkRXcVhTMkNNTlRGaDV0cnQ0Y2tKOHB4dHlIS3BWRUhWME5ad09Xb3A4Z3NMSHNLNXlJWlE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">الملاريا</span>
-
-<span class="news-basis">الصلة: “الملاريا” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxORFM3YmM5ZW5xbEoxcnlVU2Z5d05VZDY2X1BMY3ZfSmVlUmpieVI3RHpzZlZjSWJvY29jZC1lX0p3cG5MRk5YSzZqY09YUWh0UEtWZTlUazMzQ2lIN1ZuNEU2SFJSdjg5elRLV2tFM1dpSEFZN2tNaWV4bDFvZW9vcUtubkJOYjg1dlJ3N1o1bl92MHFuNXA2dVFWcERqUVI2SUdLQm5OWDVYUHpwSFBja0loTUM1dmJlOThVSVZUOHY5VEV0OHFPdWF4S1FuWjBpMzZkS3Z6dlViM2lNMFl6b1ctR3VMSWlJbXUzLVdXOFpLamItaWV2ekZvUEdidGk0OHJieFJSS3dYUHRXNzMyNTZWbzJqZEN4Y0dyMHQ1a2hDenh5X1NRanc0LXJiTzJyZGljRXhmZTIzZ3o0dUxmZzRCU0JzNHloNkN0MThwdXdveTlhVVk1czV5NzFiZUJVU1pvTzhLYms1NTZDZ1ljeThiVXh3NHl1V2xLOTUtYS0zS25xVDd5cjFDVmd0aTBIWXEwenpTemtZaWR6d3dxREV3QlBzckVaMGZiWmk3UHU5YWNlV3k3d1lLeUQ1S1RSOGdjb3RIQzRaQkRXcVhTMkNNTlRGaDV0cnQ0Y2tKOHB4dHlIS3BWRUhWME5ad09Xb3A4Z3NMSHNLNXlJWlE?oc=5)
 
 ---
 
