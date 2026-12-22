@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن الناعور (hemophilia)"
+title: "أخبار عن الهيموفيليا (hemophilia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الناعور (hemophilia). 13 خبرًا، 6 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الهيموفيليا (hemophilia). 14 خبرًا، 6 من الأدوية ذات الصلة."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
-# أخبار عن الناعور (hemophilia)
+# أخبار عن الهيموفيليا (hemophilia)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الناعور (hemophilia)؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>الناعور (hemophilia)</strong> و6 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الهيموفيليا (hemophilia)؟">
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>الهيموفيليا (hemophilia)</strong> و6 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «الناعور» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الهيموفيليا» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-13
 </ul>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (14)
+
+### [اختبار الهيموفيليا للدم: شرح مستويات العوامل - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiywJBVV95cUxQSVBjREpnSml1OEl0VXNiQjJQaXJiV24zV1d5elhhMjFQZTNObGl0UExkQ0oyOFlhMjR1RndrajRKRnB6bHBGTkJCMTRiMXJ6ZXdYcDJsRWRjUFUwb2luc3A1eW45cWkwODZCMTB0RXF5Tk8teW9JdS1KaVRhTkMwbm85ZGppM0JnZWtDaHlGRzBSa2UwWE52QjE0eFlOa0x1dTJvdkJ4MVdIMEp2VlhvRHZhQ1NBWS15SlNONXlpMFVwMFdEandZbUQxRnFNX2RtVjV6WnByblVEczF2RW5vLXJKMjNZMExacmo3bkFyLVFZNWUwUGgwWEszMy1mNjBfMTVWQ1dTVUdBTktuN0N1cjNPTFl0R29fbnZnVXhpRVI2OHF4V0VZWXRLVWxVSTktb0VETXBWU09qcUJ4U0gyRlVPSnFsZk9zNDZJ?oc=5)
+
+2026-12-16
+
+المصدر: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiywJBVV95cUxQSVBjREpnSml1OEl0VXNiQjJQaXJiV24zV1d5elhhMjFQZTNObGl0UExkQ0oyOFlhMjR1RndrajRKRnB6bHBGTkJCMTRiMXJ6ZXdYcDJsRWRjUFUwb2luc3A1eW45cWkwODZCMTB0RXF5Tk8teW9JdS1KaVRhTkMwbm85ZGppM0JnZWtDaHlGRzBSa2UwWE52QjE0eFlOa0x1dTJvdkJ4MVdIMEp2VlhvRHZhQ1NBWS15SlNONXlpMFVwMFdEandZbUQxRnFNX2RtVjV6WnByblVEczF2RW5vLXJKMjNZMExacmo3bkFyLVFZNWUwUGgwWEszMy1mNjBfMTVWQ1dTVUdBTktuN0N1cjNPTFl0R29fbnZnVXhpRVI2OHF4V0VZWXRLVWxVSTktb0VETXBWU09qcUJ4U0gyRlVPSnFsZk9zNDZJ?oc=5)
+
+---
 
 ### [أحمد السقا يعاني من مرض الناعور في أولى حلقات «كتف في كتف» برمضان 2027 - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6blc5Y2NILVgxVC1TSVVvWV9uUVBOcnM0aHFjN3hvQ2Q4aDN2d0pDRUc2TkM1STRUS0txY24xejR2OXVDOUE?oc=5)
 

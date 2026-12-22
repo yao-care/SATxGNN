@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cobimetinib. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Cobimetinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cobimetinib؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Cobimetinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Cobimetinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (8)
+
+### [سرطان الميلانوما.. 4 علامات تحذيرية قد تظهر على شكل شامة](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xMVFMWlh2WXpRRTdldTBFRDhtUFNXRVRPcXMwUW1faWl2MzA3WjEtSzMwSVpBSXF5RVBiai1lem01ek8tRTYyeQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">الميلانوما</span>
+
+<span class="news-basis">الصلة: “الميلانوما” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [RojNews.News](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xMVFMWlh2WXpRRTdldTBFRDhtUFNXRVRPcXMwUW1faWl2MzA3WjEtSzMwSVpBSXF5RVBiai1lem01ek8tRTYyeQ?oc=5)
+
+---
+
+### [4 علامات تحذيرية تكشف الميلانوما أخطر أنواع سرطان الجلد - Egypt Today | مصر اليوم](https://news.google.com/rss/articles/CBMizANBVV95cUxQaDVfd0lGN1lxSHFPY2J4ZlZNNWRheGtJQ2FNa1d5NkxwWV9CQlhZWFo4ai1kV3FnVkR2VG5JQ0RrZFBzS0RKajJoVGdzeko2ZUVuT2xBb0lIZ2JSbHBXTDNxRWJZLXR2RGk0aU1zTkdsMndtLW00dXdfUHctVTFMakVDcm92XzZyZ2FpMUw1ZWVhcGpoQ3VDczdSekdWcU5UR0tQUlVLdWVnNHJzLXI0Slg1M250aEwwWVh0LTZFZ3JBd1ZKakh2Z19wZ0N6M0tiUHBxV1V2M0QtMzYyTlJnellGa3VPQXFINjdJVmZTYXUxYkh4NnRxZnRmZjhfMDZHcEVFdE1tUWFrZW5JMlNGMzNzaEwweWpEQnJSTS1qdDBLQjFrX3F3ajBuV1lmRTRSUkwzb2V6aTN0cHpfUXhxcmRMeEhPQkc1QmMzNHhlWHF3elJhWVN5UFNJYi1fM3dXbmdzdDgxcGEtV09zekQ3RjI0cmsyWHJPa19xcDNVWEVhZk1FNWNzT3ZVeXBKTVE5NnRSSkhoMDNYZkMtN1lqajREeENhWWpFSXdlLXVxMFI5WTFLV0JoVEVmNHBkbG5fU01CVDFIVC1jWm9Q?oc=5)
+
+2026-12-22 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">الميلانوما</span>
+
+<span class="news-basis">الصلة: “الميلانوما” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Egypt Today | مصر اليوم](https://news.google.com/rss/articles/CBMizANBVV95cUxQaDVfd0lGN1lxSHFPY2J4ZlZNNWRheGtJQ2FNa1d5NkxwWV9CQlhZWFo4ai1kV3FnVkR2VG5JQ0RrZFBzS0RKajJoVGdzeko2ZUVuT2xBb0lIZ2JSbHBXTDNxRWJZLXR2RGk0aU1zTkdsMndtLW00dXdfUHctVTFMakVDcm92XzZyZ2FpMUw1ZWVhcGpoQ3VDczdSekdWcU5UR0tQUlVLdWVnNHJzLXI0Slg1M250aEwwWVh0LTZFZ3JBd1ZKakh2Z19wZ0N6M0tiUHBxV1V2M0QtMzYyTlJnellGa3VPQXFINjdJVmZTYXUxYkh4NnRxZnRmZjhfMDZHcEVFdE1tUWFrZW5JMlNGMzNzaEwweWpEQnJSTS1qdDBLQjFrX3F3ajBuV1lmRTRSUkwzb2V6aTN0cHpfUXhxcmRMeEhPQkc1QmMzNHhlWHF3elJhWVN5UFNJYi1fM3dXbmdzdDgxcGEtV09zekQ3RjI0cmsyWHJPa19xcDNVWEVhZk1FNWNzT3ZVeXBKTVE5NnRSSkhoMDNYZkMtN1lqajREeENhWWpFSXdlLXVxMFI5WTFLV0JoVEVmNHBkbG5fU01CVDFIVC1jWm9Q?oc=5)
+
+---
 
 ### [أبحاث التصلب الجانبي الضموري في تركيا تنتقل من التصميم الحاسوبي إلى المختبر - تركيا عاجل](https://news.google.com/rss/articles/CBMilAJBVV95cUxQWFlraEhGdTYwNDFqZWRiUWs0Vk1aTnBiV3EyWDdVWFdpZ29xOUtialcycGlrNzJjUDhpbGJ4X09fYVB2bGt1MU9WdUdIbl9iaWtBcDJZNWk3ck0zZk9ZeGhCOU90WlJ3ZWNzcXNkMjFYWW1zSXJoOVBTUmVDU2NIWEtUU2dPYVNWLWt4NzE5azU1MjJjMDU1ODE4LVNZYTFtaHhKMDdnb0FKWUdTNkMydGEzdmNCSVJoVVI4NEIzaVZJVl8xaVRMR0ZuamE5NHhRNmkwRUt3eWJpa2lOdDhiMnI3b1FfdGpTcTM3cFR1U1pQR2gtMHlibnFDejRXaWRHQVpOckRfb3pNcWFpb0dwRTZFVnk?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Caplacizumab. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Caplacizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Caplacizumab؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Caplacizumab</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Caplacizumab</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (14)
+
+### [اختبار الهيموفيليا للدم: شرح مستويات العوامل - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiywJBVV95cUxQSVBjREpnSml1OEl0VXNiQjJQaXJiV24zV1d5elhhMjFQZTNObGl0UExkQ0oyOFlhMjR1RndrajRKRnB6bHBGTkJCMTRiMXJ6ZXdYcDJsRWRjUFUwb2luc3A1eW45cWkwODZCMTB0RXF5Tk8teW9JdS1KaVRhTkMwbm85ZGppM0JnZWtDaHlGRzBSa2UwWE52QjE0eFlOa0x1dTJvdkJ4MVdIMEp2VlhvRHZhQ1NBWS15SlNONXlpMFVwMFdEandZbUQxRnFNX2RtVjV6WnByblVEczF2RW5vLXJKMjNZMExacmo3bkFyLVFZNWUwUGgwWEszMy1mNjBfMTVWQ1dTVUdBTktuN0N1cjNPTFl0R29fbnZnVXhpRVI2OHF4V0VZWXRLVWxVSTktb0VETXBWU09qcUJ4U0gyRlVPSnFsZk9zNDZJ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">الهيموفيليا</span>
+
+<span class="news-basis">الصلة: “الهيموفيليا” → داعي الاستعمال المتوقع «hemophilia» (L5)</span>
+
+المصدر: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiywJBVV95cUxQSVBjREpnSml1OEl0VXNiQjJQaXJiV24zV1d5elhhMjFQZTNObGl0UExkQ0oyOFlhMjR1RndrajRKRnB6bHBGTkJCMTRiMXJ6ZXdYcDJsRWRjUFUwb2luc3A1eW45cWkwODZCMTB0RXF5Tk8teW9JdS1KaVRhTkMwbm85ZGppM0JnZWtDaHlGRzBSa2UwWE52QjE0eFlOa0x1dTJvdkJ4MVdIMEp2VlhvRHZhQ1NBWS15SlNONXlpMFVwMFdEandZbUQxRnFNX2RtVjV6WnByblVEczF2RW5vLXJKMjNZMExacmo3bkFyLVFZNWUwUGgwWEszMy1mNjBfMTVWQ1dTVUdBTktuN0N1cjNPTFl0R29fbnZnVXhpRVI2OHF4V0VZWXRLVWxVSTktb0VETXBWU09qcUJ4U0gyRlVPSnFsZk9zNDZJ?oc=5)
+
+---
 
 ### [أحمد السقا يعاني من مرض الناعور في أولى حلقات «كتف في كتف» برمضان 2027 - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFB6blc5Y2NILVgxVC1TSVVvWV9uUVBOcnM0aHFjN3hvQ2Q4aDN2d0pDRUc2TkM1STRUS0txY24xejR2OXVDOUE?oc=5)
 

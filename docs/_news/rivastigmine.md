@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivastigmine؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (18)
+
+### [نجاح أول عملية زراعة صمام لعلاج المياه الزرقاء بمستشفى رمد طنطا - بوابة الفجر](https://news.google.com/rss/articles/CBMiREFVX3lxTE5URUNtek9WMmlQTUdoMDdaMEl0SDJKRWlXT0VwZWtxSnh5MVIyTW1ScEFWdWNrVERrSXVKNWdvdW83ZjBU?oc=5)
+
+2026-12-22 <span class="news-indication-tag">المياه الزرقاء</span>
+
+<span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [بوابة الفجر](https://news.google.com/rss/articles/CBMiREFVX3lxTE5URUNtek9WMmlQTUdoMDdaMEl0SDJKRWlXT0VwZWtxSnh5MVIyTW1ScEFWdWNrVERrSXVKNWdvdW83ZjBU?oc=5)
+
+---
 
 ### [تجربة لقاح جديد يخفض مستويات بروتين مرتبط بمرض الزهايمر بنسبة 73% - اليوم السابع](https://news.google.com/rss/articles/CBMihwRBVV95cUxNUjlocHVwTGhvMGJBQUk0WGgtU2VVb25ZX0t5dDl1THotNml1Q1YzWmp4V2p4dWtJTDhOaTNFeUJ1MjYzZ2dKVG1STl85YTc5MmY2aG13aXpCVEhIS1l0R0V5TkVKUWJDQW5IeFFaampNQkEwS0lxRXNfaTBpQTZndzFnOUFQQklGd1VDbldnS0d6N2MxbW1vbV9Id0RkR1ozWGJvUzQwcm9EQ1BwcmZkVGQwbG15OFVXT3pmOEtfTWp5aUZHeVNEcmFiNm5kblp4TjFYZkhFQnAwRFBlM2YxX0QwV2l0RU9UWHQwWHpKa25ZZUdxVHp0ZVlPeE04dUF1YlVjcHRpbDdxbUpRZUVaTTFheWhVR3NDRVlUSzNqQ3pRaG9wamRlS3A2eVBjRDVzbTJ2ZTA3bzVFVFU4THF4QTQ5SXNxR1hXdUlDd2VNcTJuNzZCOHlXcFlqYWhJRGJwd1NoQUgwS0R5UHNoT05WUUZXWXJfUGgzMlp5OVNkQ2p0T0M2aWVyT0ZtQlFiWHVqcnRIV1UyRFdKOWxXWi1nMkF6eG1OSUh0Q2dGajFqNlJoRFJHUkxkNWxKOHN0MjU4TU5XVHpTQS1LTGs0UVFENnEwS3VNb3dPZTJGVVdYb0xIQlREOFh5YWc5eGJhNzgxMURGVlJYYkxQdFZvYloxVXFmRjcwRW_SAYIEQVVfeXFMTzEzT1UwV0NyRTF2V3R0aEx2Z0VNLTBCN3hsSmdoMGdKNnZjUUhqaW5lUF9tcTlrNGxyVG1US0Job0xPUFFOaVozbFRqcnBZODFJRkNiSG53d05HOVRtS1BpRTlqV2NzVjdYQWR6ZkpKTmtkWDlabHhucjdqTmQ5cy1sdkNLMTdXX29hejNKNGdkLUZISm42VXNiTFNuZjdRSU5wSjBhWTFyUkVZSzQ1YWVoRGZIUGx3SWt2R3JUb2x0RkZDZ01JcDlEcEUtNUNyN3c1SmhITkFVbHBlbHlwMmNlMWhxQmJIWEVqY0NlVTRXZWk4N3kzQU1YZ1VsNFZ1UHlQU3FqdG1UV29JdU56eDNoN2VELVJtdlJfc1l3cUFLNUhKMk5OS3AzYjRlWG9oYmI0MC13YWp1bjJwWjlPb045WVNYU2pBWDUzUGloNS1fd0JCeWdhMmNTVXlaUzFsMG95cDNoY1d4NjFLaWRMelNFdWZFZ1pEZUdYU05zUVVJSm9LM0NyQ2g1OU9TTWRUTEE2WFItd0VLdmdMalVuWUNlbG5FY1ZTT2pfbm5Ma3BJS0EwMXY4OUppSjBDNllvektEbGdqOEdNdnRJaXlJbE5hWVlVMll5a2d6d3B0anNadGRBcWVET2JZOG4zekJEM19HR0pTalJQS2JMb1hHTFppUQ?oc=5)
 
@@ -42,6 +52,66 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “الزهايمر” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMihwRBVV95cUxNUjlocHVwTGhvMGJBQUk0WGgtU2VVb25ZX0t5dDl1THotNml1Q1YzWmp4V2p4dWtJTDhOaTNFeUJ1MjYzZ2dKVG1STl85YTc5MmY2aG13aXpCVEhIS1l0R0V5TkVKUWJDQW5IeFFaampNQkEwS0lxRXNfaTBpQTZndzFnOUFQQklGd1VDbldnS0d6N2MxbW1vbV9Id0RkR1ozWGJvUzQwcm9EQ1BwcmZkVGQwbG15OFVXT3pmOEtfTWp5aUZHeVNEcmFiNm5kblp4TjFYZkhFQnAwRFBlM2YxX0QwV2l0RU9UWHQwWHpKa25ZZUdxVHp0ZVlPeE04dUF1YlVjcHRpbDdxbUpRZUVaTTFheWhVR3NDRVlUSzNqQ3pRaG9wamRlS3A2eVBjRDVzbTJ2ZTA3bzVFVFU4THF4QTQ5SXNxR1hXdUlDd2VNcTJuNzZCOHlXcFlqYWhJRGJwd1NoQUgwS0R5UHNoT05WUUZXWXJfUGgzMlp5OVNkQ2p0T0M2aWVyT0ZtQlFiWHVqcnRIV1UyRFdKOWxXWi1nMkF6eG1OSUh0Q2dGajFqNlJoRFJHUkxkNWxKOHN0MjU4TU5XVHpTQS1LTGs0UVFENnEwS3VNb3dPZTJGVVdYb0xIQlREOFh5YWc5eGJhNzgxMURGVlJYYkxQdFZvYloxVXFmRjcwRW_SAYIEQVVfeXFMTzEzT1UwV0NyRTF2V3R0aEx2Z0VNLTBCN3hsSmdoMGdKNnZjUUhqaW5lUF9tcTlrNGxyVG1US0Job0xPUFFOaVozbFRqcnBZODFJRkNiSG53d05HOVRtS1BpRTlqV2NzVjdYQWR6ZkpKTmtkWDlabHhucjdqTmQ5cy1sdkNLMTdXX29hejNKNGdkLUZISm42VXNiTFNuZjdRSU5wSjBhWTFyUkVZSzQ1YWVoRGZIUGx3SWt2R3JUb2x0RkZDZ01JcDlEcEUtNUNyN3c1SmhITkFVbHBlbHlwMmNlMWhxQmJIWEVqY0NlVTRXZWk4N3kzQU1YZ1VsNFZ1UHlQU3FqdG1UV29JdU56eDNoN2VELVJtdlJfc1l3cUFLNUhKMk5OS3AzYjRlWG9oYmI0MC13YWp1bjJwWjlPb045WVNYU2pBWDUzUGloNS1fd0JCeWdhMmNTVXlaUzFsMG95cDNoY1d4NjFLaWRMelNFdWZFZ1pEZUdYU05zUVVJSm9LM0NyQ2g1OU9TTWRUTEE2WFItd0VLdmdMalVuWUNlbG5FY1ZTT2pfbm5Ma3BJS0EwMXY4OUppSjBDNllvektEbGdqOEdNdnRJaXlJbE5hWVlVMll5a2d6d3B0anNadGRBcWVET2JZOG4zekJEM19HR0pTalJQS2JMb1hHTFppUQ?oc=5)
+
+---
+
+### [نجاح إجراء عملية زراعة صمام لعلاج المياه الزرقاء وإنقاذ العين المبصرة الوحيدة في الغربية - بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1N1NsTVV1enVUSjRTUndNWFZoaDlwR3ZXWEdQX0w0RWdKMzZ3SFJLRnNFZnZiRDdqYzZ6XzJyS3EweDhTbHc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">المياه الزرقاء</span>
+
+<span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1N1NsTVV1enVUSjRTUndNWFZoaDlwR3ZXWEdQX0w0RWdKMzZ3SFJLRnNFZnZiRDdqYzZ6XzJyS3EweDhTbHc?oc=5)
+
+---
+
+### [أول زراعة صمام لرمد طنطا تنقذ مريضة من المياه الزرقاء - بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsMWt1T0FhWUlCcnhsTjFoY0tvRlZxVDhXZjViNENkaG9pUVNyeUJ4NldKb2o0TndnYmdWVWQybTh5TTJmdGtEM0d3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">المياه الزرقاء</span>
+
+<span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsMWt1T0FhWUlCcnhsTjFoY0tvRlZxVDhXZjViNENkaG9pUVNyeUJ4NldKb2o0TndnYmdWVWQybTh5TTJmdGtEM0d3?oc=5)
+
+---
+
+### [زرع صمام لعلاج المياه الزرقاء لأول مرة بمستشفى الرمد بدمنهور - جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxOT0k1Y19tTFU4RllaZl9LUkI3dER0eHVSZFZoNF83dUdkaDZnYXNVMWl6TkhjVzZXYVZKSDFfUXZxWk9rbGFSc1lwMFpuTk9WRHFFVnFQb29YSm9lY2ZLbjhMRHJtdmtLV2FsbTJ4eTVkeEdIUmVVMVJNQ0xYTmlER2Z4QWlCZlhVa3JTanZGQ29IWkRlcXVybmFXRDVwNFdCc3hHQ3FXVWhlTnpsZlg4amN6cnJfbldnY213YXgwbi1yZGlrb01ZUkhNUFE3WGotQVRKV2NucDdCT0NYOTlhR2pZdVk3eTNXQktrdXUwc1NmTHgzLTdoUUNSQ3g5MFplcy0zWlNHU25oaFF3d01ydzZSOXA3ZVB2RWM5Y0dsNHh3WGUwOEJBZXY4aG1SS0pkUlNVZE5iUjFpWWNzMXVmdHZKQXM?oc=5)
+
+2026-12-21 <span class="news-indication-tag">المياه الزرقاء</span>
+
+<span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxOT0k1Y19tTFU4RllaZl9LUkI3dER0eHVSZFZoNF83dUdkaDZnYXNVMWl6TkhjVzZXYVZKSDFfUXZxWk9rbGFSc1lwMFpuTk9WRHFFVnFQb29YSm9lY2ZLbjhMRHJtdmtLV2FsbTJ4eTVkeEdIUmVVMVJNQ0xYTmlER2Z4QWlCZlhVa3JTanZGQ29IWkRlcXVybmFXRDVwNFdCc3hHQ3FXVWhlTnpsZlg4amN6cnJfbldnY213YXgwbi1yZGlrb01ZUkhNUFE3WGotQVRKV2NucDdCT0NYOTlhR2pZdVk3eTNXQktrdXUwc1NmTHgzLTdoUUNSQ3g5MFplcy0zWlNHU25oaFF3d01ydzZSOXA3ZVB2RWM5Y0dsNHh3WGUwOEJBZXY4aG1SS0pkUlNVZE5iUjFpWWNzMXVmdHZKQXM?oc=5)
+
+---
+
+### [لأول مرة.. إجراء عملية زرع صمام لعلاج المياه الزرقاء بمستشفى رمد دمنهور - بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVlFiMUhtRzYzLXc1ekpSOXJyX2ozVHFyZmQxMHB4QTRVQUVPNDUxUERPbHJhcmVvbHRxd2ZKQmxySVBUc1h4aG9LUnVrNWI0clVYMXVaeFcyN045aThUWXhidzBIS2NKOFloenlOSU1kZmwzc2VHWHRvOEhuY0o0eTl2V2lLNzBURzhBb2RJN0JsdjV0a3FlNnNuRzNtYi1zWlNkaWlMRQ?oc=5)
+
+2026-12-20 <span class="news-indication-tag">المياه الزرقاء</span>
+
+<span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxOVlFiMUhtRzYzLXc1ekpSOXJyX2ozVHFyZmQxMHB4QTRVQUVPNDUxUERPbHJhcmVvbHRxd2ZKQmxySVBUc1h4aG9LUnVrNWI0clVYMXVaeFcyN045aThUWXhidzBIS2NKOFloenlOSU1kZmwzc2VHWHRvOEhuY0o0eTl2V2lLNzBURzhBb2RJN0JsdjV0a3FlNnNuRzNtYi1zWlNkaWlMRQ?oc=5)
+
+---
+
+### [لأول مرة.. مستشفى الرمد بدمنهور يجري عملية زرع صمام لعلاج المياه الزرقاء - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsTG9FdThvZW9yN3EyRVoyZk0tMlNYeHBWZThVbklGWTd5ZkZxemF1Y29NZWx2d0JoZG4xZkNKSXZuSS1LTVNv?oc=5)
+
+2026-12-20 <span class="news-indication-tag">المياه الزرقاء</span>
+
+<span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsTG9FdThvZW9yN3EyRVoyZk0tMlNYeHBWZThVbklGWTd5ZkZxemF1Y29NZWx2d0JoZG4xZkNKSXZuSS1LTVNv?oc=5) · [الخبر لايف](https://news.google.com/rss/articles/CBMirgRBVV95cUxQVERRaEFDeW01bWRyTVF4WVhPclZFZUJtdF9zSEFOWTVIaGVVNUhWSkZPa0o1R3BiWDAwNk4tVXVCX3dhdnpvZnB1d29FSlVCOG9pemZGWTdacklEZnRoRDFOcEJDMzhTN24wb0JYUzVUX0F1NW9MeDF2YUI0ZmNqMmFYMm5oQ1YwS1A2NVpBRFlzcG5oTXpjNktYcXpFYU9pSVRNY0NsRW9jcTNtdzYtNDRVcFZxZ25kQ3lkeC1qREVSOWRZU2pXNXdQSC1hVDVwYWIzbFZCSzFuZW1rNWpQRVNBaVd6WlN0VU53M3RwRldaSlR3TUJHNWtQdFMyak5WNUlkQVlBODZhTnlNT3pGQzhoczZhblgxRzJIMFo5SnJIMlFNVlZReWJqdWxoXzRWY1M0blAzQlZJSWZ2ZTk2Smx3cXVDMjAtMGxTRG9zUVRiSXg5YjZHT2RadDlRYnBtVDVQdFZkZnByMDdnaTExV2Q0OHJSYVpycjZPLUNPVjlqS1NOenlNV2hENE5NM2hxdTRmNFcxdkkwTEJYRDVrUXI3cDdLVFp2UzlHaWMxSlBsRExFajNnQS0zckNwdmlQUFFjQno3cVJ1OGR3SHl3UTRfTTBqbG1JN0l5THBxTjl5T1dFN0g4RzZVNmlRbWp3RXA0VWtFSjlsemdLZl85WUZXbjJuTlNVaFgxSzdPaTl6Z2k3cnF6UVNGMWFaeDVFNGpSTEc2NzlHN3pTYWc?oc=5) · [إقرأ نيوز](https://news.google.com/rss/articles/CBMizgJBVV95cUxPWktSTkdqRk1sNEM2SVhEbkZMLVRLb19CdjludFRnWUtwWWZ3WUVSRHV2QkUyN0dPNG85MndIZEJwbEt3VVcyMW9SdUZYYkMtZS1vSDhXbjFUZEl5TUp5cTBnb2MyLW5HZjc5YzRlTE9xeU40TW1adkN4eWpZYlNfX1puU2ozSHdMVGhLVG1mWGx3NHpXMXE0UjdPbUxjd19EUjBYWXRrWUJTajVpdDJmd29ScUw4WHRQd3RhU2g0NU1zV3lMa2hGeXprXzJLbU5MNHphTHFLc3VYWnF1a0sxZjM1UzFWNi1SdEJfVGxKUGxTaW43YzhDNE1tSER3c1A2b3BCR1ZCS0JnTDNoMzRvbWppSEZnYUVGMG1rY0MyQ21UendPaFhYZ2VrcThaa1lMTkJyVy1wN2tnOEhual9pWnJqUmpCOXc0ck95YjBB?oc=5)
+
+---
+
+### [مستشفى الرمد بدمنهور تشهد إجراء أول عملية زرع صمام لعلاج المياه الزرقاء - جريدة الديار](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4wZ1B3VmZhUXl4Y1AzV19TZGQtcmpOUlUyTEIxQnZRWkhIbmdaaUdLc3QzSFczV25yQ2hhci0tNFJZWjg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">المياه الزرقاء</span>
+
+<span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [جريدة الديار](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4wZ1B3VmZhUXl4Y1AzV19TZGQtcmpOUlUyTEIxQnZRWkhIbmdaaUdLc3QzSFczV25yQ2hhci0tNFJZWjg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Daptomycin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Daptomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Daptomycin؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Daptomycin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Daptomycin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/daptomycin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (19)
+
+### [القهوة أم الشاي.. أيهما أفضل لمرضى النقرس؟](https://news.google.com/rss/articles/CBMimwNBVV95cUxNUXNVX1BrR3NQZ0Rqc3pfNHBLOGEzbUpYdGRCeDlNcnZSVDR1ODhEbU1NQ0lyQ0tjSlN5aGQ0b2ZJRk9mbnJXekx3SUFuWDBvdHlLcjZVRUI5MDJkeVhpYzZJcjVnWDdPMHY2bXVDQzZxb3NWLXdWaG1tcUlGVUxuODdKVlYxWnQ1dzRjdl9YbFhmc1ZPU3FsNVY2bWowUko2bzJFTXh4aHA2WVlFVUYxSE01enFIWTRIZi1vc2Q5UjRTeUtZVVVZeFo1SlBXT0tkSFZoTFd5TEJIQnNubEtUdXdOVG1IalpfZGpOSlRTX1k1TG1HRWVoSHozN2lSb1FNZDVsdVJiOFlNZmNKWUJhMFlSYWQ2aGRZT0x1aWwxQXFoNzFrRlRqVzdfNHRuS3NrYkhHajN3WWJLWjZiT2tEb2tzTnJ6a2NpT3NWNEhlUE1xTng1TDdhUk9QQkNhU240dW5fT2VPU3JDcWZvYjJFQkUwZWN6SjFKVVU2WHZCQURrQXZDVmRpUndjOWJKaU0tSlVIcTlTaXlRNXPSAaADQVVfeXFMTzZsZm94RW1tam91OHJwLWszNjZfM0FZWXV4ZVViRWRNc2dETmdTd283MVFwWFpmWVJmUXRtay1OMjdJQjQ0VTNLTFRQWjZiSHhISDltVmFScGJRRUpOdHpreDVzV2M5TWljdTdzUFdyTS1BT1FTaDVtMkZFdnpfR1NybzZpRVIwMlNOQmYxQXQ0SUlyOVY3QmFHdk5lbThFSDZ0OUEzTjJDc0RNMVlLR0tlbm5yaWhscHRhT0FSa0JITEtBZVZvYU1tekRRY2JJWEhwTWpqTUdWdVAzWm83bVJ5YjZkajF0TGg1RWZSMG9WNkdpbVJGQ1dZTlcxZ213REhOZjY4Z2daaG95Y1dVYmRRYVBKRWNNVnNnM3RJOUZ2blFBTDhFeFprTGY2VjYycWFMYmtfRHhOWjZycnRGeGdPR1BsMVhJaks0Um44RUw1emVySmxKUmt6M3ZicEVYcnpTaFYwWmZINVhIWEtWczBpRnRENDhnakpmbUNyU2d4bl92b2xTcjRDdThMWEdkR3ZZZlBTdUZuaVJicF9vRWM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [الكونسلتو](https://news.google.com/rss/articles/CBMimwNBVV95cUxNUXNVX1BrR3NQZ0Rqc3pfNHBLOGEzbUpYdGRCeDlNcnZSVDR1ODhEbU1NQ0lyQ0tjSlN5aGQ0b2ZJRk9mbnJXekx3SUFuWDBvdHlLcjZVRUI5MDJkeVhpYzZJcjVnWDdPMHY2bXVDQzZxb3NWLXdWaG1tcUlGVUxuODdKVlYxWnQ1dzRjdl9YbFhmc1ZPU3FsNVY2bWowUko2bzJFTXh4aHA2WVlFVUYxSE01enFIWTRIZi1vc2Q5UjRTeUtZVVVZeFo1SlBXT0tkSFZoTFd5TEJIQnNubEtUdXdOVG1IalpfZGpOSlRTX1k1TG1HRWVoSHozN2lSb1FNZDVsdVJiOFlNZmNKWUJhMFlSYWQ2aGRZT0x1aWwxQXFoNzFrRlRqVzdfNHRuS3NrYkhHajN3WWJLWjZiT2tEb2tzTnJ6a2NpT3NWNEhlUE1xTng1TDdhUk9QQkNhU240dW5fT2VPU3JDcWZvYjJFQkUwZWN6SjFKVVU2WHZCQURrQXZDVmRpUndjOWJKaU0tSlVIcTlTaXlRNXPSAaADQVVfeXFMTzZsZm94RW1tam91OHJwLWszNjZfM0FZWXV4ZVViRWRNc2dETmdTd283MVFwWFpmWVJmUXRtay1OMjdJQjQ0VTNLTFRQWjZiSHhISDltVmFScGJRRUpOdHpreDVzV2M5TWljdTdzUFdyTS1BT1FTaDVtMkZFdnpfR1NybzZpRVIwMlNOQmYxQXQ0SUlyOVY3QmFHdk5lbThFSDZ0OUEzTjJDc0RNMVlLR0tlbm5yaWhscHRhT0FSa0JITEtBZVZvYU1tekRRY2JJWEhwTWpqTUdWdVAzWm83bVJ5YjZkajF0TGg1RWZSMG9WNkdpbVJGQ1dZTlcxZ213REhOZjY4Z2daaG95Y1dVYmRRYVBKRWNNVnNnM3RJOUZ2blFBTDhFeFprTGY2VjYycWFMYmtfRHhOWjZycnRGeGdPR1BsMVhJaks0Um44RUw1emVySmxKUmt6M3ZicEVYcnpTaFYwWmZINVhIWEtWczBpRnRENDhnakpmbUNyU2d4bl92b2xTcjRDdThMWEdkR3ZZZlBTdUZuaVJicF9vRWM?oc=5)
+
+---
+
+### [كابوس "تشنج الساقين والليالي الطويلة بلا نوم" بسبب النقرس، والرحلة لاستعادة مرونة الساقين في سن 54.](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXlEYnFnR2RBbTBuUG14ei1pODBQc0tEM1lrVXhzS0dOaHpnLU1WVkZjaGg5Y2Z6azFwMWVib2pqdUFXSWpqRnFGQkZSd3lJMjVQcTYwQVlPbEZ6dER1cEhFaC1KNEZPMWM2d1JIQTRxWXF0YUlmSWg3bmJuTzVkOTlpSG1OMVp2WVZwdmlxWlpROTZubnZrY0NGOEtCRGJqUW1GQVhNc2p1cjBnWkV2ZE9mTWdoMFdVTFVfV3JDNllfcXhP?oc=5)
+
+2026-12-21 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXlEYnFnR2RBbTBuUG14ei1pODBQc0tEM1lrVXhzS0dOaHpnLU1WVkZjaGg5Y2Z6azFwMWVib2pqdUFXSWpqRnFGQkZSd3lJMjVQcTYwQVlPbEZ6dER1cEhFaC1KNEZPMWM2d1JIQTRxWXF0YUlmSWg3bmJuTzVkOTlpSG1OMVp2WVZwdmlxWlpROTZubnZrY0NGOEtCRGJqUW1GQVhNc2p1cjBnWkV2ZE9mTWdoMFdVTFVfV3JDNllfcXhP?oc=5)
+
+---
 
 ### [آلام الركبة في الشتاء ليست مقصورة على كبار السن فقط: 3 خرافات عن خشونة المفاصل - مانكيش نت](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUk9zTEI4Rm9lWS1XU3hDc3J0WkVPd0J3bmZGZlRRMmNGYl9DRmpBVWhLSnA1OVp2UzNQMjFiTWhxNEJXSGdSQld0YUNHVjZIYWd0ZTNuTzRPUUdkYm54anlrejRGQnNZRExzLTNvUmpxVmhRNmxjQTBzdjhSR3hwSXZSMjdETlRueDQ5ZUMwTHNjM3Y5OWxLMWJScDUtUk9pcnNNdEl3WFdXVGg2TjNzOThjR0V2aXNnc284RGlRNUowWVo3c0NwWTUwc3F1Y1VTSEF1Q0lFTVJvQ3ZkRVVMTlVHWG5rTWozZG13cGxKRlJsOTVhbkRQQ19RTGxrSW9McWtnV3ZCMUtYOUNIU0E5WGtkeVN6NVY4bnVuYVpmbDI0RVZuM1VoblJyNXYyUjVCMHViMXRlOXZXbDdLdnpzSnNn?oc=5)
 
@@ -90,6 +110,16 @@ last_modified_at: 2026-12-21
 <span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
 
 المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkYkJrMV9LU0hoMjI0RWxyalZUYndVV1BMN2xmbndkWFl2N3owNEJWeWJxNWtSc3E4VzBwaUFjeWMzYXI4cVE?oc=5)
+
+---
+
+### [الجمع بين الطب التقليدي والحديث في علاج النقرس والسكتة الدماغية.](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcE4wR1VHbXlhTFhuTGlIUzFYRnVtd1hwVHBqQVJnVEhYZjVqSGRGVUg4V2tIR1RwdnJhbVg5V3JDS2l5aXZYSVhZeWpiNW1Cd1VSMTdqWENHMDg5TndweGw3MWhDODRCTE45dWFHTHN3c0NaeGx4STQzQlZOQVZxLWQyMThXQ3doMmxXTHl6ZzhzLTA?oc=5)
+
+2026-12-17 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxQcE4wR1VHbXlhTFhuTGlIUzFYRnVtd1hwVHBqQVJnVEhYZjVqSGRGVUg4V2tIR1RwdnJhbVg5V3JDS2l5aXZYSVhZeWpiNW1Cd1VSMTdqWENHMDg5TndweGw3MWhDODRCTE45dWFHTHN3c0NaeGx4STQzQlZOQVZxLWQyMThXQ3doMmxXTHl6ZzhzLTA?oc=5)
 
 ---
 

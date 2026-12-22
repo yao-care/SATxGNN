@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الميلانوما (melanoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الميلانوما (melanoma). 5 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الميلانوما (melanoma). 7 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن الميلانوما (melanoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الميلانوما (melanoma)؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>الميلانوما (melanoma)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>الميلانوما (melanoma)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ last_modified_at: 2026-12-09
 </ul>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (7)
+
+### [سرطان الميلانوما.. 4 علامات تحذيرية قد تظهر على شكل شامة](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xMVFMWlh2WXpRRTdldTBFRDhtUFNXRVRPcXMwUW1faWl2MzA3WjEtSzMwSVpBSXF5RVBiai1lem01ek8tRTYyeQ?oc=5)
+
+2026-12-22
+
+المصدر: [RojNews.News](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xMVFMWlh2WXpRRTdldTBFRDhtUFNXRVRPcXMwUW1faWl2MzA3WjEtSzMwSVpBSXF5RVBiai1lem01ek8tRTYyeQ?oc=5)
+
+---
+
+### [4 علامات تحذيرية تكشف الميلانوما أخطر أنواع سرطان الجلد - Egypt Today | مصر اليوم](https://news.google.com/rss/articles/CBMizANBVV95cUxQaDVfd0lGN1lxSHFPY2J4ZlZNNWRheGtJQ2FNa1d5NkxwWV9CQlhZWFo4ai1kV3FnVkR2VG5JQ0RrZFBzS0RKajJoVGdzeko2ZUVuT2xBb0lIZ2JSbHBXTDNxRWJZLXR2RGk0aU1zTkdsMndtLW00dXdfUHctVTFMakVDcm92XzZyZ2FpMUw1ZWVhcGpoQ3VDczdSekdWcU5UR0tQUlVLdWVnNHJzLXI0Slg1M250aEwwWVh0LTZFZ3JBd1ZKakh2Z19wZ0N6M0tiUHBxV1V2M0QtMzYyTlJnellGa3VPQXFINjdJVmZTYXUxYkh4NnRxZnRmZjhfMDZHcEVFdE1tUWFrZW5JMlNGMzNzaEwweWpEQnJSTS1qdDBLQjFrX3F3ajBuV1lmRTRSUkwzb2V6aTN0cHpfUXhxcmRMeEhPQkc1QmMzNHhlWHF3elJhWVN5UFNJYi1fM3dXbmdzdDgxcGEtV09zekQ3RjI0cmsyWHJPa19xcDNVWEVhZk1FNWNzT3ZVeXBKTVE5NnRSSkhoMDNYZkMtN1lqajREeENhWWpFSXdlLXVxMFI5WTFLV0JoVEVmNHBkbG5fU01CVDFIVC1jWm9Q?oc=5)
+
+2026-12-22
+
+المصدر: [Egypt Today | مصر اليوم](https://news.google.com/rss/articles/CBMizANBVV95cUxQaDVfd0lGN1lxSHFPY2J4ZlZNNWRheGtJQ2FNa1d5NkxwWV9CQlhZWFo4ai1kV3FnVkR2VG5JQ0RrZFBzS0RKajJoVGdzeko2ZUVuT2xBb0lIZ2JSbHBXTDNxRWJZLXR2RGk0aU1zTkdsMndtLW00dXdfUHctVTFMakVDcm92XzZyZ2FpMUw1ZWVhcGpoQ3VDczdSekdWcU5UR0tQUlVLdWVnNHJzLXI0Slg1M250aEwwWVh0LTZFZ3JBd1ZKakh2Z19wZ0N6M0tiUHBxV1V2M0QtMzYyTlJnellGa3VPQXFINjdJVmZTYXUxYkh4NnRxZnRmZjhfMDZHcEVFdE1tUWFrZW5JMlNGMzNzaEwweWpEQnJSTS1qdDBLQjFrX3F3ajBuV1lmRTRSUkwzb2V6aTN0cHpfUXhxcmRMeEhPQkc1QmMzNHhlWHF3elJhWVN5UFNJYi1fM3dXbmdzdDgxcGEtV09zekQ3RjI0cmsyWHJPa19xcDNVWEVhZk1FNWNzT3ZVeXBKTVE5NnRSSkhoMDNYZkMtN1lqajREeENhWWpFSXdlLXVxMFI5WTFLV0JoVEVmNHBkbG5fU01CVDFIVC1jWm9Q?oc=5)
+
+---
 
 ### [انتصار النور: رحلة مواجهة الميلانوما وقوة الأمل](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOYWt6aFFCaGtlT0wzUVlTQk1vMXVscGtsQ1BpNEhUME1mcmFqcVNBNWJGN1BEcXBUaF81RnpMMndzMDU3TV9OdE5pVm9zMVVDN2xYWmZfdFdBTXJDZlVnX2g0cDFOSFV0TnVYZmlCLThvYnVkWUxpamZIQ05iRElRM2xfZ0N1SG9aYTZ1VERJbklET3BGd00tRXlBX2JLYjVCYjRoUHdTa1NUT0dNcVF3eWFHRVlhckVqSEVhdFBTdWN4V2FRUWl6Smx6cXlOVC16U0MxUDY1RXNjckZGSDlsZWg3dWVCRFNlNEVZZ0FGOTNLaEdnT2JjVk43andtcDNUTDdGbzNaT0F5ZHRqbVR4eFRBS2w0bWd1QS12eVJQZkliZ1F3V28zRnROVWtWekEyS1ZtanZrZ3czTjNRZllUVlVRRW83N1ZWT1ZtNVVTNVhINkxDNmEtdWQtb0ZOZ3dybEQyNG1IV0RQOTA0Tk5hdGlGbUVXNnZrZjVVS1ZfbG9RMFE2Z2hQN0hNUEFqLU9qSnc4cWxEbms3ck5MV2RGTDdrc1VKRUV4aUdZ?oc=5)
 

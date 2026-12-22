@@ -43,6 +43,26 @@ last_modified_at: 2026-12-22
 
 ## أخبار ذات صلة (50)
 
+### [شامة تتحول إلى سرطان خطير.. 4 علامات لا ينبغي تجاهلها على الجلد - تركيا اليوم](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOUVFvUWtjd1FYLW1kOU5FU2VLTHg5cWFRc2NNRHMwUW5wNmJqQWg2MjA5Rnk2MWRjQXUyZXRobnhpZnNSeUpWNUdMOHhhTjZLUWZEdWdNMmNneVo1VzlrblRjcjVEdFUxUnVhME44dTdMMlZLVkpwN3Qwb3dHamhWdDcySjR2NmNzdzBUaFZZS1JrYnN5VkVxV0xEQ09aQUZtcGh2NDFjMkdNOFBlWW9Ka3lsaDFMdktPelJVeXVkQnRRMFNjS0tmN2tzYmRSdEdOc01kWjRsQTdjNDlnRTZzNmpDSVVNMWRkZXk0cWNIeTY2NURjUHVmODlUZGZ1MTM4MWxjWnZWb0dhcGZEd0xlWTdMQllaRDRCbU8xVENHbzV4ZFIzQW9KQjF3MUZYdGJuWGJhUXFxQzd0b1BNZzE3S2xWWTNqanN5azd1XzJUZGQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [تركيا اليوم](https://news.google.com/rss/articles/CBMi0AJBVV95cUxOUVFvUWtjd1FYLW1kOU5FU2VLTHg5cWFRc2NNRHMwUW5wNmJqQWg2MjA5Rnk2MWRjQXUyZXRobnhpZnNSeUpWNUdMOHhhTjZLUWZEdWdNMmNneVo1VzlrblRjcjVEdFUxUnVhME44dTdMMlZLVkpwN3Qwb3dHamhWdDcySjR2NmNzdzBUaFZZS1JrYnN5VkVxV0xEQ09aQUZtcGh2NDFjMkdNOFBlWW9Ka3lsaDFMdktPelJVeXVkQnRRMFNjS0tmN2tzYmRSdEdOc01kWjRsQTdjNDlnRTZzNmpDSVVNMWRkZXk0cWNIeTY2NURjUHVmODlUZGZ1MTM4MWxjWnZWb0dhcGZEd0xlWTdMQllaRDRCbU8xVENHbzV4ZFIzQW9KQjF3MUZYdGJuWGJhUXFxQzd0b1BNZzE3S2xWWTNqanN5azd1XzJUZGQ?oc=5)
+
+---
+
+### [سرطان الميلانوما.. 4 علامات تحذيرية قد تظهر على شكل شامة](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xMVFMWlh2WXpRRTdldTBFRDhtUFNXRVRPcXMwUW1faWl2MzA3WjEtSzMwSVpBSXF5RVBiai1lem01ek8tRTYyeQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">الميلانوما</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [RojNews.News](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xMVFMWlh2WXpRRTdldTBFRDhtUFNXRVRPcXMwUW1faWl2MzA3WjEtSzMwSVpBSXF5RVBiai1lem01ek8tRTYyeQ?oc=5)
+
+---
+
 ### ["الغذاء والدواء" تعتمد تسجيل مستحضر نوعي للحالات المتقدمة من سرطان المعدة أو سرطان الوصلة الـمَعِدِيّة المريئية - جريدة المدينة - صحيفة المدينة](https://news.google.com/rss/articles/CBMiygZBVV95cUxQVHlYTEpYQXBpclRnM2FncFE0aks3bnpNSThCRVphQlNCS29DdVNEemhDM2VUZzJyeHVBM3hMZURjVkluRHZqWkF0NUtFNDFJUjVVN1dybUF2ZjB4VFN1N2xjWktuaThSYzM3OFRlX0xFNlhoZENqOWd2cW9FU3piWkhveHRWUUl0VGt2UFgtbVZtdHFJeE1lNXlHd2lXVFVacXh0T0tFcWlzWklZZk5LNzczTmVSOUF5Yk1EanZFQXpvSG81VFVIbDJGa1RDTDRtWkdBeEhyRldhVDkwUmZPRXJHclEzZ0ZhN29oTGx5OWVVS09VYWdFS0FaaUo1SU5wcmNJdURxcDkwRmFwWUo2VWRNUEJ0M0NFU2hmQ3Z0ZDlMbUVoSEcxcS11ZU94VXN0Q1JRdERuRTdpdk8xUEVTRi1CdGJ5ZkplQ3dTOC13NU9VRFUzS1F5TXg1M2E2Ynh3S0d3OTNJUW5RdnM4NFVuLXI1OUVtSmRadTZObjRuZ0dINUtXdFhLb3FsSmx5ZUh4MlBsQ3hMUEQ0b0ZLVEVyVFY4WGxLM25qeHdJU29OdzZSWkpGb09NaDBwTXV0LWJuWWlxU1UxY29RbkpCWlN6bTh0ajJXeHl3VlBTWW5DcU1NeTUtWWo3NWdmMFI0ZF9HNlVhZllBbzh4WFV6aUJlbklLMHMzVWFzM0xVNW0yTHRDZDZrYm9ZSU40OHc2dHVNTDU5Q3V1NFlPNW9xbVRJVG0xaU1GTHFHd2hheEk0MDI1T2tQTkxFRGdZamZZaUxlazNQUGVSUkxLVzAxNG5vcnU1S0Z0b2sza1VTY2VZRXhjMU9TWGJ2djc0cmxYSUpjelU3Z2xMTzhCUFR3dHZOcjg0V2xTdmxZeXZFdEJqTXo2WHdlQlk2Umt5cUcwWmJ5Vnl5NU5MbnZVNEFtV1phNFRma3FnOTdoS05sVS1OdUxrNkp0M2tZUkdSYlVIbXpsVzVmZHBKNlB5VDZrU0poOFYzY1FYMFFydGk5bExFVkY5ZlM3OHFpMTZNcC1ocDNLNU1KZ1dpek9SOWFMZ2lfZzhfcWx0OVlkOXQ5LUcyTExiRjlBS0g1NWhhUGxvZjNpMkhkcEszb09NQdIBV0FVX3lxTFBsd3IxZTBHaTkyX0ZiM3BjbVRpeEczNkhBQWdpTzdqQkVsT0N3VFhXNGowVlVMQVZjQ2NyVjdydTJIZ2NhMUgzZEJDVzJKZVNXbVNzYnRIRQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">سرطان</span>
@@ -53,6 +73,46 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [صحي / الغذاء والدواء" تعتمد تسجيل مستحضر نوعي للحالات المتقدمة من سرطان المعدة أو سرطان الوصلة الـمَعِدِيّة المريئية - وكالة الأنباء السعودية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE10b2o5UVhOZ1E3OGUzVjAwbnpEUVJnM2hmUF9CTEpPQzZqZWJ2eTZ3RUJCMU1CLXZCdlFjTlpNOG96UDQ3Qnc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [وكالة الأنباء السعودية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE10b2o5UVhOZ1E3OGUzVjAwbnpEUVJnM2hmUF9CTEpPQzZqZWJ2eTZ3RUJCMU1CLXZCdlFjTlpNOG96UDQ3Qnc?oc=5)
+
+---
+
+### [4 تغيرات في الشامة قد تكشف الإصابة بأحد أخطر أنواع سرطان الجلد - الشرق الأوسط](https://news.google.com/rss/articles/CBMiggRBVV95cUxQTTF1NFBqR2h6TkxRWVBIcmFkT1ZIMUM5RXRHUFAzU2xFLVl0MnpOeHRCeFpmdGZmbGdEVzZSUG1KUTVHc2llaDMtU2MxNENIWlJYb01JNnV6V0gxbk1GYkVORlhmcTNNMUJEeUJmNTlNbGM2R2w3amoyb29QR1RXdkJRb3JlY05JSktONFpXUnZXTU9WLWJxQmVRUHA4NFZ3OUhPSldNMkxLRERRV1NTTzc3djdtOHpHMDZzZHNqQjNSdTBGNUN4UnhBUEJhS0VESGRSTEZnWG1TSHBtb2ZlRkNDTGhRcnpUWGhWOFpKS3RtVXFWWGItUWhEMmE2cm5Oc3hBT3hremVlUkZDc2FJZUdwUkZqR2tiZTdyaVRKZno5cUtwalBabU9YSWU0cFlYdTdmZ1lvSkRBc09OMzkwbXNjNHdjX3JaMjRMY0tWc3JJZWZCazhBc3N1UXJFSzRkc0Zabm5fZ0owX3NaOXl0RGRYbUZ6VXR0SURBeWM0cVh0bk1QdzhZOXktWmExTVlRZnFSdXpJUU0zalB1ZWVpeTJ4N0RmclBWa1BHOTAzQjg0WDZRbVhYV0EtWXpmd1ZQVlU1ZEVCallvdWVYNk9zNXV6MTVmaFdxNWY4NVJaZEpfQ3BiRzNXamlyY1d1VzF6U2dyNVdfWTJub3JILVZHaU9B?oc=5)
+
+2026-12-22 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiggRBVV95cUxQTTF1NFBqR2h6TkxRWVBIcmFkT1ZIMUM5RXRHUFAzU2xFLVl0MnpOeHRCeFpmdGZmbGdEVzZSUG1KUTVHc2llaDMtU2MxNENIWlJYb01JNnV6V0gxbk1GYkVORlhmcTNNMUJEeUJmNTlNbGM2R2w3amoyb29QR1RXdkJRb3JlY05JSktONFpXUnZXTU9WLWJxQmVRUHA4NFZ3OUhPSldNMkxLRERRV1NTTzc3djdtOHpHMDZzZHNqQjNSdTBGNUN4UnhBUEJhS0VESGRSTEZnWG1TSHBtb2ZlRkNDTGhRcnpUWGhWOFpKS3RtVXFWWGItUWhEMmE2cm5Oc3hBT3hremVlUkZDc2FJZUdwUkZqR2tiZTdyaVRKZno5cUtwalBabU9YSWU0cFlYdTdmZ1lvSkRBc09OMzkwbXNjNHdjX3JaMjRMY0tWc3JJZWZCazhBc3N1UXJFSzRkc0Zabm5fZ0owX3NaOXl0RGRYbUZ6VXR0SURBeWM0cVh0bk1QdzhZOXktWmExTVlRZnFSdXpJUU0zalB1ZWVpeTJ4N0RmclBWa1BHOTAzQjg0WDZRbVhYV0EtWXpmd1ZQVlU1ZEVCallvdWVYNk9zNXV6MTVmaFdxNWY4NVJaZEpfQ3BiRzNXamlyY1d1VzF6U2dyNVdfWTJub3JILVZHaU9B?oc=5)
+
+---
+
+### [4 علامات تحذيرية تكشف الميلانوما أخطر أنواع سرطان الجلد - Egypt Today | مصر اليوم](https://news.google.com/rss/articles/CBMizANBVV95cUxQaDVfd0lGN1lxSHFPY2J4ZlZNNWRheGtJQ2FNa1d5NkxwWV9CQlhZWFo4ai1kV3FnVkR2VG5JQ0RrZFBzS0RKajJoVGdzeko2ZUVuT2xBb0lIZ2JSbHBXTDNxRWJZLXR2RGk0aU1zTkdsMndtLW00dXdfUHctVTFMakVDcm92XzZyZ2FpMUw1ZWVhcGpoQ3VDczdSekdWcU5UR0tQUlVLdWVnNHJzLXI0Slg1M250aEwwWVh0LTZFZ3JBd1ZKakh2Z19wZ0N6M0tiUHBxV1V2M0QtMzYyTlJnellGa3VPQXFINjdJVmZTYXUxYkh4NnRxZnRmZjhfMDZHcEVFdE1tUWFrZW5JMlNGMzNzaEwweWpEQnJSTS1qdDBLQjFrX3F3ajBuV1lmRTRSUkwzb2V6aTN0cHpfUXhxcmRMeEhPQkc1QmMzNHhlWHF3elJhWVN5UFNJYi1fM3dXbmdzdDgxcGEtV09zekQ3RjI0cmsyWHJPa19xcDNVWEVhZk1FNWNzT3ZVeXBKTVE5NnRSSkhoMDNYZkMtN1lqajREeENhWWpFSXdlLXVxMFI5WTFLV0JoVEVmNHBkbG5fU01CVDFIVC1jWm9Q?oc=5)
+
+2026-12-22 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">الميلانوما</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [Egypt Today | مصر اليوم](https://news.google.com/rss/articles/CBMizANBVV95cUxQaDVfd0lGN1lxSHFPY2J4ZlZNNWRheGtJQ2FNa1d5NkxwWV9CQlhZWFo4ai1kV3FnVkR2VG5JQ0RrZFBzS0RKajJoVGdzeko2ZUVuT2xBb0lIZ2JSbHBXTDNxRWJZLXR2RGk0aU1zTkdsMndtLW00dXdfUHctVTFMakVDcm92XzZyZ2FpMUw1ZWVhcGpoQ3VDczdSekdWcU5UR0tQUlVLdWVnNHJzLXI0Slg1M250aEwwWVh0LTZFZ3JBd1ZKakh2Z19wZ0N6M0tiUHBxV1V2M0QtMzYyTlJnellGa3VPQXFINjdJVmZTYXUxYkh4NnRxZnRmZjhfMDZHcEVFdE1tUWFrZW5JMlNGMzNzaEwweWpEQnJSTS1qdDBLQjFrX3F3ajBuV1lmRTRSUkwzb2V6aTN0cHpfUXhxcmRMeEhPQkc1QmMzNHhlWHF3elJhWVN5UFNJYi1fM3dXbmdzdDgxcGEtV09zekQ3RjI0cmsyWHJPa19xcDNVWEVhZk1FNWNzT3ZVeXBKTVE5NnRSSkhoMDNYZkMtN1lqajREeENhWWpFSXdlLXVxMFI5WTFLV0JoVEVmNHBkbG5fU01CVDFIVC1jWm9Q?oc=5)
+
+---
+
+### [يتخفّى في هيئة شامة.. 4 علامات قد تكشف أخطر أنواع سرطان الجلد - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE45a284TDRjNVBEdVJsMHNWZ1FBUDlQRER2SjA3dXE3SW1rN0gwblUyNnlreUpub3p4NHZ0UlRFT0lFZTlxNDVXZjdsX01tLTAt?oc=5)
+
+2026-12-22 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE45a284TDRjNVBEdVJsMHNWZ1FBUDlQRER2SjA3dXE3SW1rN0gwblUyNnlreUpub3p4NHZ0UlRFT0lFZTlxNDVXZjdsX01tLTAt?oc=5)
+
+---
+
 ### [«الدواء الأمريكية» تعتمد اختبار دم يكشف أكثر من 50 نوع سرطان - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lUFBvakNKeUp4UjlPLTZpeUFkSDBMWXRTaUdWd0dhU3V1amFPNV9sd1pVNkNUcVlGRWFTbkU5UkRTclJJbUEzbnJZYzNsU2FEbktwRUZUcUw4MENrcEx3?oc=5)
 
 2026-12-21 <span class="news-indication-tag">سرطان</span>
@@ -60,16 +120,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
 
 المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lUFBvakNKeUp4UjlPLTZpeUFkSDBMWXRTaUdWd0dhU3V1amFPNV9sd1pVNkNUcVlGRWFTbkU5UkRTclJJbUEzbnJZYzNsU2FEbktwRUZUcUw4MENrcEx3?oc=5)
-
----
-
-### [4 تغيرات في الشامة قد تكشف الإصابة بأحد أخطر أنواع سرطان الجلد - الشرق الأوسط](https://news.google.com/rss/articles/CBMiggRBVV95cUxQTTF1NFBqR2h6TkxRWVBIcmFkT1ZIMUM5RXRHUFAzU2xFLVl0MnpOeHRCeFpmdGZmbGdEVzZSUG1KUTVHc2llaDMtU2MxNENIWlJYb01JNnV6V0gxbk1GYkVORlhmcTNNMUJEeUJmNTlNbGM2R2w3amoyb29QR1RXdkJRb3JlY05JSktONFpXUnZXTU9WLWJxQmVRUHA4NFZ3OUhPSldNMkxLRERRV1NTTzc3djdtOHpHMDZzZHNqQjNSdTBGNUN4UnhBUEJhS0VESGRSTEZnWG1TSHBtb2ZlRkNDTGhRcnpUWGhWOFpKS3RtVXFWWGItUWhEMmE2cm5Oc3hBT3hremVlUkZDc2FJZUdwUkZqR2tiZTdyaVRKZno5cUtwalBabU9YSWU0cFlYdTdmZ1lvSkRBc09OMzkwbXNjNHdjX3JaMjRMY0tWc3JJZWZCazhBc3N1UXJFSzRkc0Zabm5fZ0owX3NaOXl0RGRYbUZ6VXR0SURBeWM0cVh0bk1QdzhZOXktWmExTVlRZnFSdXpJUU0zalB1ZWVpeTJ4N0RmclBWa1BHOTAzQjg0WDZRbVhYV0EtWXpmd1ZQVlU1ZEVCallvdWVYNk9zNXV6MTVmaFdxNWY4NVJaZEpfQ3BiRzNXamlyY1d1VzF6U2dyNVdfWTJub3JILVZHaU9B?oc=5)
-
-2026-12-21 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiggRBVV95cUxQTTF1NFBqR2h6TkxRWVBIcmFkT1ZIMUM5RXRHUFAzU2xFLVl0MnpOeHRCeFpmdGZmbGdEVzZSUG1KUTVHc2llaDMtU2MxNENIWlJYb01JNnV6V0gxbk1GYkVORlhmcTNNMUJEeUJmNTlNbGM2R2w3amoyb29QR1RXdkJRb3JlY05JSktONFpXUnZXTU9WLWJxQmVRUHA4NFZ3OUhPSldNMkxLRERRV1NTTzc3djdtOHpHMDZzZHNqQjNSdTBGNUN4UnhBUEJhS0VESGRSTEZnWG1TSHBtb2ZlRkNDTGhRcnpUWGhWOFpKS3RtVXFWWGItUWhEMmE2cm5Oc3hBT3hremVlUkZDc2FJZUdwUkZqR2tiZTdyaVRKZno5cUtwalBabU9YSWU0cFlYdTdmZ1lvSkRBc09OMzkwbXNjNHdjX3JaMjRMY0tWc3JJZWZCazhBc3N1UXJFSzRkc0Zabm5fZ0owX3NaOXl0RGRYbUZ6VXR0SURBeWM0cVh0bk1QdzhZOXktWmExTVlRZnFSdXpJUU0zalB1ZWVpeTJ4N0RmclBWa1BHOTAzQjg0WDZRbVhYV0EtWXpmd1ZQVlU1ZEVCallvdWVYNk9zNXV6MTVmaFdxNWY4NVJaZEpfQ3BiRzNXamlyY1d1VzF6U2dyNVdfWTJub3JILVZHaU9B?oc=5)
 
 ---
 
@@ -260,6 +310,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNYXZsX21mazZVYy1MNEJnMGNrRzNTTmphT3d1MWFzNlBNcmpVRWxRUjR3MllvNWhKR3BuYW9aM2RwVGV0bUY3ZlhOMkIzRmttQ09wM01keWR5TzBxak9LMTR4VXpzWFNLVXN4VlFkVmVKWWg0ZjYyaW5UQ3IyUFpEalVtSTV5QWRjdlJaUTIydDJ0MGo0RktHTW9lV19yVXp2Z3VpTktxS2FrVkNsZU1MY1BJVVFQd0RZV0pWM2NSZ25qRXp5WmRVZjYtbHEycHdCcVp5LW5VMzBVU3FmUW4wQ0FXWEJFMmdiT3k0SlRDbXcwVEpZY2tGaDIzR3oxZ2pXbGZTY1dfbE8xTVFmMWFRTkI1dHo1YURIa1JfRHZFVDFlQTAyb2ZYTG5JLVZvSERHZ1BZcWJqWFhEME91aFZ6b2dDNEJzWVZa?oc=5)
+
+---
+
+### [روسيا تطور لقاحًا جينيًّا لعلاج سرطان البنكرياس - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DQVY1WkFvRlp1RW00V1dZb0R4UnZOYWh3c3NlUmlHbmxVNkdGM3RnYVFpRkJxQ1ZoUzhjLWFOZkVlMFJMNUdsOXl0M29tR0VpV09vYUgtR1MybTRxU1ktR0pFbw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DQVY1WkFvRlp1RW00V1dZb0R4UnZOYWh3c3NlUmlHbmxVNkdGM3RnYVFpRkJxQ1ZoUzhjLWFOZkVlMFJMNUdsOXl0M29tR0VpV09vYUgtR1MybTRxU1ktR0pFbw?oc=5)
 
 ---
 
@@ -480,66 +540,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
 
 المصدر: [مقالات نيوز -](https://news.google.com/rss/articles/CBMiQEFVX3lxTE9MY2dfSUhHelJKaTRBaUg5YXM4Rm1OblROcGc5bFZ5MUJNaFNPa1gwZFU5dnFJVWRpSmlrSGJuNHU?oc=5)
-
----
-
-### [بريطانيا تبدأ تجربة لقاح جديد ضد سرطان الجلد على أول مريض - مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUkRJUS1ZR1pPTmE3bnMtanJnSWtPRGJ2TFhZbEdfNjUyeWVSdmR4R1BhbFVpTnVXTGI2cTZCWWlxN1RYZkdZeDV2RDVidXczbENMWDRRUDZ6TVhYaG9XRjdyQVNlcHZlSVdUZ2pDa3NmZ0VDN0dUdTF6UXl1OXFtZVdMVTczUGNKMUFTVkt0ZjQ3ZkpoVWtFelZqLVk0OERUZENRV0NXZTctNDJhV1lTaDJuRWRRaTVQc0xnU0F2VjZDd1U1Rkg1YW5La3FvVENLNFAtLTlVbGtIMjY2OHlWVFNKdEc0b29pOS11cGJQaGtvRW12eDZDbi16QjBpRkNldnJ4SXBqYkVRcW5qMkl0Tm1iTEtfX0l2aTJFUXFRVk5JLWM3bF9zcExNclQzMlRObjJOamwwUWZ1ZVlTVDBHZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
-
-المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUkRJUS1ZR1pPTmE3bnMtanJnSWtPRGJ2TFhZbEdfNjUyeWVSdmR4R1BhbFVpTnVXTGI2cTZCWWlxN1RYZkdZeDV2RDVidXczbENMWDRRUDZ6TVhYaG9XRjdyQVNlcHZlSVdUZ2pDa3NmZ0VDN0dUdTF6UXl1OXFtZVdMVTczUGNKMUFTVkt0ZjQ3ZkpoVWtFelZqLVk0OERUZENRV0NXZTctNDJhV1lTaDJuRWRRaTVQc0xnU0F2VjZDd1U1Rkg1YW5La3FvVENLNFAtLTlVbGtIMjY2OHlWVFNKdEc0b29pOS11cGJQaGtvRW12eDZDbi16QjBpRkNldnJ4SXBqYkVRcW5qMkl0Tm1iTEtfX0l2aTJFUXFRVk5JLWM3bF9zcExNclQzMlRObjJOamwwUWZ1ZVlTVDBHZw?oc=5)
-
----
-
-### [اختبار على أول مريض.. بريطانيا تطلق تجربة لقاح جديد ضد سرطان الجلد - اليوم السابع](https://news.google.com/rss/articles/CBMivwNBVV95cUxQMG9uNDBMNS11YlFiUmJzNzBsX0hwQm9valQ0bkVFeTlPZzNjWkQwQ1d1ZnVHaTVQcV9kUzRDNEVpdUpMZ0pDcTJIQVZRblFaMzU5dWNoWE5hT2hXNGxiSkNxWE1OX2lQMW56V2xYdU9TWHhpWFlnLWpGZEI2QzB1MGNDejYtLVNkWG4tZXEySXpRaXBMb0F4REdKN1JwbDdUTWQ5b1I4TmtHYlVDd3dxeGlEQnJ1M1UxTVJLOUZfZkFDUHZCb1REZ2tNTHIzUTNsbWFZNWlUSTJqTmRmMWE0bEpUYzRrTlppSWNLZ1dKYmgwZW1Rd19UY2I0V3M1MC1DcW5rV3NieXBFeUNwWDl5Q01QR2JHWDJoa0todWxJY09wak9mODlzOFNRX1VCSVdaTWdyVTRocmhqZjNQbmZja2VkZ0Q5NldHbnNmdTl4TUJXQXpkRUU4RjVkMEFJQjgwTzNNT3JROXIxQUozenhlOF9xdlVRVVpGRDRfWnBIQlRZRTc2V3FjWUNJVmFISXQxeGhqNm5QYjZrc21mbWpXLWVKZ2VfZGNIWWtHb0k0ZFR1SEpYVjFXTzEwd2pwYUXSAboDQVVfeXFMUDluODdKcERxSFh5ZFd1Wkc3V2ZHa1FDaDdWRUtUQjZnbHZ1MFZ6MmUtd0prRW05bHQ1cDdKYWtpNm5SUGhuVUw5enFTeE1vN0R2eTQ3VFNzZ0NFdWMxWXlsMDBNMTB0T2RPZjNLY3hKRy1GbkQ0VzI5UTBZUTh3VlZVRXUwVlRqZE9QVWNkYVA0RFpaUG9LUjFpa01mWTBkMklteE1odzJKdDJFbWFOb1JTQWdONXRIZ1JmS3ZIQXJLbGZ0TExGWFd0TFZtVV84T3NWVFVLTGVwcHE4SXFQVjg0X29sZ1BrOFBfQ05wWmljNTg4cHR6M0wwZU5hZDNoSmxIWnJjWHFrRm9WNEJXOURaV0RRWWMwRmFHQW1ncUdXT3pTMC01Ui00QndoYk0yQ0ZBdWlHcE1TbUd3LXZIM1lhWFdSX01GMC05MXNnTjFVTkF4R1RKaVhzNmpZWnltM0JsdFN0M09JMFowbkY4Nllxa0ZvNTRxeHd1ODNXRTUyb09VYkowWnpIbDJKT2dpMmJkUDBzaHNoR0t2SVdfU3ZJOHMtQUpsajF0N3JLTXp1VHFyWlppTHdyUQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
-
-المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMivwNBVV95cUxQMG9uNDBMNS11YlFiUmJzNzBsX0hwQm9valQ0bkVFeTlPZzNjWkQwQ1d1ZnVHaTVQcV9kUzRDNEVpdUpMZ0pDcTJIQVZRblFaMzU5dWNoWE5hT2hXNGxiSkNxWE1OX2lQMW56V2xYdU9TWHhpWFlnLWpGZEI2QzB1MGNDejYtLVNkWG4tZXEySXpRaXBMb0F4REdKN1JwbDdUTWQ5b1I4TmtHYlVDd3dxeGlEQnJ1M1UxTVJLOUZfZkFDUHZCb1REZ2tNTHIzUTNsbWFZNWlUSTJqTmRmMWE0bEpUYzRrTlppSWNLZ1dKYmgwZW1Rd19UY2I0V3M1MC1DcW5rV3NieXBFeUNwWDl5Q01QR2JHWDJoa0todWxJY09wak9mODlzOFNRX1VCSVdaTWdyVTRocmhqZjNQbmZja2VkZ0Q5NldHbnNmdTl4TUJXQXpkRUU4RjVkMEFJQjgwTzNNT3JROXIxQUozenhlOF9xdlVRVVpGRDRfWnBIQlRZRTc2V3FjWUNJVmFISXQxeGhqNm5QYjZrc21mbWpXLWVKZ2VfZGNIWWtHb0k0ZFR1SEpYVjFXTzEwd2pwYUXSAboDQVVfeXFMUDluODdKcERxSFh5ZFd1Wkc3V2ZHa1FDaDdWRUtUQjZnbHZ1MFZ6MmUtd0prRW05bHQ1cDdKYWtpNm5SUGhuVUw5enFTeE1vN0R2eTQ3VFNzZ0NFdWMxWXlsMDBNMTB0T2RPZjNLY3hKRy1GbkQ0VzI5UTBZUTh3VlZVRXUwVlRqZE9QVWNkYVA0RFpaUG9LUjFpa01mWTBkMklteE1odzJKdDJFbWFOb1JTQWdONXRIZ1JmS3ZIQXJLbGZ0TExGWFd0TFZtVV84T3NWVFVLTGVwcHE4SXFQVjg0X29sZ1BrOFBfQ05wWmljNTg4cHR6M0wwZU5hZDNoSmxIWnJjWHFrRm9WNEJXOURaV0RRWWMwRmFHQW1ncUdXT3pTMC01Ui00QndoYk0yQ0ZBdWlHcE1TbUd3LXZIM1lhWFdSX01GMC05MXNnTjFVTkF4R1RKaVhzNmpZWnltM0JsdFN0M09JMFowbkY4Nllxa0ZvNTRxeHd1ODNXRTUyb09VYkowWnpIbDJKT2dpMmJkUDBzaHNoR0t2SVdfU3ZJOHMtQUpsajF0N3JLTXp1VHFyWlppTHdyUQ?oc=5)
-
----
-
-### [بحة الصوت وصعوبة البلع قد تشير إلى سرطان الغدة الدرقية](https://news.google.com/rss/articles/CBMiREFVX3lxTE1WanZzX1hkRVU0QUNDdVA2RGJsWHVKY3lVZW94RmZFZV9GYS1xWk13OVRpZjk4MWNpekVraVBGYjF0bGUz?oc=5)
-
-2026-12-15 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1WanZzX1hkRVU0QUNDdVA2RGJsWHVKY3lVZW94RmZFZV9GYS1xWk13OVRpZjk4MWNpekVraVBGYjF0bGUz?oc=5)
-
----
-
-### [لكل مريض سرطان لقاح خاص.. آمال جديدة للحد من عودة المرض - اخبارك نت](https://news.google.com/rss/articles/CBMivwNBVV95cUxQa0YyWnVkQjVJZU9Da1A3SV9WT3EtNm9PT0dLVGpCSEJ4aXQzYm5Qbkg1VFR4ZHBwRk9Da25JY1JaZnhLeWxzY1VQckQzNW9YRng0eFE1NHpRd0pwWHVKRlNDYm13OWpJOUNUdHNGZTl4WFM1OGJMMEZrWlpXY1R0N3M0YnlVNnUwQTVhb3dvaDVmdGFucFFIQWtxT0VHOS1qYnJGZU5FRlJ2Qmctby0wUVJ2VDYyT3hlWS04aTNjS2hYX2dlRTlRNTA0Qy1PV25hZXBjY0FZWmRtenJFMUVuNHUtNkd0N0pBeHYwT2FFVlk2UDE0X29rVUJLWWppZlJXS2ZNUmJMUTFZS290LTA3RHN0OEtZc3JIZ0h0aHdxblJGWUtfRGdMajBqa3Iyci1BSUhmWDNQR3ZONFNQcERtZEtKTnRQamtvOGhKWFA1S2ZGUHpZSFZKNHFic29vdlZWNHM0S1pQLWpkY0JvMEUzX1JaMThvbC1VV2xFa1NMU2FrSXRkRWJmLUhuQXYwUFhXeWw3Z0lfaGI2RnhuREJReXpyVEJOaXhvTUYxLUNsX2xyN2RUMGlJSzN4RXk3R0E?oc=5)
-
-2026-12-15 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
-
-المصدر: [اخبارك نت](https://news.google.com/rss/articles/CBMivwNBVV95cUxQa0YyWnVkQjVJZU9Da1A3SV9WT3EtNm9PT0dLVGpCSEJ4aXQzYm5Qbkg1VFR4ZHBwRk9Da25JY1JaZnhLeWxzY1VQckQzNW9YRng0eFE1NHpRd0pwWHVKRlNDYm13OWpJOUNUdHNGZTl4WFM1OGJMMEZrWlpXY1R0N3M0YnlVNnUwQTVhb3dvaDVmdGFucFFIQWtxT0VHOS1qYnJGZU5FRlJ2Qmctby0wUVJ2VDYyT3hlWS04aTNjS2hYX2dlRTlRNTA0Qy1PV25hZXBjY0FZWmRtenJFMUVuNHUtNkd0N0pBeHYwT2FFVlk2UDE0X29rVUJLWWppZlJXS2ZNUmJMUTFZS290LTA3RHN0OEtZc3JIZ0h0aHdxblJGWUtfRGdMajBqa3Iyci1BSUhmWDNQR3ZONFNQcERtZEtKTnRQamtvOGhKWFA1S2ZGUHpZSFZKNHFic29vdlZWNHM0S1pQLWpkY0JvMEUzX1JaMThvbC1VV2xFa1NMU2FrSXRkRWJmLUhuQXYwUFhXeWw3Z0lfaGI2RnhuREJReXpyVEJOaXhvTUYxLUNsX2xyN2RUMGlJSzN4RXk3R0E?oc=5)
-
----
-
-### [«الرضاعة الطبيعية» تحمي الأم من سرطان المبيض.. وتحديات تواجه الأمهات العاملات - جهات الإخبارية](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5obDRMLUV3aDRlQksxNXJfeUFLWXdfREpZcHFqU3pIY3BKQ2xJUnBLOEw3T3NQZlBaMmlXdDZwTTVMdnlPYmJ4VlVBSUhRdw?oc=5)
-
-2026-12-14 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان المبيض</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
-
-المصدر: [جهات الإخبارية](https://news.google.com/rss/articles/CBMiTkFVX3lxTE5obDRMLUV3aDRlQksxNXJfeUFLWXdfREpZcHFqU3pIY3BKQ2xJUnBLOEw3T3NQZlBaMmlXdDZwTTVMdnlPYmJ4VlVBSUhRdw?oc=5)
-
----
-
-### [«الرضاعة الطبيعية» تحمي الأم من سرطان المبيض.. وتحديات تواجه الأمهات العاملات - جهات الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mUmlRQTNKcEpzSjZoOWwyLTg3eUl4akpNNmd5bmw5UDB6RTNSLWxrcHVFNW85MjRhdWdyb0EyVzNEbnNZV21ud003THowUmQ2SlRj?oc=5)
-
-2026-12-14 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان المبيض</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
-
-المصدر: [جهات الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mUmlRQTNKcEpzSjZoOWwyLTg3eUl4akpNNmd5bmw5UDB6RTNSLWxrcHVFNW85MjRhdWdyb0EyVzNEbnNZV21ud003THowUmQ2SlRj?oc=5)
 
 ---
 
