@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن اضطرابات الحركة (extrapyramidal and movement disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن اضطرابات الحركة (extrapyramidal and movement disease). 2 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن اضطرابات الحركة (extrapyramidal and movement disease). 2 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/extrapyramidal-and-movement-disease/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ اضطرابات الحركة (extrapyramidal and movement disease)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>اضطرابات الحركة (extrapyramidal and movement disease)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>اضطرابات الحركة (extrapyramidal and movement disease)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن كوفيد طويل الأمد (sequela of covid-19)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن كوفيد طويل الأمد (sequela of covid-19). 4 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن كوفيد طويل الأمد (sequela of covid-19). 4 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/sequela-of-covid-19/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن كوفيد طويل الأمد (sequela of covid-19)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ كوفيد طويل الأمد (sequela of covid-19)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>كوفيد طويل الأمد (sequela of covid-19)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>كوفيد طويل الأمد (sequela of covid-19)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -26,6 +26,7 @@ last_modified_at: 2026-12-17
 <strong>أدوية لها داعٍ متوقع ذو صلة</strong>
 <p>تشمل دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي للأدوية التالية هذا المرض. لم يتم التحقق من التنبؤات سريريًا:</p>
 <ul>
+<li><a href="{{ '/drugs/aciclovir/' | relative_url }}">Aciclovir</a></li>
 <li><a href="{{ '/drugs/acyclovir/' | relative_url }}">Acyclovir</a></li>
 <li><a href="{{ '/drugs/famciclovir/' | relative_url }}">Famciclovir</a></li>
 </ul>

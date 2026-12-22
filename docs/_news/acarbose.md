@@ -43,6 +43,16 @@ last_modified_at: 2026-12-22
 
 ## أخبار ذات صلة (50)
 
+### [تغيير في علاج السكري.. أدوية إنقاص الوزن تتقدم والميتفورمين يتراجع - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GQWpPczhRa0dPYUhwejh0clZMU1UwRTdfT3cwNjJSY1A3OVBtU1Jkb3NPNVliaGN3R2VYT29wRC1kNHZUUlFodDBiY1dydmM?oc=5)
+
+2026-12-22 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GQWpPczhRa0dPYUhwejh0clZMU1UwRTdfT3cwNjJSY1A3OVBtU1Jkb3NPNVliaGN3R2VYT29wRC1kNHZUUlFodDBiY1dydmM?oc=5)
+
+---
+
 ### [اكتشاف جيني جديد يكشف أسرار مرض السكري لدى حديثي الولادة - إقرأ نيوز](https://news.google.com/rss/articles/CBMizgJBVV95cUxNN1BMTjdibEthdzlaSXdodjV0bUdibnYwcGI4ZzJSd1R0RE91TFdjQ1ByYW4xLTJhTGQ1SW80RUdzNmEtclpkLVZ4TUFwcEdBLXJKUTBnSzdKbjFnWFZzRjd4UUlpdl9uOXBDUHhzQWExQ1hOMWlxWk1KVFNYdS0yNDJCbGVWNGdWMUk1XzVhYkRlamg1aV9Gdl9qUDFuMS1wQllKczU4bmdZOGUxNHpockQ2b19CYkdoWnU1SEJvbDZzc0NfT0NVRHRmU2hSSDJXcHI1OThPVTU1UXpnS2lsYkZQNHBRXzRNdWhSYjExUnFJcXlkWW9pblVWY2hVZ3VZZDd6WGJCZmRnekV0dFlnQVdNWWNkbzBpY2E3RjN5aHJ0aDdlWjF1emptQ2lEdlowQU5sMXVKUFFSVDk0eWx3QkxTODI1UmJGd05FMDRn?oc=5)
 
 2026-12-21 <span class="news-indication-tag">السكري</span>
@@ -80,6 +90,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxOOHI3bmItc3JkaHUxRnhrZ1FFVnh4YUc2RWNZX1pvZ21ia2JFMFFpNU9DelZCMHd6RzA2NFRjTmpaTXBRVm56dVdYajZwUjBXN194UTdEUDY1Tjc2VnZLWnRtM0RDRzIxR3N0LUFVRUhXcC1RQXpub0ZDM0l5aWg1OFJadUR2RXFwNWcyQ3E4VE9uUVpicmQwd0pjakhsbEUycU1lbUFYS3Nyc0hFQVNMLWFkcy1oVTY4R2h4bDZ4Rm5LVk8tTkE3YnNyRmdKYkJKdGtVbkVOMHEwdVphUlY4cFMzTURRa1k2Q0ZvbzZ6YlQ2MmNHby1BZGdrZV9tTjA4aHpzSWZsenZqT2huTzlWT1BBcm95bmxLdi1lVGQ2Qkh1T1MyZWdxc0NMTXhseXFnSVk1RXA0VVJwWmJxTTJRODQ1akFzaVktNHB2dHNHXzhIUGlDQXAxU202aXlpTGN5aFNmaEJJQngybXVzSlBMbA?oc=5)
+
+---
+
+### [جامعة بني سويف تنظم فعاليات لدعم أطفال السكري وتطوير مهارات الباحثين في التكنولوجيا الحيوية - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBncUU0S3h0V1FjLWxPU1lxdTJOWFBIbGlja1RjUk82elhYdGFzQUl0Rm1lVFp3MUNVRkFKNWdhaGhBQUJ5ZVp3WjZjTTFBVHRNbjc1Z0hnWDhLMHdqOW00?oc=5)
+
+2026-12-20 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTFBncUU0S3h0V1FjLWxPU1lxdTJOWFBIbGlja1RjUk82elhYdGFzQUl0Rm1lVFp3MUNVRkFKNWdhaGhBQUJ5ZVp3WjZjTTFBVHRNbjc1Z0hnWDhLMHdqOW00?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUnN5aTJWdkd5TTYySDA1S3ROY1ItOVVqaW00X25ORk96WjVwMlNYZko4LW1idUhfYzVtX2pzdUpqcHVWQmluT3B2ME9IZzBIWWNTcHVTQlpPLUM2MWJZTUJidjM4S0w1U2xyVkd5VTNVazA5NzBsVXBTWGRnOC1ya2h3cDJlN0NrejZvSjVRRkNnZmREZ18wcnVvWU1uZEtjeEhpRENWZGE?oc=5)
-
----
-
-### [السكري بعد زراعة القلب يرفع خطر الوفاة بنسبة 30% وفق دراسة أمريكية](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Id2xSRzk1VlJLVzBncXB1dHRMX0ozekItZXhVRFNvbnl3NUxnU01NdktKZm9ENDItYmR4N0E3eDhad29F?oc=5)
-
-2026-12-12 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Id2xSRzk1VlJLVzBncXB1dHRMX0ozekItZXhVRFNvbnl3NUxnU01NdktKZm9ENDItYmR4N0E3eDhad29F?oc=5)
-
----
-
-### [اكتشاف واعد قد يحمي مرضى السكري من فقدان البصر - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkODZmVjJhb2ZzalFTNnN5RmtZY0FRNU9CaVhrcWkxS0UxVGR0NDlVX2YxeTUzLU9WdUg5a3pEN29LR3BxQ2Z4RjZoSnVLaTdteUpDNkF4MHhqdjB4a09BVkNNY2U?oc=5)
-
-2026-12-11 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTFBkODZmVjJhb2ZzalFTNnN5RmtZY0FRNU9CaVhrcWkxS0UxVGR0NDlVX2YxeTUzLU9WdUg5a3pEN29LR3BxQ2Z4RjZoSnVLaTdteUpDNkF4MHhqdjB4a09BVkNNY2U?oc=5)
 
 ---
 

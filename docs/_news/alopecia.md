@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن الصلع (alopecia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الصلع (alopecia). 40 خبرًا، 23 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الصلع (alopecia). 40 خبرًا، 22 من الأدوية ذات الصلة."
 permalink: /news/alopecia/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الصلع (alopecia)؟">
-يوجد حاليًا <strong>40 خبرًا</strong> عن <strong>الصلع (alopecia)</strong> و23 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>40 خبرًا</strong> عن <strong>الصلع (alopecia)</strong> و22 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن تعاطي المخدرات (substance abuse/dependence)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تعاطي المخدرات (substance abuse/dependence). 10 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تعاطي المخدرات (substance abuse/dependence). 10 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/substance-abusedependence/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ تعاطي المخدرات (substance abuse/dependence)؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>تعاطي المخدرات (substance abuse/dependence)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>تعاطي المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

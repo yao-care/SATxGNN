@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن التهاب المفاصل الروماتويدي (rheumatoid arthritis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التهاب المفاصل الروماتويدي (rheumatoid arthritis). 3 خبرًا، 46 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التهاب المفاصل الروماتويدي (rheumatoid arthritis). 3 خبرًا، 45 من الأدوية ذات الصلة."
 permalink: /news/rheumatoid-arthritis/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التهاب المفاصل الروماتويدي (rheumatoid arthritis)؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>التهاب المفاصل الروماتويدي (rheumatoid arthritis)</strong> و46 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>التهاب المفاصل الروماتويدي (rheumatoid arthritis)</strong> و45 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

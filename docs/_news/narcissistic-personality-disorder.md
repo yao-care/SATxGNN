@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن اضطراب الشخصية النرجسية (narcissistic personality disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن اضطراب الشخصية النرجسية (narcissistic personality disorder). 1 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن اضطراب الشخصية النرجسية (narcissistic personality disorder). 1 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/narcissistic-personality-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ اضطراب الشخصية النرجسية (narcissistic personality disorder)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>اضطراب الشخصية النرجسية (narcissistic personality disorder)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>اضطراب الشخصية النرجسية (narcissistic personality disorder)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن سرطان الكلى (renal carcinoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن سرطان الكلى (renal carcinoma). 23 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن سرطان الكلى (renal carcinoma). 25 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن سرطان الكلى (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان الكلى (renal carcinoma)؟">
-يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>سرطان الكلى (renal carcinoma)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>سرطان الكلى (renal carcinoma)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## أخبار ذات صلة (23)
+## أخبار ذات صلة (25)
+
+### [ذكاء اصطناعي يحقق حساسية 90.8% في تشخيص نادر سرطان الكلى](https://news.google.com/rss/articles/CBMiREFVX3lxTE1sdEsweXIwNFBGVXFJRDUydS1mdDVncXBfUXhnc3RxTU1NWVlPSkFTa3RSVnluSzM3SzlOOU5wd3cxQjZL?oc=5)
+
+2026-12-20
+
+المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE1sdEsweXIwNFBGVXFJRDUydS1mdDVncXBfUXhnc3RxTU1NWVlPSkFTa3RSVnluSzM3SzlOOU5wd3cxQjZL?oc=5)
+
+---
 
 ### [الذكاء الاصطناعي يرصد سرطان الكلى قبل ظهور أعراضه - أخبار 24](https://news.google.com/rss/articles/CBMiswNBVV95cUxPd3VzclBLQTRnQWU2cU9JS1YtZG9rLXJyZGZESTRIOWJOdFM2TnJGcE9LZzliMy1tRjlwdFVDT1MzalltUVZVQ2xsQTNIbUxPUmlyVFJKTVd3dGhRdWFlU3JKQWRkUTNIRXlfSlFMOUN2SE5fQ1hQdWR5bjd6bl9IZlRBb2Q5RGQyNjV5MkxiOExDUV9ma214a19hY1Q2eG5LVWJxZnVBdWRGSmpvdTc4MTBZUk1uQkNibEYxa0wyNE9LNnpyd0N2cGdzZTlSc3lNZzdwbzlmMzBRNjQ2d21WME80cFBfdnhkN1ZZWkpJT0Q0azNOVjhyV044TmlGamJybTRBRi1zUXlsYngzbHVWNGtGR2o3T3N6SldsNm1Sb2JaQXBMRWVGMFFEc2JvRENUOXE0cFI2UnZNUl9TRzhJRDEyRkdyWmt5emI4QXJTMFpmWjhCaW82NUZTdWt3VFB4Z1NpT2FhUE5YdGdwLVB5OXlCTktESDNhWFJLUzgwZUtPckRBUzR1ZUh1Mjh6UXo5N3E1MG01VmZZTnRRYVFteU5IRkYyZjZKQVhrN0RpMHl4VDA?oc=5)
 
@@ -61,6 +69,14 @@ last_modified_at: 2026-12-19
 2026-12-17
 
 المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxNSUpYSmpXNXhDQnFza1hPVHgzQzR4LWRoNHBvOUpEM09scnZZdjd5MzF2YWZKZ3l2eG5TakhVNlc4OTFJUEZEbUZBcG91VVdUaVNpaXZVVmljVGNzbms2YnQtLWdQblRlUlZ4Zl9rYUZSQjZYMEMxUnVHT3B2aHJ0Z3VmazVPS1JhOXpCQ0g5Ny1zVG50WmtfN2dybTd2MkJGMUd1VnhFVHlaVEpMLW0zNXc1UExwTWtYYkpFcy1CNWI2YU44YzE0WHpaMkxXelBUVmVRNlBmQ2U2c2xOeWVWZmpnc1JFTGlYdllCSVZOYm85Qkg4SHdhUzB3UFpkcFd4Tkl1bjJBRktXeFdSbnBYaGk0clhKZVdjSGZWQzFKWmJJVzB0SV94WDR3SVBwZ0xqTUxqTVRkMnE2YmVLV3ExVQ?oc=5)
+
+---
+
+### [أداة ذكاء اصطناعي فى بريطانيا تكشف عن 100% من حالات سرطان الكلى - اليوم السابع](https://news.google.com/rss/articles/CBMimwNBVV95cUxQU3ZjLVVzNzdHZWFTaERvTENUdkV4U0pDS3Zya3B6Tms1M1hMWDFmejB1Z0JGbl9wNWUyeWZ4b2J6NGxiRkN1YXg4RlBNZ3B2RVZadkdxMHpFM3JZZGhLQk1PYTdjaTN4MWp6OGozQ2dfeTUtSmh4bWo2RjVSbHJtdUdHVnZ2SjVQaThIYlJUWlFEOHRxcjhMaWxsSzlpR2tWYVltUFFJZE5hTTdVS252YjVHeWpaNmtWcnZmdmkyM2E0OHc3YVoxaFlSbUwybG5OSHhmUnNLVXZfNlZwUXFQSWdpbndISGJMOUZfMWFTUS1WRTJndlpfTGxZeGp3OHFlbFhSMUtvZjJPOFlHR0FsVjhnbHNUZ0t0cnBZc3JocDB4d1pNZjdfWk1NR3lfVEI3bnc5WHZ2X1FnNUdmNXVCdXVyZU9qRnM5NERNckVBVzRVbVNyWXl2eS1WTUJYMnRLSzVJNms3bzBGZzFkR203UWlZV2s1R1Z2VUZwRUtUR200RXNFeXNpU1lXTEw4U1dkU0x0TkEwbkFwM3PSAZYDQVVfeXFMTWFIUE5UMl83Y3Y1X2x5Zi0yZkpIeWRVT0ozd2l1UnlDeFgweG55S1k1aml0V3lJRWtGakU2Qk0zQ25xWFo1UnlKeGYya2FWNWczSl82TkRrMUFkMjh1cGhWUi1pQVpQUGI4NFVqZ0ZVbU1Ed251Mld2RXMwZ3ltQ01RbFF0ZGpqNm5kb3kzSlZZTDJOMGZ6Umpvd1V6M2lSWmlXclAtN21seFB5RDFzMlIzX08zNDVPbWloT2UxV3VfejFPcXlKU1ZDdU9CUDh2N3lUSkJXUmQyeTRtOGJIV3g0Zjdic0RTV3h6SkJSTHRiOUo0UWd3T0tMbnJNM19WaFRCRVJSekphSFVaZ3lYOEdMeE1ZQkpKTXVVQW9IZFk4R3ZJc0s3Y3lPQmthRk5SU09aQ2JTeVBXbzBpTjhsUEZFdUZaRFV5bWtHc1NSeUVJdlVBc2hNTlkzUlZTUUxnVVBHR0c0ektlR01SaDEteS1VZ29SbVQtbS1YeWpJUkQwV2RrWlJZamJuak5nQ3RxX0FNRnllZw?oc=5)
+
+2026-12-17
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMimwNBVV95cUxQU3ZjLVVzNzdHZWFTaERvTENUdkV4U0pDS3Zya3B6Tms1M1hMWDFmejB1Z0JGbl9wNWUyeWZ4b2J6NGxiRkN1YXg4RlBNZ3B2RVZadkdxMHpFM3JZZGhLQk1PYTdjaTN4MWp6OGozQ2dfeTUtSmh4bWo2RjVSbHJtdUdHVnZ2SjVQaThIYlJUWlFEOHRxcjhMaWxsSzlpR2tWYVltUFFJZE5hTTdVS252YjVHeWpaNmtWcnZmdmkyM2E0OHc3YVoxaFlSbUwybG5OSHhmUnNLVXZfNlZwUXFQSWdpbndISGJMOUZfMWFTUS1WRTJndlpfTGxZeGp3OHFlbFhSMUtvZjJPOFlHR0FsVjhnbHNUZ0t0cnBZc3JocDB4d1pNZjdfWk1NR3lfVEI3bnc5WHZ2X1FnNUdmNXVCdXVyZU9qRnM5NERNckVBVzRVbVNyWXl2eS1WTUJYMnRLSzVJNms3bzBGZzFkR203UWlZV2s1R1Z2VUZwRUtUR200RXNFeXNpU1lXTEw4U1dkU0x0TkEwbkFwM3PSAZYDQVVfeXFMTWFIUE5UMl83Y3Y1X2x5Zi0yZkpIeWRVT0ozd2l1UnlDeFgweG55S1k1aml0V3lJRWtGakU2Qk0zQ25xWFo1UnlKeGYya2FWNWczSl82TkRrMUFkMjh1cGhWUi1pQVpQUGI4NFVqZ0ZVbU1Ed251Mld2RXMwZ3ltQ01RbFF0ZGpqNm5kb3kzSlZZTDJOMGZ6Umpvd1V6M2lSWmlXclAtN21seFB5RDFzMlIzX08zNDVPbWloT2UxV3VfejFPcXlKU1ZDdU9CUDh2N3lUSkJXUmQyeTRtOGJIV3g0Zjdic0RTV3h6SkJSTHRiOUo0UWd3T0tMbnJNM19WaFRCRVJSekphSFVaZ3lYOEdMeE1ZQkpKTXVVQW9IZFk4R3ZJc0s3Y3lPQmthRk5SU09aQ2JTeVBXbzBpTjhsUEZFdUZaRFV5bWtHc1NSeUVJdlVBc2hNTlkzUlZTUUxnVVBHR0c0ektlR01SaDEteS1VZ29SbVQtbS1YeWpJUkQwV2RrWlJZamJuak5nQ3RxX0FNRnllZw?oc=5)
 
 ---
 

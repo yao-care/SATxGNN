@@ -1,6 +1,6 @@
 ---
 layout: id_redirect
-permalink: /news/distigmine-bromide/
+permalink: /news/zuclopenthixol-acetate/
 sitemap: false
 search_exclude: true
 nav_exclude: true

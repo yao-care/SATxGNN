@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن متلازمة الشخص المتيبس (classic stiff person syndrome)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن متلازمة الشخص المتيبس (classic stiff person syndrome). 1 خبرًا، 14 من الأدوية ذات الصلة."
+description: "أخبار صحية عن متلازمة الشخص المتيبس (classic stiff person syndrome). 1 خبرًا، 13 من الأدوية ذات الصلة."
 permalink: /news/classic-stiff-person-syndrome/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ متلازمة الشخص المتيبس (classic stiff person syndrome)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>متلازمة الشخص المتيبس (classic stiff person syndrome)</strong> و14 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>متلازمة الشخص المتيبس (classic stiff person syndrome)</strong> و13 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

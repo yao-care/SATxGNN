@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Mitoxantrone. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/mitoxantrone/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-22
 ---
 
 # أخبار عن Mitoxantrone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Mitoxantrone؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Mitoxantrone</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Mitoxantrone</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-04
 <p><a href="{{ '/drugs/mitoxantrone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [أبحاث بالرياض تكشف صعوبات ناجين من سرطان الرأس والعنق مع أداة ذكاء اصطناعي](https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZU052S3l6eUNuQmUzajB6MW5IMmFmV1FGX0phLVhLbnJ5aThzRUxnMWtqcVp1MjZSYVA4X2xseHkyb1Y3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الرأس والعنق</span>
+
+<span class="news-basis">الصلة: “سرطان الرأس والعنق” → داعي الاستعمال المتوقع «أورام الرأس والعنق (head and neck cancer)» (L5)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZU052S3l6eUNuQmUzajB6MW5IMmFmV1FGX0phLVhLbnJ5aThzRUxnMWtqcVp1MjZSYVA4X2xseHkyb1Y3?oc=5)
+
+---
 
 ### [تشنغدو: تثبيط إنزيم PRMT5 يكبح سرطان الرئة صغير الخلايا في النماذج](https://news.google.com/rss/articles/CBMiREFVX3lxTE00dEJ1UktLblpSaFZNcXpJWndxMUxCckVzYzQ2RFhLTzJmR0FQazc5cnVuRHdWeUozRXJGOWFodWVnUWFP?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder). 14 خبرًا، 23 من الأدوية ذات الصلة."
+description: "أخبار صحية عن فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder). 14 خبرًا، 18 من الأدوية ذات الصلة."
 permalink: /news/attention-deficit-hyperactivity-disorder/
 last_modified_at: 2026-12-22
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)</strong> و23 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>فرط الحركة ونقص الانتباه (attention deficit-hyperactivity disorder)</strong> و18 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">

@@ -52,6 +52,18 @@
       "count": 7
     }
   ],
+  "/drugs/aciclovir/": [
+    {
+      "url": "/news/aciclovir/",
+      "title": "أخبار عن Aciclovir",
+      "count": 4
+    },
+    {
+      "url": "/news/sequela-of-covid-19/",
+      "title": "أخبار عن كوفيد طويل الأمد (sequela of covid-19)",
+      "count": 4
+    }
+  ],
   "/drugs/acyclovir/": [
     {
       "url": "/news/acyclovir/",
@@ -771,12 +783,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "أخبار عن Carfilzomib",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/carvedilol/": [
@@ -1119,12 +1131,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "أخبار عن Cobimetinib",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -2658,12 +2670,12 @@
     {
       "url": "/news/ipilimumab/",
       "title": "أخبار عن Ipilimumab",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/ipratropium/": [
@@ -3218,6 +3230,11 @@
     {
       "url": "/news/mitoxantrone/",
       "title": "أخبار عن Mitoxantrone",
+      "count": 2
+    },
+    {
+      "url": "/news/head-and-neck-cancer/",
+      "title": "أخبار عن سرطان الرأس والعنق (head and neck cancer)",
       "count": 1
     },
     {
@@ -4939,12 +4956,12 @@
     {
       "url": "/news/vandetanib/",
       "title": "أخبار عن Vandetanib",
-      "count": 23
+      "count": 25
     },
     {
       "url": "/news/renal-carcinoma/",
       "title": "أخبار عن سرطان الكلى (renal carcinoma)",
-      "count": 23
+      "count": 25
     }
   ],
   "/drugs/varenicline/": [
