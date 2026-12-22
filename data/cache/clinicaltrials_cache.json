@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-22T05:47:23.884131",
+  "last_check": "2026-12-22T18:57:09.282363",
   "seen_trials": {
     "Abatacept": [
       "NCT07388563",
@@ -7528,6 +7528,19 @@
     ],
     "Vilanterol": [
       "NCT04536675"
+    ],
+    "Bendamustine Hydrochloride": [
+      "NCT07225985",
+      "NCT06191887"
+    ],
+    "Fludarabine Phosphate": [
+      "NCT05991908",
+      "NCT06325748",
+      "NCT07149857",
+      "NCT05564390",
+      "NCT04923893",
+      "NCT06577025",
+      "NCT07989215"
     ]
   }
 }
