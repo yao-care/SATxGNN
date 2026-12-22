@@ -536,6 +536,11 @@
       "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
       "date": "2026-11-19"
     },
+    "cyproheptadine_hydrochloride": {
+      "tail": "المنتجات المسجلة لدى SFDA: 3 (السارية: 3)",
+      "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
+      "date": "2026-12-22"
+    },
     "cytarabine": {
       "tail": "المنتجات المسجلة لدى SFDA: 9 (السارية: 9)",
       "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
@@ -588,6 +593,11 @@
     },
     "desmopressin_acetate": {
       "tail": "المنتجات المسجلة لدى SFDA: 8 (السارية: 8)",
+      "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
+      "date": "2026-12-22"
+    },
+    "desvenlafaxine_succinate": {
+      "tail": "المنتجات المسجلة لدى SFDA: 2 (السارية: 2)",
       "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
       "date": "2026-12-22"
     },
@@ -1358,6 +1368,11 @@
     },
     "memantine_hydrochloride": {
       "tail": "المنتجات المسجلة لدى SFDA: 19 (السارية: 19)",
+      "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
+      "date": "2026-12-22"
+    },
+    "mepivacaine_hydrochloride": {
+      "tail": "المنتجات المسجلة لدى SFDA: 5 (السارية: 5)",
       "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
       "date": "2026-12-22"
     },
@@ -5449,6 +5464,27 @@
       "date": "2026-12-22",
       "from": "\"Xylometazoline Hydrochloride: الاستطباب الجديد المتوقع أمراض تجويف الأنف (nasal cavity disease) (مستوى الدليل L5). الاستطباب الأصلي: غير مسجل في البيانات المحلية\"",
       "to": "\"Xylometazoline Hydrochloride: الاستطباب الجديد المتوقع أمراض تجويف الأنف (nasal cavity disease) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 19 (السارية: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cyproheptadine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Cyproheptadine Hydrochloride: الاستطباب الجديد المتوقع أمراض التجويف الأنفي (nasal cavity disease) (مستوى الدليل L5). الاستطباب الأصلي: غير مسجل في البيانات المحلية\"",
+      "to": "\"Cyproheptadine Hydrochloride: الاستطباب الجديد المتوقع أمراض التجويف الأنفي (nasal cavity disease) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 3 (السارية: 3)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/desvenlafaxine_succinate.md",
+      "date": "2026-12-22",
+      "from": "\"Desvenlafaxine Succinate: الاستطباب الجديد المتوقع اضطراب الوسواس القهري (obsessive-compulsive disorder) (مستوى الدليل L5). الاستطباب الأصلي: غير مسجل في البيانات المحلية\"",
+      "to": "\"Desvenlafaxine Succinate: الاستطباب الجديد المتوقع اضطراب الوسواس القهري (obsessive-compulsive disorder) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 2 (السارية: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/mepivacaine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Mepivacaine Hydrochloride: الاستطباب الجديد المتوقع التهاب المعدة والاثني عشر (gastroduodenitis) (مستوى الدليل L5). الاستطباب الأصلي: غير مسجل في البيانات المحلية\"",
+      "to": "\"Mepivacaine Hydrochloride: الاستطباب الجديد المتوقع التهاب المعدة والاثني عشر (gastroduodenitis) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 5 (السارية: 5)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

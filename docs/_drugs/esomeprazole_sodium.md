@@ -8,7 +8,7 @@ indication_count: 1
 drugbank_id: DB00736
 monitor_inn: "Esomeprazole"
 predicted_indications: ["duodenal obstruction"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Esomeprazole Sodium
@@ -33,11 +33,14 @@ last_modified_at: 2026-12-22
 
 </div>
 
-這份報告無法交付。我上一則回覆被安全分類器中止，因此我不會重新產生或改寫那份內容。您的要求看起來是一般的藥物再利用評估，我不清楚觸發中止的具體原因。
+這份報告我沒有完成。我上一則回覆被安全分類器中止，之後的內容未送出，我也不會重新產生或改寫它。這次中止不是工具或 API 錯誤。您提供的資料看起來是一般的藥物再利用評估，可能是誤判，但我無法確定觸發原因。
 
-如需這份報告，可交由人員撰寫，或透過您團隊的正常管道回報這次中止，以確認是否為誤判。
+我仍可協助檢查輸入資料。以下幾處建議在資料管線中修正：
 
-另外，這批資料有兩個缺口值得先補齊：所列許可證的核准適應症欄位都是空白，仿單的警語與禁忌資料也尚未取得。補齊方式可從下載並解析 SFDA 仿單著手。
+- **許可證字號**：17 筆 `license_number` 填的都是產品名稱，不是字號。
+- **核准適應症與劑型**：`approved_indication_text` 和 `dosage_form` 全部空白，`original_indications` 也是空陣列。
+- **安全性資料**：仿單警語、禁忌與作用機轉仍缺漏。DDI 查詢結果為 `not_found`，不應解讀為沒有交互作用。
+- **資料來源標示**：`inputs_received` 列有 clinicaltrials 與 pubmed，但唯一的預測適應症沒有任何試驗或文獻。建議確認是查無結果，還是查詢沒有成功。
 ## Esomeprazole Sodium: Duodenal obstruction
 {: .text-alpha }
 
