@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن أمراض العين (eye disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن أمراض العين (eye disease). 11 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن أمراض العين (eye disease). 12 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/eye-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن أمراض العين (eye disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ أمراض العين (eye disease)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>أمراض العين (eye disease)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>أمراض العين (eye disease)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (12)
+
+### [الموجات فوق الصوتية تفتح طريقا جديدا لعلاج أمراض العين الوراثية - تليكسبريس](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KS05yUnltd3pVbFMwV3FQem5GUVdJTTg4OEVlTTVVSFFleXJ3TVpkeXpDSVpiVVJxR0NWWmxRbWRub2ltS0NoSGlLMNIBU0FVX3lxTFBwVExFandEeEdhMml6V3loU3QyT2EwLWdVRzJ1VU5tZVRrWkZndU5ycU1SWnR2YkhqV3RZYThBS1BOOHprXzFMZDZYV3E0NjlSc0dB?oc=5)
+
+2026-12-22
+
+المصدر: [Telexpresse](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KS05yUnltd3pVbFMwV3FQem5GUVdJTTg4OEVlTTVVSFFleXJ3TVpkeXpDSVpiVVJxR0NWWmxRbWRub2ltS0NoSGlLMNIBU0FVX3lxTFBwVExFandEeEdhMml6V3loU3QyT2EwLWdVRzJ1VU5tZVRrWkZndU5ycU1SWnR2YkhqV3RZYThBS1BOOHprXzFMZDZYV3E0NjlSc0dB?oc=5)
+
+---
 
 ### [دون الحقن التقليدي.. الموجات فوق الصوتية تفتح طريقاً جديداً لعلاج أمراض العين - الوكيل الإخباري](https://news.google.com/rss/articles/CBMijAVBVV95cUxPdEVPMWJFbVdoM3ptMlZodFVOOG1ROEV2TzBGT2JJb3Vlc0lPTnNISXRocEtmWnNCMnc1THhRbnd3NXNvQ1Bwb3RaVTRMVjhaT084dHFEcHpxbHpiWkp6NEo3NmNRcUUxb2xYSUxBdTlybkN2ekR5SlRaakNDekZRTmJITkpkWEdQNEJXUzhFQWUxdVU3ZWRIRFY4X1gwckd5eXlMZlBWa3piMFdoVDMwcjV3bERIanlDTUZHSVVmZm5iRFBUMEJQVVZIakRVZnpCYVlxYmloclBPQjdlUG9EYndmQXByM09GU2pENHpLTV9IWEVJSEVaeUplZXRxQnkwb0NVVTFtblg4bXBIX2dhVEZZU3N2QkdKbFJFMUJTM01nZmwxTDlfLWNTa2tZVENNUy1WYmJwTVF5NmdsRmhkdEJ4M2pjMlI0bks4cW8zY1k4RW5teTFjTEpOV1ptc044UDBaWXRiLURBVVZaUE9NYWNDTXRkTldPb2hIVmdlLVMwc2pFMVZQaENuakFSRUREWmRxS3ZhTFN6Z0lBQVRTVmc2am5tMlJCbm92a1ZVdE1ieG9zeHkxRXVfRkFyYWhMQWthVmlVelgtYlpuXzltSW90U0hLQU55eW44Ym1fQVB5d19xWWtrdnVJOXJGM0FJaEpJWTYzOXBhc25yWWgxNWxBVFdDZlVYMWFMc29qSXJPbFdpeWItZUY1ZlNkMExiRmhSVXRDSnNJdTRJM0dSRV9uZUpobGd1T1V6S3JHenVWZHBWU1hweTRpUHZYZGpJYkZuUnRFWm9FcGhwMkNObWtVZlg5TGJibzB3Mm9iT3BnMWY5TWo3SWdNLW1WeHc5OElWQnJ2MXM3ZXRN0gGSBUFVX3lxTE1yTDFXX01OOEIxQVAwSkYyNHU0ajItRlphZ1hZc2c2V1ppc3dQVnZ0MnVKa2xqM3JhMDg1RkliaDUyeWEyUWdINHR3UFFvNXNOX0tDbzRTOXp4ZFRMZDByNHdHY1lkbEZwRmZjSGVOM0JKN2NlVS1sd3hneGwwYjhCSEgzOVpYZDF0andpR0szWlVYTWlrV3NjQTNUQXgtRWRxZFFpRUt0MTZKY2hGa2F5WUpPdHBvQ3ZIeUpVem1SazlNR0xpN1pqWk9WYWc2TFV4elJJM2FtSklsM2tnbnBkUngxaDFZYzBtdnQ1MW1oMjFtM0tfemI1OFVFeVVEOVRSX1lKU3Vrbi1vOVl2NGVPUDNSU3BrLTZ6UDczVkRXWEZkbXFPOHJEZlRHeHRlQnM3dHFyZzlNLS1WcllLMVVmTlhvS3BoZFpIa0VrRmRYQm1NYWI2TnZEeDdfeEJvNlZ3eDFZV2dZQ0RZS3liLUFaLWdEUmxQVHM4QTZPMldnT2ZPU1ZjR2tfMVhDMm1EbnJCYkY3U214WVdhVkFmQmViNkdCOGxKaGJEb1FfczNzSG1TaFU2elFoTjBLa3dESzdpY3B3ZkJSbHVfcTVnY1lyZUhuaTFMMTNmNWxIaDEtVHBxU29UblhyR2VqSTBxem5QenE1V3FuVTdFUmtsdU1HUEJjazQyTkpTU2V1cGVHYVhaS0p2Zl9RZ0tuMEh0TkJhMGtfZk1RZlplNlM5S0NKSzlVS1h2R1h1VnRZMW4xNlVWb1hpR1c3NFY3Q2lELTF1M0RQbUlkN29lX2ZHb3FGeWFrNlh0aWFVcDVSRldFbmNhaGsxOENKc3R1TDc2RFBHaGctNG9pUEZuMVZzclpBQnc?oc=5)
 

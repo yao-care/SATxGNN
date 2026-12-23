@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن تضخم البروستاتا (benign prostatic hyperplasia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تضخم البروستاتا (benign prostatic hyperplasia). 6 خبرًا، 8 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تضخم البروستاتا (benign prostatic hyperplasia). 7 خبرًا، 8 من الأدوية ذات الصلة."
 permalink: /news/benign-prostatic-hyperplasia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن تضخم البروستاتا (benign prostatic hyperplasia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ تضخم البروستاتا (benign prostatic hyperplasia)؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>تضخم البروستاتا (benign prostatic hyperplasia)</strong> و8 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>تضخم البروستاتا (benign prostatic hyperplasia)</strong> و8 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [«أبوصلاح» يعاني تضخم البروستاتا ويحتاج إلى أدوية بـ 85 ألف درهم - الإمارات اليوم](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcW44aGNnWnBEdkRDZ1kxaWhaYVd1TllfNnE2amVWWl9jcTJwczk1WkZvVXJYNXlxU1RRdk9lV1ozU0dJMFhOTWpwcU4xUnl1X3FncW5zbnJVcUdndVVqVm5nYV83QkxUOG4yUWZMNW9DQm5yQjBQanlFaU5wY2FZLWFtM3FzM2Z0WXMw?oc=5)
+
+2026-12-23
+
+المصدر: [الإمارات اليوم](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcW44aGNnWnBEdkRDZ1kxaWhaYVd1TllfNnE2amVWWl9jcTJwczk1WkZvVXJYNXlxU1RRdk9lV1ozU0dJMFhOTWpwcU4xUnl1X3FncW5zbnJVcUdndVVqVm5nYV83QkxUOG4yUWZMNW9DQm5yQjBQanlFaU5wY2FZLWFtM3FzM2Z0WXMw?oc=5)
+
+---
 
 ### [هل الفطور على شاهي بالحليب يسبب تضخم البروستاتا؟.. خالد النمر يُجيب - صحيفة المرصد](https://news.google.com/rss/articles/CBMiiARBVV95cUxQb0VUU2JmRVRidldZUGYyaS1vaDNYekx3Y3VSUGhtSzBGSnk1bU01MnpTbmxJaXFGUnFnWGZNcTdYUmNONmcyalhDQm9YNjhheFFCZXJQUm45UnlsajViTGVIdl9QVl9ZeEpqRlZ6cExXX3pWLWJhZzZqNnVxX1JabDBGUVhrT3UxRXhSd1pUSDA4cnBjd0t1NDcwNHk3Q25fUm93TEREdGNCd3BXaUhZWHBLZW9xcE9jZ1dCSXNnR3JpUlR5aHl0TWpydGxIN0g0bzRXU2NTZ2dKb0hyd1o0eWt0a2Z2YjFCUjVtTDZDSG5tQTBSTFY2c21BV04zcjhQTlRrRGlQZVpFQ0VsejZkTWpWWWtBVi1jaVpFVm9BZUY1T1BBV003MEFNUE92N1FITmpRc0UzUkVmeFgwQnBqQ2pMRzBOS19pOTRzanlsdmtaUkx3VnUxQ0tnVFMwZWprc1E4U3NkS1BWQ3czNkI3MHlwdklnQW9tWVFjYlhhX2NMRWR6WFVyRWhQVzlMSWh6LXlKSGt1dHItbFFydnpmejJNZ19nWjc0aVpFZWNHb21VZUhOd09jSlBEeWxaTXFLSWg0RkZwSXpwRE56N0RjSTNqSkI2VjRDblVpekJUejU2T2RjZXdaX2pUbm01YnJKYkhjOG5mZVIycGpYMVcxR3pOUC1kWHZ4?oc=5)
 

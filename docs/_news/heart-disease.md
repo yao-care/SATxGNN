@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن أمراض القلب (heart disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن أمراض القلب (heart disease). 47 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن أمراض القلب (heart disease). 49 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-23
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ أمراض القلب (heart disease)؟">
-يوجد حاليًا <strong>47 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>49 خبرًا</strong> عن <strong>أمراض القلب (heart disease)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## أخبار ذات صلة (47)
+## أخبار ذات صلة (49)
+
+### [قبل الأربعين.. أدوية الكوليسترول تقلل مخاطر أمراض القلب خلال 5 سنوات - العين الإخبارية](https://news.google.com/rss/articles/CBMibEFVX3lxTE9icHV1RTRQQXNyclltcDZ5ZDdiUnhYRWdINjJPdF9LTDhoMk9qY0tFWVV5aE5KRnFrLWdpX014WW1ZWk1keGtlX192ZWZNX29FdGNSeEVYb3lHRnFmWEhhWjRBWXNoNDZ5azNlMA?oc=5)
+
+2026-12-23
+
+المصدر: [العين الإخبارية](https://news.google.com/rss/articles/CBMibEFVX3lxTE9icHV1RTRQQXNyclltcDZ5ZDdiUnhYRWdINjJPdF9LTDhoMk9qY0tFWVV5aE5KRnFrLWdpX014WW1ZWk1keGtlX192ZWZNX29FdGNSeEVYb3lHRnFmWEhhWjRBWXNoNDZ5azNlMA?oc=5)
+
+---
 
 ### [من أمراض القلب إلى السرطان.. ماذا تكشف فصيلة دمك عن صحتك؟](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1hNVRydzVCSFl1eTVaRjAxUHI1QW5oV2xaekk5QXVrZFZVSk9WTTk3akprbFBtXzBVRkZwSXNjS0tNQQ?oc=5)
 
@@ -47,6 +55,14 @@ last_modified_at: 2026-12-23
 2026-12-23
 
 المصدر: [شبكة الساعة](https://news.google.com/rss/articles/CBMi9wNBVV95cUxPNi1TUnpFZ2dmOUpreUtOMnJKcTdQeDFpMnRpMTFFS3g2b21Cem00cXVEdE1MU2pHLTM3eXAwaE85Qmo4djJGQ2RtbGlSLXFPTTVmVm90TENMdWRWOGRTdHdSR0JlalRZOWdSQWc5QnJpZzZ3a3lxWTR6cUUtTHc3MFJXTlNpY2Q2aGtLbHJiZHB2R0drR1hXUFcxOWtMUDF6MDlNbnRuaUdMeWVVQVNjYlBCQ0ZueEpDbUJwem1XeHl5b0tXWVF2SU0wTGhLSzZhM202Rmp5UUVHUE5uSk9XcnZrMHg3bWd1TDVDRlNDOWJLdGN6UGpEVHJ5UzFBNUxtMEE2OW1LelJpeUFOZnFmdzRJY3FfcGQ1cXAtRGZpQ1Z4VzYzVGRSUWEyNG91NkQtMDl0TExKTXhPajBNbUxsdWI2U1RvRC0wV2M5ZWVzZWNXRUgyZ0ZHbXNMSzBrSjg0clpLSVpWSzJoODM1eFUzOE1zUi1jeVRwT2d1TUZQTUhReWFUYWIyVll2QzZNcnU4UGdjcEIwdTIyZUxJWjFMQ1BiRFdVaUNfMThUZ0hOcGsyV25MRnFVWGpsNl9qTmQxNVlzdmlIYnpzaW1zekRnVmNmY2NCWnUyLWljcjcyWVltQTVhNDNQRnBaTWxkYXJkZ0RLazM3NA?oc=5)
+
+---
+
+### [أدوية خفض الكوليسترول من عائلة Statins تقلل خطر أمراض القلب للشباب](https://news.google.com/rss/articles/CBMivwNBVV95cUxPNF9YcHhIa3Zydm9ETXZZUU9JNm1OWDYxaHpJdTNfZDVwSmx2RjNRQTRpa2FJWGllUk1MMnk3N013RDdLcDgyZnBscERmN1VfLXFSaUNvQ0JpUVVqNlRybDl5MF9XRFRKQjBIbFJpRW0yaUR1NU40UU9jZFpnR0hreDdYWVMzSkIxRXEyeEY1ZjJqRGtIMmM1TnlTWGRKcm1BRzlfUXg0OW1WQks3RVVYSzR2elMybFZKVllLVkJkWFd1b1hFdWZJSFpjRGhHNDBJbENuWS1wNUFPR3pFUEhiOHYyZm16VVYzOXkteGExSEJmRkp4Nkdmdm0xaHM5N2doY2JnWGJVR1JvUjlLaklvTVp0T1pfTU5sWUZXUjlpcXhiMnJGWFV6VE1IeV9DMDVzeG9nb2owYlNheDIwaXdfam1jbV9yeE5pTW5HSnJfMnJmLXVzbG1mZlhGeWtyWXZTdWVmNjY5Y05lNzhUb0hOaG1xRVQ1Q2dSWTE1WVhJZXB6SV9EQnV1OWVxTUM2SmlNY1JtUHQ1NHVESGs0OVRNLTRFcVdpWE1NUjFRRVo3Ym9TWEFvMFRvNmN4ak1mSnc?oc=5)
+
+2026-12-23
+
+المصدر: [الشرق](https://news.google.com/rss/articles/CBMivwNBVV95cUxPNF9YcHhIa3Zydm9ETXZZUU9JNm1OWDYxaHpJdTNfZDVwSmx2RjNRQTRpa2FJWGllUk1MMnk3N013RDdLcDgyZnBscERmN1VfLXFSaUNvQ0JpUVVqNlRybDl5MF9XRFRKQjBIbFJpRW0yaUR1NU40UU9jZFpnR0hreDdYWVMzSkIxRXEyeEY1ZjJqRGtIMmM1TnlTWGRKcm1BRzlfUXg0OW1WQks3RVVYSzR2elMybFZKVllLVkJkWFd1b1hFdWZJSFpjRGhHNDBJbENuWS1wNUFPR3pFUEhiOHYyZm16VVYzOXkteGExSEJmRkp4Nkdmdm0xaHM5N2doY2JnWGJVR1JvUjlLaklvTVp0T1pfTU5sWUZXUjlpcXhiMnJGWFV6VE1IeV9DMDVzeG9nb2owYlNheDIwaXdfam1jbV9yeE5pTW5HSnJfMnJmLXVzbG1mZlhGeWtyWXZTdWVmNjY5Y05lNzhUb0hOaG1xRVQ1Q2dSWTE1WVhJZXB6SV9EQnV1OWVxTUM2SmlNY1JtUHQ1NHVESGs0OVRNLTRFcVdpWE1NUjFRRVo3Ym9TWEFvMFRvNmN4ak1mSnc?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ampicillin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/ampicillin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن Ampicillin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ampicillin؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Ampicillin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Ampicillin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/ampicillin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [صحة الفم والأسنان.. كيف يرتبط التهاب اللثة بمرض السكري وأمراض القلب؟ - Medi1 News](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiNmFHanhGNVJjTEJHVDVuaTFCUzNyTlhCMTZSdXhRaDhrQTVYTlYyamsxXzl5ejQzUjlUQVdpd2xpX2xzclduM3N4WmNLNGhMLVRTbHlkZ1FWTE9u?oc=5)
+
+2026-12-23 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">التهاب اللثة</span>
+
+<span class="news-basis">الصلة: “التهاب اللثة” → داعي الاستعمال المتوقع «gingivitis» (L5)</span>
+
+المصدر: [Medi1 News](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiNmFHanhGNVJjTEJHVDVuaTFCUzNyTlhCMTZSdXhRaDhrQTVYTlYyamsxXzl5ejQzUjlUQVdpd2xpX2xzclduM3N4WmNLNGhMLVRTbHlkZ1FWTE9u?oc=5)
+
+---
 
 ### [تسبب التهاب اللثة - صدى البلد](https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ra2R5dVo3alpONXI0QUlPTmxEeGZkYXVEc19sV3dDVG92eDVrZXRVUGtEX1dzdzNTU2lwM3Q1aGxTczBraFRDNktzRXEtS0RMV3c?oc=5)
 
