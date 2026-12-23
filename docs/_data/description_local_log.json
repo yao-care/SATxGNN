@@ -2002,9 +2002,9 @@
       "date": "2026-11-19"
     },
     "sodium_lactate": {
-      "tail": "المنتجات المسجلة لدى SFDA: 4 (السارية: 4)",
+      "tail": "المنتجات المسجلة لدى SFDA: 3 (السارية: 3)",
       "original": "الاستطباب الأصلي: غير مسجل في البيانات المحلية",
-      "date": "2026-12-22"
+      "date": "2026-12-23"
     },
     "sorafenib": {
       "tail": "المنتجات المسجلة لدى SFDA: 2 (السارية: 2)",
@@ -5509,6 +5509,13 @@
       "date": "2026-12-22",
       "from": "\"Aciclovir: الاستطباب الجديد المتوقع التهاب القرنية والملتحمة النقطي الظهاري (punctate epithelial keratoconjunctivitis) (مستوى الدليل L5). الاستطباب الأصلي: غير مسجل في البيانات المحلية\"",
       "to": "\"Aciclovir: الاستطباب الجديد المتوقع التهاب القرنية والملتحمة النقطي الظهاري (punctate epithelial keratoconjunctivitis) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 19 على الأقل\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/sodium_lactate.md",
+      "date": "2026-12-23",
+      "from": "\"Sodium Lactate: الاستطباب الجديد المتوقع نقص البروثرومبين الخلقي (congenital prothrombin deficiency) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 4 (السارية: 4)\"",
+      "to": "\"Sodium Lactate: الاستطباب الجديد المتوقع نقص البروثرومبين الخلقي (congenital prothrombin deficiency) (مستوى الدليل L5). المنتجات المسجلة لدى SFDA: 3 (السارية: 3)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

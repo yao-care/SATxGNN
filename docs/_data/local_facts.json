@@ -17,15 +17,15 @@
   "drugs_none_current": 0,
   "drugs_without_data": 58,
   "drugs_partial": 0,
-  "items_total": 3695,
-  "items_current": 3695
+  "items_total": 3694,
+  "items_current": 3694
  },
  "reviews": {
-  "records": 2215,
+  "records": 2216,
   "pages": 932,
   "public_pages_with_records": 861,
   "by_action": {
-   "correct": 1353,
+   "correct": 1354,
    "description_level": 2,
    "header_level": 2,
    "mechanism": 846,
