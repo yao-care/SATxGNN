@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ibuprofen. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/ibuprofen/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن Ibuprofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ibuprofen؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Ibuprofen</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Ibuprofen</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-19
 <p><a href="{{ '/drugs/ibuprofen/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (11)
 
 ### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
 
@@ -48,6 +48,16 @@ last_modified_at: 2026-12-19
 <span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+---
+
+### [ابتكار طبي يفتح آفاقاً جديدة لعلاج التهاب المفاصل - أخبار 24](https://news.google.com/rss/articles/CBMiqwNBVV95cUxNS3NzR2VEOFBWWGdMajByOXNiT3NiNF9PaTZtQkhxV0E5OGJDUllndWFfeUZHc2J5Tkt6ZDNYZUFCVTlwUGg2VUxJWTEyYk1hT0kyU2xLUGxkVi1YeDlqVUtSeVlTZHl3UzR3Y3Q1YXljcnF4ZHk0NW5BTzNSenRQa2M4WFdydnRKYk5mZ0tPWHNfWW1Sak1uZ1F5ZFJrSGpoaUtJVllWUlI0UndPNEg2b1FISWU5bDJoZ20wR1RYcFFvZzR1VlVYUGQyMWJPVVl6NzUzc2ZkSjhUd2h6djVEdXZ1d01MNVBzMmRwVEFlWmhxQUcxcFhTaGRCWW1FUEdjdnZMeFZ0S1FsVVl2UzRnQTFadC00Tkl4Ti13bjVfWjZoNUhDcjBuZmNSRUJoNkh0LUZsWllaM0RzZ0NrVTl1RmYxeUVyN1ZQcld4aEdqQy00dWN2Y191MVlVZ3ZUNkNMbFRiRFRFQU1CVDRlWU5rYUZqWFZJTF9Lc1RwRHpUVWxGVjVBQlpFa1dNU1pZaTJORVhVOXA3QVl2LUNDRDVFUGNvY0J6QkNPeUxR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMiqwNBVV95cUxNS3NzR2VEOFBWWGdMajByOXNiT3NiNF9PaTZtQkhxV0E5OGJDUllndWFfeUZHc2J5Tkt6ZDNYZUFCVTlwUGg2VUxJWTEyYk1hT0kyU2xLUGxkVi1YeDlqVUtSeVlTZHl3UzR3Y3Q1YXljcnF4ZHk0NW5BTzNSenRQa2M4WFdydnRKYk5mZ0tPWHNfWW1Sak1uZ1F5ZFJrSGpoaUtJVllWUlI0UndPNEg2b1FISWU5bDJoZ20wR1RYcFFvZzR1VlVYUGQyMWJPVVl6NzUzc2ZkSjhUd2h6djVEdXZ1d01MNVBzMmRwVEFlWmhxQUcxcFhTaGRCWW1FUEdjdnZMeFZ0S1FsVVl2UzRnQTFadC00Tkl4Ti13bjVfWjZoNUhDcjBuZmNSRUJoNkh0LUZsWllaM0RzZ0NrVTl1RmYxeUVyN1ZQcld4aEdqQy00dWN2Y191MVlVZ3ZUNkNMbFRiRFRFQU1CVDRlWU5rYUZqWFZJTF9Lc1RwRHpUVWxGVjVBQlpFa1dNU1pZaTJORVhVOXA3QVl2LUNDRDVFUGNvY0J6QkNPeUxR?oc=5)
 
 ---
 

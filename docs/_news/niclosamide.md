@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Niclosamide؟">
-يوجد حاليًا <strong>45 خبرًا</strong> عن <strong>Niclosamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>47 خبرًا</strong> عن <strong>Niclosamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (45)
+## أخبار ذات صلة (47)
+
+### [من أمراض القلب إلى السرطان.. ماذا تكشف فصيلة دمك عن صحتك؟](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1hNVRydzVCSFl1eTVaRjAxUHI1QW5oV2xaekk5QXVrZFZVSk9WTTk3akprbFBtXzBVRkZwSXNjS0tNQQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [ar.mqalat.nl](https://news.google.com/rss/articles/CBMiQkFVX3lxTE1hNVRydzVCSFl1eTVaRjAxUHI1QW5oV2xaekk5QXVrZFZVSk9WTTk3akprbFBtXzBVRkZwSXNjS0tNQQ?oc=5)
+
+---
+
+### [دراسة: أدوية خفض الكوليسترول تقلل مخاطر أمراض القلب لدى الشباب - شبكة الساعة](https://news.google.com/rss/articles/CBMi9wNBVV95cUxPNi1TUnpFZ2dmOUpreUtOMnJKcTdQeDFpMnRpMTFFS3g2b21Cem00cXVEdE1MU2pHLTM3eXAwaE85Qmo4djJGQ2RtbGlSLXFPTTVmVm90TENMdWRWOGRTdHdSR0JlalRZOWdSQWc5QnJpZzZ3a3lxWTR6cUUtTHc3MFJXTlNpY2Q2aGtLbHJiZHB2R0drR1hXUFcxOWtMUDF6MDlNbnRuaUdMeWVVQVNjYlBCQ0ZueEpDbUJwem1XeHl5b0tXWVF2SU0wTGhLSzZhM202Rmp5UUVHUE5uSk9XcnZrMHg3bWd1TDVDRlNDOWJLdGN6UGpEVHJ5UzFBNUxtMEE2OW1LelJpeUFOZnFmdzRJY3FfcGQ1cXAtRGZpQ1Z4VzYzVGRSUWEyNG91NkQtMDl0TExKTXhPajBNbUxsdWI2U1RvRC0wV2M5ZWVzZWNXRUgyZ0ZHbXNMSzBrSjg0clpLSVpWSzJoODM1eFUzOE1zUi1jeVRwT2d1TUZQTUhReWFUYWIyVll2QzZNcnU4UGdjcEIwdTIyZUxJWjFMQ1BiRFdVaUNfMThUZ0hOcGsyV25MRnFVWGpsNl9qTmQxNVlzdmlIYnpzaW1zekRnVmNmY2NCWnUyLWljcjcyWVltQTVhNDNQRnBaTWxkYXJkZ0RLazM3NA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [شبكة الساعة](https://news.google.com/rss/articles/CBMi9wNBVV95cUxPNi1TUnpFZ2dmOUpreUtOMnJKcTdQeDFpMnRpMTFFS3g2b21Cem00cXVEdE1MU2pHLTM3eXAwaE85Qmo4djJGQ2RtbGlSLXFPTTVmVm90TENMdWRWOGRTdHdSR0JlalRZOWdSQWc5QnJpZzZ3a3lxWTR6cUUtTHc3MFJXTlNpY2Q2aGtLbHJiZHB2R0drR1hXUFcxOWtMUDF6MDlNbnRuaUdMeWVVQVNjYlBCQ0ZueEpDbUJwem1XeHl5b0tXWVF2SU0wTGhLSzZhM202Rmp5UUVHUE5uSk9XcnZrMHg3bWd1TDVDRlNDOWJLdGN6UGpEVHJ5UzFBNUxtMEE2OW1LelJpeUFOZnFmdzRJY3FfcGQ1cXAtRGZpQ1Z4VzYzVGRSUWEyNG91NkQtMDl0TExKTXhPajBNbUxsdWI2U1RvRC0wV2M5ZWVzZWNXRUgyZ0ZHbXNMSzBrSjg0clpLSVpWSzJoODM1eFUzOE1zUi1jeVRwT2d1TUZQTUhReWFUYWIyVll2QzZNcnU4UGdjcEIwdTIyZUxJWjFMQ1BiRFdVaUNfMThUZ0hOcGsyV25MRnFVWGpsNl9qTmQxNVlzdmlIYnpzaW1zekRnVmNmY2NCWnUyLWljcjcyWVltQTVhNDNQRnBaTWxkYXJkZ0RLazM3NA?oc=5)
+
+---
 
 ### [دراسة: النظام الغذائي الصحي يقلل مخاطر أمراض القلب والسكري » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9scmozdVM1aExrRV9wd2JGNXZ0TlVLdXh1Y3dKclJaLS05SHdIQmVrYnJQSkdVa2NnWXlhLXI4NXlnaUp4bFBTdEd3?oc=5)
 

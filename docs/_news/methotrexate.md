@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Methotrexate. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن Methotrexate
@@ -341,6 +341,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [ابتكار طبي يفتح آفاقاً جديدة لعلاج التهاب المفاصل - أخبار 24](https://news.google.com/rss/articles/CBMiqwNBVV95cUxNS3NzR2VEOFBWWGdMajByOXNiT3NiNF9PaTZtQkhxV0E5OGJDUllndWFfeUZHc2J5Tkt6ZDNYZUFCVTlwUGg2VUxJWTEyYk1hT0kyU2xLUGxkVi1YeDlqVUtSeVlTZHl3UzR3Y3Q1YXljcnF4ZHk0NW5BTzNSenRQa2M4WFdydnRKYk5mZ0tPWHNfWW1Sak1uZ1F5ZFJrSGpoaUtJVllWUlI0UndPNEg2b1FISWU5bDJoZ20wR1RYcFFvZzR1VlVYUGQyMWJPVVl6NzUzc2ZkSjhUd2h6djVEdXZ1d01MNVBzMmRwVEFlWmhxQUcxcFhTaGRCWW1FUEdjdnZMeFZ0S1FsVVl2UzRnQTFadC00Tkl4Ti13bjVfWjZoNUhDcjBuZmNSRUJoNkh0LUZsWllaM0RzZ0NrVTl1RmYxeUVyN1ZQcld4aEdqQy00dWN2Y191MVlVZ3ZUNkNMbFRiRFRFQU1CVDRlWU5rYUZqWFZJTF9Lc1RwRHpUVWxGVjVBQlpFa1dNU1pZaTJORVhVOXA3QVl2LUNDRDVFUGNvY0J6QkNPeUxR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMiqwNBVV95cUxNS3NzR2VEOFBWWGdMajByOXNiT3NiNF9PaTZtQkhxV0E5OGJDUllndWFfeUZHc2J5Tkt6ZDNYZUFCVTlwUGg2VUxJWTEyYk1hT0kyU2xLUGxkVi1YeDlqVUtSeVlTZHl3UzR3Y3Q1YXljcnF4ZHk0NW5BTzNSenRQa2M4WFdydnRKYk5mZ0tPWHNfWW1Sak1uZ1F5ZFJrSGpoaUtJVllWUlI0UndPNEg2b1FISWU5bDJoZ20wR1RYcFFvZzR1VlVYUGQyMWJPVVl6NzUzc2ZkSjhUd2h6djVEdXZ1d01MNVBzMmRwVEFlWmhxQUcxcFhTaGRCWW1FUEdjdnZMeFZ0S1FsVVl2UzRnQTFadC00Tkl4Ti13bjVfWjZoNUhDcjBuZmNSRUJoNkh0LUZsWllaM0RzZ0NrVTl1RmYxeUVyN1ZQcld4aEdqQy00dWN2Y191MVlVZ3ZUNkNMbFRiRFRFQU1CVDRlWU5rYUZqWFZJTF9Lc1RwRHpUVWxGVjVBQlpFa1dNU1pZaTJORVhVOXA3QVl2LUNDRDVFUGNvY0J6QkNPeUxR?oc=5)
+
+---
+
 ### [مدير مركز علاج سرطان الدم يتحدث عن علاج سرطان الدم.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOamZhQ1o4S09OMG1od0kwOTF2UmtrUTlWcTQtNC1xSTJsV21NcWJSRUh3b3Z6YlpGVXMzb2FHeWhXYlFtYjZ0RFFGT2F6bHM1V3JyU3o5anBIQmF6bE9IRUNaMkp5LTFXYTAzVktuMUJoTzdYWHU3TkE5WmRDN0k3VThQZmI3NVlfMWtfZk9lZw?oc=5)
 
 2026-12-18 <span class="news-indication-tag">سرطان</span>
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [aljadeed](https://news.google.com/rss/articles/CBMiyANBVV95cUxOSHZlQ3Z3WVM4LXJ2TzlUSzhvXzFaRTlBbkpmRlYtUXVPeGNsem50Y2tpZXgtUm9NT3EzQ3RaS3IzQTZJNG1oVy1IRDVCUGEwZzFlX3dWVDFpb29nNzNVbElrQjBpU0g0N21SWExtdk9FNXFKbWRKZEVJM0Y5dml2SVdVeUtHWXFaSElScmcwU0dTWjdoS2I5clV6R1k2Yl8xUGpDVzJZcmZzS3ptNmV6TjhNX1hXZi1ENU0wTDI5aTZINU9UZ0c0cmpkUHFhRUVZOUZralVFOTJqVHA5ZGk4U1RKRDJUU0pqRmJlY0RRQU1sSURkNWpGTmxmc1FPbmM4amtFcUN6cmEwOVFXUTBGSG1nUEp6cnFiWmhPaXZYbUlPUlYyU2VnOWJwMUlnWTJWaElHbTFhRkNTakpYaHpseFVUMkExZ2MzS3ZwNDlsTzR1c2U1WThhbl9zR0JKU0FDTndDcmg2dldibEFqNl9LdTNXVlRFMTkxcWF5WDVnSzd3bDRhZ21XdXZLckdpRFdLck4xTkEyZkNmc29VSzBrMURxRk5PazQtMEtBOUlMcTc4blZITlh5b096U2dzTUNKbEQ3YmF0b2k?oc=5)
-
----
-
-### [ذهبت فتاة تبلغ من العمر 17 عامًا إلى الطبيب بسبب وجود دم في بولها، وصُدمت عندما اكتشفت أنها مصابة بنوع نادر من سرطان الكلى.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVd2NXlaZk5hX2l0bWExNlJ3X2hUNEpfTnlJeURJNGd1TG10VkZDZU5qRkhoRFRrekdnbGZZQVo5YVF3c2hZY0Y2YWgzelRIRk4yaUczS3pLMFhCSGJPMmtUczBLVDI1TkxZMExjeHZlbUstMGpzZ2lfWHJLUm9HZDU5TXNYMmZmbXZpVGJLNGZ1VzBzeEs3R2ZMNVdhVi1WeUFCaTZMM3hlSG8?oc=5)
-
-2026-12-17 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUVd2NXlaZk5hX2l0bWExNlJ3X2hUNEpfTnlJeURJNGd1TG10VkZDZU5qRkhoRFRrekdnbGZZQVo5YVF3c2hZY0Y2YWgzelRIRk4yaUczS3pLMFhCSGJPMmtUczBLVDI1TkxZMExjeHZlbUstMGpzZ2lfWHJLUm9HZDU5TXNYMmZmbXZpVGJLNGZ1VzBzeEs3R2ZMNVdhVi1WeUFCaTZMM3hlSG8?oc=5)
 
 ---
 

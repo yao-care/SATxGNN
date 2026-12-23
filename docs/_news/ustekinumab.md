@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ustekinumab. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن Ustekinumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ustekinumab؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (18)
 
 ### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMi4wZBVV95cUxONXFjU0tnN043Z0pMMU5FY0Rvb3VJcC04V3FaWnFESm1IaFdCUjBfUWJEZzFKRlFKNDhPOXdvTXdNeEdlQmk2dUplbHU1TmpGa2lUODBqSG92YVJhcURwWGNVTVdDbnJBTEczSFI1cGFVSlJEMnlNdzdXU2ZiX2lVTExFa0IyRFp3VVktbFRUZ0ZOVnFGdUpxR3NnOXVmdWJkQ0l5c1ZBbUxVN1V4WkZ0OF81SUtPV1B1M2dhcmEydXhidFJmdkdLSDE1VXdKcHhPUTh5LUZMZ3hqaFhWbmMzZUctLXZTU3U1S2JNSWRiMTR6WTVmSzhZenF2VkFGYTBMdk4zTXIxdFFVLXlqQVJjV1otQzdmTGVVWlFSMlRMTWhUSWlRalJQalQ3Qnl6c1hxTkhZLUlMcmw2VTVTSHVRN1p6YXQxU3FoNE00VXJLY2F1dkd1NWRjTzRaQkUtbk1pM0RDbzNYZTFKZkpKVVBXUjNVT1N6NHBlSF9mQWNlQWMtdWxEakVFaWM2XzFwV1ZiS2hFN1hlMC1TRG9tOGYzaGI2QndTdTNSZ3RhUmhtdUhKeGg2eTJETVA0T19OUFFjajF3X185SkpNaVptNWtnQnJxVkJ4TlFMTlA1YlExUkJBMnRKY1JWa2pHS1h3SDk3N19LQ1d4NXJvaWFyOUJlNm9ELUM1WHVIcURmaVB1Q3M2aEZNUW1xNVNlSnlPeW5zdGIzNkk3TWFoZVFCaXZYLVdEMXBKUmhWak8tUWU2QnFmM3VfY3dYVzdvR1FBVFpzOXk5UXJkTnB1ODNWN2t5UUlZT25YYk1xUzM0LVpoNEswX04wM01fN2hpYzg1R1NHLXdjeGRnWTNnQnU1MFRQbFVsMDhuU2FhZFF6MVV1OGlKbnl4cWJ2WU9Qa09IcHpKRUc0eDBJN05BaDJwaHB4ZW9HcWl3NF9Rb2trQ2N6MndDYmpKdjR1Q3RZYkpxa2lCeXpvZGRYWEpVMElCRVFndTB1Mjc5a1h3cmc4Q3dIZUVEVElnUldIZjZ2ZXVVU0QxZ051QTRrN3l2THp0Z0dKbWxfU3lTTVNXTXNlbTQ1Ykd3eV9WSzBrZzhmRkZ0TUtwbWRMcU9xWjdvUGtoR2NDUTl3V3lFeTR2Rk14Ym9wdTBVeVE?oc=5)
+
+---
+
+### [ابتكار طبي يفتح آفاقاً جديدة لعلاج التهاب المفاصل - أخبار 24](https://news.google.com/rss/articles/CBMiqwNBVV95cUxNS3NzR2VEOFBWWGdMajByOXNiT3NiNF9PaTZtQkhxV0E5OGJDUllndWFfeUZHc2J5Tkt6ZDNYZUFCVTlwUGg2VUxJWTEyYk1hT0kyU2xLUGxkVi1YeDlqVUtSeVlTZHl3UzR3Y3Q1YXljcnF4ZHk0NW5BTzNSenRQa2M4WFdydnRKYk5mZ0tPWHNfWW1Sak1uZ1F5ZFJrSGpoaUtJVllWUlI0UndPNEg2b1FISWU5bDJoZ20wR1RYcFFvZzR1VlVYUGQyMWJPVVl6NzUzc2ZkSjhUd2h6djVEdXZ1d01MNVBzMmRwVEFlWmhxQUcxcFhTaGRCWW1FUEdjdnZMeFZ0S1FsVVl2UzRnQTFadC00Tkl4Ti13bjVfWjZoNUhDcjBuZmNSRUJoNkh0LUZsWllaM0RzZ0NrVTl1RmYxeUVyN1ZQcld4aEdqQy00dWN2Y191MVlVZ3ZUNkNMbFRiRFRFQU1CVDRlWU5rYUZqWFZJTF9Lc1RwRHpUVWxGVjVBQlpFa1dNU1pZaTJORVhVOXA3QVl2LUNDRDVFUGNvY0J6QkNPeUxR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMiqwNBVV95cUxNS3NzR2VEOFBWWGdMajByOXNiT3NiNF9PaTZtQkhxV0E5OGJDUllndWFfeUZHc2J5Tkt6ZDNYZUFCVTlwUGg2VUxJWTEyYk1hT0kyU2xLUGxkVi1YeDlqVUtSeVlTZHl3UzR3Y3Q1YXljcnF4ZHk0NW5BTzNSenRQa2M4WFdydnRKYk5mZ0tPWHNfWW1Sak1uZ1F5ZFJrSGpoaUtJVllWUlI0UndPNEg2b1FISWU5bDJoZ20wR1RYcFFvZzR1VlVYUGQyMWJPVVl6NzUzc2ZkSjhUd2h6djVEdXZ1d01MNVBzMmRwVEFlWmhxQUcxcFhTaGRCWW1FUEdjdnZMeFZ0S1FsVVl2UzRnQTFadC00Tkl4Ti13bjVfWjZoNUhDcjBuZmNSRUJoNkh0LUZsWllaM0RzZ0NrVTl1RmYxeUVyN1ZQcld4aEdqQy00dWN2Y191MVlVZ3ZUNkNMbFRiRFRFQU1CVDRlWU5rYUZqWFZJTF9Lc1RwRHpUVWxGVjVBQlpFa1dNU1pZaTJORVhVOXA3QVl2LUNDRDVFUGNvY0J6QkNPeUxR?oc=5)
 
 ---
 

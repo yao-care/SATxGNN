@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Glycerin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن Glycerin
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-22
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [عاصم فرج يحذر من تأخر علاج الصلع الوراثي لدى السيدات ويكشف أسباب تساقط الشعر بعد الولادة - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaUZDbncwQy1HR29VSDZRYU1HRXdaV01jMEhack1xZHNPVEg5LVNxcERiX3c0dWVSU0RlODhia2hiZ1J1YmtyZmpzNktOVTRraGhsdUIzd2hsWFptc0dJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">الصلع</span> <span class="news-indication-tag">الصلع الوراثي</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaUZDbncwQy1HR29VSDZRYU1HRXdaV01jMEhack1xZHNPVEg5LVNxcERiX3c0dWVSU0RlODhia2hiZ1J1YmtyZmpzNktOVTRraGhsdUIzd2hsWFptc0dJ?oc=5)
+
+---
 
 ### [يتفوق على علاجات الصلع... مشط كهربائي يعيد نمو الشعر - الشرق الأوسط](https://news.google.com/rss/articles/CBMitANBVV95cUxNQWozYkp5bmhFSzAwbGcyUHlyNVZLZGNSLVhnZU1RX0RDdXUxcll4RFJBTTJTaVg5SzVVdEFxaHROVHFJTzhhZlhTaF9IZ3dDMGp0UVVsT29sTXlHdGdieE01WEtqMEp3bFhZaFphNGN6alpnNEZHZXVSWkktaHhnbVRxdkpBbU12RjlpUE1DMktkaDdzMDhTVHVTWTlNeHZDOU5DXzV6TVJFdWg5UWhfRU9GWDVYaW80N3RTWmVzZGFUWWI0c2EydnYyZnFmSzlhQWZzWHlRbmNwZUlVRTBNdko4RGlsd0p6VFF5LW16UXN1cGl6VkZwdnBjX0szV21HTnZHb0tuRDM0RmV0bG5wZlFWNWszUWMxZkkyTTFHbkZSNVhvWXFfdEpUWGtHeGExaWlFa1g3elBXVUdIZ3BsSllmZ2cxUVMtRnl1dkd4c3AyY0FmY1NBb3duaVJHVVFJdk9WdFQzSEs1UFRsbmNnMXI1SFhPVWd4NE15VXNRZjhDdE1wWFdXLWdQcmQtU2plc0VsUGk4WGZ6bktTX080bEdYd0xKQmdtelRSZ3lXSnAzMk4z?oc=5)
 
@@ -434,6 +444,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [الممثلة المصرية نور الغندور تحلق شعرها بالكامل بسبب إصابتها بمرض الثعلبة](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zV19zOUZBcmhETGdKNlhzcmo3cjRNaWVkOFhCbUhPTS12bDFIWnp0MTR4SDFYVWxwQ2FLN2NvZzhHd0d0X2R5QUo1bmcxdGlGeHFHLVlEcTNKRWRlUXfSAWNBVV95cUxORUY0Q214STlaclZNZ0d0TXNzRWpRcWtlTkw4SnBTa0lSc19iMnhRS1B1NjY4WjZiRGxUc3l3cDNVMzJkellIbTlrM3V2ZGtQWFZYS1BEOXBIRjZqU0pnSXY1bkU?oc=5)
+
+2026-12-17 <span class="news-indication-tag">الثعلبة</span>
+
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zV19zOUZBcmhETGdKNlhzcmo3cjRNaWVkOFhCbUhPTS12bDFIWnp0MTR4SDFYVWxwQ2FLN2NvZzhHd0d0X2R5QUo1bmcxdGlGeHFHLVlEcTNKRWRlUXfSAWNBVV95cUxORUY0Q214STlaclZNZ0d0TXNzRWpRcWtlTkw4SnBTa0lSc19iMnhRS1B1NjY4WjZiRGxUc3l3cDNVMzJkellIbTlrM3V2ZGtQWFZYS1BEOXBIRjZqU0pnSXY1bkU?oc=5)
+
+---
+
 ### [نجمات حلقن رؤوسهن لأسباب طبية ونفسية.. مروة عبد المنعم تواجه السرطان ونور الغندور تكشف معاناتها مع الثعلبة - مجلة سيدتي](https://news.google.com/rss/articles/CBMi0wNBVV95cUxQUG1CdEgtOWR0QnVuMVVBb0JuUXFuTUxTcnFPeTNKTVRQRDdTbnlBbk1JNURYR0dzMEFSLWpwNDN3d2d1dEVjVHpLWXJsU2JRZ0FyYkFKdFJLMG1COFY0eDZqSWxUMG8xQmoxZUp2NGtzcDc4bVVkTFdZSmR4eE01NVVCNEZNdDJQdzdjdjJ5UUVYVlBUQjVlTnZlVDNyWGVMWUo3SEtBUFYtOVBMc0psdmstSzJSLU1XbHlVX1lndTRIbkVmRzZHSWN2TjVHRGxpSGkwOXRWeVY4c3JqeUx1dHo5SDhKcjRjUzBFQTQzOTUzeXJWYnU5UTkyeDFLT09yemlyc3pDdzItb1VJaklhNmU2OGdtU3N1TlpFUFpaRll5RHFvbW83V0FyenNtTFdCMzIzblItWkN6UUdLZDE2Qm1YVmtqMHBLOVZPX19RUFlsdTIwTUI5NnVxd2VQdVk1d3JNM1JhVEF4Nm5kOUltd2VIS3dROFk2Q3ZhREN0WUNwdDFpR0FnRlQwV2p2UXh3dlFJSEN3WjZkNkVTdldiSkFNRGhoTjhJSGo3SE9YV3I5MU1nWkY0TVlndlliQmV0NmdaWi03Q1pBMGNiTVp1bENwOA?oc=5)
 
 2026-12-16 <span class="news-indication-tag">الثعلبة</span>
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi5wNBVV95cUxPdmtPRjZYT09NN1FBWXRoQjFFei1Zem1CRDdDQ18tcjlVVVFJNFpQbTBkM1E3T1lWTjVPenpXOU5VcjBrb1M3b3BsZHBzV01Md2hIZG10WGtQcDFkSzA3ZF96ZFZvMkNSb3ktQzI4TkNIWHplOVFCNlJNSzl2YmNNSkdVSk44M0VvNXE2LWpuUGFIRnlPaUlsUjRWN3dmZGlFRFNTd0VpRnZoYnFrc1NMTDhiLVJYQ3ZsdWl1aU8tampPcmpnT1FqSDJxT2o5czN1anBYVm5TZzREUGdvRkxmTWFvd0phODlmUDVfZExTS1p3bEZCUjk4V20yQy1xYjhkUmxZSGVuZ25fMzY5NFNBTUZSQU5CdjlOUVRTd1RJOW1iN01uMlB2UU54UXFEcDBmUmQzdWJKUk1aZHNmU2xwN1h6eGJaWDV4RkNEdl9VUmFnUFMwRWRnbUI5U2ZNYl9USG1XRkpPWnAwOGpPQVJQenFlc3RUWmt6S3ctdUp0UHl2M0lveXQ4YkZRMjBNS1I0QWtDMjR6bWZxUmhBaGtLLXBBdEY1RFhSS0RHZUxIR2dzWV9yYmtaeXVxZHd2bXJjWDBkNHItNGtzcGFJbDl1ZmhVOTR4MU5uTmZQNU5BaWt0UW9aa3o40gHiA0FVX3lxTFBBLUFXUDdxLW1OY0RiV2JXTEV2RUY4dnhmeWk3RWhNNTBuNE5FQ0g2Z2Y4X1lEOUVCa0pCMVBMUGo1WnFOM05kUlhzd3o1cXotX0hGQUh3NllWWkVnT2laNUxCNHJ1M1UtS3ZybjZmSGdNN2xPYzB2WXQzeTBzUl92Zm13RFkyVnhsTDJHV3NUVWNPajlZMWVVWkF0aWk0X3VOcU1MLWRKeGlJWkFnSGlYZFM1RG11RjVEN3RsWW9Ock4tazRRSE5lemhmeUJfZGRUaXBYZlV0NWdjT1lUYkJfTS14bGZFN3lGRlJkUnpHbG5IRXgyaXpnUmF2NFBHeEl0ZzhpX3Z0c0NNdzdjTDhUOV9jUWFGSE1fT1JvWi0yTm5KeEI0SS04X1QxRC1LMU1pVV9ISE1yNGdLajhxMXlDUXdSenZqcTZMa0dTWWZWMVQzakZ6UEtYaGFja293SDdmeUpTYmlmSElBdDNuNjNVMTRLbWwyNVZPMGdNZ3NIQ19YMkF5WldqZUxFc2R0Q1dzbVRtTkpCUkFXWDF6dlFmNDBKVVF6NmE0d09EX3djMFppSG93eWhRUEU5WnNZWGs2cmh2a0p6MWxySFpxV3A4SDJfSDl5S19pV0xVYjl6NEpR?oc=5)
-
----
-
-### [جلالة الملك المعظم يبعث رسالة خطية إلى سمو ولي العهد رئيس مجلس الوزراء بالمملكة العربية السعودية الشقيقة - جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTFBFWXJSbzBsdHN4WEkzN3NoSTVjaTF2TmFUNWFfbzBJY3M0RkVhRVphcTVERU1mMmllRU9VN3hCemVwalcwX2w2bV9KbVV6Wi1ndkM5ZkZXdXhLR2dmWGgyNjc4QW1oSy10ckJwTFRabmdsQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTFBFWXJSbzBsdHN4WEkzN3NoSTVjaTF2TmFUNWFfbzBJY3M0RkVhRVphcTVERU1mMmllRU9VN3hCemVwalcwX2w2bV9KbVV6Wi1ndkM5ZkZXdXhLR2dmWGgyNjc4QW1oSy10ckJwTFRabmdsQQ?oc=5)
-
----
-
-### [نور الغندور وشوق الهادي.. الثعلبة وتساقط الشعر يجبرانهما على حلق رأسيهما | ET بالعربي - ET بالعربي](https://news.google.com/rss/articles/CBMiygRBVV95cUxPTVlzMnJ5V3dnSmhtMVBaYzM3ckFDRUd2Wm5hWWFnVUx6RGdFak1JMVRWYlNFRVZsc2dHaEo3bzFYeGR0RkxZUDZabmJXOXN0cUtVcl81OXJWWU0tZlpVZ0lvdkdtenVXdnA5VXl6R0tjRmI0d2JtS0loZUxDVlk0dkNLMXZlcldTd0pzMWdISVgzLVhNV3J4bGhDcVhOeVZ0SU1acUVoUDJ4QXJCaUdHeXlRVkNSMFQ1WmtiUnZYRVktRnpfNTlPbGQwOFl4UkZpWEU5eGVhZDlnTjhhOVhkaE1hbW84b3NBZzBWemJDQ19QMzFBZmVCN1dCdVliLUFwZmpPT1JlSFhWVWR6X0ctT1NUTVBfNVJzekpKVlBrbDlVZGZ3QnAyTmZHbFJyYjJBRDNBS3RTWFgxdHpoaV9jVWw2Rk5ONDBIc1NyQUxtMm1RZDVQeEZRSGZpTFFGYTJfUEhiU25oUG9JYnFXYzVnS00yemFCQ3IwY25XeFd6MkgwN3hXTVRraUNOTmhzdEhCZW1leFZIUzlVVGpfWVlsdW5jS3ZvdzhFYVlyV3NPNnhuVkx3Y3RhTW84MXFuY2ZqQnVkMms2dXQxeGFCU1p2R081X2ZtVEthdzdudzlzVUgzbHpKOXpGeUU3RkJFYzFqbUJkRFVCaWdNU2N6WGxNdnBseTZIR3l4bGpEQTZUeW9HSk1mbzRYYlNzeVpZXzA5Y29kaXlKVFVWeXhSQ0VDODR0T2YzeWRJdkxGcmgyb0NWYXgwOVdZM3VB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">الثعلبة</span>
-
-<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [ET بالعربي](https://news.google.com/rss/articles/CBMiygRBVV95cUxPTVlzMnJ5V3dnSmhtMVBaYzM3ckFDRUd2Wm5hWWFnVUx6RGdFak1JMVRWYlNFRVZsc2dHaEo3bzFYeGR0RkxZUDZabmJXOXN0cUtVcl81OXJWWU0tZlpVZ0lvdkdtenVXdnA5VXl6R0tjRmI0d2JtS0loZUxDVlk0dkNLMXZlcldTd0pzMWdISVgzLVhNV3J4bGhDcVhOeVZ0SU1acUVoUDJ4QXJCaUdHeXlRVkNSMFQ1WmtiUnZYRVktRnpfNTlPbGQwOFl4UkZpWEU5eGVhZDlnTjhhOVhkaE1hbW84b3NBZzBWemJDQ19QMzFBZmVCN1dCdVliLUFwZmpPT1JlSFhWVWR6X0ctT1NUTVBfNVJzekpKVlBrbDlVZGZ3QnAyTmZHbFJyYjJBRDNBS3RTWFgxdHpoaV9jVWw2Rk5ONDBIc1NyQUxtMm1RZDVQeEZRSGZpTFFGYTJfUEhiU25oUG9JYnFXYzVnS00yemFCQ3IwY25XeFd6MkgwN3hXTVRraUNOTmhzdEhCZW1leFZIUzlVVGpfWVlsdW5jS3ZvdzhFYVlyV3NPNnhuVkx3Y3RhTW84MXFuY2ZqQnVkMms2dXQxeGFCU1p2R081X2ZtVEthdzdudzlzVUgzbHpKOXpGeUU3RkJFYzFqbUJkRFVCaWdNU2N6WGxNdnBseTZIR3l4bGpEQTZUeW9HSk1mbzRYYlNzeVpZXzA5Y29kaXlKVFVWeXhSQ0VDODR0T2YzeWRJdkxGcmgyb0NWYXgwOVdZM3VB?oc=5)
 
 ---
 
