@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Erdafitinib. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Erdafitinib؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
 
 ### [دراسة: المبيض يستمر في العمل بعد انقطاع الطمث - الشرق الأوسط](https://news.google.com/rss/articles/CBMikwNBVV95cUxObVEtLXJ1VmE5bG1nQTdZRDFveS1jVXMwZE9CRk43U3duUFNvcFE1aXRCUWFJTTBpczgxVHVnR19JLUtBRkpDZ1pub3NudVFKSHB0b2x0LUtFWmMtanI4YWxsQWNCd3A1aEhhbHhwNTRjcEJVSGotSmFxNVlVX3UtR0VjSlVFMk5LYllMMWRBeGZOaXg0NlFyN3FYSUxQRjlTYWZPMjFpV2tDM25UYl8zZVZ3emFkQUF6bGh1dnMzanNwUjFzaEN2VkJEdEVvdk9EY1JIWmdodTVfTldiclBFbjNGSDNzMmVXYlNudk1oeDAtUm1zRXJXMV9Xb0h2eVFOQ09lMnFGclBxbjd4V3JvZmhWcEJ3enVGV05YZG5pVlRneEFzZ1dHOWcxWGVTbDVaMm56blhWcV93alUwTEd2Sllxd3hUcWo5czRJZ1AwSENfY3VfVHJoaXQ5STVERmNZUWxZWm5fX09VNUZ6WVN0amctYUZ6aHpmcG44andhaUxXTlNwa2RldUNHeS1lWWtpZlUw?oc=5)
 
@@ -47,6 +47,16 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMikwNBVV95cUxObVEtLXJ1VmE5bG1nQTdZRDFveS1jVXMwZE9CRk43U3duUFNvcFE1aXRCUWFJTTBpczgxVHVnR19JLUtBRkpDZ1pub3NudVFKSHB0b2x0LUtFWmMtanI4YWxsQWNCd3A1aEhhbHhwNTRjcEJVSGotSmFxNVlVX3UtR0VjSlVFMk5LYllMMWRBeGZOaXg0NlFyN3FYSUxQRjlTYWZPMjFpV2tDM25UYl8zZVZ3emFkQUF6bGh1dnMzanNwUjFzaEN2VkJEdEVvdk9EY1JIWmdodTVfTldiclBFbjNGSDNzMmVXYlNudk1oeDAtUm1zRXJXMV9Xb0h2eVFOQ09lMnFGclBxbjd4V3JvZmhWcEJ3enVGV05YZG5pVlRneEFzZ1dHOWcxWGVTbDVaMm56blhWcV93alUwTEd2Sllxd3hUcWo5czRJZ1AwSENfY3VfVHJoaXQ5STVERmNZUWxZWm5fX09VNUZ6WVN0amctYUZ6aHpmcG44andhaUxXTlNwa2RldUNHeS1lWWtpZlUw?oc=5)
+
+---
+
+### [مرض العصبون الحركي](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzV6MDZqUGZUaUMtNHNJMXBQRFlpbjZsWkJ4MEthbjhEMU0zRnJUNDhNQ0Z1VlA2cHY3NW91OUdYYWRWRzNaRXBseFN5czdjLXNXN3gzQ2dLTlJRSmF1ZFpQQ05jczVxM1FPeC1kbXltYjZfLTM1TnZHaWJLU3liQzFBX1hNY01EV1ZJVm9yZlA3d2lKcG9nU0RHOHR5QmR6ZTkyS0lKLVBMZVRrTS1OZ1BkQUJIYXJ5SHVrVi1FSzI0dHIxNk9YUm9UdkZhNG5fMFFSTXpfbU8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">مرض العصبون الحركي</span>
+
+<span class="news-basis">الصلة: “مرض العصبون الحركي” → داعي الاستعمال المتوقع «التصلب الجانبي الضموري (amyotrophic lateral sclerosis)» (L5)</span>
+
+المصدر: [www.almaghribtoday.net](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzV6MDZqUGZUaUMtNHNJMXBQRFlpbjZsWkJ4MEthbjhEMU0zRnJUNDhNQ0Z1VlA2cHY3NW91OUdYYWRWRzNaRXBseFN5czdjLXNXN3gzQ2dLTlJRSmF1ZFpQQ05jczVxM1FPeC1kbXltYjZfLTM1TnZHaWJLU3liQzFBX1hNY01EV1ZJVm9yZlA3d2lKcG9nU0RHOHR5QmR6ZTkyS0lKLVBMZVRrTS1OZ1BkQUJIYXJ5SHVrVi1FSzI0dHIxNk9YUm9UdkZhNG5fMFFSTXpfbU8?oc=5)
 
 ---
 

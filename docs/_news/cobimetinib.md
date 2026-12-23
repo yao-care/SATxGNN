@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cobimetinib. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن Cobimetinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cobimetinib؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Cobimetinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Cobimetinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (10)
 
 ### [سرطان الميلانوما.. 4 علامات تحذيرية قد تظهر على شكل شامة](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xMVFMWlh2WXpRRTdldTBFRDhtUFNXRVRPcXMwUW1faWl2MzA3WjEtSzMwSVpBSXF5RVBiai1lem01ek8tRTYyeQ?oc=5)
 
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “سرطان الجلد الميلانيني” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5JRDl4WEM3VXRWU0JUd2lEYTh5RkZCa3I5b2FEa1g4T1hnVmdCd3JhOFFlakhZUXNBd2FjVFVyeThrWUky?oc=5)
+
+---
+
+### [مرض العصبون الحركي](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzV6MDZqUGZUaUMtNHNJMXBQRFlpbjZsWkJ4MEthbjhEMU0zRnJUNDhNQ0Z1VlA2cHY3NW91OUdYYWRWRzNaRXBseFN5czdjLXNXN3gzQ2dLTlJRSmF1ZFpQQ05jczVxM1FPeC1kbXltYjZfLTM1TnZHaWJLU3liQzFBX1hNY01EV1ZJVm9yZlA3d2lKcG9nU0RHOHR5QmR6ZTkyS0lKLVBMZVRrTS1OZ1BkQUJIYXJ5SHVrVi1FSzI0dHIxNk9YUm9UdkZhNG5fMFFSTXpfbU8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">مرض العصبون الحركي</span>
+
+<span class="news-basis">الصلة: “مرض العصبون الحركي” → داعي الاستعمال المتوقع «التصلب الجانبي الضموري (amyotrophic lateral sclerosis)» (L5)</span>
+
+المصدر: [www.almaghribtoday.net](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzV6MDZqUGZUaUMtNHNJMXBQRFlpbjZsWkJ4MEthbjhEMU0zRnJUNDhNQ0Z1VlA2cHY3NW91OUdYYWRWRzNaRXBseFN5czdjLXNXN3gzQ2dLTlJRSmF1ZFpQQ05jczVxM1FPeC1kbXltYjZfLTM1TnZHaWJLU3liQzFBX1hNY01EV1ZJVm9yZlA3d2lKcG9nU0RHOHR5QmR6ZTkyS0lKLVBMZVRrTS1OZ1BkQUJIYXJ5SHVrVi1FSzI0dHIxNk9YUm9UdkZhNG5fMFFSTXpfbU8?oc=5)
 
 ---
 

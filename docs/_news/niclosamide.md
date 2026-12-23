@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Niclosamide. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن Niclosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Niclosamide؟">
-يوجد حاليًا <strong>43 خبرًا</strong> عن <strong>Niclosamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>45 خبرًا</strong> عن <strong>Niclosamide</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/niclosamide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (43)
+## أخبار ذات صلة (45)
+
+### [دراسة: النظام الغذائي الصحي يقلل مخاطر أمراض القلب والسكري » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9scmozdVM1aExrRV9wd2JGNXZ0TlVLdXh1Y3dKclJaLS05SHdIQmVrYnJQSkdVa2NnWXlhLXI4NXlnaUp4bFBTdEd3?oc=5)
+
+2026-12-22 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [وكالة الانباء العراقية (واع)](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9scmozdVM1aExrRV9wd2JGNXZ0TlVLdXh1Y3dKclJaLS05SHdIQmVrYnJQSkdVa2NnWXlhLXI4NXlnaUp4bFBTdEd3?oc=5)
+
+---
+
+### [دراسة: جودة النظام الغذائي كلمة السر في الوقاية من أمراض القلب والسكري - اليوم السابع](https://news.google.com/rss/articles/CBMi1wNBVV95cUxNZGtEUUZMWXVfQXVJNjJNM2FSN2RwWWpORlYxZ3lHOGxyZktsMU1vMVkzbk5nM0MzQTJOWVQ0eGF1X3I3T0JFdGVWZGtlUUpLOURnNklrbmI1akxsUEk5YnJaM2FDQ0J3emtjVEYyWjJMdUxIOFUxSGw0VEtBbEZVNnJfYjRnTzRrUkgxb0FpNXFhNThjN0lRZGE2eTNubG9VS3BmcjFaN3BBUGVGaXhrcjZ2MVI0TUI1LU9fM2EtbE02LS1HbXpfM1hZUTcwTUx1OEhZekJGNnVuS29QcWdDc3BEeXgzVEtGM3NSTFNpQjduY1dKWkVWTmVqYjd2dnlIYlhOVUViZUlrMmVNcWxtQ1VoZUNNeEdXTE5xbzhUdUhLR1NJN19sYl9sN0xpN2lWUEQzT3BqbU5PaE90QjdtVzFhZEh2QzV1TDRZU0hoOHNwYVh4QTZCd2w1aHhqLTY3WEtvQ0Q2LWI2cFNRNm90bHQ1OUhzS1pfS1lYV3o3eUkwT1QzN0xkOW94dTZ1bXR1bTZlXzd3SnFDYnAxVUR0UHlfdDRpX05Ock54akRJNl9pRW5UZVRsU29LZXFiWnY4cldKVnJkb2t1ei1GbXphbG5hNU5RV2PSAdIDQVVfeXFMTmlhc2Y1SDZNNnhiX000RWJfVkNPdzNvUVB4bVYwd2N6MkxJeW9WekZJZzYxVkp0OS1CV21vdXlNYUZobDdpd3VCaXp4Y2tRNjk2akV3VlNzYk9VOHltTWJkY3h3bWNWcVBhSF8xS29jSkJFWkUyN2h5UVR2MVZUMjRZcGZ5MjEyZnpsWVdfeXNQeTFNbFhHcUNicHl5STJiY19KQXVSSFdnU0VBOEswblVrSEpqTTdkckx4MHlEM3ROaXJSSWVEbnFPNzhaOW1EWFQ2SzBqSFE2alJtMVV2MnNFZWl3WkFoeU9hQXZlZ0staUtmdjQyVGZKQmlIUkhzVFViQU1faDg5czY4d3lyMEI4THlhNUZXVHZOOElETE9ZRDBsMmlYbzRManlPRmhMV2hCWHVkTk5IVlo0LUxicHRUeXBxQW14U0RsaU8xanpnSTVxNEJBUXdOM296M1IwSHIycFVUSGltQlBsYWppMzMxNjRMTExpOXdWYXUxcm9OeHVseW40b2FwWVZ3X003b2dwMTE3VS1SenowbmFTT3RIM0NqeTZCRGljTmdndkh4WlZhSUU0Yzg0b0phYmk1RjBoTWswWTJRVkp3czJzM0NJZw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi1wNBVV95cUxNZGtEUUZMWXVfQXVJNjJNM2FSN2RwWWpORlYxZ3lHOGxyZktsMU1vMVkzbk5nM0MzQTJOWVQ0eGF1X3I3T0JFdGVWZGtlUUpLOURnNklrbmI1akxsUEk5YnJaM2FDQ0J3emtjVEYyWjJMdUxIOFUxSGw0VEtBbEZVNnJfYjRnTzRrUkgxb0FpNXFhNThjN0lRZGE2eTNubG9VS3BmcjFaN3BBUGVGaXhrcjZ2MVI0TUI1LU9fM2EtbE02LS1HbXpfM1hZUTcwTUx1OEhZekJGNnVuS29QcWdDc3BEeXgzVEtGM3NSTFNpQjduY1dKWkVWTmVqYjd2dnlIYlhOVUViZUlrMmVNcWxtQ1VoZUNNeEdXTE5xbzhUdUhLR1NJN19sYl9sN0xpN2lWUEQzT3BqbU5PaE90QjdtVzFhZEh2QzV1TDRZU0hoOHNwYVh4QTZCd2w1aHhqLTY3WEtvQ0Q2LWI2cFNRNm90bHQ1OUhzS1pfS1lYV3o3eUkwT1QzN0xkOW94dTZ1bXR1bTZlXzd3SnFDYnAxVUR0UHlfdDRpX05Ock54akRJNl9pRW5UZVRsU29LZXFiWnY4cldKVnJkb2t1ei1GbXphbG5hNU5RV2PSAdIDQVVfeXFMTmlhc2Y1SDZNNnhiX000RWJfVkNPdzNvUVB4bVYwd2N6MkxJeW9WekZJZzYxVkp0OS1CV21vdXlNYUZobDdpd3VCaXp4Y2tRNjk2akV3VlNzYk9VOHltTWJkY3h3bWNWcVBhSF8xS29jSkJFWkUyN2h5UVR2MVZUMjRZcGZ5MjEyZnpsWVdfeXNQeTFNbFhHcUNicHl5STJiY19KQXVSSFdnU0VBOEswblVrSEpqTTdkckx4MHlEM3ROaXJSSWVEbnFPNzhaOW1EWFQ2SzBqSFE2alJtMVV2MnNFZWl3WkFoeU9hQXZlZ0staUtmdjQyVGZKQmlIUkhzVFViQU1faDg5czY4d3lyMEI4THlhNUZXVHZOOElETE9ZRDBsMmlYbzRManlPRmhMV2hCWHVkTk5IVlo0LUxicHRUeXBxQW14U0RsaU8xanpnSTVxNEJBUXdOM296M1IwSHIycFVUSGltQlBsYWppMzMxNjRMTExpOXdWYXUxcm9OeHVseW40b2FwWVZ3X003b2dwMTE3VS1SenowbmFTT3RIM0NqeTZCRGljTmdndkh4WlZhSUU0Yzg0b0phYmk1RjBoTWswWTJRVkp3czJzM0NJZw?oc=5)
+
+---
 
 ### [بنحو عُشر الثمن.. أول مثيل مصري لدواء قصور القلب](https://news.google.com/rss/articles/CBMiwwJBVV95cUxNRGo1aFN2a25HenNrYVpXSWttaGw3VnplRnV0SXFLb3hZTlh3bHVEQ1RDNVZmenctSjhzZjFSZVJySVBBck4xaWE4NVc2aXNrY1F0SXkzTnhXUFVtZWpiZ0E3WHNGMDBYYUFVVHBvWXFsbHcyLWREWUtWX3hVd1ozTFc2NjFGTkJCV09wakdUcG1ZS3BsNkVCSXBpVi1sZXBZMjAweGw4VFZ5T2FLc3ZKS2xseVdFMDA5R2U1bmJxTmM5YzVDSzlzOS03YVlMLVI5cVpMVTFFUXpUTEhydTRNX2ZRc1FmM2pPcFZUN1dVYUpySXZCa1hRRERFdkdyLU9JelhwRkZ5WnBVaWhOTlA5UnU2emJDdGczZEd6dHlMWF9YSERRbExOcHphOVM0cHdudXlTNExZQ1p3QVg1MEgyUHNzNA?oc=5)
 
