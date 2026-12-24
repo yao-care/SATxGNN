@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Lanadelumab. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/lanadelumab/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-24
 ---
 
 # أخبار عن Lanadelumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Lanadelumab؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Lanadelumab</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Lanadelumab</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-06
 <p><a href="{{ '/drugs/lanadelumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [أمراض المرارة تتسبب في 82% من حالات التهاب البنكرياس بعسير](https://news.google.com/rss/articles/CBMiREFVX3lxTFBFNF9EaW85Vk95OVhvMjdSVWVEN05oVVlkNmprLWpralpqbGdqUE8wdVFTcC1CckFxSG1TZUFUdGRoMERS?oc=5)
+
+2026-12-23 <span class="news-indication-tag">التهاب البنكرياس</span>
+
+<span class="news-basis">الصلة: “التهاب البنكرياس” → داعي الاستعمال المتوقع «pancreatitis» (L5)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTFBFNF9EaW85Vk95OVhvMjdSVWVEN05oVVlkNmprLWpralpqbGdqUE8wdVFTcC1CckFxSG1TZUFUdGRoMERS?oc=5)
+
+---
 
 ### [حسام موافي يحذر من أعراض التهاب البنكرياس ويكشف أدق طرق التشخيص - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLNmY2WlViM0ZFUFVZa1dqeTIwMDFjRC1uM3FLcEpTWlk0NVNLdTQ2akNONmxpaVVFOFR0TVFza2VndFVfY2hDd2g5RnJvNVoyVHlSeTVR?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Rivastigmine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # أخبار عن Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivastigmine؟">
-يوجد حاليًا <strong>20 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (20)
+## أخبار ذات صلة (21)
 
 ### [إنجاز طبي بالغربية.. أول عملية لزراعة صمام الجلوكوما بمستشفى رمد طنطا - جريدة النهار المصرية](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5cTc0TzdYMElQd0Y3T0dfaDZpcFBoLTlmc19tVXpEWFd0ZW5PbWFEaXhyUGdfMlFLRXR3dmJRTTNoZ2dlTmo3Wmg5aHY?oc=5)
 
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">الصلة: “الجلوكوما” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
 
 المصدر: [جريدة النهار المصرية](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5cTc0TzdYMElQd0Y3T0dfaDZpcFBoLTlmc19tVXpEWFd0ZW5PbWFEaXhyUGdfMlFLRXR3dmJRTTNoZ2dlTmo3Wmg5aHY?oc=5)
+
+---
+
+### [تدريب السرعة الذهنية ورعاية الأحفاد يعززان الحماية ضد الخرف لدى كبار السن](https://news.google.com/rss/articles/CBMiREFVX3lxTE1GUHktbDRkZ3dXWUFBYVVrZk5QYlU5cU9rbkV2TlZhYkdjY29xdTZWVnUxSHVEVTVob2R0YWk0aEtBblFM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الخرف</span>
+
+<span class="news-basis">الصلة: “الخرف” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1GUHktbDRkZ3dXWUFBYVVrZk5QYlU5cU9rbkV2TlZhYkdjY29xdTZWVnUxSHVEVTVob2R0YWk0aEtBblFM?oc=5)
 
 ---
 

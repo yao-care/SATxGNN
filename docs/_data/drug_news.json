@@ -624,12 +624,12 @@
     {
       "url": "/news/budesonide/",
       "title": "أخبار عن Budesonide",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/buprenorphine/": [
@@ -911,12 +911,12 @@
     {
       "url": "/news/chlordiazepoxide/",
       "title": "أخبار عن Chlordiazepoxide",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 43
+      "count": 44
     }
   ],
   "/drugs/chloroquine/": [
@@ -969,12 +969,12 @@
     {
       "url": "/news/ciclesonide/",
       "title": "أخبار عن Ciclesonide",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/ciclosporin/": [
@@ -1820,7 +1820,7 @@
     {
       "url": "/news/epinephrine/",
       "title": "أخبار عن Epinephrine",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/obstructive-lung-disease/",
@@ -1830,7 +1830,7 @@
     {
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/anaphylaxis/",
@@ -1881,12 +1881,12 @@
     {
       "url": "/news/esketamine/",
       "title": "أخبار عن Esketamine",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -1992,17 +1992,17 @@
     {
       "url": "/news/famciclovir/",
       "title": "أخبار عن Famciclovir",
-      "count": 7
+      "count": 8
+    },
+    {
+      "url": "/news/chickenpox/",
+      "title": "أخبار عن جدري الماء (chickenpox)",
+      "count": 4
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "أخبار عن كوفيد طويل الأمد (sequela of covid-19)",
       "count": 4
-    },
-    {
-      "url": "/news/chickenpox/",
-      "title": "أخبار عن جدري الماء (chickenpox)",
-      "count": 3
     }
   ],
   "/drugs/felbinac/": [
@@ -2185,12 +2185,12 @@
     {
       "url": "/news/galantamine/",
       "title": "أخبار عن Galantamine",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "أخبار عن الزهايمر (alzheimer disease)",
-      "count": 5
+      "title": "أخبار عن الخرف (alzheimer disease)",
+      "count": 6
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
@@ -2563,7 +2563,7 @@
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2614,12 +2614,12 @@
     {
       "url": "/news/iohexol/",
       "title": "أخبار عن Iohexol",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 43
+      "count": 44
     }
   ],
   "/drugs/iopromide/": [
@@ -2802,12 +2802,12 @@
     {
       "url": "/news/lanadelumab/",
       "title": "أخبار عن Lanadelumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/pancreatitis/",
       "title": "أخبار عن التهاب البنكرياس (pancreatitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/ledipasvir/": [
@@ -2952,12 +2952,12 @@
     {
       "url": "/news/lorazepam/",
       "title": "أخبار عن Lorazepam",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -3155,12 +3155,12 @@
     {
       "url": "/news/midazolam/",
       "title": "أخبار عن Midazolam",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 43
+      "count": 44
     }
   ],
   "/drugs/midodrine/": [
@@ -3247,12 +3247,12 @@
     {
       "url": "/news/moclobemide/",
       "title": "أخبار عن Moclobemide",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -3494,7 +3494,7 @@
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3612,7 +3612,7 @@
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/depression/",
@@ -4141,7 +4141,7 @@
     {
       "url": "/news/rivastigmine/",
       "title": "أخبار عن Rivastigmine",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/glaucoma/",
@@ -4150,8 +4150,8 @@
     },
     {
       "url": "/news/alzheimer-disease/",
-      "title": "أخبار عن الزهايمر (alzheimer disease)",
-      "count": 5
+      "title": "أخبار عن الخرف (alzheimer disease)",
+      "count": 6
     }
   ],
   "/drugs/ropinirole/": [
@@ -4262,12 +4262,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "أخبار عن Salbutamol",
-      "count": 18
+      "count": 19
     },
     {
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/anaphylaxis/",
@@ -4636,12 +4636,12 @@
     {
       "url": "/news/theophylline/",
       "title": "أخبار عن Theophylline",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/thiopental/": [
@@ -4802,12 +4802,12 @@
     {
       "url": "/news/trifluoperazine/",
       "title": "أخبار عن Trifluoperazine",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 43
+      "count": 44
     },
     {
       "url": "/news/schizophrenia/",

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Carvedilol. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/carvedilol/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # أخبار عن Carvedilol

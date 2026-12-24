@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23T23:50:41.854096+00:00",
-  "count": 874,
+  "generated": "2026-12-24T06:26:25.915598+00:00",
+  "count": 881,
   "news": [
     {
       "id": "a42a38d1bc1d",
@@ -28,66 +28,25 @@
       ]
     },
     {
-      "id": "f3502d0a08c1",
-      "title": "قبل الأربعين.. أدوية الكوليسترول تقلل مخاطر أمراض القلب خلال 5 سنوات - العين الإخبارية",
-      "published": "2026-12-23T20:31:32+00:00",
+      "id": "bd89bf657408",
+      "title": "أمراض المرارة تتسبب في 82% من حالات التهاب البنكرياس بعسير",
+      "published": "2026-12-23T17:45:00+00:00",
       "sources": [
         {
-          "name": "العين الإخبارية",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9icHV1RTRQQXNyclltcDZ5ZDdiUnhYRWdINjJPdF9LTDhoMk9qY0tFWVV5aE5KRnFrLWdpX014WW1ZWk1keGtlX192ZWZNX29FdGNSeEVYb3lHRnFmWEhhWjRBWXNoNDZ5azNlMA?oc=5"
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBFNF9EaW85Vk95OVhvMjdSVWVEN05oVVlkNmprLWpralpqbGdqUE8wdVFTcC1CckFxSG1TZUFUdGRoMERS?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "heart disease",
-          "keyword": "أمراض القلب",
+          "name": "pancreatitis",
+          "keyword": "التهاب البنكرياس",
           "related_drugs": [
             {
-              "slug": "dihydralazine",
-              "name": "Dihydralazine",
-              "url": "/drugs/dihydralazine/"
-            },
-            {
-              "slug": "lisinopril",
-              "name": "Lisinopril",
-              "url": "/drugs/lisinopril/"
-            },
-            {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e2f95a063147",
-      "title": "صحة الفم والأسنان.. كيف يرتبط التهاب اللثة بمرض السكري وأمراض القلب؟ - Medi1 News",
-      "published": "2026-12-23T19:27:24+00:00",
-      "sources": [
-        {
-          "name": "Medi1 News",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiNmFHanhGNVJjTEJHVDVuaTFCUzNyTlhCMTZSdXhRaDhrQTVYTlYyamsxXzl5ejQzUjlUQVdpd2xpX2xzclduM3N4WmNLNGhMLVRTbHlkZ1FWTE9u?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
-          "related_drugs": []
-        },
-        {
-          "type": "indication",
-          "name": "gingivitis",
-          "keyword": "التهاب اللثة",
-          "related_drugs": [
-            {
-              "slug": "ampicillin",
-              "name": "Ampicillin",
-              "url": "/drugs/ampicillin/"
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
             }
           ]
         }
@@ -108,6 +67,25 @@
           "type": "indication",
           "name": "diabetes mellitus",
           "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e1b055e4c58d",
+      "title": "بعد تحذيرات البيئة بشأن أجواء الطقس- نصائح لمرضى الربو والجيوب الأنفية",
+      "published": "2026-12-23T13:44:00+00:00",
+      "sources": [
+        {
+          "name": "الكونسلتو",
+          "link": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxQbVVZQ0lVSG1yZ25PY05hc0ZzRm1kVWVkS2xPdVBtU3V2RGp6dHNkMjRPRDVSdFVXNDFtY3h2VjhYQ05zS1dWQTFVa3gzUlRjRFJsdENPWjVVa2tocjRyWlNUWHNrLU8tNU8tWnQ3MHlMSll2MW5HVGQyRDBkTjhlaEREb19NRkdDeEM0Y1l2WS1aM2FpUGxIYnc5Z2hHbkc0Yi11aWhNU1RDS0pPNHlqbE1HY0FTQ21nc29DcnBWbHZBZEh5Ymk3UmcwUlcwbWZfVXM5LXRzd3VVM2hwR2ladElTOTRxXzhMd3lyWTIySFMweHFNTFE1Ylk3c0RLMUJ5YUNkSDNJbC1FWEg2b3JPYlctTW11TjhFQmxyZWM0MXNjN0pnaXR4ZnVZWGpRTV9ISEpLS0JDSnI4ZWNuYlUzMFlJQ2ZxaFhJSjE0ZEJuSWEwc3RfeElRRnRDVVQ5eTAxcnh2X2tHWFl6LURJejhiRG1oM1ZSaFlzVWR0QzRMS3F3VkNYamhKOTJKQTRrTG03cl8yTDhkd0JJbTI2Mm9TZG9IUGxQQ2Q1cDFLMm9BSmQ5MElfRHVVNGQtcjBjWTdfODAzUGh4RmxKYy0tY2VUWVBaZnpMbHhIaGhMRkZzaDhndlJMaDJ0QTFuTzkzOUQyOWF0MEF4SzRyVVdkbEtOQzlqOF9XTnNNNjRnZTdRXzFIVTd0dzZiOFEwaE1GY1JCOVZCMlk1VnJNUkdMTkN3dHlPWDZwLUgyaWtveGxTRHJqc202UWg4eDl0LWI3YnNMWHB1TW05em1zLXhjeDlfTUk0TjZycVN2dEFrcW5n0gHzBEFVX3lxTE1icWdudjBDTkQtSnVUdTFNTEFodXdsOGZpX3NwanFpU3NaeHpyTU9FYzZRTDE5bkJjVkJRdl82SjFuakdlZkNwZmZ1N1llWi1pc1Q3LXYxWWxSbGE2M211ZHcwa0VScEV5bzJFX2hkVDVlamkyeU8zVHF0bDFXMFVXQ0xaUDl0QzREcWVUWEpmdWhqXzk0TEVrZ0NRd1J4cjBUVGI4UmxEZkhqd0hCR2FQNGw5OTVTVFJrY2pQTVBKMjNsMmdVeHRybXBVYmhRSmNsbF8zczlkRmZ0VF9JUnQ5ajhDOG8yN0RJc1Z6UUQ2b20yZU1lLUpnXzV3dm1JZ1FlYXJSbGt6bmxJX05GbVhPa1pFTXkyUXRpdi1Rd2gtQ0t0eUhHM09MYlVGVk9NdzJfd1VUQ3JrWk82UmhGblhoQnNiWGYyd3dNNy1rYjRfNGczR2o0R3VDWnZ0WHl2SFc5LWZDblZoaHRTdjA0cG1JaWFtMS1uU3VqQ3hqM3NLN2dnVWx0Sm5QYVZyNlNFam1HNkp1Z3JZcGRmU3p6NmpzT3c0UVhoOTlFdkt2NldSZHhKSzBaUVkxd0VZazhBdEREMUxDLThMUWQxbVNiMF9ITVl2QmdmNDVzSUNsQkFCeEEtd2dTNEV4M3NsVmVRZWVlSGVQbi1XLWU2YVpTR0JTQzE3bkVWQnNqMkdWblVBRmZyTUpFNzQzMVlpTEtjREt2d1U2S3lXYW9CUXY5YnFVck1wRmpzN1B0SmpjZVZfeFdJOXctNUM5RlpWcTdtdmhzODM3VExaNFpOT2FIdTIyQWFGcjB0SWhtV2pRSS0wQ2thUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "الربو",
           "related_drugs": []
         }
       ]
@@ -183,37 +161,40 @@
       ]
     },
     {
-      "id": "59ff033694f6",
-      "title": "دراسة: الضحك أفضل علاج لمرض الانسداد الرئوي المزمن - الشرق الأوسط",
-      "published": "2026-12-22T20:59:08+00:00",
+      "id": "f393606896ea",
+      "title": "تدريب السرعة الذهنية ورعاية الأحفاد يعززان الحماية ضد الخرف لدى كبار السن",
+      "published": "2026-12-23T07:25:00+00:00",
       "sources": [
         {
-          "name": "الشرق الأوسط",
-          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5"
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GUHktbDRkZ3dXWUFBYVVrZk5QYlU5cU9rbkV2TlZhYkdjY29xdTZWVnUxSHVEVTVob2R0YWk0aEtBblFM?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "الانسداد الرئوي",
-          "related_drugs": [
-            {
-              "slug": "adrenaline",
-              "name": "Adrenaline",
-              "url": "/drugs/adrenaline/"
-            },
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
-            }
-          ]
+          "name": "alzheimer disease",
+          "keyword": "الخرف",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "9c6b7576b2e8",
+      "title": "6 أسباب تفسر استمرار الكحة بعد البرد ومتى تصبح خطرة - بوابة مولانا",
+      "published": "2026-12-23T07:06:19+00:00",
+      "sources": [
+        {
+          "name": "بوابة مولانا",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xU05oZXRBNG5UWTZydWZsY2tlZ2ZpNHVLVjg0ZmZqMWE4RE12cklKbkotTGZ5enVPZ1lwSmpmOTRVXzNOd19fZ0tR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
         }
       ]
     },
@@ -356,95 +337,56 @@
       ]
     },
     {
-      "id": "5081c3cfea37",
-      "title": "الموجات فوق الصوتية تفتح طريقا جديدا لعلاج أمراض العين الوراثية - تليكسبريس",
-      "published": "2026-12-22T07:00:00+00:00",
+      "id": "7175a66d587e",
+      "title": "السعال بعد نزلات البرد.. متى يصبح علامة تستدعى القلق؟ - اليوم السابع",
+      "published": "2026-12-21T22:22:28+00:00",
       "sources": [
         {
-          "name": "Telexpresse",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KS05yUnltd3pVbFMwV3FQem5GUVdJTTg4OEVlTTVVSFFleXJ3TVpkeXpDSVpiVVJxR0NWWmxRbWRub2ltS0NoSGlLMNIBU0FVX3lxTFBwVExFandEeEdhMml6V3loU3QyT2EwLWdVRzJ1VU5tZVRrWkZndU5ycU1SWnR2YkhqV3RZYThBS1BOOHprXzFMZDZYV3E0NjlSc0dB?oc=5"
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOc0F6elYxbkhJX1FGNmVkdF9wU0FZaXZweVpEYm9iTWR1UGdhMGlGMmY5S0xRdFBmbkNFZXBmd0Nyal9SemRMU1p6aVdLNlBZUkZMSTBLNnlzZDkwNEZkbUJkNldMYjkyTjhRTXpLTjJOODRrYms4Uy04cEtSc1pNWDljNWYtSEp4SHZZNXctd196dEhBUFBCR2dHOWdjakpLWU12Yi1jR0tva1pPTDNYMXh4WTNWaGhMbjdkbTZDNTZjZkMzeFBKV1gydVFjckZ0eHZPLVE5VV9XMGIybjlJcUNRQ1l4OWxuMjZYUTM2NkZMR3dIelBtcjRnSVhDSEotajZ3UlRHSWpzU2ltWC0ydThDZjZxRk56SFFrRFR2WlVwVGdjeWFXejIzS0E0c2dwU2prNWlXYWFtYkNISDV1MURocGNTeXhHQkdHNGN6ZEVsQ3NVeHNrRFR5VGgwd0NDczNXbHVaNmZUdzBjNmNFelY1VlFmR0FJanNLMUc5OVNSQ1Nvcko3THhGSlhPaFA2aC16emFyQnRCLUJKcHdfenhPbHRqclRXZ2JGT1hhamI4NGRKS0HSAbADQVVfeXFMTVBpbjdYLXp0SVRDS0l5aVB6UUFneHN3SjUxSGlBa3p5bGpYcFNFTGh5enN5SnRKdGc3N3l2dVd2NWU1TkExYlBEMTU4S2xQZllrekNtLTFIV09uS0NkcXhGcXUwMlV0VG96Y1FTVW4yb0ZXX2ZOZDdpX3ItYnNmTDBCS3p5X01vc0FJOW1GZ2phdURocTRRQzZoOGxhcDc4Y010c0RQa2xwWGxwRGpRVWNDQ1Y2Q1NIMDhITW9vVTB4ZW5zclZtZnZWNC1LVW41ZzdZcWZxRDI2SmtQUk9nMXZoZjltQTdRaENsUmJ1dTVCN3R3enZUQzV1WkZxRzRILWRKRG5KZ2NOWi0wX0FJZG5zcU84dWxDTGRCMFFiTUI3U09wS0FBUHJJWUI1c3kzM0dvVWh2VjJzazZIYVpSWEM4RTB0NDJNT053dW1BTHZfR2lxMGkxZHZzcTF2aENZOTUyWTd3NnJRNFZoZDA2dmdnVF9Hc002aGgyay0yRUFVUUxTRlBpUy0xaVpJbjdaWmQ0XzZvRlp3OWFqS3hyeDBYQ3lCeE1rZG1uVkNzbDR6?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "eye disease",
-          "keyword": "أمراض العين",
+          "name": "anxiety",
+          "keyword": "القلق",
           "related_drugs": [
             {
-              "slug": "nepafenac",
-              "name": "Nepafenac",
-              "url": "/drugs/nepafenac/"
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
             }
           ]
+        },
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
         }
       ]
     },
     {
-      "id": "1d087f918952",
-      "title": "حقيقة مرض الانسداد الرئوي المزمن ووفاة الفنان محمد منير",
-      "published": "2026-12-21T16:54:04+00:00",
+      "id": "1b4b67c246ee",
+      "title": "دواء للربو يثير القلق.. كوابيس وأرق لدى الأطفال - طنجة 24 إعلام يتطور في عالم يتغير",
+      "published": "2026-12-21T16:22:31+00:00",
       "sources": [
         {
-          "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TMzJKbnZEYXBxc3BJRTl5aHhDNV9OMVZsR09vWnFMUXlEcW1nZkRoMmhTZmxTcmdmaEtkaTN5dm1GQTl0?oc=5"
+          "name": "طنجة 24 إعلام يتطور في عالم يتغير",
+          "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxOa3YxTG4zZlAxTVdrcE9ULVZzLU5iRTVxM1dWWll1ajVueUo1bVZ1UklURjFZb1NGSEFQblQwMUw4SDdJMDV1Q01uWlZuUEh3NjQyRTlSSlJKTGEwT3NnQkp2WC0tS0ZSTURxaDltUmNOdHF6ckRVeDExcnRqaFlHdE9ucW95QzlUUXk0Q29ManBPUDdRRktZNERZbjFObVo3OTY0dWNHaUJkVmNuT19CdFJLLWdQVWdITU9kT2FCWnoxUE1laTZQZWNPQi1Cblk0WktKUFdkOXhCbEYzZGpJOG1QLUgzTWEzSXlSR1hqVlVKV1czdDdtaFZScm9aa0xJWmMtcGxmb01IZzRvUEl1VTdUT0JHM2REZkRVQnVfamVuSEFsQzgwTGsweWZWMk54aW83dVlNc3E?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "الانسداد الرئوي",
+          "name": "anxiety",
+          "keyword": "القلق",
           "related_drugs": [
             {
-              "slug": "adrenaline",
-              "name": "Adrenaline",
-              "url": "/drugs/adrenaline/"
-            },
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "31288fa35851",
-      "title": "\"العلوم والتكنولوجيا\" تنظم فعالية توعوية حول الانسداد الرئوي المزمن - وكالة الانباء الاردنية",
-      "published": "2026-12-21T10:36:58+00:00",
-      "sources": [
-        {
-          "name": "وكالة الانباء الاردنية",
-          "link": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxQZFRaUzBnQWhWLUNJYkpHWmRSOURlRF9xNUlKblFhMjd6RGJGLVB5VEg0dVdyT1IzUURyUWN1S0NKajRXT0hEU2Y3eEUzWU1DOEowMHUwY2lkeFQ3SW5Sa2J1VDJhN1JPNE1Xbk5HQmhwSGxOZ3dTZTZYTlZJUG5qVmdQT1ZzejJxcm9iSlh4ZjZscmg1b3FaUVdWTk9nZ2o2MU12TXNMY2JyMVZ0Tkc5SmhQOW1McEw4SkhvSGpTTUtJUmpHbjh0cW94T2V0MGJuXzFWeTdFd2J1aExhOXBXR285MlFuaHZCTXRjaWpVMl9kNXV6bEM3TEhReG5kN1hmcUUwOUxweDNBQ0o5UnZSNmV4dzFKUTdRaWVpSzZqVFhXX1NTbnJPVUg5N0hEV3dFWThUYUxSQ0s0OTNUX25HV2JnTFh0dE5nNGNLaEFuT21GVE8yMGdYZV9oSmg2ZkM1MFlZWEJXNmxHR2M2a3ktUmhoMDJ4R0tOYnpQYmIzOU1wbDBjX3B5c3M5dEtVcEpYS1BJSTVaYWxwV1djLWJlZTZtZi15TEdURjJ2SVFFbEJiejhqSEM0WkVoU0lkdWc3WFQ0cE1oNjNELV9RNXFhZXBJSWZPZXdNYkVYcGQ0QktXWkI2MXBjMVg4WlNrUWUwWEh6TlRQaG1GUi1zWTFNbXBvN2hPVkRkSVN5QkZxaDRkclNHd3RJMGhOVDk2cm00VUQ5QjViS0VKdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "الانسداد الرئوي",
-          "related_drugs": [
-            {
-              "slug": "adrenaline",
-              "name": "Adrenaline",
-              "url": "/drugs/adrenaline/"
-            },
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
+              "slug": "iohexol",
+              "name": "Iohexol",
+              "url": "/drugs/iohexol/"
             }
           ]
         }
@@ -470,131 +412,44 @@
       ]
     },
     {
-      "id": "cec62448be34",
-      "title": "في الطقس البارد القارس، يواجه الأشخاص المصابون بمرض الانسداد الرئوي المزمن خطر الفشل التنفسي والوفاة.",
-      "published": "2026-12-21T02:01:44+00:00",
+      "id": "5d3a0ece183f",
+      "title": "حسام عبدالغفار: استمرار الكحة بعد البرد لا يعني استمرار العدوى",
+      "published": "2026-12-20T22:43:36+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzhmekxRU2lPbml6MTZvNHFNT3dzanhDVDVveS1McTNJMW9CcExSYThhS1gyRkE2RGZ4RVJ0OG5RZktoZmFUOEVRT29McWV3WmFIVGpZWERsanY3bDdTbHk2LU5GSUVNWk03dHpTb1YyNkNXZzM1U1pDdUZFZ1lOaXNkcW5tSUx5ZUZXRjUxaURwYl9OcHI3bThiUUZpNEFMaUt3NQ?oc=5"
+          "name": "Masrawy",
+          "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQeS04MUZ1S2hMRktSWW1OM2JmNl90c1ZQdWFINWZDODk1cFBBMDdlaEF6XzZPTFJNZ3czRjQyUWZNOFNVZ08xWi1ndmh5MEZGUHlRUUprOVZ4Q212ZFAxRlFYNDQyaENibEpmdXYzODBDVHgtMHdTbmV6cWdJaUc2Y0o0S1Y2SHZSWGQ0VWVOSlVWckt6aUt2b0tRMndwa1JFd1lNeDd4QWlWRkF2MVAtM2p4dHhwbkVwbE1FS0daU3p2RlRudFltYVZ0amVDbzg4Qm80NDdfQkFCaHVjNzZRU3VRMWJuWWZEUFdINWg2dGFsTlZ1MUZjazBWdWs0TnNFRU1jcU5hWWlHNG9Xc0llcng5cmZfSXVkZ3k4YlhSc0g0UWhrR0VYLUZJVzNaeDFfd3ZjeGVRNFR3VTgzSENObDBHMUdQSVo1M1hNNVlIUHhLWVRiQlFlazAwWDI5V1c1TkxhZkxCVTc2RVlxQVNYVHVranVEb0FWVzVoemlaVnM3WnBQZjV5ZEFzeGRnaTN1UnM5QzhRbGZNbDl6bDdmeU9MMF9PTnFCTHNOdUlNTVBUd3dIQk9uaHJadEoxa19rdlpEa0QyNzkxdV93RFBPZDN0MU51LVQwTlQyNWcyVlhsNlUtYUZPY0VsUDJCLWZXdHpxLUdOZHJaZUctU3J6ME16UWk3QklnbzZNYWVhZUNWU1FRSzkyQ1VTTExYWmRFZ1HSAacEQVVfeXFMTUVkS1RXMW5RZVVSb3Vyd1VSZGQ3Wlo3MHhqS21WX3BQTlJoamNCQkt3cHF4QnFfVFVYMHpCcXVqTTRtYkUtZFl5WXRydGIwR29MSHN0YWJkV3h0cTJKbm1EYXFsaUZXeVlrNE4tUnR6cHVhczZ4N3gtaGNHV05SUGZlN2JLclBOOUlKNmtfSGh2MVNCQ2VUV3lKYW1Qc0gzWHA4eURsRnZfUTUzdDRmRFhRQ0ZMU0w2S0FpS2tZWFUxZGVhSi1ZRmk4SFM3aGoyVjRNNUc5YVhOUlhldkp0cjFFaU54TFRFSkthT1Y0Q1BSTDFPZlljSWdsZEV0eW1HRzlZRVBkZHZWckotbUNZNlNXWWREc3E0OS1tNi1iR1BLdURQLUFUMUNyMS1ETWkxQTRaazZmbERPT0VHUTVEaUF2YXlEU2VvSGxsakdTNnQ0SzAtS2dBby1NcTJrNTZ2UTZndE9mSDhleW5tQU9IcmZwY090U3hZUmE5WHpGeE1ReThaM25vTngxZFd5WmFZNGJLVmR4Zl9PME9FSXI5UWh1djlYTUtlYWRlWGxBaUY1a1FLcUtyNWlYaFY5VWpUbUZzc1ZneXdSam9LMkxncXhGUjdMaHIwRTdDdVQ1TGpsd2NMVlJoSlB2WDB0b0FBWjRyOU9fNnNWNTg1QTR0eFp1b01fU0JGOFNVNFppOUZJVnVQRklRM1JmeEFqeU9zMXRuaWtIalU?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "الانسداد الرئوي",
-          "related_drugs": [
-            {
-              "slug": "adrenaline",
-              "name": "Adrenaline",
-              "url": "/drugs/adrenaline/"
-            },
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "respiratory failure",
-          "keyword": "الفشل التنفسي",
-          "related_drugs": [
-            {
-              "slug": "dorzolamide",
-              "name": "Dorzolamide",
-              "url": "/drugs/dorzolamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c3c80b6e4302",
-      "title": "دون الحقن التقليدي.. الموجات فوق الصوتية تفتح طريقاً جديداً لعلاج أمراض العين - الوكيل الإخباري",
-      "published": "2026-12-20T11:03:00+00:00",
-      "sources": [
-        {
-          "name": "الوكيل الإخباري",
-          "link": "https://news.google.com/rss/articles/CBMijAVBVV95cUxPdEVPMWJFbVdoM3ptMlZodFVOOG1ROEV2TzBGT2JJb3Vlc0lPTnNISXRocEtmWnNCMnc1THhRbnd3NXNvQ1Bwb3RaVTRMVjhaT084dHFEcHpxbHpiWkp6NEo3NmNRcUUxb2xYSUxBdTlybkN2ekR5SlRaakNDekZRTmJITkpkWEdQNEJXUzhFQWUxdVU3ZWRIRFY4X1gwckd5eXlMZlBWa3piMFdoVDMwcjV3bERIanlDTUZHSVVmZm5iRFBUMEJQVVZIakRVZnpCYVlxYmloclBPQjdlUG9EYndmQXByM09GU2pENHpLTV9IWEVJSEVaeUplZXRxQnkwb0NVVTFtblg4bXBIX2dhVEZZU3N2QkdKbFJFMUJTM01nZmwxTDlfLWNTa2tZVENNUy1WYmJwTVF5NmdsRmhkdEJ4M2pjMlI0bks4cW8zY1k4RW5teTFjTEpOV1ptc044UDBaWXRiLURBVVZaUE9NYWNDTXRkTldPb2hIVmdlLVMwc2pFMVZQaENuakFSRUREWmRxS3ZhTFN6Z0lBQVRTVmc2am5tMlJCbm92a1ZVdE1ieG9zeHkxRXVfRkFyYWhMQWthVmlVelgtYlpuXzltSW90U0hLQU55eW44Ym1fQVB5d19xWWtrdnVJOXJGM0FJaEpJWTYzOXBhc25yWWgxNWxBVFdDZlVYMWFMc29qSXJPbFdpeWItZUY1ZlNkMExiRmhSVXRDSnNJdTRJM0dSRV9uZUpobGd1T1V6S3JHenVWZHBWU1hweTRpUHZYZGpJYkZuUnRFWm9FcGhwMkNObWtVZlg5TGJibzB3Mm9iT3BnMWY5TWo3SWdNLW1WeHc5OElWQnJ2MXM3ZXRN0gGSBUFVX3lxTE1yTDFXX01OOEIxQVAwSkYyNHU0ajItRlphZ1hZc2c2V1ppc3dQVnZ0MnVKa2xqM3JhMDg1RkliaDUyeWEyUWdINHR3UFFvNXNOX0tDbzRTOXp4ZFRMZDByNHdHY1lkbEZwRmZjSGVOM0JKN2NlVS1sd3hneGwwYjhCSEgzOVpYZDF0andpR0szWlVYTWlrV3NjQTNUQXgtRWRxZFFpRUt0MTZKY2hGa2F5WUpPdHBvQ3ZIeUpVem1SazlNR0xpN1pqWk9WYWc2TFV4elJJM2FtSklsM2tnbnBkUngxaDFZYzBtdnQ1MW1oMjFtM0tfemI1OFVFeVVEOVRSX1lKU3Vrbi1vOVl2NGVPUDNSU3BrLTZ6UDczVkRXWEZkbXFPOHJEZlRHeHRlQnM3dHFyZzlNLS1WcllLMVVmTlhvS3BoZFpIa0VrRmRYQm1NYWI2TnZEeDdfeEJvNlZ3eDFZV2dZQ0RZS3liLUFaLWdEUmxQVHM4QTZPMldnT2ZPU1ZjR2tfMVhDMm1EbnJCYkY3U214WVdhVkFmQmViNkdCOGxKaGJEb1FfczNzSG1TaFU2elFoTjBLa3dESzdpY3B3ZkJSbHVfcTVnY1lyZUhuaTFMMTNmNWxIaDEtVHBxU29UblhyR2VqSTBxem5QenE1V3FuVTdFUmtsdU1HUEJjazQyTkpTU2V1cGVHYVhaS0p2Zl9RZ0tuMEh0TkJhMGtfZk1RZlplNlM5S0NKSzlVS1h2R1h1VnRZMW4xNlVWb1hpR1c3NFY3Q2lELTF1M0RQbUlkN29lX2ZHb3FGeWFrNlh0aWFVcDVSRldFbmNhaGsxOENKc3R1TDc2RFBHaGctNG9pUEZuMVZzclpBQnc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "أمراض العين",
-          "related_drugs": [
-            {
-              "slug": "nepafenac",
-              "name": "Nepafenac",
-              "url": "/drugs/nepafenac/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2bd1a23d9c03",
-      "title": "يقوم مستشفى تام مينه دوك العام بتحديث معلوماته حول التصوير التشخيصي وأمراض القلب والأوعية الدموية ومرض السكري.",
-      "published": "2026-12-19T15:39:11+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYnlrSmlxczlsY2hWLUlPc2VSZDJjcjducnJqeV8xRHNKWkM4LU1hTGVmSFc4QXJhX1VTZldhTk5vUUcyZTd4QWxUSG1JVlF4X19JNmxZdkQ5dmkwZGNCeGp5S0MtYzNpSGlpNkdVQjY5WEx3eW5jM2ptNkswbW52bW1Jb1FzUmlmaFVnQnE4Q0JBTzJMeVdZYXpvUFp1b0l0REc4UEpvdHdhTUVuTm9EV2hFSmpSRHlUVmFqbW81TnBuTkFvU2puRg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "السكري",
+          "name": "common cold",
+          "keyword": "البرد",
           "related_drugs": []
         }
       ]
     },
     {
-      "id": "0440b386ae1c",
-      "title": "مرض العصبون الحركي",
-      "published": "2026-12-18T06:02:57+00:00",
+      "id": "c299a9bc0207",
+      "title": "يقوم مركز مكافحة الأمراض والوقاية منها بمراقبة جهود الوقاية من جدري الماء ومكافحته في مدرسة هوانغ تونغ الابتدائية والثانوية.",
+      "published": "2026-12-20T08:00:00+00:00",
       "sources": [
         {
-          "name": "www.almaghribtoday.net",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzV6MDZqUGZUaUMtNHNJMXBQRFlpbjZsWkJ4MEthbjhEMU0zRnJUNDhNQ0Z1VlA2cHY3NW91OUdYYWRWRzNaRXBseFN5czdjLXNXN3gzQ2dLTlJRSmF1ZFpQQ05jczVxM1FPeC1kbXltYjZfLTM1TnZHaWJLU3liQzFBX1hNY01EV1ZJVm9yZlA3d2lKcG9nU0RHOHR5QmR6ZTkyS0lKLVBMZVRrTS1OZ1BkQUJIYXJ5SHVrVi1FSzI0dHIxNk9YUm9UdkZhNG5fMFFSTXpfbU8?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMU5yNkhCbWFadTdGaU5xaWRpel9feEExUUViRUFoUm43SGpiN2FZMlZrdE1FVTZUc1p2czd0NmxYdUZ2VUVuNGNrMU1Mb2tOX0ZVYlppS05Gc0RaaURaa25XYko2NE96UUZiMFB2OGQzTjRZakY3QXB2N2JoYUc1MWhyZjMwSGJXMW9JR1BsVF9lNUhCdG5TY1JxSGh2aVZkS0FZR2JWT1JBdlkxR2xXckpxRC1UMlFaUXVSN3d0Ri1DVllacTR2LWhFMHRTaTZiMWZF?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "amyotrophic lateral sclerosis",
-          "keyword": "مرض العصبون الحركي",
+          "name": "chickenpox",
+          "keyword": "جدري الماء",
           "related_drugs": [
             {
-              "slug": "avatrombopag",
-              "name": "Avatrombopag",
-              "url": "/drugs/avatrombopag/"
-            },
-            {
-              "slug": "cabozantinib",
-              "name": "Cabozantinib",
-              "url": "/drugs/cabozantinib/"
-            },
-            {
-              "slug": "cobimetinib",
-              "name": "Cobimetinib",
-              "url": "/drugs/cobimetinib/"
-            },
-            {
-              "slug": "erdafitinib",
-              "name": "Erdafitinib",
-              "url": "/drugs/erdafitinib/"
+              "slug": "famciclovir",
+              "name": "Famciclovir",
+              "url": "/drugs/famciclovir/"
             }
           ]
         }
@@ -733,6 +588,333 @@
               "slug": "vinorelbine",
               "name": "Vinorelbine",
               "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f3502d0a08c1",
+      "title": "قبل الأربعين.. أدوية الكوليسترول تقلل مخاطر أمراض القلب خلال 5 سنوات - العين الإخبارية",
+      "published": "2026-12-23T20:31:32+00:00",
+      "sources": [
+        {
+          "name": "العين الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9icHV1RTRQQXNyclltcDZ5ZDdiUnhYRWdINjJPdF9LTDhoMk9qY0tFWVV5aE5KRnFrLWdpX014WW1ZWk1keGtlX192ZWZNX29FdGNSeEVYb3lHRnFmWEhhWjRBWXNoNDZ5azNlMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "أمراض القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2f95a063147",
+      "title": "صحة الفم والأسنان.. كيف يرتبط التهاب اللثة بمرض السكري وأمراض القلب؟ - Medi1 News",
+      "published": "2026-12-23T19:27:24+00:00",
+      "sources": [
+        {
+          "name": "Medi1 News",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiNmFHanhGNVJjTEJHVDVuaTFCUzNyTlhCMTZSdXhRaDhrQTVYTlYyamsxXzl5ejQzUjlUQVdpd2xpX2xzclduM3N4WmNLNGhMLVRTbHlkZ1FWTE9u?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "gingivitis",
+          "keyword": "التهاب اللثة",
+          "related_drugs": [
+            {
+              "slug": "ampicillin",
+              "name": "Ampicillin",
+              "url": "/drugs/ampicillin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59ff033694f6",
+      "title": "دراسة: الضحك أفضل علاج لمرض الانسداد الرئوي المزمن - الشرق الأوسط",
+      "published": "2026-12-22T20:59:08+00:00",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5081c3cfea37",
+      "title": "الموجات فوق الصوتية تفتح طريقا جديدا لعلاج أمراض العين الوراثية - تليكسبريس",
+      "published": "2026-12-22T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Telexpresse",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KS05yUnltd3pVbFMwV3FQem5GUVdJTTg4OEVlTTVVSFFleXJ3TVpkeXpDSVpiVVJxR0NWWmxRbWRub2ltS0NoSGlLMNIBU0FVX3lxTFBwVExFandEeEdhMml6V3loU3QyT2EwLWdVRzJ1VU5tZVRrWkZndU5ycU1SWnR2YkhqV3RZYThBS1BOOHprXzFMZDZYV3E0NjlSc0dB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "أمراض العين",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1d087f918952",
+      "title": "حقيقة مرض الانسداد الرئوي المزمن ووفاة الفنان محمد منير",
+      "published": "2026-12-21T16:54:04+00:00",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TMzJKbnZEYXBxc3BJRTl5aHhDNV9OMVZsR09vWnFMUXlEcW1nZkRoMmhTZmxTcmdmaEtkaTN5dm1GQTl0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "31288fa35851",
+      "title": "\"العلوم والتكنولوجيا\" تنظم فعالية توعوية حول الانسداد الرئوي المزمن - وكالة الانباء الاردنية",
+      "published": "2026-12-21T10:36:58+00:00",
+      "sources": [
+        {
+          "name": "وكالة الانباء الاردنية",
+          "link": "https://news.google.com/rss/articles/CBMiqgRBVV95cUxQZFRaUzBnQWhWLUNJYkpHWmRSOURlRF9xNUlKblFhMjd6RGJGLVB5VEg0dVdyT1IzUURyUWN1S0NKajRXT0hEU2Y3eEUzWU1DOEowMHUwY2lkeFQ3SW5Sa2J1VDJhN1JPNE1Xbk5HQmhwSGxOZ3dTZTZYTlZJUG5qVmdQT1ZzejJxcm9iSlh4ZjZscmg1b3FaUVdWTk9nZ2o2MU12TXNMY2JyMVZ0Tkc5SmhQOW1McEw4SkhvSGpTTUtJUmpHbjh0cW94T2V0MGJuXzFWeTdFd2J1aExhOXBXR285MlFuaHZCTXRjaWpVMl9kNXV6bEM3TEhReG5kN1hmcUUwOUxweDNBQ0o5UnZSNmV4dzFKUTdRaWVpSzZqVFhXX1NTbnJPVUg5N0hEV3dFWThUYUxSQ0s0OTNUX25HV2JnTFh0dE5nNGNLaEFuT21GVE8yMGdYZV9oSmg2ZkM1MFlZWEJXNmxHR2M2a3ktUmhoMDJ4R0tOYnpQYmIzOU1wbDBjX3B5c3M5dEtVcEpYS1BJSTVaYWxwV1djLWJlZTZtZi15TEdURjJ2SVFFbEJiejhqSEM0WkVoU0lkdWc3WFQ0cE1oNjNELV9RNXFhZXBJSWZPZXdNYkVYcGQ0QktXWkI2MXBjMVg4WlNrUWUwWEh6TlRQaG1GUi1zWTFNbXBvN2hPVkRkSVN5QkZxaDRkclNHd3RJMGhOVDk2cm00VUQ5QjViS0VKdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cec62448be34",
+      "title": "في الطقس البارد القارس، يواجه الأشخاص المصابون بمرض الانسداد الرئوي المزمن خطر الفشل التنفسي والوفاة.",
+      "published": "2026-12-21T02:01:44+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzhmekxRU2lPbml6MTZvNHFNT3dzanhDVDVveS1McTNJMW9CcExSYThhS1gyRkE2RGZ4RVJ0OG5RZktoZmFUOEVRT29McWV3WmFIVGpZWERsanY3bDdTbHk2LU5GSUVNWk03dHpTb1YyNkNXZzM1U1pDdUZFZ1lOaXNkcW5tSUx5ZUZXRjUxaURwYl9OcHI3bThiUUZpNEFMaUt3NQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "respiratory failure",
+          "keyword": "الفشل التنفسي",
+          "related_drugs": [
+            {
+              "slug": "dorzolamide",
+              "name": "Dorzolamide",
+              "url": "/drugs/dorzolamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c3c80b6e4302",
+      "title": "دون الحقن التقليدي.. الموجات فوق الصوتية تفتح طريقاً جديداً لعلاج أمراض العين - الوكيل الإخباري",
+      "published": "2026-12-20T11:03:00+00:00",
+      "sources": [
+        {
+          "name": "الوكيل الإخباري",
+          "link": "https://news.google.com/rss/articles/CBMijAVBVV95cUxPdEVPMWJFbVdoM3ptMlZodFVOOG1ROEV2TzBGT2JJb3Vlc0lPTnNISXRocEtmWnNCMnc1THhRbnd3NXNvQ1Bwb3RaVTRMVjhaT084dHFEcHpxbHpiWkp6NEo3NmNRcUUxb2xYSUxBdTlybkN2ekR5SlRaakNDekZRTmJITkpkWEdQNEJXUzhFQWUxdVU3ZWRIRFY4X1gwckd5eXlMZlBWa3piMFdoVDMwcjV3bERIanlDTUZHSVVmZm5iRFBUMEJQVVZIakRVZnpCYVlxYmloclBPQjdlUG9EYndmQXByM09GU2pENHpLTV9IWEVJSEVaeUplZXRxQnkwb0NVVTFtblg4bXBIX2dhVEZZU3N2QkdKbFJFMUJTM01nZmwxTDlfLWNTa2tZVENNUy1WYmJwTVF5NmdsRmhkdEJ4M2pjMlI0bks4cW8zY1k4RW5teTFjTEpOV1ptc044UDBaWXRiLURBVVZaUE9NYWNDTXRkTldPb2hIVmdlLVMwc2pFMVZQaENuakFSRUREWmRxS3ZhTFN6Z0lBQVRTVmc2am5tMlJCbm92a1ZVdE1ieG9zeHkxRXVfRkFyYWhMQWthVmlVelgtYlpuXzltSW90U0hLQU55eW44Ym1fQVB5d19xWWtrdnVJOXJGM0FJaEpJWTYzOXBhc25yWWgxNWxBVFdDZlVYMWFMc29qSXJPbFdpeWItZUY1ZlNkMExiRmhSVXRDSnNJdTRJM0dSRV9uZUpobGd1T1V6S3JHenVWZHBWU1hweTRpUHZYZGpJYkZuUnRFWm9FcGhwMkNObWtVZlg5TGJibzB3Mm9iT3BnMWY5TWo3SWdNLW1WeHc5OElWQnJ2MXM3ZXRN0gGSBUFVX3lxTE1yTDFXX01OOEIxQVAwSkYyNHU0ajItRlphZ1hZc2c2V1ppc3dQVnZ0MnVKa2xqM3JhMDg1RkliaDUyeWEyUWdINHR3UFFvNXNOX0tDbzRTOXp4ZFRMZDByNHdHY1lkbEZwRmZjSGVOM0JKN2NlVS1sd3hneGwwYjhCSEgzOVpYZDF0andpR0szWlVYTWlrV3NjQTNUQXgtRWRxZFFpRUt0MTZKY2hGa2F5WUpPdHBvQ3ZIeUpVem1SazlNR0xpN1pqWk9WYWc2TFV4elJJM2FtSklsM2tnbnBkUngxaDFZYzBtdnQ1MW1oMjFtM0tfemI1OFVFeVVEOVRSX1lKU3Vrbi1vOVl2NGVPUDNSU3BrLTZ6UDczVkRXWEZkbXFPOHJEZlRHeHRlQnM3dHFyZzlNLS1WcllLMVVmTlhvS3BoZFpIa0VrRmRYQm1NYWI2TnZEeDdfeEJvNlZ3eDFZV2dZQ0RZS3liLUFaLWdEUmxQVHM4QTZPMldnT2ZPU1ZjR2tfMVhDMm1EbnJCYkY3U214WVdhVkFmQmViNkdCOGxKaGJEb1FfczNzSG1TaFU2elFoTjBLa3dESzdpY3B3ZkJSbHVfcTVnY1lyZUhuaTFMMTNmNWxIaDEtVHBxU29UblhyR2VqSTBxem5QenE1V3FuVTdFUmtsdU1HUEJjazQyTkpTU2V1cGVHYVhaS0p2Zl9RZ0tuMEh0TkJhMGtfZk1RZlplNlM5S0NKSzlVS1h2R1h1VnRZMW4xNlVWb1hpR1c3NFY3Q2lELTF1M0RQbUlkN29lX2ZHb3FGeWFrNlh0aWFVcDVSRldFbmNhaGsxOENKc3R1TDc2RFBHaGctNG9pUEZuMVZzclpBQnc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "أمراض العين",
+          "related_drugs": [
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2bd1a23d9c03",
+      "title": "يقوم مستشفى تام مينه دوك العام بتحديث معلوماته حول التصوير التشخيصي وأمراض القلب والأوعية الدموية ومرض السكري.",
+      "published": "2026-12-19T15:39:11+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYnlrSmlxczlsY2hWLUlPc2VSZDJjcjducnJqeV8xRHNKWkM4LU1hTGVmSFc4QXJhX1VTZldhTk5vUUcyZTd4QWxUSG1JVlF4X19JNmxZdkQ5dmkwZGNCeGp5S0MtYzNpSGlpNkdVQjY5WEx3eW5jM2ptNkswbW52bW1Jb1FzUmlmaFVnQnE4Q0JBTzJMeVdZYXpvUFp1b0l0REc4UEpvdHdhTUVuTm9EV2hFSmpSRHlUVmFqbW81TnBuTkFvU2puRg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "السكري",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0440b386ae1c",
+      "title": "مرض العصبون الحركي",
+      "published": "2026-12-18T06:02:57+00:00",
+      "sources": [
+        {
+          "name": "www.almaghribtoday.net",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzV6MDZqUGZUaUMtNHNJMXBQRFlpbjZsWkJ4MEthbjhEMU0zRnJUNDhNQ0Z1VlA2cHY3NW91OUdYYWRWRzNaRXBseFN5czdjLXNXN3gzQ2dLTlJRSmF1ZFpQQ05jczVxM1FPeC1kbXltYjZfLTM1TnZHaWJLU3liQzFBX1hNY01EV1ZJVm9yZlA3d2lKcG9nU0RHOHR5QmR6ZTkyS0lKLVBMZVRrTS1OZ1BkQUJIYXJ5SHVrVi1FSzI0dHIxNk9YUm9UdkZhNG5fMFFSTXpfbU8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "amyotrophic lateral sclerosis",
+          "keyword": "مرض العصبون الحركي",
+          "related_drugs": [
+            {
+              "slug": "avatrombopag",
+              "name": "Avatrombopag",
+              "url": "/drugs/avatrombopag/"
+            },
+            {
+              "slug": "cabozantinib",
+              "name": "Cabozantinib",
+              "url": "/drugs/cabozantinib/"
+            },
+            {
+              "slug": "cobimetinib",
+              "name": "Cobimetinib",
+              "url": "/drugs/cobimetinib/"
+            },
+            {
+              "slug": "erdafitinib",
+              "name": "Erdafitinib",
+              "url": "/drugs/erdafitinib/"
             }
           ]
         }
@@ -9484,37 +9666,6 @@
               "url": "/drugs/iohexol/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "7175a66d587e",
-      "title": "السعال بعد نزلات البرد.. متى يصبح علامة تستدعى القلق؟ - اليوم السابع",
-      "published": "2026-12-21T22:00:00+00:00",
-      "sources": [
-        {
-          "name": "اليوم السابع",
-          "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOc0F6elYxbkhJX1FGNmVkdF9wU0FZaXZweVpEYm9iTWR1UGdhMGlGMmY5S0xRdFBmbkNFZXBmd0Nyal9SemRMU1p6aVdLNlBZUkZMSTBLNnlzZDkwNEZkbUJkNldMYjkyTjhRTXpLTjJOODRrYms4Uy04cEtSc1pNWDljNWYtSEp4SHZZNXctd196dEhBUFBCR2dHOWdjakpLWU12Yi1jR0tva1pPTDNYMXh4WTNWaGhMbjdkbTZDNTZjZkMzeFBKV1gydVFjckZ0eHZPLVE5VV9XMGIybjlJcUNRQ1l4OWxuMjZYUTM2NkZMR3dIelBtcjRnSVhDSEotajZ3UlRHSWpzU2ltWC0ydThDZjZxRk56SFFrRFR2WlVwVGdjeWFXejIzS0E0c2dwU2prNWlXYWFtYkNISDV1MURocGNTeXhHQkdHNGN6ZEVsQ3NVeHNrRFR5VGgwd0NDczNXbHVaNmZUdzBjNmNFelY1VlFmR0FJanNLMUc5OVNSQ1Nvcko3THhGSlhPaFA2aC16emFyQnRCLUJKcHdfenhPbHRqclRXZ2JGT1hhamI4NGRKS0HSAbADQVVfeXFMTVBpbjdYLXp0SVRDS0l5aVB6UUFneHN3SjUxSGlBa3p5bGpYcFNFTGh5enN5SnRKdGc3N3l2dVd2NWU1TkExYlBEMTU4S2xQZllrekNtLTFIV09uS0NkcXhGcXUwMlV0VG96Y1FTVW4yb0ZXX2ZOZDdpX3ItYnNmTDBCS3p5X01vc0FJOW1GZ2phdURocTRRQzZoOGxhcDc4Y010c0RQa2xwWGxwRGpRVWNDQ1Y2Q1NIMDhITW9vVTB4ZW5zclZtZnZWNC1LVW41ZzdZcWZxRDI2SmtQUk9nMXZoZjltQTdRaENsUmJ1dTVCN3R3enZUQzV1WkZxRzRILWRKRG5KZ2NOWi0wX0FJZG5zcU84dWxDTGRCMFFiTUI3U09wS0FBUHJJWUI1c3kzM0dvVWh2VjJzazZIYVpSWEM4RTB0NDJNT053dW1BTHZfR2lxMGkxZHZzcTF2aENZOTUyWTd3NnJRNFZoZDA2dmdnVF9Hc002aGgyay0yRUFVUUxTRlBpUy0xaVpJbjdaWmQ0XzZvRlp3OWFqS3hyeDBYQ3lCeE1rZG1uVkNzbDR6?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anxiety",
-          "keyword": "القلق",
-          "related_drugs": [
-            {
-              "slug": "iohexol",
-              "name": "Iohexol",
-              "url": "/drugs/iohexol/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "البرد",
-          "related_drugs": []
         }
       ]
     },

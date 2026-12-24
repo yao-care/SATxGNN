@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Esketamine. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # أخبار عن Esketamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Esketamine؟">
-يوجد حاليًا <strong>43 خبرًا</strong> عن <strong>Esketamine</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>44 خبرًا</strong> عن <strong>Esketamine</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (43)
+## أخبار ذات صلة (44)
 
 ### [470 مليون شخص حول العالم يعانون اضطرابات القلق وسط مؤشّرات مقلقة في العراق](https://news.google.com/rss/articles/CBMi5wJBVV95cUxPTGtEVkQ1NUF3ZGFMalFHcXRpYTlPcWczcVBoeE4zcUJsdWtERmczUmFSRkRCSnFzdG4yMEZTRXgzSHZuR1BycHhWY1dvcm41UE1LNHFpSlVDb1A0NG80Ul8xQTl4OG8xa1FTWUQzekdvbEhpUmJBRElrUG9NU0VrRHZOenl1NUwxNEFXbkhTRUFROTVPQVFCTFl4djBoX1JaTDNhSmpzRUx4ZXB5SW1hT3B5SkdQNXBZdVZlczZ5TTdRMllNNGpPczY0TW5RMWxJUXB5TU1ST3VBWDAtUTVFR3NtazhWcDF2aERab1Q5MW9TTEdEQ1RKU0F3WHc5TW00NEYwV2ZRUklDT3J4WDVHVWE5WFVWNU1zVXlfaHZ3UlFPdDdVLVp5YkppSWlqYmtvVGltcEViMFItWDV5dlpnOFJMR2lkMHBfYkJqeFJ6ZTNOaU9Ldm41OEY1Q3Z5cFZkYXJzaGZzQQ?oc=5)
 
@@ -83,6 +83,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiuAVBVV95cUxPaW12SWs1YlhZLXEwekMxSXBIX19rUXlIbnYxUExXdWpHbzVzQThfUjhOOU1OcEtnLXcxWVBsUlAxeGxLZU5vcEkzcjRjR01iSURPTDdheGplekE4YVF4dDNvZG1ycmJLcWpFQ2FiWG5VVFhWOEJOd1ZIZXhTOUNiT1pYVHNWbXlDOE5tbTk5S0h5b190U3BpdjVESjBPczYwNEY1ZTBDX0JfdmtTN0Q3cmtTc0hydERkeHZSTHV5ZTdwSjNvYWZxdnR5SVlQQzQ2Sm9fR0t0eEpzc3hJU0VsVVpmT3IzSVR0MzBnWjZ1YjJHem9sZXNmbllNS1M4bnRGUmhGOTZhTzJzUktWVndxT2ppRkhfc29icjVfb2c1VDhpQW1Tb0lKY0dMeTExTllrSXhhRWpsU2FRT2pPRkRqMExOT1RPVVVCMFptemZncXNoc2ZIbmxFeVo4QkF0TEE2NDdCNTNIOVNWZE5mX0tsMHYzQXBVVnF2MVVmUjZFdFAwcUJQVy1vVEtDLXRobEgtZmxabHlONzlzSTlKZXNIWmdHR2JiSHczQU45ZUpkSm02cEU2RENXTGlWS0lGakJlX1B1R1FkQk9PUnpQWi1vSFJlanY5ZGJ6NUtWMDlhTzZIZTlzNWdmUEJjdlctZFJrR0dZdTJ4STBvMVdVYUtPdXBhMUNxbWtjVU9QOFpUVWN5cVMzRV9FQnRJRE9TOHVLNER6bEJHR2F0TWJxOTM1eW5FekNwSHJSR296UHBROVhUcjh0UElDMlV5TkZhaFhZaE5LcnlpeV9EWTB0dEdSRGVON2tYbzVqOGxoSFh4R2RyNnlTM1hzemZoTkpIWktNa3E3NkhSTTdyX3p4SHQ0RWhUc2JWeG9LaGE5VmRyUnctMS1ZQURGaHBwMXlVVC14eGhibUNZeEk?oc=5)
+
+---
+
+### [دواء للربو يثير القلق.. كوابيس وأرق لدى الأطفال - طنجة 24 إعلام يتطور في عالم يتغير](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOa3YxTG4zZlAxTVdrcE9ULVZzLU5iRTVxM1dWWll1ajVueUo1bVZ1UklURjFZb1NGSEFQblQwMUw4SDdJMDV1Q01uWlZuUEh3NjQyRTlSSlJKTGEwT3NnQkp2WC0tS0ZSTURxaDltUmNOdHF6ckRVeDExcnRqaFlHdE9ucW95QzlUUXk0Q29ManBPUDdRRktZNERZbjFObVo3OTY0dWNHaUJkVmNuT19CdFJLLWdQVWdITU9kT2FCWnoxUE1laTZQZWNPQi1Cblk0WktKUFdkOXhCbEYzZGpJOG1QLUgzTWEzSXlSR1hqVlVKV1czdDdtaFZScm9aa0xJWmMtcGxmb01IZzRvUEl1VTdUT0JHM2REZkRVQnVfamVuSEFsQzgwTGsweWZWMk54aW83dVlNc3E?oc=5)
+
+2026-12-21 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [طنجة 24 إعلام يتطور في عالم يتغير](https://news.google.com/rss/articles/CBMiuAJBVV95cUxOa3YxTG4zZlAxTVdrcE9ULVZzLU5iRTVxM1dWWll1ajVueUo1bVZ1UklURjFZb1NGSEFQblQwMUw4SDdJMDV1Q01uWlZuUEh3NjQyRTlSSlJKTGEwT3NnQkp2WC0tS0ZSTURxaDltUmNOdHF6ckRVeDExcnRqaFlHdE9ucW95QzlUUXk0Q29ManBPUDdRRktZNERZbjFObVo3OTY0dWNHaUJkVmNuT19CdFJLLWdQVWdITU9kT2FCWnoxUE1laTZQZWNPQi1Cblk0WktKUFdkOXhCbEYzZGpJOG1QLUgzTWEzSXlSR1hqVlVKV1czdDdtaFZScm9aa0xJWmMtcGxmb01IZzRvUEl1VTdUT0JHM2REZkRVQnVfamVuSEFsQzgwTGsweWZWMk54aW83dVlNc3E?oc=5)
 
 ---
 
