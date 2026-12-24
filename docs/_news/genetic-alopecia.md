@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الصلع الوراثي (genetic alopecia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الصلع الوراثي (genetic alopecia). 6 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الصلع الوراثي (genetic alopecia). 7 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/genetic-alopecia/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن الصلع الوراثي (genetic alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الصلع الوراثي (genetic alopecia)؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>الصلع الوراثي (genetic alopecia)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>الصلع الوراثي (genetic alopecia)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [عاصم فرج يحذر من تأخر علاج الصلع الوراثي لدى السيدات ويكشف أسباب تساقط الشعر بعد الولادة - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaUZDbncwQy1HR29VSDZRYU1HRXdaV01jMEhack1xZHNPVEg5LVNxcERiX3c0dWVSU0RlODhia2hiZ1J1YmtyZmpzNktOVTRraGhsdUIzd2hsWFptc0dJ?oc=5)
+
+2026-12-22
+
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaUZDbncwQy1HR29VSDZRYU1HRXdaV01jMEhack1xZHNPVEg5LVNxcERiX3c0dWVSU0RlODhia2hiZ1J1YmtyZmpzNktOVTRraGhsdUIzd2hsWFptc0dJ?oc=5)
+
+---
 
 ### [علاج الصلع الوراثي.. حبوب جديدة تحقق نتائج واعدة (إنفوجراف) - شبكة رؤية الإخبارية](https://news.google.com/rss/articles/CBMixAJBVV95cUxNa0x0ODFGRGx2VzFmSGpmU0lUb2dmUG4wY1hGT003NlRHSGFqTTNtY1ZHeTFVcy1IV1VVV1dVRHk1eTlhazV6RXdsb3JCUHc2QUZrVGN1cmgtMHhGMUU4N0hscTJOWFJfYkNBcGR2MGoxeUlLVTZITVJfQXpXeDJvRGpUdWlneDhhU0lQbGlObVhYOWp5cnJuQ3ZSWmZBaENIUkItNXY4Nk5hQlFBc3lSclY4Y1BudzFaTmZUejAtQndJMW9JMkVuWG1CMWlxVkhqYlFjZDkyUDhia0x2bGR2Nk9qMVk0VVdoY2RmclpYal9TWVdhSmxqZjBDUmVBQXEwUG12RzJETE9DV3dGOEQtRy0zSzFic3gzRVcyQmRyaDA3LXMwN0VSZ0VJZm5OR05IcU9NQVhLM2JlN0IwVXhCWE5KY1o?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن التهاب المفاصل (arthritis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التهاب المفاصل (arthritis). 8 خبرًا، 15 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التهاب المفاصل (arthritis). 9 خبرًا، 15 من الأدوية ذات الصلة."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن التهاب المفاصل (arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التهاب المفاصل (arthritis)؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>التهاب المفاصل (arthritis)</strong> و15 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>التهاب المفاصل (arthritis)</strong> و15 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -43,13 +43,21 @@ last_modified_at: 2026-12-19
 </ul>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (9)
 
 ### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
 
 2026-12-19
 
 المصدر: [Howl.link](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
+
+---
+
+### [ابتكار طبي يفتح آفاقاً جديدة لعلاج التهاب المفاصل - أخبار 24](https://news.google.com/rss/articles/CBMiqwNBVV95cUxNS3NzR2VEOFBWWGdMajByOXNiT3NiNF9PaTZtQkhxV0E5OGJDUllndWFfeUZHc2J5Tkt6ZDNYZUFCVTlwUGg2VUxJWTEyYk1hT0kyU2xLUGxkVi1YeDlqVUtSeVlTZHl3UzR3Y3Q1YXljcnF4ZHk0NW5BTzNSenRQa2M4WFdydnRKYk5mZ0tPWHNfWW1Sak1uZ1F5ZFJrSGpoaUtJVllWUlI0UndPNEg2b1FISWU5bDJoZ20wR1RYcFFvZzR1VlVYUGQyMWJPVVl6NzUzc2ZkSjhUd2h6djVEdXZ1d01MNVBzMmRwVEFlWmhxQUcxcFhTaGRCWW1FUEdjdnZMeFZ0S1FsVVl2UzRnQTFadC00Tkl4Ti13bjVfWjZoNUhDcjBuZmNSRUJoNkh0LUZsWllaM0RzZ0NrVTl1RmYxeUVyN1ZQcld4aEdqQy00dWN2Y191MVlVZ3ZUNkNMbFRiRFRFQU1CVDRlWU5rYUZqWFZJTF9Lc1RwRHpUVWxGVjVBQlpFa1dNU1pZaTJORVhVOXA3QVl2LUNDRDVFUGNvY0J6QkNPeUxR?oc=5)
+
+2026-12-19
+
+المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMiqwNBVV95cUxNS3NzR2VEOFBWWGdMajByOXNiT3NiNF9PaTZtQkhxV0E5OGJDUllndWFfeUZHc2J5Tkt6ZDNYZUFCVTlwUGg2VUxJWTEyYk1hT0kyU2xLUGxkVi1YeDlqVUtSeVlTZHl3UzR3Y3Q1YXljcnF4ZHk0NW5BTzNSenRQa2M4WFdydnRKYk5mZ0tPWHNfWW1Sak1uZ1F5ZFJrSGpoaUtJVllWUlI0UndPNEg2b1FISWU5bDJoZ20wR1RYcFFvZzR1VlVYUGQyMWJPVVl6NzUzc2ZkSjhUd2h6djVEdXZ1d01MNVBzMmRwVEFlWmhxQUcxcFhTaGRCWW1FUEdjdnZMeFZ0S1FsVVl2UzRnQTFadC00Tkl4Ti13bjVfWjZoNUhDcjBuZmNSRUJoNkh0LUZsWllaM0RzZ0NrVTl1RmYxeUVyN1ZQcld4aEdqQy00dWN2Y191MVlVZ3ZUNkNMbFRiRFRFQU1CVDRlWU5rYUZqWFZJTF9Lc1RwRHpUVWxGVjVBQlpFa1dNU1pZaTJORVhVOXA3QVl2LUNDRDVFUGNvY0J6QkNPeUxR?oc=5)
 
 ---
 

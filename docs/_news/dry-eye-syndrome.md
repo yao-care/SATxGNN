@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن جفاف العين (dry eye syndrome)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن جفاف العين (dry eye syndrome). 7 خبرًا، 10 من الأدوية ذات الصلة."
+description: "أخبار صحية عن جفاف العين (dry eye syndrome). 10 خبرًا، 10 من الأدوية ذات الصلة."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # أخبار عن جفاف العين (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ جفاف العين (dry eye syndrome)؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>جفاف العين (dry eye syndrome)</strong> و10 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>جفاف العين (dry eye syndrome)</strong> و10 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,31 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (10)
+
+### [نتيجة انخفاض الرطوبة والهواء البارد والرياح.. الأطباء يحذرون من جفاف العين في الشتاء - الحق والضلال](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mZXBRR3REZ1RKVExIem1XbnhUWWU3NC11WDFFTHFiM3FMdVNiZGJJSzY4T2FQclpnN1dQOEhRLUl1REVURFNhZ0pnOFlxV2tq?oc=5)
+
+2026-12-21
+
+المصدر: [الحق والضلال](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mZXBRR3REZ1RKVExIem1XbnhUWWU3NC11WDFFTHFiM3FMdVNiZGJJSzY4T2FQclpnN1dQOEhRLUl1REVURFNhZ0pnOFlxV2tq?oc=5)
+
+---
+
+### [جفاف العين يزيد في الشتاء.. أطباء يكشفون الأسباب وطرق الوقاية - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9lNGlJYnBGWi1VbDFsNFpoMjVBak9LVVlFanp3Q1BJUzVRREo3TG9fSElZMG42TXJDMGkyVHFKNjd4LVdDLXc?oc=5)
+
+2026-12-21
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9lNGlJYnBGWi1VbDFsNFpoMjVBak9LVVlFanp3Q1BJUzVRREo3TG9fSElZMG42TXJDMGkyVHFKNjd4LVdDLXc?oc=5)
+
+---
+
+### [لم يعد حكراً على كبار السن.. أطباء يحذرون من زحف «جفاف العين» نحو الشباب والمراهقين بسبب الشاشات والمكياج](https://news.google.com/rss/articles/CBMiREFVX3lxTE5MS25RSEU0cGRnUFFrd29WMm03UDNjQXA2bkV6MUFwXzctSE9UUmVaTGVxbFVjaVVRSWVJQWZWMTQyQjJ1?oc=5)
+
+2026-12-20
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5MS25RSEU0cGRnUFFrd29WMm03UDNjQXA2bkV6MUFwXzctSE9UUmVaTGVxbFVjaVVRSWVJQWZWMTQyQjJ1?oc=5)
+
+---
 
 ### [جفاف العين في الشباب: أطباء يكشفون الأسباب الحقيقية - مانكيش نت](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPZkIyOU5tc2VMWHkwV2ZHTGd5aTR0OHJ0NFk2Vy1kLVBBZmxVNkFhbkhTaXlza3hwYmxXLXB1THB3alRTUGxrT1Q2ZHNwRVgxZG5HRWNpYXdJeWVfa2o2Yk9YRm5TVFNmbHlvMElBR19aMnJFMHFqZGJ2Mjh5M0l6VEFCRDRGZnp2STJ3d3dTNUlYdnQtU2pzZV9oOVFhUVdwS1hYWk44eUtzaFF6UzhlalE0Sm0xcGR3N0hZVXh2MTduaEE5Uy1INm1USFJkRTFZa1UxUFI3SW9pN1BqNmo1ZFBBcHNRLUlnVmhzakpBbWhNek5abmZ3YXhWc2tQTkx1S044TzQ3TXE5MU5tTGNQM3czcXZMdkNSUFR2M21OeUhESkdhUzNFYmlXb09YQUktdDlVVEFaU3pmUTItdmhqZw?oc=5)
 

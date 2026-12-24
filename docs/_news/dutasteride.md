@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Dutasteride. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/dutasteride/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن Dutasteride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Dutasteride؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Dutasteride</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Dutasteride</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/dutasteride/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [«أبوصلاح» يعاني تضخم البروستاتا ويحتاج إلى أدوية بـ 85 ألف درهم - الإمارات اليوم](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcW44aGNnWnBEdkRDZ1kxaWhaYVd1TllfNnE2amVWWl9jcTJwczk1WkZvVXJYNXlxU1RRdk9lV1ozU0dJMFhOTWpwcU4xUnl1X3FncW5zbnJVcUdndVVqVm5nYV83QkxUOG4yUWZMNW9DQm5yQjBQanlFaU5wY2FZLWFtM3FzM2Z0WXMw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">تضخم البروستاتا</span>
+
+<span class="news-basis">الصلة: “تضخم البروستاتا” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الإمارات اليوم](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcW44aGNnWnBEdkRDZ1kxaWhaYVd1TllfNnE2amVWWl9jcTJwczk1WkZvVXJYNXlxU1RRdk9lV1ozU0dJMFhOTWpwcU4xUnl1X3FncW5zbnJVcUdndVVqVm5nYV83QkxUOG4yUWZMNW9DQm5yQjBQanlFaU5wY2FZLWFtM3FzM2Z0WXMw?oc=5)
+
+---
 
 ### [هل الفطور على شاهي بالحليب يسبب تضخم البروستاتا؟.. خالد النمر يُجيب - صحيفة المرصد](https://news.google.com/rss/articles/CBMiiARBVV95cUxQb0VUU2JmRVRidldZUGYyaS1vaDNYekx3Y3VSUGhtSzBGSnk1bU01MnpTbmxJaXFGUnFnWGZNcTdYUmNONmcyalhDQm9YNjhheFFCZXJQUm45UnlsajViTGVIdl9QVl9ZeEpqRlZ6cExXX3pWLWJhZzZqNnVxX1JabDBGUVhrT3UxRXhSd1pUSDA4cnBjd0t1NDcwNHk3Q25fUm93TEREdGNCd3BXaUhZWHBLZW9xcE9jZ1dCSXNnR3JpUlR5aHl0TWpydGxIN0g0bzRXU2NTZ2dKb0hyd1o0eWt0a2Z2YjFCUjVtTDZDSG5tQTBSTFY2c21BV04zcjhQTlRrRGlQZVpFQ0VsejZkTWpWWWtBVi1jaVpFVm9BZUY1T1BBV003MEFNUE92N1FITmpRc0UzUkVmeFgwQnBqQ2pMRzBOS19pOTRzanlsdmtaUkx3VnUxQ0tnVFMwZWprc1E4U3NkS1BWQ3czNkI3MHlwdklnQW9tWVFjYlhhX2NMRWR6WFVyRWhQVzlMSWh6LXlKSGt1dHItbFFydnpmejJNZ19nWjc0aVpFZWNHb21VZUhOd09jSlBEeWxaTXFLSWg0RkZwSXpwRE56N0RjSTNqSkI2VjRDblVpekJUejU2T2RjZXdaX2pUbm01YnJKYkhjOG5mZVIycGpYMVcxR3pOUC1kWHZ4?oc=5)
 

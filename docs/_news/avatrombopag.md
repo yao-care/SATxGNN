@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Avatrombopag. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/avatrombopag/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن Avatrombopag
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Avatrombopag؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Avatrombopag</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Avatrombopag</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-10
 <p><a href="{{ '/drugs/avatrombopag/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [مرض العصبون الحركي](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzV6MDZqUGZUaUMtNHNJMXBQRFlpbjZsWkJ4MEthbjhEMU0zRnJUNDhNQ0Z1VlA2cHY3NW91OUdYYWRWRzNaRXBseFN5czdjLXNXN3gzQ2dLTlJRSmF1ZFpQQ05jczVxM1FPeC1kbXltYjZfLTM1TnZHaWJLU3liQzFBX1hNY01EV1ZJVm9yZlA3d2lKcG9nU0RHOHR5QmR6ZTkyS0lKLVBMZVRrTS1OZ1BkQUJIYXJ5SHVrVi1FSzI0dHIxNk9YUm9UdkZhNG5fMFFSTXpfbU8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">مرض العصبون الحركي</span>
+
+<span class="news-basis">الصلة: “مرض العصبون الحركي” → داعي الاستعمال المتوقع «التصلب الجانبي الضموري (amyotrophic lateral sclerosis)» (L5)</span>
+
+المصدر: [www.almaghribtoday.net](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzV6MDZqUGZUaUMtNHNJMXBQRFlpbjZsWkJ4MEthbjhEMU0zRnJUNDhNQ0Z1VlA2cHY3NW91OUdYYWRWRzNaRXBseFN5czdjLXNXN3gzQ2dLTlJRSmF1ZFpQQ05jczVxM1FPeC1kbXltYjZfLTM1TnZHaWJLU3liQzFBX1hNY01EV1ZJVm9yZlA3d2lKcG9nU0RHOHR5QmR6ZTkyS0lKLVBMZVRrTS1OZ1BkQUJIYXJ5SHVrVi1FSzI0dHIxNk9YUm9UdkZhNG5fMFFSTXpfbU8?oc=5)
+
+---
 
 ### [أبحاث التصلب الجانبي الضموري في تركيا تنتقل من التصميم الحاسوبي إلى المختبر - تركيا عاجل](https://news.google.com/rss/articles/CBMilAJBVV95cUxQWFlraEhGdTYwNDFqZWRiUWs0Vk1aTnBiV3EyWDdVWFdpZ29xOUtialcycGlrNzJjUDhpbGJ4X09fYVB2bGt1MU9WdUdIbl9iaWtBcDJZNWk3ck0zZk9ZeGhCOU90WlJ3ZWNzcXNkMjFYWW1zSXJoOVBTUmVDU2NIWEtUU2dPYVNWLWt4NzE5azU1MjJjMDU1ODE4LVNZYTFtaHhKMDdnb0FKWUdTNkMydGEzdmNCSVJoVVI4NEIzaVZJVl8xaVRMR0ZuamE5NHhRNmkwRUt3eWJpa2lOdDhiMnI3b1FfdGpTcTM3cFR1U1pQR2gtMHlibnFDejRXaWRHQVpOckRfb3pNcWFpb0dwRTZFVnk?oc=5)
 

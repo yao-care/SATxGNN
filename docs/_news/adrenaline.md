@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Adrenaline. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/adrenaline/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # أخبار عن Adrenaline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Adrenaline؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Adrenaline</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Adrenaline</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/adrenaline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (18)
+
+### [دراسة: الضحك أفضل علاج لمرض الانسداد الرئوي المزمن - الشرق الأوسط](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «مرض الرئة الانسدادي (obstructive lung disease)» (L1)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5)
+
+---
 
 ### [حقيقة مرض الانسداد الرئوي المزمن ووفاة الفنان محمد منير](https://news.google.com/rss/articles/CBMiREFVX3lxTE1TMzJKbnZEYXBxc3BJRTl5aHhDNV9OMVZsR09vWnFMUXlEcW1nZkRoMmhTZmxTcmdmaEtkaTN5dm1GQTl0?oc=5)
 
@@ -43,7 +53,17 @@ last_modified_at: 2026-12-22
 
 <span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «مرض الرئة الانسدادي (obstructive lung disease)» (L1)</span>
 
-المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE1TMzJKbnZEYXBxc3BJRTl5aHhDNV9OMVZsR09vWnFMUXlEcW1nZkRoMmhTZmxTcmdmaEtkaTN5dm1GQTl0?oc=5)
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1TMzJKbnZEYXBxc3BJRTl5aHhDNV9OMVZsR09vWnFMUXlEcW1nZkRoMmhTZmxTcmdmaEtkaTN5dm1GQTl0?oc=5)
+
+---
+
+### ["العلوم والتكنولوجيا" تنظم فعالية توعوية حول الانسداد الرئوي المزمن - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMiqgRBVV95cUxQZFRaUzBnQWhWLUNJYkpHWmRSOURlRF9xNUlKblFhMjd6RGJGLVB5VEg0dVdyT1IzUURyUWN1S0NKajRXT0hEU2Y3eEUzWU1DOEowMHUwY2lkeFQ3SW5Sa2J1VDJhN1JPNE1Xbk5HQmhwSGxOZ3dTZTZYTlZJUG5qVmdQT1ZzejJxcm9iSlh4ZjZscmg1b3FaUVdWTk9nZ2o2MU12TXNMY2JyMVZ0Tkc5SmhQOW1McEw4SkhvSGpTTUtJUmpHbjh0cW94T2V0MGJuXzFWeTdFd2J1aExhOXBXR285MlFuaHZCTXRjaWpVMl9kNXV6bEM3TEhReG5kN1hmcUUwOUxweDNBQ0o5UnZSNmV4dzFKUTdRaWVpSzZqVFhXX1NTbnJPVUg5N0hEV3dFWThUYUxSQ0s0OTNUX25HV2JnTFh0dE5nNGNLaEFuT21GVE8yMGdYZV9oSmg2ZkM1MFlZWEJXNmxHR2M2a3ktUmhoMDJ4R0tOYnpQYmIzOU1wbDBjX3B5c3M5dEtVcEpYS1BJSTVaYWxwV1djLWJlZTZtZi15TEdURjJ2SVFFbEJiejhqSEM0WkVoU0lkdWc3WFQ0cE1oNjNELV9RNXFhZXBJSWZPZXdNYkVYcGQ0QktXWkI2MXBjMVg4WlNrUWUwWEh6TlRQaG1GUi1zWTFNbXBvN2hPVkRkSVN5QkZxaDRkclNHd3RJMGhOVDk2cm00VUQ5QjViS0VKdw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «مرض الرئة الانسدادي (obstructive lung disease)» (L1)</span>
+
+المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMiqgRBVV95cUxQZFRaUzBnQWhWLUNJYkpHWmRSOURlRF9xNUlKblFhMjd6RGJGLVB5VEg0dVdyT1IzUURyUWN1S0NKajRXT0hEU2Y3eEUzWU1DOEowMHUwY2lkeFQ3SW5Sa2J1VDJhN1JPNE1Xbk5HQmhwSGxOZ3dTZTZYTlZJUG5qVmdQT1ZzejJxcm9iSlh4ZjZscmg1b3FaUVdWTk9nZ2o2MU12TXNMY2JyMVZ0Tkc5SmhQOW1McEw4SkhvSGpTTUtJUmpHbjh0cW94T2V0MGJuXzFWeTdFd2J1aExhOXBXR285MlFuaHZCTXRjaWpVMl9kNXV6bEM3TEhReG5kN1hmcUUwOUxweDNBQ0o5UnZSNmV4dzFKUTdRaWVpSzZqVFhXX1NTbnJPVUg5N0hEV3dFWThUYUxSQ0s0OTNUX25HV2JnTFh0dE5nNGNLaEFuT21GVE8yMGdYZV9oSmg2ZkM1MFlZWEJXNmxHR2M2a3ktUmhoMDJ4R0tOYnpQYmIzOU1wbDBjX3B5c3M5dEtVcEpYS1BJSTVaYWxwV1djLWJlZTZtZi15TEdURjJ2SVFFbEJiejhqSEM0WkVoU0lkdWc3WFQ0cE1oNjNELV9RNXFhZXBJSWZPZXdNYkVYcGQ0QktXWkI2MXBjMVg4WlNrUWUwWEh6TlRQaG1GUi1zWTFNbXBvN2hPVkRkSVN5QkZxaDRkclNHd3RJMGhOVDk2cm00VUQ5QjViS0VKdw?oc=5)
 
 ---
 
@@ -54,16 +74,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «مرض الرئة الانسدادي (obstructive lung disease)» (L1)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzhmekxRU2lPbml6MTZvNHFNT3dzanhDVDVveS1McTNJMW9CcExSYThhS1gyRkE2RGZ4RVJ0OG5RZktoZmFUOEVRT29McWV3WmFIVGpZWERsanY3bDdTbHk2LU5GSUVNWk03dHpTb1YyNkNXZzM1U1pDdUZFZ1lOaXNkcW5tSUx5ZUZXRjUxaURwYl9OcHI3bThiUUZpNEFMaUt3NQ?oc=5)
-
----
-
-### [دراسة: الضحك أفضل علاج لمرض الانسداد الرئوي المزمن - الشرق الأوسط](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5)
-
-2026-12-17 <span class="news-indication-tag">الانسداد الرئوي</span>
-
-<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «مرض الرئة الانسدادي (obstructive lung disease)» (L1)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5)
 
 ---
 
