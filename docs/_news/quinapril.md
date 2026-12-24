@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Quinapril؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Quinapril</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Quinapril</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/quinapril/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### ["الصحة ووقاية المجتمع" تفحص 140 ألف شخص ضمن حملة الكشف المبكر عن ارتفاع ضغط الدم](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQNFczRFp1OXM1R1dQRVZHUXRHaWZ1XzBXTGlSN1pGVWVtYkpzM0RlMU5kTUxWTzRrdWpaV2xGSmlFbUlNLWNSQnFRVDJRenBxTC1iOVM5NG8wcXNPYWI4cDdVdWgzcUhhdVVsZl9HRkZPQldWdWJ2aVgxaGx1dXV2bDJTTHlSYi12ZHpiZ2dXSTFFR2JvTWdTZV9Ga2hpaXctblVQQlZSQWNheEtwVVhQVXJzM2xQbDhURXZidC1VeEdJcFFuSzh3OW5td0xnZlB3MVRhd2FsWXJVSldBSWxLc2Z1c3A4VWpoaFFKWHpTTVVUbktNa2dVWVJ4RW8wUVFRazUtVGYtd2thREJma1Bnbkk1MmhmZGFoVXNyanhsRzNINGhNMDE1MlhhSlNwX3U1dHYzVlJISVFONUJlRUJYLThuMFZFR0tFVnZFTXp5V19uaGNoSnAydUpSX29QOUhKUlVTQzlXcVJnYjAwWjloWXpJb1RoUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [www.wam.ae](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQNFczRFp1OXM1R1dQRVZHUXRHaWZ1XzBXTGlSN1pGVWVtYkpzM0RlMU5kTUxWTzRrdWpaV2xGSmlFbUlNLWNSQnFRVDJRenBxTC1iOVM5NG8wcXNPYWI4cDdVdWgzcUhhdVVsZl9HRkZPQldWdWJ2aVgxaGx1dXV2bDJTTHlSYi12ZHpiZ2dXSTFFR2JvTWdTZV9Ga2hpaXctblVQQlZSQWNheEtwVVhQVXJzM2xQbDhURXZidC1VeEdJcFFuSzh3OW5td0xnZlB3MVRhd2FsWXJVSldBSWxLc2Z1c3A4VWpoaFFKWHpTTVVUbktNa2dVWVJ4RW8wUVFRazUtVGYtd2thREJma1Bnbkk1MmhmZGFoVXNyanhsRzNINGhNMDE1MlhhSlNwX3U1dHYzVlJISVFONUJlRUJYLThuMFZFR0tFVnZFTXp5V19uaGNoSnAydUpSX29QOUhKUlVTQzlXcVJnYjAwWjloWXpJb1RoUQ?oc=5)
+
+---
 
 ### [الولايات المتحدة تعتمد دواء جديدا لعلاج ارتفاع ضغط الدم غير المنضبط - قناة المملكة](https://news.google.com/rss/articles/CBMinARBVV95cUxQYXhEcElNZGEwemZnZ0h0S3lJS0h6X1RjUXJOS1kySkJHLXRDeFNMeE0wckFUcWc2bGpiWXpQRUNmMGg3SjNSZjZ2VHNTMEh6WjFNY3F5NnlzdFp0QXJ0Wm9NZUpsQnp4VnFrdkZWLWJnQWM4TWUxZzFtQzRKa2N3ZUNRdmQ5eHo5YUJkU1JpXzJhMkpSZGJzUDNmR3Z4NmdsVGN6SWx6TEx0elFZS3VrY1lJR0ZoY2dFaVR1OXd1cU1EaHpkcW5ObTRZZDBzeVdWUXEwbnhacmhUd2FNWGlBOGdFTTlaLWtrNEtwa0ZYUUpaYmk1azFlUjJXdzRJbW80XzBWN2FMQ2lsLVl5dUlmMExhVC1GamZ2SWVxcFJuYU8yOUtjT0xTVzhOUTRydGxWYUkxU2FlSm9POG5pdjRlLWdONG5JMlZyYzNpMk9VcFZlSW9vLWhjcElfWUM1MnU4Z2U4bWVLUHp0dG9jVUdTeXJXdGVIb0R5WmtUdzV4UUttTjBDWGFnZDl3U3B3Qm5xbTFmZ2FLcnZ3TG4wVVQwYk5DOUtDQlVaMmhQVVJWbWs0N0hUckJib3piaXV6eVFsSGo3OHMwR2RVd3dHcWg0YVJqWmFZY25xbURENUVHQV9neElEQlR4WU9EZlpKLXBVbmdtd3AtQWVRcFl6VlZlM2RtOUZrTWVFdzkyNWZVQlFyVlQ2SEZ0M05vaFQ?oc=5)
 

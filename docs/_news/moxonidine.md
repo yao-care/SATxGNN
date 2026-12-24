@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Moxonidine؟">
-يوجد حاليًا <strong>49 خبرًا</strong> عن <strong>Moxonidine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>50 خبرًا</strong> عن <strong>Moxonidine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/moxonidine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (49)
+## أخبار ذات صلة (50)
+
+### ["الصحة ووقاية المجتمع" تفحص 140 ألف شخص ضمن حملة الكشف المبكر عن ارتفاع ضغط الدم](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQNFczRFp1OXM1R1dQRVZHUXRHaWZ1XzBXTGlSN1pGVWVtYkpzM0RlMU5kTUxWTzRrdWpaV2xGSmlFbUlNLWNSQnFRVDJRenBxTC1iOVM5NG8wcXNPYWI4cDdVdWgzcUhhdVVsZl9HRkZPQldWdWJ2aVgxaGx1dXV2bDJTTHlSYi12ZHpiZ2dXSTFFR2JvTWdTZV9Ga2hpaXctblVQQlZSQWNheEtwVVhQVXJzM2xQbDhURXZidC1VeEdJcFFuSzh3OW5td0xnZlB3MVRhd2FsWXJVSldBSWxLc2Z1c3A4VWpoaFFKWHpTTVVUbktNa2dVWVJ4RW8wUVFRazUtVGYtd2thREJma1Bnbkk1MmhmZGFoVXNyanhsRzNINGhNMDE1MlhhSlNwX3U1dHYzVlJISVFONUJlRUJYLThuMFZFR0tFVnZFTXp5V19uaGNoSnAydUpSX29QOUhKUlVTQzlXcVJnYjAwWjloWXpJb1RoUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [www.wam.ae](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQNFczRFp1OXM1R1dQRVZHUXRHaWZ1XzBXTGlSN1pGVWVtYkpzM0RlMU5kTUxWTzRrdWpaV2xGSmlFbUlNLWNSQnFRVDJRenBxTC1iOVM5NG8wcXNPYWI4cDdVdWgzcUhhdVVsZl9HRkZPQldWdWJ2aVgxaGx1dXV2bDJTTHlSYi12ZHpiZ2dXSTFFR2JvTWdTZV9Ga2hpaXctblVQQlZSQWNheEtwVVhQVXJzM2xQbDhURXZidC1VeEdJcFFuSzh3OW5td0xnZlB3MVRhd2FsWXJVSldBSWxLc2Z1c3A4VWpoaFFKWHpTTVVUbktNa2dVWVJ4RW8wUVFRazUtVGYtd2thREJma1Bnbkk1MmhmZGFoVXNyanhsRzNINGhNMDE1MlhhSlNwX3U1dHYzVlJISVFONUJlRUJYLThuMFZFR0tFVnZFTXp5V19uaGNoSnAydUpSX29QOUhKUlVTQzlXcVJnYjAwWjloWXpJb1RoUQ?oc=5)
+
+---
 
 ### [عاصم فرج يحذر من تأخر علاج الصلع الوراثي لدى السيدات ويكشف أسباب تساقط الشعر بعد الولادة - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaUZDbncwQy1HR29VSDZRYU1HRXdaV01jMEhack1xZHNPVEg5LVNxcERiX3c0dWVSU0RlODhia2hiZ1J1YmtyZmpzNktOVTRraGhsdUIzd2hsWFptc0dJ?oc=5)
 

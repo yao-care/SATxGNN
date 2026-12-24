@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Terazosin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # أخبار عن Terazosin
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-23
 </div>
 
 ## أخبار ذات صلة (50)
+
+### ["الصحة ووقاية المجتمع" تفحص 140 ألف شخص ضمن حملة الكشف المبكر عن ارتفاع ضغط الدم](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQNFczRFp1OXM1R1dQRVZHUXRHaWZ1XzBXTGlSN1pGVWVtYkpzM0RlMU5kTUxWTzRrdWpaV2xGSmlFbUlNLWNSQnFRVDJRenBxTC1iOVM5NG8wcXNPYWI4cDdVdWgzcUhhdVVsZl9HRkZPQldWdWJ2aVgxaGx1dXV2bDJTTHlSYi12ZHpiZ2dXSTFFR2JvTWdTZV9Ga2hpaXctblVQQlZSQWNheEtwVVhQVXJzM2xQbDhURXZidC1VeEdJcFFuSzh3OW5td0xnZlB3MVRhd2FsWXJVSldBSWxLc2Z1c3A4VWpoaFFKWHpTTVVUbktNa2dVWVJ4RW8wUVFRazUtVGYtd2thREJma1Bnbkk1MmhmZGFoVXNyanhsRzNINGhNMDE1MlhhSlNwX3U1dHYzVlJISVFONUJlRUJYLThuMFZFR0tFVnZFTXp5V19uaGNoSnAydUpSX29QOUhKUlVTQzlXcVJnYjAwWjloWXpJb1RoUQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [www.wam.ae](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQNFczRFp1OXM1R1dQRVZHUXRHaWZ1XzBXTGlSN1pGVWVtYkpzM0RlMU5kTUxWTzRrdWpaV2xGSmlFbUlNLWNSQnFRVDJRenBxTC1iOVM5NG8wcXNPYWI4cDdVdWgzcUhhdVVsZl9HRkZPQldWdWJ2aVgxaGx1dXV2bDJTTHlSYi12ZHpiZ2dXSTFFR2JvTWdTZV9Ga2hpaXctblVQQlZSQWNheEtwVVhQVXJzM2xQbDhURXZidC1VeEdJcFFuSzh3OW5td0xnZlB3MVRhd2FsWXJVSldBSWxLc2Z1c3A4VWpoaFFKWHpTTVVUbktNa2dVWVJ4RW8wUVFRazUtVGYtd2thREJma1Bnbkk1MmhmZGFoVXNyanhsRzNINGhNMDE1MlhhSlNwX3U1dHYzVlJISVFONUJlRUJYLThuMFZFR0tFVnZFTXp5V19uaGNoSnAydUpSX29QOUhKUlVTQzlXcVJnYjAwWjloWXpJb1RoUQ?oc=5)
+
+---
 
 ### [عاصم فرج يحذر من تأخر علاج الصلع الوراثي لدى السيدات ويكشف أسباب تساقط الشعر بعد الولادة - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaUZDbncwQy1HR29VSDZRYU1HRXdaV01jMEhack1xZHNPVEg5LVNxcERiX3c0dWVSU0RlODhia2hiZ1J1YmtyZmpzNktOVTRraGhsdUIzd2hsWFptc0dJ?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [مبتدا](https://news.google.com/rss/articles/CBMi1wRBVV95cUxPZnZ2UGlTQkYtMU1FS3A5Nk9vVENndFVBRzJFUFhfVlB0eEtfSm5ldzdYUkNIMFVyMng4NUM1NHR0VDliX0MyeDRzd2lWZ1hHTkxDdHZYcm10aF9pOG1yTGNWa2lCQ3JxVDhGY2oyLUxSMUF4WnhvU3liYkhaQTMxNjE1Vzcza1hFYzVjMHBoT0YweDVTUXVsd25reGpCeF9YS080SW0yZWlhREd1bUtGcm1WMG9LNFhnSUdnX1dVRDFQejRGUTRaZ1ZHZnpReXVwdUc2a3I4NTdwclVLc1JzUTBJTkZlNUZVelBBcHBoSXFSWXlQekFoVFNLZGpXaXcycHByeTZfbFdEN19NU3FlNjMwMG0wbDU4V1lHM2RMQkl3WGhkWU5tNjRrRF9VeTRtczZWcmFxWktfeVYxTXRSTmFmZXYwQWR5UjhXZWRNcHhMTmJUX2RqUU5vSmNQNHZDdWpic2lRNW9RWEZDeWNwMnpzTDJyaXF5ZENfSUJMaG1HRnIzREZFRFRLbHFQMlg3bGpQcjVQYzdFS3JubTNUWXFtZjk1RlVRNGlKRXdnVHM0ZGh0amZzaEJvdVZFTEJqRXpheTFELS1BNTR4ZFotMV9JdU1haUhKeUpFQVU2cU1TWl9SdzZrZnZLc1QzM1lPVC1Lb3prcnBsSTl5RzhSZlJJM2dPUXlNaUNSMFA2M0JtT3lFclVqam1ubTNWcEVYaXZvSmI1U090NzRXVUFYbW5RczhvWGo5VFBXa3NhQ2RCcXF6ZGRUZ1NSTGJVWmNRb2FfVGVtbw?oc=5)
-
----
-
-### [عاصم فرج يوضح الفرق بين تساقط الشعر الطبيعي والمرضي - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTFBrQnRzdzROV096UlRtVXJFOFZXeG9vNlBkck1mSHIyaC1WdHFZR05Ca0lSYUNfMTV2a0k1WnJ3NnA5MU0z?oc=5)
-
-2026-12-15 <span class="news-indication-tag">تساقط الشعر</span>
-
-<span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTFBrQnRzdzROV096UlRtVXJFOFZXeG9vNlBkck1mSHIyaC1WdHFZR05Ca0lSYUNfMTV2a0k1WnJ3NnA5MU0z?oc=5)
 
 ---
 
