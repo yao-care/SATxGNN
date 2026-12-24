@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Doxycycline. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/doxycycline/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
 # أخبار عن Doxycycline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Doxycycline؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Doxycycline</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Doxycycline</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ last_modified_at: 2026-12-21
 <p><a href="{{ '/drugs/doxycycline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (12)
+
+### [حب الشباب لدى البالغين.. لماذا يصيب النساء أكثر من الرجال وما أسبابه؟ - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqblJueC1GblVaR29uTm1pV3VqcmJOWEY2aXJLeFRMNVlOMkhWTmlnZU1RYldzNmZ1YV9ydXFkdXA0SlBmeEVTVE9BTWY2ZHlvMkcwaQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">حب الشباب</span>
+
+<span class="news-basis">الصلة: “حب الشباب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqblJueC1GblVaR29uTm1pV3VqcmJOWEY2aXJLeFRMNVlOMkhWTmlnZU1RYldzNmZ1YV9ydXFkdXA0SlBmeEVTVE9BTWY2ZHlvMkcwaQ?oc=5)
+
+---
+
+### [ندبات حب الشباب الغائرة.. 6 طرق لتقليل ظهورها وتحسين ملمس البشرة - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JNnFwamk4RGdQSVZXRWNyQmpPVlp6allxWkJyZGhSUDUtN0NlMmxQT05UWEc1eDkzenVodzFiSS02RGh4aGpkdmNGbzFQV2VvRWpNcg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">حب الشباب</span>
+
+<span class="news-basis">الصلة: “حب الشباب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JNnFwamk4RGdQSVZXRWNyQmpPVlp6allxWkJyZGhSUDUtN0NlMmxQT05UWEc1eDkzenVodzFiSS02RGh4aGpkdmNGbzFQV2VvRWpNcg?oc=5)
+
+---
+
+### [نجمات عانين من حب الشباب فكيف عالجنها؟ - أمد للإعلام](https://news.google.com/rss/articles/CBMixAJBVV95cUxOZVZhalBLbVBzaEdvZ0lERUgtTnJRd3JDZDdkZ2F3azZGWHlrVUtscnhMQnEtTHYzWFM2ODRucUNJTU5vNWNwRE51YzdBNnJqY1daeUVZNXlITGFLQzM5bUM0a2liRE1EX2QtS1NMaG5xMERFMjE2TFlQM0ZRcHk4VHNCTXNaamF1UW8zQjNUTXhXUGNfYjliUEFmOFliX0V0QThQRlVBVXBKLWQ3bTQ4MlJpQ0J5ZHExZ1dyMDd5dzNWbXVVTGdIX1JNWEdNMVBQSklSWUFqSlViTW43Y3p6MWppTXRobjhDLXJsUmpSX0tSTkpZOUVHdHduVDNyazNWNjZ4VGlmUkZkOV85LW9IY0NxVk9GQ2NfbXYyd3FCckE5ZDBPeVNtUzhBYkk2YmhLREFiclhPbzEzZFVZcEdYRVFlVlk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">حب الشباب</span>
+
+<span class="news-basis">الصلة: “حب الشباب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMixAJBVV95cUxOZVZhalBLbVBzaEdvZ0lERUgtTnJRd3JDZDdkZ2F3azZGWHlrVUtscnhMQnEtTHYzWFM2ODRucUNJTU5vNWNwRE51YzdBNnJqY1daeUVZNXlITGFLQzM5bUM0a2liRE1EX2QtS1NMaG5xMERFMjE2TFlQM0ZRcHk4VHNCTXNaamF1UW8zQjNUTXhXUGNfYjliUEFmOFliX0V0QThQRlVBVXBKLWQ3bTQ4MlJpQ0J5ZHExZ1dyMDd5dzNWbXVVTGdIX1JNWEdNMVBQSklSWUFqSlViTW43Y3p6MWppTXRobjhDLXJsUmpSX0tSTkpZOUVHdHduVDNyazNWNjZ4VGlmUkZkOV85LW9IY0NxVk9GQ2NfbXYyd3FCckE5ZDBPeVNtUzhBYkk2YmhLREFiclhPbzEzZFVZcEdYRVFlVlk?oc=5)
+
+---
 
 ### [تحذير: فيروس RSV يسبب الالتهاب الرئوي والفشل التنفسي الحاد: أكثر من 80% من الأطفال معرضون للإصابة.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQaWJUU2NhbDFmODd1aG05OXZQc0hNbE9iOGI4MUNTTkpIU3Y2U0lUVGtQLUszdnlud3VFX3VrRzRsVlZoUG9CekRpanRQTWZyNnBLalZzOHo3ZjQxRXg4eTBVdl9LbzNSMHhLY3EzZktKb3QxYXRKVXIyakF0a2pPQ3A2N1k5VmQxLWhHWk5jaEluUGJxeXdR?oc=5)
 

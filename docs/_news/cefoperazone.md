@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cefoperazone. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/cefoperazone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # أخبار عن Cefoperazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cefoperazone؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Cefoperazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Cefoperazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/cefoperazone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
+
+### [خمسة أخطاء في الطقس البارد تؤدي إلى نوبات النقرس الحادة.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlQ4WGh6ZjU4eFNKZEZjTzh4WnlMczhzamRxMEV4Wmk2Mm9QRDRmMi1naVRLNExDY3pZaXludHNhbGlSY3BzeDZRREZuX0o1NmtJeF9sR3RZV0lyVkl6dUQzTExmc3NNYW1PanBjQ1UtN0NxaVFqZ1QzMlJxRE5MaVl1V1UwQkdnNmFJ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">النقرس</span>
+
+<span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlQ4WGh6ZjU4eFNKZEZjTzh4WnlMczhzamRxMEV4Wmk2Mm9QRDRmMi1naVRLNExDY3pZaXludHNhbGlSY3BzeDZRREZuX0o1NmtJeF9sR3RZV0lyVkl6dUQzTExmc3NNYW1PanBjQ1UtN0NxaVFqZ1QzMlJxRE5MaVl1V1UwQkdnNmFJ?oc=5)
+
+---
 
 ### [القهوة أم الشاي.. أيهما أفضل لمرضى النقرس؟](https://news.google.com/rss/articles/CBMimwNBVV95cUxNUXNVX1BrR3NQZ0Rqc3pfNHBLOGEzbUpYdGRCeDlNcnZSVDR1ODhEbU1NQ0lyQ0tjSlN5aGQ0b2ZJRk9mbnJXekx3SUFuWDBvdHlLcjZVRUI5MDJkeVhpYzZJcjVnWDdPMHY2bXVDQzZxb3NWLXdWaG1tcUlGVUxuODdKVlYxWnQ1dzRjdl9YbFhmc1ZPU3FsNVY2bWowUko2bzJFTXh4aHA2WVlFVUYxSE01enFIWTRIZi1vc2Q5UjRTeUtZVVVZeFo1SlBXT0tkSFZoTFd5TEJIQnNubEtUdXdOVG1IalpfZGpOSlRTX1k1TG1HRWVoSHozN2lSb1FNZDVsdVJiOFlNZmNKWUJhMFlSYWQ2aGRZT0x1aWwxQXFoNzFrRlRqVzdfNHRuS3NrYkhHajN3WWJLWjZiT2tEb2tzTnJ6a2NpT3NWNEhlUE1xTng1TDdhUk9QQkNhU240dW5fT2VPU3JDcWZvYjJFQkUwZWN6SjFKVVU2WHZCQURrQXZDVmRpUndjOWJKaU0tSlVIcTlTaXlRNXPSAaADQVVfeXFMTzZsZm94RW1tam91OHJwLWszNjZfM0FZWXV4ZVViRWRNc2dETmdTd283MVFwWFpmWVJmUXRtay1OMjdJQjQ0VTNLTFRQWjZiSHhISDltVmFScGJRRUpOdHpreDVzV2M5TWljdTdzUFdyTS1BT1FTaDVtMkZFdnpfR1NybzZpRVIwMlNOQmYxQXQ0SUlyOVY3QmFHdk5lbThFSDZ0OUEzTjJDc0RNMVlLR0tlbm5yaWhscHRhT0FSa0JITEtBZVZvYU1tekRRY2JJWEhwTWpqTUdWdVAzWm83bVJ5YjZkajF0TGg1RWZSMG9WNkdpbVJGQ1dZTlcxZ213REhOZjY4Z2daaG95Y1dVYmRRYVBKRWNNVnNnM3RJOUZ2blFBTDhFeFprTGY2VjYycWFMYmtfRHhOWjZycnRGeGdPR1BsMVhJaks0Um44RUw1emVySmxKUmt6M3ZicEVYcnpTaFYwWmZINVhIWEtWczBpRnRENDhnakpmbUNyU2d4bl92b2xTcjRDdThMWEdkR3ZZZlBTdUZuaVJicF9vRWM?oc=5)
 

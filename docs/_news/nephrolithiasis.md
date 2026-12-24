@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن حصوات الكلى (nephrolithiasis)"
+title: "أخبار عن حصى الكلى (nephrolithiasis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن حصوات الكلى (nephrolithiasis). 7 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن حصى الكلى (nephrolithiasis). 10 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-24
 ---
 
-# أخبار عن حصوات الكلى (nephrolithiasis)
+# أخبار عن حصى الكلى (nephrolithiasis)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ حصوات الكلى (nephrolithiasis)؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>حصوات الكلى (nephrolithiasis)</strong> و2 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ حصى الكلى (nephrolithiasis)؟">
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>حصى الكلى (nephrolithiasis)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «حصوات الكلى» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «حصى الكلى» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (10)
+
+### [لماذا يحتاج كبار السن ومرضى السكري إلى اتخاذ احتياطات خاصة ضد حصى الكلى في الطقس البارد؟](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemFPTlJUdnkxc3NsZFpxbjh1VWJwRF9VVzF5cnkzaGFBSktBZ1M4ZUp6dGk1SmxIUEhRU2s0eUtKdHJmakZ2M1p0U1o1UkVmMlhmb0VFZWtENDZLUHJIanVIcGMxV3hHTjVTelBjSGxqdDVxSXR4b0M4YzBnQzFST3B2SGRyRjg2NHNYR2hmVlQ4UEk2MHJNV2cwOVJhakZHRWhfS2FoV1k?oc=5)
+
+2026-12-22
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemFPTlJUdnkxc3NsZFpxbjh1VWJwRF9VVzF5cnkzaGFBSktBZ1M4ZUp6dGk1SmxIUEhRU2s0eUtKdHJmakZ2M1p0U1o1UkVmMlhmb0VFZWtENDZLUHJIanVIcGMxV3hHTjVTelBjSGxqdDVxSXR4b0M4YzBnQzFST3B2SGRyRjg2NHNYR2hmVlQ4UEk2MHJNV2cwOVJhakZHRWhfS2FoV1k?oc=5)
+
+---
+
+### [مصر الخير تزود مستشفى سوهاج العام بجهاز ليزر متطور لعلاج حصوات الكلى والأورام - بلدنا اليوم](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6ZElNTVFhLUl2dFFNbmFYS2lyOVZuMjB1VndrVnJDTU1jNzNDVGdvcnBMYmxfak52SFB2eWtUNTBDaXFOTS1idG1WbXV5QQ?oc=5)
+
+2026-12-21
+
+المصدر: [بلدنا اليوم](https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6ZElNTVFhLUl2dFFNbmFYS2lyOVZuMjB1VndrVnJDTU1jNzNDVGdvcnBMYmxfak52SFB2eWtUNTBDaXFOTS1idG1WbXV5QQ?oc=5)
+
+---
+
+### [«مصر الخير» تدعم مستشفى سوهاج بجهاز ليزر لعلاج حصوات الكلى وأورام المسالك - اليوم السابع](https://news.google.com/rss/articles/CBMi7wNBVV95cUxPRW9xVG94ODdueXl1c21LcGtwRE5HZWd3TlpvT21LX3RqYVdWTXF6SlYzZ3VHbEw3NjFpNEdGQ2pRalppVzdFMlVqZC1uM2hJMl83TzBtcF80UndQMTB4NDJzcnlrazdzY1pTLUg3RUNOTEtnVllsSUlpNGJpOEMzTXRwS3RuN21Jc0xzTTJfSElZb0NSNHlBVW02YUJuUFpTZ2xtY0F4WG5mNkVjb0ZIT1FfQnRCMGphSXRZWFFQTVRTSkZwZ0hQN2piYTFjSkJXTDZrNVFQVmIzblNXdkhKb1RPT1kza1dna19IRmxGcGVSaWc5dUVWVkFfSmFGMjZkenNSZkdNVDNYQzNiU2hGVG41U00ySUtHbXBndlh4dzVoNEhJV0xPY0pLM1hqNEtPd0JPRnNQRUdlWndEaVFSRmM0V00xaEM0MDBUN1VWZ1RONGJ3NTVnWVk1eTdQd1EwcVJFZGZLaXp5OERHQUwyQ2w0VS1IVHlRSmtpWE13WU1TcVZrS2VsQ01qdEJuWVd0N21ORlBqM0dJdUpHQXNtellweS1hbDczanNmeTRBSHBtV2N6UWlvMXpnREo0UzJLVmVKM0kxUWhFbTZsLXdIMDdHcDZKOHFwaGZLc3loMElsaXdLc0p0SF90dEE3MWfSAeoDQVVfeXFMTlJrTmE1NXRsOUE1YTEtSWhIdnV2ZTlyT0tmLWJMcXhlVXp1cWNNMFdYY2UxRVRyeDdManc4Sm80eU5WR3YzSVpZMHkyaXRTdVVkdFFyOVM0VTVDS1JjV21adTZlRjc3U3lkTnJjRmVSa0JvNmFZMWFuWmlsLWl1OERCdU5VWTBvd19Rc3Jqcm51MlRYTjRZS1NRdGMzd2JOTGJON2dHcHYteEYzSzRwSW4wM1BhUDFYR2FnR1N0d2c5Rlh1Z1BWM2k0aENJZi12NUlUTFpQQVJtVGlWeHBJUEMtelBSZDF0b1dtdDYycXdkX0VyRjFZRGdOanVvYmZiVGlLUmxsQWd2SmNNaUVNNU5rLW5KeHo3a3FIWVVpT0tBUE01NmhtOXNHc3U1LUEzR0JUQUtGR2U1Y1VDZ29ucjQ2YlVuYnZfYW55bm5yRlZtVlNQTlFSRXVzaDAta1hvSENhZFRYVmhLRUptREFqa0U0Z0R1NHVVWEVXejNDOEFmdklUTFdueUtJYU1LeTlSVEtITTRzam1UaXIxMWlCRTVXdUcxcG5SMnl6UWRKUnRvVGhWcWlfT09pcDZOaDNFOHZGVEtEdFpfaHBSNnJLaTNmWmVrOXhtbDQ4SGlPRnFpSGNUdmx1eHpOQQ?oc=5)
+
+2026-12-21
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi7wNBVV95cUxPRW9xVG94ODdueXl1c21LcGtwRE5HZWd3TlpvT21LX3RqYVdWTXF6SlYzZ3VHbEw3NjFpNEdGQ2pRalppVzdFMlVqZC1uM2hJMl83TzBtcF80UndQMTB4NDJzcnlrazdzY1pTLUg3RUNOTEtnVllsSUlpNGJpOEMzTXRwS3RuN21Jc0xzTTJfSElZb0NSNHlBVW02YUJuUFpTZ2xtY0F4WG5mNkVjb0ZIT1FfQnRCMGphSXRZWFFQTVRTSkZwZ0hQN2piYTFjSkJXTDZrNVFQVmIzblNXdkhKb1RPT1kza1dna19IRmxGcGVSaWc5dUVWVkFfSmFGMjZkenNSZkdNVDNYQzNiU2hGVG41U00ySUtHbXBndlh4dzVoNEhJV0xPY0pLM1hqNEtPd0JPRnNQRUdlWndEaVFSRmM0V00xaEM0MDBUN1VWZ1RONGJ3NTVnWVk1eTdQd1EwcVJFZGZLaXp5OERHQUwyQ2w0VS1IVHlRSmtpWE13WU1TcVZrS2VsQ01qdEJuWVd0N21ORlBqM0dJdUpHQXNtellweS1hbDczanNmeTRBSHBtV2N6UWlvMXpnREo0UzJLVmVKM0kxUWhFbTZsLXdIMDdHcDZKOHFwaGZLc3loMElsaXdLc0p0SF90dEE3MWfSAeoDQVVfeXFMTlJrTmE1NXRsOUE1YTEtSWhIdnV2ZTlyT0tmLWJMcXhlVXp1cWNNMFdYY2UxRVRyeDdManc4Sm80eU5WR3YzSVpZMHkyaXRTdVVkdFFyOVM0VTVDS1JjV21adTZlRjc3U3lkTnJjRmVSa0JvNmFZMWFuWmlsLWl1OERCdU5VWTBvd19Rc3Jqcm51MlRYTjRZS1NRdGMzd2JOTGJON2dHcHYteEYzSzRwSW4wM1BhUDFYR2FnR1N0d2c5Rlh1Z1BWM2k0aENJZi12NUlUTFpQQVJtVGlWeHBJUEMtelBSZDF0b1dtdDYycXdkX0VyRjFZRGdOanVvYmZiVGlLUmxsQWd2SmNNaUVNNU5rLW5KeHo3a3FIWVVpT0tBUE01NmhtOXNHc3U1LUEzR0JUQUtGR2U1Y1VDZ29ucjQ2YlVuYnZfYW55bm5yRlZtVlNQTlFSRXVzaDAta1hvSENhZFRYVmhLRUptREFqa0U0Z0R1NHVVWEVXejNDOEFmdklUTFdueUtJYU1LeTlSVEtITTRzam1UaXIxMWlCRTVXdUcxcG5SMnl6UWRKUnRvVGhWcWlfT09pcDZOaDNFOHZGVEtEdFpfaHBSNnJLaTNmWmVrOXhtbDQ4SGlPRnFpSGNUdmx1eHpOQQ?oc=5)
+
+---
 
 ### [الوقاية من حصوات الكلى تبدأ صباحاً... إليك ما ينصح به الأطباء - الشرق الأوسط](https://news.google.com/rss/articles/CBMi7wNBVV95cUxPZXVWMnk1ZHhFZnBNS0xRQmdsN21MYXE2R05BcUc0V01kQVdnMEZpN3dRX0gtQmtpT3VtTlJLVVJDMHhZWUZibGQzTWJRbVJDNi1rMzVSd0ZlajZSQklWUkpSRHNfcHpyNEJCZ1pkOXptb2ZYdmdhUGpyWnI1X0lmY29Zc3BoalFPRXRVQ2J1R19vdXY0ak12RTBubG8wM0hnUWxnRDhLUDZFY2trM1BNTkVXMFNfZmJOb1pqOWJPRHVVNHJHc1hkNnIzOUEyWEF3TENqcklsalFFT0lNZnVPV1E4MUhET3lnU1JGMVZtdnEzQWR3QlhrbFBLYlRmeVR4NjJIcjJpdjdTYWsxMWpUVVVEUFlndXUyVnRfQ2JXOEl1NEJxcVVpR0huYzBIT0NkWk9kMU5kbTlUNmhGZkRIQkJZOEtfQzFlbncxMU9lS05TSlVfR2VJRU40cG5ja3NPU2VRODhvbnJLY2tFSmNMazNrQnRsOXItdUtYbkpaeVdsUDFKVmlnbWlaTU00dzhfc1VIdEh5YXNURHh1OURCVHc4Y2VPb2lva1hfOTM5VUdUb1JsMVdWekhHT1l3RmZ1RU5rbHQweGFaWm1MN1ZtTWQ0S1dXTjFRYmUxUVdJeVdoOFpzbjhERkpSUU05NkE?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Tazarotene. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/tazarotene/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # أخبار عن Tazarotene
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Tazarotene؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Tazarotene</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Tazarotene</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/tazarotene/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (12)
+
+### [حب الشباب لدى البالغين.. لماذا يصيب النساء أكثر من الرجال وما أسبابه؟ - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqblJueC1GblVaR29uTm1pV3VqcmJOWEY2aXJLeFRMNVlOMkhWTmlnZU1RYldzNmZ1YV9ydXFkdXA0SlBmeEVTVE9BTWY2ZHlvMkcwaQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">حب الشباب</span>
+
+<span class="news-basis">الصلة: “حب الشباب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqblJueC1GblVaR29uTm1pV3VqcmJOWEY2aXJLeFRMNVlOMkhWTmlnZU1RYldzNmZ1YV9ydXFkdXA0SlBmeEVTVE9BTWY2ZHlvMkcwaQ?oc=5)
+
+---
+
+### [ندبات حب الشباب الغائرة.. 6 طرق لتقليل ظهورها وتحسين ملمس البشرة - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JNnFwamk4RGdQSVZXRWNyQmpPVlp6allxWkJyZGhSUDUtN0NlMmxQT05UWEc1eDkzenVodzFiSS02RGh4aGpkdmNGbzFQV2VvRWpNcg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">حب الشباب</span>
+
+<span class="news-basis">الصلة: “حب الشباب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JNnFwamk4RGdQSVZXRWNyQmpPVlp6allxWkJyZGhSUDUtN0NlMmxQT05UWEc1eDkzenVodzFiSS02RGh4aGpkdmNGbzFQV2VvRWpNcg?oc=5)
+
+---
+
+### [نجمات عانين من حب الشباب فكيف عالجنها؟ - أمد للإعلام](https://news.google.com/rss/articles/CBMixAJBVV95cUxOZVZhalBLbVBzaEdvZ0lERUgtTnJRd3JDZDdkZ2F3azZGWHlrVUtscnhMQnEtTHYzWFM2ODRucUNJTU5vNWNwRE51YzdBNnJqY1daeUVZNXlITGFLQzM5bUM0a2liRE1EX2QtS1NMaG5xMERFMjE2TFlQM0ZRcHk4VHNCTXNaamF1UW8zQjNUTXhXUGNfYjliUEFmOFliX0V0QThQRlVBVXBKLWQ3bTQ4MlJpQ0J5ZHExZ1dyMDd5dzNWbXVVTGdIX1JNWEdNMVBQSklSWUFqSlViTW43Y3p6MWppTXRobjhDLXJsUmpSX0tSTkpZOUVHdHduVDNyazNWNjZ4VGlmUkZkOV85LW9IY0NxVk9GQ2NfbXYyd3FCckE5ZDBPeVNtUzhBYkk2YmhLREFiclhPbzEzZFVZcEdYRVFlVlk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">حب الشباب</span>
+
+<span class="news-basis">الصلة: “حب الشباب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMixAJBVV95cUxOZVZhalBLbVBzaEdvZ0lERUgtTnJRd3JDZDdkZ2F3azZGWHlrVUtscnhMQnEtTHYzWFM2ODRucUNJTU5vNWNwRE51YzdBNnJqY1daeUVZNXlITGFLQzM5bUM0a2liRE1EX2QtS1NMaG5xMERFMjE2TFlQM0ZRcHk4VHNCTXNaamF1UW8zQjNUTXhXUGNfYjliUEFmOFliX0V0QThQRlVBVXBKLWQ3bTQ4MlJpQ0J5ZHExZ1dyMDd5dzNWbXVVTGdIX1JNWEdNMVBQSklSWUFqSlViTW43Y3p6MWppTXRobjhDLXJsUmpSX0tSTkpZOUVHdHduVDNyazNWNjZ4VGlmUkZkOV85LW9IY0NxVk9GQ2NfbXYyd3FCckE5ZDBPeVNtUzhBYkk2YmhLREFiclhPbzEzZFVZcEdYRVFlVlk?oc=5)
+
+---
 
 ### [دراسة أمريكية تكشف علاقة محتملة بين زيوت الطبخ وإثارة حكّة الصدفية والأكزيما - صحيفة المرصد](https://news.google.com/rss/articles/CBMi4wZBVV95cUxONXFjU0tnN043Z0pMMU5FY0Rvb3VJcC04V3FaWnFESm1IaFdCUjBfUWJEZzFKRlFKNDhPOXdvTXdNeEdlQmk2dUplbHU1TmpGa2lUODBqSG92YVJhcURwWGNVTVdDbnJBTEczSFI1cGFVSlJEMnlNdzdXU2ZiX2lVTExFa0IyRFp3VVktbFRUZ0ZOVnFGdUpxR3NnOXVmdWJkQ0l5c1ZBbUxVN1V4WkZ0OF81SUtPV1B1M2dhcmEydXhidFJmdkdLSDE1VXdKcHhPUTh5LUZMZ3hqaFhWbmMzZUctLXZTU3U1S2JNSWRiMTR6WTVmSzhZenF2VkFGYTBMdk4zTXIxdFFVLXlqQVJjV1otQzdmTGVVWlFSMlRMTWhUSWlRalJQalQ3Qnl6c1hxTkhZLUlMcmw2VTVTSHVRN1p6YXQxU3FoNE00VXJLY2F1dkd1NWRjTzRaQkUtbk1pM0RDbzNYZTFKZkpKVVBXUjNVT1N6NHBlSF9mQWNlQWMtdWxEakVFaWM2XzFwV1ZiS2hFN1hlMC1TRG9tOGYzaGI2QndTdTNSZ3RhUmhtdUhKeGg2eTJETVA0T19OUFFjajF3X185SkpNaVptNWtnQnJxVkJ4TlFMTlA1YlExUkJBMnRKY1JWa2pHS1h3SDk3N19LQ1d4NXJvaWFyOUJlNm9ELUM1WHVIcURmaVB1Q3M2aEZNUW1xNVNlSnlPeW5zdGIzNkk3TWFoZVFCaXZYLVdEMXBKUmhWak8tUWU2QnFmM3VfY3dYVzdvR1FBVFpzOXk5UXJkTnB1ODNWN2t5UUlZT25YYk1xUzM0LVpoNEswX04wM01fN2hpYzg1R1NHLXdjeGRnWTNnQnU1MFRQbFVsMDhuU2FhZFF6MVV1OGlKbnl4cWJ2WU9Qa09IcHpKRUc0eDBJN05BaDJwaHB4ZW9HcWl3NF9Rb2trQ2N6MndDYmpKdjR1Q3RZYkpxa2lCeXpvZGRYWEpVMElCRVFndTB1Mjc5a1h3cmc4Q3dIZUVEVElnUldIZjZ2ZXVVU0QxZ051QTRrN3l2THp0Z0dKbWxfU3lTTVNXTXNlbTQ1Ykd3eV9WSzBrZzhmRkZ0TUtwbWRMcU9xWjdvUGtoR2NDUTl3V3lFeTR2Rk14Ym9wdTBVeVE?oc=5)
 

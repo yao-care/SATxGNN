@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Acarbose. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # أخبار عن Acarbose
@@ -70,6 +70,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GQWpPczhRa0dPYUhwejh0clZMU1UwRTdfT3cwNjJSY1A3OVBtU1Jkb3NPNVliaGN3R2VYT29wRC1kNHZUUlFodDBiY1dydmM?oc=5)
+
+---
+
+### [لماذا يحتاج كبار السن ومرضى السكري إلى اتخاذ احتياطات خاصة ضد حصى الكلى في الطقس البارد؟](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemFPTlJUdnkxc3NsZFpxbjh1VWJwRF9VVzF5cnkzaGFBSktBZ1M4ZUp6dGk1SmxIUEhRU2s0eUtKdHJmakZ2M1p0U1o1UkVmMlhmb0VFZWtENDZLUHJIanVIcGMxV3hHTjVTelBjSGxqdDVxSXR4b0M4YzBnQzFST3B2SGRyRjg2NHNYR2hmVlQ4UEk2MHJNV2cwOVJhakZHRWhfS2FoV1k?oc=5)
+
+2026-12-22 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">حصى الكلى</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemFPTlJUdnkxc3NsZFpxbjh1VWJwRF9VVzF5cnkzaGFBSktBZ1M4ZUp6dGk1SmxIUEhRU2s0eUtKdHJmakZ2M1p0U1o1UkVmMlhmb0VFZWtENDZLUHJIanVIcGMxV3hHTjVTelBjSGxqdDVxSXR4b0M4YzBnQzFST3B2SGRyRjg2NHNYR2hmVlQ4UEk2MHJNV2cwOVJhakZHRWhfS2FoV1k?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
-
----
-
-### [الصحة العالمية تطلق إرشادات جديدة لعلاج السكري من النوع الأول](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hckpSUFhpR0JVaTh1SkRUU2NfSU1Zdkg0NE1icC1fYjB0Z0JPU0l6dkZqNmRLSnp4VU8tMWFrbm4tVnpQYXVXcw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [RojNews.News](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hckpSUFhpR0JVaTh1SkRUU2NfSU1Zdkg0NE1icC1fYjB0Z0JPU0l6dkZqNmRLSnp4VU8tMWFrbm4tVnpQYXVXcw?oc=5)
 
 ---
 
