@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Paroxetine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Paroxetine
@@ -34,6 +34,56 @@ last_modified_at: 2026-12-24
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [هل يقود تصفح الهاتف ليلاً إلى القلق والاكتئاب؟ - شبكة الساعة](https://news.google.com/rss/articles/CBMi_AJBVV95cUxQU082ektRT0xjZE0wLWZWbm44S0RSbEh5S1FqSGtWLXd6aHE2T01GeFNERDFkR3l1OHhodkhBbXQ0OTRlOF9nYWdORzFHUklNZEdVNUtWOWRPZTVxYTdHMDZFZ1JBSk5tMGhoay1ndkdzWUtvOFp1MWtuQkdBODZ4ZDJDYzhjVFFFeVM3eFZ2cTBjWTVndkh6a2VLd1B2LVNDanQxOGJhZDRDcFBwR1BrX3lISkRwdjBQdXpJX3ZYVzhybEYyT2pSNjk3ODVXVFJtME9NUnozaTdfNE1WSFI0WTZpMWdYdEQwMnBkYl93NE9GSUdjZDNxeWxBYndlSlZKYmxFZ2hTVnVsaWVTZ3NoeHg1YVVyUmhvbzEySGJDNXY4VFBiWGtIZ250QjdlVzhWaGhObW4wdXBjdkE4cnJRdjAzS0NYcVI4bXpNREJ3TkNGNFBDVXlGNU1zUU9hTlNiaExKamhuLWxwbVl5S3VzbWtXZXduNmhtTTVNYQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة الساعة](https://news.google.com/rss/articles/CBMi_AJBVV95cUxQU082ektRT0xjZE0wLWZWbm44S0RSbEh5S1FqSGtWLXd6aHE2T01GeFNERDFkR3l1OHhodkhBbXQ0OTRlOF9nYWdORzFHUklNZEdVNUtWOWRPZTVxYTdHMDZFZ1JBSk5tMGhoay1ndkdzWUtvOFp1MWtuQkdBODZ4ZDJDYzhjVFFFeVM3eFZ2cTBjWTVndkh6a2VLd1B2LVNDanQxOGJhZDRDcFBwR1BrX3lISkRwdjBQdXpJX3ZYVzhybEYyT2pSNjk3ODVXVFJtME9NUnozaTdfNE1WSFI0WTZpMWdYdEQwMnBkYl93NE9GSUdjZDNxeWxBYndlSlZKYmxFZ2hTVnVsaWVTZ3NoeHg1YVVyUmhvbzEySGJDNXY4VFBiWGtIZ250QjdlVzhWaGhObW4wdXBjdkE4cnJRdjAzS0NYcVI4bXpNREJ3TkNGNFBDVXlGNU1zUU9hTlNiaExKamhuLWxwbVl5S3VzbWtXZXduNmhtTTVNYQ?oc=5)
+
+---
+
+### [تحركات أمريكية تثير القلق.. واشنطن تكثف استطلاعها للبنية الدفاعية لكوبا - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi9wJBVV95cUxOblFxb21tX2ZqdDAySk5HTmhfMHRTU08zb25LOGpzd0tFaUNGTlRPbF9hcUotVnpzeVBPdnNCRlpNVWxvSlY2RXN6VHRKTFQzZlFhbDBxLWdvM0QycjZVdVVZaGZMRUFLSGlCOUduS1pZY3o0eWNfV1I3VXlreTRFZGU0REo0Vl9RbFdGM21jZGFkRVVyZ2lFMDBra1drR0VsTEVJa2lacGpqcHZBMVkwcUVjRWs5UldCaDRIMkdWbXYzSUFPVW1WOGtYeFltVENjaEdhbGdma1ZKWXJ6RXZXZEpKV0NrYUVVSG1OYjNZWFduSXBPQjF3RTBjSWhzZEFsSGt4aHI4OHh3RzZmMDV1RlNxX3NwOHVsS0tmVUZsckpkTVd2R1dWOWk3cGNIeVZXZU5KYWVFam1vWnl6UDBvX2JtY1lfNFIxbjM1NHg1ajJPMUJTZloyZHViRG5ERXVzZWxEQk00c2w1WnpaQ3JoRWJHS2ZzV00?oc=5)
+
+2026-12-25 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi9wJBVV95cUxOblFxb21tX2ZqdDAySk5HTmhfMHRTU08zb25LOGpzd0tFaUNGTlRPbF9hcUotVnpzeVBPdnNCRlpNVWxvSlY2RXN6VHRKTFQzZlFhbDBxLWdvM0QycjZVdVVZaGZMRUFLSGlCOUduS1pZY3o0eWNfV1I3VXlreTRFZGU0REo0Vl9RbFdGM21jZGFkRVVyZ2lFMDBra1drR0VsTEVJa2lacGpqcHZBMVkwcUVjRWs5UldCaDRIMkdWbXYzSUFPVW1WOGtYeFltVENjaEdhbGdma1ZKWXJ6RXZXZEpKV0NrYUVVSG1OYjNZWFduSXBPQjF3RTBjSWhzZEFsSGt4aHI4OHh3RzZmMDV1RlNxX3NwOHVsS0tmVUZsckpkTVd2R1dWOWk3cGNIeVZXZU5KYWVFam1vWnl6UDBvX2JtY1lfNFIxbjM1NHg1ajJPMUJTZloyZHViRG5ERXVzZWxEQk00c2w1WnpaQ3JoRWJHS2ZzV00?oc=5)
+
+---
+
+### [هل يبدأ القلق من القلب؟ دراسة تكشف دورا لبروتين "بيزو 1"](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLRVFPN2syU1hyYngza3F4Vm9rR1FPV1FxUC1zazJKX2l2R0VydW91SmQ0WjhJRUJvN01mYTdwRTZoWTRrZ0N0NjFuRUJIblhw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [ahdath24.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLRVFPN2syU1hyYngza3F4Vm9rR1FPV1FxUC1zazJKX2l2R0VydW91SmQ0WjhJRUJvN01mYTdwRTZoWTRrZ0N0NjFuRUJIblhw?oc=5)
+
+---
+
+### [رسالة روبيو لموظفي الخارجية بمناسبة الكريسماس: عالمٌ «مسيحي حصراً» يثير القلق - نيو ترك بوست](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeG56R0VXUXlBSGRXNVYzTUZ4MXJOaWZYYVd5Z19QaUMwazVMRW11VVQyd0NQT0FuZGlyV2wzcW41al9NS0J2cTM2ZFo4UHJfZHpCUXk4ZEc0NkktRXBhM2xldXVENE0wR1hiVTRTc1ZfVWhCTWJFZkFLYWdldm0tRE1CU2tqTkJ4RHZRWVA5RGptVzNwWlV6Wl9YVXU4Q01KT3VIeEpVcW9scU0zbzR6QUJ1UVlUZ2c?oc=5)
+
+2026-12-24 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeG56R0VXUXlBSGRXNVYzTUZ4MXJOaWZYYVd5Z19QaUMwazVMRW11VVQyd0NQT0FuZGlyV2wzcW41al9NS0J2cTM2ZFo4UHJfZHpCUXk4ZEc0NkktRXBhM2xldXVENE0wR1hiVTRTc1ZfVWhCTWJFZkFLYWdldm0tRE1CU2tqTkJ4RHZRWVA5RGptVzNwWlV6Wl9YVXU4Q01KT3VIeEpVcW9scU0zbzR6QUJ1UVlUZ2c?oc=5)
+
+---
+
+### [لماذا يزداد القلق مع حلول الخريف؟ وكيف يمكن التعامل معه؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPN0huWVdNazZ4Q3NRNzFZRW9HNlBjVnZMNTJNV195b3FDSTlTMUh2eUJpMFR1dTZDQ0s5d1NXZXNpcGw2ZVo3LWhiaWdRVnpjQU5nZWlkVUlMV2FpOExFa1FhWW13VHBxX0ZNZW1LNXZJQ244OG1mWjlUUGNVc0dhMWdsbU85T0VoQndyZ2tocEd1R0lNX0FEQ3JIWm9GOWs2TmtVRDMwZUxVSmE4dEtpVWFFYmFKYmpLd21HWTlJbDRiN3VVUk1OZXB0amZic2VIcXN1XzNpSVFyLThEWm1hM3J6NmVZZEc2eUNQdjA4VE1wbDdlVDNSZko5eEFnVEcteXVtSHhQRHB5VTdaUG0wMVl5aXcwNFUxSXJVa0tMTmxxRnZueEM4d2lIaGZsZVBnYVdpNTcwT0xzSk0xRDIzQThTZjVfNllOcFBnUnNHRVZEYXBzb2tkSm5NejZhVGlhRjRtNG03b3RCWXIwdFFwcVc1MnUwVlBTRWc3Yk9QTnhMeWUwVlVaWG85MXdfV2hXbVZpTUY5NFVPeGprQk9qWVFUQkJsOFZ1U2lKT0cyT0tFTWZvRy14RkwweFplQm9kNDBKVnd3MV92OFVBTy1kcEFkQTV1WkZBQi1BNGZoRTBKV0o1WGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPN0huWVdNazZ4Q3NRNzFZRW9HNlBjVnZMNTJNV195b3FDSTlTMUh2eUJpMFR1dTZDQ0s5d1NXZXNpcGw2ZVo3LWhiaWdRVnpjQU5nZWlkVUlMV2FpOExFa1FhWW13VHBxX0ZNZW1LNXZJQ244OG1mWjlUUGNVc0dhMWdsbU85T0VoQndyZ2tocEd1R0lNX0FEQ3JIWm9GOWs2TmtVRDMwZUxVSmE4dEtpVWFFYmFKYmpLd21HWTlJbDRiN3VVUk1OZXB0amZic2VIcXN1XzNpSVFyLThEWm1hM3J6NmVZZEc2eUNQdjA4VE1wbDdlVDNSZko5eEFnVEcteXVtSHhQRHB5VTdaUG0wMVl5aXcwNFUxSXJVa0tMTmxxRnZueEM4d2lIaGZsZVBnYVdpNTcwT0xzSk0xRDIzQThTZjVfNllOcFBnUnNHRVZEYXBzb2tkSm5NejZhVGlhRjRtNG03b3RCWXIwdFFwcVc1MnUwVlBTRWc3Yk9QTnhMeWUwVlVaWG85MXdfV2hXbVZpTUY5NFVPeGprQk9qWVFUQkJsOFZ1U2lKT0cyT0tFTWZvRy14RkwweFplQm9kNDBKVnd3MV92OFVBTy1kcEFkQTV1WkZBQi1BNGZoRTBKV0o1WGc?oc=5)
+
+---
 
 ### [علاج الاكتئاب بالفطريات السحرية: أمل جديد بحلول 2027](https://news.google.com/rss/articles/CBMi4gNBVV95cUxOUHdFYUVKeXM1RHVENExNbzdiSS01aWRuMmFhb3doT2FHeE95WDhrdWMzN045MUpVRnIxNERPd0RWeTEyN0RUYkpzNVNQbGhmRzBnTGlnY1YzangtZm5TT2hVS292RDBDRFU3QmNaVUxmQUhsZXppdlNja3VidVJJT1NBXzByaTFNTXZzb2pya1pDNDdBaVlZUW5vVFJhbUtQcmI1bDJJZDdoZnZpV1dTbWtKempkdkpLbGhpZjMxUFNyd3ZZcmhBbmVGRU5Fb2J3bGJuNC1XV2cwVGxabFZDa1dsMHdtNUYzaklQQnNZbGRDZUF5RXQ2LURPanEzN21jTEl2cHFURjJjNkxLS3RQOVNHdG8zZWVYcGxpeTB1UzZCUFZvVGlmNVk1ZTNwWld3M1lUbWFocjVYb3p4UFBOajE3R0Y2V2kxblozdW12VzZVOF9ZRXlTUlJfdEg0LU5ldG1TVy1Wd3hjQTFRVVNTcWYwZlhVSS1xbk0ydXRhU3JEdEJ6NzZxSmNsQ1JSSFZUbG5EbF9tWmZCTUx1S25wU3hDUWV2S1RlTVJLeEJtR1B2R21Zel9DRE9ZdjhBdGxDZmc3cENVZHlBT0FTVDRnSlBxa1hRdk9CTnpjdmI4U1djUQ?oc=5)
 
@@ -112,16 +162,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Kooora](https://news.google.com/rss/articles/CBMixwRBVV95cUxQWUZDeThlU2xPYVZ3aVdtUjBMY2FyU0dPR1Q2SEtWV19SVnYwOW45T0c5dXZrdnhuMmNkNHV0ZHZqQmEzTXFsTjJPcFhiREFxOVI3Q1JQZUotLUhLeGJBLXFXOVNQRDBYUi0zUnZ1REdab3FKZDNTbGlhdWlaOUxaRTdPZlJ3NXFvSXNmQloyaHdRUm43Mnh5aUdnSWRYZkR6LWEzY2xxWWpWYVVqQzBSNk1pV0tCeHVib0J4ajQxaWRnc1dOd2lmbTd5aVdXSlFXUmZZR2hJcnFGMGstaU1kX2dpSmVOdWJYZnJ2MGlVcXJKOGg5eWo4d1Nwc2oyYm53YXJkaUZpSnVSaXQxd05zM3dMc3gtbVV3NVNfQ0Q2bU1ucjI3ZjNOWnYtWUd3bXhveE0yQklJUVRZUmN5OUxkaWxBTGtsRzd3ZFRvOHhoMFU2YnYwOW00YnVYUUo3elNDbEV6Vng2eFBPT1NvUUdUZTdsQ2tfNG1PM01kUDdZMG9CNVk3WkhKX2I4SWN4Z3o4TkNmVkxtVXIwZXBFUTVfVUtxZHlMZWZ3T3k0eTlPUzA2WWU1X25CN0pKTHo2NXA5czB0SmkwOTNBZmNjZGpKTWdNeGtrRHR2dnZ1TGJ4Y0pOSUNnRVFXZjVyYU5wdXdLZTdYbFdLM3BLa0dOT21JNWlEYXFGTGtMWkIxaXZlZXJZY0VCT0NLdlBBTlpHWlN6RzJhdHM2YnhpQXhEVlhObTdsUmVyQ1MzY1B3U05jQXBzM3pyVmVN?oc=5)
-
----
-
-### [لماذا يزداد القلق مع حلول الخريف؟ وكيف يمكن التعامل معه؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPN0huWVdNazZ4Q3NRNzFZRW9HNlBjVnZMNTJNV195b3FDSTlTMUh2eUJpMFR1dTZDQ0s5d1NXZXNpcGw2ZVo3LWhiaWdRVnpjQU5nZWlkVUlMV2FpOExFa1FhWW13VHBxX0ZNZW1LNXZJQ244OG1mWjlUUGNVc0dhMWdsbU85T0VoQndyZ2tocEd1R0lNX0FEQ3JIWm9GOWs2TmtVRDMwZUxVSmE4dEtpVWFFYmFKYmpLd21HWTlJbDRiN3VVUk1OZXB0amZic2VIcXN1XzNpSVFyLThEWm1hM3J6NmVZZEc2eUNQdjA4VE1wbDdlVDNSZko5eEFnVEcteXVtSHhQRHB5VTdaUG0wMVl5aXcwNFUxSXJVa0tMTmxxRnZueEM4d2lIaGZsZVBnYVdpNTcwT0xzSk0xRDIzQThTZjVfNllOcFBnUnNHRVZEYXBzb2tkSm5NejZhVGlhRjRtNG03b3RCWXIwdFFwcVc1MnUwVlBTRWc3Yk9QTnhMeWUwVlVaWG85MXdfV2hXbVZpTUY5NFVPeGprQk9qWVFUQkJsOFZ1U2lKT0cyT0tFTWZvRy14RkwweFplQm9kNDBKVnd3MV92OFVBTy1kcEFkQTV1WkZBQi1BNGZoRTBKV0o1WGc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPN0huWVdNazZ4Q3NRNzFZRW9HNlBjVnZMNTJNV195b3FDSTlTMUh2eUJpMFR1dTZDQ0s5d1NXZXNpcGw2ZVo3LWhiaWdRVnpjQU5nZWlkVUlMV2FpOExFa1FhWW13VHBxX0ZNZW1LNXZJQ244OG1mWjlUUGNVc0dhMWdsbU85T0VoQndyZ2tocEd1R0lNX0FEQ3JIWm9GOWs2TmtVRDMwZUxVSmE4dEtpVWFFYmFKYmpLd21HWTlJbDRiN3VVUk1OZXB0amZic2VIcXN1XzNpSVFyLThEWm1hM3J6NmVZZEc2eUNQdjA4VE1wbDdlVDNSZko5eEFnVEcteXVtSHhQRHB5VTdaUG0wMVl5aXcwNFUxSXJVa0tMTmxxRnZueEM4d2lIaGZsZVBnYVdpNTcwT0xzSk0xRDIzQThTZjVfNllOcFBnUnNHRVZEYXBzb2tkSm5NejZhVGlhRjRtNG03b3RCWXIwdFFwcVc1MnUwVlBTRWc3Yk9QTnhMeWUwVlVaWG85MXdfV2hXbVZpTUY5NFVPeGprQk9qWVFUQkJsOFZ1U2lKT0cyT0tFTWZvRy14RkwweFplQm9kNDBKVnd3MV92OFVBTy1kcEFkQTV1WkZBQi1BNGZoRTBKV0o1WGc?oc=5)
 
 ---
 
@@ -492,46 +532,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Assabah](https://news.google.com/rss/articles/CBMiREFVX3lxTE9FbFN1djR5WDRfSWxfTWliN3czLUlPRnVQWkVzbzBFaVhZcHVwOWdWeVFXai1ZVWlLRzdjdFhJaUd6TWtj?oc=5)
-
----
-
-### [الملاريا تثير القلق على حدود مصر الجنوبية؟ القاهرة ترسل بعثة طبية إلى السودان - اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SeHYxN04wQy1PbC1Gal84N1FiU1lVZUlHX3JjMnpCcmo3VXEzVDEyUThPVXg5T1NWNkstQnVSQ0xLQXNua1Y3TzNRZw?oc=5)
-
-2026-12-04 <span class="news-indication-tag">القلق</span> <span class="news-indication-tag">الملاريا</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SeHYxN04wQy1PbC1Gal84N1FiU1lVZUlHX3JjMnpCcmo3VXEzVDEyUThPVXg5T1NWNkstQnVSQ0xLQXNua1Y3TzNRZw?oc=5)
-
----
-
-### [تقرير من هارفارد يبرز الفرق بين القلق العابر والاضطرابات النفسية](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zbFZia0tWenBxb3ZtX3d0YmxuQk10QmhkSHN3X3R3MmJXTXZmaWs5MFVvU3dMR0IxUklfYTBuV0VTTWds?oc=5)
-
-2026-12-03 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zbFZia0tWenBxb3ZtX3d0YmxuQk10QmhkSHN3X3R3MmJXTXZmaWs5MFVvU3dMR0IxUklfYTBuV0VTTWds?oc=5)
-
----
-
-### [تقرير : الافراط في تناول السكريات خلال الطفولة قد يزيد خطر الاضطرابات القلق - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfazNyNmJKUkZLNWdrYndISk95dUdSU0p4RG1rVEhablJXZ2hncGx5UkV4Y3EydFlPbXFLcHd5R2wyazBUaUZOaDBMd1N0MXUyRWZtQk1mTHN3LU0xTmc?oc=5)
-
-2026-12-02 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfazNyNmJKUkZLNWdrYndISk95dUdSU0p4RG1rVEhablJXZ2hncGx5UkV4Y3EydFlPbXFLcHd5R2wyazBUaUZOaDBMd1N0MXUyRWZtQk1mTHN3LU0xTmc?oc=5)
-
----
-
-### [الرجل البالغ من العمر 45 عاماً، والذي كان يعاني من الاكتئاب بعد فقدان وظيفته، تظاهر بالذهاب إلى العمل كل يوم لإبقاء زوجته غافلة عن الأمر.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYldsbWtfb3FXZExyUGRJSXBnQ0RNTEI4Tmd0dVVEaWV6cExhRlptNktJRFZiS1BuUGNrT21aalM5cGV2X1dGVjNlLWtLOW5HZ0xjdWowY1VzMExsWnZWbHhuOFJvcGJ0SXJlNlBJOFdUem13cGppQzhWcmNjSkFFVW45NFQwVWpZNmFFcm00djVnWkl2bTFraElYb2FBUjlTUTBlSHprdGdTd2p4ZGZCUEt6Z18wSHVQU0hJ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">الاكتئاب</span>
-
-<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYldsbWtfb3FXZExyUGRJSXBnQ0RNTEI4Tmd0dVVEaWV6cExhRlptNktJRFZiS1BuUGNrT21aalM5cGV2X1dGVjNlLWtLOW5HZ0xjdWowY1VzMExsWnZWbHhuOFJvcGJ0SXJlNlBJOFdUem13cGppQzhWcmNjSkFFVW45NFQwVWpZNmFFcm00djVnWkl2bTFraElYb2FBUjlTUTBlSHprdGdTd2p4ZGZCUEt6Z18wSHVQU0hJ?oc=5)
 
 ---
 

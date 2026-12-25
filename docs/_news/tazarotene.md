@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Tazarotene. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/tazarotene/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Tazarotene
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Tazarotene؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Tazarotene</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Tazarotene</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/tazarotene/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (14)
+
+### [هكذا تفرّق بين الصدفية في فروة الرأس وقشرة الشعر - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54S2t4Rkh2dTJqTFFUbHMwblNuVHdEYnE0WWkxZmVmQmRUTFotMXZJcTlOOG01aW0yV0VrRjRURWF1TDRFeFhKZjUzd2hQR1NNNVBNMmttY0FZdkdQT19IZmVsLW0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54S2t4Rkh2dTJqTFFUbHMwblNuVHdEYnE0WWkxZmVmQmRUTFotMXZJcTlOOG01aW0yV0VrRjRURWF1TDRFeFhKZjUzd2hQR1NNNVBNMmttY0FZdkdQT19IZmVsLW0?oc=5)
+
+---
 
 ### [حب الشباب لدى البالغين.. لماذا يصيب النساء أكثر من الرجال وما أسبابه؟ - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqblJueC1GblVaR29uTm1pV3VqcmJOWEY2aXJLeFRMNVlOMkhWTmlnZU1RYldzNmZ1YV9ydXFkdXA0SlBmeEVTVE9BTWY2ZHlvMkcwaQ?oc=5)
 
@@ -44,6 +54,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">الصلة: “حب الشباب” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqblJueC1GblVaR29uTm1pV3VqcmJOWEY2aXJLeFRMNVlOMkhWTmlnZU1RYldzNmZ1YV9ydXFkdXA0SlBmeEVTVE9BTWY2ZHlvMkcwaQ?oc=5)
+
+---
+
+### [أظهرت دراسة يابانية أن التدخين قد يزيد من خطر الإصابة بمرض الصدفية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Tobaksfakta](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
 
 ---
 
@@ -64,6 +84,16 @@ last_modified_at: 2026-12-24
 <span class="news-basis">الصلة: “حب الشباب” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMixAJBVV95cUxOZVZhalBLbVBzaEdvZ0lERUgtTnJRd3JDZDdkZ2F3azZGWHlrVUtscnhMQnEtTHYzWFM2ODRucUNJTU5vNWNwRE51YzdBNnJqY1daeUVZNXlITGFLQzM5bUM0a2liRE1EX2QtS1NMaG5xMERFMjE2TFlQM0ZRcHk4VHNCTXNaamF1UW8zQjNUTXhXUGNfYjliUEFmOFliX0V0QThQRlVBVXBKLWQ3bTQ4MlJpQ0J5ZHExZ1dyMDd5dzNWbXVVTGdIX1JNWEdNMVBQSklSWUFqSlViTW43Y3p6MWppTXRobjhDLXJsUmpSX0tSTkpZOUVHdHduVDNyazNWNjZ4VGlmUkZkOV85LW9IY0NxVk9GQ2NfbXYyd3FCckE5ZDBPeVNtUzhBYkk2YmhLREFiclhPbzEzZFVZcEdYRVFlVlk?oc=5)
+
+---
+
+### [دراسة أمريكية تكشف علاقة محتملة بين زيوت الطبخ وإثارة حكّة الصدفية والأكزيما - صحيفة المرصد](https://news.google.com/rss/articles/CBMitgVBVV95cUxNQ2p1cy1zblFFUG5XMDdIY0FaWEhJM0gyQUo0UENvX3otU3VURWtYc1d3VlhqLUpRV3p1LVg2c0RFcHFMN09XU3Q0ajk2TDRtR0NPeTVvMktoMVhjbVViNjAzV2x1dnBralkxMnExRUNtQXhzaExIQjQwSUdKNFdYNGd0SWhhYWZZT0Z2dmVYemU2UWlZT3cyUkRqV3N2cEJDRndJdFZEdEJhZnpSVVJ1UjBGaVl4TmJqWXUyRW5sa3pidk4xaWtHbzlEb3R3MXl0dnZ3OEdMSnJ2ZkFYdDhUWDgxeG51UF9rUTJyOXN4bFpQSFN2Z0dLNGQ0LXVaWGlnUkV3OGNMYUNFblhLZkIyNlBVRW5nMFNTX2N5em1nWm9DLU9kV1hjOVZxTm9uQnl5UUpaWHlVNjEtbS1xOTI1NkJJQVc2M2ZwbFo1c01QSTBib1ZDV2ZuODhlbnNMYUpvblZPZEloeVZyQVZjSE1FMWZUUF8waWxYdjJXWFB0Sm1IY204bWxvX3NzeW5wZktyZkY5emdCaTE5c0xubS1QTHZ2b0VYVUNXVFlXRGNpLTM3U3VhUXhzd2hmbEtqUlVOYzBpb2RMTnl2SVhVemJhNlloeGNBS2ZQVExZcHM3czJNcTZLQm5lbXBVa2Z3R2tFQ1lmVWNBZnNmUnZ4WEptTWI5N3MxRUhSMDVoMUN6dUhKdG0zc19fbnFWZ0hzdm5lelZRNTJMVWd0XzNFZzNpTUFJclM2b0V5YmtuNEpvNW9saUFMUVVWSGlJYUwwSWxLVEdRVHRyVlJ1RmZfQy01bmQtdnRZUzFMS2E2VW5IYnBLcVhjeDZtTTR2NDhZRnVsdDNwejRibHhmR1c3N1JHM01MNDVpczBmNHB1REFfak4zSzZpMXpXeW1wNGRsTDJMLUNsV0tR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMitgVBVV95cUxNQ2p1cy1zblFFUG5XMDdIY0FaWEhJM0gyQUo0UENvX3otU3VURWtYc1d3VlhqLUpRV3p1LVg2c0RFcHFMN09XU3Q0ajk2TDRtR0NPeTVvMktoMVhjbVViNjAzV2x1dnBralkxMnExRUNtQXhzaExIQjQwSUdKNFdYNGd0SWhhYWZZT0Z2dmVYemU2UWlZT3cyUkRqV3N2cEJDRndJdFZEdEJhZnpSVVJ1UjBGaVl4TmJqWXUyRW5sa3pidk4xaWtHbzlEb3R3MXl0dnZ3OEdMSnJ2ZkFYdDhUWDgxeG51UF9rUTJyOXN4bFpQSFN2Z0dLNGQ0LXVaWGlnUkV3OGNMYUNFblhLZkIyNlBVRW5nMFNTX2N5em1nWm9DLU9kV1hjOVZxTm9uQnl5UUpaWHlVNjEtbS1xOTI1NkJJQVc2M2ZwbFo1c01QSTBib1ZDV2ZuODhlbnNMYUpvblZPZEloeVZyQVZjSE1FMWZUUF8waWxYdjJXWFB0Sm1IY204bWxvX3NzeW5wZktyZkY5emdCaTE5c0xubS1QTHZ2b0VYVUNXVFlXRGNpLTM3U3VhUXhzd2hmbEtqUlVOYzBpb2RMTnl2SVhVemJhNlloeGNBS2ZQVExZcHM3czJNcTZLQm5lbXBVa2Z3R2tFQ1lmVWNBZnNmUnZ4WEptTWI5N3MxRUhSMDVoMUN6dUhKdG0zc19fbnFWZ0hzdm5lelZRNTJMVWd0XzNFZzNpTUFJclM2b0V5YmtuNEpvNW9saUFMUVVWSGlJYUwwSWxLVEdRVHRyVlJ1RmZfQy01bmQtdnRZUzFMS2E2VW5IYnBLcVhjeDZtTTR2NDhZRnVsdDNwejRibHhmR1c3N1JHM01MNDVpczBmNHB1REFfak4zSzZpMXpXeW1wNGRsTDJMLUNsV0tR?oc=5)
 
 ---
 
@@ -114,16 +144,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [العربية](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQWndXN3kzdkZObzlyS1QzV1hJdU03cVQ5MmNMVmtVYWE2M3NhUXZRVXpFWC1XNWRJV01KVlpob1ZoMnNQejRXQThOWGJnRkgtM2hTQUdFWnNWTjNEMHFVT1E4Wm9LRXV0Ync2MEk2RUxlQXhqcldtMDdBV1BFVVpIYVBDdWZKM2NDeHdYbjBOSHFKbVpwMWJtYnAwak5pTXdSQXVHYm9ESWNOdGR0RnU2dEJLWS1NWmZQYm96aGVwaUJNR2RuUHZjdWFzREo1YWFoR21xaXRfc0hfa2Z4S2N1a3JDcTh3dlZPZHQxUnotS2V6VHVBNmlySDA4Zmk0UVBQU29TXzh2aEh6RXJmSDdUMC1ucGwwY1VXNkJSQVpkQ0c5VlRUZkxqR3VzMXRKXzZ4R3FjeVFKS3J6dlJJNDRTVkZzYjFjaWJyUUVQbjJHQjExbW15Q25RVzBJZjFDRGJLcDl4T3JIWmljOUg0RmllRnRvb0tZN1VnRGZKQmtvUWxFMDdpSDhURnJLNGVoZktraXBWaUxyaHpBWlZaZVBfNWQ2VnBaRVpFMHVubjZzQkxZNUlKd0o3SmFGak41UjJ5MXhmczdyUGQwaVZlR2JmT2RHcWE0NXR4LUIxMUU4UDJ1MUlz0gHqA0FVX3lxTE9iWHN2VVllZk1xUC13OUN4NjQ0TmZwd0k0dE5Ha3ZKazZacDdxT0NmYTkyWGxTRnBzVTNacExmYjR3S3o4YUxGdEdxOVFlRUp3ZEFqVzFzZG1uYjV3MWtwdzFaN2VJcXotdk16OG1KQ0pBWjBNQmNRUlBVMUQyQlBFNW8wRV8wMGdub2NQVE16SmcxdnQwT0hTVlZtaDh2eVE2OGVCdHFSdnd5bVdDQkxnVjRPYmZsZ1d1Z3Rsd2FfSHBkZXdHSUVTNUhTRldvUFRkcEphR1dYOGh2R0FJY05LR3BXUDRhVmNHbldueFZUUW1PYUIxeGVIVFQ0cXNSN1EyZXp5NTNESlNoMExhQkdsd3NfSm83V2p1Zlo4UXloY0ZUM3h6QlhvYm5oMElES2Y4V0NKZW9kVGRLNnVfWTJObXBnbG1KOFRBMUJlaWNsLVZZSEtPNEk0YTd1U2JRaDNhQW9MTmRmOUJXZVVfS2VDVFExZ1NwLTVfTklDaUpFSE9jeDdrcEs4cHJaVndXMGpjMVIyQWNzUS1reUU5X0ZzSjRVWUlVajlvNXRXQ24tanlDMlJaR2VKb0hQQUxMNzZkOVBqT09XMFdnQzRCV3dzVmU3Q0ZmVHUzMUk0R3hNbWt2R3VLQzVxR2c?oc=5)
-
----
-
-### [قد يزيد التدخين من خطر الإصابة بمرض الصدفية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">الصدفية</span>
-
-<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Tobaksfakta](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
 
 ---
 

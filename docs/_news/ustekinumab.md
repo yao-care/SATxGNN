@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ustekinumab. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/ustekinumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Ustekinumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ustekinumab؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Ustekinumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/ustekinumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (21)
+
+### [اللُّبان معجزة في التخفيف من التهاب المفاصل اخبارمحلية](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4UTJidHM3TjNCek9mbWJkU203SEdHZEc2VUtZd3c1dGE2aUxEVkhjbE85SDR2THphUTJzMVBhVFJ3VkFFVG5YY0VERDg2N0dRQnc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">التهاب المفاصل</span>
+
+<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [sahafah24.net](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4UTJidHM3TjNCek9mbWJkU203SEdHZEc2VUtZd3c1dGE2aUxEVkhjbE85SDR2THphUTJzMVBhVFJ3VkFFVG5YY0VERDg2N0dRQnc?oc=5)
+
+---
+
+### [هكذا تفرّق بين الصدفية في فروة الرأس وقشرة الشعر - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54S2t4Rkh2dTJqTFFUbHMwblNuVHdEYnE0WWkxZmVmQmRUTFotMXZJcTlOOG01aW0yV0VrRjRURWF1TDRFeFhKZjUzd2hQR1NNNVBNMmttY0FZdkdQT19IZmVsLW0?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54S2t4Rkh2dTJqTFFUbHMwblNuVHdEYnE0WWkxZmVmQmRUTFotMXZJcTlOOG01aW0yV0VrRjRURWF1TDRFeFhKZjUzd2hQR1NNNVBNMmttY0FZdkdQT19IZmVsLW0?oc=5)
+
+---
+
+### [أظهرت دراسة يابانية أن التدخين قد يزيد من خطر الإصابة بمرض الصدفية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Tobaksfakta](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
+
+---
+
+### [دراسة أمريكية تكشف علاقة محتملة بين زيوت الطبخ وإثارة حكّة الصدفية والأكزيما - صحيفة المرصد](https://news.google.com/rss/articles/CBMitgVBVV95cUxNQ2p1cy1zblFFUG5XMDdIY0FaWEhJM0gyQUo0UENvX3otU3VURWtYc1d3VlhqLUpRV3p1LVg2c0RFcHFMN09XU3Q0ajk2TDRtR0NPeTVvMktoMVhjbVViNjAzV2x1dnBralkxMnExRUNtQXhzaExIQjQwSUdKNFdYNGd0SWhhYWZZT0Z2dmVYemU2UWlZT3cyUkRqV3N2cEJDRndJdFZEdEJhZnpSVVJ1UjBGaVl4TmJqWXUyRW5sa3pidk4xaWtHbzlEb3R3MXl0dnZ3OEdMSnJ2ZkFYdDhUWDgxeG51UF9rUTJyOXN4bFpQSFN2Z0dLNGQ0LXVaWGlnUkV3OGNMYUNFblhLZkIyNlBVRW5nMFNTX2N5em1nWm9DLU9kV1hjOVZxTm9uQnl5UUpaWHlVNjEtbS1xOTI1NkJJQVc2M2ZwbFo1c01QSTBib1ZDV2ZuODhlbnNMYUpvblZPZEloeVZyQVZjSE1FMWZUUF8waWxYdjJXWFB0Sm1IY204bWxvX3NzeW5wZktyZkY5emdCaTE5c0xubS1QTHZ2b0VYVUNXVFlXRGNpLTM3U3VhUXhzd2hmbEtqUlVOYzBpb2RMTnl2SVhVemJhNlloeGNBS2ZQVExZcHM3czJNcTZLQm5lbXBVa2Z3R2tFQ1lmVWNBZnNmUnZ4WEptTWI5N3MxRUhSMDVoMUN6dUhKdG0zc19fbnFWZ0hzdm5lelZRNTJMVWd0XzNFZzNpTUFJclM2b0V5YmtuNEpvNW9saUFMUVVWSGlJYUwwSWxLVEdRVHRyVlJ1RmZfQy01bmQtdnRZUzFMS2E2VW5IYnBLcVhjeDZtTTR2NDhZRnVsdDNwejRibHhmR1c3N1JHM01MNDVpczBmNHB1REFfak4zSzZpMXpXeW1wNGRsTDJMLUNsV0tR?oc=5)
+
+2026-12-19 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMitgVBVV95cUxNQ2p1cy1zblFFUG5XMDdIY0FaWEhJM0gyQUo0UENvX3otU3VURWtYc1d3VlhqLUpRV3p1LVg2c0RFcHFMN09XU3Q0ajk2TDRtR0NPeTVvMktoMVhjbVViNjAzV2x1dnBralkxMnExRUNtQXhzaExIQjQwSUdKNFdYNGd0SWhhYWZZT0Z2dmVYemU2UWlZT3cyUkRqV3N2cEJDRndJdFZEdEJhZnpSVVJ1UjBGaVl4TmJqWXUyRW5sa3pidk4xaWtHbzlEb3R3MXl0dnZ3OEdMSnJ2ZkFYdDhUWDgxeG51UF9rUTJyOXN4bFpQSFN2Z0dLNGQ0LXVaWGlnUkV3OGNMYUNFblhLZkIyNlBVRW5nMFNTX2N5em1nWm9DLU9kV1hjOVZxTm9uQnl5UUpaWHlVNjEtbS1xOTI1NkJJQVc2M2ZwbFo1c01QSTBib1ZDV2ZuODhlbnNMYUpvblZPZEloeVZyQVZjSE1FMWZUUF8waWxYdjJXWFB0Sm1IY204bWxvX3NzeW5wZktyZkY5emdCaTE5c0xubS1QTHZ2b0VYVUNXVFlXRGNpLTM3U3VhUXhzd2hmbEtqUlVOYzBpb2RMTnl2SVhVemJhNlloeGNBS2ZQVExZcHM3czJNcTZLQm5lbXBVa2Z3R2tFQ1lmVWNBZnNmUnZ4WEptTWI5N3MxRUhSMDVoMUN6dUhKdG0zc19fbnFWZ0hzdm5lelZRNTJMVWd0XzNFZzNpTUFJclM2b0V5YmtuNEpvNW9saUFMUVVWSGlJYUwwSWxLVEdRVHRyVlJ1RmZfQy01bmQtdnRZUzFMS2E2VW5IYnBLcVhjeDZtTTR2NDhZRnVsdDNwejRibHhmR1c3N1JHM01MNDVpczBmNHB1REFfak4zSzZpMXpXeW1wNGRsTDJMLUNsV0tR?oc=5)
+
+---
 
 ### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
 
@@ -161,16 +201,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
-
----
-
-### [قد يزيد التدخين من خطر الإصابة بمرض الصدفية](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
-
-2026-12-10 <span class="news-indication-tag">الصدفية</span>
-
-<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Tobaksfakta](https://news.google.com/rss/articles/CBMi6gJBVV95cUxOcUF1XzdhV2pWUkVaczFnTHlmczdnOElSdFJmcDZKWlp2NTg2OXFLMmFmRmRPQzNKUUZVSk1idjNOT0p5R1JSbmdpaTA5S0pMVHMxZnNlMmNMVXJLNWFVQ3VyV1V4UFRrYXlRa3BrVnJvNGtsUVBIUlRnbXJMeG1OOHcyQWVvOE5XSGw2YWpsWHRaQ19UMDQ3TGNtUEFua1hSNU03d3RUVGpuMXBJcXUzYTFTWEgyNHVtUXM0cVRYTEZhZDloVjd0WVNWUUJXV2tsb1VOdGxYeFN3QjRHVzJNdHVKaU1Eb0NqbnhVNW9wZlNOYXpRN3RkVmYxU2NwdW52SUo4amYweVl4d2dfb285MGtJbHJlSnFFMGJqTlA2LURSVFNmWXYyS3VCRVE0YXZrVlJwUTlxankwRGY3RDd3cTBVVHAzUS1OWnZDMEpPc2NqeEF2emVsQ3EtSzlYZ3Y0dmVVQmRCMy1rdw?oc=5)
 
 ---
 

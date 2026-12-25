@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن الشقيقة (migraine disorder)"
+title: "أخبار عن الصداع النصفي (migraine disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الشقيقة (migraine disorder). 34 خبرًا، 57 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الصداع النصفي (migraine disorder). 35 خبرًا، 57 من الأدوية ذات الصلة."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
-# أخبار عن الشقيقة (migraine disorder)
+# أخبار عن الصداع النصفي (migraine disorder)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الشقيقة (migraine disorder)؟">
-يوجد حاليًا <strong>34 خبرًا</strong> عن <strong>الشقيقة (migraine disorder)</strong> و57 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الصداع النصفي (migraine disorder)؟">
+يوجد حاليًا <strong>35 خبرًا</strong> عن <strong>الصداع النصفي (migraine disorder)</strong> و57 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «الشقيقة» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الصداع النصفي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -73,7 +73,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (34)
+## أخبار ذات صلة (35)
+
+### [أسباب ومحفزات الصداع النصفي لدى الأطفال.. متى يصبح مدعاة للقلق الجاد؟ - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rYWJWUHQzY1QtQlNHNWRidDEwbDZ5VUlvUGhKckppQm5kWTZCb3BVaGoyanRLaVBUWlZFRzBSdmdXY1dBQV9NejZfM19zVFhaem9pQw?oc=5)
+
+2026-12-25
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rYWJWUHQzY1QtQlNHNWRidDEwbDZ5VUlvUGhKckppQm5kWTZCb3BVaGoyanRLaVBUWlZFRzBSdmdXY1dBQV9NejZfM19zVFhaem9pQw?oc=5)
+
+---
 
 ### [مصر: أمن الكويت الشقيقة جزاً لا يتجزأ من أمننا القومي - تحيا مصر](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uLVlnSFJNd0h5SzEyM2QwR1hWcFctckxsbWVFNmtuQkhrcnlCU3dkTlhtbVE0VlRPN3dkR0J2T1doX0hpa3FpVg?oc=5)
 

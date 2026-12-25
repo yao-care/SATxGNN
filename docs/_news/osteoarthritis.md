@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن خشونة المفاصل (osteoarthritis)"
+title: "أخبار عن الفصال العظمي (osteoarthritis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن خشونة المفاصل (osteoarthritis). 4 خبرًا، 12 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الفصال العظمي (osteoarthritis). 6 خبرًا، 12 من الأدوية ذات الصلة."
 permalink: /news/osteoarthritis/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
-# أخبار عن خشونة المفاصل (osteoarthritis)
+# أخبار عن الفصال العظمي (osteoarthritis)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ خشونة المفاصل (osteoarthritis)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>خشونة المفاصل (osteoarthritis)</strong> و12 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الفصال العظمي (osteoarthritis)؟">
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>الفصال العظمي (osteoarthritis)</strong> و12 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «خشونة المفاصل» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الفصال العظمي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,23 @@ last_modified_at: 2026-12-21
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (6)
+
+### [دراسة هندية: اللُّبان قد يساعد على تخفيف أعراض الفصال العظمي وترميم الغضروف المتضرر](https://news.google.com/rss/articles/CBMi_ARBVV95cUxOTF9ESGZNOW5TcHpBLVlEOTdZaDJMcE5GX3FfcEl2aC11MnVmcHJTZE1pT0t1cnZIcWZqb1ZyVm44cHFGeGVNcXNDUHdCLUNlSDRjWlRkYnRuazd4cENOeGRLS2JEbDg2dmpFLVRJRGx2R18xckIyWWtTbU9OZmZncjR0cmpKVUZTNW96VjVMNndVRXowODN6R21Xc2pZdTNOMUxUQTZxS00wcnZNd3lWcmJnYU5mcG1lVGJ6d1JoY0tDdmQwSnhkWEwtSVlyUWtneEFCUEU2MEtfNVZTczdfcGswZ0x1TWs4MWN6aVhRUVp6ZzIzaFdMRDlvY3ZpYWZiaW9ZUlFEVmtKcXpLWmwzbHB2eS1HaXdQd0VDTENLUDljbzBUTlNSSHlFcmNHQ1RlSndPLXIwdTZTdm1CbW5SelRlQ2RhcFVOX2w3SEcwUjhpcHB4aVY0ZVJfLXRqalBULW1HOVhzNTV6UjA0Z2hqV1dMQWtJblFJbkwxZWlUWWtfRDdYemgzOVdvd1RkU3pZV2ZBWklMTFZvajVTbGZrVFJTTmlkU2Qyb1JkWWlkWFRSMzJubURzME1yRGNZWlE4c1dYbVJEa2V1d2JnMVJYR1NiQUlxUWNPRlhnZnBxdTB1MXY1a2Rxbm05YXRtbVJTbHUtcGhVeExMaVpnam9Vb1NmX3pMNkcySE1ROU5jWkwxTWlCVmc3QmNOTmxSWmVSeC1nQjZfSjFkVVJVNzRvZzRLQTZEUFhLRnZlU2pEVHA1NnZNSjdJeTk1bUo3dV9LLUFfQjk0OEllNS0zbHBxZFdfR3ZRLXdrNFZJWGhzbkpaSlVlT25uXzhhdEg?oc=5)
+
+2026-12-24
+
+المصدر: [الديار](https://news.google.com/rss/articles/CBMi_ARBVV95cUxOTF9ESGZNOW5TcHpBLVlEOTdZaDJMcE5GX3FfcEl2aC11MnVmcHJTZE1pT0t1cnZIcWZqb1ZyVm44cHFGeGVNcXNDUHdCLUNlSDRjWlRkYnRuazd4cENOeGRLS2JEbDg2dmpFLVRJRGx2R18xckIyWWtTbU9OZmZncjR0cmpKVUZTNW96VjVMNndVRXowODN6R21Xc2pZdTNOMUxUQTZxS00wcnZNd3lWcmJnYU5mcG1lVGJ6d1JoY0tDdmQwSnhkWEwtSVlyUWtneEFCUEU2MEtfNVZTczdfcGswZ0x1TWs4MWN6aVhRUVp6ZzIzaFdMRDlvY3ZpYWZiaW9ZUlFEVmtKcXpLWmwzbHB2eS1HaXdQd0VDTENLUDljbzBUTlNSSHlFcmNHQ1RlSndPLXIwdTZTdm1CbW5SelRlQ2RhcFVOX2w3SEcwUjhpcHB4aVY0ZVJfLXRqalBULW1HOVhzNTV6UjA0Z2hqV1dMQWtJblFJbkwxZWlUWWtfRDdYemgzOVdvd1RkU3pZV2ZBWklMTFZvajVTbGZrVFJTTmlkU2Qyb1JkWWlkWFRSMzJubURzME1yRGNZWlE4c1dYbVJEa2V1d2JnMVJYR1NiQUlxUWNPRlhnZnBxdTB1MXY1a2Rxbm05YXRtbVJTbHUtcGhVeExMaVpnam9Vb1NmX3pMNkcySE1ROU5jWkwxTWlCVmc3QmNOTmxSWmVSeC1nQjZfSjFkVVJVNzRvZzRLQTZEUFhLRnZlU2pEVHA1NnZNSjdJeTk1bUo3dV9LLUFfQjk0OEllNS0zbHBxZFdfR3ZRLXdrNFZJWGhzbkpaSlVlT25uXzhhdEg?oc=5)
+
+---
+
+### [هل يساعد اللبان في علاج خشونة المفاصل؟.. نتائج علمية تثير الاهتمام - بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE50dXJ6Z1llNVZwSVh4QXE5UmYxWmJ0aXZnUlZRR25IeUV5MXlsS21ETGxLRTE0MjFBUlFFSnh5cDhfRlozblE?oc=5)
+
+2026-12-24
+
+المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE50dXJ6Z1llNVZwSVh4QXE5UmYxWmJ0aXZnUlZRR25IeUV5MXlsS21ETGxLRTE0MjFBUlFFSnh5cDhfRlozblE?oc=5)
+
+---
 
 ### [آلام الركبة في الشتاء ليست مقصورة على كبار السن فقط: 3 خرافات عن خشونة المفاصل - مانكيش نت](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUk9zTEI4Rm9lWS1XU3hDc3J0WkVPd0J3bmZGZlRRMmNGYl9DRmpBVWhLSnA1OVp2UzNQMjFiTWhxNEJXSGdSQld0YUNHVjZIYWd0ZTNuTzRPUUdkYm54anlrejRGQnNZRExzLTNvUmpxVmhRNmxjQTBzdjhSR3hwSXZSMjdETlRueDQ5ZUMwTHNjM3Y5OWxLMWJScDUtUk9pcnNNdEl3WFdXVGg2TjNzOThjR0V2aXNnc284RGlRNUowWVo3c0NwWTUwc3F1Y1VTSEF1Q0lFTVJvQ3ZkRVVMTlVHWG5rTWozZG13cGxKRlJsOTVhbkRQQ19RTGxrSW9McWtnV3ZCMUtYOUNIU0E5WGtkeVN6NVY4bnVuYVpmbDI0RVZuM1VoblJyNXYyUjVCMHViMXRlOXZXbDdLdnpzSnNn?oc=5)
 

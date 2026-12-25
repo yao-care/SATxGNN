@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Terazosin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Terazosin
@@ -54,6 +54,26 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+---
+
+### [«صفصاف الماء الشرقي» يرفع لمعان الشعر وقوته خلال 6 أشهر.. ودراسات تفصل بين الجودة وعلاج الصلع](https://news.google.com/rss/articles/CBMiREFVX3lxTE1SMVg5c1ZXdzcxU044eVVvcUlaM3ZxUEpaaGYxM0k3cDFleGF1RUNnRnNwMXN4R3d6S2lrY2lQLTdtV2h4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1SMVg5c1ZXdzcxU044eVVvcUlaM3ZxUEpaaGYxM0k3cDFleGF1RUNnRnNwMXN4R3d6S2lrY2lQLTdtV2h4?oc=5)
+
+---
+
 ### [عاصم فرج يحذر من تأخر علاج الصلع الوراثي لدى السيدات ويكشف أسباب تساقط الشعر بعد الولادة - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaUZDbncwQy1HR29VSDZRYU1HRXdaV01jMEhack1xZHNPVEg5LVNxcERiX3c0dWVSU0RlODhia2hiZ1J1YmtyZmpzNktOVTRraGhsdUIzd2hsWFptc0dJ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">الصلع</span> <span class="news-indication-tag">الصلع الوراثي</span>
@@ -64,13 +84,13 @@ last_modified_at: 2026-12-24
 
 ---
 
-### [يتفوق على علاجات الصلع... مشط كهربائي يعيد نمو الشعر - الشرق الأوسط](https://news.google.com/rss/articles/CBMitANBVV95cUxNQWozYkp5bmhFSzAwbGcyUHlyNVZLZGNSLVhnZU1RX0RDdXUxcll4RFJBTTJTaVg5SzVVdEFxaHROVHFJTzhhZlhTaF9IZ3dDMGp0UVVsT29sTXlHdGdieE01WEtqMEp3bFhZaFphNGN6alpnNEZHZXVSWkktaHhnbVRxdkpBbU12RjlpUE1DMktkaDdzMDhTVHVTWTlNeHZDOU5DXzV6TVJFdWg5UWhfRU9GWDVYaW80N3RTWmVzZGFUWWI0c2EydnYyZnFmSzlhQWZzWHlRbmNwZUlVRTBNdko4RGlsd0p6VFF5LW16UXN1cGl6VkZwdnBjX0szV21HTnZHb0tuRDM0RmV0bG5wZlFWNWszUWMxZkkyTTFHbkZSNVhvWXFfdEpUWGtHeGExaWlFa1g3elBXVUdIZ3BsSllmZ2cxUVMtRnl1dkd4c3AyY0FmY1NBb3duaVJHVVFJdk9WdFQzSEs1UFRsbmNnMXI1SFhPVWd4NE15VXNRZjhDdE1wWFdXLWdQcmQtU2plc0VsUGk4WGZ6bktTX080bEdYd0xKQmdtelRSZ3lXSnAzMk4z?oc=5)
+### [عاصم فرج يوضح طرق التعامل مع الصلع الوراثي لدى الرجال والسيدات - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE5XZ0E4TzJVeExTT19DM3pISEVYX1oxVUphd1E2S0tEQ2drRk5ITXh0alVxX3duTEdDejNlSGZZN19neTBK?oc=5)
 
-2026-12-22 <span class="news-indication-tag">الصلع</span>
+2026-12-22 <span class="news-indication-tag">الصلع</span> <span class="news-indication-tag">الصلع الوراثي</span>
 
 <span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitANBVV95cUxNQWozYkp5bmhFSzAwbGcyUHlyNVZLZGNSLVhnZU1RX0RDdXUxcll4RFJBTTJTaVg5SzVVdEFxaHROVHFJTzhhZlhTaF9IZ3dDMGp0UVVsT29sTXlHdGdieE01WEtqMEp3bFhZaFphNGN6alpnNEZHZXVSWkktaHhnbVRxdkpBbU12RjlpUE1DMktkaDdzMDhTVHVTWTlNeHZDOU5DXzV6TVJFdWg5UWhfRU9GWDVYaW80N3RTWmVzZGFUWWI0c2EydnYyZnFmSzlhQWZzWHlRbmNwZUlVRTBNdko4RGlsd0p6VFF5LW16UXN1cGl6VkZwdnBjX0szV21HTnZHb0tuRDM0RmV0bG5wZlFWNWszUWMxZkkyTTFHbkZSNVhvWXFfdEpUWGtHeGExaWlFa1g3elBXVUdIZ3BsSllmZ2cxUVMtRnl1dkd4c3AyY0FmY1NBb3duaVJHVVFJdk9WdFQzSEs1UFRsbmNnMXI1SFhPVWd4NE15VXNRZjhDdE1wWFdXLWdQcmQtU2plc0VsUGk4WGZ6bktTX080bEdYd0xKQmdtelRSZ3lXSnAzMk4z?oc=5)
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE5XZ0E4TzJVeExTT19DM3pISEVYX1oxVUphd1E2S0tEQ2drRk5ITXh0alVxX3duTEdDejNlSGZZN19neTBK?oc=5)
 
 ---
 
@@ -184,6 +204,16 @@ last_modified_at: 2026-12-24
 
 ---
 
+### [دواء جديد لعلاج الصلع الوراثي.. نتائج واعدة وطرح مرتقب في 2028 - شفقنا العراق](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iNi1DOFVYQk40OHhXaUhWRTRkM1JleWNyTEhZTmxtS0R2QnhRSjg4cFN1aXp3WmN0U25TQi1TUGVJVHhURDJlWVZDVzk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الصلع</span> <span class="news-indication-tag">الصلع الوراثي</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [شفقنا العراق](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iNi1DOFVYQk40OHhXaUhWRTRkM1JleWNyTEhZTmxtS0R2QnhRSjg4cFN1aXp3WmN0U25TQi1TUGVJVHhURDJlWVZDVzk?oc=5)
+
+---
+
 ### [متحدث الصحة يحذر من حقنة البرد.. تؤدي إلي ارتفاع ضغط الدم والإصابة بمرض السكري - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxOOHI3bmItc3JkaHUxRnhrZ1FFVnh4YUc2RWNZX1pvZ21ia2JFMFFpNU9DelZCMHd6RzA2NFRjTmpaTXBRVm56dVdYajZwUjBXN194UTdEUDY1Tjc2VnZLWnRtM0RDRzIxR3N0LUFVRUhXcC1RQXpub0ZDM0l5aWg1OFJadUR2RXFwNWcyQ3E4VE9uUVpicmQwd0pjakhsbEUycU1lbUFYS3Nyc0hFQVNMLWFkcy1oVTY4R2h4bDZ4Rm5LVk8tTkE3YnNyRmdKYkJKdGtVbkVOMHEwdVphUlY4cFMzTURRa1k2Q0ZvbzZ6YlQ2MmNHby1BZGdrZV9tTjA4aHpzSWZsenZqT2huTzlWT1BBcm95bmxLdi1lVGQ2Qkh1T1MyZWdxc0NMTXhseXFnSVk1RXA0VVJwWmJxTTJRODQ1akFzaVktNHB2dHNHXzhIUGlDQXAxU202aXlpTGN5aFNmaEJJQngybXVzSlBMbA?oc=5)
 
 2026-12-21 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">ارتفاع ضغط الدم</span> <span class="news-indication-tag">البرد</span>
@@ -210,7 +240,17 @@ last_modified_at: 2026-12-24
 
 <span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
-المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE53d0pXbEJqWDY0ZXYwc1RackFUa0RHTGhoZzZyVVV6WnVWSW9ueWlnMlVHaV9GS1AtdWlzTUEzV2FpR3B0?oc=5)
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE53d0pXbEJqWDY0ZXYwc1RackFUa0RHTGhoZzZyVVV6WnVWSW9ueWlnMlVHaV9GS1AtdWlzTUEzV2FpR3B0?oc=5)
+
+---
+
+### [يتفوق على علاجات الصلع... مشط كهربائي يعيد نمو الشعر - الشرق الأوسط](https://news.google.com/rss/articles/CBMitANBVV95cUxNQWozYkp5bmhFSzAwbGcyUHlyNVZLZGNSLVhnZU1RX0RDdXUxcll4RFJBTTJTaVg5SzVVdEFxaHROVHFJTzhhZlhTaF9IZ3dDMGp0UVVsT29sTXlHdGdieE01WEtqMEp3bFhZaFphNGN6alpnNEZHZXVSWkktaHhnbVRxdkpBbU12RjlpUE1DMktkaDdzMDhTVHVTWTlNeHZDOU5DXzV6TVJFdWg5UWhfRU9GWDVYaW80N3RTWmVzZGFUWWI0c2EydnYyZnFmSzlhQWZzWHlRbmNwZUlVRTBNdko4RGlsd0p6VFF5LW16UXN1cGl6VkZwdnBjX0szV21HTnZHb0tuRDM0RmV0bG5wZlFWNWszUWMxZkkyTTFHbkZSNVhvWXFfdEpUWGtHeGExaWlFa1g3elBXVUdIZ3BsSllmZ2cxUVMtRnl1dkd4c3AyY0FmY1NBb3duaVJHVVFJdk9WdFQzSEs1UFRsbmNnMXI1SFhPVWd4NE15VXNRZjhDdE1wWFdXLWdQcmQtU2plc0VsUGk4WGZ6bktTX080bEdYd0xKQmdtelRSZ3lXSnAzMk4z?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitANBVV95cUxNQWozYkp5bmhFSzAwbGcyUHlyNVZLZGNSLVhnZU1RX0RDdXUxcll4RFJBTTJTaVg5SzVVdEFxaHROVHFJTzhhZlhTaF9IZ3dDMGp0UVVsT29sTXlHdGdieE01WEtqMEp3bFhZaFphNGN6alpnNEZHZXVSWkktaHhnbVRxdkpBbU12RjlpUE1DMktkaDdzMDhTVHVTWTlNeHZDOU5DXzV6TVJFdWg5UWhfRU9GWDVYaW80N3RTWmVzZGFUWWI0c2EydnYyZnFmSzlhQWZzWHlRbmNwZUlVRTBNdko4RGlsd0p6VFF5LW16UXN1cGl6VkZwdnBjX0szV21HTnZHb0tuRDM0RmV0bG5wZlFWNWszUWMxZkkyTTFHbkZSNVhvWXFfdEpUWGtHeGExaWlFa1g3elBXVUdIZ3BsSllmZ2cxUVMtRnl1dkd4c3AyY0FmY1NBb3duaVJHVVFJdk9WdFQzSEs1UFRsbmNnMXI1SFhPVWd4NE15VXNRZjhDdE1wWFdXLWdQcmQtU2plc0VsUGk4WGZ6bktTX080bEdYd0xKQmdtelRSZ3lXSnAzMk4z?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi5wNBVV95cUxPdmtPRjZYT09NN1FBWXRoQjFFei1Zem1CRDdDQ18tcjlVVVFJNFpQbTBkM1E3T1lWTjVPenpXOU5VcjBrb1M3b3BsZHBzV01Md2hIZG10WGtQcDFkSzA3ZF96ZFZvMkNSb3ktQzI4TkNIWHplOVFCNlJNSzl2YmNNSkdVSk44M0VvNXE2LWpuUGFIRnlPaUlsUjRWN3dmZGlFRFNTd0VpRnZoYnFrc1NMTDhiLVJYQ3ZsdWl1aU8tampPcmpnT1FqSDJxT2o5czN1anBYVm5TZzREUGdvRkxmTWFvd0phODlmUDVfZExTS1p3bEZCUjk4V20yQy1xYjhkUmxZSGVuZ25fMzY5NFNBTUZSQU5CdjlOUVRTd1RJOW1iN01uMlB2UU54UXFEcDBmUmQzdWJKUk1aZHNmU2xwN1h6eGJaWDV4RkNEdl9VUmFnUFMwRWRnbUI5U2ZNYl9USG1XRkpPWnAwOGpPQVJQenFlc3RUWmt6S3ctdUp0UHl2M0lveXQ4YkZRMjBNS1I0QWtDMjR6bWZxUmhBaGtLLXBBdEY1RFhSS0RHZUxIR2dzWV9yYmtaeXVxZHd2bXJjWDBkNHItNGtzcGFJbDl1ZmhVOTR4MU5uTmZQNU5BaWt0UW9aa3o40gHiA0FVX3lxTFBBLUFXUDdxLW1OY0RiV2JXTEV2RUY4dnhmeWk3RWhNNTBuNE5FQ0g2Z2Y4X1lEOUVCa0pCMVBMUGo1WnFOM05kUlhzd3o1cXotX0hGQUh3NllWWkVnT2laNUxCNHJ1M1UtS3ZybjZmSGdNN2xPYzB2WXQzeTBzUl92Zm13RFkyVnhsTDJHV3NUVWNPajlZMWVVWkF0aWk0X3VOcU1MLWRKeGlJWkFnSGlYZFM1RG11RjVEN3RsWW9Ock4tazRRSE5lemhmeUJfZGRUaXBYZlV0NWdjT1lUYkJfTS14bGZFN3lGRlJkUnpHbG5IRXgyaXpnUmF2NFBHeEl0ZzhpX3Z0c0NNdzdjTDhUOV9jUWFGSE1fT1JvWi0yTm5KeEI0SS04X1QxRC1LMU1pVV9ISE1yNGdLajhxMXlDUXdSenZqcTZMa0dTWWZWMVQzakZ6UEtYaGFja293SDdmeUpTYmlmSElBdDNuNjNVMTRLbWwyNVZPMGdNZ3NIQ19YMkF5WldqZUxFc2R0Q1dzbVRtTkpCUkFXWDF6dlFmNDBKVVF6NmE0d09EX3djMFppSG93eWhRUEU5WnNZWGs2cmh2a0p6MWxySFpxV3A4SDJfSDl5S19pV0xVYjl6NEpR?oc=5)
-
----
-
-### [جلالة الملك المعظم يبعث رسالة خطية إلى سمو ولي العهد رئيس مجلس الوزراء بالمملكة العربية السعودية الشقيقة - جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTFBFWXJSbzBsdHN4WEkzN3NoSTVjaTF2TmFUNWFfbzBJY3M0RkVhRVphcTVERU1mMmllRU9VN3hCemVwalcwX2w2bV9KbVV6Wi1ndkM5ZkZXdXhLR2dmWGgyNjc4QW1oSy10ckJwTFRabmdsQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTFBFWXJSbzBsdHN4WEkzN3NoSTVjaTF2TmFUNWFfbzBJY3M0RkVhRVphcTVERU1mMmllRU9VN3hCemVwalcwX2w2bV9KbVV6Wi1ndkM5ZkZXdXhLR2dmWGgyNjc4QW1oSy10ckJwTFRabmdsQQ?oc=5)
-
----
-
-### [نور الغندور وشوق الهادي.. الثعلبة وتساقط الشعر يجبرانهما على حلق رأسيهما | ET بالعربي - ET بالعربي](https://news.google.com/rss/articles/CBMiygRBVV95cUxPTVlzMnJ5V3dnSmhtMVBaYzM3ckFDRUd2Wm5hWWFnVUx6RGdFak1JMVRWYlNFRVZsc2dHaEo3bzFYeGR0RkxZUDZabmJXOXN0cUtVcl81OXJWWU0tZlpVZ0lvdkdtenVXdnA5VXl6R0tjRmI0d2JtS0loZUxDVlk0dkNLMXZlcldTd0pzMWdISVgzLVhNV3J4bGhDcVhOeVZ0SU1acUVoUDJ4QXJCaUdHeXlRVkNSMFQ1WmtiUnZYRVktRnpfNTlPbGQwOFl4UkZpWEU5eGVhZDlnTjhhOVhkaE1hbW84b3NBZzBWemJDQ19QMzFBZmVCN1dCdVliLUFwZmpPT1JlSFhWVWR6X0ctT1NUTVBfNVJzekpKVlBrbDlVZGZ3QnAyTmZHbFJyYjJBRDNBS3RTWFgxdHpoaV9jVWw2Rk5ONDBIc1NyQUxtMm1RZDVQeEZRSGZpTFFGYTJfUEhiU25oUG9JYnFXYzVnS00yemFCQ3IwY25XeFd6MkgwN3hXTVRraUNOTmhzdEhCZW1leFZIUzlVVGpfWVlsdW5jS3ZvdzhFYVlyV3NPNnhuVkx3Y3RhTW84MXFuY2ZqQnVkMms2dXQxeGFCU1p2R081X2ZtVEthdzdudzlzVUgzbHpKOXpGeUU3RkJFYzFqbUJkRFVCaWdNU2N6WGxNdnBseTZIR3l4bGpEQTZUeW9HSk1mbzRYYlNzeVpZXzA5Y29kaXlKVFVWeXhSQ0VDODR0T2YzeWRJdkxGcmgyb0NWYXgwOVdZM3VB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">الثعلبة</span>
-
-<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [ET بالعربي](https://news.google.com/rss/articles/CBMiygRBVV95cUxPTVlzMnJ5V3dnSmhtMVBaYzM3ckFDRUd2Wm5hWWFnVUx6RGdFak1JMVRWYlNFRVZsc2dHaEo3bzFYeGR0RkxZUDZabmJXOXN0cUtVcl81OXJWWU0tZlpVZ0lvdkdtenVXdnA5VXl6R0tjRmI0d2JtS0loZUxDVlk0dkNLMXZlcldTd0pzMWdISVgzLVhNV3J4bGhDcVhOeVZ0SU1acUVoUDJ4QXJCaUdHeXlRVkNSMFQ1WmtiUnZYRVktRnpfNTlPbGQwOFl4UkZpWEU5eGVhZDlnTjhhOVhkaE1hbW84b3NBZzBWemJDQ19QMzFBZmVCN1dCdVliLUFwZmpPT1JlSFhWVWR6X0ctT1NUTVBfNVJzekpKVlBrbDlVZGZ3QnAyTmZHbFJyYjJBRDNBS3RTWFgxdHpoaV9jVWw2Rk5ONDBIc1NyQUxtMm1RZDVQeEZRSGZpTFFGYTJfUEhiU25oUG9JYnFXYzVnS00yemFCQ3IwY25XeFd6MkgwN3hXTVRraUNOTmhzdEhCZW1leFZIUzlVVGpfWVlsdW5jS3ZvdzhFYVlyV3NPNnhuVkx3Y3RhTW84MXFuY2ZqQnVkMms2dXQxeGFCU1p2R081X2ZtVEthdzdudzlzVUgzbHpKOXpGeUU3RkJFYzFqbUJkRFVCaWdNU2N6WGxNdnBseTZIR3l4bGpEQTZUeW9HSk1mbzRYYlNzeVpZXzA5Y29kaXlKVFVWeXhSQ0VDODR0T2YzeWRJdkxGcmgyb0NWYXgwOVdZM3VB?oc=5)
-
----
-
-### [جلالة الملك المعظم يتلقى برقيات تهنئة من قادة الدول الشقيقة والصديقة بمناسبة الأعياد الوطنية - جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTE9zQlhsUXlFdDRJbUZERVZyUXBvMTdsRnlsMWplaXpNQnNFc0xPOER5XzJlNXAyUXFYOGRQOGJWTm9ZTEJvVV9BZ1NQYTYtZmtWZW5CVUlaRzB6d19LczRSOVZhUGRFR3lia1FyQ29QT3NkZw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTE9zQlhsUXlFdDRJbUZERVZyUXBvMTdsRnlsMWplaXpNQnNFc0xPOER5XzJlNXAyUXFYOGRQOGJWTm9ZTEJvVV9BZ1NQYTYtZmtWZW5CVUlaRzB6d19LczRSOVZhUGRFR3lia1FyQ29QT3NkZw?oc=5)
-
----
-
-### [فخامة الرئيس يؤكد حرص مصر على دعم المشروعات التنموية بدول حوض النيل الشقيقة](https://news.google.com/rss/articles/CBMi1wRBVV95cUxPZnZ2UGlTQkYtMU1FS3A5Nk9vVENndFVBRzJFUFhfVlB0eEtfSm5ldzdYUkNIMFVyMng4NUM1NHR0VDliX0MyeDRzd2lWZ1hHTkxDdHZYcm10aF9pOG1yTGNWa2lCQ3JxVDhGY2oyLUxSMUF4WnhvU3liYkhaQTMxNjE1Vzcza1hFYzVjMHBoT0YweDVTUXVsd25reGpCeF9YS080SW0yZWlhREd1bUtGcm1WMG9LNFhnSUdnX1dVRDFQejRGUTRaZ1ZHZnpReXVwdUc2a3I4NTdwclVLc1JzUTBJTkZlNUZVelBBcHBoSXFSWXlQekFoVFNLZGpXaXcycHByeTZfbFdEN19NU3FlNjMwMG0wbDU4V1lHM2RMQkl3WGhkWU5tNjRrRF9VeTRtczZWcmFxWktfeVYxTXRSTmFmZXYwQWR5UjhXZWRNcHhMTmJUX2RqUU5vSmNQNHZDdWpic2lRNW9RWEZDeWNwMnpzTDJyaXF5ZENfSUJMaG1HRnIzREZFRFRLbHFQMlg3bGpQcjVQYzdFS3JubTNUWXFtZjk1RlVRNGlKRXdnVHM0ZGh0amZzaEJvdVZFTEJqRXpheTFELS1BNTR4ZFotMV9JdU1haUhKeUpFQVU2cU1TWl9SdzZrZnZLc1QzM1lPVC1Lb3prcnBsSTl5RzhSZlJJM2dPUXlNaUNSMFA2M0JtT3lFclVqam1ubTNWcEVYaXZvSmI1U090NzRXVUFYbW5RczhvWGo5VFBXa3NhQ2RCcXF6ZGRUZ1NSTGJVWmNRb2FfVGVtbw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [مبتدا](https://news.google.com/rss/articles/CBMi1wRBVV95cUxPZnZ2UGlTQkYtMU1FS3A5Nk9vVENndFVBRzJFUFhfVlB0eEtfSm5ldzdYUkNIMFVyMng4NUM1NHR0VDliX0MyeDRzd2lWZ1hHTkxDdHZYcm10aF9pOG1yTGNWa2lCQ3JxVDhGY2oyLUxSMUF4WnhvU3liYkhaQTMxNjE1Vzcza1hFYzVjMHBoT0YweDVTUXVsd25reGpCeF9YS080SW0yZWlhREd1bUtGcm1WMG9LNFhnSUdnX1dVRDFQejRGUTRaZ1ZHZnpReXVwdUc2a3I4NTdwclVLc1JzUTBJTkZlNUZVelBBcHBoSXFSWXlQekFoVFNLZGpXaXcycHByeTZfbFdEN19NU3FlNjMwMG0wbDU4V1lHM2RMQkl3WGhkWU5tNjRrRF9VeTRtczZWcmFxWktfeVYxTXRSTmFmZXYwQWR5UjhXZWRNcHhMTmJUX2RqUU5vSmNQNHZDdWpic2lRNW9RWEZDeWNwMnpzTDJyaXF5ZENfSUJMaG1HRnIzREZFRFRLbHFQMlg3bGpQcjVQYzdFS3JubTNUWXFtZjk1RlVRNGlKRXdnVHM0ZGh0amZzaEJvdVZFTEJqRXpheTFELS1BNTR4ZFotMV9JdU1haUhKeUpFQVU2cU1TWl9SdzZrZnZLc1QzM1lPVC1Lb3prcnBsSTl5RzhSZlJJM2dPUXlNaUNSMFA2M0JtT3lFclVqam1ubTNWcEVYaXZvSmI1U090NzRXVUFYbW5RczhvWGo5VFBXa3NhQ2RCcXF6ZGRUZ1NSTGJVWmNRb2FfVGVtbw?oc=5)
 
 ---
 

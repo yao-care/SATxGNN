@@ -90,6 +90,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [الذكاء الاصطناعي يرصد خطر سرطان البنكرياس مبكراً - الشرق الأوسط](https://news.google.com/rss/articles/CBMiugNBVV95cUxPV1UyaGZBZzdHeWFNTmpGTEktc041V0RsSHdqbi0xR0NkRnNVTTRvZnVGbGFLclJiVExUazVaQzdHTzZLMlJqdW9fOXJFS1pISUxkeF90SzltSXpFb2dLV2JkcE9HT253aEV5VlY1aGJCVjc0dnNMTkJ1RGJaaTh5cG1Id0hMTF9PU3pObFdTVFg2akFISnJfaTNWdjNDVnoyckk0WkRXcFFfODZnWXVPSmpYVU9lX0Fya2Vvc0pvSVhsN01GYkpuZnVPTm1oT2ZwMEJDNHB4Y3B1UVFtTGFjZzE4ZW4xa0JOWDNpd2hwWDdEVXNnX1ZSVUdnZGpCSXBrQTNtTnZqak4teVFxS0V1eXoyNGpCbUJiUFZCdktEaERkWVJQS2QwcUEyeW9mbGZHc1p0LWVyaHdaUmE5T0kzeHJPemRCYjE0QU1WU0gxV3B0emc5aG9sUHlZOUFlZTVjUFFpMnR0VlhjSWJodERwd1cteDJfOTBhNzB6ZFZyczNZeHBUVEtKempsUlhnM3RsUXlvdDc5emxFVE5uYjhNX2NxZlVDZHdlRm9tMWF3ZXd2OU82RWlzLVd3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiugNBVV95cUxPV1UyaGZBZzdHeWFNTmpGTEktc041V0RsSHdqbi0xR0NkRnNVTTRvZnVGbGFLclJiVExUazVaQzdHTzZLMlJqdW9fOXJFS1pISUxkeF90SzltSXpFb2dLV2JkcE9HT253aEV5VlY1aGJCVjc0dnNMTkJ1RGJaaTh5cG1Id0hMTF9PU3pObFdTVFg2akFISnJfaTNWdjNDVnoyckk0WkRXcFFfODZnWXVPSmpYVU9lX0Fya2Vvc0pvSVhsN01GYkpuZnVPTm1oT2ZwMEJDNHB4Y3B1UVFtTGFjZzE4ZW4xa0JOWDNpd2hwWDdEVXNnX1ZSVUdnZGpCSXBrQTNtTnZqak4teVFxS0V1eXoyNGpCbUJiUFZCdktEaERkWVJQS2QwcUEyeW9mbGZHc1p0LWVyaHdaUmE5T0kzeHJPemRCYjE0QU1WU0gxV3B0emc5aG9sUHlZOUFlZTVjUFFpMnR0VlhjSWJodERwd1cteDJfOTBhNzB6ZFZyczNZeHBUVEtKempsUlhnM3RsUXlvdDc5emxFVE5uYjhNX2NxZlVDZHdlRm9tMWF3ZXd2OU82RWlzLVd3?oc=5)
+
+---
+
 ### [السعودية تعتمد علاجًا جديدًا لمواجهة سرطان المعدة في مراحله المتقدمة ويطيل فرص البقاء - خاص عن مصر](https://news.google.com/rss/articles/CBMivwJBVV95cUxNVE9kWW04UHhqWkU3QWZHdTFzMFVxQkZybWJBLURJTjU2b3N3UDRhOXlmWWFRT0l4bVRpbDl6MU1zRlZVdVB0N28tTWg2NjZvOTR4OW9yc0tfRXJWRkZfUXVOVi1iclpiM2NDSzZ2VVJrdmwxTE1WVW1CVVNabVBYeDIzcTJhV3dCWXRuSXJjSWdxTzZSSHZDQUNRbmxKTUFSbTlLUDRyV1JwZjAzYnI1cjlVTllCLW9fQTJJMlVEWGZlOG9SYkhxYzhIQk8yZjV3QVJLODZlWTN0akVMT0JXdTE2ejJkQzlnZkdJa3BWaG5VM3A0QWk4UWI2WVFHc2hYWFo5MTQ0a1ZUUDItSkV3aWh6WENHdVVRWlZ6WVloanlKWERCNnhRR3I3RUFmYXRuYU1xdjJobE1KSUlIQlhr?oc=5)
 
 2026-12-23 <span class="news-indication-tag">سرطان</span>
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DQVY1WkFvRlp1RW00V1dZb0R4UnZOYWh3c3NlUmlHbmxVNkdGM3RnYVFpRkJxQ1ZoUzhjLWFOZkVlMFJMNUdsOXl0M29tR0VpV09vYUgtR1MybTRxU1ktR0pFbw?oc=5)
-
----
-
-### [رئيس قسم الأورام في مستشفى باخ ماي يحدد الفئات التي تحتاج إلى فحص سرطان الكبد.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUM2LWdKQ3JndUFFS3lUTU9FcUVSM1VtYUJ6M0xmX3VUbDQway1qSFBCYUhGYzVpcEd1S3VMc2hlMnFtOXM1cGZQNk5jRFlqTUxRQlVCNW9zRXp0ejJwNUc1VVVQeHFPMEthVkkyNVZnelR1cFByMDNUOVdObjJkcWRUU1ZKRUtIZDRqRWhGNlgzT0wwM182R2xHQi1pT29tLWt6ZnA2TVhnQjg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUM2LWdKQ3JndUFFS3lUTU9FcUVSM1VtYUJ6M0xmX3VUbDQway1qSFBCYUhGYzVpcEd1S3VMc2hlMnFtOXM1cGZQNk5jRFlqTUxRQlVCNW9zRXp0ejJwNUc1VVVQeHFPMEthVkkyNVZnelR1cFByMDNUOVdObjJkcWRUU1ZKRUtIZDRqRWhGNlgzT0wwM182R2xHQi1pT29tLWt6ZnA2TVhnQjg?oc=5)
 
 ---
 

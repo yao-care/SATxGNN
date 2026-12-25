@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Midazolam. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/midazolam/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Midazolam
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Midazolam؟">
-يوجد حاليًا <strong>44 خبرًا</strong> عن <strong>Midazolam</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>48 خبرًا</strong> عن <strong>Midazolam</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (44)
+## أخبار ذات صلة (48)
+
+### [هل يقود تصفح الهاتف ليلاً إلى القلق والاكتئاب؟ - شبكة الساعة](https://news.google.com/rss/articles/CBMi_AJBVV95cUxQU082ektRT0xjZE0wLWZWbm44S0RSbEh5S1FqSGtWLXd6aHE2T01GeFNERDFkR3l1OHhodkhBbXQ0OTRlOF9nYWdORzFHUklNZEdVNUtWOWRPZTVxYTdHMDZFZ1JBSk5tMGhoay1ndkdzWUtvOFp1MWtuQkdBODZ4ZDJDYzhjVFFFeVM3eFZ2cTBjWTVndkh6a2VLd1B2LVNDanQxOGJhZDRDcFBwR1BrX3lISkRwdjBQdXpJX3ZYVzhybEYyT2pSNjk3ODVXVFJtME9NUnozaTdfNE1WSFI0WTZpMWdYdEQwMnBkYl93NE9GSUdjZDNxeWxBYndlSlZKYmxFZ2hTVnVsaWVTZ3NoeHg1YVVyUmhvbzEySGJDNXY4VFBiWGtIZ250QjdlVzhWaGhObW4wdXBjdkE4cnJRdjAzS0NYcVI4bXpNREJ3TkNGNFBDVXlGNU1zUU9hTlNiaExKamhuLWxwbVl5S3VzbWtXZXduNmhtTTVNYQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شبكة الساعة](https://news.google.com/rss/articles/CBMi_AJBVV95cUxQU082ektRT0xjZE0wLWZWbm44S0RSbEh5S1FqSGtWLXd6aHE2T01GeFNERDFkR3l1OHhodkhBbXQ0OTRlOF9nYWdORzFHUklNZEdVNUtWOWRPZTVxYTdHMDZFZ1JBSk5tMGhoay1ndkdzWUtvOFp1MWtuQkdBODZ4ZDJDYzhjVFFFeVM3eFZ2cTBjWTVndkh6a2VLd1B2LVNDanQxOGJhZDRDcFBwR1BrX3lISkRwdjBQdXpJX3ZYVzhybEYyT2pSNjk3ODVXVFJtME9NUnozaTdfNE1WSFI0WTZpMWdYdEQwMnBkYl93NE9GSUdjZDNxeWxBYndlSlZKYmxFZ2hTVnVsaWVTZ3NoeHg1YVVyUmhvbzEySGJDNXY4VFBiWGtIZ250QjdlVzhWaGhObW4wdXBjdkE4cnJRdjAzS0NYcVI4bXpNREJ3TkNGNFBDVXlGNU1zUU9hTlNiaExKamhuLWxwbVl5S3VzbWtXZXduNmhtTTVNYQ?oc=5)
+
+---
+
+### [تحركات أمريكية تثير القلق.. واشنطن تكثف استطلاعها للبنية الدفاعية لكوبا - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi9wJBVV95cUxOblFxb21tX2ZqdDAySk5HTmhfMHRTU08zb25LOGpzd0tFaUNGTlRPbF9hcUotVnpzeVBPdnNCRlpNVWxvSlY2RXN6VHRKTFQzZlFhbDBxLWdvM0QycjZVdVVZaGZMRUFLSGlCOUduS1pZY3o0eWNfV1I3VXlreTRFZGU0REo0Vl9RbFdGM21jZGFkRVVyZ2lFMDBra1drR0VsTEVJa2lacGpqcHZBMVkwcUVjRWs5UldCaDRIMkdWbXYzSUFPVW1WOGtYeFltVENjaEdhbGdma1ZKWXJ6RXZXZEpKV0NrYUVVSG1OYjNZWFduSXBPQjF3RTBjSWhzZEFsSGt4aHI4OHh3RzZmMDV1RlNxX3NwOHVsS0tmVUZsckpkTVd2R1dWOWk3cGNIeVZXZU5KYWVFam1vWnl6UDBvX2JtY1lfNFIxbjM1NHg1ajJPMUJTZloyZHViRG5ERXVzZWxEQk00c2w1WnpaQ3JoRWJHS2ZzV00?oc=5)
+
+2026-12-25 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi9wJBVV95cUxOblFxb21tX2ZqdDAySk5HTmhfMHRTU08zb25LOGpzd0tFaUNGTlRPbF9hcUotVnpzeVBPdnNCRlpNVWxvSlY2RXN6VHRKTFQzZlFhbDBxLWdvM0QycjZVdVVZaGZMRUFLSGlCOUduS1pZY3o0eWNfV1I3VXlreTRFZGU0REo0Vl9RbFdGM21jZGFkRVVyZ2lFMDBra1drR0VsTEVJa2lacGpqcHZBMVkwcUVjRWs5UldCaDRIMkdWbXYzSUFPVW1WOGtYeFltVENjaEdhbGdma1ZKWXJ6RXZXZEpKV0NrYUVVSG1OYjNZWFduSXBPQjF3RTBjSWhzZEFsSGt4aHI4OHh3RzZmMDV1RlNxX3NwOHVsS0tmVUZsckpkTVd2R1dWOWk3cGNIeVZXZU5KYWVFam1vWnl6UDBvX2JtY1lfNFIxbjM1NHg1ajJPMUJTZloyZHViRG5ERXVzZWxEQk00c2w1WnpaQ3JoRWJHS2ZzV00?oc=5)
+
+---
+
+### [هل يبدأ القلق من القلب؟ دراسة تكشف دورا لبروتين "بيزو 1"](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLRVFPN2syU1hyYngza3F4Vm9rR1FPV1FxUC1zazJKX2l2R0VydW91SmQ0WjhJRUJvN01mYTdwRTZoWTRrZ0N0NjFuRUJIblhw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [ahdath24.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBLRVFPN2syU1hyYngza3F4Vm9rR1FPV1FxUC1zazJKX2l2R0VydW91SmQ0WjhJRUJvN01mYTdwRTZoWTRrZ0N0NjFuRUJIblhw?oc=5)
+
+---
+
+### [رسالة روبيو لموظفي الخارجية بمناسبة الكريسماس: عالمٌ «مسيحي حصراً» يثير القلق - نيو ترك بوست](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeG56R0VXUXlBSGRXNVYzTUZ4MXJOaWZYYVd5Z19QaUMwazVMRW11VVQyd0NQT0FuZGlyV2wzcW41al9NS0J2cTM2ZFo4UHJfZHpCUXk4ZEc0NkktRXBhM2xldXVENE0wR1hiVTRTc1ZfVWhCTWJFZkFLYWdldm0tRE1CU2tqTkJ4RHZRWVA5RGptVzNwWlV6Wl9YVXU4Q01KT3VIeEpVcW9scU0zbzR6QUJ1UVlUZ2c?oc=5)
+
+2026-12-24 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMitwFBVV95cUxPeG56R0VXUXlBSGRXNVYzTUZ4MXJOaWZYYVd5Z19QaUMwazVMRW11VVQyd0NQT0FuZGlyV2wzcW41al9NS0J2cTM2ZFo4UHJfZHpCUXk4ZEc0NkktRXBhM2xldXVENE0wR1hiVTRTc1ZfVWhCTWJFZkFLYWdldm0tRE1CU2tqTkJ4RHZRWVA5RGptVzNwWlV6Wl9YVXU4Q01KT3VIeEpVcW9scU0zbzR6QUJ1UVlUZ2c?oc=5)
+
+---
+
+### [لماذا يزداد القلق مع حلول الخريف؟ وكيف يمكن التعامل معه؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPN0huWVdNazZ4Q3NRNzFZRW9HNlBjVnZMNTJNV195b3FDSTlTMUh2eUJpMFR1dTZDQ0s5d1NXZXNpcGw2ZVo3LWhiaWdRVnpjQU5nZWlkVUlMV2FpOExFa1FhWW13VHBxX0ZNZW1LNXZJQ244OG1mWjlUUGNVc0dhMWdsbU85T0VoQndyZ2tocEd1R0lNX0FEQ3JIWm9GOWs2TmtVRDMwZUxVSmE4dEtpVWFFYmFKYmpLd21HWTlJbDRiN3VVUk1OZXB0amZic2VIcXN1XzNpSVFyLThEWm1hM3J6NmVZZEc2eUNQdjA4VE1wbDdlVDNSZko5eEFnVEcteXVtSHhQRHB5VTdaUG0wMVl5aXcwNFUxSXJVa0tMTmxxRnZueEM4d2lIaGZsZVBnYVdpNTcwT0xzSk0xRDIzQThTZjVfNllOcFBnUnNHRVZEYXBzb2tkSm5NejZhVGlhRjRtNG03b3RCWXIwdFFwcVc1MnUwVlBTRWc3Yk9QTnhMeWUwVlVaWG85MXdfV2hXbVZpTUY5NFVPeGprQk9qWVFUQkJsOFZ1U2lKT0cyT0tFTWZvRy14RkwweFplQm9kNDBKVnd3MV92OFVBTy1kcEFkQTV1WkZBQi1BNGZoRTBKV0o1WGc?oc=5)
+
+2026-12-24 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPN0huWVdNazZ4Q3NRNzFZRW9HNlBjVnZMNTJNV195b3FDSTlTMUh2eUJpMFR1dTZDQ0s5d1NXZXNpcGw2ZVo3LWhiaWdRVnpjQU5nZWlkVUlMV2FpOExFa1FhWW13VHBxX0ZNZW1LNXZJQ244OG1mWjlUUGNVc0dhMWdsbU85T0VoQndyZ2tocEd1R0lNX0FEQ3JIWm9GOWs2TmtVRDMwZUxVSmE4dEtpVWFFYmFKYmpLd21HWTlJbDRiN3VVUk1OZXB0amZic2VIcXN1XzNpSVFyLThEWm1hM3J6NmVZZEc2eUNQdjA4VE1wbDdlVDNSZko5eEFnVEcteXVtSHhQRHB5VTdaUG0wMVl5aXcwNFUxSXJVa0tMTmxxRnZueEM4d2lIaGZsZVBnYVdpNTcwT0xzSk0xRDIzQThTZjVfNllOcFBnUnNHRVZEYXBzb2tkSm5NejZhVGlhRjRtNG03b3RCWXIwdFFwcVc1MnUwVlBTRWc3Yk9QTnhMeWUwVlVaWG85MXdfV2hXbVZpTUY5NFVPeGprQk9qWVFUQkJsOFZ1U2lKT0cyT0tFTWZvRy14RkwweFplQm9kNDBKVnd3MV92OFVBTy1kcEFkQTV1WkZBQi1BNGZoRTBKV0o1WGc?oc=5)
+
+---
 
 ### [470 مليون شخص حول العالم يعانون اضطرابات القلق وسط مؤشّرات مقلقة في العراق](https://news.google.com/rss/articles/CBMi5wJBVV95cUxPTGtEVkQ1NUF3ZGFMalFHcXRpYTlPcWczcVBoeE4zcUJsdWtERmczUmFSRkRCSnFzdG4yMEZTRXgzSHZuR1BycHhWY1dvcm41UE1LNHFpSlVDb1A0NG80Ul8xQTl4OG8xa1FTWUQzekdvbEhpUmJBRElrUG9NU0VrRHZOenl1NUwxNEFXbkhTRUFROTVPQVFCTFl4djBoX1JaTDNhSmpzRUx4ZXB5SW1hT3B5SkdQNXBZdVZlczZ5TTdRMllNNGpPczY0TW5RMWxJUXB5TU1ST3VBWDAtUTVFR3NtazhWcDF2aERab1Q5MW9TTEdEQ1RKU0F3WHc5TW00NEYwV2ZRUklDT3J4WDVHVWE5WFVWNU1zVXlfaHZ3UlFPdDdVLVp5YkppSWlqYmtvVGltcEViMFItWDV5dlpnOFJMR2lkMHBfYkJqeFJ6ZTNOaU9Ldm41OEY1Q3Z5cFZkYXJzaGZzQQ?oc=5)
 
@@ -102,16 +152,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Kooora](https://news.google.com/rss/articles/CBMixwRBVV95cUxQWUZDeThlU2xPYVZ3aVdtUjBMY2FyU0dPR1Q2SEtWV19SVnYwOW45T0c5dXZrdnhuMmNkNHV0ZHZqQmEzTXFsTjJPcFhiREFxOVI3Q1JQZUotLUhLeGJBLXFXOVNQRDBYUi0zUnZ1REdab3FKZDNTbGlhdWlaOUxaRTdPZlJ3NXFvSXNmQloyaHdRUm43Mnh5aUdnSWRYZkR6LWEzY2xxWWpWYVVqQzBSNk1pV0tCeHVib0J4ajQxaWRnc1dOd2lmbTd5aVdXSlFXUmZZR2hJcnFGMGstaU1kX2dpSmVOdWJYZnJ2MGlVcXJKOGg5eWo4d1Nwc2oyYm53YXJkaUZpSnVSaXQxd05zM3dMc3gtbVV3NVNfQ0Q2bU1ucjI3ZjNOWnYtWUd3bXhveE0yQklJUVRZUmN5OUxkaWxBTGtsRzd3ZFRvOHhoMFU2YnYwOW00YnVYUUo3elNDbEV6Vng2eFBPT1NvUUdUZTdsQ2tfNG1PM01kUDdZMG9CNVk3WkhKX2I4SWN4Z3o4TkNmVkxtVXIwZXBFUTVfVUtxZHlMZWZ3T3k0eTlPUzA2WWU1X25CN0pKTHo2NXA5czB0SmkwOTNBZmNjZGpKTWdNeGtrRHR2dnZ1TGJ4Y0pOSUNnRVFXZjVyYU5wdXdLZTdYbFdLM3BLa0dOT21JNWlEYXFGTGtMWkIxaXZlZXJZY0VCT0NLdlBBTlpHWlN6RzJhdHM2YnhpQXhEVlhObTdsUmVyQ1MzY1B3U05jQXBzM3pyVmVN?oc=5)
-
----
-
-### [لماذا يزداد القلق مع حلول الخريف؟ وكيف يمكن التعامل معه؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPN0huWVdNazZ4Q3NRNzFZRW9HNlBjVnZMNTJNV195b3FDSTlTMUh2eUJpMFR1dTZDQ0s5d1NXZXNpcGw2ZVo3LWhiaWdRVnpjQU5nZWlkVUlMV2FpOExFa1FhWW13VHBxX0ZNZW1LNXZJQ244OG1mWjlUUGNVc0dhMWdsbU85T0VoQndyZ2tocEd1R0lNX0FEQ3JIWm9GOWs2TmtVRDMwZUxVSmE4dEtpVWFFYmFKYmpLd21HWTlJbDRiN3VVUk1OZXB0amZic2VIcXN1XzNpSVFyLThEWm1hM3J6NmVZZEc2eUNQdjA4VE1wbDdlVDNSZko5eEFnVEcteXVtSHhQRHB5VTdaUG0wMVl5aXcwNFUxSXJVa0tMTmxxRnZueEM4d2lIaGZsZVBnYVdpNTcwT0xzSk0xRDIzQThTZjVfNllOcFBnUnNHRVZEYXBzb2tkSm5NejZhVGlhRjRtNG03b3RCWXIwdFFwcVc1MnUwVlBTRWc3Yk9QTnhMeWUwVlVaWG85MXdfV2hXbVZpTUY5NFVPeGprQk9qWVFUQkJsOFZ1U2lKT0cyT0tFTWZvRy14RkwweFplQm9kNDBKVnd3MV92OFVBTy1kcEFkQTV1WkZBQi1BNGZoRTBKV0o1WGc?oc=5)
-
-2026-12-21 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPN0huWVdNazZ4Q3NRNzFZRW9HNlBjVnZMNTJNV195b3FDSTlTMUh2eUJpMFR1dTZDQ0s5d1NXZXNpcGw2ZVo3LWhiaWdRVnpjQU5nZWlkVUlMV2FpOExFa1FhWW13VHBxX0ZNZW1LNXZJQ244OG1mWjlUUGNVc0dhMWdsbU85T0VoQndyZ2tocEd1R0lNX0FEQ3JIWm9GOWs2TmtVRDMwZUxVSmE4dEtpVWFFYmFKYmpLd21HWTlJbDRiN3VVUk1OZXB0amZic2VIcXN1XzNpSVFyLThEWm1hM3J6NmVZZEc2eUNQdjA4VE1wbDdlVDNSZko5eEFnVEcteXVtSHhQRHB5VTdaUG0wMVl5aXcwNFUxSXJVa0tMTmxxRnZueEM4d2lIaGZsZVBnYVdpNTcwT0xzSk0xRDIzQThTZjVfNllOcFBnUnNHRVZEYXBzb2tkSm5NejZhVGlhRjRtNG03b3RCWXIwdFFwcVc1MnUwVlBTRWc3Yk9QTnhMeWUwVlVaWG85MXdfV2hXbVZpTUY5NFVPeGprQk9qWVFUQkJsOFZ1U2lKT0cyT0tFTWZvRy14RkwweFplQm9kNDBKVnd3MV92OFVBTy1kcEFkQTV1WkZBQi1BNGZoRTBKV0o1WGc?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن التهاب المفاصل (arthritis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التهاب المفاصل (arthritis). 9 خبرًا، 15 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التهاب المفاصل (arthritis). 10 خبرًا، 15 من الأدوية ذات الصلة."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن التهاب المفاصل (arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التهاب المفاصل (arthritis)؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>التهاب المفاصل (arthritis)</strong> و15 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>التهاب المفاصل (arthritis)</strong> و15 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (10)
+
+### [اللُّبان معجزة في التخفيف من التهاب المفاصل اخبارمحلية](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4UTJidHM3TjNCek9mbWJkU203SEdHZEc2VUtZd3c1dGE2aUxEVkhjbE85SDR2THphUTJzMVBhVFJ3VkFFVG5YY0VERDg2N0dRQnc?oc=5)
+
+2026-12-24
+
+المصدر: [sahafah24.net](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4UTJidHM3TjNCek9mbWJkU203SEdHZEc2VUtZd3c1dGE2aUxEVkhjbE85SDR2THphUTJzMVBhVFJ3VkFFVG5YY0VERDg2N0dRQnc?oc=5)
+
+---
 
 ### [شريحة ذكية تحاكي الغضروف البشري.. ابتكار طبي يسرّع تطوير أدوية التهاب المفاصل](https://news.google.com/rss/articles/CBMiO0FVX3lxTFBWTFp3QkJRS3gyX1RWaUlRNm1Uc3RBUVA5dU5sLWw3cDR4bklqWkQ5RVZINmVlc0J0MW9B?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Propofol. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/propofol/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Propofol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Propofol؟">
-يوجد حاليًا <strong>34 خبرًا</strong> عن <strong>Propofol</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>35 خبرًا</strong> عن <strong>Propofol</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/propofol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (34)
+## أخبار ذات صلة (35)
+
+### [أسباب ومحفزات الصداع النصفي لدى الأطفال.. متى يصبح مدعاة للقلق الجاد؟ - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rYWJWUHQzY1QtQlNHNWRidDEwbDZ5VUlvUGhKckppQm5kWTZCb3BVaGoyanRLaVBUWlZFRzBSdmdXY1dBQV9NejZfM19zVFhaem9pQw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L2)</span>
+
+المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rYWJWUHQzY1QtQlNHNWRidDEwbDZ5VUlvUGhKckppQm5kWTZCb3BVaGoyanRLaVBUWlZFRzBSdmdXY1dBQV9NejZfM19zVFhaem9pQw?oc=5)
+
+---
 
 ### [مصر: أمن الكويت الشقيقة جزاً لا يتجزأ من أمننا القومي - تحيا مصر](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uLVlnSFJNd0h5SzEyM2QwR1hWcFctckxsbWVFNmtuQkhrcnlCU3dkTlhtbVE0VlRPN3dkR0J2T1doX0hpa3FpVg?oc=5)
 

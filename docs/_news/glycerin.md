@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Glycerin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Glycerin
@@ -44,6 +44,26 @@ last_modified_at: 2026-12-23
 
 ## أخبار ذات صلة (50)
 
+### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+---
+
+### [«صفصاف الماء الشرقي» يرفع لمعان الشعر وقوته خلال 6 أشهر.. ودراسات تفصل بين الجودة وعلاج الصلع](https://news.google.com/rss/articles/CBMiREFVX3lxTE1SMVg5c1ZXdzcxU044eVVvcUlaM3ZxUEpaaGYxM0k3cDFleGF1RUNnRnNwMXN4R3d6S2lrY2lQLTdtV2h4?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1SMVg5c1ZXdzcxU044eVVvcUlaM3ZxUEpaaGYxM0k3cDFleGF1RUNnRnNwMXN4R3d6S2lrY2lQLTdtV2h4?oc=5)
+
+---
+
 ### [عاصم فرج يحذر من تأخر علاج الصلع الوراثي لدى السيدات ويكشف أسباب تساقط الشعر بعد الولادة - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaUZDbncwQy1HR29VSDZRYU1HRXdaV01jMEhack1xZHNPVEg5LVNxcERiX3c0dWVSU0RlODhia2hiZ1J1YmtyZmpzNktOVTRraGhsdUIzd2hsWFptc0dJ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">الصلع</span> <span class="news-indication-tag">الصلع الوراثي</span>
@@ -54,13 +74,13 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [يتفوق على علاجات الصلع... مشط كهربائي يعيد نمو الشعر - الشرق الأوسط](https://news.google.com/rss/articles/CBMitANBVV95cUxNQWozYkp5bmhFSzAwbGcyUHlyNVZLZGNSLVhnZU1RX0RDdXUxcll4RFJBTTJTaVg5SzVVdEFxaHROVHFJTzhhZlhTaF9IZ3dDMGp0UVVsT29sTXlHdGdieE01WEtqMEp3bFhZaFphNGN6alpnNEZHZXVSWkktaHhnbVRxdkpBbU12RjlpUE1DMktkaDdzMDhTVHVTWTlNeHZDOU5DXzV6TVJFdWg5UWhfRU9GWDVYaW80N3RTWmVzZGFUWWI0c2EydnYyZnFmSzlhQWZzWHlRbmNwZUlVRTBNdko4RGlsd0p6VFF5LW16UXN1cGl6VkZwdnBjX0szV21HTnZHb0tuRDM0RmV0bG5wZlFWNWszUWMxZkkyTTFHbkZSNVhvWXFfdEpUWGtHeGExaWlFa1g3elBXVUdIZ3BsSllmZ2cxUVMtRnl1dkd4c3AyY0FmY1NBb3duaVJHVVFJdk9WdFQzSEs1UFRsbmNnMXI1SFhPVWd4NE15VXNRZjhDdE1wWFdXLWdQcmQtU2plc0VsUGk4WGZ6bktTX080bEdYd0xKQmdtelRSZ3lXSnAzMk4z?oc=5)
+### [عاصم فرج يوضح طرق التعامل مع الصلع الوراثي لدى الرجال والسيدات - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE5XZ0E4TzJVeExTT19DM3pISEVYX1oxVUphd1E2S0tEQ2drRk5ITXh0alVxX3duTEdDejNlSGZZN19neTBK?oc=5)
 
-2026-12-22 <span class="news-indication-tag">الصلع</span>
+2026-12-22 <span class="news-indication-tag">الصلع</span> <span class="news-indication-tag">الصلع الوراثي</span>
 
 <span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitANBVV95cUxNQWozYkp5bmhFSzAwbGcyUHlyNVZLZGNSLVhnZU1RX0RDdXUxcll4RFJBTTJTaVg5SzVVdEFxaHROVHFJTzhhZlhTaF9IZ3dDMGp0UVVsT29sTXlHdGdieE01WEtqMEp3bFhZaFphNGN6alpnNEZHZXVSWkktaHhnbVRxdkpBbU12RjlpUE1DMktkaDdzMDhTVHVTWTlNeHZDOU5DXzV6TVJFdWg5UWhfRU9GWDVYaW80N3RTWmVzZGFUWWI0c2EydnYyZnFmSzlhQWZzWHlRbmNwZUlVRTBNdko4RGlsd0p6VFF5LW16UXN1cGl6VkZwdnBjX0szV21HTnZHb0tuRDM0RmV0bG5wZlFWNWszUWMxZkkyTTFHbkZSNVhvWXFfdEpUWGtHeGExaWlFa1g3elBXVUdIZ3BsSllmZ2cxUVMtRnl1dkd4c3AyY0FmY1NBb3duaVJHVVFJdk9WdFQzSEs1UFRsbmNnMXI1SFhPVWd4NE15VXNRZjhDdE1wWFdXLWdQcmQtU2plc0VsUGk4WGZ6bktTX080bEdYd0xKQmdtelRSZ3lXSnAzMk4z?oc=5)
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE5XZ0E4TzJVeExTT19DM3pISEVYX1oxVUphd1E2S0tEQ2drRk5ITXh0alVxX3duTEdDejNlSGZZN19neTBK?oc=5)
 
 ---
 
@@ -124,6 +144,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [أربع عادات في عطلة نهاية الأسبوع قد تفاقم أعراض القولون العصبي - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
+
+2026-12-22 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
+
+---
+
 ### [محاربة تساقط الشعر دون أدوية.. قبعة بالآشعة تحت الحمراء تنشط الخلايا بنسبة 92% - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YSTFpR0hrdlBsODRUSTd3MHc1eWx1THhMdGN5enJwN1RtaUNCaUNWT1BZeUpPWUVWWEFSMDdQQVl5bDZNNm5waWRzRnpOWE9kWGtmaw?oc=5)
 
 2026-12-22 <span class="news-indication-tag">تساقط الشعر</span>
@@ -164,6 +194,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [دواء جديد لعلاج الصلع الوراثي.. نتائج واعدة وطرح مرتقب في 2028 - شفقنا العراق](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iNi1DOFVYQk40OHhXaUhWRTRkM1JleWNyTEhZTmxtS0R2QnhRSjg4cFN1aXp3WmN0U25TQi1TUGVJVHhURDJlWVZDVzk?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الصلع</span> <span class="news-indication-tag">الصلع الوراثي</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [شفقنا العراق](https://news.google.com/rss/articles/CBMiTEFVX3lxTE5iNi1DOFVYQk40OHhXaUhWRTRkM1JleWNyTEhZTmxtS0R2QnhRSjg4cFN1aXp3WmN0U25TQi1TUGVJVHhURDJlWVZDVzk?oc=5)
+
+---
+
 ### [هل يكون الصلع أحد الآثار المرتبطة بأدوية إنقاص الوزن؟.. دراسة تكشف التفاصيل](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBJXzRPUmdQUHB6NzdmcTNTeWpoNWdHYlZEOGwtWmdHQXYyMlZRUGl0SVFvSW1sdFpDQ2V5cHJldU84WW1iaHdkdnZvaw?oc=5)
 
 2026-12-21 <span class="news-indication-tag">الصلع</span>
@@ -180,7 +220,17 @@ last_modified_at: 2026-12-23
 
 <span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
-المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE53d0pXbEJqWDY0ZXYwc1RackFUa0RHTGhoZzZyVVV6WnVWSW9ueWlnMlVHaV9GS1AtdWlzTUEzV2FpR3B0?oc=5)
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE53d0pXbEJqWDY0ZXYwc1RackFUa0RHTGhoZzZyVVV6WnVWSW9ueWlnMlVHaV9GS1AtdWlzTUEzV2FpR3B0?oc=5)
+
+---
+
+### [يتفوق على علاجات الصلع... مشط كهربائي يعيد نمو الشعر - الشرق الأوسط](https://news.google.com/rss/articles/CBMitANBVV95cUxNQWozYkp5bmhFSzAwbGcyUHlyNVZLZGNSLVhnZU1RX0RDdXUxcll4RFJBTTJTaVg5SzVVdEFxaHROVHFJTzhhZlhTaF9IZ3dDMGp0UVVsT29sTXlHdGdieE01WEtqMEp3bFhZaFphNGN6alpnNEZHZXVSWkktaHhnbVRxdkpBbU12RjlpUE1DMktkaDdzMDhTVHVTWTlNeHZDOU5DXzV6TVJFdWg5UWhfRU9GWDVYaW80N3RTWmVzZGFUWWI0c2EydnYyZnFmSzlhQWZzWHlRbmNwZUlVRTBNdko4RGlsd0p6VFF5LW16UXN1cGl6VkZwdnBjX0szV21HTnZHb0tuRDM0RmV0bG5wZlFWNWszUWMxZkkyTTFHbkZSNVhvWXFfdEpUWGtHeGExaWlFa1g3elBXVUdIZ3BsSllmZ2cxUVMtRnl1dkd4c3AyY0FmY1NBb3duaVJHVVFJdk9WdFQzSEs1UFRsbmNnMXI1SFhPVWd4NE15VXNRZjhDdE1wWFdXLWdQcmQtU2plc0VsUGk4WGZ6bktTX080bEdYd0xKQmdtelRSZ3lXSnAzMk4z?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitANBVV95cUxNQWozYkp5bmhFSzAwbGcyUHlyNVZLZGNSLVhnZU1RX0RDdXUxcll4RFJBTTJTaVg5SzVVdEFxaHROVHFJTzhhZlhTaF9IZ3dDMGp0UVVsT29sTXlHdGdieE01WEtqMEp3bFhZaFphNGN6alpnNEZHZXVSWkktaHhnbVRxdkpBbU12RjlpUE1DMktkaDdzMDhTVHVTWTlNeHZDOU5DXzV6TVJFdWg5UWhfRU9GWDVYaW80N3RTWmVzZGFUWWI0c2EydnYyZnFmSzlhQWZzWHlRbmNwZUlVRTBNdko4RGlsd0p6VFF5LW16UXN1cGl6VkZwdnBjX0szV21HTnZHb0tuRDM0RmV0bG5wZlFWNWszUWMxZkkyTTFHbkZSNVhvWXFfdEpUWGtHeGExaWlFa1g3elBXVUdIZ3BsSllmZ2cxUVMtRnl1dkd4c3AyY0FmY1NBb3duaVJHVVFJdk9WdFQzSEs1UFRsbmNnMXI1SFhPVWd4NE15VXNRZjhDdE1wWFdXLWdQcmQtU2plc0VsUGk4WGZ6bktTX080bEdYd0xKQmdtelRSZ3lXSnAzMk4z?oc=5)
 
 ---
 
@@ -241,6 +291,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1MZFZkblNFczZ5NWlOMlJIWlNwZXpPRjFKMnFHYlU5a3RCcmJ5a25wWUUwMEhxT2tlT3UyTklsNjNYVTJLNlE?oc=5)
+
+---
+
+### [الخضيري يكشف 5 طرق لتخفيف أعراض القولون العصبي دون أدوية - صحيفة المرصد](https://news.google.com/rss/articles/CBMiywVBVV95cUxOakRSYldud2pSZHpiaDlxV0xHSVprNHlPYVJMTTdvOTZWYTlkc05faWZJVHVZUHVVYnRoWEl2ZkxIME1WRU91TnZvT2F0dWMtS1B1dXVaek5QQVBwbm1IVGlGN2FReEIxRnR3b3BTNDUtSkxoaENSdXdVQm8zWjRZZDJKTGM0cTdEY3dVcG1zcTl2YXBlaTR2b2JpdDllVDRkYWJKRmNUMzhUWC1pbUcwSzNlWnhPVVVjUjZRN1R5TzBVSGh6RWtycklrVXRmN3ZzNTBiOFdkNUFNWUxocXRvZkpTTmhwcExSNjZoc2tSN1Vtc1Rtb2lvUHJyOFU3VHZ3ZHJHSUJ2TnZRelNTMG1QSHQzazFMeUVlN2hnOHpLOHQ3MEpTZllqOUlOUWlWRE9udldzU09kejlFLUFwbVRUUFJuTVc3Y0IwN05CR01aU2psNU1GLTBkNndJTWlnUzNxWmtQVUd2Zy1sRndnNS16SDVORUxweldzbnNjeXZnRVp5Y3lVeUJ3ZjVlYng5RDA1d1FTOVhTYTFhUFJHTnFObnRUdms4N3JaMFczalVjd1RUYW16MHVmaGZkRE1PakVTNHBvQ3pscENjY3J4SzdLejlOY1lXUTY3UWdrcHRLazVfdjlwNmtEVEhzck5fbmZhSTdFSk5JZjV3ZVdzQVBZdDhKcEFxb3NlVnh1aGFUdXdKMXdqSUJEaTZCTEJNTE5ieUhTVExJeGp0NU9XU0hDcnlWMlZoVGtpdjVBR1p2cWhZYkh1cE1vS3FDc3VwalRMQ3JvX3BIRFJwdEh3dDdpYlk3QUZBOUNUVExtTkVRME40dVpXc0h0NmVZcEZHaTBtdlN2TEh4QmF2S2tCSFBkQVhoOGRQQmVxQm43QzItUy0yVGpWUXVFN2IyalNIbUNwQ0pFQjBxeUNxVVhiNmFZaERQOU5KdGQzcWVj?oc=5)
+
+2026-12-19 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [صحيفة المرصد](https://news.google.com/rss/articles/CBMiywVBVV95cUxOakRSYldud2pSZHpiaDlxV0xHSVprNHlPYVJMTTdvOTZWYTlkc05faWZJVHVZUHVVYnRoWEl2ZkxIME1WRU91TnZvT2F0dWMtS1B1dXVaek5QQVBwbm1IVGlGN2FReEIxRnR3b3BTNDUtSkxoaENSdXdVQm8zWjRZZDJKTGM0cTdEY3dVcG1zcTl2YXBlaTR2b2JpdDllVDRkYWJKRmNUMzhUWC1pbUcwSzNlWnhPVVVjUjZRN1R5TzBVSGh6RWtycklrVXRmN3ZzNTBiOFdkNUFNWUxocXRvZkpTTmhwcExSNjZoc2tSN1Vtc1Rtb2lvUHJyOFU3VHZ3ZHJHSUJ2TnZRelNTMG1QSHQzazFMeUVlN2hnOHpLOHQ3MEpTZllqOUlOUWlWRE9udldzU09kejlFLUFwbVRUUFJuTVc3Y0IwN05CR01aU2psNU1GLTBkNndJTWlnUzNxWmtQVUd2Zy1sRndnNS16SDVORUxweldzbnNjeXZnRVp5Y3lVeUJ3ZjVlYng5RDA1d1FTOVhTYTFhUFJHTnFObnRUdms4N3JaMFczalVjd1RUYW16MHVmaGZkRE1PakVTNHBvQ3pscENjY3J4SzdLejlOY1lXUTY3UWdrcHRLazVfdjlwNmtEVEhzck5fbmZhSTdFSk5JZjV3ZVdzQVBZdDhKcEFxb3NlVnh1aGFUdXdKMXdqSUJEaTZCTEJNTE5ieUhTVExJeGp0NU9XU0hDcnlWMlZoVGtpdjVBR1p2cWhZYkh1cE1vS3FDc3VwalRMQ3JvX3BIRFJwdEh3dDdpYlk3QUZBOUNUVExtTkVRME40dVpXc0h0NmVZcEZHaTBtdlN2TEh4QmF2S2tCSFBkQVhoOGRQQmVxQm43QzItUy0yVGpWUXVFN2IyalNIbUNwQ0pFQjBxeUNxVVhiNmFZaERQOU5KdGQzcWVj?oc=5)
 
 ---
 
@@ -354,16 +414,6 @@ last_modified_at: 2026-12-23
 
 ---
 
-### [أربع عادات في عطلة نهاية الأسبوع قد تفاقم أعراض القولون العصبي - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
-
-2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
-
-<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
-
-المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
-
----
-
 ### [بعد إصابة نور الغندور.. كل ما تريد معرفته عن مرض الثعلبة](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPX0ZVdVJQSzZaSGtDWW9RenpHTmlxNFdCb0hxYTVzUWpsTlhEd0pPZFg1NlZsWkxBMk10QXlETTcySTFZQWY1YjlZZTV0Wm55MEhiTkE4UHlQa1BkVHdIZlJKZVdBRXRLOEZXYWtDaUlNdmZLRGF3Um4wckRLNzhNMUZqVDduNUU2OE9EcnVNaENHNlVvT2xHVnJGdFZNUTJFeTZ5U0JvM2UtZEZUUktpQ3BiMXdnU2ZsRnhyNnN4NHFvYThsNlJydVg0Sl82UnNwSjRPbFVTd2JpcHA0WmRJa0phNUpnWHNlQWpueDFXS043TThkSHdOT1gzRTdKcU5BLXdvVXpPTXVMZjliOXlpV1RzZE9EUDAyYVpkT0pqOTBXQkd6Q1V1QlVoWXgwR3BGTHVueXZkN0ZrNmVueGJBYkNfaGpGSnpPWHlvb2wwemtBN2E0cEZFWk1uWDcwMEJsTGN5R1p3cDF4WTFpNWNPcHJaRzBISlJXamFVSjc2VTJKc1I4cmdVTkR4U2JLTnowamFoQWViTFBObVpuN3A5SThUX2Nad0ZNMHZ0Qm9vLUFuTXRlc3h1djN3Q2VFSzZIMDJyREhtYV9xTmd2cnBaV3p5NkFMYmFHSnBlcTFvUUs4VjkyREHSAesDQVVfeXFMTm5NTHhWNUdnUE83TGFnUGpUS0lKSXhfZVo2aDVZV0NQODRnM0t5UGNUOVZ4a2o5dG5STlRhVDRqelI3SmxYVnNzcmQ1VVZuUWpGWjVrVXpJOW81eGhjTURtS25nMGFMRklPQUg3c3kzM2FIY3pPeEJPYlo2bXJoWFhyY3BzMGNidk56bXdvR0xSWTQxOU85OGhvc3VkU3gweWJCd2k3QmZBTWtrWEpkcXN6RDR5Zk1GT1pVeGR4RXZzcTlLYjNRaE54bjUtUk9YRThlcFRVX0JEQU50T2xzTFZNTTRFcVdKR0gwTkkzcjlFdGxEZTRQYndxZ0VPM05FZGlhb1RRbXFkT2JLZnNvZzZxX3JVVUhMYktIbWtvYVpUTmtMb0VVcHhMRjNrSjVBbEdzWU9HMkZXaEZJdUdvQWVoWW9Yb08zV0o5WFBBZjBGQzV5QUcwV1VqYkR1SjJwUXJYRzdGZ2oyeHBjZDNISG9QR0VzRGV1T2p6X2JpOGxQTkZYam1uMllMWU9MeThGVm9DazROZXlmUWxwVTdsN1IxMGhXbEpHSi1kN0t2czJsSHlqMC1Lbi11Q1QyZDBfOVdZRVBLLUdpYkRoXzN4ekdVU3N3WmhUcE96SHNjcHdmN0tlTjNUX3hhbUk?oc=5)
 
 2026-12-18 <span class="news-indication-tag">الثعلبة</span>
@@ -384,6 +434,16 @@ last_modified_at: 2026-12-23
 
 ---
 
+### [أسلوب طبي جديد لتحسين علاج القولون العصبي - مرسال قطر](https://news.google.com/rss/articles/CBMimAJBVV95cUxNcjZDYVlHcUtQU0E5MGxlQ2hpdFRYdnpzclFmTkNrVDJ4eEJVZ3BMaTFBcnlxLTF3QS1idzY4Qm03dTA5V0Q2bHlVWDFKcUluUC1YTDFab1hFM1ZlaG9mTDJSUmZOTTN1VHJMbVZYUDJmZWliNzljRUtocUZPQ3pLMFRTOTBKRlpUTk9JckFLWHRsWHNxbXAwSldSMElGbVJKUGFtNUR4c0hXUEJuSlFWYThBVEtDand2SndGUEJTX0xyaThURHpPM0hFSG5EMG9tSDhEZFE3cktmOE9pN0Y1N092bktjZXNXa00ydGRjVnB3SlhFMUZRTHlUUXZPZ0VwVnBGYXFFY3NGSHItQ1ZEemhzaFlwRXNM?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [مرسال قطر](https://news.google.com/rss/articles/CBMimAJBVV95cUxNcjZDYVlHcUtQU0E5MGxlQ2hpdFRYdnpzclFmTkNrVDJ4eEJVZ3BMaTFBcnlxLTF3QS1idzY4Qm03dTA5V0Q2bHlVWDFKcUluUC1YTDFab1hFM1ZlaG9mTDJSUmZOTTN1VHJMbVZYUDJmZWliNzljRUtocUZPQ3pLMFRTOTBKRlpUTk9JckFLWHRsWHNxbXAwSldSMElGbVJKUGFtNUR4c0hXUEJuSlFWYThBVEtDand2SndGUEJTX0xyaThURHpPM0hFSG5EMG9tSDhEZFE3cktmOE9pN0Y1N092bktjZXNXa00ydGRjVnB3SlhFMUZRTHlUUXZPZ0VwVnBGYXFFY3NGSHItQ1ZEemhzaFlwRXNM?oc=5)
+
+---
+
 ### [العلاج السلوكي المعرفي يخفف أعراض القولون العصبي وعسر الهضم - بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE96LUhCUWhpOWIxQVJWa281N0lYRFROcmI4QUlpWjlsSlVVRV8yekRfMXVPbXc1M0VqZEticGQ2azk3Xy1KVEE?oc=5)
 
 2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
@@ -391,6 +451,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
 
 المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE96LUhCUWhpOWIxQVJWa281N0lYRFROcmI4QUlpWjlsSlVVRV8yekRfMXVPbXc1M0VqZEticGQ2azk3Xy1KVEE?oc=5)
+
+---
+
+### [علماء روس يتوصلون إلى طريقة لتحسين علاج مشكلات القولون العصبي - صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [صحيفة سويفت نيوز](https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRRXFxU0N0YTVuMm9aU0RFZVNBNFVnNnM2RDFQSzljQlpZb0N1MUpLU1MtdUJyNi0xWVNIQVdacWFGMElHUE00SEdUUVM0UQ?oc=5)
 
 ---
 
@@ -471,76 +541,6 @@ last_modified_at: 2026-12-23
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [https://www.sabanew.net/](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81cWVjbUNseGpiZmVBYmhDSjdBdUFVMDRsNkxRc2Nwc21aMlF1cGVrQVV6U29SWmlZSVNTZTlrWlhyRGhxdWhiMDBPLU1SRk9Y?oc=5) · [الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBQZXFSa0duQlhfd0VjaTdraTNpdFBneDV0clJ1aURUOWVmNFd4dHI0THRqSWhIbmxqb3pTU1hsYnhwNkpnUWc?oc=5)
-
----
-
-### [الأردن يؤكد تضامنه الكامل مع البحرين الشقيقة - وكالة عمان جو الاخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mYjBIUmRLcjMxbXJoUjZEY3RWdTJoM3JiZmo0Y0ZkSlJaMEV5OV85Vk9wdDhVNUFMbWVhd3JGSVd6THNwT0ZPV2pzNjYwNl82NUpTZg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [وكالة عمان جو الاخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mYjBIUmRLcjMxbXJoUjZEY3RWdTJoM3JiZmo0Y0ZkSlJaMEV5OV85Vk9wdDhVNUFMbWVhd3JGSVd6THNwT0ZPV2pzNjYwNl82NUpTZg?oc=5)
-
----
-
-### [قصة مرض الثعلبة الذي أصاب نور الغندور؟ - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMijgJBVV95cUxQamhQbERMQTY3VkhQWFAtZFNuaW5kR0F6LWRpVG1RNWpOeUphMUlQOGtfWUpmanZvVmVMVlVLd1N0VGM3eVMtS0JlTTE5eTRzMGVEYzI2WHZNcHBqeFdkUkllREtzZXdPY0xldmR4eHE4YXYxekRxNklaVnZjZGt3bDdXU0VjSl9mU1dIX1k5aHFkMVVBSDg2Z3JIN2RfSXA2TGNXWmg4VXVTVE5ZclFla1NHWGxmTFF0SElvakdKa0xYb1g2Mi1pU3VraURlTktTVW0yeEZXMmFrVHcxVGJXU3NrRllpUDBUNWxtSkJtbkx5UTlqZEtIRWJfcDV0eXFVTnhwSG44bWY0VmU0T1E?oc=5)
-
-2026-12-16 <span class="news-indication-tag">الثعلبة</span>
-
-<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMijgJBVV95cUxQamhQbERMQTY3VkhQWFAtZFNuaW5kR0F6LWRpVG1RNWpOeUphMUlQOGtfWUpmanZvVmVMVlVLd1N0VGM3eVMtS0JlTTE5eTRzMGVEYzI2WHZNcHBqeFdkUkllREtzZXdPY0xldmR4eHE4YXYxekRxNklaVnZjZGt3bDdXU0VjSl9mU1dIX1k5aHFkMVVBSDg2Z3JIN2RfSXA2TGNXWmg4VXVTVE5ZclFla1NHWGxmTFF0SElvakdKa0xYb1g2Mi1pU3VraURlTktTVW0yeEZXMmFrVHcxVGJXU3NrRllpUDBUNWxtSkJtbkx5UTlqZEtIRWJfcDV0eXFVTnhwSG44bWY0VmU0T1E?oc=5)
-
----
-
-### [قصة مرض الثعلبة الذي أصاب نور الغندور؟ - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQQnotREo3eU9BSG8xR1Z3a3RPd3JUREFaamtKSGdwQi1YemI5ektST05vd0hkdGN1b0N2VEt3NkFpN05mdkJoemRoQzZqTEM5cW15TkVaQWd3ZnZxWDFkckhTUFRnZ3c3bHUtZm54aExhNXRyVTZjU1REMmFGWmwzTTBNdUxqT0duOVJ1T0lPdW1ZenI3RGc2anBMaThTOEI0blVweGpDeG1pWXNxNEQxWTZOUjFHdmEyNnFieGFzY1F2X1plZXVrV2VWVWdfNHBvdW1jd2g2cEhfd3g3TzJNajZsLXZySHkyUmRLbnhjWEN0Z1ZoeG1raDhvVFB5OFVpeEoxMUo1ZmIyNnJXTVFCcXhQaWx1em9MeDlrSS12RUhEVjhCMTFHWFdBWjNJVmx1LWNOLWVfa0YzZUs1MEJySGo3NEx6MEozRGp6NF9aOGU3eUZWSG9HV1hMeFhjSC10YTA4NjliOA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">الثعلبة</span>
-
-<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5wJBVV95cUxQQnotREo3eU9BSG8xR1Z3a3RPd3JUREFaamtKSGdwQi1YemI5ektST05vd0hkdGN1b0N2VEt3NkFpN05mdkJoemRoQzZqTEM5cW15TkVaQWd3ZnZxWDFkckhTUFRnZ3c3bHUtZm54aExhNXRyVTZjU1REMmFGWmwzTTBNdUxqT0duOVJ1T0lPdW1ZenI3RGc2anBMaThTOEI0blVweGpDeG1pWXNxNEQxWTZOUjFHdmEyNnFieGFzY1F2X1plZXVrV2VWVWdfNHBvdW1jd2g2cEhfd3g3TzJNajZsLXZySHkyUmRLbnhjWEN0Z1ZoeG1raDhvVFB5OFVpeEoxMUo1ZmIyNnJXTVFCcXhQaWx1em9MeDlrSS12RUhEVjhCMTFHWFdBWjNJVmx1LWNOLWVfa0YzZUs1MEJySGo3NEx6MEozRGp6NF9aOGU3eUZWSG9HV1hMeFhjSC10YTA4NjliOA?oc=5)
-
----
-
-### [نور الغندور تنشر صورها بعد حلاقة شعرها بالكامل: رحلة مؤلمة مع الثعلبة - موقع ليالينا](https://news.google.com/rss/articles/CBMipARBVV95cUxPc2hYVjZiaEdYLUpsNWNVbFdZa0RkQzFwaGxYTWpxLTlteEtHSWFfQllJUkNhdFN2ZEJodHJ6cnA0WmdsejJzWWd4aW1FcUNRblFNT290UFdxR0p4LWhhVTRNVWlBRlhkNHU1SFFNdGtXVDFnbW1HZWJLSHg3b000SWx0clVibS1QU3BIREoxbFp5WGxQOEFRcDI1dEZMRFBZRUV3c2VheWNIWDBIQkF3Z1drVG92ZVQ0bXFPMW5WSTh0RHF3bjNYV0FkbnlJMW9OcGNBa2JHa25QY1lQVGVzZTZWRWlXYU9xTndtbnduRjItMEpEY1RhaUR3dzc4TEJObG1iYlhiYlJwRVdJNHA0WldVMnkwa2JNZnpyd21VQzBCbHBqb0hOVGR4bTN5LV9uRnliUWh1SHVfRkhJWFRtRGlTcW1Nd1BMcUZXNDF1Sk5pVEpVb3h6aTZKc1BXd21jRFB5a2Y4YVVxNGNncDF4TTVGZXZuYkYwZF9HRWhqck1WR3BvMTMybGNRTzU3QXdwY2RIWE9ZRnE0VEt1UXo1S1VTdHZBM0ZCWHdncHNqMk9JNHlISVFJbUxhczdYbVRWQ0xLNGV5RHcteHh4cjdKZXM1bndmZk80LXJ6eDF4cE5aRVBoZXRWV3RCcEpvcWtjTGJBeTFNZjJGMXJrQ1lpLTFyNzZlcWRtemN4U0x4WHdYT2VVUl9RaWpzcG4yb2Z2YXdxMdIBqgRBVV95cUxQc2FKamRpTllydXA1enBBaFhLOUlnbG1FRzBjLVNfWTBiMkxtX2JNdzJGSzZtMG95dk00MnRuNEdNQnBhbDFXZXBFVEFGNXJMNGhOdC1ERDRXbkdRbUh6aG9ud08zanZOdm5wcHhlajZhZk5rdXZSb0xIbUN4YzE0bW5WUUd6YXVGNzdFQmVFX0FzM3dTX2J1d2g1MzI3b0g2N2dvLVh1d3JkcGt3OVdtWmJ1dXV4SnhDRm00dC1ZLUZMb3BLc3BORHM4MmtNTl9Jcm16UWZFMVlUek04eElobDRpTFBQekVfVlJ1cDlrRDF1R1pnRU8zNVpfREZOTGduV0VmOWFFTG9QMFhuNmQtY0YxU2RsM2laQUVHNWdlZ1RyaVFVdUIyR1pTWUs2Ql8wNzRNMDQxSkl1R2g4YnF4YW1uMmY4RGFhZ21TdGZkU1pLNUxlZjIwdGgzYUlRYkxnMUJieG1ob25hVnB0MGExX0djUmZBc2FURFdMU2dhcmVfSGppUVBHdUcxTU53eUdibEt3UlQyd2hxZXZRU0oyeXEwNlNYZVRnaFBteEU4c2FmM3hzYWVsZEtJZW8xU1NlLWpOMXJfTzhRWGZseGJWVjV2eVZpMXcySzhGYl84ZXRkZTVWY3E2NFo2aDB0Rm0ybzZ0NkFlX0R5QzYyaDNLbFVJNF9Xc0s1bVJUUFVMVVlUZFh1cExHZmZfWDFwRlQ5anl2b3hDNGxrZw?oc=5)
-
-2026-12-16 <span class="news-indication-tag">الثعلبة</span>
-
-<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [موقع ليالينا](https://news.google.com/rss/articles/CBMipARBVV95cUxPc2hYVjZiaEdYLUpsNWNVbFdZa0RkQzFwaGxYTWpxLTlteEtHSWFfQllJUkNhdFN2ZEJodHJ6cnA0WmdsejJzWWd4aW1FcUNRblFNT290UFdxR0p4LWhhVTRNVWlBRlhkNHU1SFFNdGtXVDFnbW1HZWJLSHg3b000SWx0clVibS1QU3BIREoxbFp5WGxQOEFRcDI1dEZMRFBZRUV3c2VheWNIWDBIQkF3Z1drVG92ZVQ0bXFPMW5WSTh0RHF3bjNYV0FkbnlJMW9OcGNBa2JHa25QY1lQVGVzZTZWRWlXYU9xTndtbnduRjItMEpEY1RhaUR3dzc4TEJObG1iYlhiYlJwRVdJNHA0WldVMnkwa2JNZnpyd21VQzBCbHBqb0hOVGR4bTN5LV9uRnliUWh1SHVfRkhJWFRtRGlTcW1Nd1BMcUZXNDF1Sk5pVEpVb3h6aTZKc1BXd21jRFB5a2Y4YVVxNGNncDF4TTVGZXZuYkYwZF9HRWhqck1WR3BvMTMybGNRTzU3QXdwY2RIWE9ZRnE0VEt1UXo1S1VTdHZBM0ZCWHdncHNqMk9JNHlISVFJbUxhczdYbVRWQ0xLNGV5RHcteHh4cjdKZXM1bndmZk80LXJ6eDF4cE5aRVBoZXRWV3RCcEpvcWtjTGJBeTFNZjJGMXJrQ1lpLTFyNzZlcWRtemN4U0x4WHdYT2VVUl9RaWpzcG4yb2Z2YXdxMdIBqgRBVV95cUxQc2FKamRpTllydXA1enBBaFhLOUlnbG1FRzBjLVNfWTBiMkxtX2JNdzJGSzZtMG95dk00MnRuNEdNQnBhbDFXZXBFVEFGNXJMNGhOdC1ERDRXbkdRbUh6aG9ud08zanZOdm5wcHhlajZhZk5rdXZSb0xIbUN4YzE0bW5WUUd6YXVGNzdFQmVFX0FzM3dTX2J1d2g1MzI3b0g2N2dvLVh1d3JkcGt3OVdtWmJ1dXV4SnhDRm00dC1ZLUZMb3BLc3BORHM4MmtNTl9Jcm16UWZFMVlUek04eElobDRpTFBQekVfVlJ1cDlrRDF1R1pnRU8zNVpfREZOTGduV0VmOWFFTG9QMFhuNmQtY0YxU2RsM2laQUVHNWdlZ1RyaVFVdUIyR1pTWUs2Ql8wNzRNMDQxSkl1R2g4YnF4YW1uMmY4RGFhZ21TdGZkU1pLNUxlZjIwdGgzYUlRYkxnMUJieG1ob25hVnB0MGExX0djUmZBc2FURFdMU2dhcmVfSGppUVBHdUcxTU53eUdibEt3UlQyd2hxZXZRU0oyeXEwNlNYZVRnaFBteEU4c2FmM3hzYWVsZEtJZW8xU1NlLWpOMXJfTzhRWGZseGJWVjV2eVZpMXcySzhGYl84ZXRkZTVWY3E2NFo2aDB0Rm0ybzZ0NkFlX0R5QzYyaDNLbFVJNF9Xc0s1bVJUUFVMVVlUZFh1cExHZmZfWDFwRlQ5anl2b3hDNGxrZw?oc=5)
-
----
-
-### [نور الغندور تكشف للمرّة الأولى عن معاناتها مع الثعلبة](https://news.google.com/rss/articles/CBMioARBVV95cUxQejhiNlFWREdKUWNhdWRqVUU5cDlSOG5pdHlmbzQtMnBEOHN3NDlBX1FWb2FNcmRkTF9kVlFGYUpSbG1OSGd0SWF5NEpfclRxUWpTQ1dHcTY2bUR1a182QlEzcXdqYUZ6WW1FVmVDWC1PejlhMDE5aXVSVjRwaFNSYll6QVg0RHRocHVjWnQtVFVlWG44SzlLMEY2dkVBSDc1bXhHLXc5MXJlaTNVOWVTczlndXl0OVZHUjZCcWdRQmpZODhJWWlqTHhfX0NNTnNONXAxaGZEenhHamJONUF1N3JDQmFvQ0x5bmEtb01EU3ZCTkV4WmJqbHpXZU4wM185cmtMX1VlRFhiSHJCUk1OZmg3RF9ybVhobS1xMWNZOWt3SlpqNTlNN2xZYWUyeWxNOElYdE5qd21xdm5RSkduMDZpeXYzWThBc0ViVkc3ckI4OEdwNDR6LVVIOUtPdFdqQ3R0ajF2OHRocjlROVBaZ3ZfYi15NWVNTmJ5SHJXa0hGSURiR1E3ejhVTXJuMEpuLThSTXZIZGZJQTd4ZVIwdkFTdTU1Zkl4Q01JWU9XSVhXeV81ZFdES0tBSlRyemUyaTlNMjJDbjlMckdVNldhNzFFc092X1FmNGVjMTVKTlYzQXRMaXNFVnR6QlAxWC1oQXo3V1VHdlpHUDJMV3prXzF4YjhNS01lUHg0S3plTHI3cHNoR3N4UDFlR2RFVVUy?oc=5)
-
-2026-12-16 <span class="news-indication-tag">الثعلبة</span>
-
-<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [jamalouki.net](https://news.google.com/rss/articles/CBMioARBVV95cUxQejhiNlFWREdKUWNhdWRqVUU5cDlSOG5pdHlmbzQtMnBEOHN3NDlBX1FWb2FNcmRkTF9kVlFGYUpSbG1OSGd0SWF5NEpfclRxUWpTQ1dHcTY2bUR1a182QlEzcXdqYUZ6WW1FVmVDWC1PejlhMDE5aXVSVjRwaFNSYll6QVg0RHRocHVjWnQtVFVlWG44SzlLMEY2dkVBSDc1bXhHLXc5MXJlaTNVOWVTczlndXl0OVZHUjZCcWdRQmpZODhJWWlqTHhfX0NNTnNONXAxaGZEenhHamJONUF1N3JDQmFvQ0x5bmEtb01EU3ZCTkV4WmJqbHpXZU4wM185cmtMX1VlRFhiSHJCUk1OZmg3RF9ybVhobS1xMWNZOWt3SlpqNTlNN2xZYWUyeWxNOElYdE5qd21xdm5RSkduMDZpeXYzWThBc0ViVkc3ckI4OEdwNDR6LVVIOUtPdFdqQ3R0ajF2OHRocjlROVBaZ3ZfYi15NWVNTmJ5SHJXa0hGSURiR1E3ejhVTXJuMEpuLThSTXZIZGZJQTd4ZVIwdkFTdTU1Zkl4Q01JWU9XSVhXeV81ZFdES0tBSlRyemUyaTlNMjJDbjlMckdVNldhNzFFc092X1FmNGVjMTVKTlYzQXRMaXNFVnR6QlAxWC1oQXo3V1VHdlpHUDJMV3prXzF4YjhNS01lUHg0S3plTHI3cHNoR3N4UDFlR2RFVVUy?oc=5)
-
----
-
-### [في سن الخامسة والعشرين فقط، أصبح أصلعاً بالفعل مثل والده في الخمسينيات من عمره: يحذر أطباء الجلد من تساقط الشعر المبكر لدى الشباب.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFBncDN1bDJnSHVMNmdpRDl0S2t4aTItNFhpbEFiSUFXYlRvRUExenNuSDJxYzBtaHl1TmNIODdhZ1pvWThqc3BqTFR0Y2MxaU1la0lBOWs4TVRETzcwb3hjbE1xQ3V5OFVnazFkejhPRS1Lc2dMelJVVWRrR3FkalN5akVYQzV0Zy1ySUhVLTljS2dtcVY5V0x4U002eUlENkZIbHUzNWxodHRDdGxDblhRa0xrS3FP?oc=5)
-
-2026-12-15 <span class="news-indication-tag">تساقط الشعر</span>
-
-<span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTFBncDN1bDJnSHVMNmdpRDl0S2t4aTItNFhpbEFiSUFXYlRvRUExenNuSDJxYzBtaHl1TmNIODdhZ1pvWThqc3BqTFR0Y2MxaU1la0lBOWs4TVRETzcwb3hjbE1xQ3V5OFVnazFkejhPRS1Lc2dMelJVVWRrR3FkalN5akVYQzV0Zy1ySUhVLTljS2dtcVY5V0x4U002eUlENkZIbHUzNWxodHRDdGxDblhRa0xrS3FP?oc=5)
-
----
-
-### [نور الغندور تنشر صورها بعد حلاقة شعرها وتوجه رسالة للنساء بسبب الثعلبة - اليوم السابع](https://news.google.com/rss/articles/CBMi5wNBVV95cUxPdmtPRjZYT09NN1FBWXRoQjFFei1Zem1CRDdDQ18tcjlVVVFJNFpQbTBkM1E3T1lWTjVPenpXOU5VcjBrb1M3b3BsZHBzV01Md2hIZG10WGtQcDFkSzA3ZF96ZFZvMkNSb3ktQzI4TkNIWHplOVFCNlJNSzl2YmNNSkdVSk44M0VvNXE2LWpuUGFIRnlPaUlsUjRWN3dmZGlFRFNTd0VpRnZoYnFrc1NMTDhiLVJYQ3ZsdWl1aU8tampPcmpnT1FqSDJxT2o5czN1anBYVm5TZzREUGdvRkxmTWFvd0phODlmUDVfZExTS1p3bEZCUjk4V20yQy1xYjhkUmxZSGVuZ25fMzY5NFNBTUZSQU5CdjlOUVRTd1RJOW1iN01uMlB2UU54UXFEcDBmUmQzdWJKUk1aZHNmU2xwN1h6eGJaWDV4RkNEdl9VUmFnUFMwRWRnbUI5U2ZNYl9USG1XRkpPWnAwOGpPQVJQenFlc3RUWmt6S3ctdUp0UHl2M0lveXQ4YkZRMjBNS1I0QWtDMjR6bWZxUmhBaGtLLXBBdEY1RFhSS0RHZUxIR2dzWV9yYmtaeXVxZHd2bXJjWDBkNHItNGtzcGFJbDl1ZmhVOTR4MU5uTmZQNU5BaWt0UW9aa3o40gHiA0FVX3lxTFBBLUFXUDdxLW1OY0RiV2JXTEV2RUY4dnhmeWk3RWhNNTBuNE5FQ0g2Z2Y4X1lEOUVCa0pCMVBMUGo1WnFOM05kUlhzd3o1cXotX0hGQUh3NllWWkVnT2laNUxCNHJ1M1UtS3ZybjZmSGdNN2xPYzB2WXQzeTBzUl92Zm13RFkyVnhsTDJHV3NUVWNPajlZMWVVWkF0aWk0X3VOcU1MLWRKeGlJWkFnSGlYZFM1RG11RjVEN3RsWW9Ock4tazRRSE5lemhmeUJfZGRUaXBYZlV0NWdjT1lUYkJfTS14bGZFN3lGRlJkUnpHbG5IRXgyaXpnUmF2NFBHeEl0ZzhpX3Z0c0NNdzdjTDhUOV9jUWFGSE1fT1JvWi0yTm5KeEI0SS04X1QxRC1LMU1pVV9ISE1yNGdLajhxMXlDUXdSenZqcTZMa0dTWWZWMVQzakZ6UEtYaGFja293SDdmeUpTYmlmSElBdDNuNjNVMTRLbWwyNVZPMGdNZ3NIQ19YMkF5WldqZUxFc2R0Q1dzbVRtTkpCUkFXWDF6dlFmNDBKVVF6NmE0d09EX3djMFppSG93eWhRUEU5WnNZWGs2cmh2a0p6MWxySFpxV3A4SDJfSDl5S19pV0xVYjl6NEpR?oc=5)
-
-2026-12-15 <span class="news-indication-tag">الثعلبة</span>
-
-<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi5wNBVV95cUxPdmtPRjZYT09NN1FBWXRoQjFFei1Zem1CRDdDQ18tcjlVVVFJNFpQbTBkM1E3T1lWTjVPenpXOU5VcjBrb1M3b3BsZHBzV01Md2hIZG10WGtQcDFkSzA3ZF96ZFZvMkNSb3ktQzI4TkNIWHplOVFCNlJNSzl2YmNNSkdVSk44M0VvNXE2LWpuUGFIRnlPaUlsUjRWN3dmZGlFRFNTd0VpRnZoYnFrc1NMTDhiLVJYQ3ZsdWl1aU8tampPcmpnT1FqSDJxT2o5czN1anBYVm5TZzREUGdvRkxmTWFvd0phODlmUDVfZExTS1p3bEZCUjk4V20yQy1xYjhkUmxZSGVuZ25fMzY5NFNBTUZSQU5CdjlOUVRTd1RJOW1iN01uMlB2UU54UXFEcDBmUmQzdWJKUk1aZHNmU2xwN1h6eGJaWDV4RkNEdl9VUmFnUFMwRWRnbUI5U2ZNYl9USG1XRkpPWnAwOGpPQVJQenFlc3RUWmt6S3ctdUp0UHl2M0lveXQ4YkZRMjBNS1I0QWtDMjR6bWZxUmhBaGtLLXBBdEY1RFhSS0RHZUxIR2dzWV9yYmtaeXVxZHd2bXJjWDBkNHItNGtzcGFJbDl1ZmhVOTR4MU5uTmZQNU5BaWt0UW9aa3o40gHiA0FVX3lxTFBBLUFXUDdxLW1OY0RiV2JXTEV2RUY4dnhmeWk3RWhNNTBuNE5FQ0g2Z2Y4X1lEOUVCa0pCMVBMUGo1WnFOM05kUlhzd3o1cXotX0hGQUh3NllWWkVnT2laNUxCNHJ1M1UtS3ZybjZmSGdNN2xPYzB2WXQzeTBzUl92Zm13RFkyVnhsTDJHV3NUVWNPajlZMWVVWkF0aWk0X3VOcU1MLWRKeGlJWkFnSGlYZFM1RG11RjVEN3RsWW9Ock4tazRRSE5lemhmeUJfZGRUaXBYZlV0NWdjT1lUYkJfTS14bGZFN3lGRlJkUnpHbG5IRXgyaXpnUmF2NFBHeEl0ZzhpX3Z0c0NNdzdjTDhUOV9jUWFGSE1fT1JvWi0yTm5KeEI0SS04X1QxRC1LMU1pVV9ISE1yNGdLajhxMXlDUXdSenZqcTZMa0dTWWZWMVQzakZ6UEtYaGFja293SDdmeUpTYmlmSElBdDNuNjNVMTRLbWwyNVZPMGdNZ3NIQ19YMkF5WldqZUxFc2R0Q1dzbVRtTkpCUkFXWDF6dlFmNDBKVVF6NmE0d09EX3djMFppSG93eWhRUEU5WnNZWGs2cmh2a0p6MWxySFpxV3A4SDJfSDl5S19pV0xVYjl6NEpR?oc=5)
 
 ---
 
