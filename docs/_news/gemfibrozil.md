@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Gemfibrozil. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/gemfibrozil/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Gemfibrozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Gemfibrozil؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Gemfibrozil</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Gemfibrozil</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
+
+### [الصحة العالمية: علاج فيروس نقص المناعة البشرية بات أسهل وأكثر يسرا - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qXzJEVDZCTzdXQ2lNdDdOUENSX1dld0JSNU0tOXZJZF95ZW1EY19DakdQbThEcG1qOGx0TVBYVHB0UmNLWWFzM2ozbFZUd1phMG0wbmI0MUJybXMxQUs3ZlZLaDg?oc=5)
+
+2026-12-23 <span class="news-indication-tag">فيروس نقص المناعة البشرية</span>
+
+<span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L2)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qXzJEVDZCTzdXQ2lNdDdOUENSX1dld0JSNU0tOXZJZF95ZW1EY19DakdQbThEcG1qOGx0TVBYVHB0UmNLWWFzM2ozbFZUd1phMG0wbmI0MUJybXMxQUs3ZlZLaDg?oc=5)
+
+---
 
 ### [ابتكار جهود الوقاية من عدوى فيروس نقص المناعة البشرية في المجتمع.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZUpaSGFzRW02WFhpU3F0WTIyLWRxMjhSblh4S1I0aFc4S3hjVmJFaGhGRWN3b0hSSEZyR3JvN2E3QzFubEpSZ1dKVlhLVXkzRUYtQU1iWE9NdVJoWUVEV3lfeWJGOEM3Y2xaXzRtdFQzdnFBTS1mSDVvQUo2WDFPR2ljYXplT3Bh?oc=5)
 
