@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Acarbose. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Acarbose
@@ -42,6 +42,36 @@ last_modified_at: 2026-12-24
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [تحذير لمرضى السكري.. التدخين يهدد بفقدان البصر - العين الإخبارية](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fRVhZbTBDQTZtaFpENnVNWlA1TWdseV9POVpZVzlnUHpBY3JVUkZQVlktWW5KTDctaExTRnJmQktXa28xV0R3MFNscGd6QWJTVGpxQ1RJQ3pjVDdjVGpWWmFKU2RnU00?oc=5)
+
+2026-12-24 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [العين الإخبارية](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fRVhZbTBDQTZtaFpENnVNWlA1TWdseV9POVpZVzlnUHpBY3JVUkZQVlktWW5KTDctaExTRnJmQktXa28xV0R3MFNscGd6QWJTVGpxQ1RJQ3pjVDdjVGpWWmFKU2RnU00?oc=5)
+
+---
+
+### [دواء فموي يقي من «العمى السكري» - الشرق الأوسط](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWXdSbnJLTHAyUUVRR2tET29BSC1rN3RnQzFwMWUyNEhMUzhsWkJCaEpmR20xajJyX2NaSDNpd0RMemRwTVBkWGtWSlJnRHRMcERYSnBObGxmbFBoZ0NkcVJpb2plaFREY3ltNEI2cUdGLUNtMmtLbDI5WE5ObkhtQmdUalF5NDVqcEY3RmlYaVk5YWNBcTd0QndXcGxxT003YzJYVnJpX2xqU3QtdVBEejItYWtad1pjZVMzU1VibXYxUFRKRUQ0YlVYd0FBdEpHM2xZR2JPSFNHVHhGMUtZR2dNU0dGZUdxMkh0Tm1EUWlGV1o2YnU3clpBenVIb1FpQVU1MHJXd3ZoYlA5emdKUGdZUWxyd0k0cFVONHNpdE1zZWg1LVNwbw?oc=5)
+
+2026-12-24 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWXdSbnJLTHAyUUVRR2tET29BSC1rN3RnQzFwMWUyNEhMUzhsWkJCaEpmR20xajJyX2NaSDNpd0RMemRwTVBkWGtWSlJnRHRMcERYSnBObGxmbFBoZ0NkcVJpb2plaFREY3ltNEI2cUdGLUNtMmtLbDI5WE5ObkhtQmdUalF5NDVqcEY3RmlYaVk5YWNBcTd0QndXcGxxT003YzJYVnJpX2xqU3QtdVBEejItYWtad1pjZVMzU1VibXYxUFRKRUQ0YlVYd0FBdEpHM2xZR2JPSFNHVHhGMUtZR2dNU0dGZUdxMkh0Tm1EUWlGV1o2YnU3clpBenVIb1FpQVU1MHJXd3ZoYlA5emdKUGdZUWxyd0k0cFVONHNpdE1zZWg1LVNwbw?oc=5)
+
+---
+
+### [دعم "رمد إمبابة" بأحدث أجهزة الكشف المبكر عن أمراض الجلوكوما واعتلال الشبكية السكري - بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">الجلوكوما</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
+
+---
 
 ### [صحة الفم والأسنان.. كيف يرتبط التهاب اللثة بمرض السكري وأمراض القلب؟ - Medi1 News](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiNmFHanhGNVJjTEJHVDVuaTFCUzNyTlhCMTZSdXhRaDhrQTVYTlYyamsxXzl5ejQzUjlUQVdpd2xpX2xzclduM3N4WmNLNGhMLVRTbHlkZ1FWTE9u?oc=5)
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الاتحاد للأخبار](https://news.google.com/rss/articles/CBMipARBVV95cUxQRll1cGl5aVJtb0lsTk9FaXlhRE81bDJ2S3VMYWxqNWRfT00xNDZDSEdoR1FYNWdqN1d3S29yT1luUExTcUpYYno5MEpWUVdwUy1OZnlFWTVEN2I1QjJBdnhCQmZiNjhTOFZIejBmdFd3UnVyLTFIVU1LaHRZeDB0X3NIcVNSSzNXZEFhZGlvOHQ4dTU0YlBrUUU0bV9DbndsUFliZWF6cWt1MzR1MmtZTTVSUTQzQlZLaDh3Rlg4el9saDJWQnNST1lCSE8xZXdCRXVOQjNKZUpZY1M5M2xQRDNyUEJSY1ZJNWJUam9XXzR0Y3FhSjZob2xhMGdzb0xzN3dUbWpHeFZvVkNPZ21fR2plLXhHSU9YSWgxNGtwNzlkSTZxQUV3YzVjZDJlbUxVT3lKcG5MZzlLMDA4NUlkd0ZLZEVwNUJ3YVEtUl9JOElET1lSZ2pZQ3dyLWR5Y1AwUzZqVHBiOXRBZktqV2ZUR3REeGt3ZDBvdnVUVkViM3h2NFFkTnN2UTBGb3JZOUhOMkJKSzRNcjFvanlEQ1FxNm96elRsWElrVW94ZzBQMEFPNVVCM3FFZEJYNGhKXzZweUlnOC1qMlJLaDdnVTNmcDhTTktvUExvQ25wWGgzWXR0TjlkV0daZE9oSDE5Z1hNSDRtakswMElENGdhZGVwUnpiUzVUVGF4RjlNUmp5YTd1Q0FrQzJDTUNHNDFQTVlEY25qSA?oc=5)
-
----
-
-### [مفاجأة بشأن السكري.. جوافة الأناناس قد تخفض ضغط الدم](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZMmtWMXpLdml0QlVDNEw0eGs4bmtaOHBzWnhBOUxXdW03N3ItcnpVRWlscjd4V1Z6UzM4MmVjNTgtV2dXUmZMQU1DR05pNENVN1M5SdIBVEFVX3lxTE5yUU8wYk5ibGR1RllRTHFfbHBBN3RCS1gyUmIyVW15VGNabk9ER1k3YVVhLUtrUWg0blB0ZFVsRFVIbXN4YkNUOTZVZ0x6T3ZDaVlyNw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [عكاظ](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZMmtWMXpLdml0QlVDNEw0eGs4bmtaOHBzWnhBOUxXdW03N3ItcnpVRWlscjd4V1Z6UzM4MmVjNTgtV2dXUmZMQU1DR05pNENVN1M5SdIBVEFVX3lxTE5yUU8wYk5ibGR1RllRTHFfbHBBN3RCS1gyUmIyVW15VGNabk9ER1k3YVVhLUtrUWg0blB0ZFVsRFVIbXN4YkNUOTZVZ0x6T3ZDaVlyNw?oc=5)
-
----
-
-### [أعراض اعتلال الكلى السكري - صدى البلد](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jYmVxWU1rbEQwb0t0M3RCZTUwV3k2M3N3ZXg0aEFFZUszNHR0NU5uS1gzY1kxS2pydlVDWUFJQ2dHNm1meTBUSlZIWG10ek83cEE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">اعتلال الكلى السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jYmVxWU1rbEQwb0t0M3RCZTUwV3k2M3N3ZXg0aEFFZUszNHR0NU5uS1gzY1kxS2pydlVDWUFJQ2dHNm1meTBUSlZIWG10ek83cEE?oc=5)
-
----
-
-### [جمعية أطباء العيون الشباب تنظم يومها العلمي الثاني حول اعتلال الشبكية السكري - وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
-
-2026-12-12 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">اعتلال الشبكية السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
 
 ---
 

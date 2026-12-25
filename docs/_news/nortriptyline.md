@@ -86,6 +86,46 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [هل يبدأ القلق من القلب؟ دراسة تكشف علاقة غير متوقعة... - جريدة الغد](https://news.google.com/rss/articles/CBMihwRBVV95cUxQRnBvY3JlRFloUVdjcXVIWkxiZWU0eXoyZncyRG1ZOVlhckhiSHFEWjBYRkpSc01CV05RcUVTbnprTWd5MHFNOFIyRDZ2ekNJN2RadzlMWVBXaU9vYkNBUm91RjJxclNjZkJNQ1FudG5VUG5TTDNMSVp1S1FTbU1jZmFaQkE3QXg3N1NUakpqMWVydTJpSTBkUS1Ib1pKM3FCMUhYSFBwd0NpanVnNHZEbjVtQnhEZjRWSERNSmwxTmtkRlRFUV9FamhVb19ZcUNKZXM0Uk5SekhtLWJTcVlJZ19Fc25PSEtoUlJzdlFIaHhWU3dTMEE0TjhlVVZOQ1dRTVRhOEVoWV9ZYnZYTHdocGxrUnBVSGhWRGRtRHVlWEkzalBFTVlWcUY2WXVNaGdjWUpwUTZXMURwYlQ5dGJVN2tlbXRJeGs3NHlRSDFxeEJHYzY1SEI1azdZS0pBdjQxUTJmLUR3bTVka3VFVlZ1ZlpBSDU3akFnTm9zaVNVZnUtdEJCem80cS1JclZXUG5rclFDMlRlY1B4Z09EaGdfUDBYTFRYdWxOYkZWY0Q5TlhmWEtHaGRYN1NWUi0xMDBWSVEwZnpGV3p1YXlBZzE5OFJJQzhjNmxYb1lyMjFhSUlJa01kU1dzd2xlYVJUTUxXR2w1c0hCRjBDR3ByTllNZ3ZmRzB2Ukk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الغد](https://news.google.com/rss/articles/CBMihwRBVV95cUxQRnBvY3JlRFloUVdjcXVIWkxiZWU0eXoyZncyRG1ZOVlhckhiSHFEWjBYRkpSc01CV05RcUVTbnprTWd5MHFNOFIyRDZ2ekNJN2RadzlMWVBXaU9vYkNBUm91RjJxclNjZkJNQ1FudG5VUG5TTDNMSVp1S1FTbU1jZmFaQkE3QXg3N1NUakpqMWVydTJpSTBkUS1Ib1pKM3FCMUhYSFBwd0NpanVnNHZEbjVtQnhEZjRWSERNSmwxTmtkRlRFUV9FamhVb19ZcUNKZXM0Uk5SekhtLWJTcVlJZ19Fc25PSEtoUlJzdlFIaHhWU3dTMEE0TjhlVVZOQ1dRTVRhOEVoWV9ZYnZYTHdocGxrUnBVSGhWRGRtRHVlWEkzalBFTVlWcUY2WXVNaGdjWUpwUTZXMURwYlQ5dGJVN2tlbXRJeGs3NHlRSDFxeEJHYzY1SEI1azdZS0pBdjQxUTJmLUR3bTVka3VFVlZ1ZlpBSDU3akFnTm9zaVNVZnUtdEJCem80cS1JclZXUG5rclFDMlRlY1B4Z09EaGdfUDBYTFRYdWxOYkZWY0Q5TlhmWEtHaGRYN1NWUi0xMDBWSVEwZnpGV3p1YXlBZzE5OFJJQzhjNmxYb1lyMjFhSUlJa01kU1dzd2xlYVJUTUxXR2w1c0hCRjBDR3ByTllNZ3ZmRzB2Ukk?oc=5)
+
+---
+
+### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L2)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+---
+
+### [محمد المهدي يحذر من عقاب طفل فرط الحركة وتشتت الانتباه.. ويكشف أبرز علامات الاضطراب](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzcjhlTHVzd2lsVEZYajhvbGduallNa25ESUt5VzBwaVdYOTlncmh2N193bG9UTndNekNBUmhuV2lueHM2XzU3dFZwckNtSGJSRjgteDdlTTdMbHFt?oc=5)
+
+2026-12-23 <span class="news-indication-tag">فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L2)</span>
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzcjhlTHVzd2lsVEZYajhvbGduallNa25ESUt5VzBwaVdYOTlncmh2N193bG9UTndNekNBUmhuV2lueHM2XzU3dFZwckNtSGJSRjgteDdlTTdMbHFt?oc=5)
+
+---
+
+### [منة بدوي: أطفال فرط الحركة وتشتت الانتباه يمتلكون قدرات إبداعية مميزة - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Wa1BReG5wQTg4di1mcl9EamNVZUZDdktCU3dyaTZiQzQySUxfbGpsemUtM1ZpNkk4a251Z2hXQmN2b3Mz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L2)</span>
+
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Wa1BReG5wQTg4di1mcl9EamNVZUZDdktCU3dyaTZiQzQySUxfbGpsemUtM1ZpNkk4a251Z2hXQmN2b3Mz?oc=5)
+
+---
+
 ### [470 مليون شخص حول العالم يعانون اضطرابات القلق وسط مؤشّرات مقلقة في العراق](https://news.google.com/rss/articles/CBMi5wJBVV95cUxPTGtEVkQ1NUF3ZGFMalFHcXRpYTlPcWczcVBoeE4zcUJsdWtERmczUmFSRkRCSnFzdG4yMEZTRXgzSHZuR1BycHhWY1dvcm41UE1LNHFpSlVDb1A0NG80Ul8xQTl4OG8xa1FTWUQzekdvbEhpUmJBRElrUG9NU0VrRHZOenl1NUwxNEFXbkhTRUFROTVPQVFCTFl4djBoX1JaTDNhSmpzRUx4ZXB5SW1hT3B5SkdQNXBZdVZlczZ5TTdRMllNNGpPczY0TW5RMWxJUXB5TU1ST3VBWDAtUTVFR3NtazhWcDF2aERab1Q5MW9TTEdEQ1RKU0F3WHc5TW00NEYwV2ZRUklDT3J4WDVHVWE5WFVWNU1zVXlfaHZ3UlFPdDdVLVp5YkppSWlqYmtvVGltcEViMFItWDV5dlpnOFJMR2lkMHBfYkJqeFJ6ZTNOaU9Ldm41OEY1Q3Z5cFZkYXJzaGZzQQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">اضطرابات القلق</span> <span class="news-indication-tag">القلق</span>
@@ -153,6 +193,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Kooora](https://news.google.com/rss/articles/CBMixwRBVV95cUxQWUZDeThlU2xPYVZ3aVdtUjBMY2FyU0dPR1Q2SEtWV19SVnYwOW45T0c5dXZrdnhuMmNkNHV0ZHZqQmEzTXFsTjJPcFhiREFxOVI3Q1JQZUotLUhLeGJBLXFXOVNQRDBYUi0zUnZ1REdab3FKZDNTbGlhdWlaOUxaRTdPZlJ3NXFvSXNmQloyaHdRUm43Mnh5aUdnSWRYZkR6LWEzY2xxWWpWYVVqQzBSNk1pV0tCeHVib0J4ajQxaWRnc1dOd2lmbTd5aVdXSlFXUmZZR2hJcnFGMGstaU1kX2dpSmVOdWJYZnJ2MGlVcXJKOGg5eWo4d1Nwc2oyYm53YXJkaUZpSnVSaXQxd05zM3dMc3gtbVV3NVNfQ0Q2bU1ucjI3ZjNOWnYtWUd3bXhveE0yQklJUVRZUmN5OUxkaWxBTGtsRzd3ZFRvOHhoMFU2YnYwOW00YnVYUUo3elNDbEV6Vng2eFBPT1NvUUdUZTdsQ2tfNG1PM01kUDdZMG9CNVk3WkhKX2I4SWN4Z3o4TkNmVkxtVXIwZXBFUTVfVUtxZHlMZWZ3T3k0eTlPUzA2WWU1X25CN0pKTHo2NXA5czB0SmkwOTNBZmNjZGpKTWdNeGtrRHR2dnZ1TGJ4Y0pOSUNnRVFXZjVyYU5wdXdLZTdYbFdLM3BLa0dOT21JNWlEYXFGTGtMWkIxaXZlZXJZY0VCT0NLdlBBTlpHWlN6RzJhdHM2YnhpQXhEVlhObTdsUmVyQ1MzY1B3U05jQXBzM3pyVmVN?oc=5)
+
+---
+
+### [لماذا يُطلق على دواء شائع لعلاج فرط الحركة ونقص الانتباه لقب «دواء الطلاق»؟ - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPajRBS0Zwck1LRDlDZjNvV2VJcG1HMUFOOTVDV09kSTMwSDlVeWlEMldnRWFXaktOZHRCVGlzNVB6cFQwX3ZpdV9EQnJMSlRTZlZTa1dGaTltYVVfbW5TbEtGbXJuUVZDRHB5MUJLNGRWQzBocUUxWkdOUlhaN29INENJZERoQ09GTDJVeDJqUkNqVWRTMm94THRBejhIV1NoSlBVTjEyNkxVazIzamg1ck9icW15SWhkQkVlTnFXOGE0Qjc2U3VlcHJvUE1aUWM1NlVuX1NjdlppR2RrcnZBQVBhZS1XQmJvMmN5OV8wVUlUSExBaWFoSW5MZDRlVVhMSTJLaTBOdVJOYkw0WlFtc04wMTVwc0Y4LTN6TXhFREVFT3plMjY3X3JZeEV4VEY2ZEpWaEFNS0xGNjA0MGQ5alJSeUlpcHlERnR0VkZlTXRmQnlsMzZsNjdKV05xeDhwSEtzcUZzRDAtTUZYR3dIeA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">فرط الحركة ونقص الانتباه</span>
+
+<span class="news-basis">الصلة: “فرط الحركة ونقص الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L2)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPajRBS0Zwck1LRDlDZjNvV2VJcG1HMUFOOTVDV09kSTMwSDlVeWlEMldnRWFXaktOZHRCVGlzNVB6cFQwX3ZpdV9EQnJMSlRTZlZTa1dGaTltYVVfbW5TbEtGbXJuUVZDRHB5MUJLNGRWQzBocUUxWkdOUlhaN29INENJZERoQ09GTDJVeDJqUkNqVWRTMm94THRBejhIV1NoSlBVTjEyNkxVazIzamg1ck9icW15SWhkQkVlTnFXOGE0Qjc2U3VlcHJvUE1aUWM1NlVuX1NjdlppR2RrcnZBQVBhZS1XQmJvMmN5OV8wVUlUSExBaWFoSW5MZDRlVVhMSTJLaTBOdVJOYkw0WlFtc04wMTVwc0Y4LTN6TXhFREVFT3plMjY3X3JZeEV4VEY2ZEpWaEFNS0xGNjA0MGQ5alJSeUlpcHlERnR0VkZlTXRmQnlsMzZsNjdKV05xeDhwSEtzcUZzRDAtTUZYR3dIeA?oc=5)
 
 ---
 
@@ -252,7 +302,7 @@ last_modified_at: 2026-12-25
 
 <span class="news-basis">الصلة: “اضطراب فرط الحركة ونقص الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L2)</span>
 
-المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE05a1ppalZtTWRfWjRVMldCOEc2d3FJOTcxM25CQWRfcF9pQmdibG0tZkVVUExfQXNlWTlSZ2ZXZmFBcU5uWkFR?oc=5) · [قناة صدى البلد](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUDM0YVg5Mzc3aDFzZFNYRGJVT2FqYmVYaUZ5cy1kWTgtVXRuMEN0Qzd0ejA2OXhDODhBZ0lpakI3VW53V3MtSFdjaEZvQlk2RzBQMXNXTUZDZk5NWlk2YTcxdW1uUkJaNXc5Y0xZRThvQWNTdHdWam5xeHhoMWdPUTFKYjhkb0RYamZZMFNwUVQ5TUpaRFp5QlA0OXZoakpZcjVvWjR1cWt2bUtDRmlPbGxMaHcxVGR3RjEwU3FzWGM1RXZKY2d4dWpiQjVQcy01WG45Qm1QVGVkQ19RZ0xaM19VU3c2bkF5TlYtclZGNHVILWkwLXJRWWxleGVONFpEU1BOVkpIcmRBSTJPamR3VFVCNm56UU16dFB5a2g5UkZjcFhJQUkxRmFlY2c1X2huZlBIZ1FEaHZOMlJHU3hWNElB?oc=5)
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE05a1ppalZtTWRfWjRVMldCOEc2d3FJOTcxM25CQWRfcF9pQmdibG0tZkVVUExfQXNlWTlSZ2ZXZmFBcU5uWkFR?oc=5)
 
 ---
 
@@ -313,6 +363,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L2)</span>
 
 المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOVJVVDFuNFkwR0pYQk9FYTJIekUtWWFnTHh4cTRjRGl1anlvdTFjWmUwck1IVEt1a0dMM0RTLXFXYzQ1?oc=5)
+
+---
+
+### [وفاة طالبة تثير جدلاً حول اضطراب فرط الحركة ونقص الانتباه في مصر - صحيفة جدة 24](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WM1VVSTNELXl5OUtjTjFyN2JqSE9STFFLQy1Mc0praHh4TzNSSUdqMTBKMEtDbi1uNHdULTVtdG0zZ21LUTZsSjBob0E4aDNvSWhESThzV2Jkc3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">اضطراب فرط الحركة ونقص الانتباه</span>
+
+<span class="news-basis">الصلة: “اضطراب فرط الحركة ونقص الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L2)</span>
+
+المصدر: [صحيفة جدة 24](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WM1VVSTNELXl5OUtjTjFyN2JqSE9STFFLQy1Mc0praHh4TzNSSUdqMTBKMEtDbi1uNHdULTVtdG0zZ21LUTZsSjBob0E4aDNvSWhESThzV2Jkc3c?oc=5)
 
 ---
 
@@ -406,16 +466,6 @@ last_modified_at: 2026-12-25
 
 ---
 
-### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
-
-<span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L2)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
-
----
-
 ### [ليس كورونا ولا الإنفلونزا.. فيروس يثير القلق في بريطانيا - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BNVlQdDBhY0RLdVZSa2pMenJ2VE0wakFrdEpidWxuUGQ1WlY5ZlZqSFoyZnQ3bFh6RElScmJQUDY4WklvR1RvSWF5ai1CYUdWcHNR?oc=5)
 
 2026-12-13 <span class="news-indication-tag">القلق</span>
@@ -483,56 +533,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Elsport](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQdFpNQ1hqOTZPbnJoTlBVb3pGT1dYR1VnMnJjQzAtaFdnMFdGYm94bXI4ZDlER0VjTmxaalRzR1diRG5EUzUzSENLVWM4b0JnQVdMbmdDUEJjZ0h0aVItVGtPNjFQSk1rMl9FSm8yNExoaE5nRlZmNGU3d2lBeHFFSEFHNnhMSVc4S3hQUWlUMjFhdHZjVlpoUkpmdnZ5NUFmMnYtaExhYXNzZUV5SzlDVnBTa0RtSzhLdndDSzdNWExIWHlTZ2FhUlloYVJqVXFzTDlUZzAwOFoycHZHbnFnVGptZU5xeTFJNC1DaG1COGZ0ZDZLMVU3c3M3Q19nWHhWeW00UFhpQjg1SVo3blpqeXpyRFh2eWQ3Wk9pUGRIaUhCUDMzUGhnY3oxSE9GQmxCX2ZiaG5ZMW5NWWN3clJSYlRJallqUDY0aHF1RGU5UW83STFCeEtSMTRSTEhaSkRiMmpiQTdOTF9HNHNnNFhWeVdaYUdldw?oc=5)
-
----
-
-### [غريب آبادي: تصريح المفوض السامي لحقوق الإنسان بشأن إيران مضلل ويثير القلق - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZ182TDkxbXZCd1JiWGVTWWhOZmxPeFJOemJ5RlBSN2cwSHlGQnRvT3Q2bEt0NWJ2MzZfQlBsbWNLaG1JN2J2Q002QlBVNTg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZ182TDkxbXZCd1JiWGVTWWhOZmxPeFJOemJ5RlBSN2cwSHlGQnRvT3Q2bEt0NWJ2MzZfQlBsbWNLaG1JN2J2Q002QlBVNTg?oc=5)
-
----
-
-### [دراسة دولية: أدمغة المصابين باضطرابات القلق تبدو أكبر سنًا من أعمارهم - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KNnhXTjJiQjk0eVlTZWEyUGU5Uk1CblQ0WWFDclRxZUhjT3N2VVBhYnp4c2tDcFBpSURkSFhhNjVESnNqb0Zj?oc=5)
-
-2026-12-09 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1KNnhXTjJiQjk0eVlTZWEyUGU5Uk1CblQ0WWFDclRxZUhjT3N2VVBhYnp4c2tDcFBpSURkSFhhNjVESnNqb0Zj?oc=5)
-
----
-
-### [دراسة في مستشفيين أردنيين تكشف العلاقة بين القلق والقولون العصبي.. نتائج لافتة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51X3VTbWtQN0NyMWtXX1J1TUxSdXh5S3JtbXp4QkgycEZ6TkVfVERNZXRMQlFaN0hUZW5sMXMyZkRFelVDaWlxc1czdHdvSl9WMXo4?oc=5)
-
-2026-12-09 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE51X3VTbWtQN0NyMWtXX1J1TUxSdXh5S3JtbXp4QkgycEZ6TkVfVERNZXRMQlFaN0hUZW5sMXMyZkRFelVDaWlxc1czdHdvSl9WMXo4?oc=5)
-
----
-
-### [دراسة في مستشفيين أردنيين تكشف العلاقة بين القلق والقولون العصبي.. نتائج لافتة | مدار الساعة - مدار الساعة](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSVlkaE9ycUFHQklKTEQ2Q2hsTU1ZeGxoQTJ1Qk1EdHFPOEd1dHBsenVaVGF5STlzdmxtQWVTbVMyQ1lyTjh6enl5aDlDN0E4THM5TC1VYmw2REE5SkJCNEFXcTJYWWQ2UU1QUDV4aHBrbU9DcGNtU09pc1NMN2JMWVBtNnl6TVU2TmtPZnFPN2NOUmQ5Y0ZpV1FBcDkzb2xqem8yQWhMWU9pRk1rNXp2N081TW1GY2F1NVZiMmtQdWJveGdZdFI1SUJoalZNRTdPTkhJUHpDTU9ia0VOTC04aU1pS3BsYWo1N1ctVmlDYkNpem9uQWRR0gH3AUFVX3lxTE9JWWRoT3JxQUdCSUpMRDZDaGxNTVl4bGhBMnVCTUR0cU84R3V0cGx6dVpUYXlJOXN2bG1BZVNtUzJDWXJOOHp6eXloOUM3QThMczlMLVVibDZEQTlKQkI0QVdxMlhZZDZRTVBQNXhocGttT0NwY21TT2lzU0w3YkxZUG02eXpNVTZOa09mcU83Y05SZDljRmlXUUFwOTNvbGp6bzJBaExZT2lGTWs1enY3TzVNbUZjYXU1VmIya1B1Ym94Z1l0UjVJQmhqVk1FN09OSElQekNNT2JrRU5MLThpTWlLcGxhajU3Vy1WaUNiQ2l6b25BZFE?oc=5)
-
-2026-12-09 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [مدار الساعة](https://news.google.com/rss/articles/CBMi9wFBVV95cUxPSVlkaE9ycUFHQklKTEQ2Q2hsTU1ZeGxoQTJ1Qk1EdHFPOEd1dHBsenVaVGF5STlzdmxtQWVTbVMyQ1lyTjh6enl5aDlDN0E4THM5TC1VYmw2REE5SkJCNEFXcTJYWWQ2UU1QUDV4aHBrbU9DcGNtU09pc1NMN2JMWVBtNnl6TVU2TmtPZnFPN2NOUmQ5Y0ZpV1FBcDkzb2xqem8yQWhMWU9pRk1rNXp2N081TW1GY2F1NVZiMmtQdWJveGdZdFI1SUJoalZNRTdPTkhJUHpDTU9ia0VOTC04aU1pS3BsYWo1N1ctVmlDYkNpem9uQWRR0gH3AUFVX3lxTE9JWWRoT3JxQUdCSUpMRDZDaGxNTVl4bGhBMnVCTUR0cU84R3V0cGx6dVpUYXlJOXN2bG1BZVNtUzJDWXJOOHp6eXloOUM3QThMczlMLVVibDZEQTlKQkI0QVdxMlhZZDZRTVBQNXhocGttT0NwY21TT2lzU0w3YkxZUG02eXpNVTZOa09mcU83Y05SZDljRmlXUUFwOTNvbGp6bzJBaExZT2lGTWs1enY3TzVNbUZjYXU1VmIya1B1Ym94Z1l0UjVJQmhqVk1FN09OSElQekNNT2JrRU5MLThpTWlLcGxhajU3Vy1WaUNiQ2l6b25BZFE?oc=5)
-
----
-
-### [طفلة تثير القلق بإشارة استغاثة.. والشرطة تكشف مفاجأة! - الشروق أونلاين](https://news.google.com/rss/articles/CBMizAJBVV95cUxNcmU3Z0t4RWFuc0VLRlYzY0tCOXROUEFLakpjVlB6VGdnNlNmUllvSHdCbVdQbllHRVN0TjNjbE5xUHBUMmNOYkdvVHIxcGVScllOS3IyWjB6eE9GTG1paTI2dFNTNFczUzk4NE85T2lzeGRDdUItTUM2aDE0NU9PV1dKaFhTSG9TTEkyYUV0Z09XU2VtQWRTQXJjeXUzWmNYM0pEelFOWENmZ09vVTFqMzJkWERJTl9FQVdYRHZ4RGE0YVk2VmJrQkltYVB2M05aSlJXOEhMcTVGMlhUcTZsNmxaeVR2ZVJLVmJpclNJZHZkTzVabU5yeHFpVVJMMlZncWZZSmRmR29XYmdFZHNTOS1HTzhKZ3FUaWR1V09VM19GbWxUZkxrOFVKbkg1eVJuamZUZnVISTNnNXE4Z3owMFVXbVNoZi10a19rZg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الشروق أونلاين](https://news.google.com/rss/articles/CBMizAJBVV95cUxNcmU3Z0t4RWFuc0VLRlYzY0tCOXROUEFLakpjVlB6VGdnNlNmUllvSHdCbVdQbllHRVN0TjNjbE5xUHBUMmNOYkdvVHIxcGVScllOS3IyWjB6eE9GTG1paTI2dFNTNFczUzk4NE85T2lzeGRDdUItTUM2aDE0NU9PV1dKaFhTSG9TTEkyYUV0Z09XU2VtQWRTQXJjeXUzWmNYM0pEelFOWENmZ09vVTFqMzJkWERJTl9FQVdYRHZ4RGE0YVk2VmJrQkltYVB2M05aSlJXOEhMcTVGMlhUcTZsNmxaeVR2ZVJLVmJpclNJZHZkTzVabU5yeHFpVVJMMlZncWZZSmRmR29XYmdFZHNTOS1HTzhKZ3FUaWR1V09VM19GbWxUZkxrOFVKbkg1eVJuamZUZnVISTNnNXE4Z3owMFVXbVNoZi10a19rZg?oc=5)
 
 ---
 

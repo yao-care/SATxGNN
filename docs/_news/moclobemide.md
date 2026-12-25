@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Moclobemide؟">
-يوجد حاليًا <strong>48 خبرًا</strong> عن <strong>Moclobemide</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>49 خبرًا</strong> عن <strong>Moclobemide</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/moclobemide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (48)
+## أخبار ذات صلة (49)
 
 ### [هل يقود تصفح الهاتف ليلاً إلى القلق والاكتئاب؟ - شبكة الساعة](https://news.google.com/rss/articles/CBMi_AJBVV95cUxQU082ektRT0xjZE0wLWZWbm44S0RSbEh5S1FqSGtWLXd6aHE2T01GeFNERDFkR3l1OHhodkhBbXQ0OTRlOF9nYWdORzFHUklNZEdVNUtWOWRPZTVxYTdHMDZFZ1JBSk5tMGhoay1ndkdzWUtvOFp1MWtuQkdBODZ4ZDJDYzhjVFFFeVM3eFZ2cTBjWTVndkh6a2VLd1B2LVNDanQxOGJhZDRDcFBwR1BrX3lISkRwdjBQdXpJX3ZYVzhybEYyT2pSNjk3ODVXVFJtME9NUnozaTdfNE1WSFI0WTZpMWdYdEQwMnBkYl93NE9GSUdjZDNxeWxBYndlSlZKYmxFZ2hTVnVsaWVTZ3NoeHg1YVVyUmhvbzEySGJDNXY4VFBiWGtIZ250QjdlVzhWaGhObW4wdXBjdkE4cnJRdjAzS0NYcVI4bXpNREJ3TkNGNFBDVXlGNU1zUU9hTlNiaExKamhuLWxwbVl5S3VzbWtXZXduNmhtTTVNYQ?oc=5)
 
@@ -83,6 +83,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPN0huWVdNazZ4Q3NRNzFZRW9HNlBjVnZMNTJNV195b3FDSTlTMUh2eUJpMFR1dTZDQ0s5d1NXZXNpcGw2ZVo3LWhiaWdRVnpjQU5nZWlkVUlMV2FpOExFa1FhWW13VHBxX0ZNZW1LNXZJQ244OG1mWjlUUGNVc0dhMWdsbU85T0VoQndyZ2tocEd1R0lNX0FEQ3JIWm9GOWs2TmtVRDMwZUxVSmE4dEtpVWFFYmFKYmpLd21HWTlJbDRiN3VVUk1OZXB0amZic2VIcXN1XzNpSVFyLThEWm1hM3J6NmVZZEc2eUNQdjA4VE1wbDdlVDNSZko5eEFnVEcteXVtSHhQRHB5VTdaUG0wMVl5aXcwNFUxSXJVa0tMTmxxRnZueEM4d2lIaGZsZVBnYVdpNTcwT0xzSk0xRDIzQThTZjVfNllOcFBnUnNHRVZEYXBzb2tkSm5NejZhVGlhRjRtNG03b3RCWXIwdFFwcVc1MnUwVlBTRWc3Yk9QTnhMeWUwVlVaWG85MXdfV2hXbVZpTUY5NFVPeGprQk9qWVFUQkJsOFZ1U2lKT0cyT0tFTWZvRy14RkwweFplQm9kNDBKVnd3MV92OFVBTy1kcEFkQTV1WkZBQi1BNGZoRTBKV0o1WGc?oc=5)
+
+---
+
+### [هل يبدأ القلق من القلب؟ دراسة تكشف علاقة غير متوقعة... - جريدة الغد](https://news.google.com/rss/articles/CBMihwRBVV95cUxQRnBvY3JlRFloUVdjcXVIWkxiZWU0eXoyZncyRG1ZOVlhckhiSHFEWjBYRkpSc01CV05RcUVTbnprTWd5MHFNOFIyRDZ2ekNJN2RadzlMWVBXaU9vYkNBUm91RjJxclNjZkJNQ1FudG5VUG5TTDNMSVp1S1FTbU1jZmFaQkE3QXg3N1NUakpqMWVydTJpSTBkUS1Ib1pKM3FCMUhYSFBwd0NpanVnNHZEbjVtQnhEZjRWSERNSmwxTmtkRlRFUV9FamhVb19ZcUNKZXM0Uk5SekhtLWJTcVlJZ19Fc25PSEtoUlJzdlFIaHhWU3dTMEE0TjhlVVZOQ1dRTVRhOEVoWV9ZYnZYTHdocGxrUnBVSGhWRGRtRHVlWEkzalBFTVlWcUY2WXVNaGdjWUpwUTZXMURwYlQ5dGJVN2tlbXRJeGs3NHlRSDFxeEJHYzY1SEI1azdZS0pBdjQxUTJmLUR3bTVka3VFVlZ1ZlpBSDU3akFnTm9zaVNVZnUtdEJCem80cS1JclZXUG5rclFDMlRlY1B4Z09EaGdfUDBYTFRYdWxOYkZWY0Q5TlhmWEtHaGRYN1NWUi0xMDBWSVEwZnpGV3p1YXlBZzE5OFJJQzhjNmxYb1lyMjFhSUlJa01kU1dzd2xlYVJUTUxXR2w1c0hCRjBDR3ByTllNZ3ZmRzB2Ukk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الغد](https://news.google.com/rss/articles/CBMihwRBVV95cUxQRnBvY3JlRFloUVdjcXVIWkxiZWU0eXoyZncyRG1ZOVlhckhiSHFEWjBYRkpSc01CV05RcUVTbnprTWd5MHFNOFIyRDZ2ekNJN2RadzlMWVBXaU9vYkNBUm91RjJxclNjZkJNQ1FudG5VUG5TTDNMSVp1S1FTbU1jZmFaQkE3QXg3N1NUakpqMWVydTJpSTBkUS1Ib1pKM3FCMUhYSFBwd0NpanVnNHZEbjVtQnhEZjRWSERNSmwxTmtkRlRFUV9FamhVb19ZcUNKZXM0Uk5SekhtLWJTcVlJZ19Fc25PSEtoUlJzdlFIaHhWU3dTMEE0TjhlVVZOQ1dRTVRhOEVoWV9ZYnZYTHdocGxrUnBVSGhWRGRtRHVlWEkzalBFTVlWcUY2WXVNaGdjWUpwUTZXMURwYlQ5dGJVN2tlbXRJeGs3NHlRSDFxeEJHYzY1SEI1azdZS0pBdjQxUTJmLUR3bTVka3VFVlZ1ZlpBSDU3akFnTm9zaVNVZnUtdEJCem80cS1JclZXUG5rclFDMlRlY1B4Z09EaGdfUDBYTFRYdWxOYkZWY0Q5TlhmWEtHaGRYN1NWUi0xMDBWSVEwZnpGV3p1YXlBZzE5OFJJQzhjNmxYb1lyMjFhSUlJa01kU1dzd2xlYVJUTUxXR2w1c0hCRjBDR3ByTllNZ3ZmRzB2Ukk?oc=5)
 
 ---
 

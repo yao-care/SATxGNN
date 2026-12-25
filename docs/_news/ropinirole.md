@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ropinirole. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/ropinirole/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Ropinirole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ropinirole؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Ropinirole</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Ropinirole</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,47 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/ropinirole/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (18)
+
+### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L3)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+---
+
+### [محمد المهدي يحذر من عقاب طفل فرط الحركة وتشتت الانتباه.. ويكشف أبرز علامات الاضطراب](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzcjhlTHVzd2lsVEZYajhvbGduallNa25ESUt5VzBwaVdYOTlncmh2N193bG9UTndNekNBUmhuV2lueHM2XzU3dFZwckNtSGJSRjgteDdlTTdMbHFt?oc=5)
+
+2026-12-23 <span class="news-indication-tag">فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L3)</span>
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzcjhlTHVzd2lsVEZYajhvbGduallNa25ESUt5VzBwaVdYOTlncmh2N193bG9UTndNekNBUmhuV2lueHM2XzU3dFZwckNtSGJSRjgteDdlTTdMbHFt?oc=5)
+
+---
+
+### [منة بدوي: أطفال فرط الحركة وتشتت الانتباه يمتلكون قدرات إبداعية مميزة - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Wa1BReG5wQTg4di1mcl9EamNVZUZDdktCU3dyaTZiQzQySUxfbGpsemUtM1ZpNkk4a251Z2hXQmN2b3Mz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">فرط الحركة وتشتت الانتباه</span>
+
+<span class="news-basis">الصلة: “فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L3)</span>
+
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Wa1BReG5wQTg4di1mcl9EamNVZUZDdktCU3dyaTZiQzQySUxfbGpsemUtM1ZpNkk4a251Z2hXQmN2b3Mz?oc=5)
+
+---
+
+### [لماذا يُطلق على دواء شائع لعلاج فرط الحركة ونقص الانتباه لقب «دواء الطلاق»؟ - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPajRBS0Zwck1LRDlDZjNvV2VJcG1HMUFOOTVDV09kSTMwSDlVeWlEMldnRWFXaktOZHRCVGlzNVB6cFQwX3ZpdV9EQnJMSlRTZlZTa1dGaTltYVVfbW5TbEtGbXJuUVZDRHB5MUJLNGRWQzBocUUxWkdOUlhaN29INENJZERoQ09GTDJVeDJqUkNqVWRTMm94THRBejhIV1NoSlBVTjEyNkxVazIzamg1ck9icW15SWhkQkVlTnFXOGE0Qjc2U3VlcHJvUE1aUWM1NlVuX1NjdlppR2RrcnZBQVBhZS1XQmJvMmN5OV8wVUlUSExBaWFoSW5MZDRlVVhMSTJLaTBOdVJOYkw0WlFtc04wMTVwc0Y4LTN6TXhFREVFT3plMjY3X3JZeEV4VEY2ZEpWaEFNS0xGNjA0MGQ5alJSeUlpcHlERnR0VkZlTXRmQnlsMzZsNjdKV05xeDhwSEtzcUZzRDAtTUZYR3dIeA?oc=5)
+
+2026-12-21 <span class="news-indication-tag">فرط الحركة ونقص الانتباه</span>
+
+<span class="news-basis">الصلة: “فرط الحركة ونقص الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L3)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPajRBS0Zwck1LRDlDZjNvV2VJcG1HMUFOOTVDV09kSTMwSDlVeWlEMldnRWFXaktOZHRCVGlzNVB6cFQwX3ZpdV9EQnJMSlRTZlZTa1dGaTltYVVfbW5TbEtGbXJuUVZDRHB5MUJLNGRWQzBocUUxWkdOUlhaN29INENJZERoQ09GTDJVeDJqUkNqVWRTMm94THRBejhIV1NoSlBVTjEyNkxVazIzamg1ck9icW15SWhkQkVlTnFXOGE0Qjc2U3VlcHJvUE1aUWM1NlVuX1NjdlppR2RrcnZBQVBhZS1XQmJvMmN5OV8wVUlUSExBaWFoSW5MZDRlVVhMSTJLaTBOdVJOYkw0WlFtc04wMTVwc0Y4LTN6TXhFREVFT3plMjY3X3JZeEV4VEY2ZEpWaEFNS0xGNjA0MGQ5alJSeUlpcHlERnR0VkZlTXRmQnlsMzZsNjdKV05xeDhwSEtzcUZzRDAtTUZYR3dIeA?oc=5)
+
+---
 
 ### [لماذا يعرف دواء «فيفانس» لعلاج فرط الحركة ونقص الانتباه باسم «دواء الطلاق»؟ - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxQblQ2MjlZSlEtbVFyUmt0bmllTGVqOU8zbDEwZnRLMUNiUVBVSXdVNU9vQW1DYnR6Q1FFWkQtemtETHRSMEZpNjIwbWwxVDB1TzBuSV9VcXRCSUJsRzRDaHFpR1NqV2EyVUpsWVhEbFlwRjBYbzd3dnFqLVRpYjdnRmhGWHhKUUFQT3RobERxVkJZc3dFck50MUkxMmVvaWhZVUFta0JQSUFRcVFsWkNOeDc5ZXJ1MndCYl9HQ1luM1B5bXhoNmwzR2hFaHRtcWM5RThCalBxNWZoS1EtWkU0WjlYa3JwdHlUTVIzSWVzSTlPX2NhNW9OdGo5WFJJVlRTN1p0cmRBZ2pxM0tlRmRnQy1UV3poSkR6eXFVN0dzaGpCenV5aDdQem90N00td0cxUmJRVzJHYjg0eEZCV29sRkJzRktVRGFWaklIekw0WXNwUUk1WWRqQ01QcE41WkVBZHYwTWEwbDUxZDMtMkVKSw?oc=5)
 
@@ -80,7 +120,7 @@ last_modified_at: 2026-12-22
 
 <span class="news-basis">الصلة: “اضطراب فرط الحركة ونقص الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L3)</span>
 
-المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE05a1ppalZtTWRfWjRVMldCOEc2d3FJOTcxM25CQWRfcF9pQmdibG0tZkVVUExfQXNlWTlSZ2ZXZmFBcU5uWkFR?oc=5) · [قناة صدى البلد](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOUDM0YVg5Mzc3aDFzZFNYRGJVT2FqYmVYaUZ5cy1kWTgtVXRuMEN0Qzd0ejA2OXhDODhBZ0lpakI3VW53V3MtSFdjaEZvQlk2RzBQMXNXTUZDZk5NWlk2YTcxdW1uUkJaNXc5Y0xZRThvQWNTdHdWam5xeHhoMWdPUTFKYjhkb0RYamZZMFNwUVQ5TUpaRFp5QlA0OXZoakpZcjVvWjR1cWt2bUtDRmlPbGxMaHcxVGR3RjEwU3FzWGM1RXZKY2d4dWpiQjVQcy01WG45Qm1QVGVkQ19RZ0xaM19VU3c2bkF5TlYtclZGNHVILWkwLXJRWWxleGVONFpEU1BOVkpIcmRBSTJPamR3VFVCNm56UU16dFB5a2g5UkZjcFhJQUkxRmFlY2c1X2huZlBIZ1FEaHZOMlJHU3hWNElB?oc=5)
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE05a1ppalZtTWRfWjRVMldCOEc2d3FJOTcxM25CQWRfcF9pQmdibG0tZkVVUExfQXNlWTlSZ2ZXZmFBcU5uWkFR?oc=5)
 
 ---
 
@@ -94,6 +134,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [وفاة طالبة تثير جدلاً حول اضطراب فرط الحركة ونقص الانتباه في مصر - صحيفة جدة 24](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WM1VVSTNELXl5OUtjTjFyN2JqSE9STFFLQy1Mc0praHh4TzNSSUdqMTBKMEtDbi1uNHdULTVtdG0zZ21LUTZsSjBob0E4aDNvSWhESThzV2Jkc3c?oc=5)
+
+2026-12-19 <span class="news-indication-tag">اضطراب فرط الحركة ونقص الانتباه</span>
+
+<span class="news-basis">الصلة: “اضطراب فرط الحركة ونقص الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L3)</span>
+
+المصدر: [صحيفة جدة 24](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WM1VVSTNELXl5OUtjTjFyN2JqSE9STFFLQy1Mc0praHh4TzNSSUdqMTBKMEtDbi1uNHdULTVtdG0zZ21LUTZsSjBob0E4aDNvSWhESThzV2Jkc3c?oc=5)
+
+---
+
 ### [أطباء العموم في كانبرا يحصلون على صلاحيات تشخيص اضطراب فرط الحركة وتشتت الانتباه - Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOLXpIcjFmdHFTU01DLWVMTUNUU0h5WWdQUDVwRWo2cTdqQzRzS1BFV0Z3SWdkaFFRWUlCMklNRkVjM1kwT0lrVEVyVG5lTF9ra1BPaU1jZVMyaXBvUzhScGFnYnFfTGhUSkhhejh3ekVGNTZZeEI3MEJEM2RFQmxfMjlmbEpwandQWjhPcVlTRVhiS284RlZ2Y3NMZXJra2xZVWJucGRjNW8yeXgtN2FBblIteVBJNzJTYzhEeVNDckN1c25sRlhrTXl3MGJKbjlBbTc0SkJnWTNHUXhJaTdSVGw4NnlXMkVrbk9YZDc2U3UxM2x6ZXQ2VUdZYnF6ZDQ0TFBSSm1aYVBhX0NRblkwa2NKS25xVmlaajNYcWNCcG1adUh1dnFWeGlCX0RZQlBUNkFUUEppNzlKZ19TN2Uyb3hR?oc=5)
 
 2026-12-17 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
@@ -101,16 +151,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L3)</span>
 
 المصدر: [Oz Arab Media](https://news.google.com/rss/articles/CBMiwgJBVV95cUxOLXpIcjFmdHFTU01DLWVMTUNUU0h5WWdQUDVwRWo2cTdqQzRzS1BFV0Z3SWdkaFFRWUlCMklNRkVjM1kwT0lrVEVyVG5lTF9ra1BPaU1jZVMyaXBvUzhScGFnYnFfTGhUSkhhejh3ekVGNTZZeEI3MEJEM2RFQmxfMjlmbEpwandQWjhPcVlTRVhiS284RlZ2Y3NMZXJra2xZVWJucGRjNW8yeXgtN2FBblIteVBJNzJTYzhEeVNDckN1c25sRlhrTXl3MGJKbjlBbTc0SkJnWTNHUXhJaTdSVGw4NnlXMkVrbk9YZDc2U3UxM2x6ZXQ2VUdZYnF6ZDQ0TFBSSm1aYVBhX0NRblkwa2NKS25xVmlaajNYcWNCcG1adUh1dnFWeGlCX0RZQlBUNkFUUEppNzlKZ19TN2Uyb3hR?oc=5)
-
----
-
-### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
-
-2026-12-14 <span class="news-indication-tag">اضطراب فرط الحركة وتشتت الانتباه</span>
-
-<span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L3)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
 
 ---
 

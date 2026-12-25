@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Serine؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Serine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Serine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/serine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
+
+### [دعم "رمد إمبابة" بأحدث أجهزة الكشف المبكر عن أمراض الجلوكوما واعتلال الشبكية السكري - بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">الجلوكوما</span>
+
+<span class="news-basis">الصلة: “الجلوكوما” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
+
+---
 
 ### [إنجاز طبي بالغربية.. أول عملية لزراعة صمام الجلوكوما بمستشفى رمد طنطا - جريدة النهار المصرية](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5cTc0TzdYMElQd0Y3T0dfaDZpcFBoLTlmc19tVXpEWFd0ZW5PbWFEaXhyUGdfMlFLRXR3dmJRTTNoZ2dlTmo3Wmg5aHY?oc=5)
 

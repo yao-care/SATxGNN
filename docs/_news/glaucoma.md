@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الجلوكوما (glaucoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الجلوكوما (glaucoma). 15 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الجلوكوما (glaucoma). 16 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن الجلوكوما (glaucoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الجلوكوما (glaucoma)؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>الجلوكوما (glaucoma)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>الجلوكوما (glaucoma)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (16)
+
+### [دعم "رمد إمبابة" بأحدث أجهزة الكشف المبكر عن أمراض الجلوكوما واعتلال الشبكية السكري - بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
+
+2026-12-23
+
+المصدر: [بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
+
+---
 
 ### [إنجاز طبي بالغربية.. أول عملية لزراعة صمام الجلوكوما بمستشفى رمد طنطا - جريدة النهار المصرية](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5cTc0TzdYMElQd0Y3T0dfaDZpcFBoLTlmc19tVXpEWFd0ZW5PbWFEaXhyUGdfMlFLRXR3dmJRTTNoZ2dlTmo3Wmg5aHY?oc=5)
 

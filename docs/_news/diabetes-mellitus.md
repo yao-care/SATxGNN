@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية عن السكري (diabetes mellitus). 50 خبرًا، 8 من الأدوية ذات الصلة."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن السكري (diabetes mellitus)
@@ -35,6 +35,30 @@ last_modified_at: 2026-12-24
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [تحذير لمرضى السكري.. التدخين يهدد بفقدان البصر - العين الإخبارية](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fRVhZbTBDQTZtaFpENnVNWlA1TWdseV9POVpZVzlnUHpBY3JVUkZQVlktWW5KTDctaExTRnJmQktXa28xV0R3MFNscGd6QWJTVGpxQ1RJQ3pjVDdjVGpWWmFKU2RnU00?oc=5)
+
+2026-12-24
+
+المصدر: [العين الإخبارية](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fRVhZbTBDQTZtaFpENnVNWlA1TWdseV9POVpZVzlnUHpBY3JVUkZQVlktWW5KTDctaExTRnJmQktXa28xV0R3MFNscGd6QWJTVGpxQ1RJQ3pjVDdjVGpWWmFKU2RnU00?oc=5)
+
+---
+
+### [دواء فموي يقي من «العمى السكري» - الشرق الأوسط](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWXdSbnJLTHAyUUVRR2tET29BSC1rN3RnQzFwMWUyNEhMUzhsWkJCaEpmR20xajJyX2NaSDNpd0RMemRwTVBkWGtWSlJnRHRMcERYSnBObGxmbFBoZ0NkcVJpb2plaFREY3ltNEI2cUdGLUNtMmtLbDI5WE5ObkhtQmdUalF5NDVqcEY3RmlYaVk5YWNBcTd0QndXcGxxT003YzJYVnJpX2xqU3QtdVBEejItYWtad1pjZVMzU1VibXYxUFRKRUQ0YlVYd0FBdEpHM2xZR2JPSFNHVHhGMUtZR2dNU0dGZUdxMkh0Tm1EUWlGV1o2YnU3clpBenVIb1FpQVU1MHJXd3ZoYlA5emdKUGdZUWxyd0k0cFVONHNpdE1zZWg1LVNwbw?oc=5)
+
+2026-12-24
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiqAJBVV95cUxQWXdSbnJLTHAyUUVRR2tET29BSC1rN3RnQzFwMWUyNEhMUzhsWkJCaEpmR20xajJyX2NaSDNpd0RMemRwTVBkWGtWSlJnRHRMcERYSnBObGxmbFBoZ0NkcVJpb2plaFREY3ltNEI2cUdGLUNtMmtLbDI5WE5ObkhtQmdUalF5NDVqcEY3RmlYaVk5YWNBcTd0QndXcGxxT003YzJYVnJpX2xqU3QtdVBEejItYWtad1pjZVMzU1VibXYxUFRKRUQ0YlVYd0FBdEpHM2xZR2JPSFNHVHhGMUtZR2dNU0dGZUdxMkh0Tm1EUWlGV1o2YnU3clpBenVIb1FpQVU1MHJXd3ZoYlA5emdKUGdZUWxyd0k0cFVONHNpdE1zZWg1LVNwbw?oc=5)
+
+---
+
+### [دعم "رمد إمبابة" بأحدث أجهزة الكشف المبكر عن أمراض الجلوكوما واعتلال الشبكية السكري - بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
+
+2026-12-23
+
+المصدر: [بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
+
+---
 
 ### [صحة الفم والأسنان.. كيف يرتبط التهاب اللثة بمرض السكري وأمراض القلب؟ - Medi1 News](https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiNmFHanhGNVJjTEJHVDVuaTFCUzNyTlhCMTZSdXhRaDhrQTVYTlYyamsxXzl5ejQzUjlUQVdpd2xpX2xzclduM3N4WmNLNGhMLVRTbHlkZ1FWTE9u?oc=5)
 
@@ -409,30 +433,6 @@ last_modified_at: 2026-12-24
 2026-12-12
 
 المصدر: [عكاظ](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBZMmtWMXpLdml0QlVDNEw0eGs4bmtaOHBzWnhBOUxXdW03N3ItcnpVRWlscjd4V1Z6UzM4MmVjNTgtV2dXUmZMQU1DR05pNENVN1M5SdIBVEFVX3lxTE5yUU8wYk5ibGR1RllRTHFfbHBBN3RCS1gyUmIyVW15VGNabk9ER1k3YVVhLUtrUWg0blB0ZFVsRFVIbXN4YkNUOTZVZ0x6T3ZDaVlyNw?oc=5)
-
----
-
-### [أعراض اعتلال الكلى السكري - صدى البلد](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jYmVxWU1rbEQwb0t0M3RCZTUwV3k2M3N3ZXg0aEFFZUszNHR0NU5uS1gzY1kxS2pydlVDWUFJQ2dHNm1meTBUSlZIWG10ek83cEE?oc=5)
-
-2026-12-12
-
-المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jYmVxWU1rbEQwb0t0M3RCZTUwV3k2M3N3ZXg0aEFFZUszNHR0NU5uS1gzY1kxS2pydlVDWUFJQ2dHNm1meTBUSlZIWG10ek83cEE?oc=5)
-
----
-
-### [جمعية أطباء العيون الشباب تنظم يومها العلمي الثاني حول اعتلال الشبكية السكري - وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
-
-2026-12-12
-
-المصدر: [وكالة الوئام الوطني للأنباء الموريتانية](https://news.google.com/rss/articles/CBMiQkFVX3lxTE54QnlpTjF4Z3ZPRGlSR0FMRHJxaWNKaHhOZ19RUzVkVndMaTRSekZMM2Z1Z1dzemxWZ0h4WGF2eVlSZw?oc=5)
-
----
-
-### [الصحة العالمية تطلق إرشادات جديدة لعلاج السكري من النوع الأول](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hckpSUFhpR0JVaTh1SkRUU2NfSU1Zdkg0NE1icC1fYjB0Z0JPU0l6dkZqNmRLSnp4VU8tMWFrbm4tVnpQYXVXcw?oc=5)
-
-2026-12-12
-
-المصدر: [RojNews.News](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hckpSUFhpR0JVaTh1SkRUU2NfSU1Zdkg0NE1icC1fYjB0Z0JPU0l6dkZqNmRLSnp4VU8tMWFrbm4tVnpQYXVXcw?oc=5)
 
 ---
 

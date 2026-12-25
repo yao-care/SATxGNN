@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Rivastigmine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivastigmine؟">
-يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (22)
+## أخبار ذات صلة (23)
+
+### [دعم "رمد إمبابة" بأحدث أجهزة الكشف المبكر عن أمراض الجلوكوما واعتلال الشبكية السكري - بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">الجلوكوما</span>
+
+<span class="news-basis">الصلة: “الجلوكوما” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
+
+---
 
 ### [هل يحمي هرمون الإستروجين دماغ المرأة من الخرف؟ دراسة تكشف نتائج لافتة - الشرق الأوسط](https://news.google.com/rss/articles/CBMiwARBVV95cUxPWExYRElJRm9iNko1dmxTM21zcTVXclVPUWhwVUs2NHg1SWFTOGZpb3c1YU1LQXNCZkVUWW8wdmNhNGhXNVlLaV9sazBIdHJTN0ItTmdPNGdfOGxuWmQwbll2cU5HVk5TcGVHcEtKNUpBenhUNThfeFBMb3lZX0hBaHdwZHZOVUs2d2kzRGtTQ1J4d2hDb2lvcEtsQ1pKbmNzWjdjUXNCSUhRb2w0c0g0QW9SUzZZaWNYaU96QUhPczdtQkFFczRqUjdUQjdXZmlmS3c0RW9GTk1GZ25hRmczcjBYTm9sc3NOczl6UVAxbzI3YXprSU9EREVTTWYyaDhzMF9Qbm85LU1Sd181NzdFZjcxYmlEaUMzeUVIWi1DNlBPaGZua3ZNSjk0T0FiTHh2MHIyUTBVa2xPTTROdDRQNXBjUmtzRnFjeDZ6T1owWVVzZ0VjcFlPeExBUnVUeDR5QnRKVjQzRWZZMm5nbWJBNlNnV3pJVjFKVTdEdE9jVmtWUXB4SW9iNXl4WGdqVFYxclEzQ2JXemE3Y2t6bFBhQ3hGRjFNc1psQlFINEZHZ2pQNUozY21qVVpobDQ1RzVhaG1pOFB1d0VodUZ1QWlwZ3VaQzd4MHl4QmZwbE85V05fcUtGZWppNW5VZ3ZyakdEMDFudEs4U0E1MGI0VU1jSmt2ei1QcHdkcExIXzJWMlhJX0hhRnc4azFkRnQzRDFYV2FWMjVidUQ4cnZ2eHVFeDg4cXJUUl80anVNX2ZaTXk?oc=5)
 
