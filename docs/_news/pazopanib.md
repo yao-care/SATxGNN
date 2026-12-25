@@ -290,6 +290,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [استراتيجية جديدة تحد من سرطان نخاع العظم - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9NUEc4ejdmS1ZzbFNZa05MVlpyOGF6OVluMTVvN2dHeXpUV3ozNndPUDRDTFJOakpGUXRmazhjQVlJaFQ2?oc=5)
+
+2026-12-21 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9NUEc4ejdmS1ZzbFNZa05MVlpyOGF6OVluMTVvN2dHeXpUV3ozNndPUDRDTFJOakpGUXRmazhjQVlJaFQ2?oc=5)
+
+---
+
 ### [أبحاث بالرياض تكشف صعوبات ناجين من سرطان الرأس والعنق مع أداة ذكاء اصطناعي](https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZU052S3l6eUNuQmUzajB6MW5IMmFmV1FGX0phLVhLbnJ5aThzRUxnMWtqcVp1MjZSYVA4X2xseHkyb1Y3?oc=5)
 
 2026-12-21 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الرأس والعنق</span>
@@ -317,6 +327,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DVWJBbEVILWJyNWh3TnBPTkZXWVIyR01KWlJOSlBkQl9hNi1JNU11MjZEbXZEdEFfUksyd0VHUnBDYjNsNkpZ?oc=5)
+
+---
+
+### [دراسة: إضافة دواء لعلاج سرطان الدم قد تقلل خطر تفاقم المرض بنسبة 65%](https://news.google.com/rss/articles/CBMirARBVV95cUxNaFh2enRWWVl5bDdrSzl2WkFHYXkyVi1PZk1yQUZpLWxuRTFfeDFyRm5MVHdjaHU5VmlQNFhhUE1Rck1KaU9IdWQ0cDV4R2hLV21IMU5rbFdkbk9iQ0ZvTHJPM1NCX2tHeXNOVFJ6VVJZT2d6c1pFZ3h6MENHLWJKdTROekw3NVI0ZjlPRS1ILXdDWC0xRFFIcjJZTGlNUlVZRlpvYUxFSUFWY3VKZmpSOVV4ekVlNHlia3JPbzN3T3BXV2hBekM0QktBU3ZuS0FGbHgxaGZnYmZrcmNtaU5jZm5qRjNXWE8tS2h3QjVzWnh2WDlGV2JJZlQtX2tNM3ducnRTSnZTUlZ5M0hvVEliQ0w2Q2VXYjB1V3hOZ0JpQkFqRzRPN2tydDUxckZCcmcydkQyQU5ENGluQjFhSEF5d0xSNkNZWV9VY3ZCdnpnYnpVZk9sZkVWbkZTNU93WHZXWXlRUU1OQk9ZWjg0djVoZDR3QUh5TVlOa2JmMFNKd2tnSS1hcUhGdlVnc0ZaTnNmYVo3QjR5N0Y1U1lMSk9VM2JDb2Z0aFFKWlN5R2hVRU5wbEVYdnMwN2g4ZjVZQUVYQVdPcUwzOTRENm54SFVWTHZZU05LU2h0dlZicVQxdGtSUjFCVHlUY3R1M0NxX28yRmdtSG1nSVlXQkdvRmxFYTlPV2p3N0ZHdUZGYXZQNWJLbFI4MTI0MnQxRGY0bWlZbW00YXloV09DcTR30gGyBEFVX3lxTE16UV94T2Y1OFlIcS10VlBMMUQxN0Z6T251Ti1ZT1FhYS1QZXV0VVoxS1U2Z2VleTJRempxSW5Jb3JTb1VVTXNlNmxuX2hpT1dEcmxRX1RKSDRaOGdtbVpGUVVSbzBodUxza2Rld3ZxaDdqY1JxR3dzWTBIdzhQNG5xanJEaDhvazM4R0JvU2U3dFJCTkUwWDFFQ0RaUVhWNEU0UHhmQkFFZXBDeW5yTXNIMGhacUdac2VGSXFpb3U5MTU4NXdqZkF5SGt1QTRGUlowR1pRcEpZMXlnTkdaYVlobDA2UmNPMDkwNTN6b1lWX19ENkhaQzFZZGFyYkMtOVJDN2M0WWlBaFFKVEl3R0tHVVg5cUNmNE1zZlg0ODFlTERDZGM2M1FfMkNvNHFFWjU0eFlKNl9PVWdOby1uSGFwcXRUcENQVzJlV2t5cGl6V2U1YXZVNHZ1VmJJRTA1ZWZNdXZHQWxBVnRoMTRud3J2akhqWE5GallzSTRwWm5yODBGN3lwc1QyaTlRYXRmMUtpdDZMZFFtX1lYV00wQTJsY3dtQ1AxczNFQ0pGRzNiOG5ZeEd5bkpJYzFJTHFMMDk5aHBJZGF0S28zZkJ6dXJtLWUtdl9SeElRVXBKZ3pyb2pFS0tRMmxhRnF1MXV3bm1xU2JhajREQ3R2cTZkQVVsUm1WRVFNeThzNlZVY0JHc0tnbWFndVc5RE9wZFdFN0IxbkN3eFRuQ3JhUTU3UDZfYmc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [Masrawy](https://news.google.com/rss/articles/CBMirARBVV95cUxNaFh2enRWWVl5bDdrSzl2WkFHYXkyVi1PZk1yQUZpLWxuRTFfeDFyRm5MVHdjaHU5VmlQNFhhUE1Rck1KaU9IdWQ0cDV4R2hLV21IMU5rbFdkbk9iQ0ZvTHJPM1NCX2tHeXNOVFJ6VVJZT2d6c1pFZ3h6MENHLWJKdTROekw3NVI0ZjlPRS1ILXdDWC0xRFFIcjJZTGlNUlVZRlpvYUxFSUFWY3VKZmpSOVV4ekVlNHlia3JPbzN3T3BXV2hBekM0QktBU3ZuS0FGbHgxaGZnYmZrcmNtaU5jZm5qRjNXWE8tS2h3QjVzWnh2WDlGV2JJZlQtX2tNM3ducnRTSnZTUlZ5M0hvVEliQ0w2Q2VXYjB1V3hOZ0JpQkFqRzRPN2tydDUxckZCcmcydkQyQU5ENGluQjFhSEF5d0xSNkNZWV9VY3ZCdnpnYnpVZk9sZkVWbkZTNU93WHZXWXlRUU1OQk9ZWjg0djVoZDR3QUh5TVlOa2JmMFNKd2tnSS1hcUhGdlVnc0ZaTnNmYVo3QjR5N0Y1U1lMSk9VM2JDb2Z0aFFKWlN5R2hVRU5wbEVYdnMwN2g4ZjVZQUVYQVdPcUwzOTRENm54SFVWTHZZU05LU2h0dlZicVQxdGtSUjFCVHlUY3R1M0NxX28yRmdtSG1nSVlXQkdvRmxFYTlPV2p3N0ZHdUZGYXZQNWJLbFI4MTI0MnQxRGY0bWlZbW00YXloV09DcTR30gGyBEFVX3lxTE16UV94T2Y1OFlIcS10VlBMMUQxN0Z6T251Ti1ZT1FhYS1QZXV0VVoxS1U2Z2VleTJRempxSW5Jb3JTb1VVTXNlNmxuX2hpT1dEcmxRX1RKSDRaOGdtbVpGUVVSbzBodUxza2Rld3ZxaDdqY1JxR3dzWTBIdzhQNG5xanJEaDhvazM4R0JvU2U3dFJCTkUwWDFFQ0RaUVhWNEU0UHhmQkFFZXBDeW5yTXNIMGhacUdac2VGSXFpb3U5MTU4NXdqZkF5SGt1QTRGUlowR1pRcEpZMXlnTkdaYVlobDA2UmNPMDkwNTN6b1lWX19ENkhaQzFZZGFyYkMtOVJDN2M0WWlBaFFKVEl3R0tHVVg5cUNmNE1zZlg0ODFlTERDZGM2M1FfMkNvNHFFWjU0eFlKNl9PVWdOby1uSGFwcXRUcENQVzJlV2t5cGl6V2U1YXZVNHZ1VmJJRTA1ZWZNdXZHQWxBVnRoMTRud3J2akhqWE5GallzSTRwWm5yODBGN3lwc1QyaTlRYXRmMUtpdDZMZFFtX1lYV00wQTJsY3dtQ1AxczNFQ0pGRzNiOG5ZeEd5bkpJYzFJTHFMMDk5aHBJZGF0S28zZkJ6dXJtLWUtdl9SeElRVXBKZ3pyb2pFS0tRMmxhRnF1MXV3bm1xU2JhajREQ3R2cTZkQVVsUm1WRVFNeThzNlZVY0JHc0tnbWFndVc5RE9wZFdFN0IxbkN3eFRuQ3JhUTU3UDZfYmc?oc=5)
 
 ---
 
@@ -517,26 +537,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNYXZsX21mazZVYy1MNEJnMGNrRzNTTmphT3d1MWFzNlBNcmpVRWxRUjR3MllvNWhKR3BuYW9aM2RwVGV0bUY3ZlhOMkIzRmttQ09wM01keWR5TzBxak9LMTR4VXpzWFNLVXN4VlFkVmVKWWg0ZjYyaW5UQ3IyUFpEalVtSTV5QWRjdlJaUTIydDJ0MGo0RktHTW9lV19yVXp2Z3VpTktxS2FrVkNsZU1MY1BJVVFQd0RZV0pWM2NSZ25qRXp5WmRVZjYtbHEycHdCcVp5LW5VMzBVU3FmUW4wQ0FXWEJFMmdiT3k0SlRDbXcwVEpZY2tGaDIzR3oxZ2pXbGZTY1dfbE8xTVFmMWFRTkI1dHo1YURIa1JfRHZFVDFlQTAyb2ZYTG5JLVZvSERHZ1BZcWJqWFhEME91aFZ6b2dDNEJzWVZa?oc=5)
-
----
-
-### [إهمال علاج الارتجاع المريئي قد يرفع خطورة سرطان الحنجرة وعسر البلع يهدد كبار السن - زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiakFVX3lxTE1OUW43MHZlWXdkUXFjcVR3ckFYb1F6bEdRTHRrbHQwU0stcllPX0JCaTVxZ2xISE15YXgyRHhJSWtlcHpBdnRrekdNdExtZTBTR0JYbWNtS1JNcVN2LUNrWnZsZVAxYWwwWVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiakFVX3lxTE1OUW43MHZlWXdkUXFjcVR3ckFYb1F6bEdRTHRrbHQwU0stcllPX0JCaTVxZ2xISE15YXgyRHhJSWtlcHpBdnRrekdNdExtZTBTR0JYbWNtS1JNcVN2LUNrWnZsZVAxYWwwWVE?oc=5)
-
----
-
-### [روسيا تطور لقاحًا جينيًّا لعلاج سرطان البنكرياس - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DQVY1WkFvRlp1RW00V1dZb0R4UnZOYWh3c3NlUmlHbmxVNkdGM3RnYVFpRkJxQ1ZoUzhjLWFOZkVlMFJMNUdsOXl0M29tR0VpV09vYUgtR1MybTRxU1ktR0pFbw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DQVY1WkFvRlp1RW00V1dZb0R4UnZOYWh3c3NlUmlHbmxVNkdGM3RnYVFpRkJxQ1ZoUzhjLWFOZkVlMFJMNUdsOXl0M29tR0VpV09vYUgtR1MybTRxU1ktR0pFbw?oc=5)
 
 ---
 

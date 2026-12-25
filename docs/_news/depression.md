@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الاكتئاب (depression)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الاكتئاب (depression). 10 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الاكتئاب (depression). 11 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/depression/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن الاكتئاب (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الاكتئاب (depression)؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>الاكتئاب (depression)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>الاكتئاب (depression)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (11)
+
+### [تقنية جديدة تكشف أسرار بروتينات الدماغ وتفتح آفاقاً لعلاج الاكتئاب](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQSTEzSEU5TzB5VjVMclVJbVFNbFdkU1VBNmtYSkdja01XYlBWcjRrMWJHUlhNMjZFVC0yNHFlQWJQM2ZidlVXdHM3TWlXWDRnLVh2Z2NrS3gtaWVLWFBOR0h6U09lYUM1eUh6SmNzQ2pnMlY1ZjJrMjZFTUM1STlxa2JWQnZWU1ktVk11OUFIX1FRMkxwTXRtYkwtY3lKZW1YalpNcWthT0dTd3hIaUd2aThNdHpDQTVMczlkRElwdmhYMThLUzV2VWk4WEJWSExRa2syNDN6eGc4N18xWDZ5SHhBYU9VbUozMHdJSWFiU2syaUVuZ0J1NzRpbVNYM0l3TVN1bWlQb0p5Njc5cW9mNVkxWWI2SGI1OUppTkNqSzNoZzNuMzhfWWtxT1pfa05TZ3FSMFc3T01CQklBMVQ0c3NuTWRmODRlQUtVYlFwM0lPQmNjRThPSUhpR2NqbHptMzlhbUIwY3ZySzhvOURkWXF0eDlZOThqaTRBb0RZcHU4eko0MmJkR3hmV05RbHFHQjdYOExld0tJLU8ySUdjVGtaRXJUUVBfc0ttNEx5R2hBeXZ5ZUMtNGk5aEZldkRHOHRLVElyUEtFTUZWNy01em5UQ21sRE5OQmN0Q3hZdUVRNlRl?oc=5)
+
+2026-12-25
+
+المصدر: [الشرق](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQSTEzSEU5TzB5VjVMclVJbVFNbFdkU1VBNmtYSkdja01XYlBWcjRrMWJHUlhNMjZFVC0yNHFlQWJQM2ZidlVXdHM3TWlXWDRnLVh2Z2NrS3gtaWVLWFBOR0h6U09lYUM1eUh6SmNzQ2pnMlY1ZjJrMjZFTUM1STlxa2JWQnZWU1ktVk11OUFIX1FRMkxwTXRtYkwtY3lKZW1YalpNcWthT0dTd3hIaUd2aThNdHpDQTVMczlkRElwdmhYMThLUzV2VWk4WEJWSExRa2syNDN6eGc4N18xWDZ5SHhBYU9VbUozMHdJSWFiU2syaUVuZ0J1NzRpbVNYM0l3TVN1bWlQb0p5Njc5cW9mNVkxWWI2SGI1OUppTkNqSzNoZzNuMzhfWWtxT1pfa05TZ3FSMFc3T01CQklBMVQ0c3NuTWRmODRlQUtVYlFwM0lPQmNjRThPSUhpR2NqbHptMzlhbUIwY3ZySzhvOURkWXF0eDlZOThqaTRBb0RZcHU4eko0MmJkR3hmV05RbHFHQjdYOExld0tJLU8ySUdjVGtaRXJUUVBfc0ttNEx5R2hBeXZ5ZUMtNGk5aEZldkRHOHRLVElyUEtFTUZWNy01em5UQ21sRE5OQmN0Q3hZdUVRNlRl?oc=5)
+
+---
 
 ### [علاج الاكتئاب بالفطريات السحرية: أمل جديد بحلول 2027](https://news.google.com/rss/articles/CBMi4gNBVV95cUxOUHdFYUVKeXM1RHVENExNbzdiSS01aWRuMmFhb3doT2FHeE95WDhrdWMzN045MUpVRnIxNERPd0RWeTEyN0RUYkpzNVNQbGhmRzBnTGlnY1YzangtZm5TT2hVS292RDBDRFU3QmNaVUxmQUhsZXppdlNja3VidVJJT1NBXzByaTFNTXZzb2pya1pDNDdBaVlZUW5vVFJhbUtQcmI1bDJJZDdoZnZpV1dTbWtKempkdkpLbGhpZjMxUFNyd3ZZcmhBbmVGRU5Fb2J3bGJuNC1XV2cwVGxabFZDa1dsMHdtNUYzaklQQnNZbGRDZUF5RXQ2LURPanEzN21jTEl2cHFURjJjNkxLS3RQOVNHdG8zZWVYcGxpeTB1UzZCUFZvVGlmNVk1ZTNwWld3M1lUbWFocjVYb3p4UFBOajE3R0Y2V2kxblozdW12VzZVOF9ZRXlTUlJfdEg0LU5ldG1TVy1Wd3hjQTFRVVNTcWYwZlhVSS1xbk0ydXRhU3JEdEJ6NzZxSmNsQ1JSSFZUbG5EbF9tWmZCTUx1S25wU3hDUWV2S1RlTVJLeEJtR1B2R21Zel9DRE9ZdjhBdGxDZmc3cENVZHlBT0FTVDRnSlBxa1hRdk9CTnpjdmI4U1djUQ?oc=5)
 

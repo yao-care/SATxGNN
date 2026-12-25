@@ -35,6 +35,16 @@ last_modified_at: 2026-12-25
 
 ## أخبار ذات صلة (50)
 
+### [تقنية جديدة تكشف أسرار بروتينات الدماغ وتفتح آفاقاً لعلاج الاكتئاب](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQSTEzSEU5TzB5VjVMclVJbVFNbFdkU1VBNmtYSkdja01XYlBWcjRrMWJHUlhNMjZFVC0yNHFlQWJQM2ZidlVXdHM3TWlXWDRnLVh2Z2NrS3gtaWVLWFBOR0h6U09lYUM1eUh6SmNzQ2pnMlY1ZjJrMjZFTUM1STlxa2JWQnZWU1ktVk11OUFIX1FRMkxwTXRtYkwtY3lKZW1YalpNcWthT0dTd3hIaUd2aThNdHpDQTVMczlkRElwdmhYMThLUzV2VWk4WEJWSExRa2syNDN6eGc4N18xWDZ5SHhBYU9VbUozMHdJSWFiU2syaUVuZ0J1NzRpbVNYM0l3TVN1bWlQb0p5Njc5cW9mNVkxWWI2SGI1OUppTkNqSzNoZzNuMzhfWWtxT1pfa05TZ3FSMFc3T01CQklBMVQ0c3NuTWRmODRlQUtVYlFwM0lPQmNjRThPSUhpR2NqbHptMzlhbUIwY3ZySzhvOURkWXF0eDlZOThqaTRBb0RZcHU4eko0MmJkR3hmV05RbHFHQjdYOExld0tJLU8ySUdjVGtaRXJUUVBfc0ttNEx5R2hBeXZ5ZUMtNGk5aEZldkRHOHRLVElyUEtFTUZWNy01em5UQ21sRE5OQmN0Q3hZdUVRNlRl?oc=5)
+
+2026-12-25 <span class="news-indication-tag">الاكتئاب</span>
+
+<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQSTEzSEU5TzB5VjVMclVJbVFNbFdkU1VBNmtYSkdja01XYlBWcjRrMWJHUlhNMjZFVC0yNHFlQWJQM2ZidlVXdHM3TWlXWDRnLVh2Z2NrS3gtaWVLWFBOR0h6U09lYUM1eUh6SmNzQ2pnMlY1ZjJrMjZFTUM1STlxa2JWQnZWU1ktVk11OUFIX1FRMkxwTXRtYkwtY3lKZW1YalpNcWthT0dTd3hIaUd2aThNdHpDQTVMczlkRElwdmhYMThLUzV2VWk4WEJWSExRa2syNDN6eGc4N18xWDZ5SHhBYU9VbUozMHdJSWFiU2syaUVuZ0J1NzRpbVNYM0l3TVN1bWlQb0p5Njc5cW9mNVkxWWI2SGI1OUppTkNqSzNoZzNuMzhfWWtxT1pfa05TZ3FSMFc3T01CQklBMVQ0c3NuTWRmODRlQUtVYlFwM0lPQmNjRThPSUhpR2NqbHptMzlhbUIwY3ZySzhvOURkWXF0eDlZOThqaTRBb0RZcHU4eko0MmJkR3hmV05RbHFHQjdYOExld0tJLU8ySUdjVGtaRXJUUVBfc0ttNEx5R2hBeXZ5ZUMtNGk5aEZldkRHOHRLVElyUEtFTUZWNy01em5UQ21sRE5OQmN0Q3hZdUVRNlRl?oc=5)
+
+---
+
 ### [هل يقود تصفح الهاتف ليلاً إلى القلق والاكتئاب؟ - شبكة الساعة](https://news.google.com/rss/articles/CBMi_AJBVV95cUxQU082ektRT0xjZE0wLWZWbm44S0RSbEh5S1FqSGtWLXd6aHE2T01GeFNERDFkR3l1OHhodkhBbXQ0OTRlOF9nYWdORzFHUklNZEdVNUtWOWRPZTVxYTdHMDZFZ1JBSk5tMGhoay1ndkdzWUtvOFp1MWtuQkdBODZ4ZDJDYzhjVFFFeVM3eFZ2cTBjWTVndkh6a2VLd1B2LVNDanQxOGJhZDRDcFBwR1BrX3lISkRwdjBQdXpJX3ZYVzhybEYyT2pSNjk3ODVXVFJtME9NUnozaTdfNE1WSFI0WTZpMWdYdEQwMnBkYl93NE9GSUdjZDNxeWxBYndlSlZKYmxFZ2hTVnVsaWVTZ3NoeHg1YVVyUmhvbzEySGJDNXY4VFBiWGtIZ250QjdlVzhWaGhObW4wdXBjdkE4cnJRdjAzS0NYcVI4bXpNREJ3TkNGNFBDVXlGNU1zUU9hTlNiaExKamhuLWxwbVl5S3VzbWtXZXduNmhtTTVNYQ?oc=5)
 
 2026-12-25 <span class="news-indication-tag">القلق</span>
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HTWJDM293VC1oTnRwcWFwd2EtaE1Tckx4YjdobW9KNlpiT0E3a1NfbDBVaW82WnJIT1ZveUoyUlBob1VPM0ZuNkdBM2xwblo2M2hNdFlDRFDSAVhBVV95cUxPR01iQzNvd1QtaE50cHFhcHdhLWhNU3JMeGI3aG1vSjZaYk9BN2tTX2wwVWlvNlpySE9Wb3lKMlJQaG9VTzNGbjZHQTNscG5aNjNoTXRZQ0RQ?oc=5)
-
----
-
-### [احذروا توريث القلق للأبناء](https://news.google.com/rss/articles/CBMiREFVX3lxTE9FbFN1djR5WDRfSWxfTWliN3czLUlPRnVQWkVzbzBFaVhZcHVwOWdWeVFXai1ZVWlLRzdjdFhJaUd6TWtj?oc=5)
-
-2026-12-04 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Assabah](https://news.google.com/rss/articles/CBMiREFVX3lxTE9FbFN1djR5WDRfSWxfTWliN3czLUlPRnVQWkVzbzBFaVhZcHVwOWdWeVFXai1ZVWlLRzdjdFhJaUd6TWtj?oc=5)
 
 ---
 

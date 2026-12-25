@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Serine. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/serine/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Serine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Serine؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Serine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Serine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ last_modified_at: 2026-12-23
 <li><strong>مستوى الأدلة</strong>: L5</li>
 <li><strong>دواعي الاستعمال المتوقعة (8)</strong>:<ul>
 <li>اعتلال العضلات الحشوي العائلي (familial visceral myopathy)</li>
-<li>intestinal obstruction</li>
+<li class="indication-matched">intestinal obstruction<span class="indication-tag">📰 انسداد الأمعاء</span></li>
 <li>myopathic intestinal pseudoobstruction</li>
 <li>unclassified intestinal pseudoobstruction</li>
 <li>neuronal intestinal dysplasia, type B</li>
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/serine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (16)
 
 ### [إنجاز طبي بالغربية.. أول عملية لزراعة صمام الجلوكوما بمستشفى رمد طنطا - جريدة النهار المصرية](https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5cTc0TzdYMElQd0Y3T0dfaDZpcFBoLTlmc19tVXpEWFd0ZW5PbWFEaXhyUGdfMlFLRXR3dmJRTTNoZ2dlTmo3Wmg5aHY?oc=5)
 
@@ -89,6 +89,16 @@ last_modified_at: 2026-12-23
 <span class="news-basis">الصلة: “المياه الزرقاء” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE5GTWNxclpTMFpHd04zbWxjbEM1NGRWU0paN1RYXzhzUXk5SXdSNDNsdnA4c3ZJTEhITjRKY3JFeXM3eGUt?oc=5)
+
+---
+
+### [قيود على سرير المستشفى.. حساسنة ينجو من انسداد الأمعاء ويواجه خطراً جديداً - الرسالة نت](https://news.google.com/rss/articles/CBMisgRBVV95cUxNUHBKM3Z4VC03N0FvMHJaZU0tcUUzNVB4bzEzV1c5V3ViZXpCQkt4N1g1OE50R0NCTXhXY08wLTNCWGU1ZlZwbGtRV1N4cTF4Nkt2V24tMkF0bUZZRHNQbDlIck5TbWNHZTlWNTd2MkFtT29Tblh4TUVYSVBzQWJWbWlueTFQS2xDZmFRRjdmMnBXSTJNQlN5ZVBITmt0UlBHb0ZVSFh2Z0tIZE9uTWgza3FPZWJfcEFGbndtZlh5RXdPVFBoTllMT2dncGNPX0ZxSElnMnh2U2pTR0Z6Rkx5Q2s1VDJKRkxnYnVhemtRVUZJMHNWRGxrcDdqaFFsYjhIU2VHWWJpRi1tNXRzd1p5bVZCeWVBajZ5b1RUUXdNLVFRNUJvSHM4Q19HZlpSR1dEbk9YR2tIVXk1aUE0Wlp2TWt3V2I3X2ZzS0hHZVVLX0xkX2d1Rm1RQ21Xa0lzN1hOMW94eW9zcDdIQ3FMd0E2ZkZIOVEwYW9BOGdLNThneXpCVXpHSjZWSDBRQUVwSnVKS19PYmdyZms1YTZSVzFyU0xJRnAyS3ljNTFsZE5IMldzNHU0Q1FYZmFnMkZtYmkzZGtERHREd0pkMUdmUTQ2b3RjdWVqTTZVR2NIaFB4UGFjQ2ctTktUbmFWd1R5SnZKRUwydW95UWY4QjlPWGNRcHB1T2NZeTl5eU5FbklQcm1NbGo5cjJ1TWZnRld3YVgwX1JoXzlQUkpqckZmVHc0b0hR?oc=5)
+
+2026-12-22 <span class="news-indication-tag">انسداد الأمعاء</span>
+
+<span class="news-basis">الصلة: “انسداد الأمعاء” → داعي الاستعمال المتوقع «intestinal obstruction» (L5)</span>
+
+المصدر: [الرسالة نت](https://news.google.com/rss/articles/CBMisgRBVV95cUxNUHBKM3Z4VC03N0FvMHJaZU0tcUUzNVB4bzEzV1c5V3ViZXpCQkt4N1g1OE50R0NCTXhXY08wLTNCWGU1ZlZwbGtRV1N4cTF4Nkt2V24tMkF0bUZZRHNQbDlIck5TbWNHZTlWNTd2MkFtT29Tblh4TUVYSVBzQWJWbWlueTFQS2xDZmFRRjdmMnBXSTJNQlN5ZVBITmt0UlBHb0ZVSFh2Z0tIZE9uTWgza3FPZWJfcEFGbndtZlh5RXdPVFBoTllMT2dncGNPX0ZxSElnMnh2U2pTR0Z6Rkx5Q2s1VDJKRkxnYnVhemtRVUZJMHNWRGxrcDdqaFFsYjhIU2VHWWJpRi1tNXRzd1p5bVZCeWVBajZ5b1RUUXdNLVFRNUJvSHM4Q19HZlpSR1dEbk9YR2tIVXk1aUE0Wlp2TWt3V2I3X2ZzS0hHZVVLX0xkX2d1Rm1RQ21Xa0lzN1hOMW94eW9zcDdIQ3FMd0E2ZkZIOVEwYW9BOGdLNThneXpCVXpHSjZWSDBRQUVwSnVKS19PYmdyZms1YTZSVzFyU0xJRnAyS3ljNTFsZE5IMldzNHU0Q1FYZmFnMkZtYmkzZGtERHREd0pkMUdmUTQ2b3RjdWVqTTZVR2NIaFB4UGFjQ2ctTktUbmFWd1R5SnZKRUwydW95UWY4QjlPWGNRcHB1T2NZeTl5eU5FbklQcm1NbGo5cjJ1TWZnRld3YVgwX1JoXzlQUkpqckZmVHc0b0hR?oc=5)
 
 ---
 

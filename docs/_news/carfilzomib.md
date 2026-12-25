@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Carfilzomib. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Carfilzomib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Carfilzomib؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Carfilzomib</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Carfilzomib</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (10)
 
 ### [سرطان الميلانوما.. 4 علامات تحذيرية قد تظهر على شكل شامة](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xMVFMWlh2WXpRRTdldTBFRDhtUFNXRVRPcXMwUW1faWl2MzA3WjEtSzMwSVpBSXF5RVBiai1lem01ek8tRTYyeQ?oc=5)
 
@@ -59,6 +59,16 @@ last_modified_at: 2026-12-22
 
 ---
 
+### [ثورة في علاج المايلوما المتعددة.. 3 تقنيات حديثة تطيل حياة المرضى](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vZFdLcHZsRm5SRWxoZS1uSlJMVVRvT2V6RVJMek1nVGQ4eklZWGF3enBBdUZNcjA3M0RJUFEyTF9YV2tPSldtU1lKYzlJeVdSWmdPQjhlZmhyUVhi?oc=5)
+
+2026-12-21 <span class="news-indication-tag">المايلوما المتعددة</span>
+
+<span class="news-basis">الصلة: “المايلوما المتعددة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vZFdLcHZsRm5SRWxoZS1uSlJMVVRvT2V6RVJMek1nVGQ4eklZWGF3enBBdUZNcjA3M0RJUFEyTF9YV2tPSldtU1lKYzlJeVdSWmdPQjhlZmhyUVhi?oc=5)
+
+---
+
 ### [بصمة وراثية لكل مريض.. روسيا تجهّز لقاحها الشخصي ضد «سرطان الجلد الميلانيني» لمرضى أجانب](https://news.google.com/rss/articles/CBMiREFVX3lxTE5JRDl4WEM3VXRWU0JUd2lEYTh5RkZCa3I5b2FEa1g4T1hnVmdCd3JhOFFlakhZUXNBd2FjVFVyeThrWUky?oc=5)
 
 2026-12-20 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الجلد الميلانيني</span>
@@ -66,6 +76,16 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “سرطان الجلد الميلانيني” → داعي الاستعمال المتوقع «الميلانوما (melanoma)» (L5)</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5JRDl4WEM3VXRWU0JUd2lEYTh5RkZCa3I5b2FEa1g4T1hnVmdCd3JhOFFlakhZUXNBd2FjVFVyeThrWUky?oc=5)
+
+---
+
+### [دراسة: إضافة دواء رابع إلى علاج الورم النقوي المتعدد تقلل خطر تفاقم المرض بنسبة 65% - شؤون وطنية](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1kUEtaMS13VWR0Szc0MVNBWGd5V201SzUteElUS3VRVUh2SkNVVGpVLUxuelZ5d1RyYU9IVXFRYTg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">الورم النقوي المتعدد</span>
+
+<span class="news-basis">الصلة: “الورم النقوي المتعدد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شؤون وطنية](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1kUEtaMS13VWR0Szc0MVNBWGd5V201SzUteElUS3VRVUh2SkNVVGpVLUxuelZ5d1RyYU9IVXFRYTg?oc=5)
 
 ---
 

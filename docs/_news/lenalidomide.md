@@ -228,6 +228,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [ثورة في علاج المايلوما المتعددة.. 3 تقنيات حديثة تطيل حياة المرضى](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vZFdLcHZsRm5SRWxoZS1uSlJMVVRvT2V6RVJMek1nVGQ4eklZWGF3enBBdUZNcjA3M0RJUFEyTF9YV2tPSldtU1lKYzlJeVdSWmdPQjhlZmhyUVhi?oc=5)
+
+2026-12-21 <span class="news-indication-tag">المايلوما المتعددة</span>
+
+<span class="news-basis">الصلة: “المايلوما المتعددة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vZFdLcHZsRm5SRWxoZS1uSlJMVVRvT2V6RVJMek1nVGQ4eklZWGF3enBBdUZNcjA3M0RJUFEyTF9YV2tPSldtU1lKYzlJeVdSWmdPQjhlZmhyUVhi?oc=5)
+
+---
+
 ### [جدل واسع بعد موافقة أميركية على تجربة لحقن أورام مرضى السرطان بمادة مبيضة - سودان اندبندنت](https://news.google.com/rss/articles/CBMitgJBVV95cUxPR2ZWVlM2RHV2RzlPcDlkME5Ta2pycjJBMjZMTEpFX2tGSGtPWVNZN0hCaHBpRUxtVkVyY19WQl9mYmlWYzI3QW03TVVGQVd6d00wc2ZGV2VyelpJLVYwVi1UZ1RkTmV1eHJIYmw4eF9GRzg1UnplNG9xOFBqVF9zWDBvNm9UUEZZSmJVS21JbkJSU1ZZVE84blNaRXJkTDM2OWdsNU5ESno4X2pmSHdFTlh4VTVfaEVhcmtDS3dqWHlzM05RT2tWek9nX1R4Z0VhTU5NWWJmblh3TDFzVHZSUDlXY29qMk0yNzhsRFU1WnY5eFFOMlBFbGFXTmxkb085VjVKWUkxcWVzb1BZX0dzd2ZHZzVVTzZTNTVNdnZRTXEzZTc0bnBhQ0RHaHZqUFBaeGpnU3JR?oc=5)
 
 2026-12-21 <span class="news-indication-tag">أورام</span>
@@ -268,6 +278,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [استراتيجية جديدة تحد من سرطان نخاع العظم - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9NUEc4ejdmS1ZzbFNZa05MVlpyOGF6OVluMTVvN2dHeXpUV3ozNndPUDRDTFJOakpGUXRmazhjQVlJaFQ2?oc=5)
+
+2026-12-21 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
+
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9NUEc4ejdmS1ZzbFNZa05MVlpyOGF6OVluMTVvN2dHeXpUV3ozNndPUDRDTFJOakpGUXRmazhjQVlJaFQ2?oc=5)
+
+---
+
 ### [أبحاث بالرياض تكشف صعوبات ناجين من سرطان الرأس والعنق مع أداة ذكاء اصطناعي](https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZU052S3l6eUNuQmUzajB6MW5IMmFmV1FGX0phLVhLbnJ5aThzRUxnMWtqcVp1MjZSYVA4X2xseHkyb1Y3?oc=5)
 
 2026-12-21 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الرأس والعنق</span>
@@ -295,6 +315,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
 
 المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DVWJBbEVILWJyNWh3TnBPTkZXWVIyR01KWlJOSlBkQl9hNi1JNU11MjZEbXZEdEFfUksyd0VHUnBDYjNsNkpZ?oc=5)
+
+---
+
+### [دراسة: إضافة دواء لعلاج سرطان الدم قد تقلل خطر تفاقم المرض بنسبة 65%](https://news.google.com/rss/articles/CBMirARBVV95cUxNaFh2enRWWVl5bDdrSzl2WkFHYXkyVi1PZk1yQUZpLWxuRTFfeDFyRm5MVHdjaHU5VmlQNFhhUE1Rck1KaU9IdWQ0cDV4R2hLV21IMU5rbFdkbk9iQ0ZvTHJPM1NCX2tHeXNOVFJ6VVJZT2d6c1pFZ3h6MENHLWJKdTROekw3NVI0ZjlPRS1ILXdDWC0xRFFIcjJZTGlNUlVZRlpvYUxFSUFWY3VKZmpSOVV4ekVlNHlia3JPbzN3T3BXV2hBekM0QktBU3ZuS0FGbHgxaGZnYmZrcmNtaU5jZm5qRjNXWE8tS2h3QjVzWnh2WDlGV2JJZlQtX2tNM3ducnRTSnZTUlZ5M0hvVEliQ0w2Q2VXYjB1V3hOZ0JpQkFqRzRPN2tydDUxckZCcmcydkQyQU5ENGluQjFhSEF5d0xSNkNZWV9VY3ZCdnpnYnpVZk9sZkVWbkZTNU93WHZXWXlRUU1OQk9ZWjg0djVoZDR3QUh5TVlOa2JmMFNKd2tnSS1hcUhGdlVnc0ZaTnNmYVo3QjR5N0Y1U1lMSk9VM2JDb2Z0aFFKWlN5R2hVRU5wbEVYdnMwN2g4ZjVZQUVYQVdPcUwzOTRENm54SFVWTHZZU05LU2h0dlZicVQxdGtSUjFCVHlUY3R1M0NxX28yRmdtSG1nSVlXQkdvRmxFYTlPV2p3N0ZHdUZGYXZQNWJLbFI4MTI0MnQxRGY0bWlZbW00YXloV09DcTR30gGyBEFVX3lxTE16UV94T2Y1OFlIcS10VlBMMUQxN0Z6T251Ti1ZT1FhYS1QZXV0VVoxS1U2Z2VleTJRempxSW5Jb3JTb1VVTXNlNmxuX2hpT1dEcmxRX1RKSDRaOGdtbVpGUVVSbzBodUxza2Rld3ZxaDdqY1JxR3dzWTBIdzhQNG5xanJEaDhvazM4R0JvU2U3dFJCTkUwWDFFQ0RaUVhWNEU0UHhmQkFFZXBDeW5yTXNIMGhacUdac2VGSXFpb3U5MTU4NXdqZkF5SGt1QTRGUlowR1pRcEpZMXlnTkdaYVlobDA2UmNPMDkwNTN6b1lWX19ENkhaQzFZZGFyYkMtOVJDN2M0WWlBaFFKVEl3R0tHVVg5cUNmNE1zZlg0ODFlTERDZGM2M1FfMkNvNHFFWjU0eFlKNl9PVWdOby1uSGFwcXRUcENQVzJlV2t5cGl6V2U1YXZVNHZ1VmJJRTA1ZWZNdXZHQWxBVnRoMTRud3J2akhqWE5GallzSTRwWm5yODBGN3lwc1QyaTlRYXRmMUtpdDZMZFFtX1lYV00wQTJsY3dtQ1AxczNFQ0pGRzNiOG5ZeEd5bkpJYzFJTHFMMDk5aHBJZGF0S28zZkJ6dXJtLWUtdl9SeElRVXBKZ3pyb2pFS0tRMmxhRnF1MXV3bm1xU2JhajREQ3R2cTZkQVVsUm1WRVFNeThzNlZVY0JHc0tnbWFndVc5RE9wZFdFN0IxbkN3eFRuQ3JhUTU3UDZfYmc?oc=5)
+
+2026-12-20 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
+
+المصدر: [Masrawy](https://news.google.com/rss/articles/CBMirARBVV95cUxNaFh2enRWWVl5bDdrSzl2WkFHYXkyVi1PZk1yQUZpLWxuRTFfeDFyRm5MVHdjaHU5VmlQNFhhUE1Rck1KaU9IdWQ0cDV4R2hLV21IMU5rbFdkbk9iQ0ZvTHJPM1NCX2tHeXNOVFJ6VVJZT2d6c1pFZ3h6MENHLWJKdTROekw3NVI0ZjlPRS1ILXdDWC0xRFFIcjJZTGlNUlVZRlpvYUxFSUFWY3VKZmpSOVV4ekVlNHlia3JPbzN3T3BXV2hBekM0QktBU3ZuS0FGbHgxaGZnYmZrcmNtaU5jZm5qRjNXWE8tS2h3QjVzWnh2WDlGV2JJZlQtX2tNM3ducnRTSnZTUlZ5M0hvVEliQ0w2Q2VXYjB1V3hOZ0JpQkFqRzRPN2tydDUxckZCcmcydkQyQU5ENGluQjFhSEF5d0xSNkNZWV9VY3ZCdnpnYnpVZk9sZkVWbkZTNU93WHZXWXlRUU1OQk9ZWjg0djVoZDR3QUh5TVlOa2JmMFNKd2tnSS1hcUhGdlVnc0ZaTnNmYVo3QjR5N0Y1U1lMSk9VM2JDb2Z0aFFKWlN5R2hVRU5wbEVYdnMwN2g4ZjVZQUVYQVdPcUwzOTRENm54SFVWTHZZU05LU2h0dlZicVQxdGtSUjFCVHlUY3R1M0NxX28yRmdtSG1nSVlXQkdvRmxFYTlPV2p3N0ZHdUZGYXZQNWJLbFI4MTI0MnQxRGY0bWlZbW00YXloV09DcTR30gGyBEFVX3lxTE16UV94T2Y1OFlIcS10VlBMMUQxN0Z6T251Ti1ZT1FhYS1QZXV0VVoxS1U2Z2VleTJRempxSW5Jb3JTb1VVTXNlNmxuX2hpT1dEcmxRX1RKSDRaOGdtbVpGUVVSbzBodUxza2Rld3ZxaDdqY1JxR3dzWTBIdzhQNG5xanJEaDhvazM4R0JvU2U3dFJCTkUwWDFFQ0RaUVhWNEU0UHhmQkFFZXBDeW5yTXNIMGhacUdac2VGSXFpb3U5MTU4NXdqZkF5SGt1QTRGUlowR1pRcEpZMXlnTkdaYVlobDA2UmNPMDkwNTN6b1lWX19ENkhaQzFZZGFyYkMtOVJDN2M0WWlBaFFKVEl3R0tHVVg5cUNmNE1zZlg0ODFlTERDZGM2M1FfMkNvNHFFWjU0eFlKNl9PVWdOby1uSGFwcXRUcENQVzJlV2t5cGl6V2U1YXZVNHZ1VmJJRTA1ZWZNdXZHQWxBVnRoMTRud3J2akhqWE5GallzSTRwWm5yODBGN3lwc1QyaTlRYXRmMUtpdDZMZFFtX1lYV00wQTJsY3dtQ1AxczNFQ0pGRzNiOG5ZeEd5bkpJYzFJTHFMMDk5aHBJZGF0S28zZkJ6dXJtLWUtdl9SeElRVXBKZ3pyb2pFS0tRMmxhRnF1MXV3bm1xU2JhajREQ3R2cTZkQVVsUm1WRVFNeThzNlZVY0JHc0tnbWFndVc5RE9wZFdFN0IxbkN3eFRuQ3JhUTU3UDZfYmc?oc=5)
 
 ---
 
@@ -385,6 +415,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5DTi14SU90M3BSblZLRVluMVBRblM4bFZCM0ZHbElSUWs4MVo0QW9GSHM1SmtNT1VzVXgzX0NaY0R0VnhM?oc=5)
+
+---
+
+### [دراسة: إضافة دواء رابع إلى علاج الورم النقوي المتعدد تقلل خطر تفاقم المرض بنسبة 65% - شؤون وطنية](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1kUEtaMS13VWR0Szc0MVNBWGd5V201SzUteElUS3VRVUh2SkNVVGpVLUxuelZ5d1RyYU9IVXFRYTg?oc=5)
+
+2026-12-20 <span class="news-indication-tag">الورم النقوي المتعدد</span>
+
+<span class="news-basis">الصلة: “الورم النقوي المتعدد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [شؤون وطنية](https://news.google.com/rss/articles/CBMiQEFVX3lxTE1kUEtaMS13VWR0Szc0MVNBWGd5V201SzUteElUS3VRVUh2SkNVVGpVLUxuelZ5d1RyYU9IVXFRYTg?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiyAJBVV95cUxNYXZsX21mazZVYy1MNEJnMGNrRzNTTmphT3d1MWFzNlBNcmpVRWxRUjR3MllvNWhKR3BuYW9aM2RwVGV0bUY3ZlhOMkIzRmttQ09wM01keWR5TzBxak9LMTR4VXpzWFNLVXN4VlFkVmVKWWg0ZjYyaW5UQ3IyUFpEalVtSTV5QWRjdlJaUTIydDJ0MGo0RktHTW9lV19yVXp2Z3VpTktxS2FrVkNsZU1MY1BJVVFQd0RZV0pWM2NSZ25qRXp5WmRVZjYtbHEycHdCcVp5LW5VMzBVU3FmUW4wQ0FXWEJFMmdiT3k0SlRDbXcwVEpZY2tGaDIzR3oxZ2pXbGZTY1dfbE8xTVFmMWFRTkI1dHo1YURIa1JfRHZFVDFlQTAyb2ZYTG5JLVZvSERHZ1BZcWJqWFhEME91aFZ6b2dDNEJzWVZa?oc=5)
-
----
-
-### [إهمال علاج الارتجاع المريئي قد يرفع خطورة سرطان الحنجرة وعسر البلع يهدد كبار السن - زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiakFVX3lxTE1OUW43MHZlWXdkUXFjcVR3ckFYb1F6bEdRTHRrbHQwU0stcllPX0JCaTVxZ2xISE15YXgyRHhJSWtlcHpBdnRrekdNdExtZTBTR0JYbWNtS1JNcVN2LUNrWnZsZVAxYWwwWVE?oc=5)
-
-2026-12-18 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
-
-المصدر: [زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiakFVX3lxTE1OUW43MHZlWXdkUXFjcVR3ckFYb1F6bEdRTHRrbHQwU0stcllPX0JCaTVxZ2xISE15YXgyRHhJSWtlcHpBdnRrekdNdExtZTBTR0JYbWNtS1JNcVN2LUNrWnZsZVAxYWwwWVE?oc=5)
-
----
-
-### [روسيا تطور لقاحًا جينيًّا لعلاج سرطان البنكرياس - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DQVY1WkFvRlp1RW00V1dZb0R4UnZOYWh3c3NlUmlHbmxVNkdGM3RnYVFpRkJxQ1ZoUzhjLWFOZkVlMFJMNUdsOXl0M29tR0VpV09vYUgtR1MybTRxU1ktR0pFbw?oc=5)
-
-2026-12-18 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
-
-المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DQVY1WkFvRlp1RW00V1dZb0R4UnZOYWh3c3NlUmlHbmxVNkdGM3RnYVFpRkJxQ1ZoUzhjLWFOZkVlMFJMNUdsOXl0M29tR0VpV09vYUgtR1MybTRxU1ktR0pFbw?oc=5)
-
----
-
-### [رئيس قسم الأورام في مستشفى باخ ماي يحدد الفئات التي تحتاج إلى فحص سرطان الكبد.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUM2LWdKQ3JndUFFS3lUTU9FcUVSM1VtYUJ6M0xmX3VUbDQway1qSFBCYUhGYzVpcEd1S3VMc2hlMnFtOXM1cGZQNk5jRFlqTUxRQlVCNW9zRXp0ejJwNUc1VVVQeHFPMEthVkkyNVZnelR1cFByMDNUOVdObjJkcWRUU1ZKRUtIZDRqRWhGNlgzT0wwM182R2xHQi1pT29tLWt6ZnA2TVhnQjg?oc=5)
-
-2026-12-18 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUM2LWdKQ3JndUFFS3lUTU9FcUVSM1VtYUJ6M0xmX3VUbDQway1qSFBCYUhGYzVpcEd1S3VMc2hlMnFtOXM1cGZQNk5jRFlqTUxRQlVCNW9zRXp0ejJwNUc1VVVQeHFPMEthVkkyNVZnelR1cFByMDNUOVdObjJkcWRUU1ZKRUtIZDRqRWhGNlgzT0wwM182R2xHQi1pT29tLWt6ZnA2TVhnQjg?oc=5)
-
----
-
-### [سرطان الجهاز البولي العلوي - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMinwJBVV95cUxOSVppa2hVMndKbTVrM3ZPNlhGbThvUVZicGo1R3pxNXpUc2c3dENoeDFHRnRyZVVXV0luRmdaOXIxbDJGMWRFS0VyZ3hLZkRGZnFYa3dCQnEwTGpYUDlNS1IxYmU3cGUtcGJaQUtmTE9BR0RWX3liOV9iSkFXaXJ2emFWNU55TWZpMDZ4dHBBdFI4S3Y2VUVNTk9YQ1BJWHRzMWJuY3pmc3NnSnhKeEoyNVRLVmxzYlRJU01DbGRlM0xkMWpOemF0M0lSX3B2SS16VGVqa2F1NEloZXktSnRzVU1Vb21YVU5sS2FNWEJ3NERtQnJMQWZNYk1pSGM3M1FKc1BIMHFwckNPWHlfaHotTEFsdHZRRm1QRUVHWTZGRQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
-
-المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMinwJBVV95cUxOSVppa2hVMndKbTVrM3ZPNlhGbThvUVZicGo1R3pxNXpUc2c3dENoeDFHRnRyZVVXV0luRmdaOXIxbDJGMWRFS0VyZ3hLZkRGZnFYa3dCQnEwTGpYUDlNS1IxYmU3cGUtcGJaQUtmTE9BR0RWX3liOV9iSkFXaXJ2emFWNU55TWZpMDZ4dHBBdFI4S3Y2VUVNTk9YQ1BJWHRzMWJuY3pmc3NnSnhKeEoyNVRLVmxzYlRJU01DbGRlM0xkMWpOemF0M0lSX3B2SS16VGVqa2F1NEloZXktSnRzVU1Vb21YVU5sS2FNWEJ3NERtQnJMQWZNYk1pSGM3M1FKc1BIMHFwckNPWHlfaHotTEFsdHZRRm1QRUVHWTZGRQ?oc=5)
 
 ---
 
