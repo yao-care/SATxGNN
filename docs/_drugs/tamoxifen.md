@@ -81,6 +81,22 @@ description: "Tamoxifen: الاستطباب الجديد المتوقع Mammary 
 | [8955252](https://pubmed.ncbi.nlm.nih.gov/8955252/) | 1996 | تقرير حالة | The American Surgeon | باجيت الثدي عند الذكور مع مراجعة 32 حالة |
 | [18288984](https://pubmed.ncbi.nlm.nih.gov/18288984/) | 2008 | مراجعة | Current Medicinal Chemistry | مراجعة العلاجات المتعلقة بفقدان العظام، وهي ذات صلة غير مباشرة |
 
+<!-- review:begin sa-lt-20261225-tamoxifen-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Tamoxifen تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT05952557](https://clinicaltrials.gov/study/NCT05952557) | An Adjuvant Endocrine-based Therapy Study of Camizestrant (AZD9833) in ER+/HER2- Early Breast Cancer (CAMBRIA-2) | Phase 3 | Active Not Recruiting | 5511 | Research Site | 2023-10-05 – 2037-05-06 |
+| [NCT01272037](https://clinicaltrials.gov/study/NCT01272037) | Tamoxifen Citrate, Letrozole, Anastrozole, or Exemestane With or Without Chemotherapy in Treating Patients With Invasive RxPONDER Breast Cancer | Phase 3 | Active Not Recruiting | 5018 | King Faisal Specialist Hospital and Research Centre | 2011-02-28 – 2027-01-08 |
+| [NCT02278120](https://clinicaltrials.gov/study/NCT02278120) | Study of Efficacy and Safety in Premenopausal Women With Hormone Receptor Positive, HER2-negative Advanced Breast Cancer | Phase 3 | Completed | 672 | Novartis Investigative Site | 2014-11-20 – 2023-04-20 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 3، ويُعرض منها في الجدول 3، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-tamoxifen-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -106,6 +122,27 @@ description: "Tamoxifen: الاستطباب الجديد المتوقع Mammary 
 | تصنيف القدرة على إحداث القيء | منخفضة |
 | بنود المراقبة | تعداد الدم الكامل، وظائف الكبد، سلامة بطانة الرحم، علامات الجلطات الوريدية |
 | الحماية أثناء التداول | يُرجى الرجوع إلى تحذيرات ومحاذير نشرة العبوة |
+
+<!-- review:begin sa-lf-20261225-tamoxifen-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Tamoxifen في هذه البيانات: 7، منها مدرج حالياً: 7، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | TAMOXIFEN | 7 |
+| الشركة المصنّعة | AstraZeneca | 2 |
+| الشركة المصنّعة | BAYER SCHERING PHARMA | 1 |
+| الشركة المصنّعة | Gulf Pharmaceutical Industries (Julphar) | 1 |
+| الشركة المصنّعة | PHARMACHEMIE | 1 |
+| الشركة المصنّعة | BAYER OY | 1 |
+| الشركة المصنّعة | بنود أخرى: 1 | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 7 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 7. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-tamoxifen-1 -->
 
 ## اعتبارات السلامة
 
@@ -154,6 +191,8 @@ description: "Tamoxifen: الاستطباب الجديد المتوقع Mammary 
 | 2026-11-06 | حُذف: «التراخيص المحلية جميعها ملغاة» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-06 | حُذف: «توضيح الوضع التنظيمي بعد إلغاء جميع التراخيص» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Soltamox (tamoxifen citrate) prescribing information, Mayne Pharma](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e6ff055-590c-41e6-9530-1fdf04cdbd02) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 7) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 3 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

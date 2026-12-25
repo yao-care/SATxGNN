@@ -83,6 +83,23 @@ description: "Hyaluronic Acid: الاستطباب الجديد المتوقع م
 | [10364906](https://pubmed.ncbi.nlm.nih.gov/10364906/) | 1999 | دراسة سريرية | Annals of the Rheumatic Diseases | أثر الهيدروكسي كلوروكين على مؤشرات الالتهاب (ومنها حمض الهيالورونيك) في اللعاب والمصل |
 | [15110955](https://pubmed.ncbi.nlm.nih.gov/15110955/) | 2004 | مراجعة | La Revue de Médecine Interne | عرض للعلاجات المستخدمة للأعراض العينية في متلازمة سجوغرن |
 
+<!-- review:begin sa-lt-20261225-hyaluronic_acid-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Hyaluronic Acid تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT03311906](https://clinicaltrials.gov/study/NCT03311906) | Evaluation of the Efficacy of 0.8% Hyaluronic Acid Gel | Phase 4 | Completed | 24 | Riyadh Colleges of Dentistry and Pharmacy | 2017-02-15 – 2017-10-02 |
+| [NCT07012525](https://clinicaltrials.gov/study/NCT07012525) | Clinical Evaluation of Photobiomodulated Hyaluronic Acid Therapy for Interdental Papillary Loss: Minimal Invasive Blind Split Mouth Technique | Phase 1/2 | Not Yet Recruiting | 14 | College of Dentistry, Dar AlUloom University | 2025-09-15 – 2026-12-30 |
+| [NCT04816253](https://clinicaltrials.gov/study/NCT04816253) | Controlling Post-extraction Complications of Impacted Mandibular Third Molar | N/A | Completed | 72 | Vision college | 2021-02-10 – 2021-06-20 |
+| [NCT07280507](https://clinicaltrials.gov/study/NCT07280507) | Comparing Microneedling and Injectable Platelet Rich Fibrin to Hyaluronic Acid In Papilla Reconstruction | Early Phase 1 | Active Not Recruiting | 7 | King AbdulAziz University | 2025-11-24 – 2026-09-30 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-hyaluronic_acid-1 -->
+
 ## معلومات السوق في السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. فيما يلي خمسة من التراخيص (قد تكون القائمة الكاملة أطول):
@@ -107,6 +124,27 @@ description: "Hyaluronic Acid: الاستطباب الجديد المتوقع م
 تتضمن البيانات جزءاً فقط من التراخيص؛ قد تكون القائمة غير مكتملة.
 
 <!-- licenses:end -->
+
+<!-- review:begin sa-lf-20261225-hyaluronic_acid-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Hyaluronic Acid في هذه البيانات: 20، منها مدرج حالياً: 20، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | HYALURONIC ACID | 20 |
+| الشركة المصنّعة | Prollenium Medical Technologies | 4 |
+| الشركة المصنّعة | MATEX LAB SA | 2 |
+| الشركة المصنّعة | Bioscience GmbH | 2 |
+| الشركة المصنّعة | Farmigea S.p.A | 2 |
+| الشركة المصنّعة | MESOESTETIC PHARMA GROUP S.L | 2 |
+| الشركة المصنّعة | بنود أخرى: 8 | 8 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 20 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 20. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-hyaluronic_acid-1 -->
 
 ## اعتبارات السلامة
 
@@ -139,6 +177,8 @@ description: "Hyaluronic Acid: الاستطباب الجديد المتوقع م
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-12-01 | «حمض الهيالورونيك مسوّق في المملكة، وجميع التراخيص المسجلة سارية.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 20) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

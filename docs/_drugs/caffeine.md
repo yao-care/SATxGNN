@@ -75,6 +75,23 @@ description: "Caffeine: الاستطباب الجديد المتوقع أمرا�
 
 لا توجد دراسة تتناول مباشرة أمراض التجويف الأنفي، ولذلك صُنّف مستوى الأدلة L5.
 
+<!-- review:begin sa-lt-20261225-caffeine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Caffeine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT06026163](https://clinicaltrials.gov/study/NCT06026163) | Caffeine as an Adjuvant Therapy for Late Preterm Infants With Respiratory Distress | Phase 2/3 | Recruiting | 134 | King Salman Bin Abdulaziz Medical City | 2023-10-12 – 2028-01-01 |
+| [NCT02832336](https://clinicaltrials.gov/study/NCT02832336) | The Effect of Caffeine on the Narcoleptic Patients | Phase 1/2 | Completed | 16 | King Khalid University Hospital:King Saud Medical City | 2016-10-01 – 2018-05-07 |
+| [NCT00426010](https://clinicaltrials.gov/study/NCT00426010) | Measuring Placebo Effect by Elimination and Investigating Mechanism of Action | N/A | Completed | 180 | Center for Clinical Studies & Empirical Ethics, KFSH & RC | 2007-01 – 2009-02 |
+| [NCT01501747](https://clinicaltrials.gov/study/NCT01501747) | The Placebo Effect May Involve Modulating Drug Bioavailability | N/A | Completed | 162 | King Faisal Specialist Hospital & Research Center | 2012-02 – 2013-02 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-caffeine-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -86,6 +103,24 @@ description: "Caffeine: الاستطباب الجديد المتوقع أمرا�
 | CAFFEINE CITRATE 10 mg/ml Solution For Injection | CAFFEINE CITRATE | MACARTHYS LABORATORIES LIMITED T\A MARTINDALE PHARMA | ساري |
 
 <!-- licenses:end -->
+
+<!-- review:begin sa-lf-20261225-caffeine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Caffeine في هذه البيانات: 3، منها مدرج حالياً: 3، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | CAFFEINE CITRATE | 3 |
+| الشركة المصنّعة | ALFASIGMA S.p.A. | 1 |
+| الشركة المصنّعة | Pharmaceutical Solution Industries (PSI) | 1 |
+| الشركة المصنّعة | MACARTHYS LABORATORIES LIMITED T\A MARTINDALE PHARMA | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 3 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 3. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-caffeine-1 -->
 
 ## اعتبارات السلامة
 
@@ -112,11 +147,13 @@ description: "Caffeine: الاستطباب الجديد المتوقع أمرا�
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: caffeine citrate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f38c395-0093-4afd-89ec-f96e5dc0934a) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 3) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

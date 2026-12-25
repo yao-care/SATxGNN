@@ -81,6 +81,23 @@ predicted_indications: ["thrombophilia due to protein C deficiency, autosomal re
 
 ---
 
+<!-- review:begin sa-lt-20261225-heparin-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Heparin تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT00182143](https://clinicaltrials.gov/study/NCT00182143) | PROphylaxis for ThromboEmbolism in Critical Care Trial (PROTECT) | Phase 3 | Completed | 3659 | King Abdulaziz Medical City Hospital · King Abdulaziz University Hospital · King Faisal Specialist & Research Center، ومواقع أخرى: 2 | 2006-05 – 2010-06 |
+| [NCT01260519](https://clinicaltrials.gov/study/NCT01260519) | Effect of Heparin on Femoral Arterial Sheaths Thrombosis During Diagnostic Coronary Angiography | Phase 3 | Completed | 304 | Prince Sultan Cardiac Center | 2008-07 – 2010-10 |
+| [NCT01356329](https://clinicaltrials.gov/study/NCT01356329) | Efficacy and Safety of the LovenoxTM (Enoxaparin) Versus HeparinTM Gynecologic Oncology Patients | Phase 3 | Suspended | 150 | King Abdul Aziz Medical City for National Guard Health Affairs | 2009-10 – 2016-08 |
+| [NCT05237726](https://clinicaltrials.gov/study/NCT05237726) | Efficacy and Safety for Different Regimen of VTE Pharmacoprophylaxis Among Severely Burn Patients | N/A | Completed | 20 | King Abdulaziz Medical City | 2020-04-05 – 2022-02-28 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-heparin-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 <!-- licenses:begin -->
@@ -106,6 +123,25 @@ predicted_indications: ["thrombophilia due to protein C deficiency, autosomal re
 <!-- review:end sa-lic-20261201s-heparin-1 -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-heparin-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Heparin في هذه البيانات: 11، منها مدرج حالياً: 11، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | HEPARIN SODIUM | 11 |
+| الشركة المصنّعة | CP PHARMACEUTICAL LIMITED | 7 |
+| الشركة المصنّعة | AIN MEDICARE SDN. BHD. | 2 |
+| الشركة المصنّعة | Hikma Pharmaceuticals PLC | 1 |
+| الشركة المصنّعة | Kotra Pharma M Sdn Bhd | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 11 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 11. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-heparin-1 -->
 
 ## اعتبارات السلامة
 
@@ -159,6 +195,8 @@ predicted_indications: ["thrombophilia due to protein C deficiency, autosomal re
 | 2026-11-19 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-11-20؛ النسخة السابقة محفوظة في السجل) | [DailyMed: Heparin Sodium And Dextrose (heparin sodium) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eede8a0c-5ae6-4166-84b3-12081405f08e) |
 | 2026-12-01 | «يوجد 11 ترخيصاً ساري المفعول من أصل 11 ترخيصاً، والدواء مسوّق في هذا البلد.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- ليس للهيبارين حالياً ترخيص ساري في السعودية، وبيانات» ← «- بيانات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 11) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

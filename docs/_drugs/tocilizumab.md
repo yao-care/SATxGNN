@@ -93,6 +93,23 @@ predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "in
 
 ---
 
+<!-- review:begin sa-lt-20261225-tocilizumab-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Tocilizumab تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | King Abdulaziz Medical City | 2016-04-11 – 2029-02 |
+| [NCT00750880](https://clinicaltrials.gov/study/NCT00750880) | An Exploratory Study of Tocilizumab in Patients With Active Rheumatoid Arthritis (RA) and an Inadequate Response to Current Non-Biologic DMARDs and/or… | Phase 3 | Completed | 1681 | Jeddah | 2008-09 – 2011-07 |
+| [NCT00883753](https://clinicaltrials.gov/study/NCT00883753) | An Extension to Study MA21573, Evaluating Tocilizumab in Patients With Active Rheumatoid Arthritis and an Inadequate Response to Current Non-Biologica… | Phase 3 | Completed | 934 | Jeddah | 2009-03 – 2012-04 |
+| [NCT01326962](https://clinicaltrials.gov/study/NCT01326962) | A Study of RoActemra/Actemra (Tocilizumab) in Patients With Rheumatoid Arthritis Who Have an Inadequate Response to DMARDs or Anti-TNF | Phase 3 | Completed | 28 | King Fahad Specialist Hospital; Oncology · King Abdulaziz University Hospital · Heraa General Hospital; Rheumatology، ومواقع أخرى: 1 | 2011-11-30 – 2013-05-12 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-tocilizumab-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -105,6 +122,23 @@ predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "in
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-tocilizumab-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Tocilizumab في هذه البيانات: 2، منها مدرج حالياً: 2، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | TOCILIZUMAB | 2 |
+| الشركة المصنّعة | CHUGAI PHARMACEUTICAL CO LTD | 1 |
+| الشركة المصنّعة | VETTER PHARMA | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 2 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 2. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-tocilizumab-1 -->
 
 ## اعتبارات السلامة
 
@@ -153,6 +187,8 @@ predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "in
 |------|------|------|------|
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
 | 2026-12-01 | «- الدواء مسوَّق حالياً في هذا البلد، ولديه ترخيصان ساريان من أصل ترخيصين.» ← «- الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات ا…» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 2) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

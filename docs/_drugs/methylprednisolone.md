@@ -66,6 +66,23 @@ description: "Methylprednisolone: الاستطباب الجديد المتوقع
 
 لا توجد حالياً منشورات ذات صلة بهذا التوقع.
 
+<!-- review:begin sa-lt-20261225-methylprednisolone-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Methylprednisolone تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT01167946](https://clinicaltrials.gov/study/NCT01167946) | Safety and Efficacy of Oral Mega Pulse Methylprednisolone in Severe Therapy Resistant Alopecia Areata | Phase 4 | Completed | 42 | King Khalid University Hospital | 2003-01 – 2010-07 |
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | King Faisal Specialist Hospital and Research Centre | 2017-08-08 – 2034-09-30 |
+| [NCT04467892](https://clinicaltrials.gov/study/NCT04467892) | Low Versus High Corticosteroid Use in Ventilator Associated Pneumonia | Phase 2 | Completed | 240 | King abd el Aziz specialist hospital | 2018-01-02 – 2020-02-25 |
+| [NCT04816253](https://clinicaltrials.gov/study/NCT04816253) | Controlling Post-extraction Complications of Impacted Mandibular Third Molar | N/A | Completed | 72 | Vision college | 2021-02-10 – 2021-06-20 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-methylprednisolone-1 -->
+
 ## معلومات السوق في السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. فيما يلي أبرز خمسة منها:
@@ -89,6 +106,27 @@ description: "Methylprednisolone: الاستطباب الجديد المتوقع
 يعرض الجدول أعلاه 5 من أصل 12 من المنتجات المسجلة في البيانات.
 
 <!-- licenses:end -->
+
+<!-- review:begin sa-lf-20261225-methylprednisolone-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Methylprednisolone في هذه البيانات: 12، منها مدرج حالياً: 12، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | METHYLPREDNISOLONE | 12 |
+| الشركة المصنّعة | PFIZER | 4 |
+| الشركة المصنّعة | Pfizer Manufacturing Belgium N.V. | 3 |
+| الشركة المصنّعة | LEO Pharma Manufacturing Italy Srl | 2 |
+| الشركة المصنّعة | INTENDIS MANUFACTURING S.P.A. | 1 |
+| الشركة المصنّعة | EIPICO | 1 |
+| الشركة المصنّعة | بنود أخرى: 1 | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 12 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 12. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-methylprednisolone-1 -->
 
 ## اعتبارات السلامة
 
@@ -130,6 +168,8 @@ description: "Methylprednisolone: الاستطباب الجديد المتوقع
 |------|------|------|------|
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: methylprednisolone prescribing information, American Health Packaging](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=97256c7e-5694-4148-926f-594b9d5c34f4) |
 | 2026-12-01 | «جميع التراخيص الاثني عشر المسجلة سارية.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 12) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

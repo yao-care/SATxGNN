@@ -85,6 +85,23 @@ description: "Metformin: الاستطباب الجديد المتوقع متلا
 
 ---
 
+<!-- review:begin sa-lt-20261225-metformin-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Metformin تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT01758380](https://clinicaltrials.gov/study/NCT01758380) | Vildagliptin Compared to Gliclazide as Dual Therapy With Metformin in Muslim Patients With Type 2 Diabetes Fasting During Ramadan | Phase 4 | Completed | 557 | Novartis Investigative Site | 2013-01 – 2013-09 |
+| [NCT04852510](https://clinicaltrials.gov/study/NCT04852510) | Amelioration of Polycystic Ovary Syndrome Related Disorders by Supplementation of Thymoquinone and Metformin | Phase 2/3 | Completed | 253 | Saudi German Hospital | 2019-02-01 – 2020-08-31 |
+| [NCT04029480](https://clinicaltrials.gov/study/NCT04029480) | Ertugliflozin Type 2 Diabetes Mellitus (T2DM) Pediatric Study (MK-8835/PF-04971729) (MK-8835-059) | Phase 3 | Completed | 166 | Hera General Hospital ( Site 1725) · King Abdul Aziz Medical City. National Guard Health Affairs ( Site 1715) · King Abdulaziz Medical City - Al Ahsa ( Site 1730)، ومواقع أخرى: 4 | 2019-10-08 – 2025-04-11 |
+| [NCT01935804](https://clinicaltrials.gov/study/NCT01935804) | Effect of Pioglitazone Versus Metformin on Bone Health in Postmenopausal Women With Type 2 Diabetes | Phase 2 | Completed | 440 | Center of Excellence for Osteoporosis Research, King Abdulaziz University | 2009-01 – 2014-01 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-metformin-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. فيما يلي أبرز 5 تراخيص (نص الاستطباب المعتمد وشكل الجرعة غير متوفرين في البيانات):
@@ -111,6 +128,27 @@ description: "Metformin: الاستطباب الجديد المتوقع متلا
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-metformin-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Metformin في هذه البيانات: 17، منها مدرج حالياً: 17، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | METFORMIN HYDROCHLORIDE | 17 |
+| الشركة المصنّعة | RIYADH PHARMA | 3 |
+| الشركة المصنّعة | Jazeera Pharmaceutical Industries (JPI) | 2 |
+| الشركة المصنّعة | HEXAL | 2 |
+| الشركة المصنّعة | SPIMACO | 2 |
+| الشركة المصنّعة | SPIMACO ADDWAEIH | 1 |
+| الشركة المصنّعة | بنود أخرى: 7 | 7 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 17 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 17. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-metformin-1 -->
 
 ## اعتبارات السلامة
 
@@ -174,6 +212,8 @@ description: "Metformin: الاستطباب الجديد المتوقع متلا
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Metformin Hydrochloride Er (metformin hydrochloride) prescribing information, Leading Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3dca884d-ec44-496f-9eeb-31fd8fa3f574) |
 | 2026-12-01 | «يوجد 17 ترخيصًا ساريًا لهذا الدواء في السوق.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «التحقق مما إذا كان ينبغي إعادة تسجيل المنتج…» ← «التحقق من وضع تسجيل المنتج في السعودية، أو اختيار مستحضر بديل عند الحاجة» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 17) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

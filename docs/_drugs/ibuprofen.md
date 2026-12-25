@@ -89,6 +89,24 @@ predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachy
 
 ---
 
+<!-- review:begin sa-lt-20261225-ibuprofen-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Ibuprofen تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT04476069](https://clinicaltrials.gov/study/NCT04476069) | Ibuprofen as a Pain Management in Pediatric Dentistry | Phase 3 | Completed | 56 | College of Dentistry /Princess Nourah Bint Abdulrhman University | 2019-01-10 – 2019-05-30 |
+| [NCT04961268](https://clinicaltrials.gov/study/NCT04961268) | Effect of Preoperative Oral Tramadol on Inferior Alveolar Nerve Block in Patients With Symptomatic Irreversible Pulpitis | N/A | Completed | 250 | Vission Colleges | 2020-06-01 – 2021-02-28 |
+| [NCT05097768](https://clinicaltrials.gov/study/NCT05097768) | Effectiveness of Premedication on the Success Rate of Inferior Alveolar Nerve Block | N/A | Completed | 250 | Vission Colleges | 2021-08-15 – 2022-01-27 |
+| [NCT01501747](https://clinicaltrials.gov/study/NCT01501747) | The Placebo Effect May Involve Modulating Drug Bioavailability | N/A | Completed | 162 | King Faisal Specialist Hospital & Research Center | 2012-02 – 2013-02 |
+| [NCT06808529](https://clinicaltrials.gov/study/NCT06808529) | Effect of Pilates Exercises and TENS Acupuncture in Primary Dysmenorrhea Among Female Students At KAU | Early Phase 1 | Completed | 30 | king Abdulaziz university | 2024-01-30 – 2024-09-30 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 5، ويُعرض منها في الجدول 5، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-ibuprofen-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. أبرز التراخيص (خمسة منها):
@@ -117,6 +135,27 @@ predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachy
 (لم تتوفر بيانات عن شكل الجرعة أو نص الاستطباب المعتمد لهذه التراخيص.)
 
 ---
+
+<!-- review:begin sa-lf-20261225-ibuprofen-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Ibuprofen في هذه البيانات: 20، منها مدرج حالياً: 20، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | IBUPROFEN | 20 |
+| الشركة المصنّعة | RECKITT BENCKISER HEALTHCARE INTERNATIONAL | 3 |
+| الشركة المصنّعة | SPIMACO | 2 |
+| الشركة المصنّعة | Jazeera Pharmaceutical Industries (JPI) | 2 |
+| الشركة المصنّعة | TABUK PHARMACEUTICAL MANUFACTURING CO. | 2 |
+| الشركة المصنّعة | GLOBAL PHARMA | 2 |
+| الشركة المصنّعة | بنود أخرى: 9 | 9 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 20 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 20. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-ibuprofen-1 -->
 
 ## اعتبارات السلامة
 
@@ -174,6 +213,8 @@ predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachy
 | 2026-11-24 | «توضيح وضع التسجيل في السعودية وأسباب إلغاء التراخيص.» ← «توضيح وضع التسجيل في السعودية.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «يوجد 20 ترخيصاً **ساري المفعول**.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- توجد حالياً 20 ترخيصاً سارية في السعودية، والدواء مسوَّق.» ← «- الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات ا…» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 20) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 5 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

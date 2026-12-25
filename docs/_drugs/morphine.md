@@ -75,6 +75,23 @@ description: "Morphine: الاستطباب الجديد المتوقع متلا�
 | [16713811](https://pubmed.ncbi.nlm.nih.gov/16713811/) | 2006 | مراجعة | J Oral Maxillofac Surg | بزل المفصل الصدغي الفكي يليه ضخ مورفين داخل المفصل |
 | [16967674](https://pubmed.ncbi.nlm.nih.gov/16967674/) | 2006 | مراجعة | J Calif Dent Assoc | الأدوية الفموية والتسريب والحقن في التشخيص التفريقي لألم الوجه والفم |
 
+<!-- review:begin sa-lt-20261225-morphine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Morphine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT04301336](https://clinicaltrials.gov/study/NCT04301336) | Different Treatment Modalities in the Management of the Painful Crisis in Pediatric Sickle- Cell Anemia | Phase 2/3 | Completed | 350 | Maternity and Children hospital | 2019-11-01 – 2020-12-10 |
+| [NCT03431285](https://clinicaltrials.gov/study/NCT03431285) | Ketamine for Acute Painful Crisis in Sickle Cell Disease Patients | N/A | Completed | 278 | Imam Abdulrahman Bin Faisal University | 2018-01-01 – 2019-02-01 |
+| [NCT01366313](https://clinicaltrials.gov/study/NCT01366313) | The Median Effective Dose (ED50) of Paracetamol and Morphine : A Study of Interaction Study | N/A | Completed | 90 | Procare Riaya Hospital | 2007-09 – 2011-03 |
+| [NCT02995304](https://clinicaltrials.gov/study/NCT02995304) | Preemptive Analgesia for Post Tonsillectomy Pain With IV Morphine in Children | N/A | Unknown | 60 | Doctor Soliman Fakeeh Hospital | 2016-12 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-morphine-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -98,6 +115,28 @@ description: "Morphine: الاستطباب الجديد المتوقع متلا�
 > **تصحيح بعد المراجعة (2026-12-01)**: كان النص الأصلي: «جميع التراخيص التسعة المسجلة سارية.» حُذفت الأعداد والحالات الثابتة للتراخيص (مراجعة 2026-12-01) لأنها تتغير مع التحديث الأسبوعي لبيانات الهيئة العامة للغذاء والدواء؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات السوق. المصدر: [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data).
 
 <!-- review:end sa-lic-20261201s-morphine-1 -->
+
+<!-- review:begin sa-lf-20261225-morphine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Morphine في هذه البيانات: 9، منها مدرج حالياً: 9، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | MORPHINE SULFATE | 7 |
+| المادة الفعالة (كما وردت لدى SFDA) | MORPHINE HYDROCHLORIDE | 2 |
+| الشركة المصنّعة | Bard Pharmaceuticals Limited | 3 |
+| الشركة المصنّعة | VERVE HUMAN CARE LABORATORIES | 2 |
+| الشركة المصنّعة | LABORATOIRES STEROP NV | 1 |
+| الشركة المصنّعة | MACARTHYS LABORATORIES Ltd T/A MARTINDALE PHARMACEUTICALS | 1 |
+| الشركة المصنّعة | L. Molteni & C dei F. LLi Alitti Societa di Esercizio | 1 |
+| الشركة المصنّعة | بنود أخرى: 1 | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 9 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 9. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-morphine-1 -->
 
 ## اعتبارات السلامة
 
@@ -131,6 +170,8 @@ description: "Morphine: الاستطباب الجديد المتوقع متلا�
 |------|------|------|------|
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Ms Contin (morphine sulfate) prescribing information, Rhodes Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698) |
 | 2026-12-01 | «جميع التراخيص التسعة المسجلة سارية.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 9) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

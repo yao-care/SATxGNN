@@ -94,6 +94,26 @@ predicted_indications: ["severe nonproliferative diabetic retinopathy", "Sjogren
 
 ---
 
+<!-- review:begin sa-lf-20261225-zinc_chloride-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Zinc Chloride في هذه البيانات: 3، منها مدرج حالياً: 3، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | IRON CHLORIDE TETRAHYDRATE,ZINC CHLORIDE,SODIUM FLUORIDE,SODIUM SELENITE PENTAHYDRATE,CHROMIUM CHLORIDE HEXAHYDRATE,SODIUM MOLYBDATE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | CHROMIC CHLORIDE,COPPER CHLORIDE,FERRIC CHLORIDE,MANGANESE CHLORIDE TETRAHYDRATE,POTASSIUM IODIDE,SODIUM FLUORIDE,SODIUM MOLYBDATE,SODIUM SELENITE ANHYDROUS,ZINC CHLORIDE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | RETINOL,CHOLECALCIFEROL,ASCORBIC ACID,PHOSPHORUS, CALCIUM CHLORIDE,NICOTINAMIDE,MAGNESIUM CHLORIDE,PANTOTHENIC ACID,TOCOPHEROL,IRON CHLORIDE TETRAHYDRATE,ZINC CHLORIDE,PYRIDOXINE (VITAMIN B6),RIBOFLAVIN (VITAMIN B2),THIAMINE,CYANOCOBALAMIN,MANGANESE,FLUORINE,COPPER,FOLIC ACID,BIOTIN,IODINE,SELENIUM SULFIDE,PHYTOMENADIONE | 1 |
+| الشركة المصنّعة | B. BRAUN | 1 |
+| الشركة المصنّعة | FRESENIUS KABI NORGE AS | 1 |
+| الشركة المصنّعة | BAYER SANTE FAMILIALE | 1 |
+| نوع التركيبة | مستحضر مركّب | 3 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 3. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-zinc_chloride-1 -->
+
 ## اعتبارات السلامة
 
 - **موانع الاستعمال المستندة إلى الرسم المعرفي (وليس نص النشرة الدوائية):** تشير بيانات الرسم المعرفي PrimeKG إلى ارتباط الدواء بأمراض مثل: الهيموغلوبين المتميّت (methemoglobinemia)، والهيموغلوبين الكبريتي، ونقص G6PD، ومرض تخزين الغليكوجين، والبيلة السيستينية، والغالاكتوزيميا، ونقص إنزيم PDH E3، ومرض ويلسون، واضطرابات استقلاب الحديد، والداء الصباغي الدموي الوراثي (hemochromatosis).
@@ -143,6 +163,7 @@ predicted_indications: ["severe nonproliferative diabetic retinopathy", "Sjogren
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: zinc sulfate prescribing information, Camber Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=49698d00-f44b-4b1f-ae34-6b9067911757) |
 | 2026-12-01 | «- توجد 3 تراخيص سارية من أصل 3 في المملكة، وبيانات» ← «- بيانات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- التحقق من وضع الترخيص، علمًا بأن جميع التراخيص الحالية (3 من أصل 3) سارية.» ← «- التحقق من وضع الترخيص.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 3) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
 
 <!-- review:end log -->
 

@@ -102,6 +102,25 @@ predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respir
 
 ---
 
+<!-- review:begin sa-lt-20261225-epinephrine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Epinephrine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT07089251](https://clinicaltrials.gov/study/NCT07089251) | The Perioperative Outcome of Epinephrine Infusion and Tranexamic Acid in Knee Arthroplasty Surgery | Phase 4 | Recruiting | 80 | King Abdulaziz Medical City, Ministry of National Guard - Health Affairs | 2025-07-15 – 2027-06-24 |
+| [NCT07013071](https://clinicaltrials.gov/study/NCT07013071) | Hemodynamic Effects of Different Vasoconstrictors in Mandibular Exodontia | Phase 4 | Completed | 52 | King Abdulaziz University, Faculty of Dentistry | 2024-02-10 – 2024-05-20 |
+| [NCT05839548](https://clinicaltrials.gov/study/NCT05839548) | Articaine Efficacy and Safety for 3 Years Old Children | Phase 3 | Active Not Recruiting | 200 | Qassim University | 2023-07-01 – 2025-05-31 |
+| [NCT03839134](https://clinicaltrials.gov/study/NCT03839134) | The Effectiveness of Soft Tissue Vibration in Reducing Pain of Local Anesthesia Injection in Adult Dental Patients | N/A | Completed | 166 | Riyadh Elm University | 2019-03-20 – 2019-09-05 |
+| [NCT03880409](https://clinicaltrials.gov/study/NCT03880409) | How Successful is Supplemental Intraseptal Anaesthesia in Patients With Mandibular Teeth Extraction or Irreversible Pulpitis | Phase 1 | Completed | 100 | Taibah University | 2019-02-09 – 2019-09-08 |
+| [NCT03953001](https://clinicaltrials.gov/study/NCT03953001) | Effect of a Vibration System on Pain Reduction During Injection of Local Dental Anaesthesia in Children | N/A | Completed | 51 | imam adbulrahman Bin Faisal University- College of Dentistry | 2018-01-01 – 2018-06-01 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 6، ويُعرض منها في الجدول 6، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-epinephrine-1 -->
+
 ## معلومات السوق في السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. نصوص الاستطباب المعتمدة وأشكال الجرعات غير متوفرة في البيانات.
@@ -127,6 +146,27 @@ predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respir
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-epinephrine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Epinephrine في هذه البيانات: 13، منها مدرج حالياً: 13، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | ADRENALINE | 13 |
+| الشركة المصنّعة | HOSPIRA | 2 |
+| الشركة المصنّعة | Meridian Medical Technologies Inc | 2 |
+| الشركة المصنّعة | AGUETTANT LABORATORIES | 2 |
+| الشركة المصنّعة | MARTINDALE PHARMACEUTICALS LIMITED | 1 |
+| الشركة المصنّعة | TABUK PHARMACEUTICAL MANUFACTURING CO. | 1 |
+| الشركة المصنّعة | بنود أخرى: 5 | 5 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 13 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 13. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-epinephrine-1 -->
 
 ## اعتبارات السلامة
 
@@ -180,6 +220,8 @@ predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respir
 | 2026-11-06 | حُذف: «بعد إلغاء جميع التراخيص» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
 | 2026-12-01 | «جميع التراخيص الـ13 **سارية** (13 ترخيصاً ساري المفعول من أصل 13)، والدواء مسوّق في هذا ال…» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 13) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 6 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

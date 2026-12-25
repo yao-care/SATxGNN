@@ -79,6 +79,26 @@ predicted_indications: ["epiglottis neoplasm", "benign neoplasm of tongue", "tum
 
 ---
 
+<!-- review:begin sa-lt-20261225-bevacizumab-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Bevacizumab تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT02096874](https://clinicaltrials.gov/study/NCT02096874) | Bevacizumab and Peripheral Retinal Changes on Wide Field Angiography in Diabetic Macular Edema | Phase 4 | Completed | 50 | King Khaled Eye Specialist Hospital | 2013-06 – 2015-06 |
+| [NCT00448591](https://clinicaltrials.gov/study/NCT00448591) | A Study of Avastin (Bevacizumab) Plus Taxane-Based Therapy in Patients With Locally Recurrent or Metastatic Breast Cancer. | Phase 3 | Completed | 2296 | Jeddah · Riyadh | 2006-09 – 2013-02 |
+| [NCT01239732](https://clinicaltrials.gov/study/NCT01239732) | A Study of the Addition of Avastin (Bevacizumab) to Carboplatin and Paclitaxel Therapy in Patients With Ovarian Cancer | Phase 3 | Completed | 1021 | Dammam | 2010-12 – 2015-03 |
+| [NCT00700102](https://clinicaltrials.gov/study/NCT00700102) | A Study of Avastin (Bevacizumab) Plus Crossover Fluoropyrimidine-Based Chemotherapy in Patients With Metastatic Colorectal Cancer. | Phase 3 | Completed | 820 | Dammam · Jeddah · Riyadh | 2006-02 – 2013-05 |
+| [NCT00929240](https://clinicaltrials.gov/study/NCT00929240) | A Study of Avastin (Bevacizumab) + Xeloda (Capecitabine)as Maintenance Therapy in Patients With HER2-Negative Metastatic Breast Cancer | Phase 3 | Completed | 287 | Dammam · Jeddah | 2009-07 – 2014-06 |
+| [NCT01976923](https://clinicaltrials.gov/study/NCT01976923) | Pre-Operative Intravitreal Bevacizumab for Tractional Retinal Detachment Secondary to Proliferative Diabetic Retinopathy | Phase 3 | Completed | 224 | King Khaled Eye Specialist Hospital | 2013-11 – 2018-10 |
+| [NCT02919371](https://clinicaltrials.gov/study/NCT02919371) | Combined Alternating Sunitinib and Bevacizumab (Avastin®) in Advanced Renal Cell Carcinoma (CASA) | Phase 1/2 | Unknown | 77 | Oncology Centre, King Faisal Specialist Hospital and Research Centre | 2014-12 – 2021-12 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 7، ويُعرض منها في الجدول 7، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-bevacizumab-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 <!-- licenses:begin -->
@@ -113,6 +133,24 @@ predicted_indications: ["epiglottis neoplasm", "benign neoplasm of tongue", "tum
 | الحماية أثناء التداول | يُرجى الرجوع إلى نشرة العبوة وسياسات المنشأة الصحية بشأن تداول الأدوية البيولوجية المضادة للأورام |
 
 ---
+
+<!-- review:begin sa-lf-20261225-bevacizumab-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Bevacizumab في هذه البيانات: 4، منها مدرج حالياً: 4، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | Bevacizumab | 4 |
+| الشركة المصنّعة | ROCHE DIAGNOSTICS | 2 |
+| الشركة المصنّعة | PFIZER | 1 |
+| الشركة المصنّعة | AMGEN EUROPE B.V. | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 4 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 4. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-bevacizumab-1 -->
 
 ## اعتبارات السلامة
 
@@ -165,6 +203,8 @@ predicted_indications: ["epiglottis neoplasm", "benign neoplasm of tongue", "tum
 | 2026-11-06 | حُذف: «لا يوجد حاليًا ترخيص ساري للدواء في المملكة، وهو ما يزيد صعوبة أي مسار تنظيمي» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-19 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-11-20؛ النسخة السابقة محفوظة في السجل) | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
 | 2026-12-01 | «جميع التراخيص الأربعة سارية المفعول، ويوجد حاليًا ترخيص ساري المفعول للبيفاسيزوماب في المم…» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 4) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 7 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

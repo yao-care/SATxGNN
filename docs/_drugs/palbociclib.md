@@ -85,6 +85,21 @@ description: "Palbociclib: الاستطباب الجديد المتوقع Hypert
 
 ---
 
+<!-- review:begin sa-lt-20261225-palbociclib-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Palbociclib تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT03447132](https://clinicaltrials.gov/study/NCT03447132) | Fulvestrant Versus Fulvestrant Plus Palbociclib in Operable Breast Cancer Responding to Fulvestrant | Phase 3 | Completed | 354 | King Abdul Aziz Medical City-National Guard Health Affairs (NGHA) · Oncology Center- King Fahad Medical City (KFMC) · Oncology Center- King Saud University Medical City (KSUMC) | 2017-12-20 – 2021-07-20 |
+| [NCT05190094](https://clinicaltrials.gov/study/NCT05190094) | Prediction of Treatment Efficacy of the Combination of Palbociclib/(Letrozole or Anastrozole) in First Line Metastatic Women With Luminal, HER2 Negati… | Phase 2 | Recruiting | 80 | King Saud Medical City - KSMC · Medical Oncology Center- King Saud University Medical City (KSUMC) · Medical Oncology Department- King Fahad Medical City (KFMC)، ومواقع أخرى: 1 | 2022-12-20 – 2026-06 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 2، ويُعرض منها في الجدول 2، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-palbociclib-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -114,6 +129,23 @@ description: "Palbociclib: الاستطباب الجديد المتوقع Hypert
 | الحماية عند المناولة | يُرجى الرجوع إلى تحذيرات ومحاذير النشرة الدوائية |
 
 ---
+
+<!-- review:begin sa-lf-20261225-palbociclib-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Palbociclib في هذه البيانات: 5، منها مدرج حالياً: 5، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | PALBOCICLIB | 5 |
+| الشركة المصنّعة | Pfizer Manufacturing Deutschland GmbH | 4 |
+| الشركة المصنّعة | The Arab Pharmaceutical Manufacturing PSC (Sahab) Co Ltd | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 5 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 5. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-palbociclib-1 -->
 
 ## اعتبارات السلامة
 
@@ -172,6 +204,8 @@ description: "Palbociclib: الاستطباب الجديد المتوقع Hypert
 | 2026-11-06 | حُذف: «جميع تراخيص المنتج في السعودية ملغاة» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-06 | حُذف: «وأسباب إلغاء التراخيص» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Ibrance (palbociclib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 5) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 2 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -78,6 +78,23 @@ description: "Articaine: الاستطباب الجديد المتوقع النق
 
 ---
 
+<!-- review:begin sa-lt-20261225-articaine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Articaine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT04236115](https://clinicaltrials.gov/study/NCT04236115) | Comparison of Articaine and Prilocaine for Extraction of Maxillary Teeth | Phase 4 | Completed | 95 | Taibah University | 2017-09-20 – 2018-06-20 |
+| [NCT05839548](https://clinicaltrials.gov/study/NCT05839548) | Articaine Efficacy and Safety for 3 Years Old Children | Phase 3 | Active Not Recruiting | 200 | Qassim University | 2023-07-01 – 2025-05-31 |
+| [NCT06630819](https://clinicaltrials.gov/study/NCT06630819) | Buccal Infiltration of Different Volumes of Articaine for Extraction. | N/A | Recruiting | 114 | Qassim University · College of Dentistry, Qassim University | 2024-11-24 – 2026-05-02 |
+| [NCT03880409](https://clinicaltrials.gov/study/NCT03880409) | How Successful is Supplemental Intraseptal Anaesthesia in Patients With Mandibular Teeth Extraction or Irreversible Pulpitis | Phase 1 | Completed | 100 | Taibah University | 2019-02-09 – 2019-09-08 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-articaine-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -89,6 +106,22 @@ description: "Articaine: الاستطباب الجديد المتوقع النق
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-articaine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Articaine في هذه البيانات: 1، منها مدرج حالياً: 1، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | ARTICAINE,NOREPINEPHRINE BITARTRATE | 1 |
+| الشركة المصنّعة | NOVOCOL | 1 |
+| نوع التركيبة | مستحضر مركّب | 1 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 1. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-articaine-1 -->
 
 ## اعتبارات السلامة
 
@@ -133,6 +166,8 @@ description: "Articaine: الاستطباب الجديد المتوقع النق
 |------|------|------|------|
 | 2026-11-06 | حُذف: «الترخيص المحلي الوحيد ملغى» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL1200819 (articaine hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1200819) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 1) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

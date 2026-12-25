@@ -96,6 +96,23 @@ predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder w
 
 ---
 
+<!-- review:begin sa-lt-20261225-mycophenolate_mofetil-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Mycophenolate Mofetil تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT03112603](https://clinicaltrials.gov/study/NCT03112603) | A Study of Ruxolitinib vs Best Available Therapy (BAT) in Patients With Steroid-refractory Chronic Graft vs. Host Disease (GvHD) After Bone Marrow Tra… | Phase 3 | Completed | 330 | Novartis Investigative Site | 2017-06-29 – 2022-12-15 |
+| [NCT01829295](https://clinicaltrials.gov/study/NCT01829295) | Methotrexate and Mycophenolate Mofetil for UVEITIS | Phase 3 | Completed | 216 | King Khaled Eye Specialist Hospital | 2013-08 – 2018-08-09 |
+| [NCT00531635](https://clinicaltrials.gov/study/NCT00531635) | Induction of Mixed Hemopoietic Chimerism in Patients Using Fludarabine, Low Dose TBI, PBSC Infusion and Post Transplant in Immunosuppression w/CSA & M… | Phase 1 | Unknown | 350 | KFSH&RC | 2002-07 – 2012-06 |
+| [NCT01850108](https://clinicaltrials.gov/study/NCT01850108) | Non-Myeloablative Conditioning and Bone Marrow Transplantation | N/A | Completed | 70 | King Abdulaziz Medical City · King Faisal Specialist Hospital | 2013-05-08 – 2025-03-10 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-mycophenolate_mofetil-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. بيانات الشكل الدوائي ونص الاستطباب غير متوفرة في السجلات.
@@ -121,6 +138,27 @@ predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder w
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-mycophenolate_mofetil-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Mycophenolate Mofetil في هذه البيانات: 11، منها مدرج حالياً: 11، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | MYCOPHENOLATE MOFETIL | 11 |
+| الشركة المصنّعة | Delpharm Milano S.r.l | 3 |
+| الشركة المصنّعة | APOTEX RESEARCH PRIVATE LIMITED | 2 |
+| الشركة المصنّعة | INTAS PHARMACEUTICALS LIMITED | 2 |
+| الشركة المصنّعة | APM | 1 |
+| الشركة المصنّعة | TABUK PHARMACEUTICAL MANUFACTURING CO. | 1 |
+| الشركة المصنّعة | بنود أخرى: 2 | 2 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 11 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 11. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-mycophenolate_mofetil-1 -->
 
 ## اعتبارات السلامة
 
@@ -173,6 +211,8 @@ predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder w
 | 2026-11-19 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-11-20؛ النسخة السابقة محفوظة في السجل) | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
 | 2026-12-01 | «جميع التراخيص الـ11 المسجلة سارية (11 ترخيصًا صالحًا من أصل 11)، والدواء مسوّق في هذا البل…» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- التراخيص المحلية سارية (11 ترخيصًا صالحًا من أصل 11)، لكن بيانات» ← «- بيانات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 11) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

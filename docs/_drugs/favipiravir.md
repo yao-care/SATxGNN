@@ -89,6 +89,21 @@ description: "Favipiravir: الاستطباب الجديد المتوقع Acquir
 
 ---
 
+<!-- review:begin sa-lt-20261225-favipiravir-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Favipiravir تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT04464408](https://clinicaltrials.gov/study/NCT04464408) | Favipiravir Therapy in Adults With Mild COVID-19 | Phase 2/3 | Completed | 231 | King Fahad Hospital - Madinah · Primary Health Care-Safiyah · Prince Mohammed Bin Abdul Aziz Hospital - Al Madinah، ومواقع أخرى: 4 | 2020-07-23 – 2021-08-04 |
+| [NCT04392973](https://clinicaltrials.gov/study/NCT04392973) | FAvipiravir and HydroxyChloroquine Combination Therapy | N/A | Completed | 268 | King Abdulaziz Hospital - Al Ahsa · AlMadina General Hospital · Al-Qatif Central Hospital، ومواقع أخرى: 5 | 2020-05-21 – 2021-04-26 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 2، ويُعرض منها في الجدول 2، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-favipiravir-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -100,6 +115,22 @@ description: "Favipiravir: الاستطباب الجديد المتوقع Acquir
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-favipiravir-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Favipiravir في هذه البيانات: 1، منها مدرج حالياً: 1، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | FAVIPIRAVIR | 1 |
+| الشركة المصنّعة | TABUK PHARMACEUTICAL MANUFACTURING CO. | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 1 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 1. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-favipiravir-1 -->
 
 ## اعتبارات السلامة
 
@@ -137,6 +168,8 @@ description: "Favipiravir: الاستطباب الجديد المتوقع Acquir
 | 2026-11-06 | حُذف: «كما أن جميع تراخيص الدواء في السعودية ملغاة» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-12 | التنبؤ الرئيسي بانتظار إعادة التقييم | بانتظار إعادة التقييم ← أُعيد تقييمه (انظر نتيجة إعادة التقييم) | [SATxGNN – المنهجية: تصنيف مستوى الأدلة L1–L5](https://satxgnn.yao.care/methodology/) |
 | 2026-11-12 | نتيجة إعادة تقييم التنبؤ الرئيسي (Acquired hemophagocytic lymphohistiocytosis associated with malignant disease) | إعادة التقييم: خفض، مستوى الأدلة L4 ← L5؛ مستوى الدليل: «مستوى الدليل / L4 (دليل غير مباشر من دراسات آلية/مراجعات؛ دون تجارب سريرية)» ← «مستوى الدليل / L5 (تنبؤ نموذجي فقط؛ الأدلة المتاحة تخص المتلازمة البلعمية المرتبطة بالعدوى لا بالأورام)» | [PubMed：Successful treatment of severe fever with thrombocytopenia syndrome associated with hemophagocytic lymphohistiocytosis by preemptively using favipiravir（PMID 40584709）](https://pubmed.ncbi.nlm.nih.gov/40584709/)؛ [PubMed：Pathophysiology of severe fever with thrombocytopenia syndrome and development of specific antiviral therapy（PMID 30098914）](https://pubmed.ncbi.nlm.nih.gov/30098914/) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 1) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 2 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

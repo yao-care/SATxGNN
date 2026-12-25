@@ -84,6 +84,24 @@ predicted_indications: ["pulmonary blastoma", "primary pulmonary lymphoma", "wel
 
 ---
 
+<!-- review:begin sa-lt-20261225-methotrexate-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Methotrexate تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | King Faisal Specialist Hospital and Research Centre | 2017-08-08 – 2034-09-30 |
+| [NCT03112603](https://clinicaltrials.gov/study/NCT03112603) | A Study of Ruxolitinib vs Best Available Therapy (BAT) in Patients With Steroid-refractory Chronic Graft vs. Host Disease (GvHD) After Bone Marrow Tra… | Phase 3 | Completed | 330 | Novartis Investigative Site | 2017-06-29 – 2022-12-15 |
+| [NCT04314219](https://clinicaltrials.gov/study/NCT04314219) | Comparing Post-Transplant Cyclophosphamide As GVHD Prophylaxis to Standard of Care for Acute Leukemia Patients | Phase 3 | Recruiting | 264 | King Faisal Specialist Hospital & Research Center | 2021-08-15 – 2026-12 |
+| [NCT01829295](https://clinicaltrials.gov/study/NCT01829295) | Methotrexate and Mycophenolate Mofetil for UVEITIS | Phase 3 | Completed | 216 | King Khaled Eye Specialist Hospital | 2013-08 – 2018-08-09 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | King Fahad Medical City | 2015-02-16 – 2024-06-28 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 5، ويُعرض منها في الجدول 5، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-methotrexate-1 -->
+
 ## معلومات السوق في السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. نص الاستطباب المعتمد والشكل الصيدلاني غير متوفرين في البيانات. أبرز التراخيص:
@@ -125,6 +143,27 @@ predicted_indications: ["pulmonary blastoma", "primary pulmonary lymphoma", "wel
 يُرجى الرجوع إلى تحذيرات ونشرة العبوة لمزيد من التفاصيل.
 
 ---
+
+<!-- review:begin sa-lf-20261225-methotrexate-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Methotrexate في هذه البيانات: 18، منها مدرج حالياً: 18، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | METHOTREXATE | 18 |
+| الشركة المصنّعة | Fareva Unterach GmbH | 3 |
+| الشركة المصنّعة | SANOFI WINTHROP INDUSTRIE | 3 |
+| الشركة المصنّعة | WYETH | 3 |
+| الشركة المصنّعة | HOSPIRA AUSTRALIA | 2 |
+| الشركة المصنّعة | Cipla Limited | 1 |
+| الشركة المصنّعة | بنود أخرى: 6 | 6 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 18 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 18. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-methotrexate-1 -->
 
 ## اعتبارات السلامة
 
@@ -173,6 +212,8 @@ predicted_indications: ["pulmonary blastoma", "primary pulmonary lymphoma", "wel
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
 | 2026-12-01 | «جميع التراخيص الـ18 **سارية** (18 ترخيصًا ساريًا من أصل 18)، والدواء مسوّق.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- جميع التراخيص السعودية سارية (18 من 18)، وبيانات» ← «- بيانات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 18) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 5 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

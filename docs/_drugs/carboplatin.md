@@ -76,6 +76,31 @@ description: "Carboplatin: الاستطباب الجديد المتوقع سرط
 
 ---
 
+<!-- review:begin sa-lt-20261225-carboplatin-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Carboplatin تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | King Faisal Specialist Hospital and Research Center ( Site 5400) | 2025-06-30 – 2034-12-29 |
+| [NCT03067181](https://clinicaltrials.gov/study/NCT03067181) | Active Surveillance, Bleomycin, Etoposide, Carboplatin or Cisplatin in Treating Pediatric and Adult Patients With Germ Cell Tumors | Phase 3 | Recruiting | 1780 | King Faisal Specialist Hospital and Research Centre | 2017-05-25 – 2027-06-30 |
+| [NCT01239732](https://clinicaltrials.gov/study/NCT01239732) | A Study of the Addition of Avastin (Bevacizumab) to Carboplatin and Paclitaxel Therapy in Patients With Ovarian Cancer | Phase 3 | Completed | 1021 | Dammam | 2010-12 – 2015-03 |
+| [NCT06561386](https://clinicaltrials.gov/study/NCT06561386) | A Study to Compare the Efficacy of Nivolumab and Relatlimab Plus Chemotherapy vs Pembrolizumab Plus Chemotherapy for Stage IV/Recurrent Non-squamous N… | Phase 3 | Recruiting | 1000 | King Fahad Specialist Hospital - Dammam · King Faisal Specialist Hospital · King Abdulaziz Medical City - National Guard Hospital | 2024-10-07 – 2032-08-04 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT01414608](https://clinicaltrials.gov/study/NCT01414608) | Cisplatin and Radiation Therapy With or Without Carboplatin and Paclitaxel in Patients With Locally Advanced Cervical Cancer | Phase 3 | Completed | 926 | King Faisal Specialist Hospital and Research Centre | 2012-01-09 – 2021-07-09 |
+| [NCT06875310](https://clinicaltrials.gov/study/NCT06875310) | A Study of Adagrasib Plus Pembrolizumab Plus Chemotherapy vs. Placebo Plus Pembrolizumab Plus Chemotherapy in Participants With Previously Untreated N… | Phase 3 | Recruiting | 630 | King Faisal Specialist Hospital · King Abdulaziz Medical City - National Guard Hospital · King Faisal Specialist Hospital and Research Center | 2025-04-24 – 2032-04-30 |
+| [NCT03533582](https://clinicaltrials.gov/study/NCT03533582) | Cisplatin and Combination Chemotherapy in Treating Children and Young Adults With Hepatoblastoma or Liver Cancer After Surgery | Phase 3 | Active Not Recruiting | 537 | King Faisal Specialist Hospital and Research Centre | 2018-05-24 – 2027-03-31 |
+| [NCT02176967](https://clinicaltrials.gov/study/NCT02176967) | Response and Biology-Based Risk Factor-Guided Therapy in Treating Younger Patients With Non-high Risk Neuroblastoma | Phase 3 | Active Not Recruiting | 391 | King Faisal Specialist Hospital and Research Centre | 2014-08-08 – 2027-10-06 |
+| [NCT01964391](https://clinicaltrials.gov/study/NCT01964391) | A Study of Participant Satisfaction and Safety With Subcutaneously Administered Trastuzumab (Herceptin) in Participants With Human Epidermal Growth Fa… | Phase 3 | Completed | 174 | International Medical Center (IMC) · King Khaled Uni Hospital; Oncology | 2014-02-21 – 2018-11-25 |
+| [NCT06667076](https://clinicaltrials.gov/study/NCT06667076) | A Study of Amivantamab in Combination With Lazertinib, or Amivantamab in Combination With Platinum-Based Chemotherapy, for Common Epidermal Growth Fac… | Phase 2 | Recruiting | 480 | King Saud University Medical City · King Faisal Specialist Hospital & Research Center · King Abdulaziz Medical City | 2024-12-16 – 2030-12-26 |
+| [NCT04322318](https://clinicaltrials.gov/study/NCT04322318) | A Study of Combination Chemotherapy for Patients With Newly Diagnosed DAWT and Relapsed FHWT | Phase 2 | Recruiting | 256 | King Faisal Specialist Hospital and Research Centre | 2020-10-19 – 2027-07-01 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 13، ويُعرض منها في الجدول 12، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-carboplatin-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -105,6 +130,26 @@ description: "Carboplatin: الاستطباب الجديد المتوقع سرط
 يُرجى الرجوع إلى تحذيرات النشرة الدوائية واحتياطاتها للتفاصيل.
 
 ---
+
+<!-- review:begin sa-lf-20261225-carboplatin-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Carboplatin في هذه البيانات: 6، منها مدرج حالياً: 6، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | CARBOPLATIN | 6 |
+| الشركة المصنّعة | INTAS PHARMACEUTICALS LIMITED | 2 |
+| الشركة المصنّعة | EMIC UNITED PHARMACEUTICALS | 1 |
+| الشركة المصنّعة | Fareva Unterach GmbH | 1 |
+| الشركة المصنّعة | THYMOORGAN PHARMAZIE GMBH | 1 |
+| الشركة المصنّعة | HOSPIRA AUSTRALIA | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 6 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 6. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-carboplatin-1 -->
 
 ## اعتبارات السلامة
 
@@ -136,11 +181,13 @@ description: "Carboplatin: الاستطباب الجديد المتوقع سرط
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-19 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-11-20؛ النسخة السابقة محفوظة في السجل) | [DailyMed: Kyxata (carboplatin) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f91c48da-68d1-4aa7-89b8-d84a3e8b629b) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 6) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 12 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

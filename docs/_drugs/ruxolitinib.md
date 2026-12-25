@@ -78,6 +78,22 @@ description: "Ruxolitinib: الاستطباب الجديد المتوقع Uterin
 
 ---
 
+<!-- review:begin sa-lt-20261225-ruxolitinib-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Ruxolitinib تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT01493414](https://clinicaltrials.gov/study/NCT01493414) | INC424 for Patients With Primary Myelofibrosis, Post Polycythemia Myelofibrosis or Post-essential Thrombocythemia Myelofibrosis. | Phase 3 | Completed | 2233 | Novartis Investigative Site | 2011-08-16 – 2017-01-26 |
+| [NCT03112603](https://clinicaltrials.gov/study/NCT03112603) | A Study of Ruxolitinib vs Best Available Therapy (BAT) in Patients With Steroid-refractory Chronic Graft vs. Host Disease (GvHD) After Bone Marrow Tra… | Phase 3 | Completed | 330 | Novartis Investigative Site | 2017-06-29 – 2022-12-15 |
+| [NCT02913261](https://clinicaltrials.gov/study/NCT02913261) | Safety and Efficacy of Ruxolitinib Versus Best Available Therapy in Patients With Corticosteroid-refractory Acute Graft vs. Host Disease After Allogen… | Phase 3 | Completed | 310 | Novartis Investigative Site | 2017-03-10 – 2021-04-23 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 3، ويُعرض منها في الجدول 3، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-ruxolitinib-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 <!-- licenses:begin -->
@@ -106,6 +122,23 @@ description: "Ruxolitinib: الاستطباب الجديد المتوقع Uterin
 | الحماية أثناء التداول | يُرجى الرجوع إلى نشرة العبوة وسياسة المنشأة بشأن التعامل مع الأدوية الخطرة |
 
 ---
+
+<!-- review:begin sa-lf-20261225-ruxolitinib-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Ruxolitinib في هذه البيانات: 4، منها مدرج حالياً: 4، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | RUXOLITINIB | 4 |
+| الشركة المصنّعة | NOVARTIS | 3 |
+| الشركة المصنّعة | The Arab Pharmaceutical Manufacturing PSC (Sahab) Co Ltd | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 4 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 4. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-ruxolitinib-1 -->
 
 ## اعتبارات السلامة
 
@@ -156,6 +189,8 @@ description: "Ruxolitinib: الاستطباب الجديد المتوقع Uterin
 | 2026-11-06 | حُذف: «لا يوجد حالياً ترخيص ساري للدواء في السعودية» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-06 | حُذف: «تحديد وضع التراخيص الملغاة، ومعرفة إمكانية إعادة التسجيل أو الاستيراد الاستثنائي» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 4) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 3 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

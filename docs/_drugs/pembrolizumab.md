@@ -84,6 +84,24 @@ description: "Pembrolizumab: الاستطباب الجديد المتوقع تل
 
 ---
 
+<!-- review:begin sa-lt-20261225-pembrolizumab-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Pembrolizumab تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | King Faisal Specialist Hospital and Research Center ( Site 5400) | 2025-06-30 – 2034-12-29 |
+| [NCT06561386](https://clinicaltrials.gov/study/NCT06561386) | A Study to Compare the Efficacy of Nivolumab and Relatlimab Plus Chemotherapy vs Pembrolizumab Plus Chemotherapy for Stage IV/Recurrent Non-squamous N… | Phase 3 | Recruiting | 1000 | King Fahad Specialist Hospital - Dammam · King Faisal Specialist Hospital · King Abdulaziz Medical City - National Guard Hospital | 2024-10-07 – 2032-08-04 |
+| [NCT06758401](https://clinicaltrials.gov/study/NCT06758401) | This is a Study to Learn About How the Combination of the Study Medicines Sigvotatug Vedotin Plus Pembrolizumab Works in People With Non-small Cell Lu… | Phase 3 | Recruiting | 714 | King Saud University Medical City · King Faisal Specialist Hospital and Research Center | 2025-07-23 – 2029-03-01 |
+| [NCT06875310](https://clinicaltrials.gov/study/NCT06875310) | A Study of Adagrasib Plus Pembrolizumab Plus Chemotherapy vs. Placebo Plus Pembrolizumab Plus Chemotherapy in Participants With Previously Untreated N… | Phase 3 | Recruiting | 630 | King Faisal Specialist Hospital · King Abdulaziz Medical City - National Guard Hospital · King Faisal Specialist Hospital and Research Center | 2025-04-24 – 2032-04-30 |
+| [NCT03137771](https://clinicaltrials.gov/study/NCT03137771) | Maintenance Chemotherapy With or Without Local Consolidative Therapy in Treating Patients With Stage IV Non-small Cell Lung Cancer | Phase 2 | Active Not Recruiting | 218 | King Faisal Specialist Hospital and Research Centre | 2017-04-07 – 2028-12 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 5، ويُعرض منها في الجدول 5، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-pembrolizumab-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -109,6 +127,22 @@ description: "Pembrolizumab: الاستطباب الجديد المتوقع تل
 | الحماية أثناء التداول | يُرجى الرجوع إلى تعليمات المنشأة وإلى النشرة الدوائية |
 
 ---
+
+<!-- review:begin sa-lf-20261225-pembrolizumab-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Pembrolizumab في هذه البيانات: 1، منها مدرج حالياً: 1، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | PEMBROLIZUMAB | 1 |
+| الشركة المصنّعة | MSD INTERNATIONAL GMBH T/A MSD | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 1 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 1. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-pembrolizumab-1 -->
 
 ## اعتبارات السلامة
 
@@ -155,6 +189,8 @@ description: "Pembrolizumab: الاستطباب الجديد المتوقع تل
 |------|------|------|------|
 | 2026-10-31 | حُذف: «يوجد ترخيص واحد فقط وهو ملغى، ولا يوجد حالياً أي ترخيص ساري» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-06 | حُذف: «الترخيص الوحيد في السعودية ملغى» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 1) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 5 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

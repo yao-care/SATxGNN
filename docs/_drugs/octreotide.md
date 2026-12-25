@@ -86,6 +86,21 @@ predicted_indications: ["vulvar inverted follicular keratosis", "seborrheic kera
 
 ---
 
+<!-- review:begin sa-lt-20261225-octreotide-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Octreotide تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT06974344](https://clinicaltrials.gov/study/NCT06974344) | Octreotide vs. Splenic Artery Ligation for Portal Flow Modulation in Living Donor Liver Transplants (SCALOP Trial) | Phase 4 | Not Yet Recruiting | 80 | Organ Transplant Center of Excellence, King Faisal Specialist Hospital and Research Center | 2025-06-01 – 2030-09-01 |
+| [NCT01137682](https://clinicaltrials.gov/study/NCT01137682) | Efficacy and Safety of Pasireotide Long Acting Release (LAR) Versus Octreotide LAR or Lanreotide Autogel (ATG) in Patients With Inadequately Controlle… | Phase 3 | Completed | 198 | Novartis Investigative Site | 2010-07-19 – 2017-02-28 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 2، ويُعرض منها في الجدول 2، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-octreotide-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. نص الاستطباب المعتمد وشكل الجرعة غير متوفرين في البيانات المجمعة.
@@ -117,6 +132,25 @@ predicted_indications: ["vulvar inverted follicular keratosis", "seborrheic kera
 لا ينطبق هذا القسم على أوكترريوتايد؛ فهو ليس دواءً مضادًا للأورام بالمعنى السام للخلايا، بل نظير هرموني يُستخدم في السيطرة على أعراض الأورام الصماوية العصبية.
 
 ---
+
+<!-- review:begin sa-lf-20261225-octreotide-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Octreotide في هذه البيانات: 7، منها مدرج حالياً: 7، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | OCTREOTIDE ACETATE | 7 |
+| الشركة المصنّعة | NOVARTIS | 3 |
+| الشركة المصنّعة | SANDOZ | 2 |
+| الشركة المصنّعة | PHARMATHEN INTERNATIONAL | 1 |
+| الشركة المصنّعة | GP PHARM SA | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 7 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 7. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-octreotide-1 -->
 
 ## اعتبارات السلامة
 
@@ -167,6 +201,8 @@ predicted_indications: ["vulvar inverted follicular keratosis", "seborrheic kera
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Sandostatin (octreotide acetate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e2c9856-1836-49f0-9472-4dbeeb408f39) |
 | 2026-12-01 | «جميع التراخيص السبعة **سارية**.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «، علمًا أن جميع التراخيص السبعة في السعودية سارية.» ← «.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 7) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 2 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

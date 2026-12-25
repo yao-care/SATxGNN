@@ -91,6 +91,24 @@ description: "Atorvastatin: الاستطباب الجديد المتوقع عد�
 | [36549898](https://pubmed.ncbi.nlm.nih.gov/36549898/) | 2023 | دراسة سريرية | HIV Medicine | العلاقة بين تركيز أتورفاستاتين وفيتامين D ونتائج الدهون لدى مصابين مكبوتي الفيروس |
 | [41774493](https://pubmed.ncbi.nlm.nih.gov/41774493/) | 2026 | دراسة ما قبل سريرية | JCI Insight | في نموذجين فأريين خفّف أتورفاستاتين التليف والخلل القلبي الناتج عن الفيروس والعلاج المضاد له عبر حجب إشارة TGF-β1 الصفيحية |
 
+<!-- review:begin sa-lt-20261225-atorvastatin-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Atorvastatin تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT00407537](https://clinicaltrials.gov/study/NCT00407537) | Caduet vs Usual Care in Subjects With Hypertension and Additional Risk Factors | Phase 4 | Completed | 1531 | Pfizer Investigational Site | 2007-03 – 2009-10 |
+| [NCT00143234](https://clinicaltrials.gov/study/NCT00143234) | Amlodipine/Atorvastatin Combination to Reduce the Health Risk of High Blood Pressure and High Cholesterol Levels | Phase 3 | Completed | 1825 | Pfizer Investigational Site | 2004-05 – 2005-07 |
+| [NCT07586540](https://clinicaltrials.gov/study/NCT07586540) | Alirocumab for Stabilisation of Symptomatic Vulnerable Carotid Plaque | Phase 3 | Recruiting | 280 | King Khalid University · King Abdulaziz Medical City · King Abdullah Medical City | 2026-01-06 – 2030-09 |
+| [NCT02029573](https://clinicaltrials.gov/study/NCT02029573) | Efficacy and Safety of Atorvastatin in Combination With Radiotherapy and Temozolomide in Glioblastoma | Phase 2 | Completed | 36 | King Fahad Medical City | 2014-01-01 – 2016-12-31 |
+| [NCT05679102](https://clinicaltrials.gov/study/NCT05679102) | Atorvastatin as an Antihypertensive Agent | N/A | Completed | 120 | Shaqra University | 2022-12-20 – 2023-01-04 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 5، ويُعرض منها في الجدول 5، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-atorvastatin-1 -->
+
 ## معلومات السوق في السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. وقد تكون القائمة المعروضة هنا جزئية. نص الاستطباب المعتمد غير مسجل في البيانات المحلية.
@@ -115,6 +133,27 @@ description: "Atorvastatin: الاستطباب الجديد المتوقع عد�
 تتضمن البيانات جزءاً فقط من التراخيص؛ قد تكون القائمة غير مكتملة.
 
 <!-- licenses:end -->
+
+<!-- review:begin sa-lf-20261225-atorvastatin-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Atorvastatin في هذه البيانات: 19، منها مدرج حالياً: 19، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | ATORVASTATIN CALCIUM | 19 |
+| الشركة المصنّعة | SPIMACO | 3 |
+| الشركة المصنّعة | APOTEX INC. (SIGNET SITE) | 2 |
+| الشركة المصنّعة | SAJA-SAUDI ARABIAN JAPANESE PHARMACEUTICAL CO | 2 |
+| الشركة المصنّعة | JAMJOOM PHARMACEUTICALS COMPANY | 2 |
+| الشركة المصنّعة | Sun Pharmaceutical Industries Limited | 2 |
+| الشركة المصنّعة | بنود أخرى: 8 | 8 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 19 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 19. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-atorvastatin-1 -->
 
 ## اعتبارات السلامة
 
@@ -145,6 +184,8 @@ description: "Atorvastatin: الاستطباب الجديد المتوقع عد�
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-12-01 | «حالة السوق: مسوّق، وجميع التراخيص المسجلة سارية وعددها 19.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 19) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 5 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

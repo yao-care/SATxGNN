@@ -81,6 +81,20 @@ predicted_indications: ["HIV infectious disease", "multiple endocrine neoplasia"
 
 ---
 
+<!-- review:begin sa-lt-20261225-fulvestrant-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Fulvestrant تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT03447132](https://clinicaltrials.gov/study/NCT03447132) | Fulvestrant Versus Fulvestrant Plus Palbociclib in Operable Breast Cancer Responding to Fulvestrant | Phase 3 | Completed | 354 | King Abdul Aziz Medical City-National Guard Health Affairs (NGHA) · Oncology Center- King Fahad Medical City (KFMC) · Oncology Center- King Saud University Medical City (KSUMC) | 2017-12-20 – 2021-07-20 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 1، ويُعرض منها في الجدول 1، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-fulvestrant-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -109,6 +123,25 @@ predicted_indications: ["HIV infectious disease", "multiple endocrine neoplasia"
 | الحماية أثناء التداول | يُرجى الرجوع إلى تحذيرات ونشرة الدواء |
 
 ---
+
+<!-- review:begin sa-lf-20261225-fulvestrant-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Fulvestrant في هذه البيانات: 4، منها مدرج حالياً: 4، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | FULVESTRANT | 4 |
+| الشركة المصنّعة | Dr. Reddy’s Laboratories Ltd. Formulation Unit VII | 1 |
+| الشركة المصنّعة | Fareva Unterach GmbH | 1 |
+| الشركة المصنّعة | Chia Tai Tianqing Pharmaceutical Group Co., Ltd (CTTQ) | 1 |
+| الشركة المصنّعة | Laboratories Farmalan SA | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 4 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 4. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-fulvestrant-1 -->
 
 ## اعتبارات السلامة
 
@@ -151,6 +184,8 @@ predicted_indications: ["HIV infectious disease", "multiple endocrine neoplasia"
 |------|------|------|------|
 | 2026-11-06 | حُذف: «والاستطباب الأصلي نفسه غير موثّق في تراخيص السعودية الملغاة، ما يعني عدم وجود منتج مسوّق حاليًا» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 4) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 1 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

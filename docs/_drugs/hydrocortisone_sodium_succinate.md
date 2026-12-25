@@ -86,6 +86,25 @@ description: "Hydrocortisone Sodium Succinate: الاستطباب الجديد �
 
 معظم هذه المنشورات قديمة وبلا ملخصات متاحة، وبعضها غير مصنّف من حيث نوع الدراسة. لذلك تبقى قيمتها كدليل محدودة.
 
+<!-- review:begin sa-lt-20261225-hydrocortisone_sodium_succinate-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Hydrocortisone Sodium Succinate تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT01448109](https://clinicaltrials.gov/study/NCT01448109) | ADjunctive coRticosteroid trEatment iN criticAlly ilL Patients With Septic Shock | Phase 4 | Completed | 3800 | King Abdulaziz Medical City · King Khalid University Hospital, King Saud University · King Fahad Medical City | 2012-06-13 – 2017-11-20 |
+| [NCT02735707](https://clinicaltrials.gov/study/NCT02735707) | Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia | Phase 3 | Recruiting | 20000 | King Abdulaziz Medical City | 2016-04-11 – 2029-02 |
+| [NCT03401398](https://clinicaltrials.gov/study/NCT03401398) | Stress Hydrocortisone In Pediatric Septic Shock | Phase 3 | Active Not Recruiting | 500 | King Abdullah Specialist Children's Hospital | 2019-03-11 – 2026-12-31 |
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | King Faisal Specialist Hospital and Research Centre | 2017-08-08 – 2034-09-30 |
+| [NCT04469686](https://clinicaltrials.gov/study/NCT04469686) | Phase 3 Study to Evaluate the Safety and Efficacy of Hydrocortisone Acetate Suppositories | Phase 3 | Completed | 200 | National Guard Hospital Jeddah · King Abdulaziz University Hospital · Prince Sultan Military Medical City، ومواقع أخرى: 3 | 2020-12-10 – 2024-09-19 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | King Fahad Medical City | 2015-02-16 – 2024-06-28 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 6، ويُعرض منها في الجدول 6، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-hydrocortisone_sodium_succinate-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 <!-- licenses:begin -->
@@ -103,6 +122,29 @@ description: "Hydrocortisone Sodium Succinate: الاستطباب الجديد �
 <!-- licenses:end -->
 
 الدواء مسوّق في المملكة، وجميع التراخيص المسجلة له سارية حسب البيانات المتاحة. وتشمل المنتجات المرخّصة أشكالاً حقنية وموضعية وأقراصاً من شركات مصنّعة متعددة.
+
+<!-- review:begin sa-lf-20261225-hydrocortisone_sodium_succinate-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Hydrocortisone Sodium Succinate في هذه البيانات: 13، منها مدرج حالياً: 13، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | HYDROCORTISONE SODIUM SUCCINATE | 6 |
+| المادة الفعالة (كما وردت لدى SFDA) | HYDROCORTISONE | 6 |
+| المادة الفعالة (كما وردت لدى SFDA) | HYDROCORTISONE ACETATE | 1 |
+| الشركة المصنّعة | TABUK PHARMACEUTICAL MANUFACTURING CO. | 2 |
+| الشركة المصنّعة | Pfizer Manufacturing Belgium N.V. | 2 |
+| الشركة المصنّعة | GALDERMA | 2 |
+| الشركة المصنّعة | EIPICO | 1 |
+| الشركة المصنّعة | HIKMA ITALIA SPA | 1 |
+| الشركة المصنّعة | بنود أخرى: 5 | 5 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 13 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 13. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-hydrocortisone_sodium_succinate-1 -->
 
 ## اعتبارات السلامة
 
@@ -127,11 +169,13 @@ description: "Hydrocortisone Sodium Succinate: الاستطباب الجديد �
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Khindivi (hydrocortisone) prescribing information, Eton Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1ef80500-8386-40ee-b608-516cd687b376) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 13) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 6 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

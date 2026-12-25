@@ -110,6 +110,31 @@ predicted_indications: ["familial visceral myopathy", "intestinal obstruction", 
 
 ---
 
+<!-- review:begin sa-lf-20261225-serine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Serine في هذه البيانات: 11، منها مدرج حالياً: 11، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | TYROSINE,SERINE,PROLINE,GLUTAMIC ACID,ASPARTIC ACID,GLYCINE,ALANINE,ARGININE,TRYPTOPHAN,THREONINE,PHENYLALANINE,METHIONINE,LYSINE,LEUCINE,ISOLEUCINE5,VALINE,HISTIDINE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | TYROSINE,SERINE,GLUTAMIC ACID,ACETYLCYSTEINE,ASPARTIC ACID,PROLINE,ALANINE,HISTIDINE,VALINE,TRYPTOPHAN,THREONINE,PHENYLALANINE,METHIONINE,LYSINE,LEUCINE,ISOLEUCINE5,ARGININE,GLYCINE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | GLUCOSE,OLIVE OIL,SOYA OIL,ALANINE,ARGININE,LYSINE,LEUCINE,PHENYLALANINE,GLYCINE,VALINE,PROLINE,GLUTAMIC ACID,THREONINE,ISOLEUCINE5,METHIONINE,SERINE,HISTIDINE,ASPARTIC ACID,TRYPTOPHAN,TYROSINE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | GLUCOSE,OLIVE OIL,SOYA OIL,ALANINE,SODIUM GLYCEROPHOSPHATE,ARGININE,LYSINE,GLYCINE,PHENYLALANINE,POTASSIUM CHLORIDE,VALINE,HISTIDINE,PROLINE,GLUTAMIC ACID,ISOLEUCINE5,METHIONINE,THREONINE,SODIUM ACETATE,SERINE,ASPARTIC ACID,MAGNESIUM CHLORIDE,TRYPTOPHAN, CALCIUM CHLORIDE,TYROSINE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | OLIVE OIL,SOYA OIL,ALANINE,ARGININE,ASPARTIC ACID,GLUTAMIC ACID,GLYCINE,HISTIDINE,ISOLEUCINE5,LEUCINE,METHIONINE,PHENYLALANINE,PROLINE,SERINE,THREONINE,TRYPTOPHAN,TYROSINE,VALINE,SODIUM ACETATE,SODIUM GLYCEROPHOSPHATE,POTASSIUM CHLORIDE,MAGNESIUM CHLORIDE, CALCIUM CHLORIDE,GLUCOSE,LYSINE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | OLIVE OIL,SOYA OIL,ALANINE,ARGININE,ASPARTIC ACID,GLUTAMIC ACID,GLYCINE,HISTIDINE,ISOLEUCINE5,LEUCINE,LYSINE,METHIONINE,PHENYLALANINE,PROLINE,SERINE,THREONINE,TRYPTOPHAN,TYROSINE,VALINE,GLUCOSE,SODIUM ACETATE,SODIUM GLYCEROPHOSPHATE,POTASSIUM CHLORIDE,MAGNESIUM CHLORIDE, CALCIUM CHLORIDE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | بنود أخرى: 5 | 5 |
+| الشركة المصنّعة | Baxalta Belgium Manufacturing SA | 6 |
+| الشركة المصنّعة | B. BRAUN | 2 |
+| الشركة المصنّعة | FRESENIUS KABI | 2 |
+| الشركة المصنّعة | Baxalta manufacturing Sarl | 1 |
+| نوع التركيبة | مستحضر مركّب | 11 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 11. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-serine-1 -->
+
 ## اعتبارات السلامة
 
 **الموانع حسب قاعدة المعرفة** (من علاقات الرسم المعرفي وليس من نشرة الدواء):
@@ -162,6 +187,7 @@ predicted_indications: ["familial visceral myopathy", "intestinal obstruction", 
 | 2026-11-24 | «إعادة تقييم مدى توافق طرق الإعطاء، فالمنتجات المسجلة سابقًا كلها محاليل وريدية.» ← «إعادة تقييم مدى توافق طرق الإعطاء، فالمنتجات المسجلة كلها مستحضرات تسريب وريدي.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «يوجد 11 ترخيصًا ساريًا من أصل 11، والدواء مسوّق في هذا البلد.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- التراخيص المحلية سارية (11 من 11)، والمؤشرات» ← «- المؤشرات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 11) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
 
 <!-- review:end log -->
 

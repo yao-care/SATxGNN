@@ -75,6 +75,26 @@ description: "Colecalciferol: الاستطباب الجديد المتوقع خ�
 
 لا توجد حالياً منشورات ذات صلة.
 
+<!-- review:begin sa-lt-20261225-colecalciferol-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Colecalciferol تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT03035084](https://clinicaltrials.gov/study/NCT03035084) | Is Vitamin D2 Treatment-associated Decrease in 25(OH)D3 Level a Reciprocal Phenomena? | Phase 4 | Completed | 100 | King Faisal Specialist Hospital & Research Center | 2017-02-15 – 2017-11-20 |
+| [NCT02868827](https://clinicaltrials.gov/study/NCT02868827) | Cholecalciferol Supplementation in Critically Ill Patients With Severe Vitamin D Deficiency. | Phase 2/3 | Terminated | 127 | King Abdullah Medical City, Holy Capital | 2017-08-27 – 2019-11-09 |
+| [NCT01170442](https://clinicaltrials.gov/study/NCT01170442) | Does Vitamin D Improve Glycemic Control in Type II DM? | Phase 3 | Terminated | 25 | King Faisal Specialist Hospital & Research Center | 2011-12 – 2013-12 |
+| [NCT01170468](https://clinicaltrials.gov/study/NCT01170468) | Does Vitamin D Reduce Risk of Developing Type II DM in High Risk Individuals | Phase 3 | Terminated | 25 | King Faisal Specialist Hospital & Research Center | 2011-12 – 2014-01-15 |
+| [NCT01170494](https://clinicaltrials.gov/study/NCT01170494) | Effect of Vitamin D Oral Supplements on 25 OH Vitamin D Levels | N/A | Completed | 279 | King Faisal Specialist Hospital & research Center | 2013-02 – 2016-04 |
+| [NCT07286474](https://clinicaltrials.gov/study/NCT07286474) | Effects of Laser Therapy and Vitamin D Pills on Braces Tooth Movement: A Random Controlled Study | N/A | Active Not Recruiting | 50 | Armed Forces Hospital | 2026-01-01 – 2026-12-31 |
+| [NCT07068282](https://clinicaltrials.gov/study/NCT07068282) | The Effect of Novel D3 Use as a Mouthwash in COVID-19 Patients | Phase 1 | Completed | 25 | KingFaisal | 2024-07-24 – 2025-02-12 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 7، ويُعرض منها في الجدول 7، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-colecalciferol-1 -->
+
 ## معلومات السوق في السعودية
 
 وفق البيانات المحلية، الحالة العامة: مسوّق. عدد التراخيص المدرجة 19 ترخيصاً سارياً، وقد تكون القائمة جزئية (على الأقل 19). جميعها منتجات أحادية المكوّن.
@@ -93,6 +113,29 @@ description: "Colecalciferol: الاستطباب الجديد المتوقع خ�
 تتضمن البيانات جزءاً فقط من التراخيص؛ قد تكون القائمة غير مكتملة.
 
 <!-- licenses:end -->
+
+<!-- review:begin sa-lf-20261225-colecalciferol-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Colecalciferol في هذه البيانات: 19، منها مدرج حالياً: 19، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | COLECALCIFEROL | 15 |
+| المادة الفعالة (كما وردت لدى SFDA) | CHOLECALCIFEROL | 3 |
+| المادة الفعالة (كما وردت لدى SFDA) | COLECALCIFEROL (VITAMIN D3) | 1 |
+| الشركة المصنّعة | UNITED PHARMACEUTICAL COMPANY | 5 |
+| الشركة المصنّعة | JAMJOOM PHARMACEUTICALS COMPANY | 4 |
+| الشركة المصنّعة | SAUDI DOX FOR PHARMACEUTICAL INDUSTRIES | 2 |
+| الشركة المصنّعة | Fresenius Kabi Austria GmbH | 1 |
+| الشركة المصنّعة | ABIOGEN PHARMA S.p.A. | 1 |
+| الشركة المصنّعة | بنود أخرى: 6 | 6 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 19 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 19. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-colecalciferol-1 -->
 
 ## اعتبارات السلامة
 
@@ -133,6 +176,8 @@ description: "Colecalciferol: الاستطباب الجديد المتوقع خ�
 | 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
 | 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL1042 (cholecalciferol): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1042) |
 | 2026-12-22 | حذف عنوان التقرير المكرر | صُحّح | [توليد تقارير TxGNN (صفحة هذا الموقع)](https://satxgnn.yao.care/drugs/colecalciferol/) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 19) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 7 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

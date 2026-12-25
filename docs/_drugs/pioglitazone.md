@@ -88,6 +88,21 @@ predicted_indications: ["opsismodysplasia", "focal stiff limb syndrome", "classi
 
 ---
 
+<!-- review:begin sa-lt-20261225-pioglitazone-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Pioglitazone تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT06922656](https://clinicaltrials.gov/study/NCT06922656) | Can the Addition of Pioglitazone to SGLT2 Inhibitor in Type 1 Diabetic Patients Amplify the Decrease in HbA1c and Prevent the Increase in Plasma Keton… | Phase 4 | Not Yet Recruiting | 60 | Diabetes and Endocrine Treatment Center, Prince Sultan Military Medical City. Kidney & Pancreas Health Centre, Organ Transplant Centre of Excellence, King Faisal Specialist Hospital & Research Centre, Alfaisal Univeristy, Riyadh, Kingdom of Saudi Arabia | 2025-09-15 – 2027-01-15 |
+| [NCT01935804](https://clinicaltrials.gov/study/NCT01935804) | Effect of Pioglitazone Versus Metformin on Bone Health in Postmenopausal Women With Type 2 Diabetes | Phase 2 | Completed | 440 | Center of Excellence for Osteoporosis Research, King Abdulaziz University | 2009-01 – 2014-01 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 2، ويُعرض منها في الجدول 2، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-pioglitazone-1 -->
+
 ## معلومات السوق في السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. نص الاستطباب المعتمد والشكل الدوائي غير متوفرين في البيانات. أبرز المنتجات:
@@ -113,6 +128,27 @@ predicted_indications: ["opsismodysplasia", "focal stiff limb syndrome", "classi
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-pioglitazone-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Pioglitazone في هذه البيانات: 15، منها مدرج حالياً: 15، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | PIOGLITAZONE | 15 |
+| الشركة المصنّعة | ACTAVIS | 3 |
+| الشركة المصنّعة | TABUK PHARMACEUTICAL MANUFACTURING CO. | 3 |
+| الشركة المصنّعة | RIYADH PHARMA | 3 |
+| الشركة المصنّعة | UNITED PHARMACEUTICAL COMPANY | 2 |
+| الشركة المصنّعة | APM | 2 |
+| الشركة المصنّعة | بنود أخرى: 2 | 2 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 15 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 15. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-pioglitazone-1 -->
 
 ## اعتبارات السلامة
 
@@ -164,6 +200,8 @@ predicted_indications: ["opsismodysplasia", "focal stiff limb syndrome", "classi
 | 2026-11-06 | حُذف: «(سبب إلغاء التراخيص)» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Actos (pioglitazone) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d2ddc491-88a9-4063-9150-443b4fa4330c) |
 | 2026-12-01 | «جميع التراخيص الـ15 مسجلة بحالة **سارية**، أي 15 ترخيصاً ساري المفعول من أصل 15.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 15) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 2 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

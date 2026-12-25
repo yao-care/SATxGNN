@@ -80,6 +80,28 @@ description: "Vincristine: الاستطباب الجديد المتوقع Verteb
 
 ---
 
+<!-- review:begin sa-lt-20261225-vincristine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Vincristine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT06356129](https://clinicaltrials.gov/study/NCT06356129) | Study to Compare the Effectiveness and Safety of Golcadomide Plus R-CHOP vs Placebo Plus R-CHOP in Participants With Previously Untreated High-risk La… | Phase 3 | Active Not Recruiting | 850 | Local Institution - 0439 · Local Institution - 0445 · Local Institution - 0438، ومواقع أخرى: 1 | 2024-06-19 – 2029-06-26 |
+| [NCT01231906](https://clinicaltrials.gov/study/NCT01231906) | Combination Chemotherapy in Treating Patients With Non-Metastatic Extracranial Ewing Sarcoma | Phase 3 | Completed | 642 | King Faisal Specialist Hospital and Research Centre | 2010-11-24 – 2025-12-31 |
+| [NCT03533582](https://clinicaltrials.gov/study/NCT03533582) | Cisplatin and Combination Chemotherapy in Treating Children and Young Adults With Hepatoblastoma or Liver Cancer After Surgery | Phase 3 | Active Not Recruiting | 537 | King Faisal Specialist Hospital and Research Centre | 2018-05-24 – 2027-03-31 |
+| [NCT06911502](https://clinicaltrials.gov/study/NCT06911502) | A Study to Compare the Efficacy and Safety of Golcadomide in Combination With Rituximab (Golca + R) vs Investigator's Choice in Participants With Rela… | Phase 3 | Recruiting | 400 | Local Institution - 0099 · Local Institution - 0054 · Local Institution - 0052 | 2025-07-28 – 2030-07-31 |
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | King Faisal Specialist Hospital and Research Centre | 2017-08-08 – 2034-09-30 |
+| [NCT04994132](https://clinicaltrials.gov/study/NCT04994132) | A Study to Compare Early Use of Vinorelbine and Maintenance Therapy for Patients With High Risk Rhabdomyosarcoma | Phase 3 | Active Not Recruiting | 113 | King Faisal Specialist Hospital and Research Centre | 2021-09-14 – 2027-07-01 |
+| [NCT04322318](https://clinicaltrials.gov/study/NCT04322318) | A Study of Combination Chemotherapy for Patients With Newly Diagnosed DAWT and Relapsed FHWT | Phase 2 | Recruiting | 256 | King Faisal Specialist Hospital and Research Centre | 2020-10-19 – 2027-07-01 |
+| [NCT02724579](https://clinicaltrials.gov/study/NCT02724579) | Reduced Craniospinal Radiation Therapy and Chemotherapy in Treating Younger Patients With Newly Diagnosed WNT-Driven Medulloblastoma | Phase 2 | Active Not Recruiting | 45 | King Faisal Specialist Hospital and Research Centre | 2017-11-17 – 2028-03-31 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | King Fahad Medical City | 2015-02-16 – 2024-06-28 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 9، ويُعرض منها في الجدول 9، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-vincristine-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -118,6 +140,23 @@ description: "Vincristine: الاستطباب الجديد المتوقع Verteb
 يُرجى الرجوع إلى تحذيرات النشرة الدوائية واحتياطاتها للتفاصيل المعتمدة.
 
 ---
+
+<!-- review:begin sa-lf-20261225-vincristine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Vincristine في هذه البيانات: 3، منها مدرج حالياً: 3، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | VINCRISTINE | 3 |
+| الشركة المصنّعة | HOSPIRA AUSTRALIA | 2 |
+| الشركة المصنّعة | SANOFI WINTHROP INDUSTRIE | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 3 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 3. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-vincristine-1 -->
 
 ## اعتبارات السلامة
 
@@ -161,6 +200,8 @@ description: "Vincristine: الاستطباب الجديد المتوقع Verteb
 |------|------|------|------|
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: vincristine sulfate prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b22e4c8e-dbe1-4d4b-a026-e1812974071c) |
 | 2026-12-01 | «- جميع التراخيص الثلاثة سارية، وكلها لمنتجات أحادية المكوّن.» ← «- التراخيص المدرجة لهذا الدواء لمنتجات أحادية المكوّن؛ الأعداد الحالية للتراخيص وحالاتها ف…» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 3) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 9 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -76,6 +76,21 @@ description: "Insulin Aspart: الاستطباب الجديد المتوقع ا�
 
 ---
 
+<!-- review:begin sa-lt-20261225-insulin_aspart-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Insulin Aspart تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT01589653](https://clinicaltrials.gov/study/NCT01589653) | Comparing Patient-adjusted Versus Physician-adjusted Titration of BIAsp 30 Combined With Metformin in Type 2 Diabetes Patients | Phase 4 | Completed | 155 | Novo Nordisk Investigational Site | 2012-05-26 – 2015-07-09 |
+| [NCT00282451](https://clinicaltrials.gov/study/NCT00282451) | Effect of Biphasic Insulin Compared to Biphasic Insulin Combined With Insulin Aspart, With or Without Metformin in Type 2 Diabetes | Phase 4 | Completed | 79 | Novo Nordisk Investigational Site | 2006-02 – 2006-08 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 2، ويُعرض منها في الجدول 2، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-insulin_aspart-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 <!-- licenses:begin -->
@@ -99,6 +114,24 @@ description: "Insulin Aspart: الاستطباب الجديد المتوقع ا�
 <!-- review:end sa-lic-20261201s-insulin_aspart-1 -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-insulin_aspart-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Insulin Aspart في هذه البيانات: 5، منها مدرج حالياً: 5، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | INSULIN ASPART | 5 |
+| الشركة المصنّعة | NOVO NORDISK | 3 |
+| الشركة المصنّعة | Novo Nordisk Produao Pharmaceutical Industry | 1 |
+| الشركة المصنّعة | Sanofi aventis Deutschland GmbH | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 5 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 5. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-insulin_aspart-1 -->
 
 ## اعتبارات السلامة
 
@@ -129,6 +162,8 @@ description: "Insulin Aspart: الاستطباب الجديد المتوقع ا�
 |------|------|------|------|
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Novolog Mix 70/30 (insulin aspart) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66da64f7-ca50-47d2-95fa-de37005eef85) |
 | 2026-12-01 | «جميع التراخيص الخمسة سارية. لا يتوفر» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. لا ي…» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 5) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 2 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -80,6 +80,25 @@ description: "Prednisolone Sodium Phosphate: الاستطباب الجديد ا�
 | [32779249](https://pubmed.ncbi.nlm.nih.gov/32779249/) | 2020 | دراسة استرجاعية | J Eur Acad Dermatol Venereol | معدلات الاستمرار على أزاثيوبرين وميثوتريكسات وسيكلوسبورين كعوامل مُوفِّرة للستيرويد لدى 138 مريضاً |
 | [30294905](https://pubmed.ncbi.nlm.nih.gov/30294905/) | 2019 | دراسة آلية | J Cosmet Dermatol | تغيّر مستويات TNF-α في المصل والنسيج كآلية محتملة لعمل النبضات الستيرويدية الفموية |
 
+<!-- review:begin sa-lt-20261225-prednisolone_sodium_phosphate-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Prednisolone Sodium Phosphate تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT01167946](https://clinicaltrials.gov/study/NCT01167946) | Safety and Efficacy of Oral Mega Pulse Methylprednisolone in Severe Therapy Resistant Alopecia Areata | Phase 4 | Completed | 42 | King Khalid University Hospital | 2003-01 – 2010-07 |
+| [NCT06911502](https://clinicaltrials.gov/study/NCT06911502) | A Study to Compare the Efficacy and Safety of Golcadomide in Combination With Rituximab (Golca + R) vs Investigator's Choice in Participants With Rela… | Phase 3 | Recruiting | 400 | Local Institution - 0099 · Local Institution - 0054 · Local Institution - 0052 | 2025-07-28 – 2030-07-31 |
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | King Faisal Specialist Hospital and Research Centre | 2017-08-08 – 2034-09-30 |
+| [NCT07571681](https://clinicaltrials.gov/study/NCT07571681) | Colchicine for Autoimmune and Subacute Thyroiditis | Phase 2/3 | Recruiting | 300 | Saudi German Hospital | 2026-06-15 – 2027-09 |
+| [NCT04467892](https://clinicaltrials.gov/study/NCT04467892) | Low Versus High Corticosteroid Use in Ventilator Associated Pneumonia | Phase 2 | Completed | 240 | King abd el Aziz specialist hospital | 2018-01-02 – 2020-02-25 |
+| [NCT04816253](https://clinicaltrials.gov/study/NCT04816253) | Controlling Post-extraction Complications of Impacted Mandibular Third Molar | N/A | Completed | 72 | Vision college | 2021-02-10 – 2021-06-20 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 6، ويُعرض منها في الجدول 6، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-prednisolone_sodium_phosphate-1 -->
+
 ## معلومات السوق في السعودية
 
 الدواء مسوَّق في السعودية، وتتوفر له 19 رخصة سارية لمنتجات أحادية المكوّن، ولا توجد رخص ملغاة. وتشمل المنتجات أقراصاً وشراباً وقطرات ومرهماً للعين، ومنها:
@@ -97,6 +116,28 @@ description: "Prednisolone Sodium Phosphate: الاستطباب الجديد ا�
 يعرض الجدول أعلاه 5 من أصل 19 من المنتجات المسجلة في البيانات.
 
 <!-- licenses:end -->
+
+<!-- review:begin sa-lf-20261225-prednisolone_sodium_phosphate-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Prednisolone Sodium Phosphate في هذه البيانات: 19، منها مدرج حالياً: 19، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | PREDNISOLONE | 13 |
+| المادة الفعالة (كما وردت لدى SFDA) | PREDNISOLONE SODIUM PHOSPHATE | 6 |
+| الشركة المصنّعة | Jazeera Pharmaceutical Industries (JPI) | 4 |
+| الشركة المصنّعة | Excel Vision | 2 |
+| الشركة المصنّعة | SAUDI PHARMACEUTICAL INDUSTRIES | 2 |
+| الشركة المصنّعة | Amman Pharmaceutical Industries (API) | 2 |
+| الشركة المصنّعة | PFIZER | 1 |
+| الشركة المصنّعة | بنود أخرى: 8 | 8 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 19 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 19. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-prednisolone_sodium_phosphate-1 -->
 
 ## اعتبارات السلامة
 
@@ -119,12 +160,14 @@ description: "Prednisolone Sodium Phosphate: الاستطباب الجديد ا�
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
 | 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Orapred Odt (prednisolone sodium phosphate) prescribing information, Advanz Pharma (US) Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1e379543-c4cf-4e72-953b-db15b7f0c2a1) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 19) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 6 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

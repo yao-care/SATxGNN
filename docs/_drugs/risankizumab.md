@@ -96,6 +96,21 @@ predicted_indications: ["dermatitis", "neonatal dermatomyositis", "amyopathic de
 
 ---
 
+<!-- review:begin sa-lt-20261225-risankizumab-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Risankizumab تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT06880744](https://clinicaltrials.gov/study/NCT06880744) | A Study to Assess the Change in Disease Activity in Adult Participants With Moderate to Severe Ulcerative Colitis Treated With Risankizumab Compared t… | Phase 3 | Active Not Recruiting | 573 | King Abdulaziz Medical City- National Guard Hospital /ID# 274817 · King Saud University /ID# 274818 · King Faisal Specialist Hospital and Research Center /ID# 274819، ومواقع أخرى: 1 | 2025-06-17 – 2027-08 |
+| [NCT06063967](https://clinicaltrials.gov/study/NCT06063967) | A Study to Assess Adverse Events and Change in Disease Activity of Risankizumab Subcutaneous Induction Treatment for Moderately to Severely Active Cro… | Phase 3 | Active Not Recruiting | 289 | King Fahad Specialist Hospital /ID# 264441 · King Abdulaziz Medical City- National Guard Hospital /ID# 264542 · King Saud University /ID# 264536، ومواقع أخرى: 1 | 2023-11-15 – 2027-03 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 2، ويُعرض منها في الجدول 2، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-risankizumab-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 <!-- licenses:begin -->
@@ -118,6 +133,24 @@ predicted_indications: ["dermatitis", "neonatal dermatomyositis", "amyopathic de
 <!-- review:end sa-lic-20261201s-risankizumab-1 -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-risankizumab-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Risankizumab في هذه البيانات: 4، منها مدرج حالياً: 4، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | RISANKIZUMAB | 4 |
+| الشركة المصنّعة | AbbVie Deutschland GmbH & Co KG | 2 |
+| الشركة المصنّعة | AbbVie Limited | 1 |
+| الشركة المصنّعة | Patheon Italia S.P.A. | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 4 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 4. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-risankizumab-1 -->
 
 ## اعتبارات السلامة
 
@@ -170,6 +203,8 @@ predicted_indications: ["dermatitis", "neonatal dermatomyositis", "amyopathic de
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Skyrizi (risankizumab-rzaa) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858) |
 | 2026-12-01 | «الدواء مسوَّق في هذا البلد، وجميع التراخيص الأربعة سارية (4 من 4).» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | حُذف: «كما أن الدواء مسوَّق محلياً، وجميع التراخيص الأربعة سارية (4 من 4).» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 4) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 2 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

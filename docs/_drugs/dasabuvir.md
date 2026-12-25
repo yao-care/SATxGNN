@@ -94,6 +94,20 @@ predicted_indications: ["hepatitis B virus infection", "hepatitis E virus infect
 
 ---
 
+<!-- review:begin sa-lt-20261225-dasabuvir-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Dasabuvir تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT02219490](https://clinicaltrials.gov/study/NCT02219490) | A Study to Evaluate Long-term Outcomes Following Treatment With ABT-450/Ritonavir/ABT-267 (ABT-450/r/ABT-267) and ABT-333 With or Without Ribavirin (R… | Phase 3 | Completed | 1596 | King Abdulaziz Medical City /ID# 145129 · Ministry Nat Guard Hosp Health /ID# 145126 · King Khalid University Hospita /ID# 132291 | 2014-10-30 – 2021-05-13 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 1، ويُعرض منها في الجدول 1، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-dasabuvir-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -105,6 +119,22 @@ predicted_indications: ["hepatitis B virus infection", "hepatitis E virus infect
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-dasabuvir-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Dasabuvir في هذه البيانات: 1، منها مدرج حالياً: 1، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | DASABUVIR | 1 |
+| الشركة المصنّعة | ABBVIE IRELAND NL B.V. | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 1 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 1. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-dasabuvir-1 -->
 
 ## اعتبارات السلامة
 
@@ -154,6 +184,8 @@ predicted_indications: ["hepatitis B virus infection", "hepatitis E virus infect
 | 2026-11-06 | حُذف: «الدواء بلا ترخيص ساري في السعودية (الترخيص الوحيد ملغى)» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-12 | التنبؤ الرئيسي بانتظار إعادة التقييم | بانتظار إعادة التقييم ← أُعيد تقييمه (انظر نتيجة إعادة التقييم) | [SATxGNN – المنهجية: تصنيف مستوى الأدلة L1–L5](https://satxgnn.yao.care/methodology/) |
 | 2026-11-12 | نتيجة إعادة تقييم التنبؤ الرئيسي (عدوى فيروس التهاب الكبد B) | إعادة التقييم: خفض، مستوى الأدلة L3 ← L5؛ مستوى الدليل: «مستوى الدليل / L3 (دراسات رصدية ومراجعات فقط، بلا دليل فعالية مباشر)» ← «مستوى الدليل / L5 (تنبؤ نموذجي فقط؛ الدراسات المتاحة تخص إعادة تنشيط فيروس B أثناء علاج C لا علاج B)» | [PubMed：Risk of hepatitis B virus reactivation in HBV+HCV-co-infected patients with compensated liver cirrhosis treated with ombitasvir, paritaprevir/r + dasabuvir + ribavirin（PMID 29397016）](https://pubmed.ncbi.nlm.nih.gov/29397016/)؛ [ClinicalTrials.gov：DAAs Treatment for Chronic HCV/HBV Co-infection Patients (DASCO)（NCT02555943）](https://clinicaltrials.gov/study/NCT02555943) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 1) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 1 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -81,6 +81,22 @@ predicted_indications: ["brain stem infarction", "pulmonary hypertension owing t
 
 ---
 
+<!-- review:begin sa-lt-20261225-amlodipine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Amlodipine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT00407537](https://clinicaltrials.gov/study/NCT00407537) | Caduet vs Usual Care in Subjects With Hypertension and Additional Risk Factors | Phase 4 | Completed | 1531 | Pfizer Investigational Site | 2007-03 – 2009-10 |
+| [NCT00143234](https://clinicaltrials.gov/study/NCT00143234) | Amlodipine/Atorvastatin Combination to Reduce the Health Risk of High Blood Pressure and High Cholesterol Levels | Phase 3 | Completed | 1825 | Pfizer Investigational Site | 2004-05 – 2005-07 |
+| [NCT05679102](https://clinicaltrials.gov/study/NCT05679102) | Atorvastatin as an Antihypertensive Agent | N/A | Completed | 120 | Shaqra University | 2022-12-20 – 2023-01-04 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 3، ويُعرض منها في الجدول 3، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-amlodipine-1 -->
+
 ## معلومات السوق في السعودية
 
 يعرض الجدول أدناه أبرز التراخيص:
@@ -107,6 +123,27 @@ predicted_indications: ["brain stem infarction", "pulmonary hypertension owing t
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-amlodipine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Amlodipine في هذه البيانات: 18، منها مدرج حالياً: 18، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | AMLODIPINE BESILATE | 18 |
+| الشركة المصنّعة | APOTEX | 2 |
+| الشركة المصنّعة | SAUDI PHARMACEUTICAL INDUSTRIES | 2 |
+| الشركة المصنّعة | COOPER PHARMA | 2 |
+| الشركة المصنّعة | PFIZER | 2 |
+| الشركة المصنّعة | DEEF PHARMACEUTICAL INDUSTRIES | 2 |
+| الشركة المصنّعة | بنود أخرى: 8 | 8 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 18 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 18. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-amlodipine-1 -->
 
 ## اعتبارات السلامة
 
@@ -157,6 +194,8 @@ predicted_indications: ["brain stem infarction", "pulmonary hypertension owing t
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Sdamlo (amlodipine) prescribing information, Pangea Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=886a7f97-60a4-4206-a6c7-5206069ed487) |
 | 2026-12-01 | «- الدواء مسوَّق، وله 18 ترخيصًا ساريًا، ولم يكتمل» ← «- لم يكتمل» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- التحقق من توفر المنتج وشكله الدوائي، علمًا بأن الدواء مسوَّق وله 18 ترخيصًا ساريًا.» ← «- التحقق من توفر المنتج وشكله الدوائي.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 18) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 3 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

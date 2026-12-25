@@ -88,6 +88,31 @@ predicted_indications: ["autoimmune oophoritis", "classic stiff person syndrome"
 
 ---
 
+<!-- review:begin sa-lt-20261225-insulin_human-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Insulin Human تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT03760991](https://clinicaltrials.gov/study/NCT03760991) | Evaluation of the Efficacy and Safety of Insulin Glargine 300 U/mL in Patients With Type 2 Diabetes Mellitus Uncontrolled on Other Kinds of Insulin | Phase 4 | Completed | 372 | Investigational site Saudi Arabia | 2018-12-18 – 2020-09-23 |
+| [NCT01203111](https://clinicaltrials.gov/study/NCT01203111) | Intensive Insulin Glulisine Therapy in Patients With Type 2 Diabetes Inadequately Controlled With Basal Insulin and Oral Glucose-lowering Drugs | Phase 4 | Completed | 207 | Administrative office | 2010-12 – 2012-07 |
+| [NCT01204593](https://clinicaltrials.gov/study/NCT01204593) | baSal BoluS Therapy in patIenTs With TypE 1 Diabetes Mellitus | Phase 4 | Completed | 206 | Investigational Site Number 1 | 2010-11 – 2013-01 |
+| [NCT01589653](https://clinicaltrials.gov/study/NCT01589653) | Comparing Patient-adjusted Versus Physician-adjusted Titration of BIAsp 30 Combined With Metformin in Type 2 Diabetes Patients | Phase 4 | Completed | 155 | Novo Nordisk Investigational Site | 2012-05-26 – 2015-07-09 |
+| [NCT00282451](https://clinicaltrials.gov/study/NCT00282451) | Effect of Biphasic Insulin Compared to Biphasic Insulin Combined With Insulin Aspart, With or Without Metformin in Type 2 Diabetes | Phase 4 | Completed | 79 | Novo Nordisk Investigational Site | 2006-02 – 2006-08 |
+| [NCT02216799](https://clinicaltrials.gov/study/NCT02216799) | Glargine Insulin vs.Continuous Regular Insulin in Diabetic Surgical Patients Receiving Parenteral Nutrition (GLUCOSE-in-PN) | Phase 4 | Completed | 61 | King Faisal Specialist Hospital & Research Centre | 2013-03 – 2015-08 |
+| [NCT04029480](https://clinicaltrials.gov/study/NCT04029480) | Ertugliflozin Type 2 Diabetes Mellitus (T2DM) Pediatric Study (MK-8835/PF-04971729) (MK-8835-059) | Phase 3 | Completed | 166 | Hera General Hospital ( Site 1725) · King Abdul Aziz Medical City. National Guard Health Affairs ( Site 1715) · King Abdulaziz Medical City - Al Ahsa ( Site 1730)، ومواقع أخرى: 4 | 2019-10-08 – 2025-04-11 |
+| [NCT04383990](https://clinicaltrials.gov/study/NCT04383990) | Early Versus Late Administration of Insulin Glargine in T1DM During Fasting Ramadan | N/A | Completed | 185 | KingAbullahIMRC | 2020-02-28 – 2020-11-30 |
+| [NCT06056167](https://clinicaltrials.gov/study/NCT06056167) | Degludec Insulin Use in Critically Ill Patients | N/A | Completed | 155 | King Faisal Specialist Hospital & Research Centre | 2023-05-17 – 2024-05-30 |
+| [NCT04554615](https://clinicaltrials.gov/study/NCT04554615) | Intensive Insulin Therapy as Therapeutic Strategy for Non-diabetic Hyperglycemia After Surgery in ICU | N/A | Completed | 86 | Security Forces Hospital | 2017-09-14 – 2018-06-10 |
+| [NCT06416202](https://clinicaltrials.gov/study/NCT06416202) | Closed Loop Pumps vs. Traditional Open Loop Pumps in Managing Blood Glucose Levels in T1DM Patients Fasting in Ramadan. | N/A | Unknown | 75 | King Fahad Medical City | 2024-02-01 – 2025-03-29 |
+| [NCT01244178](https://clinicaltrials.gov/study/NCT01244178) | Hyperinsulinemic Therapy in Sepsis | N/A | Unknown | 15 | King Khalid Univesity Hospital | 2010-11 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 12، ويُعرض منها في الجدول 12، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-insulin_human-1 -->
+
 ## معلومات السوق في السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. نصوص الاستطباب المعتمدة وأشكال الجرعات غير متوفرة في البيانات المجمّعة.
@@ -111,6 +136,23 @@ predicted_indications: ["autoimmune oophoritis", "classic stiff person syndrome"
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-insulin_human-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Insulin Human في هذه البيانات: 5، منها مدرج حالياً: 5، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | INSULIN HUMAN | 5 |
+| الشركة المصنّعة | ELI LILLY | 3 |
+| الشركة المصنّعة | NOVO NORDISK | 2 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 5 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 5. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-insulin_human-1 -->
 
 ## اعتبارات السلامة
 
@@ -164,6 +206,8 @@ predicted_indications: ["autoimmune oophoritis", "classic stiff person syndrome"
 | 2026-11-06 | حُذف: «التحقق من وضع التراخيص الملغاة وإمكانية إعادة التسجيل أو توفر منتجات إنسولين أخرى مرخصة في السوق السعودي» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-19 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-11-20؛ النسخة السابقة محفوظة في السجل) | [DailyMed: Humulin R U-500 Kwikpen (insulin human) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b60e8dd0-1d48-4dc9-87fd-e14675255e8c) |
 | 2026-12-01 | «جميع التراخيص الخمسة **سارية** (5 من 5)، والدواء مسوَّق في هذا البلد.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 5) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 12 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

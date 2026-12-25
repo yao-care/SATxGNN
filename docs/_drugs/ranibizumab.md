@@ -93,6 +93,21 @@ description: "Ranibizumab: الاستطباب الجديد المتوقع Immatu
 
 ---
 
+<!-- review:begin sa-lt-20261225-ranibizumab-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Ranibizumab تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT02375971](https://clinicaltrials.gov/study/NCT02375971) | RAINBOW Study: RAnibizumab Compared With Laser Therapy for the Treatment of INfants BOrn Prematurely With Retinopathy of Prematurity | Phase 3 | Completed | 224 | Novartis Investigative Site | 2015-12-30 – 2017-12-14 |
+| [NCT02640664](https://clinicaltrials.gov/study/NCT02640664) | Rainbow Extension Study | Phase 3 | Completed | 180 | Novartis Investigative Site | 2016-06-16 – 2022-04-21 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 2، ويُعرض منها في الجدول 2، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-ranibizumab-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 <!-- licenses:begin -->
@@ -105,6 +120,23 @@ description: "Ranibizumab: الاستطباب الجديد المتوقع Immatu
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-ranibizumab-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Ranibizumab في هذه البيانات: 2، منها مدرج حالياً: 2، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | RANIBIZUMAB | 2 |
+| الشركة المصنّعة | NOVARTIS | 1 |
+| الشركة المصنّعة | NOVARTIS Pharma Stein AG | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 2 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 2. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-ranibizumab-1 -->
 
 ## اعتبارات السلامة
 
@@ -163,6 +195,8 @@ description: "Ranibizumab: الاستطباب الجديد المتوقع Immatu
 | 2026-11-12 | التنبؤ الرئيسي بانتظار إعادة التقييم | بانتظار إعادة التقييم ← أُعيد تقييمه (انظر نتيجة إعادة التقييم) | [SATxGNN – المنهجية: تصنيف مستوى الأدلة L1–L5](https://satxgnn.yao.care/methodology/) |
 | 2026-11-12 | نتيجة إعادة تقييم التنبؤ الرئيسي (Immature cataract) | إعادة التقييم: خفض، مستوى الأدلة L1 ← L5؛ مستوى الدليل: «مستوى الدليل / L1 (مبني على عناوين منشورات فقط، ويلزم التحقق من التقارير الأساسية للتجارب)» ← «مستوى الدليل / L5 (تنبؤ نموذجي فقط؛ لا يوجد دليل على علاج الساد، والحقن المتكرر يرتبط بزيادة خطره)»؛ القرار الموصى به: «القرار الموصى به / المتابعة مع ضوابط (Proceed with Guardrails)» ← «القرار الموصى به / Hold (إيقاف مؤقت)» | [PubMed：Impact of Intravitreal Anti-VEGF Injections on Cataract Development（PMID 41825596）](https://pubmed.ncbi.nlm.nih.gov/41825596/)؛ [ClinicalTrials.gov：The Effect of Ranibizumab on Eye Lens Opacity in Cases With Age-Related Macular Degeneration（NCT01330797）](https://clinicaltrials.gov/study/NCT01330797) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Nufymco (ranibizumab-leyk) prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=05ed75bc-ae21-480b-9be4-cbc51689dd8a) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 2) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 2 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

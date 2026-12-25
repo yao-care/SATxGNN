@@ -81,6 +81,23 @@ description: "Dupilumab: الاستطباب الجديد المتوقع الته
 | [32428511](https://pubmed.ncbi.nlm.nih.gov/32428511/) | 2020 | دراسة أترابية/تصويرية | Chest | أثر العلاج المضاد للنوع الثاني على التهوية الرئوية بالرنين المغناطيسي في الربو المعتمد على البريدنيزون |
 | [30196731](https://pubmed.ncbi.nlm.nih.gov/30196731/) | 2018 | مراجعة | Expert Opin Pharmacother | تحديات علاج الربو المرتبط بأمراض المجاري الهوائية الناتجة عن التدخين |
 
+<!-- review:begin sa-lt-20261225-dupilumab-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Dupilumab تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT05097287](https://clinicaltrials.gov/study/NCT05097287) | Study Assessing the Long-term Effect of Dupilumab on Prevention of Lung Function Decline in Adult Patients With Uncontrolled Moderate to Severe Asthma | Phase 4 | Active Not Recruiting | 1339 | Investigational Site Number : 6820008 | 2021-12-16 – 2029-06-08 |
+| [NCT07053423](https://clinicaltrials.gov/study/NCT07053423) | A Study to Investigate Airway Inflammation With Dupilumab Subcutaneously in Participants Aged ≥40 to ≤85 Years With Chronic Obstructive Pulmonary Dise… | Phase 4 | Recruiting | 218 | Investigational Site Number : 6820003 | 2025-09-22 – 2029-02-02 |
+| [NCT04400318](https://clinicaltrials.gov/study/NCT04400318) | The Effect of Dupilumab on Lung Inflammation and Related Changes in Airway Volumes Detectable by Functional Respiratory Imaging in Patients With Moder… | Phase 4 | Completed | 109 | Investigational Site Number : 6820008 · Investigational Site Number : 6820004 · Investigational Site Number : 6820006، ومواقع أخرى: 3 | 2020-06-20 – 2023-08-21 |
+| [NCT04684524](https://clinicaltrials.gov/study/NCT04684524) | Dupilumab in Allergic Fungal Rhinosinusitis (AFRS) | Phase 3 | Completed | 62 | Investigational Site Number : 6820002 · Investigational Site Number : 6820001 | 2020-12-01 – 2025-03-07 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-dupilumab-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -91,6 +108,22 @@ description: "Dupilumab: الاستطباب الجديد المتوقع الته
 | DUPIXENT 200 mg Solution for Injection in Pre-filled syringe | DUPILUMAB | SANOFI WINTHROP INDUSTRIE | ساري |
 
 <!-- licenses:end -->
+
+<!-- review:begin sa-lf-20261225-dupilumab-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Dupilumab في هذه البيانات: 2، منها مدرج حالياً: 2، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | DUPILUMAB | 2 |
+| الشركة المصنّعة | SANOFI WINTHROP INDUSTRIE | 2 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 2 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 2. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-dupilumab-1 -->
 
 ## اعتبارات السلامة
 
@@ -122,11 +155,13 @@ description: "Dupilumab: الاستطباب الجديد المتوقع الته
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Dupixent (dupilumab) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 2) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

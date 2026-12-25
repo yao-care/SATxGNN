@@ -85,6 +85,23 @@ predicted_indications: ["primary release disorder of platelets", "pseudo-von Wil
 
 ---
 
+<!-- review:begin sa-lt-20261225-filgrastim-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Filgrastim تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | King Faisal Specialist Hospital and Research Centre | 2017-08-08 – 2034-09-30 |
+| [NCT00438958](https://clinicaltrials.gov/study/NCT00438958) | Sibling Donor Peripheral Stem Cell Transplant or Sibling Donor Bone Marrow Transplant in Treating Patients With Hematologic Cancers or Other Diseases | Phase 3 | Completed | 230 | King Faisal Specialist Hospital and Research Center | 2007-03 |
+| [NCT00002539](https://clinicaltrials.gov/study/NCT00002539) | Combination Chemotherapy and Surgery With or Without G-CSF in Treating Patients With Osteosarcoma | Phase 3 | Completed | 214 | King Faisal Specialist Hospital and Research Centre | 1993-08 |
+| [NCT02275663](https://clinicaltrials.gov/study/NCT02275663) | Azacytidine Plus FLAG for Relapsed or Refractory AML | Phase 2 | Unknown | 37 | King Fahad Medical City | 2014-12 – 2018-10 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-filgrastim-1 -->
+
 ## معلومات السوق في السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. بيانات شكل الجرعة والاستطباب المعتمد غير متوفرة في السجلات.
@@ -110,6 +127,25 @@ predicted_indications: ["primary release disorder of platelets", "pseudo-von Wil
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-filgrastim-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Filgrastim في هذه البيانات: 8، منها مدرج حالياً: 8، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | FILGRASTIM | 8 |
+| الشركة المصنّعة | ROCHE | 2 |
+| الشركة المصنّعة | INTAS PHARMACEUTICALS LIMITED | 2 |
+| الشركة المصنّعة | HOSPIRA ZAGREB D.O.O. | 2 |
+| الشركة المصنّعة | IDT Biologika GmbH | 2 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 8 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 8. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-filgrastim-1 -->
 
 ## اعتبارات السلامة
 
@@ -153,6 +189,8 @@ predicted_indications: ["primary release disorder of platelets", "pseudo-von Wil
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
 | 2026-12-01 | «توجد 8 تراخيص سارية من أصل 8 تراخيص، والدواء مسوَّق.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- يوجد 8 تراخيص سارية من أصل 8 في السعودية، والدواء مسوَّق، وبيانات» ← «- بيانات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 8) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

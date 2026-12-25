@@ -90,6 +90,25 @@ predicted_indications: ["insomnia (disease)"]
 
 ---
 
+<!-- review:begin sa-lt-20261225-midazolam-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Midazolam تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT06763705](https://clinicaltrials.gov/study/NCT06763705) | Comparison of Safety and Efficacy for Different Sedation Regimens During Colonoscopy | Phase 4 | Completed | 183 | King Saud Hospital | 2025-06-15 – 2025-12-14 |
+| [NCT05485519](https://clinicaltrials.gov/study/NCT05485519) | Prospective, Randomized, Open Label Controlled Trial To Evaluate The Safety And Efficacy Of Dexmedetomidine Use Beyond 24 Hours Compared With Midazola… | Phase 3 | Unknown | 430 | King Abdullah Specialist Children Hospital (KASCH) | 2022-04-21 – 2024-05 |
+| [NCT04356638](https://clinicaltrials.gov/study/NCT04356638) | a Phase III Trial of Safety and Efficacy of Premedication With Dexmedetomidine and Midazolam in Pediatric Patients | Phase 3 | Unknown | 80 | King Faisal Specialist Hospital & Research Center | 2021-10-17 – 2023-12-30 |
+| [NCT04718259](https://clinicaltrials.gov/study/NCT04718259) | The Use of Midazolam as Adjuvant to Bupivacaine Intrathecal Anesthesia for Children Undergoing Lower Abdominal Surgeries. | Early Phase 1 | Completed | 120 | Alemeis hospital ksa | 2020-01-18 – 2021-03-10 |
+| [NCT00918190](https://clinicaltrials.gov/study/NCT00918190) | Late Onset Postoperative Nausea and Vomiting | N/A | Completed | 75 | king Khaled Eye Specialist hospital | 2009-06 – 2010-12 |
+| [NCT02995304](https://clinicaltrials.gov/study/NCT02995304) | Preemptive Analgesia for Post Tonsillectomy Pain With IV Morphine in Children | N/A | Unknown | 60 | Doctor Soliman Fakeeh Hospital | 2016-12 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 6، ويُعرض منها في الجدول 6، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-midazolam-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم، ولم يُدرج نص الاستطباب المعتمد في أي منها.
@@ -115,6 +134,26 @@ predicted_indications: ["insomnia (disease)"]
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-midazolam-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Midazolam في هذه البيانات: 9، منها مدرج حالياً: 9، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | MIDAZOLAM | 9 |
+| الشركة المصنّعة | CENEXI | 3 |
+| الشركة المصنّعة | MS Pharma | 2 |
+| الشركة المصنّعة | HAMELN PHARMACEUTICALS | 2 |
+| الشركة المصنّعة | Hikma Farmaceutica | 1 |
+| الشركة المصنّعة | Amoun Pharmaceutical Company | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 9 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 9. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-midazolam-1 -->
 
 ## اعتبارات السلامة
 
@@ -164,6 +203,8 @@ predicted_indications: ["insomnia (disease)"]
 | 2026-11-19 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-11-20؛ النسخة السابقة محفوظة في السجل) | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
 | 2026-12-01 | «جميع التراخيص التسعة سارية (9 تراخيص سارية من أصل 9)، ولم يُدرج» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم، ولم …» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- الدواء مسوَّق في السعودية (9 تراخيص سارية من أصل 9)، ولا توجد» ← «- لا توجد» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 9) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 6 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -87,6 +87,24 @@ predicted_indications: ["epiglottitis", "urinary tract infection (disease)", "Ur
 
 ---
 
+<!-- review:begin sa-lt-20261225-sodium_fluoride-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Sodium Fluoride تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT03925740](https://clinicaltrials.gov/study/NCT03925740) | MI and PreviDent Varnish on Non Cavitated Interproximal Lesions. | Phase 4 | Unknown | 90 | King Adbulaziz University Dental Hospital | 2019-01-01 – 2020-09-01 |
+| [NCT02936830](https://clinicaltrials.gov/study/NCT02936830) | Effectiveness of Nanohydroxyapetite Paste on Reducing Dentin Hypersensitivity | Phase 4 | Completed | 63 | Riyadh colleges of dentistry and pharmacy olaya campus | 2016-10 – 2017-06 |
+| [NCT05872542](https://clinicaltrials.gov/study/NCT05872542) | SDF Effectiveness on Arresting Caries in Children | Phase 4 | Unknown | 60 | UmmAlQuraUniversity | 2023-06-01 – 2024-06-30 |
+| [NCT07371117](https://clinicaltrials.gov/study/NCT07371117) | Effect Of Three Remineralizing Agents On Early Childhood Caries | Phase 2 | Completed | 90 | College of Dentistry, jazan University | 2025-11-01 – 2026-02-25 |
+| [NCT07893756](https://clinicaltrials.gov/study/NCT07893756) | Evaluation of Silver Diamine Fluoride, Sodium Fluoride With Casein Phosphopeptide-Amorphous Calcium Phosphate(MI Varnish) and Dycal to Arrest Caries W… | Phase 2 | Completed | 90 | College of Dentistry, Jazan University | 2024-05-06 – 2026-06-16 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 5، ويُعرض منها في الجدول 5، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-sodium_fluoride-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم:
@@ -108,6 +126,26 @@ predicted_indications: ["epiglottitis", "urinary tract infection (disease)", "Ur
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-sodium_fluoride-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Sodium Fluoride في هذه البيانات: 3، منها مدرج حالياً: 3، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | IRON CHLORIDE TETRAHYDRATE,ZINC CHLORIDE,SODIUM FLUORIDE,SODIUM SELENITE PENTAHYDRATE,CHROMIUM CHLORIDE HEXAHYDRATE,SODIUM MOLYBDATE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | CHROMIC CHLORIDE,COPPER CHLORIDE,FERRIC CHLORIDE,MANGANESE CHLORIDE TETRAHYDRATE,POTASSIUM IODIDE,SODIUM FLUORIDE,SODIUM MOLYBDATE,SODIUM SELENITE ANHYDROUS,ZINC CHLORIDE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | ZINC GLUCONATE,COPPER GLUCONATE,MANGANESE GLUCONATE,SODIUM FLUORIDE,POTASSIUM IODIDE,SODIUM SELENITE PENTAHYDRATE,SODIUM MOLYBDATE,CHROMIUM CHLORIDE HEXAHYDRATE,FERROUS GLUCONATE | 1 |
+| الشركة المصنّعة | B. BRAUN | 1 |
+| الشركة المصنّعة | FRESENIUS KABI NORGE AS | 1 |
+| الشركة المصنّعة | LABORATOIRE AGUETTANT | 1 |
+| نوع التركيبة | مستحضر مركّب | 3 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 3. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-sodium_fluoride-1 -->
 
 ## اعتبارات السلامة
 
@@ -154,6 +192,8 @@ predicted_indications: ["epiglottitis", "urinary tract infection (disease)", "Ur
 | 2026-11-19 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-11-20؛ النسخة السابقة محفوظة في السجل) | [DailyMed: Clinpro 5000 (sodium fluoride) prescribing information, Solventum US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a20d3cf0-2e1f-4191-971e-9e47936b4580) |
 | 2026-12-01 | «جميع التراخيص الثلاثة سارية:» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم:» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- جميع التراخيص المحلية سارية (3 من 3)، وتوجد» ← «- توجد» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 3) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 5 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

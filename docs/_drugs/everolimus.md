@@ -87,6 +87,25 @@ predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofib
 
 ---
 
+<!-- review:begin sa-lt-20261225-everolimus-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Everolimus تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT00917163](https://clinicaltrials.gov/study/NCT00917163) | SERIES III RUN-IN Clinical Trial: A Comparison of the Supralimus® Stent With the Xience V™ Stent | Phase 4 | Terminated | 13 | KAUH King Abdl Aziz University Hospital | 2009-07 – 2010-05 |
+| [NCT00790036](https://clinicaltrials.gov/study/NCT00790036) | Phase III Study of RAD001 Adjuvant Therapy in Poor Risk Patients With Diffuse Large B-Cell Lymphoma (DLBCL) of RAD001 Versus Matching Placebo After Pa… | Phase 3 | Completed | 742 | Novartis Investigative Site | 2009-07-24 – 2016-06-15 |
+| [NCT03112603](https://clinicaltrials.gov/study/NCT03112603) | A Study of Ruxolitinib vs Best Available Therapy (BAT) in Patients With Steroid-refractory Chronic Graft vs. Host Disease (GvHD) After Bone Marrow Tra… | Phase 3 | Completed | 330 | Novartis Investigative Site | 2017-06-29 – 2022-12-15 |
+| [NCT01524783](https://clinicaltrials.gov/study/NCT01524783) | Everolimus Plus Best Supportive Care vs Placebo Plus Best Supportive Care in the Treatment of Patients With Advanced Neuroendocrine Tumors (GI or Lung… | Phase 3 | Completed | 302 | Novartis Investigative Site | 2012-03-30 – 2020-08-07 |
+| [NCT01888432](https://clinicaltrials.gov/study/NCT01888432) | Efficacy and Safety of Everolimus in Liver Transplant Recipients of Living Donor Liver Transplants | Phase 3 | Completed | 285 | Novartis Investigative Site | 2013-09-25 – 2018-04-21 |
+| [NCT03629847](https://clinicaltrials.gov/study/NCT03629847) | Treatment of Neuroendocrine Tumors (NETs) With Combination of Everolimus and Radiolabeled Somatostatin Analogue | Phase 1/2 | Unknown | 30 | Oncology Centre, King Faisal Specialist Hospital & Research Center | 2012-12 – 2018-12 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 6، ويُعرض منها في الجدول 6، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-everolimus-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -124,6 +143,23 @@ predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofib
 | الحماية أثناء المناولة | يُرجى مراجعة تحذيرات ومحاذير النشرة الدوائية |
 
 ---
+
+<!-- review:begin sa-lf-20261225-everolimus-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Everolimus في هذه البيانات: 7، منها مدرج حالياً: 7، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | EVEROLIMUS | 7 |
+| الشركة المصنّعة | NOVARTIS | 6 |
+| الشركة المصنّعة | Biocon Limited | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 7 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 7. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-everolimus-1 -->
 
 ## اعتبارات السلامة
 
@@ -172,6 +208,8 @@ predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofib
 | 2026-11-06 | حُذف: «توضيح الوضع التنظيمي بعد إلغاء التراخيص السبعة» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-19 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-11-20؛ النسخة السابقة محفوظة في السجل) | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
 | 2026-12-01 | «كما أن الدواء مسوَّق في السعودية، وجميع التراخيص السبعة (7 من 7) سارية، وبيانات» ← «كما أن بيانات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 7) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 6 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

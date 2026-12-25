@@ -75,6 +75,25 @@ description: "Cytarabine: الاستطباب الجديد المتوقع سرط�
 | [1360876](https://pubmed.ncbi.nlm.nih.gov/1360876/) | 1992 | دراسة مخبرية على خطوط خلايا | Cancer Chemother Pharmacol | حساسية خطوط خلايا سرطان الرئة صغير الخلايا لأدوية كيميائية؛ الدراسة معنية بالدوكسوروبيسين |
 | [1332622](https://pubmed.ncbi.nlm.nih.gov/1332622/) | 1992 | مراجعة | Gan To Kagaku Ryoho | مراجعة لمضادات أيض قريبة من السيتارابين (جيمسيتابين وDMDC)، وتشير إلى أن كثيراً من الأورام الصلبة غير حساسة للسيتارابين |
 
+<!-- review:begin sa-lt-20261225-cytarabine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Cytarabine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT03007147](https://clinicaltrials.gov/study/NCT03007147) | Imatinib Mesylate and Combination Chemotherapy in Treating Patients With Newly Diagnosed Philadelphia Chromosome Positive Acute Lymphoblastic Leukemia | Phase 3 | Active Not Recruiting | 352 | King Faisal Specialist Hospital and Research Centre | 2017-08-08 – 2034-09-30 |
+| [NCT02521493](https://clinicaltrials.gov/study/NCT02521493) | Response-Based Chemotherapy in Treating Newly Diagnosed Acute Myeloid Leukemia or Myelodysplastic Syndrome in Younger Patients With Down Syndrome | Phase 3 | Active Not Recruiting | 280 | King Faisal Specialist Hospital and Research Centre | 2015-12-23 – 2027-06-30 |
+| [NCT02339740](https://clinicaltrials.gov/study/NCT02339740) | Tretinoin and Arsenic Trioxide in Treating Patients With Untreated Acute Promyelocytic Leukemia | Phase 3 | Active Not Recruiting | 158 | King Faisal Specialist Hospital and Research Centre | 2015-07-21 – 2029-06-30 |
+| [NCT02443077](https://clinicaltrials.gov/study/NCT02443077) | Ibrutinib Before and After Stem Cell Transplant in Treating Patients With Relapsed or Refractory Diffuse Large B-cell Lymphoma | Phase 3 | Active Not Recruiting | 94 | King Faisal Specialist Hospital and Research Centre | 2016-10-12 – 2026-12-23 |
+| [NCT02275663](https://clinicaltrials.gov/study/NCT02275663) | Azacytidine Plus FLAG for Relapsed or Refractory AML | Phase 2 | Unknown | 37 | King Fahad Medical City | 2014-12 – 2018-10 |
+| [NCT02303821](https://clinicaltrials.gov/study/NCT02303821) | Study of Carfilzomib in Combination With Induction Chemotherapy in Children With Relapsed or Refractory Acute Lymphoblastic Leukemia | Phase 1 | Completed | 141 | King Fahad Medical City | 2015-02-16 – 2024-06-28 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 6، ويُعرض منها في الجدول 6، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-cytarabine-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 <!-- licenses:begin -->
@@ -105,6 +124,24 @@ description: "Cytarabine: الاستطباب الجديد المتوقع سرط�
 
 تُرجى مراجعة تحذيرات النشرة الدوائية واحتياطاتها لمزيد من التفاصيل.
 
+<!-- review:begin sa-lf-20261225-cytarabine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Cytarabine في هذه البيانات: 9، منها مدرج حالياً: 9، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | CYTARABINE | 9 |
+| الشركة المصنّعة | Fareva Unterach GmbH | 4 |
+| الشركة المصنّعة | PFIZER | 3 |
+| الشركة المصنّعة | HOSPIRA AUSTRALIA | 2 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 9 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 9. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-cytarabine-1 -->
+
 ## اعتبارات السلامة
 
 **التفاعلات الدوائية:** أُجري استعلام التفاعلات الدوائية واكتمل، وأُسترجع منه 100 تفاعل. ومن الأمثلة المصنفة بدرجة شدة:
@@ -134,11 +171,13 @@ description: "Cytarabine: الاستطباب الجديد المتوقع سرط�
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-19 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-11-20؛ النسخة السابقة محفوظة في السجل) | [DailyMed: cytarabine prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e3a8c0e9-19ed-49b7-8464-11e8806f47fd) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 9) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 6 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -76,6 +76,21 @@ predicted_indications: ["cauda equina syndrome", "open-angle glaucoma", "primary
 
 ---
 
+<!-- review:begin sa-lt-20261225-glycerin-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Glycerin تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT02149407](https://clinicaltrials.gov/study/NCT02149407) | Glycerin Suppositories for Treatment of Feeding Intolerance in Preterm Infants | N/A | Unknown | 230 | King Saud Medical City · Sulaiman Al Habib Medical Group | 2014-05 – 2016-08 |
+| [NCT01799629](https://clinicaltrials.gov/study/NCT01799629) | Efficacy of Prophylactic Glycerin Suppositories for Feeding Intolerance in Very Low Birth Weight Preterm Infants: a Randomized Trial | N/A | Terminated | 220 | King Faisal Specialist Hospital & Research Centre · Security Forces Hospital · Sulaiman Al habib Medical Center | 2013-03 – 2022-12 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 2، ويُعرض منها في الجدول 2، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-glycerin-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.
@@ -99,6 +114,25 @@ predicted_indications: ["cauda equina syndrome", "open-angle glaucoma", "primary
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-glycerin-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Glycerin في هذه البيانات: 5، منها مدرج حالياً: 5، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | GLYCERIN | 5 |
+| الشركة المصنّعة | Gulf Pharmaceutical Industries (Julphar) | 2 |
+| الشركة المصنّعة | AmcaPharm Pharmaceuticals GmbH | 1 |
+| الشركة المصنّعة | PFIZER | 1 |
+| الشركة المصنّعة | THE NILE COMPANY FOR PHARMACEUTICALS AND CHEMICAL IND. | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 5 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 5. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-glycerin-1 -->
 
 ## اعتبارات السلامة
 
@@ -139,6 +173,8 @@ predicted_indications: ["cauda equina syndrome", "open-angle glaucoma", "primary
 |------|------|------|------|
 | 2026-11-06 | حُذف: «جميع تراخيص الجلسرين في المملكة العربية السعودية ملغاة حاليًا» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-12-01 | «جميع التراخيص الخمسة **سارية المفعول**، والدواء مسوَّق حاليًا.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 5) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 2 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -97,6 +97,24 @@ description: "Pantothenic Acid: الاستطباب الجديد المتوقع C
 
 ---
 
+<!-- review:begin sa-lf-20261225-pantothenic_acid-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Pantothenic Acid في هذه البيانات: 2، منها مدرج حالياً: 2، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | NICOTINAMIDE,ZINC OXIDE,IRON SUCROSE,SODIUM CITRATE,CALCIUM PHOSPHATE,CALCIUM GLUCONATE,ASCORBIC ACID,PANTOTHENIC ACID,PYRIDOXINE (VITAMIN B6), NIACIN (VITAMIN B3),RIBOFLAVIN (VITAMIN B2),THIAMINE,COLECALCIFEROL (VITAMIN D3),RETINOL,DL-ALPHA TOCOFERIL ACETATE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | RETINOL,CHOLECALCIFEROL,ASCORBIC ACID,PHOSPHORUS, CALCIUM CHLORIDE,NICOTINAMIDE,MAGNESIUM CHLORIDE,PANTOTHENIC ACID,TOCOPHEROL,IRON CHLORIDE TETRAHYDRATE,ZINC CHLORIDE,PYRIDOXINE (VITAMIN B6),RIBOFLAVIN (VITAMIN B2),THIAMINE,CYANOCOBALAMIN,MANGANESE,FLUORINE,COPPER,FOLIC ACID,BIOTIN,IODINE,SELENIUM SULFIDE,PHYTOMENADIONE | 1 |
+| الشركة المصنّعة | OCTOBER PHARMA | 1 |
+| الشركة المصنّعة | BAYER SANTE FAMILIALE | 1 |
+| نوع التركيبة | مستحضر مركّب | 2 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 2. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-pantothenic_acid-1 -->
+
 ## اعتبارات السلامة
 
 - **موانع الاستعمال المستندة إلى الرسم البياني المعرفي** (وليست من نشرة الدواء): أمراض الكلى، تقيّح الحالب، فقر الدم المنجلي، استمرار الهيموغلوبين الجنيني الوراثي، فرط أوكسالات البول الأولي، داء الصباغ الدموي الوراثي، داء ترسب الهيموسيديرين، اضطرابات استقلاب الحديد، مرض ويلسون.
@@ -134,6 +152,7 @@ description: "Pantothenic Acid: الاستطباب الجديد المتوقع C
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-06 | حُذف: «كما أن التراخيص المحلية كلها ملغاة» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 2) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
 
 <!-- review:end log -->
 

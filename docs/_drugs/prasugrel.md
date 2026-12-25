@@ -100,6 +100,22 @@ predicted_indications: ["pulmonary hypertension", "migraine disorder", "migraine
 
 ---
 
+<!-- review:begin sa-lt-20261225-prasugrel-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Prasugrel تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT01823185](https://clinicaltrials.gov/study/NCT01823185) | Bedside Testing of CYP2C19 Gene for Treatment of Patients With PCI With Antiplatelet Therapy | Phase 4 | Unknown | 1500 | Prince Sultan Cardiac center · Saud Al-Babtain Cardiac Center · King Fahd Military Medical Complex، ومواقع أخرى: 1 | 2013-03 – 2016-03 |
+| [NCT01794000](https://clinicaltrials.gov/study/NCT01794000) | A Study of Prasugrel in Pediatric Participants With Sickle Cell Disease (SCD) | Phase 3 | Terminated | 341 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2013-04 – 2015-12 |
+| [NCT01598337](https://clinicaltrials.gov/study/NCT01598337) | The Effect Of Antiplatelets Therapy On Saphenous Vein Coronary Artery Bypass Graft Patency | Phase 3 | Unknown | 200 | Prince Sultan Cardiac Center | 2011-04 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 3، ويُعرض منها في الجدول 3، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-prasugrel-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -121,6 +137,23 @@ predicted_indications: ["pulmonary hypertension", "migraine disorder", "migraine
 <!-- review:end sa-lic-20261201s-prasugrel-1 -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-prasugrel-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Prasugrel في هذه البيانات: 3، منها مدرج حالياً: 3، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | PRASUGREL | 3 |
+| الشركة المصنّعة | TABUK PHARMACEUTICAL MANUFACTURING CO. | 2 |
+| الشركة المصنّعة | UNITED PHARMACEUTICAL COMPANY | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 3 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 3. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-prasugrel-1 -->
 
 ## اعتبارات السلامة
 
@@ -174,6 +207,8 @@ predicted_indications: ["pulmonary hypertension", "migraine disorder", "migraine
 | 2026-11-06 | حُذف: «وبحث وضع التسويق الملغى (إعادة تسجيل أو توفر بديل)» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Effient (prasugrel hydrochloride) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69ea2d58-5353-4222-b61f-cab976fa7e5e) |
 | 2026-12-01 | «الدواء مسوَّق في هذا البلد، وجميع التراخيص الثلاثة (3 من 3) سارية.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 3) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 3 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

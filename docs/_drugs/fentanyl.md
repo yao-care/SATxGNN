@@ -76,6 +76,22 @@ predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "T
 
 ---
 
+<!-- review:begin sa-lt-20261225-fentanyl-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Fentanyl تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT06763705](https://clinicaltrials.gov/study/NCT06763705) | Comparison of Safety and Efficacy for Different Sedation Regimens During Colonoscopy | Phase 4 | Completed | 183 | King Saud Hospital | 2025-06-15 – 2025-12-14 |
+| [NCT04285255](https://clinicaltrials.gov/study/NCT04285255) | Quality of Recovery Following Opioids Free Anaesthesia in Laparoscopic Sleeve Gastrectomy | N/A | Completed | 103 | Al Mashfa medical center | 2020-03-01 – 2020-08-01 |
+| [NCT02442128](https://clinicaltrials.gov/study/NCT02442128) | Fentanyl and Propofol for Tracheal Intubation During Sevoflurane Induction Without Muscle Relaxants in Children | N/A | Completed | 90 | King Saud University | 2015-06 – 2016-09 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 3، ويُعرض منها في الجدول 3، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-fentanyl-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. أبرز الأمثلة:
@@ -110,6 +126,27 @@ predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "T
 <!-- review:end sa-lic-20261124b-fentanyl-1 -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-fentanyl-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Fentanyl في هذه البيانات: 19، منها مدرج حالياً: 19، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | FENTANYL | 19 |
+| الشركة المصنّعة | JANSSEN PHARMACEUTICA N.V. | 5 |
+| الشركة المصنّعة | AVEVA Drug Delivery Systems | 3 |
+| الشركة المصنّعة | RECIPHARM PARETS | 2 |
+| الشركة المصنّعة | MACARTHYS LABORATORIES Ltd T/A MARTINDALE PHARMACEUTICALS | 2 |
+| الشركة المصنّعة | LES LABORATOIRES MEDIS | 2 |
+| الشركة المصنّعة | بنود أخرى: 4 | 5 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 19 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 19. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-fentanyl-1 -->
 
 ## اعتبارات السلامة
 
@@ -157,6 +194,8 @@ predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "T
 | 2026-11-24 | «تشمل الأشكال المرخّصة سابقًا اللصقات عبر الجلد، والأقراص تحت اللسان، وبخاخ الأنف، والحقن.» ← «تشمل الأشكال المرخّصة اللصقات عبر الجلد، والأقراص تحت اللسان، وبخاخ الأنف، والحقن.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «الدواء مسوَّق في هذا البلد، ويوجد 19 ترخيصاً ساري المفعول.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- الدواء مسوَّق في هذا البلد ويوجد 19 ترخيصاً ساري المفعول، وملف» ← «- ملف» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 19) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 3 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

@@ -80,6 +80,21 @@ predicted_indications: ["acute intermittent porphyria", "lingual-facial-buccal d
 
 ---
 
+<!-- review:begin sa-lt-20261225-buprenorphine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Buprenorphine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT05042648](https://clinicaltrials.gov/study/NCT05042648) | Role of Preoperative Transdermal Buprenorphine Patch in Reducing Postoperative Opioids Consumption in Patients Undergoing Total Knee Arthroplasties -… | Phase 4 | Unknown | 120 | Security Forces Hospital Program | 2021-12-01 – 2023-12-15 |
+| [NCT06742554](https://clinicaltrials.gov/study/NCT06742554) | Comparative Efficacy of Buprenorphine Transdermal Patch Versus Tramadol in Postoperative Analgesia for Shoulder Arthroscopy | Phase 4 | Active Not Recruiting | 70 | Medina Medical Center | 2024-12-01 – 2025-04-30 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 2، ويُعرض منها في الجدول 2، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-buprenorphine-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 <!-- licenses:begin -->
@@ -102,6 +117,23 @@ predicted_indications: ["acute intermittent porphyria", "lingual-facial-buccal d
 <!-- review:end sa-lic-20261201s-buprenorphine-1 -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-buprenorphine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Buprenorphine في هذه البيانات: 4، منها مدرج حالياً: 4، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | BUPRENORPHINE | 4 |
+| الشركة المصنّعة | LTS LOHMANN Therapie-Systeme | 3 |
+| الشركة المصنّعة | Rechon Life Science AB | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 4 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 4. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-buprenorphine-1 -->
 
 ## اعتبارات السلامة
 
@@ -164,6 +196,8 @@ predicted_indications: ["acute intermittent porphyria", "lingual-facial-buccal d
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Sublocade (buprenorphine) prescribing information, Indivior Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95) |
 | 2026-12-01 | «جميع التراخيص الأربعة سارية.» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- الدواء مسوّق في المملكة (4 تراخيص سارية من أصل 4)، ومخاوف» ← «- مخاوف» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 4) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 2 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

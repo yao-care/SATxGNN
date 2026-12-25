@@ -106,6 +106,31 @@ description: "Ammonium Chloride: الاستطباب الجديد المتوقع 
 
 ---
 
+<!-- review:begin sa-lf-20261225-ammonium_chloride-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Ammonium Chloride في هذه البيانات: 7، منها مدرج حالياً: 7، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | AMMONIUM CHLORIDE,DIPHENHYDRAMINE HYDROCHLORIDE | 2 |
+| المادة الفعالة (كما وردت لدى SFDA) | DIPHENHYDRAMINE HYDROCHLORIDE,SODIUM CITRATE,AMMONIUM CHLORIDE | 2 |
+| المادة الفعالة (كما وردت لدى SFDA) | AMMONIUM CHLORIDE, CHLORPHENIRAMINE MALEATE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | DEXTROMETHORPHAN, AMMONIUM CHLORIDE, PANTHENOL | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | AMMONIUM CHLORIDE, DEXTROMETHORPHAN, DIPHENHYDRAMINE HYDROCHLORIDE, L-MENTHOL, PSEUDOEPHEDRINE, SODIUM CETRATE | 1 |
+| الشركة المصنّعة | KUWAIT SAUDI PHARMACEUTICAL INDUSTRIES | 1 |
+| الشركة المصنّعة | MEMPHIS CHEMICALS | 1 |
+| الشركة المصنّعة | OMAN PHARMACEUTICAL PRODUCTS | 1 |
+| الشركة المصنّعة | ROCHE | 1 |
+| الشركة المصنّعة | Gulf Pharmaceutical Industries (Julphar) | 1 |
+| الشركة المصنّعة | بنود أخرى: 2 | 2 |
+| نوع التركيبة | مستحضر مركّب | 7 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 7. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-ammonium_chloride-1 -->
+
 ## اعتبارات السلامة
 
 **موانع الاستعمال المسجلة في قاعدة المعرفة** (علاقات مستمدة من الرسم المعرفي وليست من نص النشرة الدوائية)، ومن أبرزها:
@@ -148,6 +173,7 @@ description: "Ammonium Chloride: الاستطباب الجديد المتوقع 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-12-01 | «يوجد ترخيصان آخران ساريان: KOFFEX» ← «ومن المستحضرات المدرجة في البيانات أيضًا: KOFFEX» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 7) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
 
 <!-- review:end log -->
 

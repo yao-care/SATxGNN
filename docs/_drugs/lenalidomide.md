@@ -104,6 +104,24 @@ predicted_indications: ["myeloid leukemia", "refractory cytopenia of childhood",
 
 ---
 
+<!-- review:begin sa-lt-20261225-lenalidomide-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Lenalidomide تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT07735637](https://clinicaltrials.gov/study/NCT07735637) | A Phase III, Multicentre Study to Evaluate Consolidation Treatment With AZD0120 Compared With ASCT, in Participants With Newly Diagnosed Multiple Myel… | Phase 3 | Recruiting | 750 | Research Site | 2026-09-24 – 2039-11-17 |
+| [NCT00644228](https://clinicaltrials.gov/study/NCT00644228) | Lenalidomide and Dexamethasone With or Without Bortezomib in Treating Patients With Previously Untreated Multiple Myeloma | Phase 3 | Active Not Recruiting | 525 | King Faisal Specialist Hospital and Research Centre | 2008-07-28 – 2027-06-10 |
+| [NCT01530594](https://clinicaltrials.gov/study/NCT01530594) | Lenalidomide and Low Dose Dexamethasone Versus Bortezomib, Lenalidomide and Low Dose Dexamethasone for Induction, in Patients With Previously Untreate… | Phase 3 | Completed | 440 | King Faisal Specialist Hospital &Reseach Center | 2009-01 – 2013-01 |
+| [NCT06911502](https://clinicaltrials.gov/study/NCT06911502) | A Study to Compare the Efficacy and Safety of Golcadomide in Combination With Rituximab (Golca + R) vs Investigator's Choice in Participants With Rela… | Phase 3 | Recruiting | 400 | Local Institution - 0099 · Local Institution - 0054 · Local Institution - 0052 | 2025-07-28 – 2030-07-31 |
+| [NCT04133636](https://clinicaltrials.gov/study/NCT04133636) | A Study of JNJ-68284528, a Chimeric Antigen Receptor T Cell (CAR-T) Therapy Directed Against B-cell Maturation Antigen (BCMA) in Participants With Mul… | Phase 2 | Active Not Recruiting | 210 | King Faisal Specialist Hospital & Research Center | 2019-11-07 – 2028-08-25 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 5، ويُعرض منها في الجدول 5، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-lenalidomide-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 أبرز 5 منها:
@@ -143,6 +161,27 @@ predicted_indications: ["myeloid leukemia", "refractory cytopenia of childhood",
 | الحماية أثناء التداول | يُنصح باتباع إجراءات التعامل مع الأدوية الخطرة؛ وهو مشتق من الثاليدوميد ذي التأثير المسخ للأجنة، لذا يلزم تجنب تعرّض الحوامل. يُرجى مراجعة النشرة الدوائية |
 
 ---
+
+<!-- review:begin sa-lf-20261225-lenalidomide-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Lenalidomide في هذه البيانات: 17، منها مدرج حالياً: 17، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | LENALIDOMIDE | 17 |
+| الشركة المصنّعة | The Arab Pharmaceutical Manufacturing PSC Sult | 4 |
+| الشركة المصنّعة | CELGENE INTERNATIONAL | 4 |
+| الشركة المصنّعة | Sudair Pharma Company | 3 |
+| الشركة المصنّعة | LOTUS PHARMACEUTICAL CO., LTD | 3 |
+| الشركة المصنّعة | Natco Pharma Limited | 1 |
+| الشركة المصنّعة | بنود أخرى: 2 | 2 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 17 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 17. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-lenalidomide-1 -->
 
 ## اعتبارات السلامة
 
@@ -195,6 +234,8 @@ predicted_indications: ["myeloid leukemia", "refractory cytopenia of childhood",
 | 2026-11-06 | حُذف: «جميع تراخيص الدواء في السعودية ملغاة، و» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-06 | حُذف: «(سبب إلغاء التراخيص وإمكانية إعادة التسجيل)» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Revlimid (lenalidomide) prescribing information, Celgene Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5fa97bf5-28a2-48f1-8955-f56012d296be) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 17) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 5 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

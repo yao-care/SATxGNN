@@ -119,6 +119,30 @@ predicted_indications: ["post-bacterial disorder", "postinfectious vasculitis", 
 
 ---
 
+<!-- review:begin sa-lf-20261225-acetic_acid-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Acetic Acid في هذه البيانات: 19، منها مدرج حالياً: 19، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | SODIUM CHLORIDE, CALCIUM CHLORIDE,ACETIC ACID,POTASSIUM CHLORIDE,MAGNESIUM CHLORIDE | 2 |
+| المادة الفعالة (كما وردت لدى SFDA) | SODIUM CHLORIDE,ACETIC ACID, CALCIUM CHLORIDE,POTASSIUM CHLORIDE,MAGNESIUM CHLORIDE | 2 |
+| المادة الفعالة (كما وردت لدى SFDA) | ACETIC ACID, CALCIUM CHLORIDE, MAGNESIUM CHLORIDE, POTASSIUM CHLORIDE, SODIUM CHLORIDE | 2 |
+| المادة الفعالة (كما وردت لدى SFDA) | SODIUM CHLORIDE, CALCIUM CHLORIDE,MAGNESIUM CHLORIDE,POTASSIUM CHLORIDE,ACETIC ACID | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | SODIUM CHLORIDE, CALCIUM CHLORIDE,POTASSIUM CHLORIDE,ACETIC ACID,MAGNESIUM CHLORIDE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | SODIUM CHLORIDE, CALCIUM CHLORIDE,ACETIC ACID,MAGNESIUM CHLORIDE,POTASSIUM CHLORIDE | 1 |
+| المادة الفعالة (كما وردت لدى SFDA) | بنود أخرى: 10 | 10 |
+| الشركة المصنّعة | Pharmaceutical Solution Industries (PSI) | 13 |
+| الشركة المصنّعة | ARABIAN DIAGNOSTIC AND MEDICAL COMPANY | 4 |
+| الشركة المصنّعة | KUWAIT SAUDI PHARMACEUTICAL INDUSTRIES | 2 |
+| نوع التركيبة | مستحضر مركّب | 19 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 19. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-acetic_acid-1 -->
+
 ## اعتبارات السلامة
 
 **موانع الاستعمال المستندة إلى الرسم المعرفي (وليس إلى نص النشرة الدوائية):** البورفيريا الوراثية، اضطرابات استقلاب البورفيرين، البورفيريا، العدوى بفيروس الهربس البسيط، وهربس النطاق في العقدة الركبية.
@@ -169,6 +193,7 @@ predicted_indications: ["post-bacterial disorder", "postinfectious vasculitis", 
 | 2026-11-24 | «تحديد الشكل الدوائي والمسار الموضعي المتوافق، إذ إن المنتجات المرخصة سابقًا كانت لغسيل الكلى وليست موضعية.» ← «تحديد الشكل الدوائي والمسار الموضعي المتوافق، إذ إن المنتجات المرخصة لغسيل الكلى وليست موضعية.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «التراخيص الـ19 سارية، وهي منتجات» ← «التراخيص المدرجة لهذا الدواء منتجات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «توجد 19 رخصة سارية في السعودية…» ← «توجد للدواء تراخيص في السعودية (الأعداد الحالية في جدول النظرة السريعة وجدول التراخيص)…» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 19) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
 
 <!-- review:end log -->
 

@@ -94,6 +94,25 @@ description: "Adrenaline: الاستطباب الجديد المتوقع مرض 
 | [9363117](https://pubmed.ncbi.nlm.nih.gov/9363117/) | 1996 | مراجعة | Current Opinion in Pulmonary Medicine | العلاج الإسعافي للربو، وقد يستفيد من لم يستجب كلياً لناهضات بيتا من الإبينفرين تحت الجلد |
 | [30856157](https://pubmed.ncbi.nlm.nih.gov/30856157/) | 2019 | تعليق/خبر | The Medical Letter on Drugs and Therapeutics | عودة بخاخ Primatene Mist (إبينفرين استنشاقي) إلى السوق دون وصفة |
 
+<!-- review:begin sa-lt-20261225-adrenaline-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Adrenaline تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT07089251](https://clinicaltrials.gov/study/NCT07089251) | The Perioperative Outcome of Epinephrine Infusion and Tranexamic Acid in Knee Arthroplasty Surgery | Phase 4 | Recruiting | 80 | King Abdulaziz Medical City, Ministry of National Guard - Health Affairs | 2025-07-15 – 2027-06-24 |
+| [NCT07013071](https://clinicaltrials.gov/study/NCT07013071) | Hemodynamic Effects of Different Vasoconstrictors in Mandibular Exodontia | Phase 4 | Completed | 52 | King Abdulaziz University, Faculty of Dentistry | 2024-02-10 – 2024-05-20 |
+| [NCT05839548](https://clinicaltrials.gov/study/NCT05839548) | Articaine Efficacy and Safety for 3 Years Old Children | Phase 3 | Active Not Recruiting | 200 | Qassim University | 2023-07-01 – 2025-05-31 |
+| [NCT03839134](https://clinicaltrials.gov/study/NCT03839134) | The Effectiveness of Soft Tissue Vibration in Reducing Pain of Local Anesthesia Injection in Adult Dental Patients | N/A | Completed | 166 | Riyadh Elm University | 2019-03-20 – 2019-09-05 |
+| [NCT03880409](https://clinicaltrials.gov/study/NCT03880409) | How Successful is Supplemental Intraseptal Anaesthesia in Patients With Mandibular Teeth Extraction or Irreversible Pulpitis | Phase 1 | Completed | 100 | Taibah University | 2019-02-09 – 2019-09-08 |
+| [NCT03953001](https://clinicaltrials.gov/study/NCT03953001) | Effect of a Vibration System on Pain Reduction During Injection of Local Dental Anaesthesia in Children | N/A | Completed | 51 | imam adbulrahman Bin Faisal University- College of Dentistry | 2018-01-01 – 2018-06-01 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 6، ويُعرض منها في الجدول 6، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-adrenaline-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 <!-- licenses:begin -->
@@ -111,6 +130,27 @@ description: "Adrenaline: الاستطباب الجديد المتوقع مرض 
 <!-- licenses:end -->
 
 للأدرينالين منتجات مسجّلة عدة من جهات مصنّعة مختلفة. جميع التراخيص المسجلة سارية، ولا توجد تراخيص ملغاة. نصوص الاستطباب المعتمد غير مسجلة في البيانات المحلية.
+
+<!-- review:begin sa-lf-20261225-adrenaline-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Adrenaline في هذه البيانات: 13، منها مدرج حالياً: 13، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | ADRENALINE | 13 |
+| الشركة المصنّعة | HOSPIRA | 2 |
+| الشركة المصنّعة | Meridian Medical Technologies Inc | 2 |
+| الشركة المصنّعة | AGUETTANT LABORATORIES | 2 |
+| الشركة المصنّعة | MARTINDALE PHARMACEUTICALS LIMITED | 1 |
+| الشركة المصنّعة | TABUK PHARMACEUTICAL MANUFACTURING CO. | 1 |
+| الشركة المصنّعة | بنود أخرى: 5 | 5 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 13 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 13. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-adrenaline-1 -->
 
 ## اعتبارات السلامة
 
@@ -135,12 +175,14 @@ description: "Adrenaline: الاستطباب الجديد المتوقع مرض 
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Auvi-Q (epinephrine) prescribing information, kaleo, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6180fb40-7fca-4602-b3da-ce62b8cd2470) |
 | 2026-12-22 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Auvi-Q (epinephrine) prescribing information, kaleo, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6180fb40-7fca-4602-b3da-ce62b8cd2470) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 13) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 6 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

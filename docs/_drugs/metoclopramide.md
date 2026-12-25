@@ -92,6 +92,21 @@ description: "Metoclopramide: الاستطباب الجديد المتوقع Gas
 
 ---
 
+<!-- review:begin sa-lt-20261225-metoclopramide-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Metoclopramide تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT01937234](https://clinicaltrials.gov/study/NCT01937234) | Use of an Antiemetic to Shorten the Length of Labor in Nulliparous Women | Phase 4 | Completed | 250 | Labor and delivery ward of Armed Forces Hospital, Southern Region. | 2013-07 – 2016-09 |
+| [NCT05342818](https://clinicaltrials.gov/study/NCT05342818) | Evaluating Neostigmine Effect on Reducing Gastric Residual Volume as Compared With Metoclopramide and Ondansetron | Phase 2 | Completed | 90 | Sharurah Armed Forces Hospital | 2022-04-15 – 2022-10-17 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 2، ويُعرض منها في الجدول 2، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-metoclopramide-1 -->
+
 ## معلومات السوق في السعودية
 
 أبرز خمسة تراخيص:
@@ -111,6 +126,27 @@ description: "Metoclopramide: الاستطباب الجديد المتوقع Gas
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-metoclopramide-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Metoclopramide في هذه البيانات: 16، منها مدرج حالياً: 16، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | METOCLOPRAMIDE HYDROCHLORIDE | 16 |
+| الشركة المصنّعة | sanofi-aventis | 5 |
+| الشركة المصنّعة | Gulf Pharmaceutical Industries (Julphar) | 4 |
+| الشركة المصنّعة | ALMIRALL PRODES PHARMA S.A. | 2 |
+| الشركة المصنّعة | RIYADH PHARMA | 1 |
+| الشركة المصنّعة | HIKMA ITALIA SPA | 1 |
+| الشركة المصنّعة | بنود أخرى: 3 | 3 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 16 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 16. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-metoclopramide-1 -->
 
 ## اعتبارات السلامة
 
@@ -156,6 +192,8 @@ description: "Metoclopramide: الاستطباب الجديد المتوقع Gas
 |------|------|------|------|
 | 2026-11-06 | حُذف: «وجميع تراخيص السوق السعودي ملغاة» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Reglan (metoclopramide hydrochloride) prescribing information, ANI Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de55c133-eb08-4a35-91a2-5dc093027397) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 16) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 2 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

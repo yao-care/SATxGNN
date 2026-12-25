@@ -73,6 +73,23 @@ predicted_indications: ["HIV infectious disease", "chronic hepatitis C virus inf
 | [34550543](https://pubmed.ncbi.nlm.nih.gov/34550543/) | 2021 | دراسة آلية قبل سريرية | Journal of Neurovirology | حديد الحويصلات الداخلية/الليزوزومية يقيّد تنشيط HIV-1 LTR بوساطة Tat عبر زيادة تجمّع Tat وتعبير β-catenin |
 | [16529348](https://pubmed.ncbi.nlm.nih.gov/16529348/) | 2006 | مراجعة | J Am Pharm Assoc | نظرة عامة على أدوية جديدة (من بينها ديفيراسيروكس)؛ ليست دليلًا على فاعلية ضد HIV |
 
+<!-- review:begin sa-lt-20261225-deferasirox-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Deferasirox تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT00171301](https://clinicaltrials.gov/study/NCT00171301) | Extension Study of the Efficacy and Safety of Deferasirox Treatment in Beta-thalassemia Patients With Transfusional Hemosiderosis (Study Amended to 2-… | Phase 4 | Completed | 233 | Novartis Investigative Site | 2005-06 – 2008-05 |
+| [NCT00171171](https://clinicaltrials.gov/study/NCT00171171) | A Study of Long-term Treatment With Deferasirox in Patients With Beta-thalassemia and Transfusional Hemosiderosis | Phase 3 | Completed | 252 | Novartis Investigative Site | 2004-05 |
+| [NCT02125877](https://clinicaltrials.gov/study/NCT02125877) | Phase II Study to Investigate the Benefits of an Improved Deferasirox Formulation (Film-coated Tablet) | Phase 2 | Completed | 173 | Novartis Investigative Site | 2014-07-08 – 2016-02-24 |
+| [NCT02993224](https://clinicaltrials.gov/study/NCT02993224) | Open-label, Multicenter Study Assessing Preference for Deferasirox Film-coated Tablet Compared to Dispersible Tablet | Phase 2 | Completed | 148 | Novartis Investigative Site | 2017-07-27 – 2021-03-11 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-deferasirox-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. أدناه أبرز 5 تراخيص:
@@ -98,6 +115,27 @@ predicted_indications: ["HIV infectious disease", "chronic hepatitis C virus inf
 <!-- licenses:end -->
 
 ملاحظة: نصوص الاستطباب المعتمدة غير متوفرة في بيانات التراخيص.
+
+<!-- review:begin sa-lf-20261225-deferasirox-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Deferasirox في هذه البيانات: 19، منها مدرج حالياً: 19، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | DEFERASIROX | 19 |
+| الشركة المصنّعة | MSN LABORATORIES PRIVATE LIMITED | 3 |
+| الشركة المصنّعة | TABUK PHARMACEUTICAL MANUFACTURING CO. | 3 |
+| الشركة المصنّعة | NOVARTIS | 3 |
+| الشركة المصنّعة | Jazeera Pharmaceutical Industries (JPI) | 3 |
+| الشركة المصنّعة | NOVARTIS Pharma Stein AG | 3 |
+| الشركة المصنّعة | بنود أخرى: 4 | 4 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 19 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 19. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-deferasirox-1 -->
 
 ## اعتبارات السلامة
 
@@ -152,6 +190,8 @@ predicted_indications: ["HIV infectious disease", "chronic hepatitis C virus inf
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
 | 2026-12-01 | «جميع التراخيص التسعة عشر سارية (19 من 19).» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- الدواء مسوَّق في هذا البلد، وجميع التراخيص صالحة (19 من 19).» ← «- الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في قسم معلومات ا…» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 19) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

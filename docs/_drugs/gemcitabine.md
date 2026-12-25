@@ -100,6 +100,28 @@ description: "Gemcitabine: الاستطباب الجديد المتوقع Rectum
 
 ---
 
+<!-- review:begin sa-lt-20261225-gemcitabine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Gemcitabine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT06467357](https://clinicaltrials.gov/study/NCT06467357) | Phase 3 Study of T-DXd and Rilvegostomig Versus SoC in Advanced HER2-expressing Biliary Tract Cancer | Phase 3 | Recruiting | 620 | Research Site | 2024-08-12 – 2029-05-16 |
+| [NCT03533582](https://clinicaltrials.gov/study/NCT03533582) | Cisplatin and Combination Chemotherapy in Treating Children and Young Adults With Hepatoblastoma or Liver Cancer After Surgery | Phase 3 | Active Not Recruiting | 537 | King Faisal Specialist Hospital and Research Centre | 2018-05-24 – 2027-03-31 |
+| [NCT00191126](https://clinicaltrials.gov/study/NCT00191126) | Randomized Phase III Trial of Surgery Alone or Surgery Plus Preoperative Gemcitabine-Cisplatin in Early Stages NSCLC | Phase 3 | Completed | 263 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon-Fri from 9AM to 5 PM Eastern Time (UTC/GMT-5 hours, EST) or speak with your personal physician. | 2000-09 – 2007-09 |
+| [NCT03839823](https://clinicaltrials.gov/study/NCT03839823) | Study to Compare the Combination of Ribociclib Plus Goserelin Acetate With Hormonal Therapy Versus Combination Chemotherapy in Premenopausal or Perime… | Phase 2 | Completed | 222 | Novartis Investigative Site | 2019-02-25 – 2023-05-10 |
+| [NCT03137771](https://clinicaltrials.gov/study/NCT03137771) | Maintenance Chemotherapy With or Without Local Consolidative Therapy in Treating Patients With Stage IV Non-small Cell Lung Cancer | Phase 2 | Active Not Recruiting | 218 | King Faisal Specialist Hospital and Research Centre | 2017-04-07 – 2028-12 |
+| [NCT00192101](https://clinicaltrials.gov/study/NCT00192101) | Gemcitabine Plus Cisplatin Single Dose Versus Split Dose in the Treatment of Patients With Locally Advanced or Metastatic Breast Cancer After Failure… | Phase 2 | Completed | 100 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Monday-Friday from 9:00 AM to 5:00 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician | 2004-10 – 2005-07 |
+| [NCT02919878](https://clinicaltrials.gov/study/NCT02919878) | Neo-adjuvant Chemoradiotherapy Using Infusional Gemcitabine Followed by Surgery for Locally Advanced Rectal Cancer | Phase 2 | Unknown | 25 | Oncology Centre, King Faisal Specialist Hospital and Research Centre | 2014-12 – 2019-12 |
+| [NCT00636883](https://clinicaltrials.gov/study/NCT00636883) | Oxaliplatin, Gemcitabine, and Erlotinib Study in Patients With Advanced Chemo-naïve Pancreatic Cancer | Phase 2 | Terminated | 9 | National Guard Health Affairs | 2008-01 – 2012-07 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 9، ويُعرض منها في الجدول 9، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-gemcitabine-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 نص الاستطباب المعتمد وشكل الجرعة غير متوفرين في بيانات هذه التراخيص. فيما يلي أبرز خمسة تراخيص:
@@ -134,6 +156,27 @@ description: "Gemcitabine: الاستطباب الجديد المتوقع Rectum
 
 ---
 
+<!-- review:begin sa-lf-20261225-gemcitabine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Gemcitabine في هذه البيانات: 15، منها مدرج حالياً: 15، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | GEMCITABINE | 15 |
+| الشركة المصنّعة | Fareva Unterach GmbH | 3 |
+| الشركة المصنّعة | ACTAVIS SPA | 2 |
+| الشركة المصنّعة | GLENMARK GENERIC SA | 2 |
+| الشركة المصنّعة | S.C Sindan pharma SRL | 2 |
+| الشركة المصنّعة | VENUS REMEDIES LIMITED | 2 |
+| الشركة المصنّعة | بنود أخرى: 4 | 4 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 15 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 15. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-gemcitabine-1 -->
+
 ## اعتبارات السلامة
 
 **الحالات المرتبطة بالدواء في قاعدة المعرفة** (وليست من نص النشرة الدوائية): مرض الكلى، مرض الكبد، مرض المرارة، نقص الصفيحات، فقر الدم (بما فيه فقر الدم كبير الكريات)، قلة الكريات البيض، الأمراض المعدية، مرض الرئة الخلالي، المتلازمة اليوريمية الانحلالية (النمطية وغير النمطية)، وتقيح الحالب.
@@ -163,11 +206,13 @@ description: "Gemcitabine: الاستطباب الجديد المتوقع Rectum
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Avgemsi (gemcitabine) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e11eeff7-bcaf-4bf1-8da8-88138e01af84) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 15) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 9 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

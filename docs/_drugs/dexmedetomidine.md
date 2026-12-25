@@ -78,6 +78,31 @@ description: "Dexmedetomidine: الاستطباب الجديد المتوقع م
 
 ---
 
+<!-- review:begin sa-lt-20261225-dexmedetomidine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Dexmedetomidine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT05813106](https://clinicaltrials.gov/study/NCT05813106) | Intravenous Dexmedetomidine for Emergence Delirium in Pediatric Patient | Phase 4 | Unknown | 60 | Security Forces Hospital | 2022-12-01 – 2023-04-30 |
+| [NCT03067740](https://clinicaltrials.gov/study/NCT03067740) | Intraperitoneal Dexmedetomidine for Post-laparoscopic Appendicectomy Pain Management in Children | Phase 4 | Unknown | 56 | Ali Elnabtity | 2016-06 – 2017-04 |
+| [NCT05664542](https://clinicaltrials.gov/study/NCT05664542) | Erector Spinae Block With Ropivacaine and Dexmedetomidine on Opioid Consumption After Lumar Spine Surgeries | Phase 4 | Unknown | 42 | Security Forces Hospital | 2022-12-15 – 2023-05-30 |
+| [NCT05485519](https://clinicaltrials.gov/study/NCT05485519) | Prospective, Randomized, Open Label Controlled Trial To Evaluate The Safety And Efficacy Of Dexmedetomidine Use Beyond 24 Hours Compared With Midazola… | Phase 3 | Unknown | 430 | King Abdullah Specialist Children Hospital (KASCH) | 2022-04-21 – 2024-05 |
+| [NCT02282787](https://clinicaltrials.gov/study/NCT02282787) | Dexmedetomidine Adjuvant in Retinal Surgery | Phase 3 | Unknown | 90 | King Abdulaziz University Hospital at King Saud University | 2014-01 – 2015-05 |
+| [NCT04356638](https://clinicaltrials.gov/study/NCT04356638) | a Phase III Trial of Safety and Efficacy of Premedication With Dexmedetomidine and Midazolam in Pediatric Patients | Phase 3 | Unknown | 80 | King Faisal Specialist Hospital & Research Center | 2021-10-17 – 2023-12-30 |
+| [NCT05634148](https://clinicaltrials.gov/study/NCT05634148) | Dexmedetomidine in Reducing Incidence of Emergence Agitation After Nasal Surgery | Phase 3 | Completed | 42 | Security Forces Hospital | 2022-12-22 – 2023-04-01 |
+| [NCT04878510](https://clinicaltrials.gov/study/NCT04878510) | Non-invasive Ventilation and Dex in Critically Ill Adults | Phase 3 | Completed | 24 | King Abdulaziz Medical City - Riyadh | 2022-03-07 – 2024-04-21 |
+| [NCT02031510](https://clinicaltrials.gov/study/NCT02031510) | Dexmedetomidine in Transversus Abdominis Plane Block for Laparoscopic Cholecystectomy | Phase 1/2 | Completed | 195 | King Fahd Hospital of Dammam University · Dammam University | 2014-01 – 2015-03 |
+| [NCT07202624](https://clinicaltrials.gov/study/NCT07202624) | The Effectiveness of Intracuff Dexmedetomidine in Preventing Postoperative Sore Throat Following Prone Surgery | Phase 2 | Completed | 4 | Prince Sultan Military Medical City | 2025-02-10 – 2025-10-01 |
+| [NCT05225610](https://clinicaltrials.gov/study/NCT05225610) | Valsalva Manoeuvre and Intravenous Dexmedetomidine on Attenuating Pain During Propofol Injection in Upper GIT Endoscopy | N/A | Completed | 120 | Sharurah Armed Forces Hospital | 2022-02-19 – 2022-09-10 |
+| [NCT04285255](https://clinicaltrials.gov/study/NCT04285255) | Quality of Recovery Following Opioids Free Anaesthesia in Laparoscopic Sleeve Gastrectomy | N/A | Completed | 103 | Al Mashfa medical center | 2020-03-01 – 2020-08-01 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 14، ويُعرض منها في الجدول 12، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-dexmedetomidine-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -93,6 +118,26 @@ description: "Dexmedetomidine: الاستطباب الجديد المتوقع م
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-dexmedetomidine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Dexmedetomidine في هذه البيانات: 5، منها مدرج حالياً: 5، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | DEXMEDETOMIDINE | 5 |
+| الشركة المصنّعة | S.M. Farmaceutici SRL | 1 |
+| الشركة المصنّعة | Gland Pharma Limited | 1 |
+| الشركة المصنّعة | TABUK PHARMACEUTICAL MANUFACTURING CO. | 1 |
+| الشركة المصنّعة | HOSPIRA | 1 |
+| الشركة المصنّعة | EVER PHARMA JENA GMBH | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 5 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 5. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-dexmedetomidine-1 -->
 
 ## اعتبارات السلامة
 
@@ -118,11 +163,13 @@ description: "Dexmedetomidine: الاستطباب الجديد المتوقع م
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Precedex (dexmedetomidine hydrochloride) prescribing information, Hospira, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92b7ddaa-e45a-4b64-a802-bb5df8771dd6) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 5) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 12 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

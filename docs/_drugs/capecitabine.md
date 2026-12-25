@@ -76,6 +76,24 @@ description: "Capecitabine: الاستطباب الجديد المتوقع ال�
 
 ---
 
+<!-- review:begin sa-lt-20261225-capecitabine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Capecitabine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT06966700](https://clinicaltrials.gov/study/NCT06966700) | A Clinical Study of Sacituzumab Tirumotecan (Sac-TMT, MK-2870) in People With Breast Cancer (MK-2870-032) | Phase 3 | Recruiting | 2400 | King Faisal Specialist Hospital and Research Center ( Site 5400) | 2025-06-30 – 2034-12-29 |
+| [NCT04494425](https://clinicaltrials.gov/study/NCT04494425) | Study of Trastuzumab Deruxtecan (T-DXd) vs Investigator's Choice Chemotherapy in HER2-low, Hormone Receptor Positive, Metastatic Breast Cancer | Phase 3 | Active Not Recruiting | 866 | Research Site | 2020-07-24 – 2026-06-19 |
+| [NCT00929240](https://clinicaltrials.gov/study/NCT00929240) | A Study of Avastin (Bevacizumab) + Xeloda (Capecitabine)as Maintenance Therapy in Patients With HER2-Negative Metastatic Breast Cancer | Phase 3 | Completed | 287 | Dammam · Jeddah | 2009-07 – 2014-06 |
+| [NCT03839823](https://clinicaltrials.gov/study/NCT03839823) | Study to Compare the Combination of Ribociclib Plus Goserelin Acetate With Hormonal Therapy Versus Combination Chemotherapy in Premenopausal or Perime… | Phase 2 | Completed | 222 | Novartis Investigative Site | 2019-02-25 – 2023-05-10 |
+| [NCT02919878](https://clinicaltrials.gov/study/NCT02919878) | Neo-adjuvant Chemoradiotherapy Using Infusional Gemcitabine Followed by Surgery for Locally Advanced Rectal Cancer | Phase 2 | Unknown | 25 | Oncology Centre, King Faisal Specialist Hospital and Research Centre | 2014-12 – 2019-12 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 5، ويُعرض منها في الجدول 5، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-capecitabine-1 -->
+
 ## معلومات السوق في السعودية
 
 تتوفر في السعودية 11 رخصة سارية لمستحضرات تحتوي على الكابسيتابين كمادة وحيدة، وأبرزها:
@@ -108,6 +126,27 @@ description: "Capecitabine: الاستطباب الجديد المتوقع ال�
 
 ---
 
+<!-- review:begin sa-lf-20261225-capecitabine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Capecitabine في هذه البيانات: 11، منها مدرج حالياً: 11، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | Capecitabine | 11 |
+| الشركة المصنّعة | INTAS PHARMACEUTICALS LIMITED | 2 |
+| الشركة المصنّعة | MSN LABORATORIES PRIVATE LIMITED | 2 |
+| الشركة المصنّعة | PRODUCTOSE ROCHE , S.A. DE C.V | 2 |
+| الشركة المصنّعة | Sudair Pharma Company | 2 |
+| الشركة المصنّعة | SPIMACO | 1 |
+| الشركة المصنّعة | بنود أخرى: 2 | 2 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 11 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 11. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-capecitabine-1 -->
+
 ## اعتبارات السلامة
 
 **الحالات المرتبطة بموانع الاستعمال حسب البيانات المجمّعة:** أمراض الكبد، أمراض المرارة، نقص الصفيحات، قلة العدلات، ندرة المحببات، فقر الدم، فرط بيليروبين الدم ومتلازمة جيلبرت، ضعف وظائف الكلى، مرض الشريان التاجي، السكتة القلبية المفاجئة، اضطرابات التوصيل القلبي، التهاب الفم، العدوى، والتهاب الأمعاء والقولون الناخر، ونقص إنزيم ثنائي هيدروبيريميدين نازعة الهيدروجين (DPD).
@@ -136,11 +175,13 @@ description: "Capecitabine: الاستطباب الجديد المتوقع ال�
 
 ## سجل المراجعة
 
-فيما يلي سجل المراجعة لهذه الصفحة. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية)؛ ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات.
+فيما يلي سجل المراجعة لهذه الصفحة: معلومات رُوجعت مقابل بيانات الهيئة العامة للغذاء والدواء (SFDA). تقتصر التصحيحات على المعلومات الأساسية، ولم تُعَد كتابة تنبؤات النموذج أو مستويات الأدلة أو الاستنتاجات. استُبدلت العبارة التي تفيد بعدم توفر بيانات عن آلية العمل بمقتطف من معلومات الوصف الرسمية أو قاعدة البيانات المذكورة (مع ترجمة غير رسمية).
 
 | تاريخ المراجعة | البند | الإجراء | المصدر |
 |------|------|------|------|
 | 2026-11-19 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر (عُدّل في 2026-11-20؛ النسخة السابقة محفوظة في السجل) | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 11) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 5 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

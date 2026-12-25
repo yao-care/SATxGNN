@@ -77,6 +77,31 @@ description: "Lidocaine: الاستطباب الجديد المتوقع الته
 
 ---
 
+<!-- review:begin sa-lt-20261225-lidocaine-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Lidocaine تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT02619981](https://clinicaltrials.gov/study/NCT02619981) | The Effect of Parental Presence on Dental Fear | Phase 4 | Completed | 150 | Riyadh Colleges of Dentistry and Pharmacy | 2012-11 – 2015-02 |
+| [NCT02282774](https://clinicaltrials.gov/study/NCT02282774) | Subtenon Block Combined With General Anesthesia for Vitreoretinal Surgery | Phase 3 | Completed | 80 | King Abdulaziz University Hospital at King Saud University | 2013-12 |
+| [NCT07202624](https://clinicaltrials.gov/study/NCT07202624) | The Effectiveness of Intracuff Dexmedetomidine in Preventing Postoperative Sore Throat Following Prone Surgery | Phase 2 | Completed | 4 | Prince Sultan Military Medical City | 2025-02-10 – 2025-10-01 |
+| [NCT02522130](https://clinicaltrials.gov/study/NCT02522130) | Different Analgesics Prior to Intrauterine Device (IUD) Insertion: Is There Any Evidence? | N/A | Unknown | 200 | Alhayah national hospital | 2015-07 – 2016-12 |
+| [NCT03839134](https://clinicaltrials.gov/study/NCT03839134) | The Effectiveness of Soft Tissue Vibration in Reducing Pain of Local Anesthesia Injection in Adult Dental Patients | N/A | Completed | 166 | Riyadh Elm University | 2019-03-20 – 2019-09-05 |
+| [NCT04673500](https://clinicaltrials.gov/study/NCT04673500) | Assessment of Pain on Propofol Injection. | N/A | Completed | 160 | Abdul Sattar Narejo | 2013-05 – 2014-05 |
+| [NCT01445847](https://clinicaltrials.gov/study/NCT01445847) | The Effect of Intravenous Lidocaine on Post-extubation Laryngospasm | N/A | Terminated | 134 | College of Medicine - King Saud University Medical City | 2012-01 – 2012-04 |
+| [NCT04285255](https://clinicaltrials.gov/study/NCT04285255) | Quality of Recovery Following Opioids Free Anaesthesia in Laparoscopic Sleeve Gastrectomy | N/A | Completed | 103 | Al Mashfa medical center | 2020-03-01 – 2020-08-01 |
+| [NCT03880409](https://clinicaltrials.gov/study/NCT03880409) | How Successful is Supplemental Intraseptal Anaesthesia in Patients With Mandibular Teeth Extraction or Irreversible Pulpitis | Phase 1 | Completed | 100 | Taibah University | 2019-02-09 – 2019-09-08 |
+| [NCT02675387](https://clinicaltrials.gov/study/NCT02675387) | Efficacy of External Cold and a Vibrating Device in Reducing Discomfort of Dental Injections in Children | N/A | Unknown | 60 | Riyadh Colleges of Dentistry and Pharmacy | 2015-10 – 2017-06 |
+| [NCT03953001](https://clinicaltrials.gov/study/NCT03953001) | Effect of a Vibration System on Pain Reduction During Injection of Local Dental Anaesthesia in Children | N/A | Completed | 51 | imam adbulrahman Bin Faisal University- College of Dentistry | 2018-01-01 – 2018-06-01 |
+| [NCT02215057](https://clinicaltrials.gov/study/NCT02215057) | Evaluation of Topical Anesthesia Alone Versus Combined With Intracameral LIdocaine 1% | N/A | Completed | 45 | Magrabi Aseer ,KSA | 2014-08 – 2014-10 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 13، ويُعرض منها في الجدول 12، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-lidocaine-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 التراخيص المدرجة لهذا الدواء لمنتجات أحادية المكوّن، وقد تكون القائمة جزئية؛ الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. نص الاستطباب المعتمد وشكل الجرعة غير متوفرين في البيانات المجمّعة.
@@ -103,6 +128,27 @@ description: "Lidocaine: الاستطباب الجديد المتوقع الته
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-lidocaine-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Lidocaine في هذه البيانات: 19، منها مدرج حالياً: 19، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | LIDOCAINE HYDROCHLORIDE | 19 |
+| الشركة المصنّعة | AstraZeneca | 6 |
+| الشركة المصنّعة | Pharmaceutical Solution Industries (PSI) | 2 |
+| الشركة المصنّعة | HOSPIRA | 2 |
+| الشركة المصنّعة | RIYADH PHARMA | 2 |
+| الشركة المصنّعة | TABUK PHARMACEUTICAL MANUFACTURING CO. | 1 |
+| الشركة المصنّعة | بنود أخرى: 6 | 6 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 19 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 19. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-lidocaine-1 -->
 
 ## اعتبارات السلامة
 
@@ -137,6 +183,8 @@ description: "Lidocaine: الاستطباب الجديد المتوقع الته
 |------|------|------|------|
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Lidocaine Hydrochloride And Dextrose (lidocaine hydrochloride) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f21512ea-c7c3-4766-b976-b2c0b5616bf0) |
 | 2026-12-01 | «عدد التراخيص المسجلة ما لا يقل عن 19 (جميعها لمنتجات أحادية المكوّن وسارية)، وقد تكون القا…» ← «التراخيص المدرجة لهذا الدواء لمنتجات أحادية المكوّن، وقد تكون القائمة جزئية؛ الأعداد الحال…» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 19) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 12 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

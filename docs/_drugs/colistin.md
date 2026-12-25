@@ -84,6 +84,23 @@ predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", 
 
 بقية المنشورات المدرجة تحت التهاب الجيوب (دراسة حمى العدلات، دراسة بكتريولوجية تاريخية، دراسة مقاومة الزائفة في أمراض الأنف والأذن، إلخ) هامشية الصلة.
 
+<!-- review:begin sa-lt-20261225-colistin-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Colistin تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT07004049](https://clinicaltrials.gov/study/NCT07004049) | Optimising TREATment for Severe Gram-Negative Bacterial Infections | Phase 4 | Recruiting | 600 | King Saud bin Abdulaziz University for Health Sciences | 2025-04-21 – 2028-12-31 |
+| [NCT02162966](https://clinicaltrials.gov/study/NCT02162966) | Safety and Efficacy Study of High Dose Colistin | Phase 4 | Unknown | 330 | King Saud Medical City | 2014-05 – 2016-10 |
+| [NCT06843668](https://clinicaltrials.gov/study/NCT06843668) | Different Dosing Strategies of Colistin in Multidrug-Resistant Gram-Negative Bacilli Infections | Phase 2/3 | Recruiting | 120 | King Fahad Specialist Hospital | 2023-12-25 – 2025-10-25 |
+| [NCT05258851](https://clinicaltrials.gov/study/NCT05258851) | Ceftazidime-Avibactam Use in Critically Ill Patients With Carbapenem-Resistant Enterobacteriaceae Infections | Phase 3 | Terminated | 29 | King Faisal Specialist Hospital & Research Centre | 2022-06-01 – 2024-01-28 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-colistin-1 -->
+
 ## معلومات السوق في السعودية
 
 <!-- licenses:begin -->
@@ -93,6 +110,22 @@ predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", 
 | COLISTOP SUSP | COLISTIN, DIHYDROSTREPTOMYCIN, SULPHATHIAZOL | XELLIA PHARMACEUTICAL APS | ساري |
 
 <!-- licenses:end -->
+
+<!-- review:begin sa-lf-20261225-colistin-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Colistin في هذه البيانات: 1، منها مدرج حالياً: 1، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | COLISTIN, DIHYDROSTREPTOMYCIN, SULPHATHIAZOL | 1 |
+| الشركة المصنّعة | XELLIA PHARMACEUTICAL APS | 1 |
+| نوع التركيبة | مستحضر مركّب | 1 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 1. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-colistin-1 -->
 
 ## اعتبارات السلامة
 
@@ -132,6 +165,8 @@ predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", 
 |------|------|------|------|
 | 2026-11-06 | حُذف: «المنتج الوحيد المرخّص في السعودية ملغى» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-12-01 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من قاعدة بيانات ChEMBL | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [ChEMBL CHEMBL6067482 (colistin sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL6067482) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 1) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

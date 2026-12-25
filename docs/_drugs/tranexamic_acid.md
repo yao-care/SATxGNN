@@ -81,6 +81,23 @@ predicted_indications: ["amenorrhea (disease)"]
 
 ---
 
+<!-- review:begin sa-lt-20261225-tranexamic_acid-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Tranexamic Acid تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT07089251](https://clinicaltrials.gov/study/NCT07089251) | The Perioperative Outcome of Epinephrine Infusion and Tranexamic Acid in Knee Arthroplasty Surgery | Phase 4 | Recruiting | 80 | King Abdulaziz Medical City, Ministry of National Guard - Health Affairs | 2025-07-15 – 2027-06-24 |
+| [NCT07963176](https://clinicaltrials.gov/study/NCT07963176) | The Additive Effect of Topical Tranexamic Acid on Coagulation After Pediatric Cardiac Surgery . | Early Phase 1 | Not Yet Recruiting | 250 | King Faisal Specialist Hospital and Research Center Jeddah | 2027-01-10 – 2029-12-31 |
+| [NCT05594186](https://clinicaltrials.gov/study/NCT05594186) | Nonsurgical Management of Cesarean Scar Niche Related Abnormal Uterine Bleeding | N/A | Completed | 158 | Saudi German Hospital | 2019-03-01 – 2022-10-20 |
+| [NCT07192640](https://clinicaltrials.gov/study/NCT07192640) | Intravenous Tranexamic Acid | N/A | Not Yet Recruiting | 128 | King Salman Specialist Hospital, Hail, KSA | 2025-10-15 – 2026-03-30 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 4، ويُعرض منها في الجدول 4، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-tranexamic_acid-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم، ولا تتوفر نصوص المؤشرات المعتمدة ولا الأشكال الدوائية. أبرزها:
@@ -106,6 +123,27 @@ predicted_indications: ["amenorrhea (disease)"]
 <!-- licenses:end -->
 
 ---
+
+<!-- review:begin sa-lf-20261225-tranexamic_acid-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Tranexamic Acid في هذه البيانات: 10، منها مدرج حالياً: 10، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | TRANEXAMIC ACID | 10 |
+| الشركة المصنّعة | Amoun Pharmaceutical Company | 2 |
+| الشركة المصنّعة | SAUDI PHARMACEUTICAL INDUSTRIES | 1 |
+| الشركة المصنّعة | Pfizer Manufacturing Belgium N.V. | 1 |
+| الشركة المصنّعة | MIKART, INC. | 1 |
+| الشركة المصنّعة | Gland Pharma Limited | 1 |
+| الشركة المصنّعة | بنود أخرى: 4 | 4 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 10 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 10. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-tranexamic_acid-1 -->
 
 ## اعتبارات السلامة
 
@@ -153,6 +191,8 @@ predicted_indications: ["amenorrhea (disease)"]
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Cyklokapron (tranexamic acid) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6e89a7d9-4da4-42aa-b7f8-c602c24eefe5) |
 | 2026-12-01 | «الدواء مسوَّق، وجميع التراخيص العشرة سارية (10 من أصل 10)، ولا تتوفر» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم، ولا …» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- الدواء مسوَّق في السعودية، وتوجد 10 تراخيص سارية من أصل 10، ولم تتوفر» ← «- لم تتوفر» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 10) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

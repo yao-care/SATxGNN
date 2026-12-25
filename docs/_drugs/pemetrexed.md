@@ -99,6 +99,25 @@ description: "Pemetrexed: الاستطباب الجديد المتوقع Pleural
 
 ---
 
+<!-- review:begin sa-lt-20261225-pemetrexed-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Pemetrexed تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT06561386](https://clinicaltrials.gov/study/NCT06561386) | A Study to Compare the Efficacy of Nivolumab and Relatlimab Plus Chemotherapy vs Pembrolizumab Plus Chemotherapy for Stage IV/Recurrent Non-squamous N… | Phase 3 | Recruiting | 1000 | King Fahad Specialist Hospital - Dammam · King Faisal Specialist Hospital · King Abdulaziz Medical City - National Guard Hospital | 2024-10-07 – 2032-08-04 |
+| [NCT02542293](https://clinicaltrials.gov/study/NCT02542293) | Study of Durvalumab With Tremelimumab Versus SoC as 1st Line Therapy in Metastatic Non Small-Cell Lung Cancer (NSCLC) (NEPTUNE) | Phase 3 | Active Not Recruiting | 953 | Research Site | 2015-11-03 – 2026-12-31 |
+| [NCT06875310](https://clinicaltrials.gov/study/NCT06875310) | A Study of Adagrasib Plus Pembrolizumab Plus Chemotherapy vs. Placebo Plus Pembrolizumab Plus Chemotherapy in Participants With Previously Untreated N… | Phase 3 | Recruiting | 630 | King Faisal Specialist Hospital · King Abdulaziz Medical City - National Guard Hospital · King Faisal Specialist Hospital and Research Center | 2025-04-24 – 2032-04-30 |
+| [NCT06667076](https://clinicaltrials.gov/study/NCT06667076) | A Study of Amivantamab in Combination With Lazertinib, or Amivantamab in Combination With Platinum-Based Chemotherapy, for Common Epidermal Growth Fac… | Phase 2 | Recruiting | 480 | King Saud University Medical City · King Faisal Specialist Hospital & Research Center · King Abdulaziz Medical City | 2024-12-16 – 2030-12-26 |
+| [NCT03137771](https://clinicaltrials.gov/study/NCT03137771) | Maintenance Chemotherapy With or Without Local Consolidative Therapy in Treating Patients With Stage IV Non-small Cell Lung Cancer | Phase 2 | Active Not Recruiting | 218 | King Faisal Specialist Hospital and Research Centre | 2017-04-07 – 2028-12 |
+| [NCT00606021](https://clinicaltrials.gov/study/NCT00606021) | A Study Comparing of Two Different Chemotherapy Regimens, in Patients With Advanced Non-Squamous Non-Small Cell Lung Cancer | Phase 2 | Completed | 106 | For additional information regarding investigative sites for this trial, contact 1-877-CTLILLY (1-877-285-4559, 1-317-615-4559) Mon - Fri from 9 AM to 5 PM Eastern Time (UTC/GMT - 5 hours, EST), or speak with your personal physician. | 2008-01 – 2010-12 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 6، ويُعرض منها في الجدول 6، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-pemetrexed-1 -->
+
 ## معلومات السوق في المملكة العربية السعودية
 
 ولا تتضمن بيانات التراخيص شكلاً صيدلانياً أو نص استطباب.
@@ -132,6 +151,27 @@ description: "Pemetrexed: الاستطباب الجديد المتوقع Pleural
 يُراجع نشرة العبوة للتحذيرات والاحتياطات التفصيلية، ومنها المكملات الفيتامينية المصاحبة المعتادة (حمض الفوليك وفيتامين B12) التي لم ترد في البيانات المجمعة.
 
 ---
+
+<!-- review:begin sa-lf-20261225-pemetrexed-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Pemetrexed في هذه البيانات: 8، منها مدرج حالياً: 8، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | PEMETREXED | 8 |
+| الشركة المصنّعة | Jiangsu Hansoh Pharmaceutical Group Co | 1 |
+| الشركة المصنّعة | Gland Pharma Limited | 1 |
+| الشركة المصنّعة | Hetero Labs Limited Unit – V | 1 |
+| الشركة المصنّعة | Dr. Reddy’s Laboratories Ltd. Formulation Unit VII | 1 |
+| الشركة المصنّعة | ELI LILLY | 1 |
+| الشركة المصنّعة | بنود أخرى: 3 | 3 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 8 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 8. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-pemetrexed-1 -->
 
 ## اعتبارات السلامة
 
@@ -172,6 +212,8 @@ description: "Pemetrexed: الاستطباب الجديد المتوقع Pleural
 |------|------|------|------|
 | 2026-11-06 | حُذف: «تقييم الوضع التنظيمي للمنتجات الملغاة» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 8) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 6 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 

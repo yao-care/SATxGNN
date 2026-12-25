@@ -101,6 +101,22 @@ predicted_indications: ["female breast carcinoma"]
 
 ---
 
+<!-- review:begin sa-lt-20261225-irinotecan-1 -->
+
+## التجارب السريرية المسجلة في السعودية
+
+يعرض هذا الجدول التجارب السريرية التدخلية (interventional) المسجلة في ClinicalTrials.gov التي يكون فيها Irinotecan تدخلاً، ويقع موقع بحث واحد على الأقل من مواقعها في السعودية. يختلف هذا الجدول عن قسم «الأدلة من التجارب السريرية» في هذه الصفحة، الذي يتناول تجارب الاستطبابات التي يتنبأ بها النموذج دون تقييد بالدولة؛ أما هذا الجدول فيجيب عن سؤال: هل للدواء تجارب مسجلة في السعودية؟ عناوين التجارب وأسماء مواقع البحث منقولة كما وردت في بيانات التسجيل، دون ترجمة. تسجيل التجربة ليس دليلاً على فعالية الدواء، ولا يغيّر مستوى الأدلة أو التوصيات في هذه الصفحة.
+
+| رقم التسجيل | عنوان التجربة | المرحلة | الحالة | عدد المشاركين | مواقع البحث في السعودية | الفترة |
+|------|------|------|------|------|------|------|
+| [NCT03533582](https://clinicaltrials.gov/study/NCT03533582) | Cisplatin and Combination Chemotherapy in Treating Children and Young Adults With Hepatoblastoma or Liver Cancer After Surgery | Phase 3 | Active Not Recruiting | 537 | King Faisal Specialist Hospital and Research Centre | 2018-05-24 – 2027-03-31 |
+| [NCT04322318](https://clinicaltrials.gov/study/NCT04322318) | A Study of Combination Chemotherapy for Patients With Newly Diagnosed DAWT and Relapsed FHWT | Phase 2 | Recruiting | 256 | King Faisal Specialist Hospital and Research Centre | 2020-10-19 – 2027-07-01 |
+| [NCT01608464](https://clinicaltrials.gov/study/NCT01608464) | Pre-op Chemo-RT w/CDDP/5FU vs Chemo w/ Docetaxel/Irinotecan in PET Non Responder Resectable Esophagus Cancer | Phase 2 | Terminated | 170 | King Faisal Specialist Hospital & Research Center | 2012-05 – 2015-09 |
+
+المصدر: ClinicalTrials.gov (عامل التصفية AREA[LocationCountry]Saudi Arabia AND AREA[StudyType]INTERVENTIONAL) — عدد التجارب: 3، ويُعرض منها في الجدول 3، مرتبة حسب المرحلة وعدد المشاركين. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lt-20261225-irinotecan-1 -->
+
 ## معلومات السوق في السعودية
 
 الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم. نص الاستطباب المعتمد وشكل الجرعة غير متوفرين في البيانات المجمّعة.
@@ -140,6 +156,27 @@ predicted_indications: ["female breast carcinoma"]
 يُرجى الرجوع إلى تحذيرات ونشرة العبوة للتفاصيل.
 
 ---
+
+<!-- review:begin sa-lf-20261225-irinotecan-1 -->
+
+## ملخص وقائع التسجيل في السعودية
+
+هذا الجدول يولّده البرنامج من بيانات التسجيل لدى الهيئة العامة للغذاء والدواء (SFDA) المستخدمة في هذا التقرير. عدد المستحضرات المسجلة لـ Irinotecan في هذه البيانات: 6، منها مدرج حالياً: 6، ولم يعد مدرجاً: 0. الأعداد في الجدول تحسب المستحضرات المدرجة فقط، ونصوص عمود البند منقولة بالإنجليزية كما وردت لدى SFDA دون ترجمة.
+
+| الفئة | البند (بالإنجليزية كما لدى SFDA) | عدد المستحضرات المسجلة |
+|------|------|------|
+| المادة الفعالة (كما وردت لدى SFDA) | IRINOTECAN | 6 |
+| الشركة المصنّعة | Emcure Pharmaceuticals Ltd. | 1 |
+| الشركة المصنّعة | PFIZER PERTH PTY LIMITED | 1 |
+| الشركة المصنّعة | Fareva Unterach GmbH | 1 |
+| الشركة المصنّعة | THYMOORGAN PHARMAZIE GMBH | 1 |
+| الشركة المصنّعة | Actavis Italy SpA | 1 |
+| الشركة المصنّعة | بنود أخرى: 1 | 1 |
+| نوع التركيبة | مستحضر بمادة فعالة واحدة | 6 |
+
+المصدر: قائمة المستحضرات المسجلة لدى SFDA (البيانات المفتوحة) كما وردت في هذا التقرير، محسوبة على المستحضرات المدرجة حالياً، وعددها 6. يعيد البرنامج حساب الجدول كلما تغيّرت بيانات التسجيل. تاريخ الاطلاع: 2026-12-25
+
+<!-- review:end sa-lf-20261225-irinotecan-1 -->
 
 ## اعتبارات السلامة
 
@@ -193,6 +230,8 @@ predicted_indications: ["female breast carcinoma"]
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Camptosar (irinotecan hydrochloride) prescribing information, Pharmacia & Upjohn Company LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e518dfc6-7e93-4fee-a66c-51e1ab71c056) |
 | 2026-12-01 | «جميع التراخيص الستة سارية (6 من 6).» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- جميع التراخيص السعودية الستة سارية، وبيانات» ← «- بيانات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
+| 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 6) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2026-12-25 | تجارب سريرية مسجلة في السعودية: 3 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
 
 <!-- review:end log -->
 
