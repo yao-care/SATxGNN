@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Baclofen. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Baclofen؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Baclofen</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Baclofen</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (12)
+
+### [الصحة تحذر من السجائر الإلكترونية: الفيب مش مجرد بخار ويسبب إدمان النيكوتين](https://news.google.com/rss/articles/CBMiREFVX3lxTE84c2xTV0RjczRaTFVuWURsVHVtQ3RYd013ODlBNlR3TTRqLVRvQXdiTWFVRklJR2lmN0pMdVBTdFdxZG1U?oc=5)
+
+2026-12-22 <span class="news-indication-tag">إدمان النيكوتين</span>
+
+<span class="news-basis">الصلة: “إدمان النيكوتين” → داعي الاستعمال المتوقع «nicotine dependence» (L5)</span>
+
+المصدر: [https://www.youlyou.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE84c2xTV0RjczRaTFVuWURsVHVtQ3RYd013ODlBNlR3TTRqLVRvQXdiTWFVRklJR2lmN0pMdVBTdFdxZG1U?oc=5)
+
+---
 
 ### [سارة النحاس تقترح مبادرة وطنية للكشف المبكر عن اضطراب فرط الحركة وتشتت الانتباه بالمدارس - بوابة دار المعارف](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZT29ZZUctV21UT3p5SUQ1Z0FxVUl4NGo5VnVaSEYwZkx0WHhjWllTZTEtT2VwTWNkQUFkaTNVdHBMYmZqbmItWnZhek9MX2xLTXc?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Mepolizumab. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/mepolizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Mepolizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Mepolizumab؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Mepolizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Mepolizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,37 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/mepolizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (12)
+
+### [الفحوصات السريرية وحدها لا تكفي لتشخيص الالتهاب الرئوي لدى الأطفال - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
+
+---
+
+### [وفاة فرانكي فالي.. الالتهاب الرئوي وراء رحيل مطرب The Four Seasons عن 92 عامًا - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiUkFVX3lxTE94TXFzNjZyQmd6YWJIMVduS1MtUUtzRkRRM0UyQmZESFB3QUstSUllbzV6RkN1bmQzdmoyVUFzTW5WbjFINlJBbnZ4QWlhMk9HOXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [بوابة دار الهلال](https://news.google.com/rss/articles/CBMiUkFVX3lxTE94TXFzNjZyQmd6YWJIMVduS1MtUUtzRkRRM0UyQmZESFB3QUstSUllbzV6RkN1bmQzdmoyVUFzTW5WbjFINlJBbnZ4QWlhMk9HOXc?oc=5)
+
+---
+
+### [الالتهاب الرئوي وفشل الجهاز التنفسي وراء وفاة فرانكي فالي رحيل أسطورة فرقة The Four Seasons عن 92 عامًا - صدى البلد](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJWHdJS1RyTmRITWFKYVdRTTlpaElEMUhuZWN0YWJEUzljRmVjRGZHeGdKVDhJQzk0d2VsWFQ5cGNTbi0yTGQ1QlhFMjJNeEZkNXc?oc=5)
+
+2026-12-22 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJWHdJS1RyTmRITWFKYVdRTTlpaElEMUhuZWN0YWJEUzljRmVjRGZHeGdKVDhJQzk0d2VsWFQ5cGNTbi0yTGQ1QlhFMjJNeEZkNXc?oc=5)
+
+---
 
 ### [عقار تجريبي لعلاج نقص الصفائح الدموية المناعي يخفق في تحقيق هدفه - قناة المملكة](https://news.google.com/rss/articles/CBMivgRBVV95cUxNeUE0YzJFZ29YYWVDVkRXY3JPb1VyOTZzejVkUG9lOWY3VWFzRTQtSlBSQXo2Wl9Wbi1ENHl6aXc2VjExb3ozM3FwSHZMWDRpNFlyekFVVXEwNWtKWjFUbktqRFZqN0hHWThYVUM4ejRTalJiU3M4VTNPOVRBUmhCS3c5dGIyRFE5RC10TTc1MjV0VjRxWWQwVE5ZaUtrMC1LdHRXVVBnclBrb2NzNHd4cUR4V2hJb0NDY3Y1cG9hZ0RtQndTdExoTWtoQ2t4aVB4RTE0TkRJZTNRcWhnb1QwWnpCRk82c2JqMFNHSzRrYTRGNXFuZGw4clhFSmhCVDdLZmQtc2l6Z2ZEREt1TEg2ZXZwUXBocjZ4YWcxTm9hZkNHeHE5TG1iMkR1OTByQl9LWTJYZzFmMEh0YXBTUDRheWl4bFRURWZZZXRCLXpkQWNBd3h2UUYwZVRYeWJiX3lyUkExM3F2WFVleGhNX24wMi1nNUdpSzFPU09mNTg4b1UzNW9BQzU1MFVsUWdNWWNOZm5WalVsZmtDeTFhMHdjYlpZa3l5azNmZ25DQ0hCUTNkNmx1b3NsRVNHREpjUXE3Y1o2U3hVaVY0QmZZTUdYQjdiOGxRMldTUExmTUgtbVdwX29WZ0hLYW0zbEhfZm9PRGtkcDdfdTd2TUxOZ2ZKZ2lVbUMzYWtuZzVVSXVZeG9xQWNwT1I1SWszcDhPUWJpdXBuLVBzdTZlSFlDcDdSc3pDUlYxWVhySWJ6dnl3?oc=5)
 
@@ -96,16 +126,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “الالتهاب الرئوي” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [ahdath24.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NLUFkdHEtN0NoUzFURnF0M2tfZ2p6VVR0eFB5YkxxcHVZdllkSWc4UTJzS25HTEczZTNSNFBZWWVxcXlydTVnOG9aTnBaLWpv?oc=5)
-
----
-
-### [الفحوصات السريرية وحدها لا تكفي لتشخيص الالتهاب الرئوي لدى الأطفال - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">الالتهاب الرئوي</span>
-
-<span class="news-basis">الصلة: “الالتهاب الرئوي” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
 
 ---
 

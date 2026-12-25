@@ -1,16 +1,110 @@
 ---
-layout: id_redirect
-permalink: /news/eribulin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Eribulin"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Eribulin. 9 من دواعي الاستعمال المتوقعة."
+permalink: /news/eribulin/
+last_modified_at: 2026-12-25
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/eribulin/">
-<meta http-equiv="refresh" content="0; url=/drugs/eribulin/">
-<script>location="/drugs/eribulin/"</script>
-<a href="/drugs/eribulin/">/drugs/eribulin/</a>
-</html>
+
+# أخبار عن Eribulin
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Eribulin؟">
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Eribulin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Eribulin وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L5</li>
+<li><strong>دواعي الاستعمال المتوقعة (9)</strong>:<ul>
+<li>حمى البحر الأبيض المتوسط العائلية الصبغية الجسمية المتنحية (autosomal recessive familial Mediterranean fever)</li>
+<li>الساركوما الليفية الجلدية الناتئة (dermatofibrosarcoma protuberans)</li>
+<li>pleural mesothelioma</li>
+<li>malignant peritoneal mesothelioma</li>
+<li>pleural adenomatoid tumor</li>
+<li>pleural biphasic mesothelioma</li>
+<li>الأورام الليفية (fibroblastic neoplasm)</li>
+<li>الورم المتوسطي الظهاري الجنبي (pleural epithelioid mesothelioma)</li>
+<li>ساركوما الليف القلبية (heart fibrosarcoma)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/eribulin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (2)
+
+### [كندا.. تقنية طبية مبتكرة تتيح علاج الأورام الليفية الرحمية دون جراحة](https://news.google.com/rss/articles/CBMinARBVV95cUxNNlNOQ1RUNEk1X2hvWVZJaldBaDhQSkhURGJjMHp5R3RtRzdISTRGV2p1QW55ekJkTmNoZ3ZIdWlsZWlTakZBSjRiVXJ1T0tTQXFGcXAtRXVZQmRHMExfMnh6Wm1lNElSb1JEa3VlWDVWZXpleHVhajJVbHE2azNfTE9WclpyQkZOanhrRDZMVHF0RG1yLTZnT1h6QlhORmcwdVpZb0ljVGpyOUJrUDhUcWd2bGF3Sm1hVmxwM3VrcGdVNkIwZ0tBX2JJcHhvM19ZbGltZVBMM0ZhNHVUSzhnM3FoQ2pKbFEydGtlOHZ0b01fUWNaU20xSzRTVGxoNmRLMDQ2SVNXaWhiX2J1ZHJLdG5LdHFEck9oWUhtNTE0LVBBWFZ4MGhBX2xxWWlfOWoxRGZRR19xRlJ1Mmt3VXE0WnNnUWdKRTBCd0l5Y3AwWS1KZDVzLUk1ZmRLZ2lHQmlTVmtBNThJVEhWZjl0ZXVzSzUwbklmZU1ScEZSTGZDVmo3WEtLTVhGSkxuMlU4blIyY2VHSnNxUUhpbl95RjhSQXE3c083LWxGZXVOV2psUTNtVEFpa1ZEaFVZQ0x1UGlYWkNYYnlBNFlJUTktcjIxblVYTXUxbXhrSEphYjh4ajVtT25XYjRyTXpJMTNxX2xlYzU1Q1hUdEtYaHY1Vm81M1NUbVVRa0RIVU9OVXItSnJBMzVMOXM5eWkweGI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">الأورام الليفية</span>
+
+<span class="news-basis">الصلة: “الأورام الليفية” → داعي الاستعمال المتوقع «الأورام الليفية (fibroblastic neoplasm)» (L5)</span>
+
+المصدر: [Maroc24](https://news.google.com/rss/articles/CBMinARBVV95cUxNNlNOQ1RUNEk1X2hvWVZJaldBaDhQSkhURGJjMHp5R3RtRzdISTRGV2p1QW55ekJkTmNoZ3ZIdWlsZWlTakZBSjRiVXJ1T0tTQXFGcXAtRXVZQmRHMExfMnh6Wm1lNElSb1JEa3VlWDVWZXpleHVhajJVbHE2azNfTE9WclpyQkZOanhrRDZMVHF0RG1yLTZnT1h6QlhORmcwdVpZb0ljVGpyOUJrUDhUcWd2bGF3Sm1hVmxwM3VrcGdVNkIwZ0tBX2JJcHhvM19ZbGltZVBMM0ZhNHVUSzhnM3FoQ2pKbFEydGtlOHZ0b01fUWNaU20xSzRTVGxoNmRLMDQ2SVNXaWhiX2J1ZHJLdG5LdHFEck9oWUhtNTE0LVBBWFZ4MGhBX2xxWWlfOWoxRGZRR19xRlJ1Mmt3VXE0WnNnUWdKRTBCd0l5Y3AwWS1KZDVzLUk1ZmRLZ2lHQmlTVmtBNThJVEhWZjl0ZXVzSzUwbklmZU1ScEZSTGZDVmo3WEtLTVhGSkxuMlU4blIyY2VHSnNxUUhpbl95RjhSQXE3c083LWxGZXVOV2psUTNtVEFpa1ZEaFVZQ0x1UGlYWkNYYnlBNFlJUTktcjIxblVYTXUxbXhrSEphYjh4ajVtT25XYjRyTXpJMTNxX2xlYzU1Q1hUdEtYaHY1Vm81M1NUbVVRa0RIVU9OVXItSnJBMzVMOXM5eWkweGI?oc=5)
+
+---
+
+### [لأول مرة في كندا.. مستشفى في تورنتو يعالج الأورام الليفية بالرحم دون شقوق جراحية - كندا نيوز 24](https://news.google.com/rss/articles/CBMivwJBVV95cUxOaGh3d3JzZXBTNUVxbWpNYkhDUzJzeEZiNkFkN1A1Mm9HTW9IdG1EUTI3WUhKbXlfcnJFOW1qbzVOMDZJVXdQZTlrWER5UVdUcjFERnB2X1laanhObmQ2ZGpGRHBsSURweGNmdHA0NUlfaXAzMHAxMFVXMFlmX1ZhelI2T0hld2duQlVMbXZUc3diM1Z0aVd4bEpxR2NXLXlaSjFMUTNIVHlTR0wtOUZOeXpPUTQwU3hyTG1vNEZsZExyOE1YM1M2cGtYRE40V01KVFl4RFlMQVFLZUl4Q1dSeUZwMGpYOGU3X25Sa2VKZFQ2akR4Y202WlA4a2wzZ3FzX2lBUGp0NFI1V3lMT0VicEowbFRiSUx2TVNhaEw2bDFzSnFGaTE3NFVrX0JWdlZ0aUxWa19FOFJjVXV3MjNz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الأورام الليفية</span>
+
+<span class="news-basis">الصلة: “الأورام الليفية” → داعي الاستعمال المتوقع «الأورام الليفية (fibroblastic neoplasm)» (L5)</span>
+
+المصدر: [كندا نيوز 24](https://news.google.com/rss/articles/CBMivwJBVV95cUxOaGh3d3JzZXBTNUVxbWpNYkhDUzJzeEZiNkFkN1A1Mm9HTW9IdG1EUTI3WUhKbXlfcnJFOW1qbzVOMDZJVXdQZTlrWER5UVdUcjFERnB2X1laanhObmQ2ZGpGRHBsSURweGNmdHA0NUlfaXAzMHAxMFVXMFlmX1ZhelI2T0hld2duQlVMbXZUc3diM1Z0aVd4bEpxR2NXLXlaSjFMUTNIVHlTR0wtOUZOeXpPUTQwU3hyTG1vNEZsZExyOE1YM1M2cGtYRE40V01KVFl4RFlMQVFLZUl4Q1dSeUZwMGpYOGU3X25Sa2VKZFQ2akR4Y202WlA4a2wzZ3FzX2lBUGp0NFI1V3lMT0VicEowbFRiSUx2TVNhaEw2bDFzSnFGaTE3NFVrX0JWdlZ0aUxWa19FOFJjVXV3MjNz?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

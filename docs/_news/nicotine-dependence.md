@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن إدمان النيكوتين (nicotine dependence)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن إدمان النيكوتين (nicotine dependence). 3 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن إدمان النيكوتين (nicotine dependence). 4 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن إدمان النيكوتين (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ إدمان النيكوتين (nicotine dependence)؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>إدمان النيكوتين (nicotine dependence)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>إدمان النيكوتين (nicotine dependence)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-20
 </ul>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [الصحة تحذر من السجائر الإلكترونية: الفيب مش مجرد بخار ويسبب إدمان النيكوتين](https://news.google.com/rss/articles/CBMiREFVX3lxTE84c2xTV0RjczRaTFVuWURsVHVtQ3RYd013ODlBNlR3TTRqLVRvQXdiTWFVRklJR2lmN0pMdVBTdFdxZG1U?oc=5)
+
+2026-12-22
+
+المصدر: [https://www.youlyou.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE84c2xTV0RjczRaTFVuWURsVHVtQ3RYd013ODlBNlR3TTRqLVRvQXdiTWFVRklJR2lmN0pMdVBTdFdxZG1U?oc=5)
+
+---
 
 ### [الصحة تحذر من السجائر الإلكترونية: «الڤيب» قد يسبب إدمان النيكوتين](https://news.google.com/rss/articles/CBMijARBVV95cUxONmdsRGRhQ1BodS1vaUdieUlRS21NdTBMVXFmM2NDWGlIWEp4OWJtVVlveGs5VkJwNzV1dXlFNENYNURKaU5rQUZNa1dJNGV6SDJXUU54bkJYYlJKTnhFZGFyb3lZa3hLaG5tZnd0UVhDazJ0d25LNFFWcGJkNVF1V1dkYlVqNm5aTkxfeWJKLW02MjI0QmdzZTdqN2RsVGI3U0ZuREh4a0E2VEMtRGp5NWl5di1HLXFQdjB1emJtcmEzeVFPckxYMVFTN3hEYlNsdU5pS0NLQmdWOVllQnJYZEIzbmp2NVRpM2FCZ1FhZVkxdHhqcUpaZ291UWNzLWVrYWl6MHhaQzRjdjVpMWhUcno5R0NNODU2Vk5pR05SdGNvc3FmSnVOVndLMDhXa3E4bDVSOVJrSG44Q3pEZFZ6eDNyTnNVMXpvcWUtMFpiWl8tYXY3NFBUNkxaVktYR0lreEU1RkFVTzRUQk9GdDRBaVpWZng3YWF1alp2M3QzaENybmU3ZnBGZjRFVGo3U0p1OE9xdE41Y1ZYeU93aHNFdHhXcVFWc1NqcjA2NFN4YWpnZjN3WlA1ZGtTX2JNNlFQVnQyaXVESDBMbWl1d0RJeXBiUEM2cEtOel96eVNqT3FoY2xuZTlyQkJDUkE1UVlRZDU0TmlOZjlpMFNpWTdCMmJPUzIyczdHZ2xLbg?oc=5)
 

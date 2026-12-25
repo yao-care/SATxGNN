@@ -205,12 +205,12 @@
     {
       "url": "/news/amikacin/",
       "title": "أخبار عن Amikacin",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/aminophylline/": [
@@ -436,12 +436,12 @@
     {
       "url": "/news/azithromycin/",
       "title": "أخبار عن Azithromycin",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/bacampicillin/": [
@@ -465,12 +465,12 @@
     {
       "url": "/news/baclofen/",
       "title": "أخبار عن Baclofen",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/nicotine-dependence/",
       "title": "أخبار عن إدمان النيكوتين (nicotine dependence)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/baricitinib/": [
@@ -831,12 +831,12 @@
     {
       "url": "/news/cefazolin/",
       "title": "أخبار عن Cefazolin",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/cefoperazone/": [
@@ -882,12 +882,12 @@
     {
       "url": "/news/cefprozil/",
       "title": "أخبار عن Cefprozil",
-      "count": 11
+      "count": 13
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/urinary-tract-infection/",
@@ -1704,12 +1704,12 @@
     {
       "url": "/news/doxycycline/",
       "title": "أخبار عن Doxycycline",
-      "count": 12
+      "count": 14
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/acne/",
@@ -1944,6 +1944,18 @@
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "أخبار عن مرض العصبون الحركي (amyotrophic lateral sclerosis)",
+      "count": 2
+    }
+  ],
+  "/drugs/eribulin/": [
+    {
+      "url": "/news/eribulin/",
+      "title": "أخبار عن Eribulin",
+      "count": 2
+    },
+    {
+      "url": "/news/fibroblastic-neoplasm/",
+      "title": "أخبار عن الأورام الليفية (fibroblastic neoplasm)",
       "count": 2
     }
   ],
@@ -2633,7 +2645,12 @@
     {
       "url": "/news/imatinib/",
       "title": "أخبار عن Imatinib",
-      "count": 1
+      "count": 3
+    },
+    {
+      "url": "/news/fibroblastic-neoplasm/",
+      "title": "أخبار عن الأورام الليفية (fibroblastic neoplasm)",
+      "count": 2
     },
     {
       "url": "/news/myeloid-leukemia/",
@@ -2650,12 +2667,12 @@
     {
       "url": "/news/imipenem/",
       "title": "أخبار عن Imipenem",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/imipramine/": [
@@ -3179,12 +3196,12 @@
     {
       "url": "/news/mepolizumab/",
       "title": "أخبار عن Mepolizumab",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/thrombocytopenia-due-to-immune-destruction/",
@@ -3452,12 +3469,12 @@
     {
       "url": "/news/moxifloxacin/",
       "title": "أخبار عن Moxifloxacin",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/moxonidine/": [
@@ -3811,6 +3828,11 @@
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/fibroblastic-neoplasm/",
+      "title": "أخبار عن الأورام الليفية (fibroblastic neoplasm)",
+      "count": 2
     }
   ],
   "/drugs/pefloxacin/": [
@@ -3903,6 +3925,18 @@
       "url": "/news/diabetic-nephropathy/",
       "title": "أخبار عن اعتلال الكلى السكري (diabetic nephropathy)",
       "count": 1
+    }
+  ],
+  "/drugs/pirfenidone/": [
+    {
+      "url": "/news/pirfenidone/",
+      "title": "أخبار عن Pirfenidone",
+      "count": 2
+    },
+    {
+      "url": "/news/fibroblastic-neoplasm/",
+      "title": "أخبار عن الأورام الليفية (fibroblastic neoplasm)",
+      "count": 2
     }
   ],
   "/drugs/pitavastatin/": [
@@ -4728,12 +4762,12 @@
     {
       "url": "/news/telavancin/",
       "title": "أخبار عن Telavancin",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/telbivudine/": [
@@ -4752,12 +4786,12 @@
     {
       "url": "/news/telithromycin/",
       "title": "أخبار عن Telithromycin",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/telmisartan/": [

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Imatinib. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/imatinib/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-25
 ---
 
 # أخبار عن Imatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Imatinib؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Imatinib</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Imatinib</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-11
 <p><a href="{{ '/drugs/imatinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (3)
+
+### [كندا.. تقنية طبية مبتكرة تتيح علاج الأورام الليفية الرحمية دون جراحة](https://news.google.com/rss/articles/CBMinARBVV95cUxNNlNOQ1RUNEk1X2hvWVZJaldBaDhQSkhURGJjMHp5R3RtRzdISTRGV2p1QW55ekJkTmNoZ3ZIdWlsZWlTakZBSjRiVXJ1T0tTQXFGcXAtRXVZQmRHMExfMnh6Wm1lNElSb1JEa3VlWDVWZXpleHVhajJVbHE2azNfTE9WclpyQkZOanhrRDZMVHF0RG1yLTZnT1h6QlhORmcwdVpZb0ljVGpyOUJrUDhUcWd2bGF3Sm1hVmxwM3VrcGdVNkIwZ0tBX2JJcHhvM19ZbGltZVBMM0ZhNHVUSzhnM3FoQ2pKbFEydGtlOHZ0b01fUWNaU20xSzRTVGxoNmRLMDQ2SVNXaWhiX2J1ZHJLdG5LdHFEck9oWUhtNTE0LVBBWFZ4MGhBX2xxWWlfOWoxRGZRR19xRlJ1Mmt3VXE0WnNnUWdKRTBCd0l5Y3AwWS1KZDVzLUk1ZmRLZ2lHQmlTVmtBNThJVEhWZjl0ZXVzSzUwbklmZU1ScEZSTGZDVmo3WEtLTVhGSkxuMlU4blIyY2VHSnNxUUhpbl95RjhSQXE3c083LWxGZXVOV2psUTNtVEFpa1ZEaFVZQ0x1UGlYWkNYYnlBNFlJUTktcjIxblVYTXUxbXhrSEphYjh4ajVtT25XYjRyTXpJMTNxX2xlYzU1Q1hUdEtYaHY1Vm81M1NUbVVRa0RIVU9OVXItSnJBMzVMOXM5eWkweGI?oc=5)
+
+2026-12-24 <span class="news-indication-tag">الأورام الليفية</span>
+
+<span class="news-basis">الصلة: “الأورام الليفية” → داعي الاستعمال المتوقع «الأورام الليفية (fibroblastic neoplasm)» (L5)</span>
+
+المصدر: [Maroc24](https://news.google.com/rss/articles/CBMinARBVV95cUxNNlNOQ1RUNEk1X2hvWVZJaldBaDhQSkhURGJjMHp5R3RtRzdISTRGV2p1QW55ekJkTmNoZ3ZIdWlsZWlTakZBSjRiVXJ1T0tTQXFGcXAtRXVZQmRHMExfMnh6Wm1lNElSb1JEa3VlWDVWZXpleHVhajJVbHE2azNfTE9WclpyQkZOanhrRDZMVHF0RG1yLTZnT1h6QlhORmcwdVpZb0ljVGpyOUJrUDhUcWd2bGF3Sm1hVmxwM3VrcGdVNkIwZ0tBX2JJcHhvM19ZbGltZVBMM0ZhNHVUSzhnM3FoQ2pKbFEydGtlOHZ0b01fUWNaU20xSzRTVGxoNmRLMDQ2SVNXaWhiX2J1ZHJLdG5LdHFEck9oWUhtNTE0LVBBWFZ4MGhBX2xxWWlfOWoxRGZRR19xRlJ1Mmt3VXE0WnNnUWdKRTBCd0l5Y3AwWS1KZDVzLUk1ZmRLZ2lHQmlTVmtBNThJVEhWZjl0ZXVzSzUwbklmZU1ScEZSTGZDVmo3WEtLTVhGSkxuMlU4blIyY2VHSnNxUUhpbl95RjhSQXE3c083LWxGZXVOV2psUTNtVEFpa1ZEaFVZQ0x1UGlYWkNYYnlBNFlJUTktcjIxblVYTXUxbXhrSEphYjh4ajVtT25XYjRyTXpJMTNxX2xlYzU1Q1hUdEtYaHY1Vm81M1NUbVVRa0RIVU9OVXItSnJBMzVMOXM5eWkweGI?oc=5)
+
+---
+
+### [لأول مرة في كندا.. مستشفى في تورنتو يعالج الأورام الليفية بالرحم دون شقوق جراحية - كندا نيوز 24](https://news.google.com/rss/articles/CBMivwJBVV95cUxOaGh3d3JzZXBTNUVxbWpNYkhDUzJzeEZiNkFkN1A1Mm9HTW9IdG1EUTI3WUhKbXlfcnJFOW1qbzVOMDZJVXdQZTlrWER5UVdUcjFERnB2X1laanhObmQ2ZGpGRHBsSURweGNmdHA0NUlfaXAzMHAxMFVXMFlmX1ZhelI2T0hld2duQlVMbXZUc3diM1Z0aVd4bEpxR2NXLXlaSjFMUTNIVHlTR0wtOUZOeXpPUTQwU3hyTG1vNEZsZExyOE1YM1M2cGtYRE40V01KVFl4RFlMQVFLZUl4Q1dSeUZwMGpYOGU3X25Sa2VKZFQ2akR4Y202WlA4a2wzZ3FzX2lBUGp0NFI1V3lMT0VicEowbFRiSUx2TVNhaEw2bDFzSnFGaTE3NFVrX0JWdlZ0aUxWa19FOFJjVXV3MjNz?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الأورام الليفية</span>
+
+<span class="news-basis">الصلة: “الأورام الليفية” → داعي الاستعمال المتوقع «الأورام الليفية (fibroblastic neoplasm)» (L5)</span>
+
+المصدر: [كندا نيوز 24](https://news.google.com/rss/articles/CBMivwJBVV95cUxOaGh3d3JzZXBTNUVxbWpNYkhDUzJzeEZiNkFkN1A1Mm9HTW9IdG1EUTI3WUhKbXlfcnJFOW1qbzVOMDZJVXdQZTlrWER5UVdUcjFERnB2X1laanhObmQ2ZGpGRHBsSURweGNmdHA0NUlfaXAzMHAxMFVXMFlmX1ZhelI2T0hld2duQlVMbXZUc3diM1Z0aVd4bEpxR2NXLXlaSjFMUTNIVHlTR0wtOUZOeXpPUTQwU3hyTG1vNEZsZExyOE1YM1M2cGtYRE40V01KVFl4RFlMQVFLZUl4Q1dSeUZwMGpYOGU3X25Sa2VKZFQ2akR4Y202WlA4a2wzZ3FzX2lBUGp0NFI1V3lMT0VicEowbFRiSUx2TVNhaEw2bDFzSnFGaTE3NFVrX0JWdlZ0aUxWa19FOFJjVXV3MjNz?oc=5)
+
+---
 
 ### ["نيتشر" تكتشف بدايات ابيضاض الدم النقوي قبل 50 عاماً من التشخيص](https://news.google.com/rss/articles/CBMiREFVX3lxTE5sMGl0S3VoVHZOOTV2UW5Cc0VJd2dlUWV3dW8zUk9hWDQ0dDBHcHhFMERwREFpSkdSZk9udHktb1JZWWsz?oc=5)
 
