@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Atosiban. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن Atosiban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Atosiban؟">
-يوجد حاليًا <strong>46 خبرًا</strong> عن <strong>Atosiban</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>47 خبرًا</strong> عن <strong>Atosiban</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (46)
+## أخبار ذات صلة (47)
+
+### [ورشة عمل علمية بعنوان "أرض الأحجار المزهرة" حول تشخيص وعلاج أمراض الأوعية الدموية الدماغية والسكتة الدماغية.](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzdMVFpyd0V1WjA1WElzVDlUS3d5NW5JOGh1TjZZb3lzQ3VpVVVnd3BDak9BLUFHVE0wLWVEc3R0UXVVN3lLeU1seVdfWHlKQ0xraWpMYzU1ZnJ1bGwtV3dGTUVBdVE0OVlvQ0pyUmZyRkg5azlfVkpCYjdKOU5PZWpack10UFRuTnNSYXNqMGxNaE8wNldkdUZLWVliWk5PNEdBR0FpeUdHZlI1QXV4Smx3?oc=5)
+
+2026-12-26 <span class="news-indication-tag">أمراض الأوعية الدموية الدماغية</span> <span class="news-indication-tag">أمراض الأوعية الدموية</span>
+
+<span class="news-basis">الصلة: “أمراض الأوعية الدموية” → داعي الاستعمال المتوقع «مرض الأوعية الدموية (vascular disease)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzdMVFpyd0V1WjA1WElzVDlUS3d5NW5JOGh1TjZZb3lzQ3VpVVVnd3BDak9BLUFHVE0wLWVEc3R0UXVVN3lLeU1seVdfWHlKQ0xraWpMYzU1ZnJ1bGwtV3dGTUVBdVE0OVlvQ0pyUmZyRkg5azlfVkpCYjdKOU5PZWpack10UFRuTnNSYXNqMGxNaE8wNldkdUZLWVliWk5PNEdBR0FpeUdHZlI1QXV4Smx3?oc=5)
+
+---
 
 ### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
 

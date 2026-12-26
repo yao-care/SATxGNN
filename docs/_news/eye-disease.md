@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن أمراض العيون (eye disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن أمراض العيون (eye disease). 19 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن أمراض العيون (eye disease). 22 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/eye-disease/
 last_modified_at: 2026-12-26
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ أمراض العيون (eye disease)؟">
-يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>أمراض العيون (eye disease)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>أمراض العيون (eye disease)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-26
 </ul>
 </div>
 
-## أخبار ذات صلة (19)
+## أخبار ذات صلة (22)
+
+### [قافلة طبية متخصصة للكشف عن أمراض العيون بالمجان - عالم المال](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPSmY3Z0h1YXV2S2JjRVNLbW84cjFZcmx1cGRBUGhwYlUtZXg0UDZ5T2lvWU9aM0tDTVpiRlVLbjdsTkVUdWRsSER4aFRfSHo3cmpjc0ZJYWQwRjFFcEF0c0xjRlBqYnY4aUxwUjlFa1lxdGtEMVRiUzExQ3cxY21XeFZrWjFDeko5UmFuM0cwaHpaZ1daUy1kS3paMHJIbDdRM2tCOWVmc2VkVXFQYjdnamszNEtSUUluSUdBVjBjSnpDeWZhMTQwX3k4UEp4NUtqTXdEeFdxTHNwZ0ZvNVpDNnpPNGh6T2lhU012dFl6VjA3ZkdLc0pKRDU3ZFhiT0FfX2xRcmV4UHVsWXVlZk5heWxWeGptSGt6TWJRRS1uN0RTcy13UkZSaGZEallVRUZkU1FIbDRyZUtmNmRzRWlhNUpHalZQNFpSemZRYWZHZDdtR1d2Z1hZVG5MeEhfQVVa?oc=5)
+
+2026-12-26
+
+المصدر: [عالم المال](https://news.google.com/rss/articles/CBMi4AJBVV95cUxPSmY3Z0h1YXV2S2JjRVNLbW84cjFZcmx1cGRBUGhwYlUtZXg0UDZ5T2lvWU9aM0tDTVpiRlVLbjdsTkVUdWRsSER4aFRfSHo3cmpjc0ZJYWQwRjFFcEF0c0xjRlBqYnY4aUxwUjlFa1lxdGtEMVRiUzExQ3cxY21XeFZrWjFDeko5UmFuM0cwaHpaZ1daUy1kS3paMHJIbDdRM2tCOWVmc2VkVXFQYjdnamszNEtSUUluSUdBVjBjSnpDeWZhMTQwX3k4UEp4NUtqTXdEeFdxTHNwZ0ZvNVpDNnpPNGh6T2lhU012dFl6VjA3ZkdLc0pKRDU3ZFhiT0FfX2xRcmV4UHVsWXVlZk5heWxWeGptSGt6TWJRRS1uN0RTcy13UkZSaGZEallVRUZkU1FIbDRyZUtmNmRzRWlhNUpHalZQNFpSemZRYWZHZDdtR1d2Z1hZVG5MeEhfQVVa?oc=5)
+
+---
+
+### [أخبار مصر : قافلة طبية متخصصة في أمراض العيون لمكافحة مسببات العمى وضعف الإبصار بالمجان بدمياط - نافذة على العالم](https://news.google.com/rss/articles/CBMiUEFVX3lxTE41YnJPa1ZXUFZlWE5yNUN2d0lzQ1FZSTRxdFZBM3VKYjh1UmJ2LUxGMDVncDVZamtkZFJVaXpudnI2S0dWMkZCaS1wc1YxQzBw0gFWQVVfeXFMT0Q4QXcyUTdDZF9La01KdVdLNndjSS02S1NxSkx6YldDbDlPZ1F5ZC1iUkVOY1R4MzVKZF96VEs5UnNsYTM3NEdKTjUxa043NFpkMkVacWc?oc=5)
+
+2026-12-24
+
+المصدر: [نافذة على العالم](https://news.google.com/rss/articles/CBMiUEFVX3lxTE41YnJPa1ZXUFZlWE5yNUN2d0lzQ1FZSTRxdFZBM3VKYjh1UmJ2LUxGMDVncDVZamtkZFJVaXpudnI2S0dWMkZCaS1wc1YxQzBw0gFWQVVfeXFMT0Q4QXcyUTdDZF9La01KdVdLNndjSS02S1NxSkx6YldDbDlPZ1F5ZC1iUkVOY1R4MzVKZF96VEs5UnNsYTM3NEdKTjUxa043NFpkMkVacWc?oc=5)
+
+---
+
+### [البنك الزراعي المصري ومؤسسة مرفت سلطان يطلقان قافلة طبية لمكافحة أمراض العيون بدمياط - جريدة المال](https://news.google.com/rss/articles/CBMihgNBVV95cUxObk9XNVlrVW9rYmFETm1MamFJZjFZTEZvMWNQRUlGTnl6dDE2a1lidVl5MmVUOXpta2t6YmFESE1ZbndSM2ZqMU1KaFdqOW8zRFg2X0F4aDFjTzNHSDBwM1lmWjdUVXNPSjNZM3Z6bWpTa3F6ajdnaUg3ZVZrUWtwNmEzdlBkQ0pmajM0bFVReE1NWnd4UHNlcEhVcGJxNi1VMUhXNHVpWjhETDJNYWF3MWQxRmE2aGJ0MzlHT3VDUTZ1Yjd5dDFXUkVKMEZTdW1rMXNqbDJWN0pDZjV1TXEzMXlzaFlQN0Z2VDdVUUp6Z2FsRUViRzUxdVZ4bnFFV3lSS3k2eGQtcWJHaUVJLTVvT0EyeTVIclZxQ0RKWTJVYWE0SFFHTFoyQ2RZSnZsWXRBdElja3BidXhJdWxUMTRORDU2aXZfUFdzTDJiQ3VsdEdyczFMMUgtNm84Sk5DcHozMGUtZW9wdDZvei14YnRqWVZkSHNOTFRNVVJvc1c1N0Z1YzFheWc?oc=5)
+
+2026-12-24
+
+المصدر: [جريدة المال](https://news.google.com/rss/articles/CBMihgNBVV95cUxObk9XNVlrVW9rYmFETm1MamFJZjFZTEZvMWNQRUlGTnl6dDE2a1lidVl5MmVUOXpta2t6YmFESE1ZbndSM2ZqMU1KaFdqOW8zRFg2X0F4aDFjTzNHSDBwM1lmWjdUVXNPSjNZM3Z6bWpTa3F6ajdnaUg3ZVZrUWtwNmEzdlBkQ0pmajM0bFVReE1NWnd4UHNlcEhVcGJxNi1VMUhXNHVpWjhETDJNYWF3MWQxRmE2aGJ0MzlHT3VDUTZ1Yjd5dDFXUkVKMEZTdW1rMXNqbDJWN0pDZjV1TXEzMXlzaFlQN0Z2VDdVUUp6Z2FsRUViRzUxdVZ4bnFFV3lSS3k2eGQtcWJHaUVJLTVvT0EyeTVIclZxQ0RKWTJVYWE0SFFHTFoyQ2RZSnZsWXRBdElja3BidXhJdWxUMTRORDU2aXZfUFdzTDJiQ3VsdEdyczFMMUgtNm84Sk5DcHozMGUtZW9wdDZvei14YnRqWVZkSHNOTFRNVVJvc1c1N0Z1YzFheWc?oc=5)
+
+---
 
 ### [الذكاء الاصطناعي يحدث ثورة في المستشفيات الحكومية للكشف المبكر عن أمراض العيون والوقاية - بوابة الزهراء الإخبارية](https://news.google.com/rss/articles/CBMiywJBVV95cUxOTFFXT2xvOTFJd3QzOGRIREdZTWxOS0JJOVEzNG5Nd2pOQzAtVXZ1SlJGNzZrdnpRaU4wQl8zS1VibXJnZmFFUTFfam9aamtTc1hFVEJCWHh4NDB0VHFDWDY4Z3ZoRmZoY3YxeUJOeWhxVWJaUkpDb28tQ2FBMDdCQWtycUFfVFNpaDFvSHhQM3NHMEJhdWJVR2tJRTRZZzEtQk1DT3BiWDU4d2ZZaldhamdWTlVMOUNyOGZnS1VoU3FEb3BfX090bGVwWjJxQURxdG9oanBvLXZPdnFMVjg0cnFBSWF0T19xMF8xWFcxbC1QS0tMQ25qTGJ0c050bWdyclFneFZHY3N3Wlk1S3RIc0FuVFFxS3ZPdTBLX1U1aVhjdnJ3TE53SVU5Q05nOWtOTWVFc0xQNUtuNDdsRGg2T0xmN2owTUV5VXJB?oc=5)
 
