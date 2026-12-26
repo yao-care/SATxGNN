@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Rivastigmine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivastigmine؟">
-يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>24 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (23)
+## أخبار ذات صلة (24)
 
 ### [دعم "رمد إمبابة" بأحدث أجهزة الكشف المبكر عن أمراض الجلوكوما واعتلال الشبكية السكري - بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
 
@@ -112,6 +112,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
 
 المصدر: [بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsMWt1T0FhWUlCcnhsTjFoY0tvRlZxVDhXZjViNENkaG9pUVNyeUJ4NldKb2o0TndnYmdWVWQybTh5TTJmdGtEM0d3?oc=5)
+
+---
+
+### [لأول مرة برمد طنطا.. نجاح زراعة صمام لعلاج المياه الزرقاء لمريضة على نفقة الدولة - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5VVdtQ3JsbVczdVNJeUdWcENSc2VTWHA5VVJNdVRvRjNDYW1BcXZzdGNDOS1IRzF4WGRweHNEclFqVUE5S2xz?oc=5)
+
+2026-12-22 <span class="news-indication-tag">المياه الزرقاء</span>
+
+<span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5VVdtQ3JsbVczdVNJeUdWcENSc2VTWHA5VVJNdVRvRjNDYW1BcXZzdGNDOS1IRzF4WGRweHNEclFqVUE5S2xz?oc=5)
 
 ---
 

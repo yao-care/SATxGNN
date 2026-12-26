@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Hydromorphone. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/hydromorphone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن Hydromorphone
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-24
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [يُعد التشخيص المبكر لالتهاب الجيوب الأنفية الحاد أمراً بالغ الأهمية لتجنب الخلط بينه وبين نزلات البرد الشائعة.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVp3RFJ2MUdEOTR5MVF2MnFJTUp6VHdrZ3pscU9ZeEI5NWl1MnRVcXMyM3YtZEIyUHEta2duVnF0MDRxaTNnVTROM0dzR0Y5NGY3QlRhV1ROaEgwbG5BMnRmT01pWWxiQUFIN3JkNU11ZGVVeklmMmlXRmRUcGdpSVFZeGFWQ0Uyd0VrM2ZGUUNPMTVuZWdzNkkyaw?oc=5)
+
+2026-12-25 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVp3RFJ2MUdEOTR5MVF2MnFJTUp6VHdrZ3pscU9ZeEI5NWl1MnRVcXMyM3YtZEIyUHEta2duVnF0MDRxaTNnVTROM0dzR0Y5NGY3QlRhV1ROaEgwbG5BMnRmT01pWWxiQUFIN3JkNU11ZGVVeklmMmlXRmRUcGdpSVFZeGFWQ0Uyd0VrM2ZGUUNPMTVuZWdzNkkyaw?oc=5)
+
+---
 
 ### [6 أسباب تفسر استمرار الكحة بعد البرد ومتى تصبح خطرة - بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTE1xU05oZXRBNG5UWTZydWZsY2tlZ2ZpNHVLVjg0ZmZqMWE4RE12cklKbkotTGZ5enVPZ1lwSmpmOTRVXzNOd19fZ0tR?oc=5)
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LQjYyZzZtVjZfeEFFVnR6S3ljV0YwU2swVXg1WE45RXdsNWlORTJmcWRtaEhqNFpPNUc4cENheVlPQUhnX1JvM3dFc2N0Q2VxSnlv?oc=5)
-
----
-
-### [كيهك.. شهر البرد والبركة وبداية أربعينية الشتاء وأهم التوصيات الزراعية للمزارعين - الفلاح اليوم](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPbjQtSG0yQXo3cG5VRUdMYVRxdHJXYTI5MGJzUEo2U2JzeXctaS1MTTlGRmRsRllnanZ3OFl6b2Z4cUhVN1o2WDFEeW9SLXd4N2JIZXFNOHV1dnNNUFJVWWNrcDlYamNIZXZUMVgzbDRETS05cmNqenl3RWZxMlNWVkd2MTdGdEdEMFhnMUY1LU02cW9OdXBteGVkb1k0aU9FdzVHY3diTXFOVEZvYTNlbV9yaEdIV0J5UjZkOEdtelRSSFFFWjA5aXA4QkJ0NHJEQmM4OVE5TjFLTUVaWG1pLWRRZnNpaTNOSUVmbGlSNXN0V1laTkY2VUlWeG5NUmxkREo3MDZkaHRaY2QtczI3NHZyUDdGR2o2V1dfMFFmTXN6ZTd5UlFrcDRsNnNYYnVUQkJwZkJCcU1XZnRVamFfejNiWWVBTDZ4STAyOUJvRGs?oc=5)
-
-2026-12-10 <span class="news-indication-tag">البرد</span>
-
-<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الفلاح اليوم](https://news.google.com/rss/articles/CBMi0AJBVV95cUxPbjQtSG0yQXo3cG5VRUdMYVRxdHJXYTI5MGJzUEo2U2JzeXctaS1MTTlGRmRsRllnanZ3OFl6b2Z4cUhVN1o2WDFEeW9SLXd4N2JIZXFNOHV1dnNNUFJVWWNrcDlYamNIZXZUMVgzbDRETS05cmNqenl3RWZxMlNWVkd2MTdGdEdEMFhnMUY1LU02cW9OdXBteGVkb1k0aU9FdzVHY3diTXFOVEZvYTNlbV9yaEdIV0J5UjZkOEdtelRSSFFFWjA5aXA4QkJ0NHJEQmM4OVE5TjFLTUVaWG1pLWRRZnNpaTNOSUVmbGlSNXN0V1laTkY2VUlWeG5NUmxkREo3MDZkaHRaY2QtczI3NHZyUDdGR2o2V1dfMFFmTXN6ZTd5UlFrcDRsNnNYYnVUQkJwZkJCcU1XZnRVamFfejNiWWVBTDZ4STAyOUJvRGs?oc=5)
 
 ---
 

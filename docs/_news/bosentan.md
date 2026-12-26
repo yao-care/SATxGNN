@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Bosentan. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/bosentan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن Bosentan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Bosentan؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Bosentan</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Bosentan</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/bosentan/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
+
+### [التهاب الروماتويد - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaTRqQUdWcnU3MGpGQmUwTmVtUDhOX1ZqTnhYd3FxUFEzSGxpQ29zMUdIT3ZmVURFWlBaV1NkS0lNNWZVcURtekI4Mjk3MzJOUExYekdxTVBCdnZWUS1jZjA5ZXJSNG9nNzN4X0RyQ1lxZFZzYnhwb1FPWkJkUXhvM1ZrcHV2Y1FWWnVhZ2R2MnRQZHlfdS1vcnplLTNZRXRocDZrNE5GUFJYMmpnUTdiWm5Yek0zSnRxVTJNcEJ4RTV3djhETWVxT0JfRUZsTldUWF9wM05kUXlFNUJIZGVjV210akM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الروماتويد</span>
+
+<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaTRqQUdWcnU3MGpGQmUwTmVtUDhOX1ZqTnhYd3FxUFEzSGxpQ29zMUdIT3ZmVURFWlBaV1NkS0lNNWZVcURtekI4Mjk3MzJOUExYekdxTVBCdnZWUS1jZjA5ZXJSNG9nNzN4X0RyQ1lxZFZzYnhwb1FPWkJkUXhvM1ZrcHV2Y1FWWnVhZ2R2MnRQZHlfdS1vcnplLTNZRXRocDZrNE5GUFJYMmpnUTdiWm5Yek0zSnRxVTJNcEJ4RTV3djhETWVxT0JfRUZsTldUWF9wM05kUXlFNUJIZGVjV210akM?oc=5)
+
+---
 
 ### [خمسة أخطاء في الطقس البارد تؤدي إلى نوبات النقرس الحادة.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlQ4WGh6ZjU4eFNKZEZjTzh4WnlMczhzamRxMEV4Wmk2Mm9QRDRmMi1naVRLNExDY3pZaXludHNhbGlSY3BzeDZRREZuX0o1NmtJeF9sR3RZV0lyVkl6dUQzTExmc3NNYW1PanBjQ1UtN0NxaVFqZ1QzMlJxRE5MaVl1V1UwQkdnNmFJ?oc=5)
 

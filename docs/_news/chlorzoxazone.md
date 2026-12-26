@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Chlorzoxazone. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/chlorzoxazone/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن Chlorzoxazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Chlorzoxazone؟">
-يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>Chlorzoxazone</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>30 خبرًا</strong> عن <strong>Chlorzoxazone</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/chlorzoxazone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (29)
+## أخبار ذات صلة (30)
+
+### [التهاب الروماتويد - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaTRqQUdWcnU3MGpGQmUwTmVtUDhOX1ZqTnhYd3FxUFEzSGxpQ29zMUdIT3ZmVURFWlBaV1NkS0lNNWZVcURtekI4Mjk3MzJOUExYekdxTVBCdnZWUS1jZjA5ZXJSNG9nNzN4X0RyQ1lxZFZzYnhwb1FPWkJkUXhvM1ZrcHV2Y1FWWnVhZ2R2MnRQZHlfdS1vcnplLTNZRXRocDZrNE5GUFJYMmpnUTdiWm5Yek0zSnRxVTJNcEJ4RTV3djhETWVxT0JfRUZsTldUWF9wM05kUXlFNUJIZGVjV210akM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الروماتويد</span>
+
+<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaTRqQUdWcnU3MGpGQmUwTmVtUDhOX1ZqTnhYd3FxUFEzSGxpQ29zMUdIT3ZmVURFWlBaV1NkS0lNNWZVcURtekI4Mjk3MzJOUExYekdxTVBCdnZWUS1jZjA5ZXJSNG9nNzN4X0RyQ1lxZFZzYnhwb1FPWkJkUXhvM1ZrcHV2Y1FWWnVhZ2R2MnRQZHlfdS1vcnplLTNZRXRocDZrNE5GUFJYMmpnUTdiWm5Yek0zSnRxVTJNcEJ4RTV3djhETWVxT0JfRUZsTldUWF9wM05kUXlFNUJIZGVjV210akM?oc=5)
+
+---
 
 ### [مصر: أمن الكويت الشقيقة جزاً لا يتجزأ من أمننا القومي - تحيا مصر](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1uLVlnSFJNd0h5SzEyM2QwR1hWcFctckxsbWVFNmtuQkhrcnlCU3dkTlhtbVE0VlRPN3dkR0J2T1doX0hpa3FpVg?oc=5)
 

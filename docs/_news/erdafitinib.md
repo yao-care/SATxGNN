@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Erdafitinib. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Erdafitinib؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (16)
+
+### [التهاب الروماتويد - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaTRqQUdWcnU3MGpGQmUwTmVtUDhOX1ZqTnhYd3FxUFEzSGxpQ29zMUdIT3ZmVURFWlBaV1NkS0lNNWZVcURtekI4Mjk3MzJOUExYekdxTVBCdnZWUS1jZjA5ZXJSNG9nNzN4X0RyQ1lxZFZzYnhwb1FPWkJkUXhvM1ZrcHV2Y1FWWnVhZ2R2MnRQZHlfdS1vcnplLTNZRXRocDZrNE5GUFJYMmpnUTdiWm5Yek0zSnRxVTJNcEJ4RTV3djhETWVxT0JfRUZsTldUWF9wM05kUXlFNUJIZGVjV210akM?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الروماتويد</span>
+
+<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaTRqQUdWcnU3MGpGQmUwTmVtUDhOX1ZqTnhYd3FxUFEzSGxpQ29zMUdIT3ZmVURFWlBaV1NkS0lNNWZVcURtekI4Mjk3MzJOUExYekdxTVBCdnZWUS1jZjA5ZXJSNG9nNzN4X0RyQ1lxZFZzYnhwb1FPWkJkUXhvM1ZrcHV2Y1FWWnVhZ2R2MnRQZHlfdS1vcnplLTNZRXRocDZrNE5GUFJYMmpnUTdiWm5Yek0zSnRxVTJNcEJ4RTV3djhETWVxT0JfRUZsTldUWF9wM05kUXlFNUJIZGVjV210akM?oc=5)
+
+---
 
 ### [دراسة: المبيض يستمر في العمل بعد انقطاع الطمث - الشرق الأوسط](https://news.google.com/rss/articles/CBMikwNBVV95cUxObVEtLXJ1VmE5bG1nQTdZRDFveS1jVXMwZE9CRk43U3duUFNvcFE1aXRCUWFJTTBpczgxVHVnR19JLUtBRkpDZ1pub3NudVFKSHB0b2x0LUtFWmMtanI4YWxsQWNCd3A1aEhhbHhwNTRjcEJVSGotSmFxNVlVX3UtR0VjSlVFMk5LYllMMWRBeGZOaXg0NlFyN3FYSUxQRjlTYWZPMjFpV2tDM25UYl8zZVZ3emFkQUF6bGh1dnMzanNwUjFzaEN2VkJEdEVvdk9EY1JIWmdodTVfTldiclBFbjNGSDNzMmVXYlNudk1oeDAtUm1zRXJXMV9Xb0h2eVFOQ09lMnFGclBxbjd4V3JvZmhWcEJ3enVGV05YZG5pVlRneEFzZ1dHOWcxWGVTbDVaMm56blhWcV93alUwTEd2Sllxd3hUcWo5czRJZ1AwSENfY3VfVHJoaXQ5STVERmNZUWxZWm5fX09VNUZ6WVN0amctYUZ6aHpmcG44andhaUxXTlNwa2RldUNHeS1lWWtpZlUw?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Nepafenac. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن Nepafenac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Nepafenac؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Nepafenac</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Nepafenac</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (19)
 
 ### [الذكاء الاصطناعي يحدث ثورة في المستشفيات الحكومية للكشف المبكر عن أمراض العيون والوقاية - بوابة الزهراء الإخبارية](https://news.google.com/rss/articles/CBMiywJBVV95cUxOTFFXT2xvOTFJd3QzOGRIREdZTWxOS0JJOVEzNG5Nd2pOQzAtVXZ1SlJGNzZrdnpRaU4wQl8zS1VibXJnZmFFUTFfam9aamtTc1hFVEJCWHh4NDB0VHFDWDY4Z3ZoRmZoY3YxeUJOeWhxVWJaUkpDb28tQ2FBMDdCQWtycUFfVFNpaDFvSHhQM3NHMEJhdWJVR2tJRTRZZzEtQk1DT3BiWDU4d2ZZaldhamdWTlVMOUNyOGZnS1VoU3FEb3BfX090bGVwWjJxQURxdG9oanBvLXZPdnFMVjg0cnFBSWF0T19xMF8xWFcxbC1QS0tMQ25qTGJ0c050bWdyclFneFZHY3N3Wlk1S3RIc0FuVFFxS3ZPdTBLX1U1aVhjdnJ3TE53SVU5Q05nOWtOTWVFc0xQNUtuNDdsRGg2T0xmN2owTUV5VXJB?oc=5)
 
@@ -51,6 +51,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
 
 المصدر: [بوابة الزهراء الإخبارية](https://news.google.com/rss/articles/CBMiywJBVV95cUxOTFFXT2xvOTFJd3QzOGRIREdZTWxOS0JJOVEzNG5Nd2pOQzAtVXZ1SlJGNzZrdnpRaU4wQl8zS1VibXJnZmFFUTFfam9aamtTc1hFVEJCWHh4NDB0VHFDWDY4Z3ZoRmZoY3YxeUJOeWhxVWJaUkpDb28tQ2FBMDdCQWtycUFfVFNpaDFvSHhQM3NHMEJhdWJVR2tJRTRZZzEtQk1DT3BiWDU4d2ZZaldhamdWTlVMOUNyOGZnS1VoU3FEb3BfX090bGVwWjJxQURxdG9oanBvLXZPdnFMVjg0cnFBSWF0T19xMF8xWFcxbC1QS0tMQ25qTGJ0c050bWdyclFneFZHY3N3Wlk1S3RIc0FuVFFxS3ZPdTBLX1U1aVhjdnJ3TE53SVU5Q05nOWtOTWVFc0xQNUtuNDdsRGg2T0xmN2owTUV5VXJB?oc=5)
+
+---
+
+### [الذكاء الاصطناعي يحدث ثورة في المستشفيات الحكومية لكشف أمراض العيون مبكرا قبل فقدان البصر](https://news.google.com/rss/articles/CBMiQEFVX3lxTE14bzk0eFhMZzg4T1hsc2ZaZ0EyejZVbU5pUzF3YzBvSW5odU8xQ1ZsY1Vrd25sdFYxMGpBcmpTMVg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">أمراض العيون</span>
+
+<span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
+
+المصدر: [www.mltzm.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTE14bzk0eFhMZzg4T1hsc2ZaZ0EyejZVbU5pUzF3YzBvSW5odU8xQ1ZsY1Vrd25sdFYxMGpBcmpTMVg?oc=5)
 
 ---
 
@@ -64,6 +74,16 @@ last_modified_at: 2026-12-25
 
 ---
 
+### [قبل أن يفقد المريض بصره.. الذكاء الاصطناعي يدخل المستشفيات الحكومية للكشف المبكر عن أمراض العيون](https://news.google.com/rss/articles/CBMiREFVX3lxTE5IVGtPUFRhdnV1QU5DQXJjeWE2SXZBemtPcTlRMDZZODBkQkIyZzk5NThDdzVRcHFYYzNjSnQ0WFBwYUg5?oc=5)
+
+2026-12-24 <span class="news-indication-tag">أمراض العيون</span>
+
+<span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
+
+المصدر: [https://www.youlyou.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5IVGtPUFRhdnV1QU5DQXJjeWE2SXZBemtPcTlRMDZZODBkQkIyZzk5NThDdzVRcHFYYzNjSnQ0WFBwYUg5?oc=5)
+
+---
+
 ### [صحة الجيزة تدخل الذكاء الاصطناعي إلى مستشفى رمد إمبابة للكشف المبكر عن أمراض العيون](https://news.google.com/rss/articles/CBMiREFVX3lxTE5mT3kwZjN6VkxGSkFSQ1A1cnZTcnYxbVVtaEV4aVFhRkRxVmRVVWFYUktZWHcyU3lOcVY4R25JMktrbDgw?oc=5)
 
 2026-12-23 <span class="news-indication-tag">أمراض العيون</span>
@@ -71,6 +91,16 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
 
 المصدر: [https://www.youlyou.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5mT3kwZjN6VkxGSkFSQ1A1cnZTcnYxbVVtaEV4aVFhRkRxVmRVVWFYUktZWHcyU3lOcVY4R25JMktrbDgw?oc=5)
+
+---
+
+### [الذكاء الاصطناعي يكشف أمراض العيون مبكرًا بمستشفى رمد إمبابة - اليوم السابع](https://news.google.com/rss/articles/CBMigARBVV95cUxPaWlsOXE4UnJxNDU5b0hER05OVGg3MHdUQXl6U3U2TjdURXJjbXFIeFdxUmQxWDZQR3JvM0FZRU1sMWd1S28wbERZU2dMZHdMNFBNdTVxNFNldGU3NHdJMFhzTWY5M1hNVHQ5MFB1eU53VUhvMlNsdGVKdXg4OVQ1cTlqVXFuTFNBQlphZ09MXzZTYWNqaWZBRVIyUHZMWnRyZU9nRC1aT0ZFemFZSmVqLWRjSEJCcWs3MHFxWmZFdG5nMUZ0dDAyWlhKaFptNkRwYVZtZkxfREVMVmJ5VFJUcVFrSnJOMHFvQldxX3ZZek5FYS1aSEloOHNpbURVc3BROTdTbE9RVkpLdld3MVo4eWFHbzVoQlF6ck9QQnFFYk5jbFA0ZF93RzF4SlVwOG9sdXp5WXFKZktsNzY2M0R0R3ZQUEFBQ29hdlBROWZSZW1WaDhnaFN5MHMycDB3azFQeW85Y3VQdGR6dEpaM0tFNG1jZ0ZxVGJudXI4bC1ybmd3a3hzdG1sVm1KSlhTa3ZmaUFIN2h1VFRyaktXVlpCcDRRNWxkZUppMEVWVlA2VTloR0tnYWZrQ05OTE1raEpGZmZSbDNSdGlQZmkzcDYyNUN2OFFiMFBqZEMwOXJ4bFJxWkdNTnJHVUpnV1NLb2tQdmxnQzlMZWhkeVFZdmNGTNIBgARBVV95cUxPaWlsOXE4UnJxNDU5b0hER05OVGg3MHdUQXl6U3U2TjdURXJjbXFIeFdxUmQxWDZQR3JvM0FZRU1sMWd1S28wbERZU2dMZHdMNFBNdTVxNFNldGU3NHdJMFhzTWY5M1hNVHQ5MFB1eU53VUhvMlNsdGVKdXg4OVQ1cTlqVXFuTFNBQlphZ09MXzZTYWNqaWZBRVIyUHZMWnRyZU9nRC1aT0ZFemFZSmVqLWRjSEJCcWs3MHFxWmZFdG5nMUZ0dDAyWlhKaFptNkRwYVZtZkxfREVMVmJ5VFJUcVFrSnJOMHFvQldxX3ZZek5FYS1aSEloOHNpbURVc3BROTdTbE9RVkpLdld3MVo4eWFHbzVoQlF6ck9QQnFFYk5jbFA0ZF93RzF4SlVwOG9sdXp5WXFKZktsNzY2M0R0R3ZQUEFBQ29hdlBROWZSZW1WaDhnaFN5MHMycDB3azFQeW85Y3VQdGR6dEpaM0tFNG1jZ0ZxVGJudXI4bC1ybmd3a3hzdG1sVm1KSlhTa3ZmaUFIN2h1VFRyaktXVlpCcDRRNWxkZUppMEVWVlA2VTloR0tnYWZrQ05OTE1raEpGZmZSbDNSdGlQZmkzcDYyNUN2OFFiMFBqZEMwOXJ4bFJxWkdNTnJHVUpnV1NLb2tQdmxnQzlMZWhkeVFZdmNGTA?oc=5)
+
+2026-12-23 <span class="news-indication-tag">أمراض العيون</span>
+
+<span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMigARBVV95cUxPaWlsOXE4UnJxNDU5b0hER05OVGg3MHdUQXl6U3U2TjdURXJjbXFIeFdxUmQxWDZQR3JvM0FZRU1sMWd1S28wbERZU2dMZHdMNFBNdTVxNFNldGU3NHdJMFhzTWY5M1hNVHQ5MFB1eU53VUhvMlNsdGVKdXg4OVQ1cTlqVXFuTFNBQlphZ09MXzZTYWNqaWZBRVIyUHZMWnRyZU9nRC1aT0ZFemFZSmVqLWRjSEJCcWs3MHFxWmZFdG5nMUZ0dDAyWlhKaFptNkRwYVZtZkxfREVMVmJ5VFJUcVFrSnJOMHFvQldxX3ZZek5FYS1aSEloOHNpbURVc3BROTdTbE9RVkpLdld3MVo4eWFHbzVoQlF6ck9QQnFFYk5jbFA0ZF93RzF4SlVwOG9sdXp5WXFKZktsNzY2M0R0R3ZQUEFBQ29hdlBROWZSZW1WaDhnaFN5MHMycDB3azFQeW85Y3VQdGR6dEpaM0tFNG1jZ0ZxVGJudXI4bC1ybmd3a3hzdG1sVm1KSlhTa3ZmaUFIN2h1VFRyaktXVlpCcDRRNWxkZUppMEVWVlA2VTloR0tnYWZrQ05OTE1raEpGZmZSbDNSdGlQZmkzcDYyNUN2OFFiMFBqZEMwOXJ4bFJxWkdNTnJHVUpnV1NLb2tQdmxnQzlMZWhkeVFZdmNGTNIBgARBVV95cUxPaWlsOXE4UnJxNDU5b0hER05OVGg3MHdUQXl6U3U2TjdURXJjbXFIeFdxUmQxWDZQR3JvM0FZRU1sMWd1S28wbERZU2dMZHdMNFBNdTVxNFNldGU3NHdJMFhzTWY5M1hNVHQ5MFB1eU53VUhvMlNsdGVKdXg4OVQ1cTlqVXFuTFNBQlphZ09MXzZTYWNqaWZBRVIyUHZMWnRyZU9nRC1aT0ZFemFZSmVqLWRjSEJCcWs3MHFxWmZFdG5nMUZ0dDAyWlhKaFptNkRwYVZtZkxfREVMVmJ5VFJUcVFrSnJOMHFvQldxX3ZZek5FYS1aSEloOHNpbURVc3BROTdTbE9RVkpLdld3MVo4eWFHbzVoQlF6ck9QQnFFYk5jbFA0ZF93RzF4SlVwOG9sdXp5WXFKZktsNzY2M0R0R3ZQUEFBQ29hdlBROWZSZW1WaDhnaFN5MHMycDB3azFQeW85Y3VQdGR6dEpaM0tFNG1jZ0ZxVGJudXI4bC1ybmd3a3hzdG1sVm1KSlhTa3ZmaUFIN2h1VFRyaktXVlpCcDRRNWxkZUppMEVWVlA2VTloR0tnYWZrQ05OTE1raEpGZmZSbDNSdGlQZmkzcDYyNUN2OFFiMFBqZEMwOXJ4bFJxWkdNTnJHVUpnV1NLb2tQdmxnQzlMZWhkeVFZdmNGTA?oc=5)
 
 ---
 

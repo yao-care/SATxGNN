@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الجلوكوما (glaucoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الجلوكوما (glaucoma). 16 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الجلوكوما (glaucoma). 17 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن الجلوكوما (glaucoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الجلوكوما (glaucoma)؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>الجلوكوما (glaucoma)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>الجلوكوما (glaucoma)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
 
 ### [دعم "رمد إمبابة" بأحدث أجهزة الكشف المبكر عن أمراض الجلوكوما واعتلال الشبكية السكري - بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
 
@@ -78,6 +78,14 @@ last_modified_at: 2026-12-25
 2026-12-22
 
 المصدر: [بوابة مولانا](https://news.google.com/rss/articles/CBMiSkFVX3lxTFBsMWt1T0FhWUlCcnhsTjFoY0tvRlZxVDhXZjViNENkaG9pUVNyeUJ4NldKb2o0TndnYmdWVWQybTh5TTJmdGtEM0d3?oc=5)
+
+---
+
+### [لأول مرة برمد طنطا.. نجاح زراعة صمام لعلاج المياه الزرقاء لمريضة على نفقة الدولة - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5VVdtQ3JsbVczdVNJeUdWcENSc2VTWHA5VVJNdVRvRjNDYW1BcXZzdGNDOS1IRzF4WGRweHNEclFqVUE5S2xz?oc=5)
+
+2026-12-22
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFB5VVdtQ3JsbVczdVNJeUdWcENSc2VTWHA5VVJNdVRvRjNDYW1BcXZzdGNDOS1IRzF4WGRweHNEclFqVUE5S2xz?oc=5)
 
 ---
 
