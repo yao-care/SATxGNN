@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 14 خبرًا، 41 من الأدوية ذات الصلة."
+description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 13 خبرًا، 41 من الأدوية ذات الصلة."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ فيروس نقص المناعة البشرية (hiv infectious disease)؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و41 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>فيروس نقص المناعة البشرية (hiv infectious disease)</strong> و41 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -74,7 +74,7 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (13)
 
 ### [الصحة العالمية: علاج فيروس نقص المناعة البشرية بات أسهل وأكثر يسرا - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qXzJEVDZCTzdXQ2lNdDdOUENSX1dld0JSNU0tOXZJZF95ZW1EY19DakdQbThEcG1qOGx0TVBYVHB0UmNLWWFzM2ozbFZUd1phMG0wbmI0MUJybXMxQUs3ZlZLaDg?oc=5)
 
@@ -177,14 +177,6 @@ last_modified_at: 2026-12-25
 2026-12-01
 
 المصدر: [البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzTFhCbFIwZlNOa2lkTFlaUllPbG12ejNyQmRxbVhpRUZhVVBub2F6YnVSd3NlTVhLXzFqWlAyUFk2bGlib3RlZWVoQU8?oc=5)
-
----
-
-### [زامبيا تستقبل أول شحنة من حقن وقاية جنيسة من فيروس نقص المناعة البشرية منخفضة التكلفة](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGgxR3FWQWNwS0gzMENMYWJvYVd6aU1oMHFqUUg5THlFTDRnYkNQcG1QdUFmWmxvV1p6ckgyUHpqdzlaQWNuRTZtYTlZZm5zdUlzclFwb1pGLTFaaDBWZjVyWlg3QlVIdVJ6NlkyQmRmNUFJNVRWc3RQWEE3ZmpjY2tFcDhkY1JwRHlwYi02a0dpamExVDkw?oc=5)
-
-2026-11-26
-
-المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMilwFBVV95cUxNdGgxR3FWQWNwS0gzMENMYWJvYVd6aU1oMHFqUUg5THlFTDRnYkNQcG1QdUFmWmxvV1p6ckgyUHpqdzlaQWNuRTZtYTlZZm5zdUlzclFwb1pGLTFaaDBWZjVyWlg3QlVIdVJ6NlkyQmRmNUFJNVRWc3RQWEE3ZmpjY2tFcDhkY1JwRHlwYi02a0dpamExVDkw?oc=5)
 
 ---
 
