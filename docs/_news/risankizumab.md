@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Risankizumab. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/risankizumab/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن Risankizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Risankizumab؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Risankizumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Risankizumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/risankizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (12)
+
+### [العراق يطلق للمرة الأولى مستحضراً لعلاج الصدفية والأكزيما](https://news.google.com/rss/articles/CBMixAJBVV95cUxNWW1WYzdSTlZld20wWTJKUXlrX1l0LW9taVk5ZkN1UFgzeGtJdDFXQ3FRejFvQUxJbkY4VGJONmp2S0hqMWJYRFVSeFAxNGYxWUFpSmpPOVYtV2lEZkZ1VnBhallNbzVMRjhfMWFTZ3Z6bDRmb2Z5Mks1dmk1M1haTVRDMTdkcEw3MU0wR1IycVlCNVVSVFJYdG5wdVFvdDEyaUlPOGJad2E2TTRPUEJ6WmcxMFU2VlJxWlJtOXkwU1JHRUZmak9lYlVheFhTeTJqYXpaS2hkTko0anktVUJDc292OXo1NzczSURYSmlURUFyYW9CTE1PLTBKWTF5SDhNNmZYdTBXQWxPXzdfMlJyZTREODBpMk96Z24wdU9DbkdqdWJaSGRqaURfMENmQ2FvMDBmXzJOSWVIVVJJY2tJb0hON1U?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Azzaman](https://news.google.com/rss/articles/CBMixAJBVV95cUxNWW1WYzdSTlZld20wWTJKUXlrX1l0LW9taVk5ZkN1UFgzeGtJdDFXQ3FRejFvQUxJbkY4VGJONmp2S0hqMWJYRFVSeFAxNGYxWUFpSmpPOVYtV2lEZkZ1VnBhallNbzVMRjhfMWFTZ3Z6bDRmb2Z5Mks1dmk1M1haTVRDMTdkcEw3MU0wR1IycVlCNVVSVFJYdG5wdVFvdDEyaUlPOGJad2E2TTRPUEJ6WmcxMFU2VlJxWlJtOXkwU1JHRUZmak9lYlVheFhTeTJqYXpaS2hkTko0anktVUJDc292OXo1NzczSURYSmlURUFyYW9CTE1PLTBKWTF5SDhNNmZYdTBXQWxPXzdfMlJyZTREODBpMk96Z24wdU9DbkdqdWJaSGRqaURfMENmQ2FvMDBmXzJOSWVIVVJJY2tJb0hON1U?oc=5)
+
+---
 
 ### [هكذا تفرّق بين الصدفية في فروة الرأس وقشرة الشعر - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54S2t4Rkh2dTJqTFFUbHMwblNuVHdEYnE0WWkxZmVmQmRUTFotMXZJcTlOOG01aW0yV0VrRjRURWF1TDRFeFhKZjUzd2hQR1NNNVBNMmttY0FZdkdQT19IZmVsLW0?oc=5)
 

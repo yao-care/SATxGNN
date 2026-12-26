@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الصدفية (psoriasis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الصدفية (psoriasis). 11 خبرًا، 6 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الصدفية (psoriasis). 12 خبرًا، 6 من الأدوية ذات الصلة."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن الصدفية (psoriasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الصدفية (psoriasis)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>الصدفية (psoriasis)</strong> و6 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>الصدفية (psoriasis)</strong> و6 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (12)
+
+### [العراق يطلق للمرة الأولى مستحضراً لعلاج الصدفية والأكزيما](https://news.google.com/rss/articles/CBMixAJBVV95cUxNWW1WYzdSTlZld20wWTJKUXlrX1l0LW9taVk5ZkN1UFgzeGtJdDFXQ3FRejFvQUxJbkY4VGJONmp2S0hqMWJYRFVSeFAxNGYxWUFpSmpPOVYtV2lEZkZ1VnBhallNbzVMRjhfMWFTZ3Z6bDRmb2Z5Mks1dmk1M1haTVRDMTdkcEw3MU0wR1IycVlCNVVSVFJYdG5wdVFvdDEyaUlPOGJad2E2TTRPUEJ6WmcxMFU2VlJxWlJtOXkwU1JHRUZmak9lYlVheFhTeTJqYXpaS2hkTko0anktVUJDc292OXo1NzczSURYSmlURUFyYW9CTE1PLTBKWTF5SDhNNmZYdTBXQWxPXzdfMlJyZTREODBpMk96Z24wdU9DbkdqdWJaSGRqaURfMENmQ2FvMDBmXzJOSWVIVVJJY2tJb0hON1U?oc=5)
+
+2026-12-26
+
+المصدر: [Azzaman](https://news.google.com/rss/articles/CBMixAJBVV95cUxNWW1WYzdSTlZld20wWTJKUXlrX1l0LW9taVk5ZkN1UFgzeGtJdDFXQ3FRejFvQUxJbkY4VGJONmp2S0hqMWJYRFVSeFAxNGYxWUFpSmpPOVYtV2lEZkZ1VnBhallNbzVMRjhfMWFTZ3Z6bDRmb2Z5Mks1dmk1M1haTVRDMTdkcEw3MU0wR1IycVlCNVVSVFJYdG5wdVFvdDEyaUlPOGJad2E2TTRPUEJ6WmcxMFU2VlJxWlJtOXkwU1JHRUZmak9lYlVheFhTeTJqYXpaS2hkTko0anktVUJDc292OXo1NzczSURYSmlURUFyYW9CTE1PLTBKWTF5SDhNNmZYdTBXQWxPXzdfMlJyZTREODBpMk96Z24wdU9DbkdqdWJaSGRqaURfMENmQ2FvMDBmXzJOSWVIVVJJY2tJb0hON1U?oc=5)
+
+---
 
 ### [هكذا تفرّق بين الصدفية في فروة الرأس وقشرة الشعر - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiZEFVX3lxTE54S2t4Rkh2dTJqTFFUbHMwblNuVHdEYnE0WWkxZmVmQmRUTFotMXZJcTlOOG01aW0yV0VrRjRURWF1TDRFeFhKZjUzd2hQR1NNNVBNMmttY0FZdkdQT19IZmVsLW0?oc=5)
 
