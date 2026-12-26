@@ -131,6 +131,26 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [تجربة تكشف تزايد فرص البقاء لمرضى سرطان الرئة غير المنتشر مع الوقت](https://news.google.com/rss/articles/CBMiREFVX3lxTE9TYVM0Nm5VaWlfdGhFVkdsVFpVdEFtYWJPXzRtTG4zQjBfeld6MnRNanJNR1BhTG1hdWFYc0psMWQ4YnBq?oc=5)
+
+2026-12-24 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9TYVM0Nm5VaWlfdGhFVkdsVFpVdEFtYWJPXzRtTG4zQjBfeld6MnRNanJNR1BhTG1hdWFYc0psMWQ4YnBq?oc=5)
+
+---
+
+### [تحليل دم قد يُساعد في الكشف المبكر عن سرطان المبيض - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgNBVV95cUxPMzR3RGczU2I1SV9VRG5xaEFGOXdpRlhSb0FPcXNxSkZyc1FzZXlwdzJjZnRtblRfWGFvWnpSamJVRHZrcEdEeG4tZUxacTYtSE01b2FMSFRLVF93OTVZMi14M1doLU1GNEFHNUVhZnFJQlpvTjRsUnlWVHFSR29waFRnQUUtWUZCY09yeUVCdi1KRzFsald5RFM4YVdOQ3BIeC10ZFM0ZXZ4cm5vOVVkdXc0VTVORy1pTjlzWENYV1JTRGJoZnZydW5vQmVrLXY0RTJibl9VWFFsYmgyVXAycGl5YWVpU3k0V1ZCLUJaVHlhME9tWDd1Z1BJYmdxcE5JS3RHWnpHeS1IODEzelkwZG5KQjNvdElLNjVTalFicU4teVBXUmo0WU55R3lMaDVQQi1Xb0VMTGF0SDRtaFFKd1FkckhCbXBacDhGMG5ycUJDVHpJZm9STWlTMUE1ME8yRVhMVC1IZ3I2Y1FQMjNtTjI3TGgtUEJmMFB6enJYeFlKNmdIS09TNDJvMzEzWkZvYmxfTHFDNmVwMlpIUGljOFhRRGpxT2M2MEdCSEdBQmI1VlFZX0E?oc=5)
+
+2026-12-24 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان المبيض</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitgNBVV95cUxPMzR3RGczU2I1SV9VRG5xaEFGOXdpRlhSb0FPcXNxSkZyc1FzZXlwdzJjZnRtblRfWGFvWnpSamJVRHZrcEdEeG4tZUxacTYtSE01b2FMSFRLVF93OTVZMi14M1doLU1GNEFHNUVhZnFJQlpvTjRsUnlWVHFSR29waFRnQUUtWUZCY09yeUVCdi1KRzFsald5RFM4YVdOQ3BIeC10ZFM0ZXZ4cm5vOVVkdXc0VTVORy1pTjlzWENYV1JTRGJoZnZydW5vQmVrLXY0RTJibl9VWFFsYmgyVXAycGl5YWVpU3k0V1ZCLUJaVHlhME9tWDd1Z1BJYmdxcE5JS3RHWnpHeS1IODEzelkwZG5KQjNvdElLNjVTalFicU4teVBXUmo0WU55R3lMaDVQQi1Xb0VMTGF0SDRtaFFKd1FkckhCbXBacDhGMG5ycUJDVHpJZm9STWlTMUE1ME8yRVhMVC1IZ3I2Y1FQMjNtTjI3TGgtUEJmMFB6enJYeFlKNmdIS09TNDJvMzEzWkZvYmxfTHFDNmVwMlpIUGljOFhRRGpxT2M2MEdCSEdBQmI1VlFZX0E?oc=5)
+
+---
+
 ### [اللُّبان معجزة في التخفيف من التهاب المفاصل اخبارمحلية](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4UTJidHM3TjNCek9mbWJkU203SEdHZEc2VUtZd3c1dGE2aUxEVkhjbE85SDR2THphUTJzMVBhVFJ3VkFFVG5YY0VERDg2N0dRQnc?oc=5)
 
 2026-12-24 <span class="news-indication-tag">التهاب المفاصل</span>
@@ -208,6 +228,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMipwRBVV95cUxNZWJua210MlV3UEd1bFhWT0lPcWlMbVZzeS1MallqUlpwbm5qR3ZTNGxTYU5QSUNsU3BIVXhzU0ZCMkdUcTZBRlZ6UmVuYi1pU25MaTdXQlE2Y000bUhpTVYyeEVhQm9XVUxaQTM3MjVaM3VOT0M5endMZ1ZGU1NjaDB5RHRaLWk4TUNQZVZMRWgyMGd0MG53WjZteHV2VkpIbXZHYndrTmZ2cGNDUXFaeTlra3ozeFhsUnZGczdsTjByUFRHSVg5eG5yWFRpYnNic2dDNjUyZTNsdHN4bmpMOXBRZGhEc2JneXFONXdwbFVvRzZFUlRsV2MyRXIwbTQyZTFfQ3VDM0NsNjZCX2xMcnJuOHd0VnBsTmQxVEc3RUFVRzNXanM5T1RyUGwydXdyYjg4SzVPd3dvNFRCWkt0Q2xXMjhzVkNJcHoxcVRFRDFNd1k3MW9OdnIyVDRYX2ZhandSVnFmdDNmb0RQUzBJNW9vOExQYkZKR1E3OEVIVDY2TFg5WkI2OGdqMm9ZTDdzN3JreHNNNndobVB5aGlVNWtGOXQ5bUZ6M2NXWnBaMU1hZWlmMHpDcnI3U2JMTXhVSFNuRWxCNnJITTRHT0ljREljWVFhOUNaTmNMTnVFaXlZMTdKUElhMFlqdkEyZUstVWU0YUhHek9fcU5jeWd3NW5CczlfNGdrLXB5QkljbVB6SHhHeEpvNlBqVmc0S0ZpMHZwYjVIRdIBogRBVV95cUxPREtXNE5FbVI4VVhoZFRBRjBRRHZvWXBNWWZUTDZxLV9zQ0YxTmZCY2RHRFNBdnpKS2JjMDJiYmlPN3RZTElXNTRVZUNKQnVCTDlWeklBbkx1a2M0c1RwZVo2N1FEeHBrMjZ1aTFaNmRWdjc3eHRoVXRrV1hDM2xUaFBEVHZ2dmlYYmVpdDdMVFJVMEhrN0JuS2gwY0tFdFRQNWd1VGo1cWI1aElPTjJBOWhibGJybnlZQ1doOW1BS2hTczJfWnpkN2NJYlFTb1FEcFJPSzdvenFPeEFpazZtWEFBMDhFRC1tMGJoR1NCS180cThKbVZCUFVVOGFQS041bkJzeEdiWmVjTGNwUkVVcGg3dDRQd3UwSG8yUWgxUm5Fd1oyaHBtbmdpUFhaVXQtbVV5TzRLS1AySDNKd2o4ZV9IZ3dldXBVMnZrTWoyU2VKbFFLNHVPR0gxWkMwTEVqY0VfZ1QwV2wyLUhNOVFXM0ctQkswYXlfRFdBWWVJX0thVXdYbUVnbjIxYkNueGc2NEE1R1AyUTJJLWI1dlNuOWozWkU0Zk1DYlBfb1hGTW5QSU52ZS1HYzVQN1FJZzh1cldycDh4RmRvR2c0UXQwemZZeVdnMEFnRmxPb0ZPdjllcmQzV3p4T1VPOTIxV2Y0ZVFzNUFUTmhjMXJxYkJueDVZMWRNbEZFN3RkeGZLNU83cHF4Q2VHRGN2cFBYT3NhTEE?oc=5)
+
+---
+
+### [باحثون: جزيء في الدم قد يساعد على الكشف المبكر عن سرطان المبيض - RADIO DIWAN FM](https://news.google.com/rss/articles/CBMimgRBVV95cUxNOGt3aEtucFJFUDBvaF80d3ZGZnh2Rm1qQnFHejhGVDNWQUg4a19xQXEzY3gxeG9GdlZqOXVXaGtDUlE1OGpFbkZhRlRlbHozZUdpT2lQc2stLVd0NU9ReHpVM1BVYVlZbXl3Q1ZMTlNkTWRvZjBCSEZWbU95QjRDYTNVbGFtbXpvRGxLUDZ2R3Z2enpUWDRzNFRQVmF4cXh3amlsUnZ3Yk5kNjY3dFE3bE54dGlac2w2Ump4dXc1NHp4Y0pJZWRJdm9pd1RFNHM0UFlJWDV2dV80aVBST0JaLTNlTHc5bk5PNGtvS3BlbVRfWjVZM1lLUWVLT0VCSXhjeTdiZUYyQ0x1SkFTb3R5WXY1Z3VhWHhiLUN4dGVHWllJWVBETlJVTHRwNXhuTF8xaklQUW81ZkxXMG5NblVtV0xxa2tYLWZoX0dOWnZMQk52UkxyTHE4VmYwbHBrN3lrMVc4aG10QWU2b1lCbGw5YnEyNVFDNHUwb210a0lUVzU2d1paWEhPZVNtenZBa3ZaMUVWUmxLcHlpQ3cwd2gtbXpxeHlXQ0lLLTdOWXg0d0NYLVJtM3Y3anVsY3N5NG1mRTdaWXlKbDk0TzNoSTVoTnJfWUNlTUo4U1dDT0ZGZno5YTRaRC04dkxiSUxWQnRxSXZabXhTakppRjNpenk3eW5lUzZuSFZtZDJlTFIzczVKVE1UOGYyVDB3?oc=5)
+
+2026-12-23 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان المبيض</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [RADIO DIWAN FM](https://news.google.com/rss/articles/CBMimgRBVV95cUxNOGt3aEtucFJFUDBvaF80d3ZGZnh2Rm1qQnFHejhGVDNWQUg4a19xQXEzY3gxeG9GdlZqOXVXaGtDUlE1OGpFbkZhRlRlbHozZUdpT2lQc2stLVd0NU9ReHpVM1BVYVlZbXl3Q1ZMTlNkTWRvZjBCSEZWbU95QjRDYTNVbGFtbXpvRGxLUDZ2R3Z2enpUWDRzNFRQVmF4cXh3amlsUnZ3Yk5kNjY3dFE3bE54dGlac2w2Ump4dXc1NHp4Y0pJZWRJdm9pd1RFNHM0UFlJWDV2dV80aVBST0JaLTNlTHc5bk5PNGtvS3BlbVRfWjVZM1lLUWVLT0VCSXhjeTdiZUYyQ0x1SkFTb3R5WXY1Z3VhWHhiLUN4dGVHWllJWVBETlJVTHRwNXhuTF8xaklQUW81ZkxXMG5NblVtV0xxa2tYLWZoX0dOWnZMQk52UkxyTHE4VmYwbHBrN3lrMVc4aG10QWU2b1lCbGw5YnEyNVFDNHUwb210a0lUVzU2d1paWEhPZVNtenZBa3ZaMUVWUmxLcHlpQ3cwd2gtbXpxeHlXQ0lLLTdOWXg0d0NYLVJtM3Y3anVsY3N5NG1mRTdaWXlKbDk0TzNoSTVoTnJfWUNlTUo4U1dDT0ZGZno5YTRaRC04dkxiSUxWQnRxSXZabXhTakppRjNpenk3eW5lUzZuSFZtZDJlTFIzczVKVE1UOGYyVDB3?oc=5)
 
 ---
 
@@ -481,6 +511,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [تطبيق تقنية متقدمة لعلاج أحد أنواع سرطان الجلد في "الملك المؤسس" - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMiiARBVV95cUxOb1JmMnBBZGNjdzFWaFM4OFNfdXh5VGVqYU5CazNUSFNSTS00VjBxUUp6M0RNY1dBazN6VjVXY19SWXVQR05TSnlCQnlnU3IyU3NLVUEwVDFtUjlJYTZqdmJESFZRWjZITGxUQXprYWVHUXlFSks4Z2RyWmhTaFQ4S0VJQnFPa09iVzMzMk42aEhNdEJNSXdUYVd1SXlnMkdHdFZpbHB4VzFLdThEbm1JYnhzZnpaNXJxZXB0bFBoZUwySzQ0eVdHVW84M2hKUWhLYl85bFVSOVpHRnhIYkZxU21pZHV6Yy1yZEVqc3RBejFkQ01Sc00yUUlJdXNQMUpxVk51SHpfRmp0MzFtLU5vdzRmdy15cXd2RGhqRG9uWDN5ekRvVksxVGQxWExNWlpzMkpTY193eVhkS2tYWEFNVldUbDNYOGxnX0tZTVVWby1Vdm9faTF6OEw1VkI2QkFBQ0NkM0FnT3RYUE85YUpXYzNMWU1OLVdRdTl4NnpnVWFwd19kMWFMMUc0TzZwbE1MdVU2UEJndzVKNXJuRWZOUm5qVmFRSk9vbkZjN054QXZYTmpkSnNlZ3Z4TFF3cEJqeVF4aWdiTkJwQXJSRy14dnh2YU1RSXdRNUIxQWQzd3hBWFVKMWU5UnRxVmtRWUUyRnREQkFfeUpTbUt3MVV1R05QZHNaYzdH?oc=5)
+
+2026-12-20 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMiiARBVV95cUxOb1JmMnBBZGNjdzFWaFM4OFNfdXh5VGVqYU5CazNUSFNSTS00VjBxUUp6M0RNY1dBazN6VjVXY19SWXVQR05TSnlCQnlnU3IyU3NLVUEwVDFtUjlJYTZqdmJESFZRWjZITGxUQXprYWVHUXlFSks4Z2RyWmhTaFQ4S0VJQnFPa09iVzMzMk42aEhNdEJNSXdUYVd1SXlnMkdHdFZpbHB4VzFLdThEbm1JYnhzZnpaNXJxZXB0bFBoZUwySzQ0eVdHVW84M2hKUWhLYl85bFVSOVpHRnhIYkZxU21pZHV6Yy1yZEVqc3RBejFkQ01Sc00yUUlJdXNQMUpxVk51SHpfRmp0MzFtLU5vdzRmdy15cXd2RGhqRG9uWDN5ekRvVksxVGQxWExNWlpzMkpTY193eVhkS2tYWEFNVldUbDNYOGxnX0tZTVVWby1Vdm9faTF6OEw1VkI2QkFBQ0NkM0FnT3RYUE85YUpXYzNMWU1OLVdRdTl4NnpnVWFwd19kMWFMMUc0TzZwbE1MdVU2UEJndzVKNXJuRWZOUm5qVmFRSk9vbkZjN054QXZYTmpkSnNlZ3Z4TFF3cEJqeVF4aWdiTkJwQXJSRy14dnh2YU1RSXdRNUIxQWQzd3hBWFVKMWU5UnRxVmtRWUUyRnREQkFfeUpTbUt3MVV1R05QZHNaYzdH?oc=5)
+
+---
+
 ### [طبيب أورام يحذّر من عادات تهدد صحة القلب - موقع كلمة الإخباري](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qeUtNcWJDMVpfTHNzRDJraXFESTFNVjRGMGVZTEFtQ0pnTmdzR3RrSDlNVnQ5SGNPUjVPbjhnRjk4RXN3N044dVZURWhMV0pI?oc=5)
 
 2026-12-20 <span class="news-indication-tag">أورام</span>
@@ -498,46 +538,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [المعلومة](https://news.google.com/rss/articles/CBMi5wNBVV95cUxQSi0zamlIX0ZsaTB0dFo2QVpvYU1QVHBsOTVYUHNqSG5pQkdleURFVEZmbjg5UHlMWV9rcjZxR1JSVFhJckpxd3F6ODVucG5GbXFDcVBoU0ZkU05hQ2ttN2gwN1A1ZUg5UWNZNVF1UVpjOW5SMmkwRjkxN1FUcVlkZktLenBtZ0xGRzR6eHdJNm1oTGZwS0lMM1F2NnVvMWdRQVBldm5EeElhZzRsLWp5RnBvcVhDcFlpR1V0M1E5bFBkcnpUUG5FV2dlckdhWDV1eWdhcnRRVTBxbk1CSDRxRGtzQ0oyaXMxQWlVN0JuSmdTU0ZfV21jQVNZU2RDdTU3VHB6a3NidzFBWDZESzN2SWdKc19ObE4xRWI1Um9JR2dQVDBneXZSVUlCNHRwdzZqd3RXS0dKTXkyeVJRQVRMVUlUa1hjdFRiMWZYZ0xCQVBJbk9ydEJORExUcDhFNlZvMHpVMGN0VVZDeGUxcXhwR2RiczhUYkFKc3VUc2JYdE5lYzZPMi1rX3JOeVpnNEZOcUtBcVdjRDRYeU5wQ3Itbm9oM19xbVh0ekxWMkU2dmNaZ01abmttRUl5bkFnNV9GZ0xhS3l0c3lxTkMtX2hMb2Vxb3cxTHlZMG9vb2huWk5HNVZNWW9z?oc=5)
-
----
-
-### [بصمة وراثية لكل مريض.. روسيا تجهّز لقاحها الشخصي ضد «سرطان الجلد الميلانيني» لمرضى أجانب](https://news.google.com/rss/articles/CBMiREFVX3lxTE5JRDl4WEM3VXRWU0JUd2lEYTh5RkZCa3I5b2FEa1g4T1hnVmdCd3JhOFFlakhZUXNBd2FjVFVyeThrWUky?oc=5)
-
-2026-12-20 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الجلد الميلانيني</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5JRDl4WEM3VXRWU0JUd2lEYTh5RkZCa3I5b2FEa1g4T1hnVmdCd3JhOFFlakhZUXNBd2FjVFVyeThrWUky?oc=5)
-
----
-
-### [توصية سعودية بتحديث تصنيف مخاطر سرطان الغدة الدرقية للأطفال لتحسين التنبؤ العلاجي](https://news.google.com/rss/articles/CBMiREFVX3lxTE5DTi14SU90M3BSblZLRVluMVBRblM4bFZCM0ZHbElSUWs4MVo0QW9GSHM1SmtNT1VzVXgzX0NaY0R0VnhM?oc=5)
-
-2026-12-20 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5DTi14SU90M3BSblZLRVluMVBRblM4bFZCM0ZHbElSUWs4MVo0QW9GSHM1SmtNT1VzVXgzX0NaY0R0VnhM?oc=5)
-
----
-
-### [علاج المناعة يفتح نافذة أمل جديدة أمام مرضى سرطان المعدة المتقدم - نيو ترك بوست](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3N5aTR6UVFzRTVXZjN0emU4d2RPUGVaN0l6MUFhdXN6TXkya3BSd1d0RTVrQUswcGVld3dQempjblpLTGo2N1pjTGJSZUZxZk5sNnFPNVVvWEtHblVtU2pNZTZaOWR5QmRpU1pSU1dnaVdsYXk1ekkyMEprSGUwek5xSHZvNUptUTJLWEFhYy1YQmVRSm9mVFl4Njd2cnRMVS00bEFseDR2UQ?oc=5)
-
-2026-12-20 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3N5aTR6UVFzRTVXZjN0emU4d2RPUGVaN0l6MUFhdXN6TXkya3BSd1d0RTVrQUswcGVld3dQempjblpLTGo2N1pjTGJSZUZxZk5sNnFPNVVvWEtHblVtU2pNZTZaOWR5QmRpU1pSU1dnaVdsYXk1ekkyMEprSGUwek5xSHZvNUptUTJLWEFhYy1YQmVRSm9mVFl4Njd2cnRMVS00bEFseDR2UQ?oc=5)
-
----
-
-### [يقول الخبراء إن سرطان الجهاز الهضمي في مراحله المبكرة يمكن علاجه تماماً.](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmk4ZXZHRVZKTlNLdHZGTHV6OWdCd09HdTlYUWRrYjBmLWtELUQ1V2tsUmFJbWlaSVNwRDY0WjRVSmNWQmdXZGxzUU5tMUJ4UGVacGMtWlhXZDQzMmpWdi1QemxxY2VHd2JUVHluMmFieWFqSllmSDhBWlVEUjJkR2dwZzgzdmlQaDlsUGE2UjFYMTFhQXBXOV9pWmxhR0ttRlE?oc=5)
-
-2026-12-20 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxOcmk4ZXZHRVZKTlNLdHZGTHV6OWdCd09HdTlYUWRrYjBmLWtELUQ1V2tsUmFJbWlaSVNwRDY0WjRVSmNWQmdXZGxzUU5tMUJ4UGVacGMtWlhXZDQzMmpWdi1QemxxY2VHd2JUVHluMmFieWFqSllmSDhBWlVEUjJkR2dwZzgzdmlQaDlsUGE2UjFYMTFhQXBXOV9pWmxhR0ttRlE?oc=5)
 
 ---
 

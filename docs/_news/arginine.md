@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Arginine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/arginine/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن Arginine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Arginine؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Arginine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Arginine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/arginine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [Vogenx تتقدم بطلب IND لتجربة mizagliflozin في علاج شلل المعدة](https://news.google.com/rss/articles/CBMicEFVX3lxTFBJS3NiUE9jT2JpenVQN0xBNmVFR2NkVW9XREt2WmRMN0lVVzY4QlllQ0pmTHJORlZsNU9Sc1ZZc2tWR05kS1E0UUZLUW9rYk9ncjVuMmg4MUE4QTZ0QUFsVUpnYXR2RTFDQllJVFZ4OXE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">شلل المعدة</span>
+
+<span class="news-basis">الصلة: “شلل المعدة” → داعي الاستعمال المتوقع «شلل المعدة (Gastroparesis) (gastroparesis (disease))» (L4)</span>
+
+المصدر: [Investing.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBJS3NiUE9jT2JpenVQN0xBNmVFR2NkVW9XREt2WmRMN0lVVzY4QlllQ0pmTHJORlZsNU9Sc1ZZc2tWR05kS1E0UUZLUW9rYk9ncjVuMmg4MUE4QTZ0QUFsVUpnYXR2RTFDQllJVFZ4OXE?oc=5)
+
+---
 
 ### [هل تسبب حقن التخسيس شلل المعدة؟.. طبيب يكشف مفاجأة](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPX052UVUzNGJIcmdoMnJpb0RlYVVGYW1Hd2xGbE5IRFdnc2F4RkFIY0k3NjdUYm1td2hGb3lUN1JvLXFIVS1OX3J6Vy1leFNyWlZvT0VmbHhWMTExQ2p5MHRuRW9hSjhMTzR0TUR2T01iRndqelhUTFg2eXgxaHoxWllDenNpalBKQmJfMzZYTnY0a0RBa0ZCWnhWRGNpWGY0QVZWMzhpcTFUMlpLelB6eTdvOHNpNnFNZUVEeldTQWpLeS12NXkzZVIwUS1LYmZjY2RvSGNVVWtXdm1EWi1wdU1LamY5NV9mNzFzdFdzcUk5MGpEaEVKMk1fR1AxMFV5R2RwYnNMX0s5Qkc4VHp5cl9sWXdyXzRoeU5PMV9reFZ6TFphUkFnc3VsbUtaSUYwSEM2Y3kwRF9MLTF4RDc2SHl5bXd0UWw4bkE1QWwwZ0RNVDB2U0xJaHpnOFE1OUpMV243SjVtRjFfU2NWZ0hibmRhT09SdVZ0dmdHRzBzZEEySDR3M3AzXzExSzhJaEtIMDV3XzNna09YQ09SR3d6bURTd2tULXo5bHZjeUNKUVE5Y2VnN3JrMGFUUdIBwANBVV95cUxQZEhnYW9BUTJSNlZqZnRzTXRfaDBObDZwXzFnVlFOanpQTWx0OTNTUi12MGdLWmpUUnNVT01vWkx1RUdOcGJ0a3FSa3dmR21SMFNDVkRhelRaUHhDTXFINlVYZU9NeUNxSFJFazdka2NCVWpzSm5peWNVNzVWSVNGeDdUdzl5T2lkT0I3TWpKMG1HcVYzNVRrOG5iSm9LMDczeFBBVF9pTE5GRmRqa1c2c3RmR21rblV6TmZqNFVsbW82WU50akJwbFNxUTFtX29aT0tqNDcwQ1NyZzRtRU5uSDl2T1puSUV3Q29CLWRlN1BEVGI4R2QwSWQ0T3JLc21RVUNjaGxqQ3pab1c2Qi1hR0ZmVGdGMGhUNmV5ZzBSNWFKVmd0ZXRwQ0JvTFpmTUk2d0pBLWk0bDItd0U5YVI2UU1md1l3THpQa1ZsTEtVRlFTT0ZYZ1JOaTA2bXBpVlhUSk9sSjdWdS1aYXJaeERwZjZpcEtVVFYza0R1ck9Ua3pzRENxSGhwMGpEaTVUVWktdndWdDRFb0kxUmZEWndfWnJhWHlOZEZlS3BHWVY4ZW1TVW43S19GRUpmVEdEOTJR?oc=5)
 

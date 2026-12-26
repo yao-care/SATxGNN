@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن السالمونيلا (salmonellosis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السالمونيلا (salmonellosis). 12 خبرًا، 5 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السالمونيلا (salmonellosis). 14 خبرًا، 5 من الأدوية ذات الصلة."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-26
 ---
 
 # أخبار عن السالمونيلا (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السالمونيلا (salmonellosis)؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>السالمونيلا (salmonellosis)</strong> و5 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>السالمونيلا (salmonellosis)</strong> و5 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (14)
+
+### [المانجو المقطعة تتحول إلى خطر قاتل.. السالمونيلا تصيب 43 شخصًا وتودي بحياة أحدهم في بريطانيا](https://news.google.com/rss/articles/CBMiXEFVX3lxTE54QTNfb2l5YUd1TFN0T2hoSkNwMUg4VDdaS3NmY3Y5QXhreV9FYkd1U29IWTVKdjFBUWwtaVJKT2ZqSzZ0ME5SZ1hfd2lFc19EbXVHaEROaG9pXy1Y?oc=5)
+
+2026-12-25
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTE54QTNfb2l5YUd1TFN0T2hoSkNwMUg4VDdaS3NmY3Y5QXhreV9FYkd1U29IWTVKdjFBUWwtaVJKT2ZqSzZ0ME5SZ1hfd2lFc19EbXVHaEROaG9pXy1Y?oc=5)
+
+---
+
+### [فاكهة شهيرة وراء تفشي السالمونيلا في بريطانيا.. كيف كُشف مصدر العدوى؟ - العين الإخبارية](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fZUNBNmFnRi0wZXNnZ1dSTUpWTmtvdldjTlhvdmF3OUlnRldoLXNjUWRfTmVrWFRPZXcycUxIMXlUTklLV1UySkVtZkJnREo3bWxBMzVyVVlNQl9YNWZvem5nOHcyQQ?oc=5)
+
+2026-12-24
+
+المصدر: [العين الإخبارية](https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fZUNBNmFnRi0wZXNnZ1dSTUpWTmtvdldjTlhvdmF3OUlnRldoLXNjUWRfTmVrWFRPZXcycUxIMXlUTklLV1UySkVtZkJnREo3bWxBMzVyVVlNQl9YNWZvem5nOHcyQQ?oc=5)
+
+---
 
 ### [مهندسة غذاء تربط وفاة طبيب بجبن مكشوف.. وتحذر من السالمونيلا في تركيا - تركيا عاجل](https://news.google.com/rss/articles/CBMilgJBVV95cUxQdGl1WDFPTjUycU42dlJjLXN3QUZkZklTb0JZTjMxVkJhTjVoZ3BRZ1lLamZvazFBem8tc2xleTFHOVVnSlFGNUFTdnJDTS0zMF9UZGhwMHVaSXFnWkh4SXMxb1RXaEc2S0JaUTRZdTQzVlhDSWRwOWNWYkFkRjZVVUpvVEp3OWRjNmY3UVdScm9zSElGdWxKakF0RmQ5YWJ3WEdUdU1NZjFjTHpsd3JJdEhzMVZHZU9mblMxekEwUjRXRUxTeXdYZWliaWdRdUwyeVRnMWp1Qkp4cnhiYTlXWFlwd0xRZGY3azU0eXpkdUlSQmpQaGJab0FYdHNRVVpzZFN1SnhTeTRKOGVpTVk5LTJWdFdLZw?oc=5)
 
