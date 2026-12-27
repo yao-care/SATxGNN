@@ -50,6 +50,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [تحليل دم قد يُساعد في الكشف المبكر عن سرطان المبيض - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgNBVV95cUxPMzR3RGczU2I1SV9VRG5xaEFGOXdpRlhSb0FPcXNxSkZyc1FzZXlwdzJjZnRtblRfWGFvWnpSamJVRHZrcEdEeG4tZUxacTYtSE01b2FMSFRLVF93OTVZMi14M1doLU1GNEFHNUVhZnFJQlpvTjRsUnlWVHFSR29waFRnQUUtWUZCY09yeUVCdi1KRzFsald5RFM4YVdOQ3BIeC10ZFM0ZXZ4cm5vOVVkdXc0VTVORy1pTjlzWENYV1JTRGJoZnZydW5vQmVrLXY0RTJibl9VWFFsYmgyVXAycGl5YWVpU3k0V1ZCLUJaVHlhME9tWDd1Z1BJYmdxcE5JS3RHWnpHeS1IODEzelkwZG5KQjNvdElLNjVTalFicU4teVBXUmo0WU55R3lMaDVQQi1Xb0VMTGF0SDRtaFFKd1FkckhCbXBacDhGMG5ycUJDVHpJZm9STWlTMUE1ME8yRVhMVC1IZ3I2Y1FQMjNtTjI3TGgtUEJmMFB6enJYeFlKNmdIS09TNDJvMzEzWkZvYmxfTHFDNmVwMlpIUGljOFhRRGpxT2M2MEdCSEdBQmI1VlFZX0E?oc=5)
+
+2026-12-26 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان المبيض</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitgNBVV95cUxPMzR3RGczU2I1SV9VRG5xaEFGOXdpRlhSb0FPcXNxSkZyc1FzZXlwdzJjZnRtblRfWGFvWnpSamJVRHZrcEdEeG4tZUxacTYtSE01b2FMSFRLVF93OTVZMi14M1doLU1GNEFHNUVhZnFJQlpvTjRsUnlWVHFSR29waFRnQUUtWUZCY09yeUVCdi1KRzFsald5RFM4YVdOQ3BIeC10ZFM0ZXZ4cm5vOVVkdXc0VTVORy1pTjlzWENYV1JTRGJoZnZydW5vQmVrLXY0RTJibl9VWFFsYmgyVXAycGl5YWVpU3k0V1ZCLUJaVHlhME9tWDd1Z1BJYmdxcE5JS3RHWnpHeS1IODEzelkwZG5KQjNvdElLNjVTalFicU4teVBXUmo0WU55R3lMaDVQQi1Xb0VMTGF0SDRtaFFKd1FkckhCbXBacDhGMG5ycUJDVHpJZm9STWlTMUE1ME8yRVhMVC1IZ3I2Y1FQMjNtTjI3TGgtUEJmMFB6enJYeFlKNmdIS09TNDJvMzEzWkZvYmxfTHFDNmVwMlpIUGljOFhRRGpxT2M2MEdCSEdBQmI1VlFZX0E?oc=5)
+
+---
+
 ### [عبوات الطعام البلاستيكية قد تسهم في نمو أورام القولون والمستقيم - الشرق الأوسط](https://news.google.com/rss/articles/CBMingRBVV95cUxNZVh0Z0NwUjU0M0FjVzQ4c3dQZEp3NGpFZndNNzR5ZjBTcmVTTHJmeV9PbEo5QlBzdHlLNkdCczNKU1JtRXpjQ29TNHItcTB4Qy1HS2VTU1pUYkh1Rk9mNklsNFFjeDhpMVo4MVlXYzc1c040VFNaRTBIYkR5LWtmTVhxU0dEZWJtM2RNNnVwZkVIbjF3WHZRNkozSDhWTERKMHZfVTNEenlqRlc4N3dBQktaVlZibGdzUm9WcjJaaDNTRVN0MGtNSHl2RUk5SXM2R0xWQXNIV0dMeGJYekQ5RG1wamd1OXM5QWNiUUstMGU4ZmdNTmJFRDQ0TVJ3UlEyNzdfb1ktRzlhcGNrMk02VXk2YUI1UlM3XzJzRGlqUXdXaVpaSy1Nb1RwNkFabmFjbFNBRG1lU0VSRFAxM2pXaEpWUzlBRjhiZGpEZGgzYkY3VUY3ajk2TFBLOHFZUEdRS1lhVWFrWk44RTBwOWEwRWZscndXaXdXTXpsV0N6RmQ4dzBtRGdRUFhRUHdSSExrdjkxak1PSm9WVjJ6dUNWUnhQMk8yYjV3dEJnQVNqLWNRRXlCaXlpLVdIQ0pvRzBXdmM1Z0c3NDVIVDBwZXZkbm9scmtpS25MTHN1NVl5UXpvR09qclR4WkdpcTNFTW5JNDIxeXhYbUdVYUFVLVlYdzNJV09jQ3ZnSGpRVzhCM0VNUHpJT3RtdkJTVVF4QQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">أورام</span>
@@ -97,6 +107,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [France 24](https://news.google.com/rss/articles/CBMi8gNBVV95cUxQWUFUZ0VxSExTMGhuQS10U1Q2NG5aeFBrUDVqQWJkaDA0czc3YkVFeGZ6NW8telRlOTFxNV9NTG1qNlFjSFN3ODdNUnlJMTJkSTA4Y25KOG41ZUtabUhKYldpbHdNQ3p4Um9sd0JJTGRScWgwbFlWR0RRMlpWbk5lOXo1NjFhNzVJLU1fODNQaUpSLXI3eEdTbXg4eW1fVTl3YW9mWjZEcWNWV1BNQzQtb25UMHR2ZUhYd29ka0Frc0dGZ0xFNFZWcl9LSkJSdlZULXNOVFdBVFRYQzhKWm15WXRIbURwUm1jYmRtM3dfZmxMNXhjQVlQeUhzdkJ4NF9RRVlYVlU0TUN4VmhOM1ZreDdPOG8tXzZSSzdad2ZhaUg5OEZsY0xMMjR1dnZJOVhIeEZIWWpTcGgwSVdkaks1azNjNDkzSWpsNHhYNV9qZDkyVjdTVlpwYVh6QTBHVm5WNmJDNU0tNENfYThjVmJQTTdKM0xZUnZvWEItU3JVWUJCT01Va1Zwa1V3WU1fbnZhRVNEYlJyZmEwVDE4YjJUbE5TVnpCNE9LR1lrWnZKdUt0d2NyLXRNZVd2LWJKZlZLQkZMckhEZzltOWU0VC1yd3NTN05LUWk1c3dWZ0YxRkZwSlVnUGtUSE4zSk1tWnVsVWc?oc=5)
+
+---
+
+### [يحذر الأطباء من الانتظار حتى منتصف العمر للقلق بشأن سرطان القولون والمستقيم، وذلك استناداً إلى حالة مريض يبلغ من العمر 17 عاماً.](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHRwU3JzZVFRY0hoVEhwaTBISG9PWl9wN3BqOUl0aDBvSHBxRDRSdHJqZjBpSWxxNFlORlkzYUpKM0xWV1dzcmJHdHpvalF1emlfT1pSZ1JlVmtFNVpJbFNsa0FDSDRhTGM1UzlvWnVPblJ5ajdSRlg2ZUFSY1lqWXhDaE5pS1pwalZITU1kcVduN2FLcUM5RHlCNmF5RHdqSlIwTkx1Rm04YXdVSkpn?oc=5)
+
+2026-12-25 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxPUHRwU3JzZVFRY0hoVEhwaTBISG9PWl9wN3BqOUl0aDBvSHBxRDRSdHJqZjBpSWxxNFlORlkzYUpKM0xWV1dzcmJHdHpvalF1emlfT1pSZ1JlVmtFNVpJbFNsa0FDSDRhTGM1UzlvWnVPblJ5ajdSRlg2ZUFSY1lqWXhDaE5pS1pwalZITU1kcVduN2FLcUM5RHlCNmF5RHdqSlIwTkx1Rm04YXdVSkpn?oc=5)
 
 ---
 
@@ -177,16 +197,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9TYVM0Nm5VaWlfdGhFVkdsVFpVdEFtYWJPXzRtTG4zQjBfeld6MnRNanJNR1BhTG1hdWFYc0psMWQ4YnBq?oc=5)
-
----
-
-### [تحليل دم قد يُساعد في الكشف المبكر عن سرطان المبيض - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgNBVV95cUxPMzR3RGczU2I1SV9VRG5xaEFGOXdpRlhSb0FPcXNxSkZyc1FzZXlwdzJjZnRtblRfWGFvWnpSamJVRHZrcEdEeG4tZUxacTYtSE01b2FMSFRLVF93OTVZMi14M1doLU1GNEFHNUVhZnFJQlpvTjRsUnlWVHFSR29waFRnQUUtWUZCY09yeUVCdi1KRzFsald5RFM4YVdOQ3BIeC10ZFM0ZXZ4cm5vOVVkdXc0VTVORy1pTjlzWENYV1JTRGJoZnZydW5vQmVrLXY0RTJibl9VWFFsYmgyVXAycGl5YWVpU3k0V1ZCLUJaVHlhME9tWDd1Z1BJYmdxcE5JS3RHWnpHeS1IODEzelkwZG5KQjNvdElLNjVTalFicU4teVBXUmo0WU55R3lMaDVQQi1Xb0VMTGF0SDRtaFFKd1FkckhCbXBacDhGMG5ycUJDVHpJZm9STWlTMUE1ME8yRVhMVC1IZ3I2Y1FQMjNtTjI3TGgtUEJmMFB6enJYeFlKNmdIS09TNDJvMzEzWkZvYmxfTHFDNmVwMlpIUGljOFhRRGpxT2M2MEdCSEdBQmI1VlFZX0E?oc=5)
-
-2026-12-24 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان المبيض</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitgNBVV95cUxPMzR3RGczU2I1SV9VRG5xaEFGOXdpRlhSb0FPcXNxSkZyc1FzZXlwdzJjZnRtblRfWGFvWnpSamJVRHZrcEdEeG4tZUxacTYtSE01b2FMSFRLVF93OTVZMi14M1doLU1GNEFHNUVhZnFJQlpvTjRsUnlWVHFSR29waFRnQUUtWUZCY09yeUVCdi1KRzFsald5RFM4YVdOQ3BIeC10ZFM0ZXZ4cm5vOVVkdXc0VTVORy1pTjlzWENYV1JTRGJoZnZydW5vQmVrLXY0RTJibl9VWFFsYmgyVXAycGl5YWVpU3k0V1ZCLUJaVHlhME9tWDd1Z1BJYmdxcE5JS3RHWnpHeS1IODEzelkwZG5KQjNvdElLNjVTalFicU4teVBXUmo0WU55R3lMaDVQQi1Xb0VMTGF0SDRtaFFKd1FkckhCbXBacDhGMG5ycUJDVHpJZm9STWlTMUE1ME8yRVhMVC1IZ3I2Y1FQMjNtTjI3TGgtUEJmMFB6enJYeFlKNmdIS09TNDJvMzEzWkZvYmxfTHFDNmVwMlpIUGljOFhRRGpxT2M2MEdCSEdBQmI1VlFZX0E?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxPZXVxQ0c3VllsUGFxSTFKeGo2c0xSVkVKZE44c0RuZFZfZElKVDVFYmFuUlhodUVaOG9xRlpDZnZfalo0TjYzZWxzWHh1QTd2YV9nREVZQ0FyaXZ5UXRPenNCTzNXQVdFZGk3Z21PY0RDZjJmcjFzWjlGcWkxZ3FJWU11WG4tRExiZHlZckpfWHNTU1dUNlpoZGdLVFoyZFprbkEwWVV5WjBnLVkwckk0YUxNaTcyRjVYR1M2ZTRETDhpWXhXOVhqR1llWWRTTy1BZE9KQkp6MVoweXZoaTZzUEg1QVJpR2dwQkRZZ25YTDlYNjdhdHc2cEFlWmt5RkFHYXpnWEtSZDVvTjVsdkZiZ0xqNE1OU1VJMF9mNGRQYVF5ZmloMHlyNDV4Y3ZEaENGV2ZFMFNRQWxYSUlQS0ZIM3VsOGlhd3FtYzBkdk1NYl9iamZYOTdJVzFMZFZYeGNlT2JZUEhTV0lTWEFrRVFUNDdDVU9DMVBLR2pTT0JnRHFOS2JzYVJyNkNjTGZ2NEh2b3k1bGtBUkRYQTA1YU5UamhPZDJwZ25hQ1FibF9JbXZNQy1QWDBhMk1fcFdETjV5M19rRjU0MVFJLV94ZlZCdHB1UTNGdWswZ0w4alpZZXpGWElqYmVRNjF6QXFzdVBrX1BKQ1gxdk8xYmU1?oc=5)
-
----
-
-### [بين الطمأنينة الزائفة والقلق غير المبرر.. دراسة تكشف فشل تطبيقات الذكاء الاصطناعي في رصد سرطان الجلد](https://news.google.com/rss/articles/CBMiREFVX3lxTE1NZEZqT25GczMyU01WLWxPLTFyWHB3YVMzSGJjaVdHamZYTmtHRHFJU0lYakZ4M2s0WnhSajNqdjBMbkdh?oc=5)
-
-2026-12-20 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1NZEZqT25GczMyU01WLWxPLTFyWHB3YVMzSGJjaVdHamZYTmtHRHFJU0lYakZ4M2s0WnhSajNqdjBMbkdh?oc=5)
 
 ---
 

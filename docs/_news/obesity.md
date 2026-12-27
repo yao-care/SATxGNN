@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن السمنة (obesity)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السمنة (obesity). 24 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السمنة (obesity). 25 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/obesity/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن السمنة (obesity)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السمنة (obesity)؟">
-يوجد حاليًا <strong>24 خبرًا</strong> عن <strong>السمنة (obesity)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>السمنة (obesity)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## أخبار ذات صلة (24)
+## أخبار ذات صلة (25)
+
+### [السمنة تصيب 40% من البالغين فى مصر.. أدوية إنقاص الوزن تحقق مبيعات قياسية.. تكلفة السمنة على الاقتصاد المصري تقترب من 14.6 مليار دولار بحلول 2030.. ووزارة الصحة: تكثيف الكشف المبكر عن الأمراض المزمنة - اليوم السابع](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQblRaZExVbHFtNzE2VW1ISWlCRmxmcXVPRHNKVm9PaFNvU0QteFptbzQxa1RPbmdNLVg2US1RcElqVDJHTEliZzNhbGgwRlduNHBhWTlRTm5BS1lpVml4MDd5R1BQdFdteG5IWFgzWG1odnAtZzdkMEJlYm8wS3JTb1I5am13eVQzd2g2eTdKN1FZR2hJN1BtTEthZ1pUeWQ3X0dvNUQtcVp5Q1FYVEVQREVIOWZmRUtDcktnSHFBdW51Mzc0aWs2Sk0zRWVSelZjSHA3Y0NyRGdRS0VvZGxwZjdMY09DVjhEYWlyN0p0YmZ1Y2ZWNVBubWptN2VLTEw0UzBZYkhLSE5TMUNHLTFfMmY4a0s0MHlBX0ptRzJmUUxUM3RzalBsRUFWUmVPN2EzaUF3QVI2cWtVVmhnQWVtYWhSelc1dUZxX0plcmpPdm1FWHM4UGtrREJPVTBLa0NWb2dINjJiNzNKNUxxVk5RaHI2VHNIRjhSN003LURMdTRDZGg5ZXdBZ2d5TnVYYW5IOGpGQ0lJZGxSYWlSTzdPZmsxbjNKdnZnSkE?oc=5)
+
+2026-12-27
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMiqgNBVV95cUxQblRaZExVbHFtNzE2VW1ISWlCRmxmcXVPRHNKVm9PaFNvU0QteFptbzQxa1RPbmdNLVg2US1RcElqVDJHTEliZzNhbGgwRlduNHBhWTlRTm5BS1lpVml4MDd5R1BQdFdteG5IWFgzWG1odnAtZzdkMEJlYm8wS3JTb1I5am13eVQzd2g2eTdKN1FZR2hJN1BtTEthZ1pUeWQ3X0dvNUQtcVp5Q1FYVEVQREVIOWZmRUtDcktnSHFBdW51Mzc0aWs2Sk0zRWVSelZjSHA3Y0NyRGdRS0VvZGxwZjdMY09DVjhEYWlyN0p0YmZ1Y2ZWNVBubWptN2VLTEw0UzBZYkhLSE5TMUNHLTFfMmY4a0s0MHlBX0ptRzJmUUxUM3RzalBsRUFWUmVPN2EzaUF3QVI2cWtVVmhnQWVtYWhSelc1dUZxX0plcmpPdm1FWHM4UGtrREJPVTBLa0NWb2dINjJiNzNKNUxxVk5RaHI2VHNIRjhSN003LURMdTRDZGg5ZXdBZ2d5TnVYYW5IOGpGQ0lJZGxSYWlSTzdPZmsxbjNKdnZnSkE?oc=5)
+
+---
 
 ### [يفقدك ربع وزنك.. د. أسامة حمدي يستعرض دواءا جديدا بديلا لجراحات السمنة](https://news.google.com/rss/articles/CBMi1wRBVV95cUxNaktRMFRITmp2LWg2T1oxekJqclJaYXdNUHRRazFqQ0dhb081RGxfcjQwQ3IxY0k0RF93Y2ZBM2s2VzI5cWJ0Ym5kMWdxZ2piQXQwZ1RZaEFPY1B0am1oN3lpeV81ZmthY3FKelY2V1Rsay1WZTNwVHZ6eThRS1dVaHhIVHdQVTBkcExnMzc3SWdSZzBZbmVaLXM3NjlXdnRIdEt3Q3IzWG83ektSYlVrZllhS1ZuZGFKTWpGWDk0Qmg2NUZGSGNVanJiVUV0N2RETVk5RThyNHF5ZFJvLUl5aFNtVjZxTWM0VzlLckt3OU91OTZiYmNXSUYySWtYcG9SZFExMTVmUzhBYnY3WTJQTHhmVXJQSk5QYUlrN3gyZVpMNlNYWUtmdW1DZ2oxY2g1LXRkel90WV9UWXB5RWlJOHdkOXdwbjM0b0tSb3p6bzdiVHZ5YlIzV3pGWmJwVm5WcGUzNDE4TnluQlVUcXA5cVZXaGFXRzZiRmtsWmMxRndpc3JsSUVfWlhWTGFuSjMyR18tWmxHYXBhenBBaXFVOExLX01fc0Q3QlhtR0kxZkRKZDVyVGNkTUhCRVVSa3NXdG0zM2xsR0IwMDN1NjBDeUNQcVdIaGNQaThsYUtaTDJ1dllmTkNJalBvamtWdmhMWnBGVzlncFNGMTlpWlBQR3A5RnFUNUY5Q0t2MVFxV203Mll6c0J0cWZOUWluemxnVi1QNWJySzZQNHBoc04tS3dNckVaR1o0YWRTYlZ5NFgtX1dGUktvak4xQ2ZpVEZINXRvQzZPZ9IB3ARBVV95cUxORVpwREFqWEpkZHFJa25CUE1QQXRvQ09UaFhxblZ3RGQwTDZWQjVQai0tZHNUMkxMZGdOaWRXNnJhajJrUUJZMGdhV3ZRcUxzaFJoN0xjOGUtQkgya0FDMFVxOFZvQUtsaVRiMGJCWEhTWEhmaDJ6bWg1NFVvNm8yU042VVk4Z19ua0tGblcyU0JjVHNUc2hxUF96UG5ZRk5kR01reXhVOFBlc2xJSzc0LTAxU0xKOXdkakhaUzhnVGJtcVlkU1RGUjFNMGNNU0tPbG1wZFh2d0dUYTdiRm8wdVUzdkRhY2FUUTV3Vy14Nnp4MkJad3d4V2FITUVNaUdENWoyXzdmTHk2bU5RX3pqa09YNzJ5NGswNW9MOEV1bHR0TDlfei1BQm9sTEoxYnJfcUdudmEzM2tueFdjNUVxQXUySVJaUlI0MVJVN2ZnTnhSOFljZTJLZk12bTFwNmtDclBybk0wZGxxODh1V1A4UjJIem53S0pXZmRWcWVnQUJSNlF6ckFQemRyUDRCdDN1dk85RWRMU0tYNjB6WnNCVHdBXzlrcW12cG93R3VBZHNKekVJNDNacVQyN0hzWVhMdm5kWmVlSjlXQk0taHhRbGtaWE8tUEc1SHpDQWtsU1VieGw1WXNPc3ZjSnJMQTg0bGQ5aW42SVNGRlhsdmRyMGk4SlNBVThVcVpGakZSLWJubjlLdmtpMTV6ajZCR1A1elVHRS1VZzNGU2hUTm5nYWNCVHktb3NiZGk5Sm5xYWZDZkM2MTlZVERGc2hqdVJNS1VaZm42dEFTMUVn?oc=5)
 

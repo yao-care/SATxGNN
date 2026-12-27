@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hymecromone؟">
-يوجد حاليًا <strong>24 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/hymecromone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (24)
+## أخبار ذات صلة (25)
 
 ### [الصحة توجه تحذيرًا لأولياء الأمور بشأن السكري من النوع الأول لدى الأطفال](https://news.google.com/rss/articles/CBMiREFVX3lxTE4wR3A5TGYtak1ucjVNUUdLYnoxaG9BT3BiWk44Mll1a0VNVVdMRXgyWkRwZUdKRTB0cWtTQVBJV1hRUEhj?oc=5)
 
@@ -61,6 +61,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
 
 المصدر: [كشكول](https://news.google.com/rss/articles/CBMiREFVX3lxTE56TWFSUVdvNVZxclRzZWc4STM4dDNuSVNLWXZIRHB1amRCQWpQc0pWWEt1LXdnMzV6VTlPcm50dElEaWhj?oc=5)
+
+---
+
+### [الصحة تحذر من أعراض السكري من النوع الأول لدى الأطفال وتقدم إرشادات للتعامل مع المرض - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LTzZ2azFJUnhkeDkySzlDNlJuS0NQWDUyVVNUWkxKLWhxNThNZ292VktyZjZ1cmZub0Q2cWd5UkxfU2t5dGc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
+
+<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9LTzZ2azFJUnhkeDkySzlDNlJuS0NQWDUyVVNUWkxKLWhxNThNZ292VktyZjZ1cmZub0Q2cWd5UkxfU2t5dGc?oc=5)
 
 ---
 
