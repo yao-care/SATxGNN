@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Methadone. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/methadone/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Methadone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Methadone؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Methadone</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Methadone</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ last_modified_at: 2026-12-18
 <p><a href="{{ '/drugs/methadone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [مع انتشار الفيروسات التنفسية بالمغرب.. طبيب أطفال يوصي الفئات الأكثر عرضة بالتلقيح ضد الزكام](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE82UDVra2hGYnowYm9QdUZqSHh1blpFU0JmRGtNWVJQRWtjWnF4Y1pnQ3ltUVVxOGFfbUxvN0N4N04wR2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">الزكام</span>
+
+<span class="news-basis">الصلة: “الزكام” → داعي الاستعمال المتوقع «الزكام (common cold)» (L5)</span>
+
+المصدر: [https://inews.ma/](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE82UDVra2hGYnowYm9QdUZqSHh1blpFU0JmRGtNWVJQRWtjWnF4Y1pnQ3ltUVVxOGFfbUxvN0N4N04wR2c?oc=5)
+
+---
 
 ### [لماذا يستمر السعال وسيلان الأنف بعد التعافي من نزلة البرد؟](https://news.google.com/rss/articles/CBMi1wJBVV95cUxPWmdxTVI1bUlwNHJUMkh4cC1kMFNtMkx0MTJJSTVJbUJsb1pxNGdZMmsxMVdrcFNWdGNsTkhoWWQ0WHBrSnk1a0VSQWNMVndsWUpkaHZIV0I0dFFBc0NfaXJjYnV5dVhrcllNbldaRDd4UXRlcnYtUFcwV2JPcWZ4clN3NUFpa3diZTA3NmZYcWpKMjJjdWhxMnFzaTkwLTNPTDNzODFlLVZwS2tRc3V4ZEgweFZ2RjdSNmhGNEpCT25qNTd5WGZWZkwtbG0tclR6Q1d4bUtralNlQm8wcDJldjFTTzVmLXBFOWdlNzBhSFduSklOWW0zNFNOelRpbDZXQUg3cDcxQkJXVTUtTnl2QUlSYnhwNkdzWVhyeEt5WHk2UjhyOUV0X0t6Mmt0RW9id2VudmVjY0tZU2dLWC1aN2theFhDUzFrcEhBdEZfTVpBTUJiYVZZ?oc=5)
 

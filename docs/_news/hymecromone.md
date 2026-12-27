@@ -50,7 +50,7 @@ last_modified_at: 2026-12-27
 
 <span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
 
-المصدر: [www.youlyou.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE4wR3A5TGYtak1ucjVNUUdLYnoxaG9BT3BiWk44Mll1a0VNVVdMRXgyWkRwZUdKRTB0cWtTQVBJV1hRUEhj?oc=5)
+المصدر: [https://www.youlyou.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE4wR3A5TGYtak1ucjVNUUdLYnoxaG9BT3BiWk44Mll1a0VNVVdMRXgyWkRwZUdKRTB0cWtTQVBJV1hRUEhj?oc=5)
 
 ---
 

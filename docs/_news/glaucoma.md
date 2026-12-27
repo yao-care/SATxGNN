@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن الجلوكوما (glaucoma)"
+title: "أخبار عن الزرق (glaucoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الجلوكوما (glaucoma). 16 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الزرق (glaucoma). 18 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/glaucoma/
 last_modified_at: 2026-12-27
 ---
 
-# أخبار عن الجلوكوما (glaucoma)
+# أخبار عن الزرق (glaucoma)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الجلوكوما (glaucoma)؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>الجلوكوما (glaucoma)</strong> و3 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الزرق (glaucoma)؟">
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>الزرق (glaucoma)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «الجلوكوما» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الزرق» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (18)
+
+### [طقس الزرق – ساعة بساعة، صور أقمار صناعية مباشرة · توقعات 15 يومًا](https://news.google.com/rss/articles/CBMiugFBVV95cUxOd1VXVDM5ZklFcTU5dUdoZjUxbmlXRTU5eUxtcUJQVVMwblNuU1YwUjU0UmExMk9CUGJSZjMxMmZzQlF5MmhOSjdmNjNLS19rOHlvczdfVmNCNWUyb0c4OFZTNVlIZGc3SGJpVnFmYUExWUJ4T0M2UjB1QUxMc2k5RG84LTY1cjBVWENKa1VjUWpxTlY2ZXV0Ym5XRktrdmpWa1ZXWmxBYTl3R2R1eTBLUzZxd2VXaHZOWVE?oc=5)
+
+2026-12-27
+
+المصدر: [SpaceRef](https://news.google.com/rss/articles/CBMiugFBVV95cUxOd1VXVDM5ZklFcTU5dUdoZjUxbmlXRTU5eUxtcUJQVVMwblNuU1YwUjU0UmExMk9CUGJSZjMxMmZzQlF5MmhOSjdmNjNLS19rOHlvczdfVmNCNWUyb0c4OFZTNVlIZGc3SGJpVnFmYUExWUJ4T0M2UjB1QUxMc2k5RG84LTY1cjBVWENKa1VjUWpxTlY2ZXV0Ym5XRktrdmpWa1ZXWmxBYTl3R2R1eTBLUzZxd2VXaHZOWVE?oc=5)
+
+---
 
 ### [دعم "رمد إمبابة" بأحدث أجهزة الكشف المبكر عن أمراض الجلوكوما واعتلال الشبكية السكري - بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
 
@@ -102,6 +110,14 @@ last_modified_at: 2026-12-27
 2026-12-21
 
 المصدر: [جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxOT0k1Y19tTFU4RllaZl9LUkI3dER0eHVSZFZoNF83dUdkaDZnYXNVMWl6TkhjVzZXYVZKSDFfUXZxWk9rbGFSc1lwMFpuTk9WRHFFVnFQb29YSm9lY2ZLbjhMRHJtdmtLV2FsbTJ4eTVkeEdIUmVVMVJNQ0xYTmlER2Z4QWlCZlhVa3JTanZGQ29IWkRlcXVybmFXRDVwNFdCc3hHQ3FXVWhlTnpsZlg4amN6cnJfbldnY213YXgwbi1yZGlrb01ZUkhNUFE3WGotQVRKV2NucDdCT0NYOTlhR2pZdVk3eTNXQktrdXUwc1NmTHgzLTdoUUNSQ3g5MFplcy0zWlNHU25oaFF3d01ydzZSOXA3ZVB2RWM5Y0dsNHh3WGUwOEJBZXY4aG1SS0pkUlNVZE5iUjFpWWNzMXVmdHZKQXM?oc=5)
+
+---
+
+### [آخر ميلاد مع القبعات الزرق؟... ماذا سيخسر أهل الجنوب بعد اليونيفيل؟ - Lebanon Debate](https://news.google.com/rss/articles/CBMihgRBVV95cUxNMVE0LVp4NTNETWNoYlgwUjNfM0RWcDA4djgyN2U2aEpJZ3lrZnZmdUc3RW04V09mNloyRmVwNzNfLUNLV2lxMUI0MHotbXczN2c3b2c3aEFHTmVaNE1yZlkwQlpnMDMxcURtbGZEeWU3M2ZHQXJQektJQ3BOMERkTUh6QnZna2lvV1pRREEzQ1UzSEh0ZDJ0cTIyaWxTR05UY2wtcHBHOEVKMEgyUk93N0Fmc284aWc1WEl5R0xQLUlCbjZDNmZNT1BtVDJvOWREUUF6NE5UbHVhc2hTNnlDRmFmYXJ4bWxWbmF3N0p1Nk5Tcm14aHdaQm1faEYxVHV5NXZIN0UyZUE2c3pDSE9lSFRCQXJCUUJHRDJwUE9RemZGOGlfc2FPdmk0WmdpcTFtU3dzRFRrVTVtcVMxdUpOZEh4TE9WQTkyX2NnckNGYWJxUTFuSVU0Nk03RklWbWowQjZWVFIwOTBjNlhxNUwyTllBTXo1TnlPWmN5QTlRaWd0VFJEcmFKdnJJRGtIZ2NMdU5ISHpPMk9oaVNhdlZSVXBrenFBVW5XQlRPR2RmSWh5bnRTY3VTT0xXWWU3U0tfLVQ3bnRzTE1TbEMzY3NGNTgweGpiVFhpSXduV0pGaGJJeEZZay1fUjBzSlVkSUN3VVkxQ0J3bV9sQmhMbWRfbU56dkFSUQ?oc=5)
+
+2026-12-21
+
+المصدر: [Lebanon Debate](https://news.google.com/rss/articles/CBMihgRBVV95cUxNMVE0LVp4NTNETWNoYlgwUjNfM0RWcDA4djgyN2U2aEpJZ3lrZnZmdUc3RW04V09mNloyRmVwNzNfLUNLV2lxMUI0MHotbXczN2c3b2c3aEFHTmVaNE1yZlkwQlpnMDMxcURtbGZEeWU3M2ZHQXJQektJQ3BOMERkTUh6QnZna2lvV1pRREEzQ1UzSEh0ZDJ0cTIyaWxTR05UY2wtcHBHOEVKMEgyUk93N0Fmc284aWc1WEl5R0xQLUlCbjZDNmZNT1BtVDJvOWREUUF6NE5UbHVhc2hTNnlDRmFmYXJ4bWxWbmF3N0p1Nk5Tcm14aHdaQm1faEYxVHV5NXZIN0UyZUE2c3pDSE9lSFRCQXJCUUJHRDJwUE9RemZGOGlfc2FPdmk0WmdpcTFtU3dzRFRrVTVtcVMxdUpOZEh4TE9WQTkyX2NnckNGYWJxUTFuSVU0Nk03RklWbWowQjZWVFIwOTBjNlhxNUwyTllBTXo1TnlPWmN5QTlRaWd0VFJEcmFKdnJJRGtIZ2NMdU5ISHpPMk9oaVNhdlZSVXBrenFBVW5XQlRPR2RmSWh5bnRTY3VTT0xXWWU3U0tfLVQ3bnRzTE1TbEMzY3NGNTgweGpiVFhpSXduV0pGaGJJeEZZay1fUjBzSlVkSUN3VVkxQ0J3bV9sQmhMbWRfbU56dkFSUQ?oc=5)
 
 ---
 

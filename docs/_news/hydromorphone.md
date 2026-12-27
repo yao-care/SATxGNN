@@ -80,6 +80,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [مع انتشار الفيروسات التنفسية بالمغرب.. طبيب أطفال يوصي الفئات الأكثر عرضة بالتلقيح ضد الزكام](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE82UDVra2hGYnowYm9QdUZqSHh1blpFU0JmRGtNWVJQRWtjWnF4Y1pnQ3ltUVVxOGFfbUxvN0N4N04wR2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">الزكام</span>
+
+<span class="news-basis">الصلة: “الزكام” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://inews.ma/](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE82UDVra2hGYnowYm9QdUZqSHh1blpFU0JmRGtNWVJQRWtjWnF4Y1pnQ3ltUVVxOGFfbUxvN0N4N04wR2c?oc=5)
+
+---
+
 ### ["الصحة": 21 وفاة بسبب البرد ونقص الأدوية يتجاوز 52% - فلسطين أون لاين](https://news.google.com/rss/articles/CBMi8wJBVV95cUxPMkFXSEQ5TURwYWpBQmdhekwwV3RhbkZMYmYwVlIzeTlfOG9IV0hRUy0zV0txU2RVQ2NyRW5wdUJZbTNlY0F6MmNjaFJ6OVlPcWxzU0QtdGdRa2RHY1Q4bHNEMTlDREhTT0gybkVpdUVZSWRMUC1FY0ptUGpKeEdrZTFNWnJsV20xMGY0VlljUHZWNTZYbXdKdlo2MTM4ZFhSR0FYUDN2N1g2cmtDY1VfbnRSWEhPV2xEQUp6X3puN3JpN2VPUDFiLXJhM2N3cWh5YTQ5LWtYTHFUaERzekl1RFB5ODdxbFFISXhCbVZCZlJTVkFtUGI4RGwyUEVjejY3TVhvYkR0bjlVTWtkdFhOMzFtdTc1SW9IREhoU0NXaGxqd05idDhSZ2RaQm12bEp3QUpQU25IRmRRYTE2Q20tdUtpZ0g2YkRoQTJRWWFaSXE0QldRUmFPRDhEdFNfSkllMFktT1RtX3FjSHlXaGlIdDl6UQ?oc=5)
 
 2026-12-22 <span class="news-indication-tag">البرد</span>
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [المصري لايت](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BbEVBcWRQYWFjaU5ZUEdpa3MyU3BsRk9LY1FJMGpSa0I0NExHLTFkVlhWRy1OaXlCMUxMRlJiSUJrRElSaHNSX1FRZHlkem1oaWxtbGZkaUVsV1JWQTRiNkxHZWg?oc=5)
-
----
-
-### [فيروس شتوي يشبه البرد.. متى يصبح خطرًا؟ - إقرأ نيوز](https://news.google.com/rss/articles/CBMixgJBVV95cUxNOVY2VGJERTFFWTVfT3Q0SWN2RFg4MTJEczRaQTVZRmxMaHNodTExMHZDU0d3dmpxckd3NVB5TmhmQ29BNDFTeTNMTDlqX25FT184MDdkdDNUS29wQl9pOU5VajU4UFk0Tmlqc0hud3hFUlZFLXAxcWdBNks0LXA2NkhUV1N5b1BDVDRiNGM1MDZtMVFLdWhFTy1hT3pheU0zMG1NRTl2OUs4aHk5OFhrU0dmS25XR2t3N0hGd3p0UHdjeUZIVk4zYjVDMFhIZ0JqcExTbldEZDRBcW1HZV9NX2ZwTDRiTmlmSkRXYW43bzk1RFkzdUVWcFpVYy0zQkZoOGFQQ1RkR0ZPVzhyX0ZvWHJnUjFfcTBZanY2XzlaczQ0OUk5b25VeUwyTjlna0drdGFzcTJTczJhTFk4S1F3M1lBUHdRQQ?oc=5)
-
-2026-12-11 <span class="news-indication-tag">البرد</span>
-
-<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMixgJBVV95cUxNOVY2VGJERTFFWTVfT3Q0SWN2RFg4MTJEczRaQTVZRmxMaHNodTExMHZDU0d3dmpxckd3NVB5TmhmQ29BNDFTeTNMTDlqX25FT184MDdkdDNUS29wQl9pOU5VajU4UFk0Tmlqc0hud3hFUlZFLXAxcWdBNks0LXA2NkhUV1N5b1BDVDRiNGM1MDZtMVFLdWhFTy1hT3pheU0zMG1NRTl2OUs4aHk5OFhrU0dmS25XR2t3N0hGd3p0UHdjeUZIVk4zYjVDMFhIZ0JqcExTbldEZDRBcW1HZV9NX2ZwTDRiTmlmSkRXYW43bzk1RFkzdUVWcFpVYy0zQkZoOGFQQ1RkR0ZPVzhyX0ZvWHJnUjFfcTBZanY2XzlaczQ0OUk5b25VeUwyTjlna0drdGFzcTJTczJhTFk4S1F3M1lBUHdRQQ?oc=5)
 
 ---
 

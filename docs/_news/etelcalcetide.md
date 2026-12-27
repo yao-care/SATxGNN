@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Etelcalcetide. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/etelcalcetide/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Etelcalcetide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Etelcalcetide؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Etelcalcetide</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Etelcalcetide</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,37 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/etelcalcetide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (6)
+
+### [وزيرة الصحة تزور المستفيدين من العمليات الأولية لعلاج الدوالي بالليزر - الثوابت الموريتاني](https://news.google.com/rss/articles/CBMixgJBVV95cUxPTUhaelA2ZnNwcEpuajBJa2dtcHFUOVBXbXB6NkIwSVJpT1kyM3B6RjFJcHdVU2VRQmRsSHVMdmszWnUxUWRWWTB1YktCT0k4bEEzR3h0OGEyWUp4WGdCM0s2ck4wOWlMWENGRjBCN01hWWtMSVh4eUpYX2NsbUxtOXk3dWY4RnllXzAtYk9XRXBPR2ZiZG8zZ1lDdU9jalpING1EOVl3QVZCTFphY1U2blRFMlRPVjhRNXlXaUFpa2lxaE1Mc3lHQlh5T0FTZDhoZTRoUTcyY1RfNmhod2hLclYzOTZyUDFtRXJSZVpaSXhCT1VrcTY0QTFZcXFhQkVhOTRDOVFWZlpYTGxyZHQtOXBFRldFVDVjN1otQkVPYlNNWTdIWms1cEx1YlA3S3dBRE9HVHRLOENKSTVlU2NpYjdHX3NsQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">الدوالي</span>
+
+<span class="news-basis">الصلة: “الدوالي” → داعي الاستعمال المتوقع «varicose disease» (L5)</span>
+
+المصدر: [الثوابت الموريتاني](https://news.google.com/rss/articles/CBMixgJBVV95cUxPTUhaelA2ZnNwcEpuajBJa2dtcHFUOVBXbXB6NkIwSVJpT1kyM3B6RjFJcHdVU2VRQmRsSHVMdmszWnUxUWRWWTB1YktCT0k4bEEzR3h0OGEyWUp4WGdCM0s2ck4wOWlMWENGRjBCN01hWWtMSVh4eUpYX2NsbUxtOXk3dWY4RnllXzAtYk9XRXBPR2ZiZG8zZ1lDdU9jalpING1EOVl3QVZCTFphY1U2blRFMlRPVjhRNXlXaUFpa2lxaE1Mc3lHQlh5T0FTZDhoZTRoUTcyY1RfNmhod2hLclYzOTZyUDFtRXJSZVpaSXhCT1VrcTY0QTFZcXFhQkVhOTRDOVFWZlpYTGxyZHQtOXBFRldFVDVjN1otQkVPYlNNWTdIWms1cEx1YlA3S3dBRE9HVHRLOENKSTVlU2NpYjdHX3NsQQ?oc=5)
+
+---
+
+### [بالتعاون مع فريق تونسي.. إدخال تقنية الليزر بعلاج الدوالي بنواكشوط](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yMC1VYU1mRlQ3TTF0dkpTY1dZU3QwV1VMZzFaMHp3dmRoblhmYVFkQmdlaVBfYjhhMHo2SzdQU2NURVhBWjNDUU10MUwtSl9NNE5KVFVpZGloZkFUNEJqeA?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الدوالي</span>
+
+<span class="news-basis">الصلة: “الدوالي” → داعي الاستعمال المتوقع «varicose disease» (L5)</span>
+
+المصدر: [www.alakhbar.info](https://news.google.com/rss/articles/CBMiYEFVX3lxTE5yMC1VYU1mRlQ3TTF0dkpTY1dZU3QwV1VMZzFaMHp3dmRoblhmYVFkQmdlaVBfYjhhMHo2SzdQU2NURVhBWjNDUU10MUwtSl9NNE5KVFVpZGloZkFUNEJqeA?oc=5)
+
+---
+
+### [إجراء أول تدخل لعلاج الدوالي بالليزر في مستشفى عمومي](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RQmJSZF9tWmFfZGRGS19qeUtnVXFQYUJMOTA2eGwyajd5Z1psLXJsRmVlbDdZSjYtbTRmT29hcFFaVU1CN2pXUlhfWnY2UQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الدوالي</span>
+
+<span class="news-basis">الصلة: “الدوالي” → داعي الاستعمال المتوقع «varicose disease» (L5)</span>
+
+المصدر: [www.tefassil.mr](https://news.google.com/rss/articles/CBMiTkFVX3lxTE9RQmJSZF9tWmFfZGRGS19qeUtnVXFQYUJMOTA2eGwyajd5Z1psLXJsRmVlbDdZSjYtbTRmT29hcFFaVU1CN2pXUlhfWnY2UQ?oc=5)
+
+---
 
 ### ["غزة": أوراق "الدوالي".. سيّدة المائدة الفلسطينية .. تصوير: "حسن اصليح" - جريدة القدس](https://news.google.com/rss/articles/CBMifEFVX3lxTE0zNXE5QjBjcWhqaFRuX2tqRUd3aGg3ZUJaZGtidE0zMWphOXlVT2c2Zjk2QXJXZklGd3E2UUI5OWQ3V3BKZjMyeUFvVzI3SEFfXzNHTkxEUEhFZVo0SWVjTWhvUVNPcjktRHVKbWZLdVFuX1I3bmFIZjluUmc?oc=5)
 

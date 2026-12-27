@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivastigmine؟">
-يوجد حاليًا <strong>24 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (24)
+## أخبار ذات صلة (26)
 
 ### [قد تزيد ضربة الشمس من خطر الإصابة بمرض الزهايمر لدى كبار السن.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdm05Y19yeXI1c1ZSdEFZb2pwWFBRWE9XbnZJSFNrU3ZXdXJuRTVpUDhCeElqXzhDT2g1UHZOQzVzM1MxVTB0ZENjdVF2Ni1mZUhuU05aLVg5QnpUUV9mdVVOOHI2QWR0ZVNrUHEtdmlYRkU1ZDRaOVlRY2ZjTkxxRTVua0NDT3VLbHlLQkpsdGJ5S3M?oc=5)
 
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “الزهايمر” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdm05Y19yeXI1c1ZSdEFZb2pwWFBRWE9XbnZJSFNrU3ZXdXJuRTVpUDhCeElqXzhDT2g1UHZOQzVzM1MxVTB0ZENjdVF2Ni1mZUhuU05aLVg5QnpUUV9mdVVOOHI2QWR0ZVNrUHEtdmlYRkU1ZDRaOVlRY2ZjTkxxRTVua0NDT3VLbHlLQkpsdGJ5S3M?oc=5)
+
+---
+
+### [طقس الزرق – ساعة بساعة، صور أقمار صناعية مباشرة · توقعات 15 يومًا](https://news.google.com/rss/articles/CBMiugFBVV95cUxOd1VXVDM5ZklFcTU5dUdoZjUxbmlXRTU5eUxtcUJQVVMwblNuU1YwUjU0UmExMk9CUGJSZjMxMmZzQlF5MmhOSjdmNjNLS19rOHlvczdfVmNCNWUyb0c4OFZTNVlIZGc3SGJpVnFmYUExWUJ4T0M2UjB1QUxMc2k5RG84LTY1cjBVWENKa1VjUWpxTlY2ZXV0Ym5XRktrdmpWa1ZXWmxBYTl3R2R1eTBLUzZxd2VXaHZOWVE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">الزرق</span>
+
+<span class="news-basis">الصلة: “الزرق” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [SpaceRef](https://news.google.com/rss/articles/CBMiugFBVV95cUxOd1VXVDM5ZklFcTU5dUdoZjUxbmlXRTU5eUxtcUJQVVMwblNuU1YwUjU0UmExMk9CUGJSZjMxMmZzQlF5MmhOSjdmNjNLS19rOHlvczdfVmNCNWUyb0c4OFZTNVlIZGc3SGJpVnFmYUExWUJ4T0M2UjB1QUxMc2k5RG84LTY1cjBVWENKa1VjUWpxTlY2ZXV0Ym5XRktrdmpWa1ZXWmxBYTl3R2R1eTBLUzZxd2VXaHZOWVE?oc=5)
 
 ---
 
@@ -152,6 +162,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
 
 المصدر: [جريدة البشاير](https://news.google.com/rss/articles/CBMixAJBVV95cUxOT0k1Y19tTFU4RllaZl9LUkI3dER0eHVSZFZoNF83dUdkaDZnYXNVMWl6TkhjVzZXYVZKSDFfUXZxWk9rbGFSc1lwMFpuTk9WRHFFVnFQb29YSm9lY2ZLbjhMRHJtdmtLV2FsbTJ4eTVkeEdIUmVVMVJNQ0xYTmlER2Z4QWlCZlhVa3JTanZGQ29IWkRlcXVybmFXRDVwNFdCc3hHQ3FXVWhlTnpsZlg4amN6cnJfbldnY213YXgwbi1yZGlrb01ZUkhNUFE3WGotQVRKV2NucDdCT0NYOTlhR2pZdVk3eTNXQktrdXUwc1NmTHgzLTdoUUNSQ3g5MFplcy0zWlNHU25oaFF3d01ydzZSOXA3ZVB2RWM5Y0dsNHh3WGUwOEJBZXY4aG1SS0pkUlNVZE5iUjFpWWNzMXVmdHZKQXM?oc=5)
+
+---
+
+### [آخر ميلاد مع القبعات الزرق؟... ماذا سيخسر أهل الجنوب بعد اليونيفيل؟ - Lebanon Debate](https://news.google.com/rss/articles/CBMihgRBVV95cUxNMVE0LVp4NTNETWNoYlgwUjNfM0RWcDA4djgyN2U2aEpJZ3lrZnZmdUc3RW04V09mNloyRmVwNzNfLUNLV2lxMUI0MHotbXczN2c3b2c3aEFHTmVaNE1yZlkwQlpnMDMxcURtbGZEeWU3M2ZHQXJQektJQ3BOMERkTUh6QnZna2lvV1pRREEzQ1UzSEh0ZDJ0cTIyaWxTR05UY2wtcHBHOEVKMEgyUk93N0Fmc284aWc1WEl5R0xQLUlCbjZDNmZNT1BtVDJvOWREUUF6NE5UbHVhc2hTNnlDRmFmYXJ4bWxWbmF3N0p1Nk5Tcm14aHdaQm1faEYxVHV5NXZIN0UyZUE2c3pDSE9lSFRCQXJCUUJHRDJwUE9RemZGOGlfc2FPdmk0WmdpcTFtU3dzRFRrVTVtcVMxdUpOZEh4TE9WQTkyX2NnckNGYWJxUTFuSVU0Nk03RklWbWowQjZWVFIwOTBjNlhxNUwyTllBTXo1TnlPWmN5QTlRaWd0VFJEcmFKdnJJRGtIZ2NMdU5ISHpPMk9oaVNhdlZSVXBrenFBVW5XQlRPR2RmSWh5bnRTY3VTT0xXWWU3U0tfLVQ3bnRzTE1TbEMzY3NGNTgweGpiVFhpSXduV0pGaGJJeEZZay1fUjBzSlVkSUN3VVkxQ0J3bV9sQmhMbWRfbU56dkFSUQ?oc=5)
+
+2026-12-21 <span class="news-indication-tag">الزرق</span>
+
+<span class="news-basis">الصلة: “الزرق” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [Lebanon Debate](https://news.google.com/rss/articles/CBMihgRBVV95cUxNMVE0LVp4NTNETWNoYlgwUjNfM0RWcDA4djgyN2U2aEpJZ3lrZnZmdUc3RW04V09mNloyRmVwNzNfLUNLV2lxMUI0MHotbXczN2c3b2c3aEFHTmVaNE1yZlkwQlpnMDMxcURtbGZEeWU3M2ZHQXJQektJQ3BOMERkTUh6QnZna2lvV1pRREEzQ1UzSEh0ZDJ0cTIyaWxTR05UY2wtcHBHOEVKMEgyUk93N0Fmc284aWc1WEl5R0xQLUlCbjZDNmZNT1BtVDJvOWREUUF6NE5UbHVhc2hTNnlDRmFmYXJ4bWxWbmF3N0p1Nk5Tcm14aHdaQm1faEYxVHV5NXZIN0UyZUE2c3pDSE9lSFRCQXJCUUJHRDJwUE9RemZGOGlfc2FPdmk0WmdpcTFtU3dzRFRrVTVtcVMxdUpOZEh4TE9WQTkyX2NnckNGYWJxUTFuSVU0Nk03RklWbWowQjZWVFIwOTBjNlhxNUwyTllBTXo1TnlPWmN5QTlRaWd0VFJEcmFKdnJJRGtIZ2NMdU5ISHpPMk9oaVNhdlZSVXBrenFBVW5XQlRPR2RmSWh5bnRTY3VTT0xXWWU3U0tfLVQ3bnRzTE1TbEMzY3NGNTgweGpiVFhpSXduV0pGaGJJeEZZay1fUjBzSlVkSUN3VVkxQ0J3bV9sQmhMbWRfbU56dkFSUQ?oc=5)
 
 ---
 
