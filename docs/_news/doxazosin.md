@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Doxazosin. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/doxazosin/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Doxazosin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Doxazosin؟">
-يوجد حاليًا <strong>44 خبرًا</strong> عن <strong>Doxazosin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>50 خبرًا</strong> عن <strong>Doxazosin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,117 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/doxazosin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (44)
+## أخبار ذات صلة (50)
+
+### [رئيس مجلس الوزراء بجمهورية مصر العربية الشقيقة يصل إلى البلاد](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcEtqQm9MRGxIenVZVjVwaWRlLU1SMl9VaVg3bzRsd1ZKR1hsaEpFTnRxeWRUQ0xIa09meFhfTENiUTVHbWtuNjd6bm1XWllkN1BCN0JRUXpWU0pqUk5uWFBlWQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [Alayam.com](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcEtqQm9MRGxIenVZVjVwaWRlLU1SMl9VaVg3bzRsd1ZKR1hsaEpFTnRxeWRUQ0xIa09meFhfTENiUTVHbWtuNjd6bm1XWllkN1BCN0JRUXpWU0pqUk5uWFBlWQ?oc=5)
+
+---
+
+### [في اليوم الثاني من زيارته الى جمهورية النيجر الشقيقة، الفريق أول، السعيد شنڤريحة،يتفقد مفرزة الحماية المكلفة بتأمين موقع كافرا - الإذاعة الجزائرية |](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15OGExRmtjdXVUMGhRMFZ6aFZVNW9VRmt3aFh1LWdwYjktNnRHSGpBWTFndXdjY2VmOWxJMklMVHpOM0FGNGxTMUJpRkN6M2gtZ0xrYmZn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [الإذاعة الجزائرية |](https://news.google.com/rss/articles/CBMiVkFVX3lxTE15OGExRmtjdXVUMGhRMFZ6aFZVNW9VRmt3aFh1LWdwYjktNnRHSGpBWTFndXdjY2VmOWxJMklMVHpOM0FGNGxTMUJpRkN6M2gtZ0xrYmZn?oc=5)
+
+---
+
+### [مملكة البحرين تُدين بأشد العبارات الاعتداء الإرهابي الحوثي على المدنيين والأعيان المدنية بمدينة الرياض في المملكة العربية السعودية الشقيقة - جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTE01RVU5RXltSFFQaF8xZXF6TDUxVTlLUVd6UXNKbkhDUXlMbWQtSDcwbHBCVjNUMVRORXhEU3FqWXF5OW9rd0p5TWl0VTRHWGlnanhVZWxwUXk5aUEtQWlhSmxKRzctUVVBREtBTHo3Mml4dw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTE01RVU5RXltSFFQaF8xZXF6TDUxVTlLUVd6UXNKbkhDUXlMbWQtSDcwbHBCVjNUMVRORXhEU3FqWXF5OW9rd0p5TWl0VTRHWGlnanhVZWxwUXk5aUEtQWlhSmxKRzctUVVBREtBTHo3Mml4dw?oc=5)
+
+---
+
+### [49 شاب رجعو لبلادهم…ولكن شكون يرجع حق 350 ألف مغربي طرداتهم الجزائر الشقيقة في 1975؟ - الأخبار المغربية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mVHlxMEF5aTZrRXZEWExJdmx0Yl9HdHdVZUl5ZVFZc1NpaEVyMDM1elp0d0x3WjNwOGVhUk9JTFFYeFBaaElHTVl3WVlpUFdXeG5PMQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [الأخبار المغربية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1mVHlxMEF5aTZrRXZEWExJdmx0Yl9HdHdVZUl5ZVFZc1NpaEVyMDM1elp0d0x3WjNwOGVhUk9JTFFYeFBaaElHTVl3WVlpUFdXeG5PMQ?oc=5)
+
+---
+
+### [#بيان |  الجزائر 🇩🇿 تعرب عن إدانتها واستنكارها الشديدين للهجوم الإرهابي الذي استهدف القوات المسلحة لجمهورية تشاد الشقيقة بمنطقة بحيرة تشاد.](https://news.google.com/rss/articles/CBMiowVBVV95cUxNb1N4V0g4Mzh4Qmx2QkRsMDVORkhtak83RVVqcEVWWDlxc3gzV2VpNDJnYzV2SDZ0eW1TejcyeU16cUhvWVJfT3ZmTXBpTGJveGFiNTF0UzB1bEtWWEhIbmtPR0hlczlqMVJsMWx2bk5SaWNYLXFnZVBTYm9Hak9CU1hoZkZNcFJGRU1qcFZueXdBVlpiU1NOajM3ckp2NXZxb2RONU1TdU9qOVh5Z3dCYVF6T1VjLXNMZndORFl2b1hfRXg1M2ZHM1RCa1dJT0pSQWQzTVFlRWp4Ymp6UTZfSFd3YVFmWVk4YTVzcDNlQW03RlE4S1Z3Y21wcHJLV3pwSEY0MzRLcFFqTFpacFpEbzdXSkFtbTRSQ3dqOUtqZElWbkVXWGJhNmxQWVV2dWtYZmc2VzZ1ZkZqR2Q2amttYVlqMDZ6T0oxdkh2RmpMSE8zSWxUbzducjNUOEcwa0NkZWN2a0hvaHVUTW9qa0lFa0lTcC0wZWZzUGRWTmRKSjRnNHh2YlhPNTZENm1DUkV3bllNVmJMbWRqcFA3SlhlZzR2OHhycHVVMHJrMUdqMDNBUDlsdnpFUDY4cHByRFRfSXJ4SmpPZFFkRlR3SEtjU0hWeExwbXBldTVmRFoxUUhxVF8zSm5YaTgyWEtGU1hJb2FwVnBIa2Zsb09zZW0tMEJzS3YzbW9jYlUwRk5tZGdxTUo4THBFanF0TkZzSERCY05ickp1azNOaFN0S08yTm5NeDAtS1ZkZGFidnZPMm1JeG9NNWU4Z1huWjVLSlRQcVdLN2tvX1J6V3dmQzBaVFZVR1Nnam41WWNqVTg0TWxXVThSeU1qVWhlOUR4MU1mMXJxc3FZek1ZSGF4N21TZmhaTVZWbXpwLUpjUlIxcjdEd0k?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [Facebook](https://news.google.com/rss/articles/CBMiowVBVV95cUxNb1N4V0g4Mzh4Qmx2QkRsMDVORkhtak83RVVqcEVWWDlxc3gzV2VpNDJnYzV2SDZ0eW1TejcyeU16cUhvWVJfT3ZmTXBpTGJveGFiNTF0UzB1bEtWWEhIbmtPR0hlczlqMVJsMWx2bk5SaWNYLXFnZVBTYm9Hak9CU1hoZkZNcFJGRU1qcFZueXdBVlpiU1NOajM3ckp2NXZxb2RONU1TdU9qOVh5Z3dCYVF6T1VjLXNMZndORFl2b1hfRXg1M2ZHM1RCa1dJT0pSQWQzTVFlRWp4Ymp6UTZfSFd3YVFmWVk4YTVzcDNlQW03RlE4S1Z3Y21wcHJLV3pwSEY0MzRLcFFqTFpacFpEbzdXSkFtbTRSQ3dqOUtqZElWbkVXWGJhNmxQWVV2dWtYZmc2VzZ1ZkZqR2Q2amttYVlqMDZ6T0oxdkh2RmpMSE8zSWxUbzducjNUOEcwa0NkZWN2a0hvaHVUTW9qa0lFa0lTcC0wZWZzUGRWTmRKSjRnNHh2YlhPNTZENm1DUkV3bllNVmJMbWRqcFA3SlhlZzR2OHhycHVVMHJrMUdqMDNBUDlsdnpFUDY4cHByRFRfSXJ4SmpPZFFkRlR3SEtjU0hWeExwbXBldTVmRFoxUUhxVF8zSm5YaTgyWEtGU1hJb2FwVnBIa2Zsb09zZW0tMEJzS3YzbW9jYlUwRk5tZGdxTUo4THBFanF0TkZzSERCY05ickp1azNOaFN0S08yTm5NeDAtS1ZkZGFidnZPMm1JeG9NNWU4Z1huWjVLSlRQcVdLN2tvX1J6V3dmQzBaVFZVR1Nnam41WWNqVTg0TWxXVThSeU1qVWhlOUR4MU1mMXJxc3FZek1ZSGF4N21TZmhaTVZWbXpwLUpjUlIxcjdEd0k?oc=5)
+
+---
+
+### [مصر تدين الاعتداءات التي استهدفت دولة الكويت الشقيقة - مصر الآن](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNU25NOXFGVGJCdDVkc1ZXVFhIdlk3ZThlVkZRWUs2YTZQSnpOUEFtQ3dNdDBWc0NObmF5SHhoNDJVN3Q1QkVpMzZGeXdEWThWb0EtenpUQm1ZZkFBb3hIaU1HWVdoc2pEUDhpeF9DU1dTbGZKaUQzcFA0cjhnTjNqOVVCdTR3S2IzaWp6NU1KRHAzbm0zUDJWNEZ3a3ZNSE5CRXJEcGt3YmUzSk5fa1RJVVVzWkJ3MDZsNENhMkU5elNxRmtxYmRSWS1tN3BGQTl0S0FraTNaOEY0Q01EME1Rd1FyQksySEhQak10SnVvYU55LWxXTzNrUFVhbjY5N2lyVnFCYlVVcHRHZ2c3eEJHa2V2Wks5WDVHejVUSTBZa01hU0M5Rjh2cU9JaG42OGNkZURORUV2eGhoNXlrVExmQW5lc0pXOEl1Wm9lOU1jZURhbm96UjFYNWZhTHp4eFJwdThYamw3LXN6MDg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [مصر الآن](https://news.google.com/rss/articles/CBMi6wJBVV95cUxNU25NOXFGVGJCdDVkc1ZXVFhIdlk3ZThlVkZRWUs2YTZQSnpOUEFtQ3dNdDBWc0NObmF5SHhoNDJVN3Q1QkVpMzZGeXdEWThWb0EtenpUQm1ZZkFBb3hIaU1HWVdoc2pEUDhpeF9DU1dTbGZKaUQzcFA0cjhnTjNqOVVCdTR3S2IzaWp6NU1KRHAzbm0zUDJWNEZ3a3ZNSE5CRXJEcGt3YmUzSk5fa1RJVVVzWkJ3MDZsNENhMkU5elNxRmtxYmRSWS1tN3BGQTl0S0FraTNaOEY0Q01EME1Rd1FyQksySEhQak10SnVvYU55LWxXTzNrUFVhbjY5N2lyVnFCYlVVcHRHZ2c3eEJHa2V2Wks5WDVHejVUSTBZa01hU0M5Rjh2cU9JaG42OGNkZURORUV2eGhoNXlrVExmQW5lc0pXOEl1Wm9lOU1jZURhbm96UjFYNWZhTHp4eFJwdThYamw3LXN6MDg?oc=5)
+
+---
+
+### [«الخارجية»: مصر تدين الاعتداءات على الكويت الشقيقة وتعلن كامل تضامنها - مقالات نيوز -](https://news.google.com/rss/articles/CBMiQkFVX3lxTE56aG4tamdIYmkxbmkxNmFMT2w1ekVjSGxXaDBkamFHMEVmUzEtQndrLWozWlV0NlFlZkNWakhYN09rZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [مقالات نيوز -](https://news.google.com/rss/articles/CBMiQkFVX3lxTE56aG4tamdIYmkxbmkxNmFMT2w1ekVjSGxXaDBkamFHMEVmUzEtQndrLWozWlV0NlFlZkNWakhYN09rZw?oc=5)
+
+---
+
+### [هل الصداع النصفي مرتبط بالحالة النفسية؟..طرق التشخيص - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpZVd1eVlRTEc4NHB5eDRqcVlUaUJjLXZEZkdNV3o2LXhqRGlXdFphdmpHQzg3ZnBYX1FSRUFGcjIyUGYzN0hJ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBpZVd1eVlRTEc4NHB5eDRqcVlUaUJjLXZEZkdNV3o2LXhqRGlXdFphdmpHQzg3ZnBYX1FSRUFGcjIyUGYzN0hJ?oc=5)
+
+---
+
+### [البحرين تدين بشدة الاعتداءات الإرهابية من الأراضي العراقية على الكويت الشقيقة - صحيفة الوطن](https://news.google.com/rss/articles/CBMiggVBVV95cUxPSGV6NUMwdmVibmxNZTc1ckpUUEo2WlhoT2gwWEUySWVPQmM5Sk5wc0tLTXc3STQtNV9kWXg5ekZaamlfWXg3ek1xaFVLZXU3N2dPcTltLTM5NnBBOHJTTXJTbjZDYU1iMnpEMTdPeEtsU1VDOWFPTWJicnkxX19pY1FJTUpXVGpROW9xTHVsSktvWFhITFJ0dWJBSUw0V0dMaTZLOGM2YlhRS0lWa2lfazBMUmJmSGxHVGJqaVVtNXhBNFFVdnlGM01mWVNtR3piMWlacC02Uk1ZbFg4S0l0b08zY1VXb3R5MXQ4MG5fREVWa2xlbmozMnlGSV9laWhWa2RMek5ET3RURTJjOEtZaS1xMzdMNl9yM2JRaWlLOExQU2VrYkhTdURJV3hCMFFRSXRwcmdmZUVOX3VHVTZPeDYzcFVnYUZBa01oUTBEZ2lJeEdQOGFpNkhDWDlJTS1XeWJNQUtiTWFCcEpyamhBbFJrMEdpY0FpU0xRNHdEV0t3NTdraVNmNDhudWxEaUZDSnRLdkZtbDFaeUNIa29nTHRUTk1vc3cwSEZRbC11MDlnNUpxYXVRU2JSeEowV0JuempXb3RMTlE3NUR3eFFWajh4QXRYUjZmZDZTMmFMU1ByUHR1cW1ra3A1MUx2SzZRbm80QzkxOHNqZkxvS0dZWEE3Z3V3aVB0eGN5Ynp3TjZ2UURFRktEMy1LVGt6Q2pqSVViLV8xNlRoTmhxR1k4VjQ0NERPLTJEWmdHMzY0bUszMjNrQmctMzQ1NEp3SDNpRTB4ZUhMUTRELWJmeGhhTnY4SXhtZExTalhwTnY5MFhwWXlYazJWRlF5eEIyLXh5QVHSAVRBVV95cUxOak1YUUs2UHVJYmlaMVZxVEtIYThIVm13bmxVRG5IQ3ZhRmdKcmZ0cXY1U3NzN3ZlRXJPNzJVWnA1ZFBtdHJBam81TmRRSTdrTkRNSXI?oc=5)
+
+2026-12-25 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [صحيفة الوطن](https://news.google.com/rss/articles/CBMiggVBVV95cUxPSGV6NUMwdmVibmxNZTc1ckpUUEo2WlhoT2gwWEUySWVPQmM5Sk5wc0tLTXc3STQtNV9kWXg5ekZaamlfWXg3ek1xaFVLZXU3N2dPcTltLTM5NnBBOHJTTXJTbjZDYU1iMnpEMTdPeEtsU1VDOWFPTWJicnkxX19pY1FJTUpXVGpROW9xTHVsSktvWFhITFJ0dWJBSUw0V0dMaTZLOGM2YlhRS0lWa2lfazBMUmJmSGxHVGJqaVVtNXhBNFFVdnlGM01mWVNtR3piMWlacC02Uk1ZbFg4S0l0b08zY1VXb3R5MXQ4MG5fREVWa2xlbmozMnlGSV9laWhWa2RMek5ET3RURTJjOEtZaS1xMzdMNl9yM2JRaWlLOExQU2VrYkhTdURJV3hCMFFRSXRwcmdmZUVOX3VHVTZPeDYzcFVnYUZBa01oUTBEZ2lJeEdQOGFpNkhDWDlJTS1XeWJNQUtiTWFCcEpyamhBbFJrMEdpY0FpU0xRNHdEV0t3NTdraVNmNDhudWxEaUZDSnRLdkZtbDFaeUNIa29nTHRUTk1vc3cwSEZRbC11MDlnNUpxYXVRU2JSeEowV0JuempXb3RMTlE3NUR3eFFWajh4QXRYUjZmZDZTMmFMU1ByUHR1cW1ra3A1MUx2SzZRbm80QzkxOHNqZkxvS0dZWEE3Z3V3aVB0eGN5Ynp3TjZ2UURFRktEMy1LVGt6Q2pqSVViLV8xNlRoTmhxR1k4VjQ0NERPLTJEWmdHMzY0bUszMjNrQmctMzQ1NEp3SDNpRTB4ZUhMUTRELWJmeGhhTnY4SXhtZExTalhwTnY5MFhwWXlYazJWRlF5eEIyLXh5QVHSAVRBVV95cUxOak1YUUs2UHVJYmlaMVZxVEtIYThIVm13bmxVRG5IQ3ZhRmdKcmZ0cXY1U3NzN3ZlRXJPNzJVWnA1ZFBtdHJBam81TmRRSTdrTkRNSXI?oc=5)
+
+---
+
+### [أستاذ بطب القاهرة يكشف علاقة الصداع النصفي بالحالة النفسية.. ويحذر من تجاهل الأعراض - موقع في الجامعة](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQZHhHbFlkbnRqRzZBendLeWs3cEUweGZTSDdneFNXekRvSXI1Y01tMFg3LTdPTjVRdUZoUEd6alJ1d0ZCN3FXTXZzZXVuc3Z5TW42b0t0QUxPQVFzcVdxczVIcmhRcDQ3NThrSjZSbV8xUmlPRFVKc19OTWZQYXd2MGttSU82YXlmUzdPLVRETDc4R2RVTG13ZkYzdVZmTUVKS2JLSXBaUk95TGU4ckZnM3dDMS12eVFGejFKTm5LMk9Qekg5bTRld3ZjelRqZXFLOUNKV2NIWEYzU204TW1WMDlQeEV0WTRjN0tVU2JrMTRjYzBGOXEzSHhhbElRODVqSEl3TGdwdGwxZS1YS25ST2s5ZE9McnU4WUdVejhNa1d2RHBvWlVCLUdNOXdwaUdBU0xLRnZzaWNtYXoyM2RfTDlR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [موقع في الجامعة](https://news.google.com/rss/articles/CBMiwgJBVV95cUxQZHhHbFlkbnRqRzZBendLeWs3cEUweGZTSDdneFNXekRvSXI1Y01tMFg3LTdPTjVRdUZoUEd6alJ1d0ZCN3FXTXZzZXVuc3Z5TW42b0t0QUxPQVFzcVdxczVIcmhRcDQ3NThrSjZSbV8xUmlPRFVKc19OTWZQYXd2MGttSU82YXlmUzdPLVRETDc4R2RVTG13ZkYzdVZmTUVKS2JLSXBaUk95TGU4ckZnM3dDMS12eVFGejFKTm5LMk9Qekg5bTRld3ZjelRqZXFLOUNKV2NIWEYzU204TW1WMDlQeEV0WTRjN0tVU2JrMTRjYzBGOXEzSHhhbElRODVqSEl3TGdwdGwxZS1YS25ST2s5ZE9McnU4WUdVejhNa1d2RHBvWlVCLUdNOXdwaUdBU0xLRnZzaWNtYXoyM2RfTDlR?oc=5)
+
+---
+
+### [هل الصداع النصفي سببه الحالة النفسية؟.. حسام موافي يوضح](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aSllhb0huRWJOT1hlMGJ5dVhOU3lMc0xscVZoX0tNbHR5RUFiZjJaMGVDdW84bk1oWnN3a3VPamdwM3pQajYxLQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [الأسبوع](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aSllhb0huRWJOT1hlMGJ5dVhOU3lMc0xscVZoX0tNbHR5RUFiZjJaMGVDdW84bk1oWnN3a3VPamdwM3pQajYxLQ?oc=5)
+
+---
 
 ### [أسباب ومحفزات الصداع النصفي لدى الأطفال.. متى يصبح مدعاة للقلق الجاد؟ - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rYWJWUHQzY1QtQlNHNWRidDEwbDZ5VUlvUGhKckppQm5kWTZCb3BVaGoyanRLaVBUWlZFRzBSdmdXY1dBQV9NejZfM19zVFhaem9pQw?oc=5)
 
@@ -423,56 +533,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiogNBVV95cUxQZmdPVDR5d0IxZ0xuZlZCNDFDYlA0bTdsakRkZlVKOUN6WnFLSzh0M3NiME1Gd1VseFF1c2xVYVcxbWRGX09qbVNxOEk5SEpjZTJfSXRTY3YxR3JRaXI5enhydlM5S3IxejQ2ZmdaUXBxT0FZczJIRUF2bzZjNHVXcDkzcFRwOXBMUkVycDZYTWtIVFRacjFPSVJJTEx1cVd6eFg0VnRmcDNpRGlMcWVKVWR4b0ZYZ3dPWmFVeURrUTNFQi1QXy1jQWJvTGY0WjM5dmRXUUJnekRBemQ4Yjhkd0JsXzIxUV8weFUzYmxsWWZ4NE1yZDJxclBxWHF4WWE1emxoZzk1eWNGajV4ZkFKOUhrTHYxNDVWVlh2U3lERWNEOWEwdUR5SFJkVzcwZUpZUDctNVhMR0VIbXpHZnVxLWRMeXlFTVpxajVsV2h2TjhTZGZnWktnOEVFekJtZHlaS1ptOU8zcDFGNkV4eE0yTktUcEJkSm9IeUg3R1VxUndZVEpJeTZMd2lRRS1RbGRfTU03b05FQWNRdE1SM3NNTnd3?oc=5)
-
----
-
-### [تطبيق ذكي يخفف نوبات الشقيقة](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRmEwUVJmdGl3RlpNVUtIVzlQQ29FclRpZk5sczdLNGY0YmFvMUFFa3NUTTN5RzlwRFV6cUtGampENV9hVFFMN1VVdEJpc2EtRjEyUThMb0M3Wkw4dGwya3pEaG4xb2xjQUIzcUNTZ3N4N2NIeEJEUmxaZEl5cld1V0R3eURiTndPcEtZMHpVNTVtUDZCc0R2dmhva0JpQnZqamdtME1zdElBVWl0c0U2TzZyVF9fZEtwOThBZlJEZk9kNnlod01EVndYYVFzbkw1WW56UzVVYVVzcUhKOTVxQWZITE9wVDRfb1FaMVg4NmdUaWdJcTNFX1Q3cnFBaFVzSndpclRrbXZUNEIzT0REenV3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
-
-المصدر: [الديار](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRmEwUVJmdGl3RlpNVUtIVzlQQ29FclRpZk5sczdLNGY0YmFvMUFFa3NUTTN5RzlwRFV6cUtGampENV9hVFFMN1VVdEJpc2EtRjEyUThMb0M3Wkw4dGwya3pEaG4xb2xjQUIzcUNTZ3N4N2NIeEJEUmxaZEl5cld1V0R3eURiTndPcEtZMHpVNTVtUDZCc0R2dmhva0JpQnZqamdtME1zdElBVWl0c0U2TzZyVF9fZEtwOThBZlJEZk9kNnlod01EVndYYVFzbkw1WW56UzVVYVVzcUhKOTVxQWZITE9wVDRfb1FaMVg4NmdUaWdJcTNFX1Q3cnFBaFVzSndpclRrbXZUNEIzT0REenV3?oc=5)
-
----
-
-### [الحكومة الأردنية تؤكد اعتزازها بالعلاقات الأخوية التي تربط المملكة بالجمهورية العربية السورية الشقيقة - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMitAZBVV95cUxNUWxHbXVPQzNpeGgyWHlQejdOdVhJMmdVRlNmdEtWNHRDSjI5WGFPNmd5YXpRbVBtVnBxeHg1TkdYVU03Ny1JXzBUS1V0eDRPRGc5dkZWS2s5YldhZzZLZGxjYUV0VGZkc3YyajZ5LWd1UUVZWDc4R2swdW5oaWVvNXJtbUhMR0xQNW5odEdjVGJZMlR5cjhhVXdrZ0xPRVlTdm42RVNCb0pYU081Wm1ncUJCdjdzcVJhSG1WUjlXbGc5ZXBzdi1tLXpQSmRWNmRLNFZmOURlUGhpWjNPWjVJLVVLOXB1Q3JlVFkzLU8zeUhGbGtiYmhLdTBTbUVxVFZVdkN2X1BXOEp6a2tkOEFBQ2NxR2o2bkJsNWRUTWdrdldKZm95dTVlUmNqbmJ3SFlxMEljMUlHb0VES0pPRVpBN0tTUTNkOUlsejNfRVpMOVJhUUhDaGs4MU1ZQ0tKUFdmM0NnTUt3anhDNzNhU3UwNEg1ZUVZRGItTlBQN25PbllUeHJ6aTM4emMtd21RXzAtc1Bza1JqdEZCb1lyb3lJU19HMDZEb1FFZ2hXTnM5NWJNZUh5NGU1WlU4d3ctU1FMYWJiYUU5OURsVkRoLXItcjNHZUNtdm15ckluanQyV0NjU2VHZGhmRVF5YWwwWWN0THZ6WnJ0WV81aTl2NVVIS2NoT0k3cEpITHBxUVczY0tOTWpXN0tLY3BMMVJrUWNZaWFMdkVvZkdTbFFROUhnTmYzUzBjRlhfRkF2aTdqeGs5OEt5ZHVTeWxZYjlJR2kxVFdWcm1rSmJSazBXdUdrNlRfQnplbFZYdmtGNlRfaUh3TmtBdzFFdWpMRHMxcUhxTnQyRDE0V3duOUgxZDJ5dWtNQTVESVpHRGYxa0ozNm9Cd3l2d2k1TG0tdXNndlZ1blBNSU1OOVIwWnFKVEpUTkFUX1AySDlYckR6ZU5ydXc2Z2wzS1ZEZVBLM3JnR2xmU1VQMlpZYm5MWEJ5Z0tPNjhJeWVhaGJlaDh5Q3d5VnVCb3o4R05VcWp1QUhONmZxUndHcGpUV2tPX1FhQzF6Zm1wX1pQVHBBOW5XMzJnZDJMOUlp?oc=5)
-
-2026-12-06 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
-
-المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMitAZBVV95cUxNUWxHbXVPQzNpeGgyWHlQejdOdVhJMmdVRlNmdEtWNHRDSjI5WGFPNmd5YXpRbVBtVnBxeHg1TkdYVU03Ny1JXzBUS1V0eDRPRGc5dkZWS2s5YldhZzZLZGxjYUV0VGZkc3YyajZ5LWd1UUVZWDc4R2swdW5oaWVvNXJtbUhMR0xQNW5odEdjVGJZMlR5cjhhVXdrZ0xPRVlTdm42RVNCb0pYU081Wm1ncUJCdjdzcVJhSG1WUjlXbGc5ZXBzdi1tLXpQSmRWNmRLNFZmOURlUGhpWjNPWjVJLVVLOXB1Q3JlVFkzLU8zeUhGbGtiYmhLdTBTbUVxVFZVdkN2X1BXOEp6a2tkOEFBQ2NxR2o2bkJsNWRUTWdrdldKZm95dTVlUmNqbmJ3SFlxMEljMUlHb0VES0pPRVpBN0tTUTNkOUlsejNfRVpMOVJhUUhDaGs4MU1ZQ0tKUFdmM0NnTUt3anhDNzNhU3UwNEg1ZUVZRGItTlBQN25PbllUeHJ6aTM4emMtd21RXzAtc1Bza1JqdEZCb1lyb3lJU19HMDZEb1FFZ2hXTnM5NWJNZUh5NGU1WlU4d3ctU1FMYWJiYUU5OURsVkRoLXItcjNHZUNtdm15ckluanQyV0NjU2VHZGhmRVF5YWwwWWN0THZ6WnJ0WV81aTl2NVVIS2NoT0k3cEpITHBxUVczY0tOTWpXN0tLY3BMMVJrUWNZaWFMdkVvZkdTbFFROUhnTmYzUzBjRlhfRkF2aTdqeGs5OEt5ZHVTeWxZYjlJR2kxVFdWcm1rSmJSazBXdUdrNlRfQnplbFZYdmtGNlRfaUh3TmtBdzFFdWpMRHMxcUhxTnQyRDE0V3duOUgxZDJ5dWtNQTVESVpHRGYxa0ozNm9Cd3l2d2k1TG0tdXNndlZ1blBNSU1OOVIwWnFKVEpUTkFUX1AySDlYckR6ZU5ydXc2Z2wzS1ZEZVBLM3JnR2xmU1VQMlpZYm5MWEJ5Z0tPNjhJeWVhaGJlaDh5Q3d5VnVCb3o4R05VcWp1QUhONmZxUndHcGpUV2tPX1FhQzF6Zm1wX1pQVHBBOW5XMzJnZDJMOUlp?oc=5)
-
----
-
-### [10 دقائق يومياً.."تدريب هاتفي" لتخفيف نوبات الصداع النصفي - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5clFkOUJfZVRvMWRpT0ZabHgtSUxNQ1cyU2lyNHVXZWlOSXpyTTF3QXNTeDZqeGtmR3VBdWVvc0N4RU0walBJdVpsZVltcVZC?oc=5)
-
-2026-12-05 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
-
-المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTFB5clFkOUJfZVRvMWRpT0ZabHgtSUxNQ1cyU2lyNHVXZWlOSXpyTTF3QXNTeDZqeGtmR3VBdWVvc0N4RU0walBJdVpsZVltcVZC?oc=5)
-
----
-
-### [تجربة نرويجية: التغذية الراجعة الحيوية عبر تطبيق تقلّل أيام الصداع النصفي - الأخبار والإحصاءات](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT19FUlJsenZXVUVpb2t2QTNjQkJaVG5RVjNGXzJpVENtbDlsVGk5TXZTTFpROUxGWmdvQmdBWFNfaVdwanc4bkY5bHMxYU0zNUp1RG01LWV0M2p0X1dLWGh6b2ltNGNieGJHV2JhRlZRRnBDc3RKelVZWDJDTGNMcjR0ZVptd2xqQ1k5b0lFVVA4Uk8yejNtZm0xUFZ3Y1NfQjRz?oc=5)
-
-2026-12-05 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
-
-المصدر: [IndexBox](https://news.google.com/rss/articles/CBMiowFBVV95cUxQT19FUlJsenZXVUVpb2t2QTNjQkJaVG5RVjNGXzJpVENtbDlsVGk5TXZTTFpROUxGWmdvQmdBWFNfaVdwanc4bkY5bHMxYU0zNUp1RG01LWV0M2p0X1dLWGh6b2ltNGNieGJHV2JhRlZRRnBDc3RKelVZWDJDTGNMcjR0ZVptd2xqQ1k5b0lFVVA4Uk8yejNtZm0xUFZ3Y1NfQjRz?oc=5)
-
----
-
-### [دراسة تربط ارتفاع ضغط الدم أثناء الحمل بزيادة خطر النوبة القلبية والسكتة لاحقاً](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUZnbEJ3MHAyblVqdG92VWU5cDdRTUV5RjhxM1ZtWUVxcXhrMjVwcHp6TW9lODlXTWg1a0V3MEVoT3dmeF92ejRYakE1NEFlY3VqazlxQm5rOGJueEZfejhWV3VKdnBlcFN0MUtYQlVHVWRkMDVkdnNOdmRaaU1aRkdGdEtfLWQ0Uk4zMzJqYnhSX1RiMTB3bVFURzRfSmppY2dNZV9mcnRtSEZzUVpaSE5TTlhVa2xLWXFocS1CR0tEeXB1aExibg?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
-
-<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTUZnbEJ3MHAyblVqdG92VWU5cDdRTUV5RjhxM1ZtWUVxcXhrMjVwcHp6TW9lODlXTWg1a0V3MEVoT3dmeF92ejRYakE1NEFlY3VqazlxQm5rOGJueEZfejhWV3VKdnBlcFN0MUtYQlVHVWRkMDVkdnNOdmRaaU1aRkdGdEtfLWQ0Uk4zMzJqYnhSX1RiMTB3bVFURzRfSmppY2dNZV9mcnRtSEZzUVpaSE5TTlhVa2xLWXFocS1CR0tEeXB1aExibg?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Lenalidomide. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Lenalidomide
@@ -208,6 +208,16 @@ last_modified_at: 2026-12-26
 
 ---
 
+### [قبل ظهور الأعراض بأشهر.. فحص دم يكشف مقاومة سرطان الثدي والرئة للعلاج](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qRTFDRjZKUklYM3RuUU5OcWhpdkF1aFFnMDc3TGxScVJULU8zTjlvWnRyTmpDbFlXWVRJRlV6R2RIa0d5R21UMm9kMHpXa0xQNzJrNEVCTkdDSmJx?oc=5)
+
+2026-12-24 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qRTFDRjZKUklYM3RuUU5OcWhpdkF1aFFnMDc3TGxScVJULU8zTjlvWnRyTmpDbFlXWVRJRlV6R2RIa0d5R21UMm9kMHpXa0xQNzJrNEVCTkdDSmJx?oc=5)
+
+---
+
 ### [لقاح تجريبي يمنع سرطان المعدة تماماً لدى الفئران - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaSmtlN3VyeEZ2b3FKVWlja1BSUWN5TUpud0lycVFGdTRHdm9rSGVlZ0pCblN1QUpLUm56amNrSjFzdkp1RDE0?oc=5)
 
 2026-12-24 <span class="news-indication-tag">سرطان</span>
@@ -215,6 +225,16 @@ last_modified_at: 2026-12-26
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
 
 المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaSmtlN3VyeEZ2b3FKVWlja1BSUWN5TUpud0lycVFGdTRHdm9rSGVlZ0pCblN1QUpLUm56amNrSjFzdkp1RDE0?oc=5)
+
+---
+
+### [فحص دم يتنبأ بتطور سرطان الثدى قبل أشهر من إجراء اختبارات التصوير - اليوم السابع](https://news.google.com/rss/articles/CBMinwNBVV95cUxNczF5aTNLWEdneXA1TkxXa3BvekF3bm13U2VLOWtaUXNDY0Y3S2dmZ0VRRXNnTWhqd2RqXzNoSHNfNG1QTEdHSFlHMGpOcGVrcU1KcFc1d284aGFFWkpVWDZZQlBxSGZQcjVqcWVaaDdha1JzdVBYVnBabzhvbURPa1RQVlZJMzdxNXZLZC1UNnI4RHdxMHlGSFJJcU5Gd2dkVlpQai1HZ2o2SzVTZF9XNnZuQ0hqQWFRSkJhb1FrRjFEcXVONjVSYWxaX25EVGd5a2pQX0RtbkNCeGVsbFVMREEwT1JiSUJQMGhfc1F4eENpSmhnN2JtMlpXY0ZWMUJuYmhURzNOMVBKVnRxWDdDYWFncWNmcWhoOGNaUVlzSlVGQW1DdWZ2WG9PN0hXWE00dnUyZk92UTlYVTlJSGg0eUZVaTZ6NlU5YkhKcVNhUkhRQkUxdkZDdnVWLUhDUXNKMEhaSVZGdS1Ed3g5VmpZTFY3Zkw2RHBUX25MQmFJSDUxdWtaTHFJc1dtUHBxckRJV3FKdE0wMlBEMjdMeVVv0gGaA0FVX3lxTE5HWjZqOEhESVhwRkVfbzZ4QmFMY0trYURoczhfeGdXU0NPcDJvTEJkUzB1aGN4Yk9XUDFSRHpiR2FfbVBQbnF2bDUxQ2c5QTkzaVI4UzJhLTZqNzBXOFZFdXg4Sm9Xa1pNaHB4SGdkYWJ6cXFXX1hLMnRiSlRwc2hRQ215NlNNRWpTQjZ6VEMxUWpuV29OX2JtQXV6SkpEbGp6V2VfdDhPNHpoN1lVeS1PYVVZVk1IQ0hDU0QzbnF6SGg1bVpWb2FlQ2lvc19mdFNpaTRHc3FnYjJST0s3Rzl2SUNzOUk0R2M3WWZKeFBLR0E0cWFaQW5ncnNtdWgzVmdqQXNFQVJfSVdDaFVnVTlFak8wcHRjNUFVcmxLbDgxWUkwR1o3bl9PMFJwaTZmcFFNV3UwQWRKN0wtcDNtZEw3Njg4YWhNM2FvZTlvS3FvN1hndDhSTEVwT2N4ZG1uOFhMQnVVU1ZpaDRaT284b3FvdnRRc0trNzhvMl9zd1dOZGhXOFhVbW5UeXNJakpSSFpSZWpSUG5PUVJ3?oc=5)
+
+2026-12-24 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMinwNBVV95cUxNczF5aTNLWEdneXA1TkxXa3BvekF3bm13U2VLOWtaUXNDY0Y3S2dmZ0VRRXNnTWhqd2RqXzNoSHNfNG1QTEdHSFlHMGpOcGVrcU1KcFc1d284aGFFWkpVWDZZQlBxSGZQcjVqcWVaaDdha1JzdVBYVnBabzhvbURPa1RQVlZJMzdxNXZLZC1UNnI4RHdxMHlGSFJJcU5Gd2dkVlpQai1HZ2o2SzVTZF9XNnZuQ0hqQWFRSkJhb1FrRjFEcXVONjVSYWxaX25EVGd5a2pQX0RtbkNCeGVsbFVMREEwT1JiSUJQMGhfc1F4eENpSmhnN2JtMlpXY0ZWMUJuYmhURzNOMVBKVnRxWDdDYWFncWNmcWhoOGNaUVlzSlVGQW1DdWZ2WG9PN0hXWE00dnUyZk92UTlYVTlJSGg0eUZVaTZ6NlU5YkhKcVNhUkhRQkUxdkZDdnVWLUhDUXNKMEhaSVZGdS1Ed3g5VmpZTFY3Zkw2RHBUX25MQmFJSDUxdWtaTHFJc1dtUHBxckRJV3FKdE0wMlBEMjdMeVVv0gGaA0FVX3lxTE5HWjZqOEhESVhwRkVfbzZ4QmFMY0trYURoczhfeGdXU0NPcDJvTEJkUzB1aGN4Yk9XUDFSRHpiR2FfbVBQbnF2bDUxQ2c5QTkzaVI4UzJhLTZqNzBXOFZFdXg4Sm9Xa1pNaHB4SGdkYWJ6cXFXX1hLMnRiSlRwc2hRQ215NlNNRWpTQjZ6VEMxUWpuV29OX2JtQXV6SkpEbGp6V2VfdDhPNHpoN1lVeS1PYVVZVk1IQ0hDU0QzbnF6SGg1bVpWb2FlQ2lvc19mdFNpaTRHc3FnYjJST0s3Rzl2SUNzOUk0R2M3WWZKeFBLR0E0cWFaQW5ncnNtdWgzVmdqQXNFQVJfSVdDaFVnVTlFak8wcHRjNUFVcmxLbDgxWUkwR1o3bl9PMFJwaTZmcFFNV3UwQWRKN0wtcDNtZEw3Njg4YWhNM2FvZTlvS3FvN1hndDhSTEVwT2N4ZG1uOFhMQnVVU1ZpaDRaT284b3FvdnRRc0trNzhvMl9zd1dOZGhXOFhVbW5UeXNJakpSSFpSZWpSUG5PUVJ3?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
 
 المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMigANBVV95cUxOWW41OWtfN05SMzV1MGRKVGQ2cnNVdFZoR2hLbHB5NTBZRFFaRzhLblJjYnQ5OUhwaktCYjV0MWZ4TEZCemtsWkg5ZUE3TVZZRXFnN05NaE9sVzZkNnA1ZnVLRk9pbmljaDVieFVlZEg2THlQUkhKSmJ4QUFNOHRRQktkMVJxaHcxWUVCVHoxSEtIS25zc29OTHl3SDVfRC0zZ0xxZUZlODFGdlRzZEx3WjFCMkxEYzItMmlFRGs5MWkwZU5aZmI3cm0zdDVlUzBUamR2WHAtS2ZVV3djcHpyeW16QXotd1B6TUlPVjR0MzlZTjlmV0UzT2pfNVhDWXdBUDVmMjR2NFZNYXo1YVRFajVqNVlOaUktdUFNMUNrSUtnaGpxMHl1bGtTUGRJSTRKQ25uODBmNzB0YWRmSXBqc1lpLUNrdTVKSlVRYW9lQVFaQlhJRHVoMGNDSUhKQ3BvaU5NWE5zMWtOVmgyMWRiV1lqWVZMT1NjZmZWVC1wWVI?oc=5)
-
----
-
-### [مدبولي: التوسعات الجديدة بمعهد أورام المنوفية إضافة مهمة للمنظومة العلاجية - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4Mk5IY0FTQW8wUm5aR2NWMjFVVkNpTFNWU0VtTnBpYVdGaTMteWdxM0NZSW5CdGJmMk5pT1RZSk1ONUFENDNr?oc=5)
-
-2026-12-20 <span class="news-indication-tag">أورام</span>
-
-<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
-
-المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTFA4Mk5IY0FTQW8wUm5aR2NWMjFVVkNpTFNWU0VtTnBpYVdGaTMteWdxM0NZSW5CdGJmMk5pT1RZSk1ONUFENDNr?oc=5)
-
----
-
-### [مدبولي لـ نواب المنوفية: التنسيق مع وزير التعليم العالي لتزويد معهد أورام شبين الكوم بجهاز جديد للعلاج الإشعاعي - بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTl0WXhkLUJ1cTU4WmhNd0IyVlRkaU5rVU5LWGxUV1Y1TVotQkU5cE9Bank4emFTMkw3d0lUbXdpWURTQmktX0FPM3V0a3dpcFhIcmNPRzdSdmJiMVh1RWpSUFlWWi01ejZwcUlpSXFzTzNOYWYxMzVLY0VoMnFOd1dFX0hrUnFzS1hlMV8xdHdtNnFrNXFpY2dnWkpXZG9HWEMxLWJWdw?oc=5)
-
-2026-12-20 <span class="news-indication-tag">أورام</span>
-
-<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L2)</span>
-
-المصدر: [بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxNWTl0WXhkLUJ1cTU4WmhNd0IyVlRkaU5rVU5LWGxUV1Y1TVotQkU5cE9Bank4emFTMkw3d0lUbXdpWURTQmktX0FPM3V0a3dpcFhIcmNPRzdSdmJiMVh1RWpSUFlWWi01ejZwcUlpSXFzTzNOYWYxMzVLY0VoMnFOd1dFX0hrUnFzS1hlMV8xdHdtNnFrNXFpY2dnWkpXZG9HWEMxLWJWdw?oc=5)
 
 ---
 

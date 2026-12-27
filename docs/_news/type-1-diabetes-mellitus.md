@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السكري من النوع الأول (type 1 diabetes mellitus). 8 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السكري من النوع الأول (type 1 diabetes mellitus). 10 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/type-1-diabetes-mellitus/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السكري من النوع الأول (type 1 diabetes mellitus)؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>السكري من النوع الأول (type 1 diabetes mellitus)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>السكري من النوع الأول (type 1 diabetes mellitus)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (10)
+
+### [الصحة توجه تحذيرًا لأولياء الأمور بشأن السكري من النوع الأول لدى الأطفال](https://news.google.com/rss/articles/CBMiREFVX3lxTE4wR3A5TGYtak1ucjVNUUdLYnoxaG9BT3BiWk44Mll1a0VNVVdMRXgyWkRwZUdKRTB0cWtTQVBJV1hRUEhj?oc=5)
+
+2026-12-26
+
+المصدر: [www.youlyou.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE4wR3A5TGYtak1ucjVNUUdLYnoxaG9BT3BiWk44Mll1a0VNVVdMRXgyWkRwZUdKRTB0cWtTQVBJV1hRUEhj?oc=5)
+
+---
+
+### [أعراض لا يجب تجاهلها.. الصحة تحذر من السكري من النوع الأول لدى الأطفال وتكشف طرق التعامل معه](https://news.google.com/rss/articles/CBMiREFVX3lxTE56TWFSUVdvNVZxclRzZWc4STM4dDNuSVNLWXZIRHB1amRCQWpQc0pWWEt1LXdnMzV6VTlPcm50dElEaWhj?oc=5)
+
+2026-12-26
+
+المصدر: [كشكول](https://news.google.com/rss/articles/CBMiREFVX3lxTE56TWFSUVdvNVZxclRzZWc4STM4dDNuSVNLWXZIRHB1amRCQWpQc0pWWEt1LXdnMzV6VTlPcm50dElEaWhj?oc=5)
+
+---
 
 ### [متلازمة الموت في السرير: تهدد مرضى السكري من النوع الأول ليلاً دون إنذار](https://news.google.com/rss/articles/CBMiREFVX3lxTE1OOGEzQXhPLTVPNHJydUtTRUJfZ2JvYkFSWjlpbUZZMHJobXBhckJvSE03cmk5Q3ZQZVVFUm1oTUdzRG9S?oc=5)
 

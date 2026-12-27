@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Bimatoprost. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/bimatoprost/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Bimatoprost
@@ -46,7 +46,7 @@ last_modified_at: 2026-12-25
 
 ### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
 
-2026-12-24 <span class="news-indication-tag">الصلع</span>
+2026-12-26 <span class="news-indication-tag">الصلع</span>
 
 <span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ioversol. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Ioversol
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-26
 
 ## أخبار ذات صلة (50)
 
+### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+---
+
+### [اللبان لعلاج خشونة المفاصل؟.. دراسة تكشف مفاجأة عن تخفيف الألم وترميم الغضاريف - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NMnlyUjlDVEJRYTM1M2t4ajI5bi1uOHRZdkJ2a2s2dkFvcEdka3BKcHVFS2YtbzlpUGNxTzBQcTllMjBxZXRUYnB5Zjg1dS1mWnFyV3Q2SWN0RE5CRG1j?oc=5)
+
+2026-12-25 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NMnlyUjlDVEJRYTM1M2t4ajI5bi1uOHRZdkJ2a2s2dkFvcEdka3BKcHVFS2YtbzlpUGNxTzBQcTllMjBxZXRUYnB5Zjg1dS1mWnFyV3Q2SWN0RE5CRG1j?oc=5)
+
+---
+
 ### [دراسة هندية: اللُّبان قد يساعد على تخفيف أعراض الفصال العظمي وترميم الغضروف المتضرر](https://news.google.com/rss/articles/CBMi_ARBVV95cUxOTF9ESGZNOW5TcHpBLVlEOTdZaDJMcE5GX3FfcEl2aC11MnVmcHJTZE1pT0t1cnZIcWZqb1ZyVm44cHFGeGVNcXNDUHdCLUNlSDRjWlRkYnRuazd4cENOeGRLS2JEbDg2dmpFLVRJRGx2R18xckIyWWtTbU9OZmZncjR0cmpKVUZTNW96VjVMNndVRXowODN6R21Xc2pZdTNOMUxUQTZxS00wcnZNd3lWcmJnYU5mcG1lVGJ6d1JoY0tDdmQwSnhkWEwtSVlyUWtneEFCUEU2MEtfNVZTczdfcGswZ0x1TWs4MWN6aVhRUVp6ZzIzaFdMRDlvY3ZpYWZiaW9ZUlFEVmtKcXpLWmwzbHB2eS1HaXdQd0VDTENLUDljbzBUTlNSSHlFcmNHQ1RlSndPLXIwdTZTdm1CbW5SelRlQ2RhcFVOX2w3SEcwUjhpcHB4aVY0ZVJfLXRqalBULW1HOVhzNTV6UjA0Z2hqV1dMQWtJblFJbkwxZWlUWWtfRDdYemgzOVdvd1RkU3pZV2ZBWklMTFZvajVTbGZrVFJTTmlkU2Qyb1JkWWlkWFRSMzJubURzME1yRGNZWlE4c1dYbVJEa2V1d2JnMVJYR1NiQUlxUWNPRlhnZnBxdTB1MXY1a2Rxbm05YXRtbVJTbHUtcGhVeExMaVpnam9Vb1NmX3pMNkcySE1ROU5jWkwxTWlCVmc3QmNOTmxSWmVSeC1nQjZfSjFkVVJVNzRvZzRLQTZEUFhLRnZlU2pEVHA1NnZNSjdJeTk1bUo3dV9LLUFfQjk0OEllNS0zbHBxZFdfR3ZRLXdrNFZJWGhzbkpaSlVlT25uXzhhdEg?oc=5)
 
 2026-12-24 <span class="news-indication-tag">الفصال العظمي</span>
@@ -60,16 +80,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
 
 المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE50dXJ6Z1llNVZwSVh4QXE5UmYxWmJ0aXZnUlZRR25IeUV5MXlsS21ETGxLRTE0MjFBUlFFSnh5cDhfRlozblE?oc=5)
-
----
-
-### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
-
-2026-12-24 <span class="news-indication-tag">الصلع</span>
-
-<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9IWngtVkJTWno5UzRWbkQzbU02bTZKT2QzMGdXdFl3cnZhak5rdjNMTTZqMWJxMVdxc0liNUR4LTFfcGxGdXZUcGhWVXlaOXVqMktOSWZjUGswdkM1U3M0?oc=5)
-
----
-
-### [استاذ أمراض جلدية: علاجات حديثة أحدثت طفرة فى علاج الثعلبة.. والأزهر يوفرها مجانا - اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxNWUNJMXhSYzRoNmYyelhwdEFGdGtzLV9yYzBfRFM5UmNEdE1JQlRwN3RvM0Q0THlJS0lLeVJWX2FNSGpEN3c4R2JkLU5XRlk0SlBldFNEOS14SjdDeWJIOXZKcjJlb0NtNE5QVXNrRUp3Tlg0cm9NMmRRVHBxdXQ2NExlLVhDVzc1TUw5aXNHVG4wZmVjNUVmNGwyS05qTG9qc2JhZXlHbFBqQVhPSFp3STdZY0xzTDV2M2J2SWt6UzE4LXZfN1U0UE5MNzBnYXRueDMwOW1KVFlMNnY1MkxWWWpSdFdxZERSWEdfQTNpbHNnWUUxU3VPZ0wxZDdRWGNlM0xDMXN0Y0QxSUdGcldlMVEwd25wQ3NfMFpCb0RqX1RzbkMyNmozb3htRFBYdG9hRE92ZG9fQVlWOGhQQmNkRjY5cG1WZWpjeU5pTlMxaml5NlQ5V3RqWU9FR3hPR0JKamRIYkM5d2E1UHRtX2R1aV9lZGh0U0RhNkVfUG1BWXRzOUp0UWFiQjJRTjNiNWMtWUIxcnFtUC1Zb01PcE53aWlWY2VuTFdEU0tNblc4SWItcno1aWh4ZGdmRzB1R3pFNXFfdFZTdHc2UzcyTXVpQ0pfTjJpWURpNE9ONjI2eUlUdF82QmfSAeADQVVfeXFMTVI4Zmw0YWMxSC1kWXVBdV8yZGxXaTNQSDF3Y1Y1YzBLZWVlM1Y2VGlvcE96bTJkcmQ3NVZzbWhTUXZoZldvNkdOaFE1SW9wM1RYamVZaDNSLXdKNUdKM05UY3gzSHZfZ0lFSGdxdHdXSi1TQnFxak12Tlg3LWRnYUpFMS00djhSVk5IS3k4WGc2TWN6ZFJfRTNUUGpWNENGZTZabHgwaklnVkoxZWFmdTk5NUN5VDBDbm9rS3JNb29jQ19ZX1ViaUZyQkVCWFd0cHZtd3ZuMFc4TTBpZnptUl9iU0gyT3hPM1FaQXVyUTZoUVp3RUlvbUFaeEd4bVJGVVk3a05wMmVrSTcwTUF5eWNlZmRPSGRCeWFFQ1lBbmhLdWs2VUFvWHJVTE1TTWFoWjhFbnFSV3RIX2h3TU9vWV9palVlcjYwaFVWb1hzV3RYdHdEY0Y1UnF6cU13UUtxSkZfY3NSYkVOZWVRc2ZkcUx2TlpRY3NQOWFDSFpRSzc3MnFMWjBWMjZuU19KdEc4MC1OMDV4eXJhNnRuTEZmQUF4Wk12UENFOXRPaFBrbV9Gd3d2ZnVqRXUxZmhWTTYwNWxBU1ItNlk4R1hVcE10Q3dlOG9OUlI1Q0tPQy1qeWV5?oc=5)
-
-2026-12-08 <span class="news-indication-tag">الثعلبة</span>
-
-<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxNWUNJMXhSYzRoNmYyelhwdEFGdGtzLV9yYzBfRFM5UmNEdE1JQlRwN3RvM0Q0THlJS0lLeVJWX2FNSGpEN3c4R2JkLU5XRlk0SlBldFNEOS14SjdDeWJIOXZKcjJlb0NtNE5QVXNrRUp3Tlg0cm9NMmRRVHBxdXQ2NExlLVhDVzc1TUw5aXNHVG4wZmVjNUVmNGwyS05qTG9qc2JhZXlHbFBqQVhPSFp3STdZY0xzTDV2M2J2SWt6UzE4LXZfN1U0UE5MNzBnYXRueDMwOW1KVFlMNnY1MkxWWWpSdFdxZERSWEdfQTNpbHNnWUUxU3VPZ0wxZDdRWGNlM0xDMXN0Y0QxSUdGcldlMVEwd25wQ3NfMFpCb0RqX1RzbkMyNmozb3htRFBYdG9hRE92ZG9fQVlWOGhQQmNkRjY5cG1WZWpjeU5pTlMxaml5NlQ5V3RqWU9FR3hPR0JKamRIYkM5d2E1UHRtX2R1aV9lZGh0U0RhNkVfUG1BWXRzOUp0UWFiQjJRTjNiNWMtWUIxcnFtUC1Zb01PcE53aWlWY2VuTFdEU0tNblc4SWItcno1aWh4ZGdmRzB1R3pFNXFfdFZTdHc2UzcyTXVpQ0pfTjJpWURpNE9ONjI2eUlUdF82QmfSAeADQVVfeXFMTVI4Zmw0YWMxSC1kWXVBdV8yZGxXaTNQSDF3Y1Y1YzBLZWVlM1Y2VGlvcE96bTJkcmQ3NVZzbWhTUXZoZldvNkdOaFE1SW9wM1RYamVZaDNSLXdKNUdKM05UY3gzSHZfZ0lFSGdxdHdXSi1TQnFxak12Tlg3LWRnYUpFMS00djhSVk5IS3k4WGc2TWN6ZFJfRTNUUGpWNENGZTZabHgwaklnVkoxZWFmdTk5NUN5VDBDbm9rS3JNb29jQ19ZX1ViaUZyQkVCWFd0cHZtd3ZuMFc4TTBpZnptUl9iU0gyT3hPM1FaQXVyUTZoUVp3RUlvbUFaeEd4bVJGVVk3a05wMmVrSTcwTUF5eWNlZmRPSGRCeWFFQ1lBbmhLdWs2VUFvWHJVTE1TTWFoWjhFbnFSV3RIX2h3TU9vWV9palVlcjYwaFVWb1hzV3RYdHdEY0Y1UnF6cU13UUtxSkZfY3NSYkVOZWVRc2ZkcUx2TlpRY3NQOWFDSFpRSzc3MnFMWjBWMjZuU19KdEc4MC1OMDV4eXJhNnRuTEZmQUF4Wk12UENFOXRPaFBrbV9Gd3d2ZnVqRXUxZmhWTTYwNWxBU1ItNlk4R1hVcE10Q3dlOG9OUlI1Q0tPQy1qeWV5?oc=5)
 
 ---
 

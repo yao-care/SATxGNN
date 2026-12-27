@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Nicorandil. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Nicorandil
@@ -40,6 +40,26 @@ last_modified_at: 2026-12-25
 
 ## أخبار ذات صلة (50)
 
+### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+---
+
+### [اللبان لعلاج خشونة المفاصل؟.. دراسة تكشف مفاجأة عن تخفيف الألم وترميم الغضاريف - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NMnlyUjlDVEJRYTM1M2t4ajI5bi1uOHRZdkJ2a2s2dkFvcEdka3BKcHVFS2YtbzlpUGNxTzBQcTllMjBxZXRUYnB5Zjg1dS1mWnFyV3Q2SWN0RE5CRG1j?oc=5)
+
+2026-12-25 <span class="news-indication-tag">خشونة المفاصل</span>
+
+<span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
+
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NMnlyUjlDVEJRYTM1M2t4ajI5bi1uOHRZdkJ2a2s2dkFvcEdka3BKcHVFS2YtbzlpUGNxTzBQcTllMjBxZXRUYnB5Zjg1dS1mWnFyV3Q2SWN0RE5CRG1j?oc=5)
+
+---
+
 ### [دراسة هندية: اللُّبان قد يساعد على تخفيف أعراض الفصال العظمي وترميم الغضروف المتضرر](https://news.google.com/rss/articles/CBMi_ARBVV95cUxOTF9ESGZNOW5TcHpBLVlEOTdZaDJMcE5GX3FfcEl2aC11MnVmcHJTZE1pT0t1cnZIcWZqb1ZyVm44cHFGeGVNcXNDUHdCLUNlSDRjWlRkYnRuazd4cENOeGRLS2JEbDg2dmpFLVRJRGx2R18xckIyWWtTbU9OZmZncjR0cmpKVUZTNW96VjVMNndVRXowODN6R21Xc2pZdTNOMUxUQTZxS00wcnZNd3lWcmJnYU5mcG1lVGJ6d1JoY0tDdmQwSnhkWEwtSVlyUWtneEFCUEU2MEtfNVZTczdfcGswZ0x1TWs4MWN6aVhRUVp6ZzIzaFdMRDlvY3ZpYWZiaW9ZUlFEVmtKcXpLWmwzbHB2eS1HaXdQd0VDTENLUDljbzBUTlNSSHlFcmNHQ1RlSndPLXIwdTZTdm1CbW5SelRlQ2RhcFVOX2w3SEcwUjhpcHB4aVY0ZVJfLXRqalBULW1HOVhzNTV6UjA0Z2hqV1dMQWtJblFJbkwxZWlUWWtfRDdYemgzOVdvd1RkU3pZV2ZBWklMTFZvajVTbGZrVFJTTmlkU2Qyb1JkWWlkWFRSMzJubURzME1yRGNZWlE4c1dYbVJEa2V1d2JnMVJYR1NiQUlxUWNPRlhnZnBxdTB1MXY1a2Rxbm05YXRtbVJTbHUtcGhVeExMaVpnam9Vb1NmX3pMNkcySE1ROU5jWkwxTWlCVmc3QmNOTmxSWmVSeC1nQjZfSjFkVVJVNzRvZzRLQTZEUFhLRnZlU2pEVHA1NnZNSjdJeTk1bUo3dV9LLUFfQjk0OEllNS0zbHBxZFdfR3ZRLXdrNFZJWGhzbkpaSlVlT25uXzhhdEg?oc=5)
 
 2026-12-24 <span class="news-indication-tag">الفصال العظمي</span>
@@ -57,16 +77,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “خشونة المفاصل” → داعي الاستعمال المتوقع «الفصال العظمي (osteoarthritis)» (L5)</span>
 
 المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE50dXJ6Z1llNVZwSVh4QXE5UmYxWmJ0aXZnUlZRR25IeUV5MXlsS21ETGxLRTE0MjFBUlFFSnh5cDhfRlozblE?oc=5)
-
----
-
-### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
-
-2026-12-24 <span class="news-indication-tag">الصلع</span>
-
-<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [موقع تاجك](https://news.google.com/rss/articles/CBMirANBVV95cUxNU1VLdHpHRTJ6WFBZNDdDT3VEaXA0OExBaWhnaVVwb1IyRnoyX2owSG8xNFdmVWd3czFUVXNYZkxob2hodklibU9ORkhmZFltdVNEd1lWLVV5Ym9tUVFJaTFXb3pqOXYyT1N6R0tBME0tS3N6MTkxTHhYZ3JfbkJFUU5aeFZxWFVadDJxN0V5dVVGSGxMcV80NUFlMXUwNzBOV2ttOFVuOXVsQkJpYU9oZnR5dnNxd1g1SkFMc29VWEtDbjRTb1Mzd2dQckQtaTROdnBHWjBOdngtb3pZWl9qQUhrTmtTX1VNeC1UNmtMRTNPRVpvbVRPVXZTM3hZeWtYWW5MNmFkb2swNjdnWWRtNENwcUUxZkFZam1STmhHMUNSMmRNUS1pQmVpNmhYVnE3M2ttQlhOU1YwY0tzNmdydkhTSHdKc3RkNFI2NmZCY0NkbS16b29RN29Hd0NTYzRmZVE2bVRfVE5BX2J0VlBrT2VnTldRMTRwUXdMSnRhNHpKaFpoYy1wQjd0TFROckYtNTVaU1JOY09DR3dQcUV2SW5JMHhXekRnS2lLSNIBsgNBVV95cUxObkFBYm4zRGtmbXpYUzIxSXZkcWlKb19kRkpVSWZUX3lGUzUtS3NlSGRkUUhLWFFNQmo4a3l1bUExc1p6OFItZzBWME5laXZNMk9keFptZlRMSEZROVFiRlIzWFB2clNDR21uNlpjZWhHRzlqU3lOSGdXQTk4R0E3X081QTF1V2kwNEdIbVpVOG5DZjhGY3VTX3ZtclVxME41Z2kxUkZhOHY2QlFaTW5OUmNVS0lsNzNhTmNaQ3lLeWxSbG9EMFRnY0VXZTdTN20wT1VXUHNvMTMtMXZUeVk5RnJOTzNBeEJ6T1F5Wm8waHZjVnVuTlhBRFJyc1I2QjhwQnZiZ0VQT1VxMTA5VE9PcEI4QlpoZWlUMlBiazdPejIxazQycVNPT3A5WlFRTEFBRmxCa0drelA1V2ZXd3dxMEp2SVllSUFlSHFyUUhSUFdoOWRNSlRuLXdwaHpFdjYwUkNZNWZtc0ZEa0tmaGJPZUlldVAwN2p0dUlQVXN2c3JnbjlWOTV2UU1SQ0ttbDdzYTFVb3lvU3htTHBjVVhWZTNOZGczREJJZXYyR090ZWsxZw?oc=5)
-
----
-
-### [هل اقترب علاج الصلع؟ حبة دواء جديدة تحقق نتائج واعدة - زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVlQ4OEJRSXgwS241UTBfUXdVUDJueWI5VlhJNEJfOWJfTkNWc3dFelNYMVdaS2pHa05SWGptd2JZQ3pZMlZhN0Z6NzNHZTMyX3p6VFJZd1JRaXZ5N0NpRmFibU11dWNV?oc=5)
-
-2026-12-14 <span class="news-indication-tag">الصلع</span>
-
-<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVlQ4OEJRSXgwS241UTBfUXdVUDJueWI5VlhJNEJfOWJfTkNWc3dFelNYMVdaS2pHa05SWGptd2JZQ3pZMlZhN0Z6NzNHZTMyX3p6VFJZd1JRaXZ5N0NpRmFibU11dWNV?oc=5)
 
 ---
 

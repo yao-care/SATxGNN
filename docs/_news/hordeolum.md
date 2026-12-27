@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الشعيرة (hordeolum)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الشعيرة (hordeolum). 2 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الشعيرة (hordeolum). 4 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/hordeolum/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن الشعيرة (hordeolum)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الشعيرة (hordeolum)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>الشعيرة (hordeolum)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الشعيرة (hordeolum)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-17
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (4)
+
+### [عندما دافع الأزمي عن حارس المعبد ولم يدافع عن الشعيرة](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9td2ZZRVVLQ3hrQW5WX0gxMWdSSEQtbVNBS0FZX1lzRzl0Sy1QNkpWSlB6RDhEd1ZHdWJvRVBrbWdURzZXYXNfcA?oc=5)
+
+2026-12-25
+
+المصدر: [Cawalisse](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9td2ZZRVVLQ3hrQW5WX0gxMWdSSEQtbVNBS0FZX1lzRzl0Sy1QNkpWSlB6RDhEd1ZHdWJvRVBrbWdURzZXYXNfcA?oc=5)
+
+---
+
+### [بين الشعيرة الدينية وضغط الأعراف الاجتماعية.. لماذا يُثقل عيد الأضحى كاهل الأسر المغربية مقارنة بدول إسلامية أخرى؟](https://news.google.com/rss/articles/CBMiV0FVX3lxTE14SUg5VnRzS25RbWNvSVpRcmFSbm1mTC11bUpkSGhvV2FNdGtzRnlMei1xYzViYThHOThxbFVGM3NQd3d3cEV0UFd3dnB6dGROYnZpaV81VQ?oc=5)
+
+2026-12-24
+
+المصدر: [Akhbarona](https://news.google.com/rss/articles/CBMiV0FVX3lxTE14SUg5VnRzS25RbWNvSVpRcmFSbm1mTC11bUpkSGhvV2FNdGtzRnlMei1xYzViYThHOThxbFVGM3NQd3d3cEV0UFd3dnB6dGROYnZpaV81VQ?oc=5)
+
+---
 
 ### [عيد الأضحى 2027.. بين فجوة القطيع وضغط الأسعار من المستفيد من ترويج سيناريو إلغاء الشعيرة؟](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxVDBMeHI3MUFkYUd0VlZJLVVGQlltNHA3QXRoRkl1VkFtdFNadkU1YVhNeXVRLVY4bFhpUGdEZThaRGlpc1JRck5tVEdRQklzUGc?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Dorzolamide. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/dorzolamide/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Dorzolamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Dorzolamide؟">
-يوجد حاليًا <strong>49 خبرًا</strong> عن <strong>Dorzolamide</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>50 خبرًا</strong> عن <strong>Dorzolamide</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,15 +39,25 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/dorzolamide/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (49)
+## أخبار ذات صلة (50)
 
 ### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
 
-2026-12-24 <span class="news-indication-tag">الصلع</span>
+2026-12-26 <span class="news-indication-tag">الصلع</span>
 
 <span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+---
+
+### [إن الإنعاش في الوقت المناسب ينقذ حياة طفل خديج يعاني من فشل تنفسي حاد.](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOV9nYjNPZlQwZW44cXNod0otVURaTkFNbjEtZ2VoYWEyQ3RBYlFRTktYcUtOT3RDUDZucVlvNWtFNWRmcGJHVjNrU0xNMmpoc2FveFJqXzBIUjJkVThwNVhLODN2Y1hhSmVJS09VTVN2VVYyYmxyWUhRWlRWc0c1VQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">فشل تنفسي</span>
+
+<span class="news-basis">الصلة: “فشل تنفسي” → داعي الاستعمال المتوقع «respiratory failure» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOV9nYjNPZlQwZW44cXNod0otVURaTkFNbjEtZ2VoYWEyQ3RBYlFRTktYcUtOT3RDUDZucVlvNWtFNWRmcGJHVjNrU0xNMmpoc2FveFJqXzBIUjJkVThwNVhLODN2Y1hhSmVJS09VTVN2VVYyYmxyWUhRWlRWc0c1VQ?oc=5)
 
 ---
 

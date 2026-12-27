@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Chlorthalidone. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/chlorthalidone/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Chlorthalidone

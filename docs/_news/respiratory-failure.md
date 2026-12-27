@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن الفشل التنفسي (respiratory failure)"
+title: "أخبار عن فشل تنفسي (respiratory failure)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الفشل التنفسي (respiratory failure). 3 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن فشل تنفسي (respiratory failure). 4 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/respiratory-failure/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
-# أخبار عن الفشل التنفسي (respiratory failure)
+# أخبار عن فشل تنفسي (respiratory failure)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الفشل التنفسي (respiratory failure)؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>الفشل التنفسي (respiratory failure)</strong> و1 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ فشل تنفسي (respiratory failure)؟">
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>فشل تنفسي (respiratory failure)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «الفشل التنفسي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «فشل تنفسي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [إن الإنعاش في الوقت المناسب ينقذ حياة طفل خديج يعاني من فشل تنفسي حاد.](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOV9nYjNPZlQwZW44cXNod0otVURaTkFNbjEtZ2VoYWEyQ3RBYlFRTktYcUtOT3RDUDZucVlvNWtFNWRmcGJHVjNrU0xNMmpoc2FveFJqXzBIUjJkVThwNVhLODN2Y1hhSmVJS09VTVN2VVYyYmxyWUhRWlRWc0c1VQ?oc=5)
+
+2026-12-26
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMigAFBVV95cUxNOV9nYjNPZlQwZW44cXNod0otVURaTkFNbjEtZ2VoYWEyQ3RBYlFRTktYcUtOT3RDUDZucVlvNWtFNWRmcGJHVjNrU0xNMmpoc2FveFJqXzBIUjJkVThwNVhLODN2Y1hhSmVJS09VTVN2VVYyYmxyWUhRWlRWc0c1VQ?oc=5)
+
+---
 
 ### [في الطقس البارد القارس، يواجه الأشخاص المصابون بمرض الانسداد الرئوي المزمن خطر الفشل التنفسي والوفاة.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzhmekxRU2lPbml6MTZvNHFNT3dzanhDVDVveS1McTNJMW9CcExSYThhS1gyRkE2RGZ4RVJ0OG5RZktoZmFUOEVRT29McWV3WmFIVGpZWERsanY3bDdTbHk2LU5GSUVNWk03dHpTb1YyNkNXZzM1U1pDdUZFZ1lOaXNkcW5tSUx5ZUZXRjUxaURwYl9OcHI3bThiUUZpNEFMaUt3NQ?oc=5)
 

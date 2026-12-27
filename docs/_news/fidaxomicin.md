@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Fidaxomicin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Fidaxomicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Fidaxomicin؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Fidaxomicin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Fidaxomicin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (4)
+
+### [عندما دافع الأزمي عن حارس المعبد ولم يدافع عن الشعيرة](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9td2ZZRVVLQ3hrQW5WX0gxMWdSSEQtbVNBS0FZX1lzRzl0Sy1QNkpWSlB6RDhEd1ZHdWJvRVBrbWdURzZXYXNfcA?oc=5)
+
+2026-12-25 <span class="news-indication-tag">الشعيرة</span>
+
+<span class="news-basis">الصلة: “الشعيرة” → داعي الاستعمال المتوقع «hordeolum» (L5)</span>
+
+المصدر: [Cawalisse](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9td2ZZRVVLQ3hrQW5WX0gxMWdSSEQtbVNBS0FZX1lzRzl0Sy1QNkpWSlB6RDhEd1ZHdWJvRVBrbWdURzZXYXNfcA?oc=5)
+
+---
+
+### [بين الشعيرة الدينية وضغط الأعراف الاجتماعية.. لماذا يُثقل عيد الأضحى كاهل الأسر المغربية مقارنة بدول إسلامية أخرى؟](https://news.google.com/rss/articles/CBMiV0FVX3lxTE14SUg5VnRzS25RbWNvSVpRcmFSbm1mTC11bUpkSGhvV2FNdGtzRnlMei1xYzViYThHOThxbFVGM3NQd3d3cEV0UFd3dnB6dGROYnZpaV81VQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">الشعيرة</span>
+
+<span class="news-basis">الصلة: “الشعيرة” → داعي الاستعمال المتوقع «hordeolum» (L5)</span>
+
+المصدر: [Akhbarona](https://news.google.com/rss/articles/CBMiV0FVX3lxTE14SUg5VnRzS25RbWNvSVpRcmFSbm1mTC11bUpkSGhvV2FNdGtzRnlMei1xYzViYThHOThxbFVGM3NQd3d3cEV0UFd3dnB6dGROYnZpaV81VQ?oc=5)
+
+---
 
 ### [عيد الأضحى 2027.. بين فجوة القطيع وضغط الأسعار من المستفيد من ترويج سيناريو إلغاء الشعيرة؟](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxVDBMeHI3MUFkYUd0VlZJLVVGQlltNHA3QXRoRkl1VkFtdFNadkU1YVhNeXVRLVY4bFhpUGdEZThaRGlpc1JRck5tVEdRQklzUGc?oc=5)
 

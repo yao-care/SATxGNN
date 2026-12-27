@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية عن البرد (common cold). 50 خبرًا، 9 من الأدوية ذات الصلة."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن البرد (common cold)
@@ -45,6 +45,14 @@ last_modified_at: 2026-12-26
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [طرق التعامل مع ارتفاع السكر أثناء نزلات البرد والقيء عند الأطفال](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85U0JiUDJVV2pyRFEzLVBsMFVteV9QQThsNkJ4bDlXZW45dnVfUG1zbVpoampWRHNtaVU2akQxNTdBR0d6d3A4VGFrcWk3SUtFUE1mc2NIQVNwMlF5?oc=5)
+
+2026-12-26
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85U0JiUDJVV2pyRFEzLVBsMFVteV9QQThsNkJ4bDlXZW45dnVfUG1zbVpoampWRHNtaVU2akQxNTdBR0d6d3A4VGFrcWk3SUtFUE1mc2NIQVNwMlF5?oc=5)
+
+---
 
 ### [يُعد التشخيص المبكر لالتهاب الجيوب الأنفية الحاد أمراً بالغ الأهمية لتجنب الخلط بينه وبين نزلات البرد الشائعة.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVp3RFJ2MUdEOTR5MVF2MnFJTUp6VHdrZ3pscU9ZeEI5NWl1MnRVcXMyM3YtZEIyUHEta2duVnF0MDRxaTNnVTROM0dzR0Y5NGY3QlRhV1ROaEgwbG5BMnRmT01pWWxiQUFIN3JkNU11ZGVVeklmMmlXRmRUcGdpSVFZeGFWQ0Uyd0VrM2ZGUUNPMTVuZWdzNkkyaw?oc=5)
 
@@ -435,14 +443,6 @@ last_modified_at: 2026-12-26
 2026-12-11
 
 المصدر: [إقرأ نيوز](https://news.google.com/rss/articles/CBMixgJBVV95cUxNOVY2VGJERTFFWTVfT3Q0SWN2RFg4MTJEczRaQTVZRmxMaHNodTExMHZDU0d3dmpxckd3NVB5TmhmQ29BNDFTeTNMTDlqX25FT184MDdkdDNUS29wQl9pOU5VajU4UFk0Tmlqc0hud3hFUlZFLXAxcWdBNks0LXA2NkhUV1N5b1BDVDRiNGM1MDZtMVFLdWhFTy1hT3pheU0zMG1NRTl2OUs4aHk5OFhrU0dmS25XR2t3N0hGd3p0UHdjeUZIVk4zYjVDMFhIZ0JqcExTbldEZDRBcW1HZV9NX2ZwTDRiTmlmSkRXYW43bzk1RFkzdUVWcFpVYy0zQkZoOGFQQ1RkR0ZPVzhyX0ZvWHJnUjFfcTBZanY2XzlaczQ0OUk5b25VeUwyTjlna0drdGFzcTJTczJhTFk4S1F3M1lBUHdRQQ?oc=5)
-
----
-
-### [فيروس شتوي يشبه البرد .. متى يصبح خطراً؟ - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LQjYyZzZtVjZfeEFFVnR6S3ljV0YwU2swVXg1WE45RXdsNWlORTJmcWRtaEhqNFpPNUc4cENheVlPQUhnX1JvM3dFc2N0Q2VxSnlv?oc=5)
-
-2026-12-11
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LQjYyZzZtVjZfeEFFVnR6S3ljV0YwU2swVXg1WE45RXdsNWlORTJmcWRtaEhqNFpPNUc4cENheVlPQUhnX1JvM3dFc2N0Q2VxSnlv?oc=5)
 
 ---
 

@@ -205,12 +205,12 @@
     {
       "url": "/news/allantoin/",
       "title": "أخبار عن Allantoin",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/psoriasis/",
       "title": "أخبار عن الصدفية (psoriasis)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/allopurinol/": [
@@ -241,7 +241,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "أخبار عن السالمونيلا (salmonellosis)",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/amikacin/",
@@ -257,13 +257,13 @@
   "/drugs/aminophylline/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/aminophylline/",
       "title": "أخبار عن Aminophylline",
-      "count": 27
+      "count": 35
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -308,13 +308,13 @@
   "/drugs/amodiaquine/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/amodiaquine/",
       "title": "أخبار عن Amodiaquine",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/amoxicillin/": [
@@ -373,13 +373,13 @@
   "/drugs/apixaban/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/apixaban/",
       "title": "أخبار عن Apixaban",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/apomorphine/": [
@@ -470,12 +470,12 @@
     {
       "url": "/news/azathioprine/",
       "title": "أخبار عن Azathioprine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "أخبار عن الفصال العظمي (osteoarthritis)",
-      "count": 6
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 7
     }
   ],
   "/drugs/azithromycin/": [
@@ -674,13 +674,13 @@
   "/drugs/bromazepam/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/bromazepam/",
       "title": "أخبار عن Bromazepam",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/bromocriptine/": [
@@ -816,13 +816,13 @@
   "/drugs/camphor/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/camphor/",
       "title": "أخبار عن Camphor",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/caplacizumab/": [
@@ -916,12 +916,12 @@
     {
       "url": "/news/cefpodoxime/",
       "title": "أخبار عن Cefpodoxime",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "أخبار عن الفصال العظمي (osteoarthritis)",
-      "count": 6
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1026,13 +1026,13 @@
   "/drugs/chlorzoxazone/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/chlorzoxazone/",
       "title": "أخبار عن Chlorzoxazone",
-      "count": 30
+      "count": 38
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1068,7 +1068,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "أخبار عن السالمونيلا (salmonellosis)",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/cimetidine/": [
@@ -1087,24 +1087,24 @@
     {
       "url": "/news/ciprofloxacin/",
       "title": "أخبار عن Ciprofloxacin",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/salmonellosis/",
       "title": "أخبار عن السالمونيلا (salmonellosis)",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/cisatracurium/": [
     {
       "url": "/news/cisatracurium/",
       "title": "أخبار عن Cisatracurium",
-      "count": 43
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -1201,19 +1201,19 @@
   ],
   "/drugs/clopidogrel/": [
     {
-      "url": "/news/clopidogrel/",
-      "title": "أخبار عن Clopidogrel",
-      "count": 36
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "url": "/news/clopidogrel/",
+      "title": "أخبار عن Clopidogrel",
+      "count": 45
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "أخبار عن الفصال العظمي (osteoarthritis)",
-      "count": 6
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1377,20 +1377,20 @@
   "/drugs/dapoxetine/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/dapoxetine/",
       "title": "أخبار عن Dapoxetine",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/daptomycin/": [
     {
       "url": "/news/daptomycin/",
       "title": "أخبار عن Daptomycin",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/gout/",
@@ -1399,8 +1399,8 @@
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "أخبار عن الفصال العظمي (osteoarthritis)",
-      "count": 6
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1544,13 +1544,13 @@
   "/drugs/dexketoprofen/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/dexketoprofen/",
       "title": "أخبار عن Dexketoprofen",
-      "count": 32
+      "count": 40
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -1566,13 +1566,13 @@
   "/drugs/dexmedetomidine/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/dexmedetomidine/",
       "title": "أخبار عن Dexmedetomidine",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/diatrizoate/": [
@@ -1665,8 +1665,8 @@
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     }
   ],
   "/drugs/docetaxel/": [
@@ -1733,7 +1733,7 @@
     {
       "url": "/news/dorzolamide/",
       "title": "أخبار عن Dorzolamide",
-      "count": 49
+      "count": 50
     },
     {
       "url": "/news/alopecia/",
@@ -1742,20 +1742,20 @@
     },
     {
       "url": "/news/respiratory-failure/",
-      "title": "أخبار عن الفشل التنفسي (respiratory failure)",
-      "count": 3
+      "title": "أخبار عن فشل تنفسي (respiratory failure)",
+      "count": 4
     }
   ],
   "/drugs/doxazosin/": [
     {
       "url": "/news/doxazosin/",
       "title": "أخبار عن Doxazosin",
-      "count": 44
+      "count": 50
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/hypertension/",
@@ -1918,13 +1918,13 @@
   "/drugs/enflurane/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/enflurane/",
       "title": "أخبار عن Enflurane",
-      "count": 33
+      "count": 41
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -2114,13 +2114,13 @@
   "/drugs/etoricoxib/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/etoricoxib/",
       "title": "أخبار عن Etoricoxib",
-      "count": 28
+      "count": 36
     },
     {
       "url": "/news/benign-prostatic-hyperplasia/",
@@ -2142,14 +2142,14 @@
   ],
   "/drugs/exemestane/": [
     {
-      "url": "/news/exemestane/",
-      "title": "أخبار عن Exemestane",
-      "count": 36
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "url": "/news/exemestane/",
+      "title": "أخبار عن Exemestane",
+      "count": 44
     },
     {
       "url": "/news/amenorrhea/",
@@ -2214,12 +2214,12 @@
     {
       "url": "/news/fidaxomicin/",
       "title": "أخبار عن Fidaxomicin",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hordeolum/",
       "title": "أخبار عن الشعيرة (hordeolum)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/filgrastim/": [
@@ -2511,8 +2511,8 @@
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
@@ -2681,7 +2681,7 @@
     {
       "url": "/news/hymecromone/",
       "title": "أخبار عن Hymecromone",
-      "count": 22
+      "count": 24
     },
     {
       "url": "/news/gout/",
@@ -2691,7 +2691,7 @@
     {
       "url": "/news/type-1-diabetes-mellitus/",
       "title": "أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2749,7 +2749,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "أخبار عن السالمونيلا (salmonellosis)",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/imipenem/",
@@ -2792,25 +2792,25 @@
   "/drugs/inclisiran/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/inclisiran/",
       "title": "أخبار عن Inclisiran",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/iodixanol/": [
     {
       "url": "/news/iodixanol/",
       "title": "أخبار عن Iodixanol",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "أخبار عن الفصال العظمي (osteoarthritis)",
-      "count": 6
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2843,8 +2843,8 @@
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "أخبار عن الفصال العظمي (osteoarthritis)",
-      "count": 6
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2865,8 +2865,8 @@
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "أخبار عن الفصال العظمي (osteoarthritis)",
-      "count": 6
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2913,13 +2913,13 @@
   "/drugs/isoflurane/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/isoflurane/",
       "title": "أخبار عن Isoflurane",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/isoleucine/": [
@@ -2968,13 +2968,13 @@
   "/drugs/lacosamide/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/lacosamide/",
       "title": "أخبار عن Lacosamide",
-      "count": 26
+      "count": 34
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
@@ -3205,13 +3205,13 @@
   "/drugs/lornoxicam/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/lornoxicam/",
       "title": "أخبار عن Lornoxicam",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/loxoprofen/": [
@@ -3235,12 +3235,12 @@
     {
       "url": "/news/lynestrenol/",
       "title": "أخبار عن Lynestrenol",
-      "count": 36
+      "count": 47
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/leprosy/",
@@ -3322,12 +3322,12 @@
     {
       "url": "/news/mesalazine/",
       "title": "أخبار عن Mesalazine",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "أخبار عن الفصال العظمي (osteoarthritis)",
-      "count": 6
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 7
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3478,8 +3478,8 @@
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     }
   ],
   "/drugs/minoxidil/": [
@@ -3548,13 +3548,13 @@
   "/drugs/morphine/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/morphine/",
       "title": "أخبار عن Morphine",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/moxifloxacin/": [
@@ -3607,12 +3607,12 @@
     {
       "url": "/news/natalizumab/",
       "title": "أخبار عن Natalizumab",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/psoriasis/",
       "title": "أخبار عن الصدفية (psoriasis)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/nepafenac/": [
@@ -3630,13 +3630,13 @@
   "/drugs/nicergoline/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/nicergoline/",
       "title": "أخبار عن Nicergoline",
-      "count": 28
+      "count": 36
     },
     {
       "url": "/news/benign-prostatic-hyperplasia/",
@@ -3668,14 +3668,14 @@
       "count": 46
     },
     {
-      "url": "/news/benign-prostatic-hyperplasia/",
-      "title": "أخبار عن تضخم البروستاتا (benign prostatic hyperplasia)",
+      "url": "/news/osteoarthritis/",
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
       "count": 7
     },
     {
-      "url": "/news/osteoarthritis/",
-      "title": "أخبار عن الفصال العظمي (osteoarthritis)",
-      "count": 6
+      "url": "/news/benign-prostatic-hyperplasia/",
+      "title": "أخبار عن تضخم البروستاتا (benign prostatic hyperplasia)",
+      "count": 7
     }
   ],
   "/drugs/nilotinib/": [
@@ -3737,8 +3737,8 @@
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/benign-prostatic-hyperplasia/",
@@ -3898,13 +3898,13 @@
   "/drugs/parecoxib/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/parecoxib/",
       "title": "أخبار عن Parecoxib",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/paroxetine/": [
@@ -4106,13 +4106,13 @@
   "/drugs/prasugrel/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/prasugrel/",
       "title": "أخبار عن Prasugrel",
-      "count": 31
+      "count": 39
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4174,25 +4174,25 @@
   "/drugs/pregabalin/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/pregabalin/",
       "title": "أخبار عن Pregabalin",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/prilocaine/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/prilocaine/",
       "title": "أخبار عن Prilocaine",
-      "count": 28
+      "count": 36
     },
     {
       "url": "/news/neuralgia/",
@@ -4228,12 +4228,12 @@
     {
       "url": "/news/propofol/",
       "title": "أخبار عن Propofol",
-      "count": 35
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     }
   ],
   "/drugs/propranolol/": [
@@ -4416,12 +4416,12 @@
     {
       "url": "/news/risankizumab/",
       "title": "أخبار عن Risankizumab",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/psoriasis/",
       "title": "أخبار عن الصدفية (psoriasis)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/risdiplam/": [
@@ -4513,12 +4513,12 @@
     {
       "url": "/news/ropivacaine/",
       "title": "أخبار عن Ropivacaine",
-      "count": 35
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     }
   ],
   "/drugs/rosuvastatin/": [
@@ -4623,13 +4623,13 @@
   "/drugs/selpercatinib/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/selpercatinib/",
       "title": "أخبار عن Selpercatinib",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/sennosides/": [
@@ -4676,13 +4676,13 @@
   "/drugs/sevoflurane/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/sevoflurane/",
       "title": "أخبار عن Sevoflurane",
-      "count": 28
+      "count": 36
     },
     {
       "url": "/news/fibromyalgia/",
@@ -4739,13 +4739,13 @@
   "/drugs/siponimod/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/siponimod/",
       "title": "أخبار عن Siponimod",
-      "count": 30
+      "count": 38
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4803,12 +4803,12 @@
     {
       "url": "/news/sulfasalazine/",
       "title": "أخبار عن Sulfasalazine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "أخبار عن الفصال العظمي (osteoarthritis)",
-      "count": 6
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 7
     }
   ],
   "/drugs/sulpiride/": [
@@ -4839,12 +4839,12 @@
     {
       "url": "/news/tazarotene/",
       "title": "أخبار عن Tazarotene",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/psoriasis/",
       "title": "أخبار عن الصدفية (psoriasis)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/acne/",
@@ -4947,8 +4947,8 @@
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/hypertension/",
@@ -5006,14 +5006,14 @@
   ],
   "/drugs/thiopental/": [
     {
-      "url": "/news/thiopental/",
-      "title": "أخبار عن Thiopental",
-      "count": 36
+      "url": "/news/migraine-disorder/",
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
-      "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "url": "/news/thiopental/",
+      "title": "أخبار عن Thiopental",
+      "count": 44
     },
     {
       "url": "/news/substance-abusedependence/",
@@ -5037,12 +5037,12 @@
     {
       "url": "/news/tiapride/",
       "title": "أخبار عن Tiapride",
-      "count": 35
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     }
   ],
   "/drugs/tildrakizumab/": [
@@ -5061,12 +5061,12 @@
     {
       "url": "/news/tizanidine/",
       "title": "أخبار عن Tizanidine",
-      "count": 35
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     }
   ],
   "/drugs/tobramycin/": [
@@ -5131,12 +5131,12 @@
     {
       "url": "/news/tretinoin/",
       "title": "أخبار عن Tretinoin",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/osteoarthritis/",
-      "title": "أخبار عن الفصال العظمي (osteoarthritis)",
-      "count": 6
+      "title": "أخبار عن خشونة المفاصل (osteoarthritis)",
+      "count": 7
     },
     {
       "url": "/news/acne/",
@@ -5171,13 +5171,13 @@
   "/drugs/triclocarban/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/triclocarban/",
       "title": "أخبار عن Triclocarban",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/trifarotene/": [
@@ -5225,12 +5225,12 @@
     {
       "url": "/news/trimebutine/",
       "title": "أخبار عن Trimebutine",
-      "count": 35
+      "count": 46
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     }
   ],
   "/drugs/tropicamide/": [
@@ -5248,13 +5248,13 @@
   "/drugs/tropisetron/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/tropisetron/",
       "title": "أخبار عن Tropisetron",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/tubocurarine/": [
@@ -5301,25 +5301,25 @@
   "/drugs/urofollitropin/": [
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     },
     {
       "url": "/news/urofollitropin/",
       "title": "أخبار عن Urofollitropin",
-      "count": 26
+      "count": 34
     }
   ],
   "/drugs/ustekinumab/": [
     {
       "url": "/news/ustekinumab/",
       "title": "أخبار عن Ustekinumab",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/psoriasis/",
       "title": "أخبار عن الصدفية (psoriasis)",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/arthritis/",
@@ -5343,7 +5343,7 @@
     {
       "url": "/news/salmonellosis/",
       "title": "أخبار عن السالمونيلا (salmonellosis)",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/vandetanib/": [
@@ -5371,8 +5371,8 @@
     },
     {
       "url": "/news/migraine-disorder/",
-      "title": "أخبار عن الصداع النصفي (migraine disorder)",
-      "count": 35
+      "title": "أخبار عن الشقيقة (migraine disorder)",
+      "count": 46
     }
   ],
   "/drugs/velpatasvir/": [
