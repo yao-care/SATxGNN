@@ -36,6 +36,16 @@ last_modified_at: 2026-12-27
 
 ## أخبار ذات صلة (50)
 
+### [النوم 90 دقيقة إضافية قد يقلل احتمالات ارتفاع ضغط الدم | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMivANBVV95cUxPdWhOY25wQ0UzdGhDTXJ2WGlKOFhpWHNvZmFFYTF4cXBub3lRUUEzWHJEWHltYWxSS2dwZmE0RV9kY2NZdHluYngtRXlwRDVYNzVZbEMyQnREeHNkQ3l2d2diVllvRkpCbVRkaUI5dzREazZUT2RHbnM1dWxCUmZ5b2pBVzl0UVl2enVmd1I0TGh1LWFhWVY0YlZjZlNORDZ0bkFBY0hBby1nS3c4RGFxRF9XQTJlRFZMclJYamdrZEx3VXJjQzU0amV3WnNENlBlNjhpdVBsUFoySWloSHkzNzUyTXJLdTZ1c3NtelZvdGl4YW1wSzMyV1pyZHUxTFU5UDgyVUJMWEltSDExRlEya1BMTE51aTRIRkN3ZUNBcHJQenVDZ3hvcGtQVm00OXFxMmxiSTNuNUIzdGhha2h0SjM3ZjJHVEZoVE1Ic2ZqRy11eVhQaG1ob1VINzM0UjQ0eDZyVkUwMmQ4cWFCRUc2ZmdMOVE2NjhPNFM0V1VSbGxNZDQzSERjdHl6REF6MUZwX3FveGVLUkcycmdtdGxDa1A4TVRZdG9pRWtIVG9DR2dQOWNPQ3pXYUtsbGI?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMivANBVV95cUxPdWhOY25wQ0UzdGhDTXJ2WGlKOFhpWHNvZmFFYTF4cXBub3lRUUEzWHJEWHltYWxSS2dwZmE0RV9kY2NZdHluYngtRXlwRDVYNzVZbEMyQnREeHNkQ3l2d2diVllvRkpCbVRkaUI5dzREazZUT2RHbnM1dWxCUmZ5b2pBVzl0UVl2enVmd1I0TGh1LWFhWVY0YlZjZlNORDZ0bkFBY0hBby1nS3c4RGFxRF9XQTJlRFZMclJYamdrZEx3VXJjQzU0amV3WnNENlBlNjhpdVBsUFoySWloSHkzNzUyTXJLdTZ1c3NtelZvdGl4YW1wSzMyV1pyZHUxTFU5UDgyVUJMWEltSDExRlEya1BMTE51aTRIRkN3ZUNBcHJQenVDZ3hvcGtQVm00OXFxMmxiSTNuNUIzdGhha2h0SjM3ZjJHVEZoVE1Ic2ZqRy11eVhQaG1ob1VINzM0UjQ0eDZyVkUwMmQ4cWFCRUc2ZmdMOVE2NjhPNFM0V1VSbGxNZDQzSERjdHl6REF6MUZwX3FveGVLUkcycmdtdGxDa1A4TVRZdG9pRWtIVG9DR2dQOWNPQ3pXYUtsbGI?oc=5)
+
+---
+
 ### [رئيس مجلس الوزراء بجمهورية مصر العربية الشقيقة يصل إلى البلاد](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcEtqQm9MRGxIenVZVjVwaWRlLU1SMl9VaVg3bzRsd1ZKR1hsaEpFTnRxeWRUQ0xIa09meFhfTENiUTVHbWtuNjd6bm1XWllkN1BCN0JRUXpWU0pqUk5uWFBlWQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">الشقيقة</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
 
 المصدر: [البحر انفو](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvUzFCZll0SUhwaThhMTdyZFpqOTBjblJGZW5HN1dkeW9MUmRJUzJOX2pKSHAwaWxfQjl0N19hRXZqNGJQOXc?oc=5)
-
----
-
-### [تمارين يومية تقلل نوبات الصداع النصفي - الشرق الأوسط](https://news.google.com/rss/articles/CBMiogNBVV95cUxQZmdPVDR5d0IxZ0xuZlZCNDFDYlA0bTdsakRkZlVKOUN6WnFLSzh0M3NiME1Gd1VseFF1c2xVYVcxbWRGX09qbVNxOEk5SEpjZTJfSXRTY3YxR3JRaXI5enhydlM5S3IxejQ2ZmdaUXBxT0FZczJIRUF2bzZjNHVXcDkzcFRwOXBMUkVycDZYTWtIVFRacjFPSVJJTEx1cVd6eFg0VnRmcDNpRGlMcWVKVWR4b0ZYZ3dPWmFVeURrUTNFQi1QXy1jQWJvTGY0WjM5dmRXUUJnekRBemQ4Yjhkd0JsXzIxUV8weFUzYmxsWWZ4NE1yZDJxclBxWHF4WWE1emxoZzk1eWNGajV4ZkFKOUhrTHYxNDVWVlh2U3lERWNEOWEwdUR5SFJkVzcwZUpZUDctNVhMR0VIbXpHZnVxLWRMeXlFTVpxajVsV2h2TjhTZGZnWktnOEVFekJtZHlaS1ptOU8zcDFGNkV4eE0yTktUcEJkSm9IeUg3R1VxUndZVEpJeTZMd2lRRS1RbGRfTU03b05FQWNRdE1SM3NNTnd3?oc=5)
-
-2026-12-06 <span class="news-indication-tag">الصداع النصفي</span>
-
-<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiogNBVV95cUxQZmdPVDR5d0IxZ0xuZlZCNDFDYlA0bTdsakRkZlVKOUN6WnFLSzh0M3NiME1Gd1VseFF1c2xVYVcxbWRGX09qbVNxOEk5SEpjZTJfSXRTY3YxR3JRaXI5enhydlM5S3IxejQ2ZmdaUXBxT0FZczJIRUF2bzZjNHVXcDkzcFRwOXBMUkVycDZYTWtIVFRacjFPSVJJTEx1cVd6eFg0VnRmcDNpRGlMcWVKVWR4b0ZYZ3dPWmFVeURrUTNFQi1QXy1jQWJvTGY0WjM5dmRXUUJnekRBemQ4Yjhkd0JsXzIxUV8weFUzYmxsWWZ4NE1yZDJxclBxWHF4WWE1emxoZzk1eWNGajV4ZkFKOUhrTHYxNDVWVlh2U3lERWNEOWEwdUR5SFJkVzcwZUpZUDctNVhMR0VIbXpHZnVxLWRMeXlFTVpxajVsV2h2TjhTZGZnWktnOEVFekJtZHlaS1ptOU8zcDFGNkV4eE0yTktUcEJkSm9IeUg3R1VxUndZVEpJeTZMd2lRRS1RbGRfTU03b05FQWNRdE1SM3NNTnd3?oc=5)
 
 ---
 

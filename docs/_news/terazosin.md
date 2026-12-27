@@ -44,6 +44,16 @@ last_modified_at: 2026-12-27
 
 ## أخبار ذات صلة (50)
 
+### [النوم 90 دقيقة إضافية قد يقلل احتمالات ارتفاع ضغط الدم | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMivANBVV95cUxPdWhOY25wQ0UzdGhDTXJ2WGlKOFhpWHNvZmFFYTF4cXBub3lRUUEzWHJEWHltYWxSS2dwZmE0RV9kY2NZdHluYngtRXlwRDVYNzVZbEMyQnREeHNkQ3l2d2diVllvRkpCbVRkaUI5dzREazZUT2RHbnM1dWxCUmZ5b2pBVzl0UVl2enVmd1I0TGh1LWFhWVY0YlZjZlNORDZ0bkFBY0hBby1nS3c4RGFxRF9XQTJlRFZMclJYamdrZEx3VXJjQzU0amV3WnNENlBlNjhpdVBsUFoySWloSHkzNzUyTXJLdTZ1c3NtelZvdGl4YW1wSzMyV1pyZHUxTFU5UDgyVUJMWEltSDExRlEya1BMTE51aTRIRkN3ZUNBcHJQenVDZ3hvcGtQVm00OXFxMmxiSTNuNUIzdGhha2h0SjM3ZjJHVEZoVE1Ic2ZqRy11eVhQaG1ob1VINzM0UjQ0eDZyVkUwMmQ4cWFCRUc2ZmdMOVE2NjhPNFM0V1VSbGxNZDQzSERjdHl6REF6MUZwX3FveGVLUkcycmdtdGxDa1A4TVRZdG9pRWtIVG9DR2dQOWNPQ3pXYUtsbGI?oc=5)
+
+2026-12-27 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMivANBVV95cUxPdWhOY25wQ0UzdGhDTXJ2WGlKOFhpWHNvZmFFYTF4cXBub3lRUUEzWHJEWHltYWxSS2dwZmE0RV9kY2NZdHluYngtRXlwRDVYNzVZbEMyQnREeHNkQ3l2d2diVllvRkpCbVRkaUI5dzREazZUT2RHbnM1dWxCUmZ5b2pBVzl0UVl2enVmd1I0TGh1LWFhWVY0YlZjZlNORDZ0bkFBY0hBby1nS3c4RGFxRF9XQTJlRFZMclJYamdrZEx3VXJjQzU0amV3WnNENlBlNjhpdVBsUFoySWloSHkzNzUyTXJLdTZ1c3NtelZvdGl4YW1wSzMyV1pyZHUxTFU5UDgyVUJMWEltSDExRlEya1BMTE51aTRIRkN3ZUNBcHJQenVDZ3hvcGtQVm00OXFxMmxiSTNuNUIzdGhha2h0SjM3ZjJHVEZoVE1Ic2ZqRy11eVhQaG1ob1VINzM0UjQ0eDZyVkUwMmQ4cWFCRUc2ZmdMOVE2NjhPNFM0V1VSbGxNZDQzSERjdHl6REF6MUZwX3FveGVLUkcycmdtdGxDa1A4TVRZdG9pRWtIVG9DR2dQOWNPQ3pXYUtsbGI?oc=5)
+
+---
+
 ### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
 
 2026-12-26 <span class="news-indication-tag">الصلع</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5)
-
----
-
-### [الممثلة المصرية نور الغندور تحلق شعرها بالكامل بسبب إصابتها بمرض الثعلبة](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zV19zOUZBcmhETGdKNlhzcmo3cjRNaWVkOFhCbUhPTS12bDFIWnp0MTR4SDFYVWxwQ2FLN2NvZzhHd0d0X2R5QUo1bmcxdGlGeHFHLVlEcTNKRWRlUXfSAWNBVV95cUxORUY0Q214STlaclZNZ0d0TXNzRWpRcWtlTkw4SnBTa0lSc19iMnhRS1B1NjY4WjZiRGxUc3l3cDNVMzJkellIbTlrM3V2ZGtQWFZYS1BEOXBIRjZqU0pnSXY1bkU?oc=5)
-
-2026-12-17 <span class="news-indication-tag">الثعلبة</span>
-
-<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zV19zOUZBcmhETGdKNlhzcmo3cjRNaWVkOFhCbUhPTS12bDFIWnp0MTR4SDFYVWxwQ2FLN2NvZzhHd0d0X2R5QUo1bmcxdGlGeHFHLVlEcTNKRWRlUXfSAWNBVV95cUxORUY0Q214STlaclZNZ0d0TXNzRWpRcWtlTkw4SnBTa0lSc19iMnhRS1B1NjY4WjZiRGxUc3l3cDNVMzJkellIbTlrM3V2ZGtQWFZYS1BEOXBIRjZqU0pnSXY1bkU?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن تعاطي المخدرات (substance abuse/dependence)"
+title: "أخبار عن إدمان المخدرات (substance abuse/dependence)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تعاطي المخدرات (substance abuse/dependence). 10 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن إدمان المخدرات (substance abuse/dependence). 11 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-27
 ---
 
-# أخبار عن تعاطي المخدرات (substance abuse/dependence)
+# أخبار عن إدمان المخدرات (substance abuse/dependence)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ تعاطي المخدرات (substance abuse/dependence)؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>تعاطي المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ إدمان المخدرات (substance abuse/dependence)؟">
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>إدمان المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «تعاطي المخدرات» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «إدمان المخدرات» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (11)
+
+### [تحسين فعالية التنسيق في علاج إدمان المخدرات في مراكز الاحتجاز.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczk4ejNuZzVRdF8zZFBsRUh2aExJQWJobzdIVWRTaWJ3NGt6U1oxQXd0YTVqampnLXJKUjF5Z0pacmhCZHVBalF5cFFxVnAybVJqUHNXRktpN1N0TzBUbWtKcG04UEtpbnRtSnBqYUpHVUdxWE5KQ21nN3B4aGpuQmltbkhHMXJKblhRdXJRQXFfaDNkN1lVakw2dVR4RkdzNXJ5a1l4TkpUVU0?oc=5)
+
+2026-12-22
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczk4ejNuZzVRdF8zZFBsRUh2aExJQWJobzdIVWRTaWJ3NGt6U1oxQXd0YTVqampnLXJKUjF5Z0pacmhCZHVBalF5cFFxVnAybVJqUHNXRktpN1N0TzBUbWtKcG04UEtpbnRtSnBqYUpHVUdxWE5KQ21nN3B4aGpuQmltbkhHMXJKblhRdXJRQXFfaDNkN1lVakw2dVR4RkdzNXJ5a1l4TkpUVU0?oc=5)
+
+---
 
 ### [صندوق مكافحة الإدمان ينفذ أكبر برنامج وقائي لرفع وعي طلاب المدارس بخطورة تعاطي المخدرات - بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE9Nb3FWdTgtdEUxd184Rk56NXU1T2Z4SThKbndXSm54cloxdHhnLV9wMlg2bXY3UzN3ay1sMnF1Z1o?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Thiopental؟">
-يوجد حاليًا <strong>44 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>45 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (44)
+## أخبار ذات صلة (45)
 
 ### [رئيس مجلس الوزراء بجمهورية مصر العربية الشقيقة يصل إلى البلاد](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcEtqQm9MRGxIenVZVjVwaWRlLU1SMl9VaVg3bzRsd1ZKR1hsaEpFTnRxeWRUQ0xIa09meFhfTENiUTVHbWtuNjd6bm1XWllkN1BCN0JRUXpWU0pqUk5uWFBlWQ?oc=5)
 
@@ -179,6 +179,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMizwNBVV95cUxNMmRMbE1nb0I1R1JsNXlqcVV3QXhjVy0wb05JU2poeW02eUV3UVNIaC1mblR6Mzc2cFFIT1ozU04xZjYwbEc5NFJfVXdiUVdiNjFtSjc3S3FuOEpxYWZ5TjRIUGhPMUxNdmNLN2JHenBIdzNVdGV3Z3MwMHR3RVhIY0I5ZHZPMVl4bHVMUTJfMkh1anZfeWVVR2tCQzRrY0FTdnQzTllUS2Fob0dtNnd3YTh5dHhvR1kydTVaYkEydnBBZUc0bW9tT1dLcTJpTmRnc2R6NktwQVN2czl6a1ROdDZOekdnb190V1RtTlZFY1ZaRUoxbE9CZG9UOU1aR0tCQWZ1NDJzVnJQSjFVcS0zd1F4UmZLQmVpNExYWERCdHFzMy1PNTNXaGYzQVVOd0JKSkt0V2dlbWwybUlKOVpYRkxyM3dsbUpvZnVCbUZtOFJMLTdTMmIxSmg5bHNsZS1WZ0VOWlFCbXZQX2ZwcWhCeVJuaWxhU1JZalNmYTRtLTNQeTJvMHFyZ3ZTNWplWjVsSHJYajdKUG1Ea1NSMmtIaVp4M0g2UWZjYlRCRTJEQ1FhUDVwQ3RDazlGdXFCY3o2YXRWN2M0SVh3RFVINHk40gHKA0FVX3lxTFB1UThCek1HdXNXWENnbFNUX25UQ0dkcUVSUktaSzVLUnJ5R1VvWVhnRkoxNDNlNkwxTlNDdjVtazlSRjJrU0dIMHNMQmFWQlpwWVROS3NaWFdoQndrWWdNVmVfdUxZSkZmS0tKdW1xVlN6dEpTWnhaU0JDNWJwSWw1bmNsdXRiQl91SXhhZTY3ZnZQVllUU0tuMTRIbnloMUVmcEdXSGVqM0hlSkxvVFlLSzR3ZmhFaVZiaGNybmhnbDkxUFN3ZXJaMWRQdDdKcWZEQjNseDlscjh3RF85cWx4NWRKQlpSRGxMaWVMLXplQUlUVXZ5eE5jWnFfN1RqWm1FZ3RObzRIeHRGWENxOEdjMGh5NVNaODFQNTJvX3RuYks0NXRfalJDa19DV2lsekhDd0lzV2MxOWgzTGZOYS1xV0wwalE0OUNFeFdJZnFFeXBfWFU2d2tKaEgxck9NM0YzVEZLR1NEeXd3ZUJlVGh2N2kyNFBNQkthX3hxTGYwN19ycHhVOEZKTkFnRTJ0eXVETVNqdEZtRkhrZ3lWUmNhbDRKR3I2WVc3THRzaVdacndEc2FWQU9QcE1FbTFlVjhCN3Faa1RVR2dB?oc=5)
+
+---
+
+### [تحسين فعالية التنسيق في علاج إدمان المخدرات في مراكز الاحتجاز.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczk4ejNuZzVRdF8zZFBsRUh2aExJQWJobzdIVWRTaWJ3NGt6U1oxQXd0YTVqampnLXJKUjF5Z0pacmhCZHVBalF5cFFxVnAybVJqUHNXRktpN1N0TzBUbWtKcG04UEtpbnRtSnBqYUpHVUdxWE5KQ21nN3B4aGpuQmltbkhHMXJKblhRdXJRQXFfaDNkN1lVakw2dVR4RkdzNXJ5a1l4TkpUVU0?oc=5)
+
+2026-12-22 <span class="news-indication-tag">إدمان المخدرات</span>
+
+<span class="news-basis">الصلة: “إدمان المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczk4ejNuZzVRdF8zZFBsRUh2aExJQWJobzdIVWRTaWJ3NGt6U1oxQXd0YTVqampnLXJKUjF5Z0pacmhCZHVBalF5cFFxVnAybVJqUHNXRktpN1N0TzBUbWtKcG04UEtpbnRtSnBqYUpHVUdxWE5KQ21nN3B4aGpuQmltbkhHMXJKblhRdXJRQXFfaDNkN1lVakw2dVR4RkdzNXJ5a1l4TkpUVU0?oc=5)
 
 ---
 

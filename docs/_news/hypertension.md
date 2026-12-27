@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن ارتفاع ضغط الدم (hypertension)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن ارتفاع ضغط الدم (hypertension). 9 خبرًا، 14 من الأدوية ذات الصلة."
+description: "أخبار صحية عن ارتفاع ضغط الدم (hypertension). 10 خبرًا، 14 من الأدوية ذات الصلة."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ ارتفاع ضغط الدم (hypertension)؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>ارتفاع ضغط الدم (hypertension)</strong> و14 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>ارتفاع ضغط الدم (hypertension)</strong> و14 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (10)
+
+### [النوم 90 دقيقة إضافية قد يقلل احتمالات ارتفاع ضغط الدم | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMivANBVV95cUxPdWhOY25wQ0UzdGhDTXJ2WGlKOFhpWHNvZmFFYTF4cXBub3lRUUEzWHJEWHltYWxSS2dwZmE0RV9kY2NZdHluYngtRXlwRDVYNzVZbEMyQnREeHNkQ3l2d2diVllvRkpCbVRkaUI5dzREazZUT2RHbnM1dWxCUmZ5b2pBVzl0UVl2enVmd1I0TGh1LWFhWVY0YlZjZlNORDZ0bkFBY0hBby1nS3c4RGFxRF9XQTJlRFZMclJYamdrZEx3VXJjQzU0amV3WnNENlBlNjhpdVBsUFoySWloSHkzNzUyTXJLdTZ1c3NtelZvdGl4YW1wSzMyV1pyZHUxTFU5UDgyVUJMWEltSDExRlEya1BMTE51aTRIRkN3ZUNBcHJQenVDZ3hvcGtQVm00OXFxMmxiSTNuNUIzdGhha2h0SjM3ZjJHVEZoVE1Ic2ZqRy11eVhQaG1ob1VINzM0UjQ0eDZyVkUwMmQ4cWFCRUc2ZmdMOVE2NjhPNFM0V1VSbGxNZDQzSERjdHl6REF6MUZwX3FveGVLUkcycmdtdGxDa1A4TVRZdG9pRWtIVG9DR2dQOWNPQ3pXYUtsbGI?oc=5)
+
+2026-12-27
+
+المصدر: [وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMivANBVV95cUxPdWhOY25wQ0UzdGhDTXJ2WGlKOFhpWHNvZmFFYTF4cXBub3lRUUEzWHJEWHltYWxSS2dwZmE0RV9kY2NZdHluYngtRXlwRDVYNzVZbEMyQnREeHNkQ3l2d2diVllvRkpCbVRkaUI5dzREazZUT2RHbnM1dWxCUmZ5b2pBVzl0UVl2enVmd1I0TGh1LWFhWVY0YlZjZlNORDZ0bkFBY0hBby1nS3c4RGFxRF9XQTJlRFZMclJYamdrZEx3VXJjQzU0amV3WnNENlBlNjhpdVBsUFoySWloSHkzNzUyTXJLdTZ1c3NtelZvdGl4YW1wSzMyV1pyZHUxTFU5UDgyVUJMWEltSDExRlEya1BMTE51aTRIRkN3ZUNBcHJQenVDZ3hvcGtQVm00OXFxMmxiSTNuNUIzdGhha2h0SjM3ZjJHVEZoVE1Ic2ZqRy11eVhQaG1ob1VINzM0UjQ0eDZyVkUwMmQ4cWFCRUc2ZmdMOVE2NjhPNFM0V1VSbGxNZDQzSERjdHl6REF6MUZwX3FveGVLUkcycmdtdGxDa1A4TVRZdG9pRWtIVG9DR2dQOWNPQ3pXYUtsbGI?oc=5)
+
+---
 
 ### ["الصحة ووقاية المجتمع" تفحص 140 ألف شخص ضمن حملة الكشف المبكر عن ارتفاع ضغط الدم](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQNFczRFp1OXM1R1dQRVZHUXRHaWZ1XzBXTGlSN1pGVWVtYkpzM0RlMU5kTUxWTzRrdWpaV2xGSmlFbUlNLWNSQnFRVDJRenBxTC1iOVM5NG8wcXNPYWI4cDdVdWgzcUhhdVVsZl9HRkZPQldWdWJ2aVgxaGx1dXV2bDJTTHlSYi12ZHpiZ2dXSTFFR2JvTWdTZV9Ga2hpaXctblVQQlZSQWNheEtwVVhQVXJzM2xQbDhURXZidC1VeEdJcFFuSzh3OW5td0xnZlB3MVRhd2FsWXJVSldBSWxLc2Z1c3A4VWpoaFFKWHpTTVVUbktNa2dVWVJ4RW8wUVFRazUtVGYtd2thREJma1Bnbkk1MmhmZGFoVXNyanhsRzNINGhNMDE1MlhhSlNwX3U1dHYzVlJISVFONUJlRUJYLThuMFZFR0tFVnZFTXp5V19uaGNoSnAydUpSX29QOUhKUlVTQzlXcVJnYjAwWjloWXpJb1RoUQ?oc=5)
 

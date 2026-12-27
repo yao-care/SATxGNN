@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية عن أمراض القلب (heart disease). 50 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن أمراض القلب (heart disease)
@@ -33,6 +33,14 @@ last_modified_at: 2026-12-26
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [بأفق علمي دولي.. كلية الطب تحتضن مؤتمر أمراض القلب لدى النساء - شفقنا العربي](https://news.google.com/rss/articles/CBMiSkFVX3lxTE14VnlGYVhnM0pWZnFZMDVfcWMtUjFXQW1KQ3c2OGFGZ3poLVhTTDNHN08zdHNUT0l1bmhPZElHVmRIaFF1OS02QlF3?oc=5)
+
+2026-12-27
+
+المصدر: [شفقنا العربي](https://news.google.com/rss/articles/CBMiSkFVX3lxTE14VnlGYVhnM0pWZnFZMDVfcWMtUjFXQW1KQ3c2OGFGZ3poLVhTTDNHN08zdHNUT0l1bmhPZElHVmRIaFF1OS02QlF3?oc=5)
+
+---
 
 ### [على هامش احتضان تونس المؤتمر الدولي TCT Plus Africa.. أمراض القلب والشرايين السبب الأول للوفيات وذات كلفة علاجية عالية - الصباح نيوز](https://news.google.com/rss/articles/CBMivgNBVV95cUxQaVZoV2tITjU0R1N5cDhqUmxXNlkycDktNmlmTWx4d2VHc1NRbVBkY0FtRGtYTk0zeXdMdHJtSEQxc3J2RHE5ZGVhZ2N2V1NjZzVrUmdpckhWVFJScVFWZ3B5U1hmY2tTemhpeUtKaE9sbFVIZ1Jvd2FETTg2bkp6a3hrT2dfY21zN0NNVUJTUkpQTHNvcFFid296SjEtbmh1ZGhaM0JZck1wMk1QR2tQUnFmZlJ1LW1wRy1UVkpXRDhIS1RhbnNxMERmYlc4UmpVb0YyOUtVNjg5ZUlYUDV3THBmU2U1LV94a1ZaYURTLWFiZVN0MTNGcERwZEZjMzVUNU8yYTlUWVhxTDB6b05uMXFjVUpOVWtOVTU5czJRSEc1RjVQS0R6VjV6SldmZnNUcUVrQ2dONjVVTUxDZEdLM00tU2F2ZXBpQkxKTFRoNGlmeVdRLTI0WGFfUVZZSlptZEt0NDAxY0ZQSEhaTFViVDdZb3JEMmVzc2NTMGVMQlpoRjlSZHB6aDZTa09kWGVkYlEyak5LWlJSSnR1REw3ZzRnNGNvRXRkTHhoMW15eGVyUmV2c2lZR0EzUjJsQQ?oc=5)
 
@@ -423,14 +431,6 @@ last_modified_at: 2026-12-26
 2026-12-09
 
 المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iSFVTRDN4dkJlU2VuektRT3FUTkpHN0tSMkphbS1WYTlxbUFxSzJUOXdsWG9KeDdybWZxZkM2eEczZ3JpQmkxNmd0MDd1bmE5?oc=5)
-
----
-
-### [أمراض القلب غير المشخصة تهدد حياة المصابين بالفصام - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xWGNJVnl2clp6LVo5R2MwTkFlUXdUSjlQTGg0SF9aeS1HbEl3SDFpQlRyVFdVWWxNVUNUUnNydDhVZTNnYmRxR09yNWJkZE5X?oc=5)
-
-2026-12-09
-
-المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xWGNJVnl2clp6LVo5R2MwTkFlUXdUSjlQTGg0SF9aeS1HbEl3SDFpQlRyVFdVWWxNVUNUUnNydDhVZTNnYmRxR09yNWJkZE5X?oc=5)
 
 ---
 
