@@ -163,6 +163,16 @@ last_modified_at: 2026-12-27
 
 ---
 
+### [مخاطر السكري غير المنضبط تهدد خمسة أعضاء حيوية بالتلف الصامت](https://news.google.com/rss/articles/CBMiREFVX3lxTE1xUEdRRDNNckdtaDNLWUtBVDZZV0dxYUFoeUFMNTVIWXowdUQyRHBKYkZEU2pYUk51X0dQM1U1Qm9CTjJ4?oc=5)
+
+2026-12-22 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE1xUEdRRDNNckdtaDNLWUtBVDZZV0dxYUFoeUFMNTVIWXowdUQyRHBKYkZEU2pYUk51X0dQM1U1Qm9CTjJ4?oc=5)
+
+---
+
 ### [لماذا يحتاج كبار السن ومرضى السكري إلى اتخاذ احتياطات خاصة ضد حصى الكلى في الطقس البارد؟](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemFPTlJUdnkxc3NsZFpxbjh1VWJwRF9VVzF5cnkzaGFBSktBZ1M4ZUp6dGk1SmxIUEhRU2s0eUtKdHJmakZ2M1p0U1o1UkVmMlhmb0VFZWtENDZLUHJIanVIcGMxV3hHTjVTelBjSGxqdDVxSXR4b0M4YzBnQzFST3B2SGRyRjg2NHNYR2hmVlQ4UEk2MHJNV2cwOVJhakZHRWhfS2FoV1k?oc=5)
 
 2026-12-22 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">حصى الكلى</span>
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XWTdjN2ZrZmNNbENoNDVmcFp3Y0JIM0RhTFowc3FGbWlNYVhtSUNkaTJRQnF3Rm1QRWFHZ2FNMlA2amd5T3dKS05tSFI?oc=5)
-
----
-
-### [عقار لعلاج السكري يخفض مؤشرات الالتهاب المرتبطة بأمراض القلب خلال أسبوعين - قناة المملكة](https://news.google.com/rss/articles/CBMizARBVV95cUxOSVBDQk5XOHZwczJwdm1FbHl3anplUlRfNlkybW54ejVvQ0xSR0RsXzAxN0wxMlBET0JzM1QwLW1YUk9rQW02Yl8zU2JPRF9kY1MwTURKUGF1UEJJVHNnTTFkZDIxT2RLZkhIS1BVRTNOUm5yTnZITG0xX2lLb3VVa1BDNHlVUDFvdHJMMGxjMVhWdjVCZ1lNQmZmZ0hYeVhWenU5YllZeE5rU0xxdEl5RmFqMXhDMEtNTy1tNjBfbUVROVBNTnR4ZFBxRzR6c1c3d0JlUDNkUW9FWHBXdFBPRC1OX2Z1bnRlNkV5blNtR2tsVFNmTVJfdzJzYWUxblM1ZTRHajVVQVVEV0dQR3RBVk9FY1E2cnprakV1aktRRFJsZGZMVzJsb1lMSjQ1ZzBMNHkyRjZQOHdMYzZJOG1nYTh6VFluZlFQQi1mWEFGOFJJN2djUnhsOEFyWGlGS1l5MG1XdkpqOC1ZTFJRTXZMN015a3pwRjZSZC1yTmV5SjN5YjQyWlZUbklSeS05SVcxdkFBamw0VUU3UzBmcFBDcFhyQWVTemVWeFJ6T0RfNEFzUjNxb1gyVW9jZFBOdjBncF9PdEl1UXplRFRNVVI3OEM3Yk93MUVIdFpZSjQzNkdKS0hOV2R4bU9idGZ1QXZDTUZBQ0ZYYVh6STJtZmJKZlMxZ0duNkRsRkt1SnluNEdUcmZYWTlRN09WZ215QjYwNm5JcnFOSWZsSEk2blI4SW4zZEZGaHNRa3ZOdVFKUHVzd1d3YlpFX2JUNU0?oc=5)
-
-2026-12-14 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [قناة المملكة](https://news.google.com/rss/articles/CBMizARBVV95cUxOSVBDQk5XOHZwczJwdm1FbHl3anplUlRfNlkybW54ejVvQ0xSR0RsXzAxN0wxMlBET0JzM1QwLW1YUk9rQW02Yl8zU2JPRF9kY1MwTURKUGF1UEJJVHNnTTFkZDIxT2RLZkhIS1BVRTNOUm5yTnZITG0xX2lLb3VVa1BDNHlVUDFvdHJMMGxjMVhWdjVCZ1lNQmZmZ0hYeVhWenU5YllZeE5rU0xxdEl5RmFqMXhDMEtNTy1tNjBfbUVROVBNTnR4ZFBxRzR6c1c3d0JlUDNkUW9FWHBXdFBPRC1OX2Z1bnRlNkV5blNtR2tsVFNmTVJfdzJzYWUxblM1ZTRHajVVQVVEV0dQR3RBVk9FY1E2cnprakV1aktRRFJsZGZMVzJsb1lMSjQ1ZzBMNHkyRjZQOHdMYzZJOG1nYTh6VFluZlFQQi1mWEFGOFJJN2djUnhsOEFyWGlGS1l5MG1XdkpqOC1ZTFJRTXZMN015a3pwRjZSZC1yTmV5SjN5YjQyWlZUbklSeS05SVcxdkFBamw0VUU3UzBmcFBDcFhyQWVTemVWeFJ6T0RfNEFzUjNxb1gyVW9jZFBOdjBncF9PdEl1UXplRFRNVVI3OEM3Yk93MUVIdFpZSjQzNkdKS0hOV2R4bU9idGZ1QXZDTUZBQ0ZYYVh6STJtZmJKZlMxZ0duNkRsRkt1SnluNEdUcmZYWTlRN09WZ215QjYwNm5JcnFOSWZsSEk2blI4SW4zZEZGaHNRa3ZOdVFKUHVzd1d3YlpFX2JUNU0?oc=5)
 
 ---
 

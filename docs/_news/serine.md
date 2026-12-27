@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Serine. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/serine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Serine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Serine؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Serine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Serine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/serine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (17)
 
 ### [دعم "رمد إمبابة" بأحدث أجهزة الكشف المبكر عن أمراض الجلوكوما واعتلال الشبكية السكري - بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
 
@@ -209,16 +209,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">الصلة: “المياه الزرقاء” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [alyaum](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FYmhCcmYyX3V2MmtQMFJwZ1I4X0NUS3Nrd3FMeXkwa0ZndU5RaHA0Q0dWRVJyTFNVV0c2VV9xQmVUU2RYbEY3MXlJUXVEZVpIRV840gFTQVVfeXFMTkViaEJyZjJfdXYya1AwUnBnUjhfQ1RLc2t3cUx5eTBrRmd1TlFocDRDR1ZFUnJMU1VXRzZVX3FCZVRTZFhsRjcxeUlRdURlWkhFXzg?oc=5)
-
----
-
-### [تضافر الجهود للحفاظ على المياه الزرقاء لنهر كون داو: من الأسس العلمية إلى العمل العملي.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDlqYm10bzNHaWs2bUt0cXRaYkZQd1hFamtQdi1Mb2pKVGM1MldMTDBVbldaN3BqWXBZZm5JQnIzalN6TDR4Y2E3WFhscFp0UjM2bXAtVGRpazlUUVozMTFsOWpMcG5MbkluVWdXaGNRSDFOQm1ENUlBN0toSlMwX2Z1S2l6X2lLd1JseXlwSTk1VkpPczZmak42TVhfdkdDeWV1ZXhCbmtnUQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">المياه الزرقاء</span>
-
-<span class="news-basis">الصلة: “المياه الزرقاء” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDlqYm10bzNHaWs2bUt0cXRaYkZQd1hFamtQdi1Mb2pKVGM1MldMTDBVbldaN3BqWXBZZm5JQnIzalN6TDR4Y2E3WFhscFp0UjM2bXAtVGRpazlUUVozMTFsOWpMcG5MbkluVWdXaGNRSDFOQm1ENUlBN0toSlMwX2Z1S2l6X2lLd1JseXlwSTk1VkpPczZmak42TVhfdkdDeWV1ZXhCbmtnUQ?oc=5)
 
 ---
 

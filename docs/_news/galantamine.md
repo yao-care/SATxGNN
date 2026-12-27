@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Galantamine. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Galantamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Galantamine؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Galantamine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Galantamine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (10)
+
+### [قد تزيد ضربة الشمس من خطر الإصابة بمرض الزهايمر لدى كبار السن.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdm05Y19yeXI1c1ZSdEFZb2pwWFBRWE9XbnZJSFNrU3ZXdXJuRTVpUDhCeElqXzhDT2g1UHZOQzVzM1MxVTB0ZENjdVF2Ni1mZUhuU05aLVg5QnpUUV9mdVVOOHI2QWR0ZVNrUHEtdmlYRkU1ZDRaOVlRY2ZjTkxxRTVua0NDT3VLbHlLQkpsdGJ5S3M?oc=5)
+
+2026-12-27 <span class="news-indication-tag">الزهايمر</span>
+
+<span class="news-basis">الصلة: “الزهايمر” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdm05Y19yeXI1c1ZSdEFZb2pwWFBRWE9XbnZJSFNrU3ZXdXJuRTVpUDhCeElqXzhDT2g1UHZOQzVzM1MxVTB0ZENjdVF2Ni1mZUhuU05aLVg5QnpUUV9mdVVOOHI2QWR0ZVNrUHEtdmlYRkU1ZDRaOVlRY2ZjTkxxRTVua0NDT3VLbHlLQkpsdGJ5S3M?oc=5)
+
+---
 
 ### [هل يحمي هرمون الإستروجين دماغ المرأة من الخرف؟ دراسة تكشف نتائج لافتة - الشرق الأوسط](https://news.google.com/rss/articles/CBMiwARBVV95cUxPWExYRElJRm9iNko1dmxTM21zcTVXclVPUWhwVUs2NHg1SWFTOGZpb3c1YU1LQXNCZkVUWW8wdmNhNGhXNVlLaV9sazBIdHJTN0ItTmdPNGdfOGxuWmQwbll2cU5HVk5TcGVHcEtKNUpBenhUNThfeFBMb3lZX0hBaHdwZHZOVUs2d2kzRGtTQ1J4d2hDb2lvcEtsQ1pKbmNzWjdjUXNCSUhRb2w0c0g0QW9SUzZZaWNYaU96QUhPczdtQkFFczRqUjdUQjdXZmlmS3c0RW9GTk1GZ25hRmczcjBYTm9sc3NOczl6UVAxbzI3YXprSU9EREVTTWYyaDhzMF9Qbm85LU1Sd181NzdFZjcxYmlEaUMzeUVIWi1DNlBPaGZua3ZNSjk0T0FiTHh2MHIyUTBVa2xPTTROdDRQNXBjUmtzRnFjeDZ6T1owWVVzZ0VjcFlPeExBUnVUeDR5QnRKVjQzRWZZMm5nbWJBNlNnV3pJVjFKVTdEdE9jVmtWUXB4SW9iNXl4WGdqVFYxclEzQ2JXemE3Y2t6bFBhQ3hGRjFNc1psQlFINEZHZ2pQNUozY21qVVpobDQ1RzVhaG1pOFB1d0VodUZ1QWlwZ3VaQzd4MHl4QmZwbE85V05fcUtGZWppNW5VZ3ZyakdEMDFudEs4U0E1MGI0VU1jSmt2ei1QcHdkcExIXzJWMlhJX0hhRnc4azFkRnQzRDFYV2FWMjVidUQ4cnZ2eHVFeDg4cXJUUl80anVNX2ZaTXk?oc=5)
 

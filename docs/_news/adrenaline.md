@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Adrenaline. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/adrenaline/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Adrenaline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Adrenaline؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Adrenaline</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Adrenaline</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ last_modified_at: 2026-12-23
 <p><a href="{{ '/drugs/adrenaline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (19)
+
+### [دراسة تربط مسكنات الألم بمضاعفات تنفسية لدى مرضى الانسداد الرئوي - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1tY2lmYWpKOHdJdkpjUFZfQkkzakNROE5LYlNvZmN6a3pwOXhnY0Vpbk0tTEE5MWFZTldVd2MwcDYxTEtHQXZz?oc=5)
+
+2026-12-25 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «مرض الرئة الانسدادي (obstructive lung disease)» (L1)</span>
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1tY2lmYWpKOHdJdkpjUFZfQkkzakNROE5LYlNvZmN6a3pwOXhnY0Vpbk0tTEE5MWFZTldVd2MwcDYxTEtHQXZz?oc=5)
+
+---
 
 ### [دراسة: الضحك أفضل علاج لمرض الانسداد الرئوي المزمن - الشرق الأوسط](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5)
 

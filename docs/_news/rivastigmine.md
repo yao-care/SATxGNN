@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Rivastigmine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن Rivastigmine
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-26
 </div>
 
 ## أخبار ذات صلة (24)
+
+### [قد تزيد ضربة الشمس من خطر الإصابة بمرض الزهايمر لدى كبار السن.](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdm05Y19yeXI1c1ZSdEFZb2pwWFBRWE9XbnZJSFNrU3ZXdXJuRTVpUDhCeElqXzhDT2g1UHZOQzVzM1MxVTB0ZENjdVF2Ni1mZUhuU05aLVg5QnpUUV9mdVVOOHI2QWR0ZVNrUHEtdmlYRkU1ZDRaOVlRY2ZjTkxxRTVua0NDT3VLbHlLQkpsdGJ5S3M?oc=5)
+
+2026-12-27 <span class="news-indication-tag">الزهايمر</span>
+
+<span class="news-basis">الصلة: “الزهايمر” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdm05Y19yeXI1c1ZSdEFZb2pwWFBRWE9XbnZJSFNrU3ZXdXJuRTVpUDhCeElqXzhDT2g1UHZOQzVzM1MxVTB0ZENjdVF2Ni1mZUhuU05aLVg5QnpUUV9mdVVOOHI2QWR0ZVNrUHEtdmlYRkU1ZDRaOVlRY2ZjTkxxRTVua0NDT3VLbHlLQkpsdGJ5S3M?oc=5)
+
+---
 
 ### [دعم "رمد إمبابة" بأحدث أجهزة الكشف المبكر عن أمراض الجلوكوما واعتلال الشبكية السكري - بوابة الجمهورية](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvdDdNVnVMckdQTUowbVZnb1kxVUVIY0ZKdU9hOWp0STA5LTF5Vm5BM040VXBldl9EbjloYWNiSGpmQU0yeGNaOXhKMjByVGc?oc=5)
 
@@ -262,16 +272,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
 
 المصدر: [alyaum](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5FYmhCcmYyX3V2MmtQMFJwZ1I4X0NUS3Nrd3FMeXkwa0ZndU5RaHA0Q0dWRVJyTFNVV0c2VV9xQmVUU2RYbEY3MXlJUXVEZVpIRV840gFTQVVfeXFMTkViaEJyZjJfdXYya1AwUnBnUjhfQ1RLc2t3cUx5eTBrRmd1TlFocDRDR1ZFUnJMU1VXRzZVX3FCZVRTZFhsRjcxeUlRdURlWkhFXzg?oc=5)
-
----
-
-### [تضافر الجهود للحفاظ على المياه الزرقاء لنهر كون داو: من الأسس العلمية إلى العمل العملي.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDlqYm10bzNHaWs2bUt0cXRaYkZQd1hFamtQdi1Mb2pKVGM1MldMTDBVbldaN3BqWXBZZm5JQnIzalN6TDR4Y2E3WFhscFp0UjM2bXAtVGRpazlUUVozMTFsOWpMcG5MbkluVWdXaGNRSDFOQm1ENUlBN0toSlMwX2Z1S2l6X2lLd1JseXlwSTk1VkpPczZmak42TVhfdkdDeWV1ZXhCbmtnUQ?oc=5)
-
-2026-11-27 <span class="news-indication-tag">المياه الزرقاء</span>
-
-<span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
-
-المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdDlqYm10bzNHaWs2bUt0cXRaYkZQd1hFamtQdi1Mb2pKVGM1MldMTDBVbldaN3BqWXBZZm5JQnIzalN6TDR4Y2E3WFhscFp0UjM2bXAtVGRpazlUUVozMTFsOWpMcG5MbkluVWdXaGNRSDFOQm1ENUlBN0toSlMwX2Z1S2l6X2lLd1JseXlwSTk1VkpPczZmak42TVhfdkdDeWV1ZXhCbmtnUQ?oc=5)
 
 ---
 

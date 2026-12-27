@@ -40,6 +40,16 @@ last_modified_at: 2026-12-27
 
 ## أخبار ذات صلة (50)
 
+### [اختراق علاجي محتمل في سرطان نخاع العظم](https://news.google.com/rss/articles/CBMixAJBVV95cUxPaXlOT1QzaGJOSmJGOGNPdFJDSXpqRkZVWDFJSEJLWTJMV2Vvc0tUOVR6V1I4T3ZlWWd6MDhaclNrc3lBT1NnQTVpWjl5NGNBTTktWXJjTmdNSDlKeEVrNFFXVDVEZ2JhNXpIamdsMmphWG12Qnh5TFdrUS0tYjI2LWt6S2JjU2pWNnI3a29uTkwxay0zTWk3TURMN0ZzOXkyd2pMOUVWTTAyMWdvVnZuX1J0Rkc3bXV4NDNTOU04M1Z1d1dqaVVmRVFMWmhfazh6VDFnT3VzYkFQaE5TWmFxNW9DRVNxekxCUWFjV1VoMEh2WUlEOVdIRi0ta1JTbERVTUNWbVZuOUZBUlN1NmRMTEU2ZUpoTUctbEF6eTZBam1mUjUzTGM2LVh2UXZDX191X0UtTm50TndwY0dOUnpTQnBjaE0?oc=5)
+
+2026-12-27 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [Elfann](https://news.google.com/rss/articles/CBMixAJBVV95cUxPaXlOT1QzaGJOSmJGOGNPdFJDSXpqRkZVWDFJSEJLWTJMV2Vvc0tUOVR6V1I4T3ZlWWd6MDhaclNrc3lBT1NnQTVpWjl5NGNBTTktWXJjTmdNSDlKeEVrNFFXVDVEZ2JhNXpIamdsMmphWG12Qnh5TFdrUS0tYjI2LWt6S2JjU2pWNnI3a29uTkwxay0zTWk3TURMN0ZzOXkyd2pMOUVWTTAyMWdvVnZuX1J0Rkc3bXV4NDNTOU04M1Z1d1dqaVVmRVFMWmhfazh6VDFnT3VzYkFQaE5TWmFxNW9DRVNxekxCUWFjV1VoMEh2WUlEOVdIRi0ta1JTbERVTUNWbVZuOUZBUlN1NmRMTEU2ZUpoTUctbEF6eTZBam1mUjUzTGM2LVh2UXZDX191X0UtTm50TndwY0dOUnpTQnBjaE0?oc=5)
+
+---
+
 ### [عبوات الطعام البلاستيكية قد تسهم في نمو أورام القولون والمستقيم - الشرق الأوسط](https://news.google.com/rss/articles/CBMingRBVV95cUxNZVh0Z0NwUjU0M0FjVzQ4c3dQZEp3NGpFZndNNzR5ZjBTcmVTTHJmeV9PbEo5QlBzdHlLNkdCczNKU1JtRXpjQ29TNHItcTB4Qy1HS2VTU1pUYkh1Rk9mNklsNFFjeDhpMVo4MVlXYzc1c040VFNaRTBIYkR5LWtmTVhxU0dEZWJtM2RNNnVwZkVIbjF3WHZRNkozSDhWTERKMHZfVTNEenlqRlc4N3dBQktaVlZibGdzUm9WcjJaaDNTRVN0MGtNSHl2RUk5SXM2R0xWQXNIV0dMeGJYekQ5RG1wamd1OXM5QWNiUUstMGU4ZmdNTmJFRDQ0TVJ3UlEyNzdfb1ktRzlhcGNrMk02VXk2YUI1UlM3XzJzRGlqUXdXaVpaSy1Nb1RwNkFabmFjbFNBRG1lU0VSRFAxM2pXaEpWUzlBRjhiZGpEZGgzYkY3VUY3ajk2TFBLOHFZUEdRS1lhVWFrWk44RTBwOWEwRWZscndXaXdXTXpsV0N6RmQ4dzBtRGdRUFhRUHdSSExrdjkxak1PSm9WVjJ6dUNWUnhQMk8yYjV3dEJnQVNqLWNRRXlCaXlpLVdIQ0pvRzBXdmM1Z0c3NDVIVDBwZXZkbm9scmtpS25MTHN1NVl5UXpvR09qclR4WkdpcTNFTW5JNDIxeXhYbUdVYUFVLVlYdzNJV09jQ3ZnSGpRVzhCM0VNUHpJT3RtdkJTVVF4QQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">أورام</span>
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZU052S3l6eUNuQmUzajB6MW5IMmFmV1FGX0phLVhLbnJ5aThzRUxnMWtqcVp1MjZSYVA4X2xseHkyb1Y3?oc=5)
-
----
-
-### [ذكاء اصطناعي يحقق حساسية 90.8% في تشخيص نادر سرطان الكلى](https://news.google.com/rss/articles/CBMiREFVX3lxTE1sdEsweXIwNFBGVXFJRDUydS1mdDVncXBfUXhnc3RxTU1NWVlPSkFTa3RSVnluSzM3SzlOOU5wd3cxQjZL?oc=5)
-
-2026-12-20 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE1sdEsweXIwNFBGVXFJRDUydS1mdDVncXBfUXhnc3RxTU1NWVlPSkFTa3RSVnluSzM3SzlOOU5wd3cxQjZL?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الانسداد الرئوي (obstructive lung disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الانسداد الرئوي (obstructive lung disease). 18 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الانسداد الرئوي (obstructive lung disease). 19 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # أخبار عن الانسداد الرئوي (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الانسداد الرئوي (obstructive lung disease)؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>الانسداد الرئوي (obstructive lung disease)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>الانسداد الرئوي (obstructive lung disease)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (19)
+
+### [دراسة تربط مسكنات الألم بمضاعفات تنفسية لدى مرضى الانسداد الرئوي - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1tY2lmYWpKOHdJdkpjUFZfQkkzakNROE5LYlNvZmN6a3pwOXhnY0Vpbk0tTEE5MWFZTldVd2MwcDYxTEtHQXZz?oc=5)
+
+2026-12-25
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1tY2lmYWpKOHdJdkpjUFZfQkkzakNROE5LYlNvZmN6a3pwOXhnY0Vpbk0tTEE5MWFZTldVd2MwcDYxTEtHQXZz?oc=5)
+
+---
 
 ### [دراسة: الضحك أفضل علاج لمرض الانسداد الرئوي المزمن - الشرق الأوسط](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLVJ1RmtIcVB0QnZHYmJVUk8tVnJMbC1zN0lnSFBhMVJuT0VSLW1wY0VJVHRCb0hBbkhTdmg0MXRhMDI2TXd4WkJSWHFTZ2lVUWtkNG5wZEgzQVlScV9zNVFTR1ZOOW9jWVNwYm9OY0R5MU8zWHFhbjE2MWlhUXk2LXBTQ0ZzQjZTcjhybmE2bTVnZ0pFNlY4VFJBT09zQ1FJdjVWLW5YRTJRVm1VVy1VbTYyd0hFZnNaNFNkN0U3Ml9LZHRoaV9mSVFFS2lCV1lEM3dKOGRBaGp0YW5JQkVMZGxzVDNJZTZjeXV2UVRPeWdNTWRoWTB3ekZFVW9SUHFtX1YwVWZkOWhMb2RJWlVheElPcXdnRUJVZG9GeG8xTEtIdm8zay1QYlo3bTdmOHBWMVp6Z3huY0JpOGhocHdGNkFXOWhUNnJyUmlieHJOVzM4cklmaGtVOTk4SHpVSmFWWllxdF9JTXlvTkVwSFd6eVFQZ0dmVWhvTGVCMEJFYlk3N203QVdHX21fcVAyaTU0UGZzS1dEM0Rxa1Y0alROTG54T3RIcHFYVmNhZTBGbVlRTjJDeFc3ZWFxYw?oc=5)
 
