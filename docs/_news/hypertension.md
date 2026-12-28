@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن ارتفاع ضغط الدم (hypertension)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن ارتفاع ضغط الدم (hypertension). 10 خبرًا، 14 من الأدوية ذات الصلة."
+description: "أخبار صحية عن ارتفاع ضغط الدم (hypertension). 11 خبرًا، 14 من الأدوية ذات الصلة."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-28
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ ارتفاع ضغط الدم (hypertension)؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>ارتفاع ضغط الدم (hypertension)</strong> و14 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>ارتفاع ضغط الدم (hypertension)</strong> و14 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -42,13 +42,21 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (11)
 
 ### [النوم 90 دقيقة إضافية قد يقلل احتمالات ارتفاع ضغط الدم | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMivANBVV95cUxPdWhOY25wQ0UzdGhDTXJ2WGlKOFhpWHNvZmFFYTF4cXBub3lRUUEzWHJEWHltYWxSS2dwZmE0RV9kY2NZdHluYngtRXlwRDVYNzVZbEMyQnREeHNkQ3l2d2diVllvRkpCbVRkaUI5dzREazZUT2RHbnM1dWxCUmZ5b2pBVzl0UVl2enVmd1I0TGh1LWFhWVY0YlZjZlNORDZ0bkFBY0hBby1nS3c4RGFxRF9XQTJlRFZMclJYamdrZEx3VXJjQzU0amV3WnNENlBlNjhpdVBsUFoySWloSHkzNzUyTXJLdTZ1c3NtelZvdGl4YW1wSzMyV1pyZHUxTFU5UDgyVUJMWEltSDExRlEya1BMTE51aTRIRkN3ZUNBcHJQenVDZ3hvcGtQVm00OXFxMmxiSTNuNUIzdGhha2h0SjM3ZjJHVEZoVE1Ic2ZqRy11eVhQaG1ob1VINzM0UjQ0eDZyVkUwMmQ4cWFCRUc2ZmdMOVE2NjhPNFM0V1VSbGxNZDQzSERjdHl6REF6MUZwX3FveGVLUkcycmdtdGxDa1A4TVRZdG9pRWtIVG9DR2dQOWNPQ3pXYUtsbGI?oc=5)
 
 2026-12-27
 
 المصدر: [وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMivANBVV95cUxPdWhOY25wQ0UzdGhDTXJ2WGlKOFhpWHNvZmFFYTF4cXBub3lRUUEzWHJEWHltYWxSS2dwZmE0RV9kY2NZdHluYngtRXlwRDVYNzVZbEMyQnREeHNkQ3l2d2diVllvRkpCbVRkaUI5dzREazZUT2RHbnM1dWxCUmZ5b2pBVzl0UVl2enVmd1I0TGh1LWFhWVY0YlZjZlNORDZ0bkFBY0hBby1nS3c4RGFxRF9XQTJlRFZMclJYamdrZEx3VXJjQzU0amV3WnNENlBlNjhpdVBsUFoySWloSHkzNzUyTXJLdTZ1c3NtelZvdGl4YW1wSzMyV1pyZHUxTFU5UDgyVUJMWEltSDExRlEya1BMTE51aTRIRkN3ZUNBcHJQenVDZ3hvcGtQVm00OXFxMmxiSTNuNUIzdGhha2h0SjM3ZjJHVEZoVE1Ic2ZqRy11eVhQaG1ob1VINzM0UjQ0eDZyVkUwMmQ4cWFCRUc2ZmdMOVE2NjhPNFM0V1VSbGxNZDQzSERjdHl6REF6MUZwX3FveGVLUkcycmdtdGxDa1A4TVRZdG9pRWtIVG9DR2dQOWNPQ3pXYUtsbGI?oc=5)
+
+---
+
+### [دراسة أمريكية تكشف نهجا جديدا لمواجهة ارتفاع ضغط الدم.. الغذاء الصحي والإرشاد الغذائي في المقدمة](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oUFlhYm5Ka0pVa1hadlgwTmFBZ0toRTd4VkFYdWJZQ3BfakEtUnUwLWsxbVZhbENQa3FXWUNMckp3NjhyVi1YYzNR?oc=5)
+
+2026-12-25
+
+المصدر: [خليجيون](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oUFlhYm5Ka0pVa1hadlgwTmFBZ0toRTd4VkFYdWJZQ3BfakEtUnUwLWsxbVZhbENQa3FXWUNMckp3NjhyVi1YYzNR?oc=5)
 
 ---
 

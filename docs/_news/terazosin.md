@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Terazosin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # أخبار عن Terazosin
@@ -141,6 +141,16 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [صحيفة الوطن](https://news.google.com/rss/articles/CBMiggVBVV95cUxPSGV6NUMwdmVibmxNZTc1ckpUUEo2WlhoT2gwWEUySWVPQmM5Sk5wc0tLTXc3STQtNV9kWXg5ekZaamlfWXg3ek1xaFVLZXU3N2dPcTltLTM5NnBBOHJTTXJTbjZDYU1iMnpEMTdPeEtsU1VDOWFPTWJicnkxX19pY1FJTUpXVGpROW9xTHVsSktvWFhITFJ0dWJBSUw0V0dMaTZLOGM2YlhRS0lWa2lfazBMUmJmSGxHVGJqaVVtNXhBNFFVdnlGM01mWVNtR3piMWlacC02Uk1ZbFg4S0l0b08zY1VXb3R5MXQ4MG5fREVWa2xlbmozMnlGSV9laWhWa2RMek5ET3RURTJjOEtZaS1xMzdMNl9yM2JRaWlLOExQU2VrYkhTdURJV3hCMFFRSXRwcmdmZUVOX3VHVTZPeDYzcFVnYUZBa01oUTBEZ2lJeEdQOGFpNkhDWDlJTS1XeWJNQUtiTWFCcEpyamhBbFJrMEdpY0FpU0xRNHdEV0t3NTdraVNmNDhudWxEaUZDSnRLdkZtbDFaeUNIa29nTHRUTk1vc3cwSEZRbC11MDlnNUpxYXVRU2JSeEowV0JuempXb3RMTlE3NUR3eFFWajh4QXRYUjZmZDZTMmFMU1ByUHR1cW1ra3A1MUx2SzZRbm80QzkxOHNqZkxvS0dZWEE3Z3V3aVB0eGN5Ynp3TjZ2UURFRktEMy1LVGt6Q2pqSVViLV8xNlRoTmhxR1k4VjQ0NERPLTJEWmdHMzY0bUszMjNrQmctMzQ1NEp3SDNpRTB4ZUhMUTRELWJmeGhhTnY4SXhtZExTalhwTnY5MFhwWXlYazJWRlF5eEIyLXh5QVHSAVRBVV95cUxOak1YUUs2UHVJYmlaMVZxVEtIYThIVm13bmxVRG5IQ3ZhRmdKcmZ0cXY1U3NzN3ZlRXJPNzJVWnA1ZFBtdHJBam81TmRRSTdrTkRNSXI?oc=5)
+
+---
+
+### [دراسة أمريكية تكشف نهجا جديدا لمواجهة ارتفاع ضغط الدم.. الغذاء الصحي والإرشاد الغذائي في المقدمة](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oUFlhYm5Ka0pVa1hadlgwTmFBZ0toRTd4VkFYdWJZQ3BfakEtUnUwLWsxbVZhbENQa3FXWUNMckp3NjhyVi1YYzNR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [خليجيون](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oUFlhYm5Ka0pVa1hadlgwTmFBZ0toRTd4VkFYdWJZQ3BfakEtUnUwLWsxbVZhbENQa3FXWUNMckp3NjhyVi1YYzNR?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “ضغط الدم المرتفع” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE9vd3l5MUxTSnF4VDJhcVJDOXlOT21zQThoWXdDdmdiS3FIMW1Xc3FvZi1aTHEtRFBCU1h0TTV5U3F3UU15dms4?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RZnNGV2pnY2Y1WWtGejlpQTBUd0VoNUZPb01OaFpiNVlxOE1tMU1VQUxNLTFBUnhPeGJZ?oc=5)
-
----
-
-### [نتائج واعدة لنمو الشعر لدى 80% من الرجال.. حبوب يومية جديدة لعلاج تساقط الشعر - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">تساقط الشعر</span>
-
-<span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5)
 
 ---
 

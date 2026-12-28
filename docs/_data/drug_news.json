@@ -292,17 +292,17 @@
     {
       "url": "/news/amlodipine/",
       "title": "أخبار عن Amlodipine",
-      "count": 21
+      "count": 22
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
+      "count": 11
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "أخبار عن نزيف المخ (intracerebral hemorrhage)",
       "count": 11
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
     }
   ],
   "/drugs/amodiaquine/": [
@@ -870,12 +870,12 @@
     {
       "url": "/news/carvedilol/",
       "title": "أخبار عن Carvedilol",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/cefazolin/": [
@@ -1003,12 +1003,12 @@
     {
       "url": "/news/chlorthalidone/",
       "title": "أخبار عن Chlorthalidone",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/chlorzoxazone/": [
@@ -1104,12 +1104,12 @@
     {
       "url": "/news/citalopram/",
       "title": "أخبار عن Citalopram",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "أخبار عن الوسواس القهري (obsessive-compulsive disorder)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/clindamycin/": [
@@ -1504,7 +1504,7 @@
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "أخبار عن الوسواس القهري (obsessive-compulsive disorder)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/dexamethasone/": [
@@ -1738,7 +1738,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/doxycycline/": [
@@ -1779,7 +1779,7 @@
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "أخبار عن الوسواس القهري (obsessive-compulsive disorder)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/dutasteride/": [
@@ -2543,7 +2543,7 @@
     {
       "url": "/news/guanfacine/",
       "title": "أخبار عن Guanfacine",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2553,7 +2553,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/guselkumab/": [
@@ -2693,12 +2693,12 @@
     {
       "url": "/news/iloprost/",
       "title": "أخبار عن Iloprost",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/imatinib/": [
@@ -2754,7 +2754,7 @@
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "أخبار عن الوسواس القهري (obsessive-compulsive disorder)",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -2952,7 +2952,7 @@
     {
       "url": "/news/obsessive-compulsive-disorder/",
       "title": "أخبار عن الوسواس القهري (obsessive-compulsive disorder)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/lactulose/": [
@@ -3464,7 +3464,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/mirtazapine/": [
@@ -3546,7 +3546,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/naproxen/": [
@@ -4203,12 +4203,12 @@
     {
       "url": "/news/propranolol/",
       "title": "أخبار عن Propranolol",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/prucalopride/": [
@@ -4227,12 +4227,12 @@
     {
       "url": "/news/quinapril/",
       "title": "أخبار عن Quinapril",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/quinidine/": [
@@ -4742,12 +4742,12 @@
     {
       "url": "/news/spironolactone/",
       "title": "أخبار عن Spironolactone",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/sulfacetamide/": [
@@ -4916,7 +4916,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/teriparatide/": [
@@ -5123,12 +5123,12 @@
     {
       "url": "/news/triamterene/",
       "title": "أخبار عن Triamterene",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/triclocarban/": [

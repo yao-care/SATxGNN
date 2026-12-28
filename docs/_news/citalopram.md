@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Citalopram. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/citalopram/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-28
 ---
 
 # أخبار عن Citalopram
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Citalopram؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Citalopram</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Citalopram</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ last_modified_at: 2026-12-13
 <p><a href="{{ '/drugs/citalopram/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (4)
+
+### [استشاري نفسي: 62% من مرضى الوسواس القهري بمصر ذات طابع تعبدي - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1meVlpSzJGaTljSHIwWHVEZzZoejc3RHFZN2ZGelI1NnlORXhWVWl3VHJNdlUteHp0RXZIQzBXS09SWTEtNUdmaEpZaEtiemVDLTh2emNLR0pNOTBscDBr?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الوسواس القهري</span>
+
+<span class="news-basis">الصلة: “الوسواس القهري” → داعي الاستعمال المتوقع «اضطراب الوسواس القهري (obsessive-compulsive disorder)» (L2)</span>
+
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1meVlpSzJGaTljSHIwWHVEZzZoejc3RHFZN2ZGelI1NnlORXhWVWl3VHJNdlUteHp0RXZIQzBXS09SWTEtNUdmaEpZaEtiemVDLTh2emNLR0pNOTBscDBr?oc=5)
+
+---
+
+### [بالبلدي : استشاري نفسي يكشف اختلاف أعراض الوسواس القهري باختلاف الثقافة والبيئة الاجتماعية | بالبلدي](https://news.google.com/rss/articles/CBMiW0FVX3lxTE00VzlwaUZ0azRpYkJVUGhOZlNfZWhNX1VWS3lQM3BQUy04Z3NMdERzRWo5ZHI1UWhPbDBjQ1VpUXdfT2h4ckx5Z3pybHNxOEx4NW5EZUJlQjV4RWPSAVtBVV95cUxNNFc5cGlGdGs0aWJCVVBoTmZTX2VoTV9VVkt5UDNwUFMtOGdzTHREc0VqOWRyNVFoT2wwY0NVaVF3X09oeHJMeWd6cmxzcThMeDVuRGVCZUI1eEVj?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الوسواس القهري</span>
+
+<span class="news-basis">الصلة: “الوسواس القهري” → داعي الاستعمال المتوقع «اضطراب الوسواس القهري (obsessive-compulsive disorder)» (L2)</span>
+
+المصدر: [بالبلدي](https://news.google.com/rss/articles/CBMiW0FVX3lxTE00VzlwaUZ0azRpYkJVUGhOZlNfZWhNX1VWS3lQM3BQUy04Z3NMdERzRWo5ZHI1UWhPbDBjQ1VpUXdfT2h4ckx5Z3pybHNxOEx4NW5EZUJlQjV4RWPSAVtBVV95cUxNNFc5cGlGdGs0aWJCVVBoTmZTX2VoTV9VVkt5UDNwUFMtOGdzTHREc0VqOWRyNVFoT2wwY0NVaVF3X09oeHJMeWd6cmxzcThMeDVuRGVCZUI1eEVj?oc=5) · [بالبلدي](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE81LWdUcl9LMi1SakdhTWRuTlZPR0pQVWNpS0JsLV9oU3p2UzdVWHpEcDhDMnItVXZBNUl3bDlHLWNLR0HSAVJBVV95cUxOQmFFc0x0S3lqOFdlZEducDY3MS1HckJtVll5NlRXSExScm1FTkZUT3oxVVNCN2FqSXpMelhjOGFuX1NuU1FEcGE2OU5CbERqMnRn?oc=5)
+
+---
 
 ### [استشاري: الوسواس القهري يمتد تأثيره إلى الدراسة والعمل والعلاقات الاجتماعية - أضواء الوطن](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBYTlSb3Q1aTRuVzZmaU5xdW5ydzFHUjhrdmhKMzZVV28zbk5vTWRLZXNPaFdwV3BBYzZVaWRUQjU5TzQtUHo4?oc=5)
 

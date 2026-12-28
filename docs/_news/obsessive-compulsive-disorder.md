@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الوسواس القهري (obsessive-compulsive disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الوسواس القهري (obsessive-compulsive disorder). 2 خبرًا، 5 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الوسواس القهري (obsessive-compulsive disorder). 4 خبرًا، 5 من الأدوية ذات الصلة."
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # أخبار عن الوسواس القهري (obsessive-compulsive disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الوسواس القهري (obsessive-compulsive disorder)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>الوسواس القهري (obsessive-compulsive disorder)</strong> و5 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الوسواس القهري (obsessive-compulsive disorder)</strong> و5 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (4)
+
+### [استشاري نفسي: 62% من مرضى الوسواس القهري بمصر ذات طابع تعبدي - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1meVlpSzJGaTljSHIwWHVEZzZoejc3RHFZN2ZGelI1NnlORXhWVWl3VHJNdlUteHp0RXZIQzBXS09SWTEtNUdmaEpZaEtiemVDLTh2emNLR0pNOTBscDBr?oc=5)
+
+2026-12-26
+
+المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1meVlpSzJGaTljSHIwWHVEZzZoejc3RHFZN2ZGelI1NnlORXhWVWl3VHJNdlUteHp0RXZIQzBXS09SWTEtNUdmaEpZaEtiemVDLTh2emNLR0pNOTBscDBr?oc=5)
+
+---
+
+### [بالبلدي : استشاري نفسي يكشف اختلاف أعراض الوسواس القهري باختلاف الثقافة والبيئة الاجتماعية | بالبلدي](https://news.google.com/rss/articles/CBMiW0FVX3lxTE00VzlwaUZ0azRpYkJVUGhOZlNfZWhNX1VWS3lQM3BQUy04Z3NMdERzRWo5ZHI1UWhPbDBjQ1VpUXdfT2h4ckx5Z3pybHNxOEx4NW5EZUJlQjV4RWPSAVtBVV95cUxNNFc5cGlGdGs0aWJCVVBoTmZTX2VoTV9VVkt5UDNwUFMtOGdzTHREc0VqOWRyNVFoT2wwY0NVaVF3X09oeHJMeWd6cmxzcThMeDVuRGVCZUI1eEVj?oc=5)
+
+2026-12-26
+
+المصدر: [بالبلدي](https://news.google.com/rss/articles/CBMiW0FVX3lxTE00VzlwaUZ0azRpYkJVUGhOZlNfZWhNX1VWS3lQM3BQUy04Z3NMdERzRWo5ZHI1UWhPbDBjQ1VpUXdfT2h4ckx5Z3pybHNxOEx4NW5EZUJlQjV4RWPSAVtBVV95cUxNNFc5cGlGdGs0aWJCVVBoTmZTX2VoTV9VVkt5UDNwUFMtOGdzTHREc0VqOWRyNVFoT2wwY0NVaVF3X09oeHJMeWd6cmxzcThMeDVuRGVCZUI1eEVj?oc=5) · [بالبلدي](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE81LWdUcl9LMi1SakdhTWRuTlZPR0pQVWNpS0JsLV9oU3p2UzdVWHpEcDhDMnItVXZBNUl3bDlHLWNLR0HSAVJBVV95cUxOQmFFc0x0S3lqOFdlZEducDY3MS1HckJtVll5NlRXSExScm1FTkZUT3oxVVNCN2FqSXpMelhjOGFuX1NuU1FEcGE2OU5CbERqMnRn?oc=5)
+
+---
 
 ### [استشاري: الوسواس القهري يمتد تأثيره إلى الدراسة والعمل والعلاقات الاجتماعية - أضواء الوطن](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBYTlSb3Q1aTRuVzZmaU5xdW5ydzFHUjhrdmhKMzZVV28zbk5vTWRLZXNPaFdwV3BBYzZVaWRUQjU5TzQtUHo4?oc=5)
 

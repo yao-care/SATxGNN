@@ -156,6 +156,16 @@ last_modified_at: 2026-12-28
 
 ---
 
+### [دراسة أمريكية تكشف نهجا جديدا لمواجهة ارتفاع ضغط الدم.. الغذاء الصحي والإرشاد الغذائي في المقدمة](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oUFlhYm5Ka0pVa1hadlgwTmFBZ0toRTd4VkFYdWJZQ3BfakEtUnUwLWsxbVZhbENQa3FXWUNMckp3NjhyVi1YYzNR?oc=5)
+
+2026-12-25 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [خليجيون](https://news.google.com/rss/articles/CBMiSkFVX3lxTE9oUFlhYm5Ka0pVa1hadlgwTmFBZ0toRTd4VkFYdWJZQ3BfakEtUnUwLWsxbVZhbENQa3FXWUNMckp3NjhyVi1YYzNR?oc=5)
+
+---
+
 ### [أسباب ومحفزات الصداع النصفي لدى الأطفال.. متى يصبح مدعاة للقلق الجاد؟ - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5rYWJWUHQzY1QtQlNHNWRidDEwbDZ5VUlvUGhKckppQm5kWTZCb3BVaGoyanRLaVBUWlZFRzBSdmdXY1dBQV9NejZfM19zVFhaem9pQw?oc=5)
 
 2026-12-25 <span class="news-indication-tag">الصداع النصفي</span>
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
 
 المصدر: [المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wZjFud3d0TGJaUUEyUUl0Mm5zMEdlNklZQjNyWTNaalFjdW8zdmkwMzlsdWhQLVhkVnJSN1V1MjFUbW40U0d0NHBPVGlOcC1PNjZndFhsUnFjaTdtMTBr?oc=5)
-
----
-
-### [من الفخامة إلى المأساة: بريتانيك.. الشقيقة المنسية للتيتانيك التي ابتلعها بحر إيجة في أقل من ساعة - البحر انفو](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvUzFCZll0SUhwaThhMTdyZFpqOTBjblJGZW5HN1dkeW9MUmRJUzJOX2pKSHAwaWxfQjl0N19hRXZqNGJQOXc?oc=5)
-
-2026-12-06 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
-
-المصدر: [البحر انفو](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBvUzFCZll0SUhwaThhMTdyZFpqOTBjblJGZW5HN1dkeW9MUmRJUzJOX2pKSHAwaWxfQjl0N19hRXZqNGJQOXc?oc=5)
 
 ---
 
