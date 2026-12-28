@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Glimepiride. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/glimepiride/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # أخبار عن Glimepiride
@@ -42,6 +42,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [من ضغط الدم إلى السكري.. فوائد غير متوقعة للموز - اخبارك نت](https://news.google.com/rss/articles/CBMijANBVV95cUxOTDRrNUpJYlN4TWQ3dkhkS2gtdUpvanU2UlRvZ08zZnFWUEV3VzNVTFlVTEYxY2x4T21CY0JYejBOYW1tNlJuRURvOUlfNVZFcFBNcEFMRC1mZVZfbEVWTUlKRHp3VVNibXh4NmFKVnMtTDVQQXQ2M0c1U0tBM1pyek9sMVh5aGlrZ2tFbWVEVWlsRjdqVThkVURmeEVOU1dTbERkZzY4akdLdFVWNzg4RUlOZEJ0bFhRWXJjS2NWWmR1MndDajhoWmZNY3hteDdqSldJUVVtckN1aWlVWU9TelBldzF1ZEpib1EzOHRGMi10QkFxazVHSWtjSnhVcExwbUdQellzUGk4SHJTLUtCWHZSOXFNb0ZqbkloMVBDRzJrWmJSbnUycjFmcG1GajBOOHlWeXZsZV9seHhTTzhRMEU1eFZKLW0tRXVXd3pJWmpPZDg0ejMwTzB1VFhuTWVvaTlLd2Q2MlBLNm5tT1NMTkRvQW5RTlFCWXBwejFNa0xhclk5d0F1RGhvcFg?oc=5)
+
+2026-12-27 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [اخبارك نت](https://news.google.com/rss/articles/CBMijANBVV95cUxOTDRrNUpJYlN4TWQ3dkhkS2gtdUpvanU2UlRvZ08zZnFWUEV3VzNVTFlVTEYxY2x4T21CY0JYejBOYW1tNlJuRURvOUlfNVZFcFBNcEFMRC1mZVZfbEVWTUlKRHp3VVNibXh4NmFKVnMtTDVQQXQ2M0c1U0tBM1pyek9sMVh5aGlrZ2tFbWVEVWlsRjdqVThkVURmeEVOU1dTbERkZzY4akdLdFVWNzg4RUlOZEJ0bFhRWXJjS2NWWmR1MndDajhoWmZNY3hteDdqSldJUVVtckN1aWlVWU9TelBldzF1ZEpib1EzOHRGMi10QkFxazVHSWtjSnhVcExwbUdQellzUGk4SHJTLUtCWHZSOXFNb0ZqbkloMVBDRzJrWmJSbnUycjFmcG1GajBOOHlWeXZsZV9seHhTTzhRMEU1eFZKLW0tRXVXd3pJWmpPZDg0ejMwTzB1VFhuTWVvaTlLd2Q2MlBLNm5tT1NMTkRvQW5RTlFCWXBwejFNa0xhclk5d0F1RGhvcFg?oc=5)
+
+---
 
 ### [الصحة توجه تحذيرًا لأولياء الأمور بشأن السكري من النوع الأول لدى الأطفال](https://news.google.com/rss/articles/CBMiREFVX3lxTE4wR3A5TGYtak1ucjVNUUdLYnoxaG9BT3BiWk44Mll1a0VNVVdMRXgyWkRwZUdKRTB0cWtTQVBJV1hRUEhj?oc=5)
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRjA5Tnh1TGx5MkpzZ043Y2trWFN3dl9DMUdLZHNsZWtlT1RtcHlwajVNbDQ2cnZZYjBWeW9udHNFcTMxLUFUdnR2VU9EeTg0S2RV?oc=5)
-
----
-
-### [مادة تجريبية قد تحمي شبكية العين من أضرار السكري - البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XWTdjN2ZrZmNNbENoNDVmcFp3Y0JIM0RhTFowc3FGbWlNYVhtSUNkaTJRQnF3Rm1QRWFHZ2FNMlA2amd5T3dKS05tSFI?oc=5)
-
-2026-12-15 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XWTdjN2ZrZmNNbENoNDVmcFp3Y0JIM0RhTFowc3FGbWlNYVhtSUNkaTJRQnF3Rm1QRWFHZ2FNMlA2amd5T3dKS05tSFI?oc=5)
 
 ---
 

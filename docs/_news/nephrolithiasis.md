@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن حصى الكلى (nephrolithiasis)"
+title: "أخبار عن حصوات الكلى (nephrolithiasis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن حصى الكلى (nephrolithiasis). 10 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن حصوات الكلى (nephrolithiasis). 12 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
-# أخبار عن حصى الكلى (nephrolithiasis)
+# أخبار عن حصوات الكلى (nephrolithiasis)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ حصى الكلى (nephrolithiasis)؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>حصى الكلى (nephrolithiasis)</strong> و2 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ حصوات الكلى (nephrolithiasis)؟">
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>حصوات الكلى (nephrolithiasis)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «حصى الكلى» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «حصوات الكلى» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (12)
+
+### [تحذير من الإفراط في تناول الطماطم.. قد تسبب حرقة المعدة وتزيد خطر حصوات الكلى - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxQeFRnNDVHbTJubVl6SUYzdGk3a0J2ODA5cTBJT21rQU9uc2NacFQtME1hVUxKUVF6UlJxTzl3SDNIcDRiY0RjLVdpQmNjY01sTTlFXzNoSVVYSXJuRG1ndW9YaF83YThiMmRXZ1h1RTFVTVYxRk1kQnRBMXBYXzNLak5wSVRreDF3Y0Q2cE1VRjJPMmVDUTJod1dwS1gyaWh5X01ub3BvV1BveElRdUdCalFSQmtVTDhKSnVHekhuWVVTSHBsbGM3Tl9lX0tUcy1US0tjbzhQLWx1dDZWZUFDSmhIZnJhcmYzdUhuS2YwNHJwWWd2MUR0RTltY29nOC10WWNfaUFvRnU5dy1OM1ZockhuM0RsdEhwMXFBaEVOOEFQWldTNkljaW9VNnFwOVZZbW11dHRMWGR6MllOT0cwaG5NbVpWTC1aVGlrVVBnWU5DMlRvRzlwWm81dk9xd3dwYkQ0TVFvMzN4TnVRb0xsRQ?oc=5)
+
+2026-12-27
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxQeFRnNDVHbTJubVl6SUYzdGk3a0J2ODA5cTBJT21rQU9uc2NacFQtME1hVUxKUVF6UlJxTzl3SDNIcDRiY0RjLVdpQmNjY01sTTlFXzNoSVVYSXJuRG1ndW9YaF83YThiMmRXZ1h1RTFVTVYxRk1kQnRBMXBYXzNLak5wSVRreDF3Y0Q2cE1VRjJPMmVDUTJod1dwS1gyaWh5X01ub3BvV1BveElRdUdCalFSQmtVTDhKSnVHekhuWVVTSHBsbGM3Tl9lX0tUcy1US0tjbzhQLWx1dDZWZUFDSmhIZnJhcmYzdUhuS2YwNHJwWWd2MUR0RTltY29nOC10WWNfaUFvRnU5dy1OM1ZockhuM0RsdEhwMXFBaEVOOEFQWldTNkljaW9VNnFwOVZZbW11dHRMWGR6MllOT0cwaG5NbVpWTC1aVGlrVVBnWU5DMlRvRzlwWm81dk9xd3dwYkQ0TVFvMzN4TnVRb0xsRQ?oc=5)
+
+---
+
+### [مجانًا.. مستشفى الأحرار التعليمي بالزقازيق يبدأ خدمة تفتيت حصوات الكلى بالموجات التصادمية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qSENiSTR6bDF1Q1JXa01ONlJxMGxLVlhFQ2RNTkJYVWMyTWhpS2xmR3JfeFppekM5RXIzZlktcV9mMHp3WEJj?oc=5)
+
+2026-12-25
+
+المصدر: [فيتو](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qSENiSTR6bDF1Q1JXa01ONlJxMGxLVlhFQ2RNTkJYVWMyTWhpS2xmR3JfeFppekM5RXIzZlktcV9mMHp3WEJj?oc=5)
+
+---
 
 ### [لماذا يحتاج كبار السن ومرضى السكري إلى اتخاذ احتياطات خاصة ضد حصى الكلى في الطقس البارد؟](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemFPTlJUdnkxc3NsZFpxbjh1VWJwRF9VVzF5cnkzaGFBSktBZ1M4ZUp6dGk1SmxIUEhRU2s0eUtKdHJmakZ2M1p0U1o1UkVmMlhmb0VFZWtENDZLUHJIanVIcGMxV3hHTjVTelBjSGxqdDVxSXR4b0M4YzBnQzFST3B2SGRyRjg2NHNYR2hmVlQ4UEk2MHJNV2cwOVJhakZHRWhfS2FoV1k?oc=5)
 

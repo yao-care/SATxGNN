@@ -1298,13 +1298,13 @@
       "count": 25
     },
     {
-      "url": "/news/arthritis/",
-      "title": "أخبار عن التهاب المفاصل (arthritis)",
+      "url": "/news/dry-eye-syndrome/",
+      "title": "أخبار عن جفاف العين (dry eye syndrome)",
       "count": 10
     },
     {
-      "url": "/news/dry-eye-syndrome/",
-      "title": "أخبار عن جفاف العين (dry eye syndrome)",
+      "url": "/news/arthritis/",
+      "title": "أخبار عن التهاب المفاصل (arthritis)",
       "count": 10
     },
     {
@@ -2986,12 +2986,12 @@
     {
       "url": "/news/lactulose/",
       "title": "أخبار عن Lactulose",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/nephrolithiasis/",
-      "title": "أخبار عن حصى الكلى (nephrolithiasis)",
-      "count": 10
+      "title": "أخبار عن حصوات الكلى (nephrolithiasis)",
+      "count": 12
     }
   ],
   "/drugs/lamivudine/": [
@@ -3815,12 +3815,12 @@
     {
       "url": "/news/orlistat/",
       "title": "أخبار عن Orlistat",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/obesity/",
       "title": "أخبار عن السمنة (obesity)",
-      "count": 25
+      "count": 26
     }
   ],
   "/drugs/orphenadrine/": [
@@ -5006,19 +5006,19 @@
   ],
   "/drugs/thiopental/": [
     {
+      "url": "/news/thiopental/",
+      "title": "أخبار عن Thiopental",
+      "count": 48
+    },
+    {
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 46
     },
     {
-      "url": "/news/thiopental/",
-      "title": "أخبار عن Thiopental",
-      "count": 45
-    },
-    {
       "url": "/news/substance-abusedependence/",
-      "title": "أخبار عن إدمان المخدرات (substance abuse/dependence)",
-      "count": 11
+      "title": "أخبار عن تعاطي المخدرات (substance abuse/dependence)",
+      "count": 14
     }
   ],
   "/drugs/threonine/": [

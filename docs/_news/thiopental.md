@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Thiopental. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/thiopental/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # أخبار عن Thiopental
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Thiopental؟">
-يوجد حاليًا <strong>45 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>48 خبرًا</strong> عن <strong>Thiopental</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/thiopental/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (45)
+## أخبار ذات صلة (48)
+
+### [ضبط شخص وسيدة بتهمة تعاطي المخدرات وحيازة فرد خرطوش في الجيزة - بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEU4djUxT1VhbmtMZmFaRngzaTlLRXZYWjFUNENDRU5BZ1plYTV3N2xNUWdvMHYxMUl3aGRZemxSdklPUHZrNm5rUlRlOHFYaW9TWEx0R0dRN0RERzlQdF9tclUwX0xyVGJlVE5BRVRzNFhpbExTMFV5eTEzNXl2N3dDZDJDLWdueW5NSUNHMVh4MHE3SjRGd1JSU2R4NlREQ1YxdU56TQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">تعاطي المخدرات</span>
+
+<span class="news-basis">الصلة: “تعاطي المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEU4djUxT1VhbmtMZmFaRngzaTlLRXZYWjFUNENDRU5BZ1plYTV3N2xNUWdvMHYxMUl3aGRZemxSdklPUHZrNm5rUlRlOHFYaW9TWEx0R0dRN0RERzlQdF9tclUwX0xyVGJlVE5BRVRzNFhpbExTMFV5eTEzNXl2N3dDZDJDLWdueW5NSUNHMVh4MHE3SjRGd1JSU2R4NlREQ1YxdU56TQ?oc=5)
+
+---
+
+### [ضبط عاطل وسيدة ظهرا في فيديو أثناء تعاطي المخدرات بالشارع في الجيزة - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE50LURhOWZiWmo5M19aT1IwdXM3dUtqblVyMDFXQ0ptOUFxVlAtVERZaHBiTE82ZWd3T0thQXpuM3ZPQW9za2c?oc=5)
+
+2026-12-27 <span class="news-indication-tag">تعاطي المخدرات</span>
+
+<span class="news-basis">الصلة: “تعاطي المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE50LURhOWZiWmo5M19aT1IwdXM3dUtqblVyMDFXQ0ptOUFxVlAtVERZaHBiTE82ZWd3T0thQXpuM3ZPQW9za2c?oc=5)
+
+---
+
+### [ضبط عاطل وسيدة ظهرا في فيديو متداول أثناء تعاطي المخدرات بالجيزة - قناة صدى البلد](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOSGxHNjV4aEVPU0lNQlRBYWVoZnNZcmNKVEhTRFM1MXg3Ykp5ckVwaUxDeVFLcXhUeVV3RXpaUERzYXFfME9vM0VRRTFoMFUwcjFvZUZxVXUzUEZjTk4zQjNTWi1aa2dxa3pqMUthSEtTTUhZLWZYNXlWdG5uNk9nTk1rR3lXR3AwWWhwdFBkNTh5Q1NZNElMUk1vVzN4YTNJOU1OMUZENS10OFJ3UUVoWXkwNV9SU0hfNFI2TmZOWGlJMzJSNGxJRGVnUFlOU0RDYmhuTjYzZ2cxb0JPV2dtcUZxckhfaGtqYVA2c3lGQmpsMlpRNlJjcXFBc3lzOERmd3RHaFRhaWdUZHRyamJrXzgyUURYX0NYbUs1Q2pIdjFhNDgzenlyQllBbEJiUUhaT0dCaVVXSFJueGJWeHNMYlNhWQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">تعاطي المخدرات</span>
+
+<span class="news-basis">الصلة: “تعاطي المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [قناة صدى البلد](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOSGxHNjV4aEVPU0lNQlRBYWVoZnNZcmNKVEhTRFM1MXg3Ykp5ckVwaUxDeVFLcXhUeVV3RXpaUERzYXFfME9vM0VRRTFoMFUwcjFvZUZxVXUzUEZjTk4zQjNTWi1aa2dxa3pqMUthSEtTTUhZLWZYNXlWdG5uNk9nTk1rR3lXR3AwWWhwdFBkNTh5Q1NZNElMUk1vVzN4YTNJOU1OMUZENS10OFJ3UUVoWXkwNV9SU0hfNFI2TmZOWGlJMzJSNGxJRGVnUFlOU0RDYmhuTjYzZ2cxb0JPV2dtcUZxckhfaGtqYVA2c3lGQmpsMlpRNlJjcXFBc3lzOERmd3RHaFRhaWdUZHRyamJrXzgyUURYX0NYbUs1Q2pIdjFhNDgzenlyQllBbEJiUUhaT0dCaVVXSFJueGJWeHNMYlNhWQ?oc=5) · [https://www.youlyou.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5ieDRkdTVqbW42QzVPY09wbU1tUHpIRHgwN0xoRnk2UTl5NDh6cGdnblFoZVVHcUVBOWVHNld0dXpWRGtN?oc=5)
+
+---
 
 ### [رئيس مجلس الوزراء بجمهورية مصر العربية الشقيقة يصل إلى البلاد](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcEtqQm9MRGxIenVZVjVwaWRlLU1SMl9VaVg3bzRsd1ZKR1hsaEpFTnRxeWRUQ0xIa09meFhfTENiUTVHbWtuNjd6bm1XWllkN1BCN0JRUXpWU0pqUk5uWFBlWQ?oc=5)
 

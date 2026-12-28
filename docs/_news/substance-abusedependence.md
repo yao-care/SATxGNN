@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن إدمان المخدرات (substance abuse/dependence)"
+title: "أخبار عن تعاطي المخدرات (substance abuse/dependence)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن إدمان المخدرات (substance abuse/dependence). 11 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تعاطي المخدرات (substance abuse/dependence). 14 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
-# أخبار عن إدمان المخدرات (substance abuse/dependence)
+# أخبار عن تعاطي المخدرات (substance abuse/dependence)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ إدمان المخدرات (substance abuse/dependence)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>إدمان المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ تعاطي المخدرات (substance abuse/dependence)؟">
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>تعاطي المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «إدمان المخدرات» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «تعاطي المخدرات» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (14)
+
+### [ضبط شخص وسيدة بتهمة تعاطي المخدرات وحيازة فرد خرطوش في الجيزة - بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEU4djUxT1VhbmtMZmFaRngzaTlLRXZYWjFUNENDRU5BZ1plYTV3N2xNUWdvMHYxMUl3aGRZemxSdklPUHZrNm5rUlRlOHFYaW9TWEx0R0dRN0RERzlQdF9tclUwX0xyVGJlVE5BRVRzNFhpbExTMFV5eTEzNXl2N3dDZDJDLWdueW5NSUNHMVh4MHE3SjRGd1JSU2R4NlREQ1YxdU56TQ?oc=5)
+
+2026-12-27
+
+المصدر: [بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEU4djUxT1VhbmtMZmFaRngzaTlLRXZYWjFUNENDRU5BZ1plYTV3N2xNUWdvMHYxMUl3aGRZemxSdklPUHZrNm5rUlRlOHFYaW9TWEx0R0dRN0RERzlQdF9tclUwX0xyVGJlVE5BRVRzNFhpbExTMFV5eTEzNXl2N3dDZDJDLWdueW5NSUNHMVh4MHE3SjRGd1JSU2R4NlREQ1YxdU56TQ?oc=5)
+
+---
+
+### [ضبط عاطل وسيدة ظهرا في فيديو أثناء تعاطي المخدرات بالشارع في الجيزة - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE50LURhOWZiWmo5M19aT1IwdXM3dUtqblVyMDFXQ0ptOUFxVlAtVERZaHBiTE82ZWd3T0thQXpuM3ZPQW9za2c?oc=5)
+
+2026-12-27
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE50LURhOWZiWmo5M19aT1IwdXM3dUtqblVyMDFXQ0ptOUFxVlAtVERZaHBiTE82ZWd3T0thQXpuM3ZPQW9za2c?oc=5)
+
+---
+
+### [ضبط عاطل وسيدة ظهرا في فيديو متداول أثناء تعاطي المخدرات بالجيزة - قناة صدى البلد](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOSGxHNjV4aEVPU0lNQlRBYWVoZnNZcmNKVEhTRFM1MXg3Ykp5ckVwaUxDeVFLcXhUeVV3RXpaUERzYXFfME9vM0VRRTFoMFUwcjFvZUZxVXUzUEZjTk4zQjNTWi1aa2dxa3pqMUthSEtTTUhZLWZYNXlWdG5uNk9nTk1rR3lXR3AwWWhwdFBkNTh5Q1NZNElMUk1vVzN4YTNJOU1OMUZENS10OFJ3UUVoWXkwNV9SU0hfNFI2TmZOWGlJMzJSNGxJRGVnUFlOU0RDYmhuTjYzZ2cxb0JPV2dtcUZxckhfaGtqYVA2c3lGQmpsMlpRNlJjcXFBc3lzOERmd3RHaFRhaWdUZHRyamJrXzgyUURYX0NYbUs1Q2pIdjFhNDgzenlyQllBbEJiUUhaT0dCaVVXSFJueGJWeHNMYlNhWQ?oc=5)
+
+2026-12-27
+
+المصدر: [قناة صدى البلد](https://news.google.com/rss/articles/CBMiwwJBVV95cUxOSGxHNjV4aEVPU0lNQlRBYWVoZnNZcmNKVEhTRFM1MXg3Ykp5ckVwaUxDeVFLcXhUeVV3RXpaUERzYXFfME9vM0VRRTFoMFUwcjFvZUZxVXUzUEZjTk4zQjNTWi1aa2dxa3pqMUthSEtTTUhZLWZYNXlWdG5uNk9nTk1rR3lXR3AwWWhwdFBkNTh5Q1NZNElMUk1vVzN4YTNJOU1OMUZENS10OFJ3UUVoWXkwNV9SU0hfNFI2TmZOWGlJMzJSNGxJRGVnUFlOU0RDYmhuTjYzZ2cxb0JPV2dtcUZxckhfaGtqYVA2c3lGQmpsMlpRNlJjcXFBc3lzOERmd3RHaFRhaWdUZHRyamJrXzgyUURYX0NYbUs1Q2pIdjFhNDgzenlyQllBbEJiUUhaT0dCaVVXSFJueGJWeHNMYlNhWQ?oc=5) · [https://www.youlyou.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5ieDRkdTVqbW42QzVPY09wbU1tUHpIRHgwN0xoRnk2UTl5NDh6cGdnblFoZVVHcUVBOWVHNld0dXpWRGtN?oc=5)
+
+---
 
 ### [تحسين فعالية التنسيق في علاج إدمان المخدرات في مراكز الاحتجاز.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOczk4ejNuZzVRdF8zZFBsRUh2aExJQWJobzdIVWRTaWJ3NGt6U1oxQXd0YTVqampnLXJKUjF5Z0pacmhCZHVBalF5cFFxVnAybVJqUHNXRktpN1N0TzBUbWtKcG04UEtpbnRtSnBqYUpHVUdxWE5KQ21nN3B4aGpuQmltbkhHMXJKblhRdXJRQXFfaDNkN1lVakw2dVR4RkdzNXJ5a1l4TkpUVU0?oc=5)
 
