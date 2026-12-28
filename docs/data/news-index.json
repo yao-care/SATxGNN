@@ -1,91 +1,102 @@
 {
-  "generated": "2026-12-28T07:27:39.845192+00:00",
-  "count": 1057,
+  "generated": "2026-12-28T10:00:58.014574+00:00",
+  "count": 1059,
   "news": [
     {
-      "id": "b21f83728465",
-      "title": "هل جينات الاكتئاب ترتبط بأمراض القلب والسكري؟ - القاهرة 24",
-      "published": "2026-12-28T01:22:18+00:00",
+      "id": "0c24d480c4e9",
+      "title": "الإمارات ثاني دولة عالمياً تعتمد دواء «ويلسردلي» لعلاج فئات محددة من مرضى سرطان الثدي - الإمارات اليوم",
+      "published": "2026-12-28T06:34:51+00:00",
       "sources": [
         {
-          "name": "القاهرة 24",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1SDZ4VUdfcUJPcGttMjR6MksxdkFoNVdQcjVVZUV0NGZ0YW5NVHl2SE5xZjFMaUN6QWFpcmw0eUtTbkhTZlE?oc=5"
+          "name": "الإمارات اليوم",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUE43UnpxSkhzcTFyVDE4Z0VDVU5KV0NGQkNuRzdCY0Itd3pobm1rX1EzTU1kV3NmUE5sWUhMc0ZVUmwwR2l6bnNZWHc4M1JOU2p3TDR0QlctN1pMRk91anpKMFFZekVoanp1Z2xFbE1Helc2MzRiQ2dDRkJJTVpJaGlUYw?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "depression",
-          "keyword": "الاكتئاب",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "2e3c74618821",
-      "title": "أميركا تصدر إرشادات جديدة للوقاية من أمراض القلب - قناة ومنصة المشهد - أخبار العالم اليوم",
-      "published": "2026-12-27T23:30:00+00:00",
-      "sources": [
-        {
-          "name": "قناة ومنصة المشهد - أخبار العالم اليوم",
-          "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxPVVhtcXFBNWpsQ3BERTEyQ3lpbWhlN1lBS29XdFZ2V3k0OEZocjEzb3lmaWxKMWhwOXFDbVVhelJOR0JRZThPTDVtbVpIVUR4MmZPN0dRQWRmZ19QWEU1NDZBTE9XbHFRbE9jTnd0cThGME81TVhBeUFlaE5XeU5MelpfeWw0MnVnWFVpelpHaGRsNUxtWWFMNEx2ZkpDSnNBUndNLTE5OW4wdTMwR01iMm03blZNZVMxdTRyVWxwZjUtNUkzZnFoZ1EtdWF3UUNqMGp1ZXhqVmdkLWJqSmRKVG50dmduUDdaQU5KR0ZkbnJjWnkxVmNLUDNvQlZ5ZTZPbkhlaTMya2s2M1c1YkdxeG1Dd3hBTEZJdG5ROXFZWGgteER4WjREZWpFSi1uS0dPMTRvNWpjcWt2YlJrejc1NlloT3psb2doV0ZPVVRnMkhHS0IxYVY4bGJXM01qRmtLTnFtdHRmNTNHaU9PaGhiUnJwNVJjWVpBb0otR1ZnWll4elhIcERNNXFjRktCTWZpc0tvQjJCckl5cHN4ZC1oZDl5Z0RKVWl0UmtFcEJMZnFlTmY2UUQyQVZQUnRIbE5WRFVUSUl6UTNDTUFLUF81eWxCTkcybXlGak01UTdkWDlNOVRicHJrRDhmeTh0STVqZUpCSk52ekFMWUtpXzZGbms2emVaV1R2bVZLZ1JzanlqTGYzOHpzUFlIUdIBoARBVV95cUxPbFZVekd0elV5Sy1ucmF2N2RXLXJ4MEZsR0doc05FWDZRdWViU0NlLUdMTmJ1NEZtdjJ6WlNHcWNoUU5yVFA4U3BKWFRjajlvLXE1Y3d6eE9TemhMV2F2Z1ZXMHdMVzRyeUhIbDVCLXRvN2FlTk9WWlhTYm5JVXBxY3pRN2dIbXF4ZFBHYTg1VGpqbzJCLVptLUtmc3dmMTh6ZzN1QVZFRjR4VDExZktGaHE0aW1EY2puMmFuSk9DbW40dnhnX240U1dZeTRGYTk2bmY3TDdRVjdWemlDa01uYU0zaTl2ZTVTNC12cjdUcnFSbEVweUJUdVduLUpYblhLclJhR2ZQazhpd2Jxd3hMSWU3UVFLakhJR0dtWXItVl9HX1dYX3RLS3FPTV9xQnppcFU1bTAzb2dRT0tpTnF3TVJ0Q3N1eUhRX1d5ZjlUa0I0U21rT2o5LXBFRzhYOGIwbjhqaHVZdnMxem81Y2VJZmF0Y3E2OUVRMzFjdlN4OWVWc1o5Y1dOSmZxc2JUajF4Y04wbkRiNGZ4OGhiOHFyVEVmbVVrTTF5clBIVGgyY240Rl84RUtyako0VktIOTNkd3luOXF6MGxqNS1kM3lldmNmdTRlbWFCV09CM213ODlXMlZMQUFNT0JVLUZQVUxzb3JOMHE5U1NqNGdvTFZmaUkxdnEwTXRvNkhCY3M0ZGozRWtGZWMtZENKOVJiM2h3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "أمراض القلب",
+          "name": "cancer",
+          "keyword": "سرطان",
           "related_drugs": [
             {
-              "slug": "dihydralazine",
-              "name": "Dihydralazine",
-              "url": "/drugs/dihydralazine/"
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
             },
             {
-              "slug": "lisinopril",
-              "name": "Lisinopril",
-              "url": "/drugs/lisinopril/"
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
             },
             {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1115b7b7dc71",
-      "title": "أدوية خفض الكوليسترول قد تحد من مخاطر أمراض القلب لدى الشباب الأكثر عرضة للإصابة",
-      "published": "2026-12-27T22:25:27+00:00",
-      "sources": [
-        {
-          "name": "خبرني",
-          "link": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxQMGFydExIaWlRcU9XQ0FFMmdfMmZ5VzdyYWw3Z3Jpd24wM0dNUmlrN2hzQl94S1JPQWFqSFR5UG1qTk5udjc2dDM4ZnZoLTluamFyUUZuOFVMQmVlcmo2M21hUXRERE44dTF4Q2FjTmFoLWcxcEgzdFQ2cnREM1lZQ0FHa01uUHlGckRjLURKZzlJeWZ2Q0ItSGtEOU9Pb1pxYndJNDBlaldlZkFsS0Z1V0dVdzJBNkZtTlozU2JKbFdtYnNKYVE5bDNSaHBiX0dWajVWbmdEdnp1TG1zSFpWdm91YTMtRjZJYS1yUndsMmpTZVZqSTlocTduMmRqbnZHVVVlYllrRkxHY2d5ZWtwWXVwUUlxSnU0T2pOZEFEcGhUZE9FbXBVOTh5dy15ckdlbDZsUG1NUUp6U3IyYzExZmRlRGZkdE5QZ3h6QThONTlaOThTWHRIclVaTTc5QmdxcDRzangxeG9UMzc1NE5XNUZtaDloLU56d0VGcm12NTZXclBIazNIRjhKQUVFeWE2NDFuNDA5dHplRjZXOGlBWTJicGZPTUptNEVnekZZREM5a3VPcjZUb0NETFVMbl82RVNjRXJHaWxfVk50TUVvbHZNZXZ2R3AxQW56MjZCTkY5UTZ1bUptN29UZnlqUHppaTFxWUdCVUVFQ1BpTDJ1YnhfNWJraENFSDlKcHNlU3FvQUdmb0VibTZ3eE00cnk3QzNRRzVFTHlPWDFXcXlPTTRSLVdZRERJbTZaX0pIZzFobzd0bllVaXc3R0xjZkpXb2JqVjh1bjY2cmtMYUtsZTA2dkF2bXFWTUc0aVlObDl0eUxCSzlR?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "أمراض القلب",
-          "related_drugs": [
-            {
-              "slug": "dihydralazine",
-              "name": "Dihydralazine",
-              "url": "/drugs/dihydralazine/"
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "lisinopril",
-              "name": "Lisinopril",
-              "url": "/drugs/lisinopril/"
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
             },
             {
-              "slug": "niclosamide",
-              "name": "Niclosamide",
-              "url": "/drugs/niclosamide/"
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
             }
           ]
         }
@@ -111,32 +122,13 @@
       ]
     },
     {
-      "id": "c493fa5860f7",
-      "title": "الولايات المتحدة تمنح أولوية المراجعة لعقار تجريبي لعلاج الاكتئاب المقاوم للعلاج - قناة المملكة",
-      "published": "2026-12-27T21:32:12+00:00",
+      "id": "e4b71625b4cc",
+      "title": "أدوية خفض الكوليسترول قد تحد من مخاطر أمراض القلب لدى الشباب الأكثر عرضة للإصابة - قناة المملكة",
+      "published": "2026-12-27T21:41:59+00:00",
       "sources": [
         {
           "name": "قناة المملكة",
-          "link": "https://news.google.com/rss/articles/CBMihAVBVV95cUxOYUROdmctd2VmYi1mTnpGMW1KdnVscDd1QkZJQlpQSkRUbjcyNjRaT2xvYWhSWm9ZVUxwSVpTRjZ0ZHdXZG5MN2tYQ2NiMVJuRldWc2JKMmV1Q2RUSGE5VmJUaGFVTWQxZHNmT3JVOThaLUl0WGdZNG9OdUJzZDFNb3dtQ0xTMklaNFdrMXpwMjc3R21xNFdzS2luM3RRV3haT09qMWhqdUFlSjNZcWpwSDF3OGNhd0VTbXZSb3FubzZkT2Z3QVd6ejF0WkxqYzFRU3R4a1E3Xzd1LUVXUmFBcXBtQ0hiUHloWEVFVXJEbkJFOU85aDhJN3d3OEt5Zm1XV0F2X2d1LXZXdmEtRFlrbFlBdERMX2JCYzZsZFE3RVByVGwtWDlFSlN4c1ZEOG1tR0ZrMU1TLVRqTGVaUHliazBoOUw2ZlRubVdSR0ZyLXpneko3Y2JUeFRuMU5Jb2w2NEMwVUZRR3R6Nm91bnlQclJlTXlTSWtlSW5HWEZObEpERVk3U3RXXy11ZzFUZmNtRlJ6YzN0SHp3S1JSWjNpZzRWVTZCR3hfX1JRVmFZOHBhMEd6ckVBN2wwa2gySUhpdXQ3N3gxUUo1dWdkLWZqY3pOQVlpVXBfcExSY1NjbzFJVTFjRzhyRnNTdjFINjdHcFhUamotN0ZfcjJONTNHMnE1cEVUWU1JN2paMzF3WE9FaFppdVBxREFoRXJzbWNYYjRSWTE0VTd2OGpkdlFEaWdfUndRMjRxZVhFZjdLaTZZZlNOX0FNcVhGN0Fkc2sxemFfVzlGUkJKVVByc3VSRGhXV1ZNbTBVWjQtNEh3T3RiMXJqWnZyOU5yQUcxR3BGLTBSZg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "الاكتئاب",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "792254205b6f",
-      "title": "تذبذب النوم والإضاءة الليلية يرفعان مخاطر أمراض القلب",
-      "published": "2026-12-27T20:01:27+00:00",
-      "sources": [
-        {
-          "name": "Kurdistan24",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLUmFYUHVlYUtWdnZfbWtvN0w0NXpnWGNwejNLc1FpclZ0akphQTZadlZmTHYtRU13X05xdkNyT0gyQ3lWcTNEYnNHOHFGbEJxQnVvV3ZB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxNR3F4ZnFSZ1M5VWRxVkdmLV92X21xTHBkWU1SV0NzWHJvYmtWZXEycHUzMWpmbHNEY01jTHNJN2JBVVNlQjFhQmJPZHJ2MXVuQnNvQ1dMd0xRdEc3eVh6endzYTIwQjIxbHh4dkxaVHJxVG1qcldsYjhuT1VyWGU2eVcwUnZSd3Fpb2Z5dTV1TlFBejZjMXlVZ2ppaTYwU3pfSGpFWWIwYlhMcDBzNE1Ld25rdHA4ZTdLWVpMTDRsVnpJcXpyU09LYzktbDBzX0o3WXRnajBNd2gxWkNfcFJhZVlON0lzM2RXNG05c2tBOGFVd3ZQYnBWLW4yQjVQcnJSZWFVZmJsU3NSanRiLWM4c3c1UDRZTTlndUkxRnlFRzU4Ym1qZUtyOS1oNWRyOExaUlJTUXR5VTBKaXpCU0VoU1IyMEtYcWlPZ0dPV3IzWTl6YmIyeUZoQi1sbks0UlNITjdGUHMyOHMxOENSWW02bmhpaFU0QTNVajItSk16ckl3QTFRRExnaExtMG1QQVNuMzk5UGxfTjhXc0NMbnhGQ3JkVnNQYkNUamd1S2hOQjVpTlB2VVlKZEUzLVB1LTBMd1FRaWY3YkFXZjB4d2hJLXdlT3RULVdJZXExaG1kcF9meGJLUHNNVFR6MGZGeENlM0Z0RW9kQkpWSWhSdlhtTUp6bHg3VnJvSzFHZlM0djZsTGpRbl92cmoyQVpYZ1h0Tm83SmprRk4tNC0wNWFudkFtYmZYUEk5UmtWOGdaTzFMaHBrOWVBZVJsNHlScFlyaHlTa0MxbUYxa2hoYVYwMUFZcUxyUUZJZ0xQNkp4Y3g?oc=5"
         }
       ],
       "keywords": [
@@ -161,6 +153,25 @@
               "url": "/drugs/niclosamide/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "c493fa5860f7",
+      "title": "الولايات المتحدة تمنح أولوية المراجعة لعقار تجريبي لعلاج الاكتئاب المقاوم للعلاج - قناة المملكة",
+      "published": "2026-12-27T21:31:55+00:00",
+      "sources": [
+        {
+          "name": "قناة المملكة",
+          "link": "https://news.google.com/rss/articles/CBMihAVBVV95cUxOYUROdmctd2VmYi1mTnpGMW1KdnVscDd1QkZJQlpQSkRUbjcyNjRaT2xvYWhSWm9ZVUxwSVpTRjZ0ZHdXZG5MN2tYQ2NiMVJuRldWc2JKMmV1Q2RUSGE5VmJUaGFVTWQxZHNmT3JVOThaLUl0WGdZNG9OdUJzZDFNb3dtQ0xTMklaNFdrMXpwMjc3R21xNFdzS2luM3RRV3haT09qMWhqdUFlSjNZcWpwSDF3OGNhd0VTbXZSb3FubzZkT2Z3QVd6ejF0WkxqYzFRU3R4a1E3Xzd1LUVXUmFBcXBtQ0hiUHloWEVFVXJEbkJFOU85aDhJN3d3OEt5Zm1XV0F2X2d1LXZXdmEtRFlrbFlBdERMX2JCYzZsZFE3RVByVGwtWDlFSlN4c1ZEOG1tR0ZrMU1TLVRqTGVaUHliazBoOUw2ZlRubVdSR0ZyLXpneko3Y2JUeFRuMU5Jb2w2NEMwVUZRR3R6Nm91bnlQclJlTXlTSWtlSW5HWEZObEpERVk3U3RXXy11ZzFUZmNtRlJ6YzN0SHp3S1JSWjNpZzRWVTZCR3hfX1JRVmFZOHBhMEd6ckVBN2wwa2gySUhpdXQ3N3gxUUo1dWdkLWZqY3pOQVlpVXBfcExSY1NjbzFJVTFjRzhyRnNTdjFINjdHcFhUamotN0ZfcjJONTNHMnE1cEVUWU1JN2paMzF3WE9FaFppdVBxREFoRXJzbWNYYjRSWTE0VTd2OGpkdlFEaWdfUndRMjRxZVhFZjdLaTZZZlNOX0FNcVhGN0Fkc2sxemFfVzlGUkJKVVByc3VSRGhXV1ZNbTBVWjQtNEh3T3RiMXJqWnZyOU5yQUcxR3BGLTBSZg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
         }
       ]
     },
@@ -265,13 +276,13 @@
       ]
     },
     {
-      "id": "1564c465aa1a",
+      "id": "e0c253b54d24",
       "title": "السمنة تصيب 40% من البالغين فى مصر.. أدوية إنقاص الوزن تحقق مبيعات قياسية.. تكلفة السمنة على الاقتصاد المصري تقترب من 14.6 مليار دولار بحلول 2030.. ووزارة الصحة: تكثيف الكشف المبكر عن الأمراض المزمنة - اليوم السابع",
       "published": "2026-12-27T05:00:00+00:00",
       "sources": [
         {
           "name": "اليوم السابع",
-          "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQblRaZExVbHFtNzE2VW1ISWlCRmxmcXVPRHNKVm9PaFNvU0QteFptbzQxa1RPbmdNLVg2US1RcElqVDJHTEliZzNhbGgwRlduNHBhWTlRTm5BS1lpVml4MDd5R1BQdFdteG5IWFgzWG1odnAtZzdkMEJlYm8wS3JTb1I5am13eVQzd2g2eTdKN1FZR2hJN1BtTEthZ1pUeWQ3X0dvNUQtcVp5Q1FYVEVQREVIOWZmRUtDcktnSHFBdW51Mzc0aWs2Sk0zRWVSelZjSHA3Y0NyRGdRS0VvZGxwZjdMY09DVjhEYWlyN0p0YmZ1Y2ZWNVBubWptN2VLTEw0UzBZYkhLSE5TMUNHLTFfMmY4a0s0MHlBX0ptRzJmUUxUM3RzalBsRUFWUmVPN2EzaUF3QVI2cWtVVmhnQWVtYWhSelc1dUZxX0plcmpPdm1FWHM4UGtrREJPVTBLa0NWb2dINjJiNzNKNUxxVk5RaHI2VHNIRjhSN003LURMdTRDZGg5ZXdBZ2d5TnVYYW5IOGpGQ0lJZGxSYWlSTzdPZmsxbjNKdnZnSkE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQblRaZExVbHFtNzE2VW1ISWlCRmxmcXVPRHNKVm9PaFNvU0QteFptbzQxa1RPbmdNLVg2US1RcElqVDJHTEliZzNhbGgwRlduNHBhWTlRTm5BS1lpVml4MDd5R1BQdFdteG5IWFgzWG1odnAtZzdkMEJlYm8wS3JTb1I5am13eVQzd2g2eTdKN1FZR2hJN1BtTEthZ1pUeWQ3X0dvNUQtcVp5Q1FYVEVQREVIOWZmRUtDcktnSHFBdW51Mzc0aWs2Sk0zRWVSelZjSHA3Y0NyRGdRS0VvZGxwZjdMY09DVjhEYWlyN0p0YmZ1Y2ZWNVBubWptN2VLTEw0UzBZYkhLSE5TMUNHLTFfMmY4a0s0MHlBX0ptRzJmUUxUM3RzalBsRUFWUmVPN2EzaUF3QVI2cWtVVmhnQWVtYWhSelc1dUZxX0plcmpPdm1FWHM4UGtrREJPVTBLa0NWb2dINjJiNzNKNUxxVk5RaHI2VHNIRjhSN003LURMdTRDZGg5ZXdBZ2d5TnVYYW5IOGpGQ0lJZGxSYWlSTzdPZmsxbjNKdnZnSkHSAaQDQVVfeXFMUDlhWnlQUnVqRm5KazZaazdsX1pqZVc4UE5mT3huRC1MTGU1M2FBSWF2TlptXzFydk5HZ3VGblNRSUxNVW9BUlZ3UzhuS3dHQ1pnWVREWVVraG8wcTNuUkdpS2lBd05ua0dNUU5TWFpDNkdzMjgwdEJrTlBSeDdKUklpc2xsYmVZa1lnNEpQTVUyRFoxT09FSi1IZGl3aDZ6c0lkZ3dLMG5mdVg2cXJ1dmtsa2RXLTBFRUlOVW9xNGx6RWs2ZWlOTk01TVhyZ3V0VllSMjY3RTRSVmg1OEdOZEliU2VYOHkyNm1UTGJsdDJRbVZZY3pMWU9YRjI5UG5SaHUwYjlOdmZqaEFlVi1pdjZ4aGIxNHBtQzJTRFcwelRhLW9LTVVCZV9ha19sZ0RLTTcxN3llZ0RMZ2c1NlJaS1ozWFZRaDU4VFRaak8wWC1vRVJIbWd6VjJlSWxxYXdoZ3lWVEk1dWoxdENOZTNJdzkyNU55bkwybUYzVnFscHZjdnlFWUpJb1FsbzlpdVBYSEw5RDE1UnJETFBkLWxKSWg3VV91?oc=5"
         }
       ],
       "keywords": [
@@ -485,56 +496,27 @@
       ]
     },
     {
-      "id": "1d087f918952",
-      "title": "حقيقة مرض الانسداد الرئوي المزمن ووفاة الفنان محمد منير",
-      "published": "2026-12-21T16:54:04+00:00",
+      "id": "bd89bf657408",
+      "title": "أمراض المرارة تتسبب في 82% من حالات التهاب البنكرياس بعسير",
+      "published": "2026-12-23T17:45:00+00:00",
       "sources": [
         {
           "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TMzJKbnZEYXBxc3BJRTl5aHhDNV9OMVZsR09vWnFMUXlEcW1nZkRoMmhTZmxTcmdmaEtkaTN5dm1GQTl0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBFNF9EaW85Vk95OVhvMjdSVWVEN05oVVlkNmprLWpralpqbGdqUE8wdVFTcC1CckFxSG1TZUFUdGRoMERS?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "الانسداد الرئوي",
+          "name": "pancreatitis",
+          "keyword": "التهاب البنكرياس",
           "related_drugs": [
             {
-              "slug": "adrenaline",
-              "name": "Adrenaline",
-              "url": "/drugs/adrenaline/"
-            },
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            },
-            {
-              "slug": "norepinephrine",
-              "name": "Norepinephrine",
-              "url": "/drugs/norepinephrine/"
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "fc4728430071",
-      "title": "«شد لحاف الشتا من البرد».. تفاصيل مرض تسبب في وفاة محمد منير",
-      "published": "2026-12-21T09:28:13+00:00",
-      "sources": [
-        {
-          "name": "الوطن",
-          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mX2VyQ0tEeTVVdzJ5YktQUjBnMV8teThFenZvQzZ6ZTF1NG00LXNtT2tFTktRb2NCOEZ5Nm16bU1EeWYydHEtMHUwN0ljeVlpUFVRQVg3OU5yQjJU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "common cold",
-          "keyword": "البرد",
-          "related_drugs": []
         }
       ]
     },
@@ -658,38 +640,32 @@
       ]
     },
     {
-      "id": "2900f46df3c0",
-      "title": "ضبط شخص وسيدة بتهمة تعاطي المخدرات وحيازة فرد خرطوش في الجيزة - بوابة الشروق",
-      "published": "2026-12-27T22:06:14+00:00",
+      "id": "b21f83728465",
+      "title": "هل جينات الاكتئاب ترتبط بأمراض القلب والسكري؟ - القاهرة 24",
+      "published": "2026-12-28T01:22:18+00:00",
       "sources": [
         {
-          "name": "بوابة الشروق",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEU4djUxT1VhbmtMZmFaRngzaTlLRXZYWjFUNENDRU5BZ1plYTV3N2xNUWdvMHYxMUl3aGRZemxSdklPUHZrNm5rUlRlOHFYaW9TWEx0R0dRN0RERzlQdF9tclUwX0xyVGJlVE5BRVRzNFhpbExTMFV5eTEzNXl2N3dDZDJDLWdueW5NSUNHMVh4MHE3SjRGd1JSU2R4NlREQ1YxdU56TQ?oc=5"
+          "name": "القاهرة 24",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1SDZ4VUdfcUJPcGttMjR6MksxdkFoNVdQcjVVZUV0NGZ0YW5NVHl2SE5xZjFMaUN6QWFpcmw0eUtTbkhTZlE?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "substance abuse/dependence",
-          "keyword": "تعاطي المخدرات",
-          "related_drugs": [
-            {
-              "slug": "thiopental",
-              "name": "Thiopental",
-              "url": "/drugs/thiopental/"
-            }
-          ]
+          "name": "depression",
+          "keyword": "الاكتئاب",
+          "related_drugs": []
         }
       ]
     },
     {
-      "id": "e4b71625b4cc",
-      "title": "أدوية خفض الكوليسترول قد تحد من مخاطر أمراض القلب لدى الشباب الأكثر عرضة للإصابة - قناة المملكة",
-      "published": "2026-12-27T21:41:59+00:00",
+      "id": "2e3c74618821",
+      "title": "أميركا تصدر إرشادات جديدة للوقاية من أمراض القلب - قناة ومنصة المشهد - أخبار العالم اليوم",
+      "published": "2026-12-27T23:30:00+00:00",
       "sources": [
         {
-          "name": "قناة المملكة",
-          "link": "https://news.google.com/rss/articles/CBMi8ARBVV95cUxNR3F4ZnFSZ1M5VWRxVkdmLV92X21xTHBkWU1SV0NzWHJvYmtWZXEycHUzMWpmbHNEY01jTHNJN2JBVVNlQjFhQmJPZHJ2MXVuQnNvQ1dMd0xRdEc3eVh6endzYTIwQjIxbHh4dkxaVHJxVG1qcldsYjhuT1VyWGU2eVcwUnZSd3Fpb2Z5dTV1TlFBejZjMXlVZ2ppaTYwU3pfSGpFWWIwYlhMcDBzNE1Ld25rdHA4ZTdLWVpMTDRsVnpJcXpyU09LYzktbDBzX0o3WXRnajBNd2gxWkNfcFJhZVlON0lzM2RXNG05c2tBOGFVd3ZQYnBWLW4yQjVQcnJSZWFVZmJsU3NSanRiLWM4c3c1UDRZTTlndUkxRnlFRzU4Ym1qZUtyOS1oNWRyOExaUlJTUXR5VTBKaXpCU0VoU1IyMEtYcWlPZ0dPV3IzWTl6YmIyeUZoQi1sbks0UlNITjdGUHMyOHMxOENSWW02bmhpaFU0QTNVajItSk16ckl3QTFRRExnaExtMG1QQVNuMzk5UGxfTjhXc0NMbnhGQ3JkVnNQYkNUamd1S2hOQjVpTlB2VVlKZEUzLVB1LTBMd1FRaWY3YkFXZjB4d2hJLXdlT3RULVdJZXExaG1kcF9meGJLUHNNVFR6MGZGeENlM0Z0RW9kQkpWSWhSdlhtTUp6bHg3VnJvSzFHZlM0djZsTGpRbl92cmoyQVpYZ1h0Tm83SmprRk4tNC0wNWFudkFtYmZYUEk5UmtWOGdaTzFMaHBrOWVBZVJsNHlScFlyaHlTa0MxbUYxa2hoYVYwMUFZcUxyUUZJZ0xQNkp4Y3g?oc=5"
+          "name": "قناة ومنصة المشهد - أخبار العالم اليوم",
+          "link": "https://news.google.com/rss/articles/CBMimwRBVV95cUxPVVhtcXFBNWpsQ3BERTEyQ3lpbWhlN1lBS29XdFZ2V3k0OEZocjEzb3lmaWxKMWhwOXFDbVVhelJOR0JRZThPTDVtbVpIVUR4MmZPN0dRQWRmZ19QWEU1NDZBTE9XbHFRbE9jTnd0cThGME81TVhBeUFlaE5XeU5MelpfeWw0MnVnWFVpelpHaGRsNUxtWWFMNEx2ZkpDSnNBUndNLTE5OW4wdTMwR01iMm03blZNZVMxdTRyVWxwZjUtNUkzZnFoZ1EtdWF3UUNqMGp1ZXhqVmdkLWJqSmRKVG50dmduUDdaQU5KR0ZkbnJjWnkxVmNLUDNvQlZ5ZTZPbkhlaTMya2s2M1c1YkdxeG1Dd3hBTEZJdG5ROXFZWGgteER4WjREZWpFSi1uS0dPMTRvNWpjcWt2YlJrejc1NlloT3psb2doV0ZPVVRnMkhHS0IxYVY4bGJXM01qRmtLTnFtdHRmNTNHaU9PaGhiUnJwNVJjWVpBb0otR1ZnWll4elhIcERNNXFjRktCTWZpc0tvQjJCckl5cHN4ZC1oZDl5Z0RKVWl0UmtFcEJMZnFlTmY2UUQyQVZQUnRIbE5WRFVUSUl6UTNDTUFLUF81eWxCTkcybXlGak01UTdkWDlNOVRicHJrRDhmeTh0STVqZUpCSk52ekFMWUtpXzZGbms2emVaV1R2bVZLZ1JzanlqTGYzOHpzUFlIUdIBoARBVV95cUxPbFZVekd0elV5Sy1ucmF2N2RXLXJ4MEZsR0doc05FWDZRdWViU0NlLUdMTmJ1NEZtdjJ6WlNHcWNoUU5yVFA4U3BKWFRjajlvLXE1Y3d6eE9TemhMV2F2Z1ZXMHdMVzRyeUhIbDVCLXRvN2FlTk9WWlhTYm5JVXBxY3pRN2dIbXF4ZFBHYTg1VGpqbzJCLVptLUtmc3dmMTh6ZzN1QVZFRjR4VDExZktGaHE0aW1EY2puMmFuSk9DbW40dnhnX240U1dZeTRGYTk2bmY3TDdRVjdWemlDa01uYU0zaTl2ZTVTNC12cjdUcnFSbEVweUJUdVduLUpYblhLclJhR2ZQazhpd2Jxd3hMSWU3UVFLakhJR0dtWXItVl9HX1dYX3RLS3FPTV9xQnppcFU1bTAzb2dRT0tpTnF3TVJ0Q3N1eUhRX1d5ZjlUa0I0U21rT2o5LXBFRzhYOGIwbjhqaHVZdnMxem81Y2VJZmF0Y3E2OUVRMzFjdlN4OWVWc1o5Y1dOSmZxc2JUajF4Y04wbkRiNGZ4OGhiOHFyVEVmbVVrTTF5clBIVGgyY240Rl84RUtyako0VktIOTNkd3luOXF6MGxqNS1kM3lldmNmdTRlbWFCV09CM213ODlXMlZMQUFNT0JVLUZQVUxzb3JOMHE5U1NqNGdvTFZmaUkxdnEwTXRvNkhCY3M0ZGozRWtGZWMtZENKOVJiM2h3?oc=5"
         }
       ],
       "keywords": [
@@ -712,6 +688,174 @@
               "slug": "niclosamide",
               "name": "Niclosamide",
               "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1115b7b7dc71",
+      "title": "أدوية خفض الكوليسترول قد تحد من مخاطر أمراض القلب لدى الشباب الأكثر عرضة للإصابة",
+      "published": "2026-12-27T22:25:27+00:00",
+      "sources": [
+        {
+          "name": "خبرني",
+          "link": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxQMGFydExIaWlRcU9XQ0FFMmdfMmZ5VzdyYWw3Z3Jpd24wM0dNUmlrN2hzQl94S1JPQWFqSFR5UG1qTk5udjc2dDM4ZnZoLTluamFyUUZuOFVMQmVlcmo2M21hUXRERE44dTF4Q2FjTmFoLWcxcEgzdFQ2cnREM1lZQ0FHa01uUHlGckRjLURKZzlJeWZ2Q0ItSGtEOU9Pb1pxYndJNDBlaldlZkFsS0Z1V0dVdzJBNkZtTlozU2JKbFdtYnNKYVE5bDNSaHBiX0dWajVWbmdEdnp1TG1zSFpWdm91YTMtRjZJYS1yUndsMmpTZVZqSTlocTduMmRqbnZHVVVlYllrRkxHY2d5ZWtwWXVwUUlxSnU0T2pOZEFEcGhUZE9FbXBVOTh5dy15ckdlbDZsUG1NUUp6U3IyYzExZmRlRGZkdE5QZ3h6QThONTlaOThTWHRIclVaTTc5QmdxcDRzangxeG9UMzc1NE5XNUZtaDloLU56d0VGcm12NTZXclBIazNIRjhKQUVFeWE2NDFuNDA5dHplRjZXOGlBWTJicGZPTUptNEVnekZZREM5a3VPcjZUb0NETFVMbl82RVNjRXJHaWxfVk50TUVvbHZNZXZ2R3AxQW56MjZCTkY5UTZ1bUptN29UZnlqUHppaTFxWUdCVUVFQ1BpTDJ1YnhfNWJraENFSDlKcHNlU3FvQUdmb0VibTZ3eE00cnk3QzNRRzVFTHlPWDFXcXlPTTRSLVdZRERJbTZaX0pIZzFobzd0bllVaXc3R0xjZkpXb2JqVjh1bjY2cmtMYUtsZTA2dkF2bXFWTUc0aVlObDl0eUxCSzlR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "أمراض القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "792254205b6f",
+      "title": "تذبذب النوم والإضاءة الليلية يرفعان مخاطر أمراض القلب",
+      "published": "2026-12-27T20:01:27+00:00",
+      "sources": [
+        {
+          "name": "Kurdistan24",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLUmFYUHVlYUtWdnZfbWtvN0w0NXpnWGNwejNLc1FpclZ0akphQTZadlZmTHYtRU13X05xdkNyT0gyQ3lWcTNEYnNHOHFGbEJxQnVvV3ZB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "أمراض القلب",
+          "related_drugs": [
+            {
+              "slug": "dihydralazine",
+              "name": "Dihydralazine",
+              "url": "/drugs/dihydralazine/"
+            },
+            {
+              "slug": "lisinopril",
+              "name": "Lisinopril",
+              "url": "/drugs/lisinopril/"
+            },
+            {
+              "slug": "niclosamide",
+              "name": "Niclosamide",
+              "url": "/drugs/niclosamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1564c465aa1a",
+      "title": "السمنة تصيب 40% من البالغين فى مصر.. أدوية إنقاص الوزن تحقق مبيعات قياسية.. تكلفة السمنة على الاقتصاد المصري تقترب من 14.6 مليار دولار بحلول 2030.. ووزارة الصحة: تكثيف الكشف المبكر عن الأمراض المزمنة - اليوم السابع",
+      "published": "2026-12-27T05:00:00+00:00",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQblRaZExVbHFtNzE2VW1ISWlCRmxmcXVPRHNKVm9PaFNvU0QteFptbzQxa1RPbmdNLVg2US1RcElqVDJHTEliZzNhbGgwRlduNHBhWTlRTm5BS1lpVml4MDd5R1BQdFdteG5IWFgzWG1odnAtZzdkMEJlYm8wS3JTb1I5am13eVQzd2g2eTdKN1FZR2hJN1BtTEthZ1pUeWQ3X0dvNUQtcVp5Q1FYVEVQREVIOWZmRUtDcktnSHFBdW51Mzc0aWs2Sk0zRWVSelZjSHA3Y0NyRGdRS0VvZGxwZjdMY09DVjhEYWlyN0p0YmZ1Y2ZWNVBubWptN2VLTEw0UzBZYkhLSE5TMUNHLTFfMmY4a0s0MHlBX0ptRzJmUUxUM3RzalBsRUFWUmVPN2EzaUF3QVI2cWtVVmhnQWVtYWhSelc1dUZxX0plcmpPdm1FWHM4UGtrREJPVTBLa0NWb2dINjJiNzNKNUxxVk5RaHI2VHNIRjhSN003LURMdTRDZGg5ZXdBZ2d5TnVYYW5IOGpGQ0lJZGxSYWlSTzdPZmsxbjNKdnZnSkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obesity",
+          "keyword": "السمنة",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1d087f918952",
+      "title": "حقيقة مرض الانسداد الرئوي المزمن ووفاة الفنان محمد منير",
+      "published": "2026-12-21T16:54:04+00:00",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1TMzJKbnZEYXBxc3BJRTl5aHhDNV9OMVZsR09vWnFMUXlEcW1nZkRoMmhTZmxTcmdmaEtkaTN5dm1GQTl0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "الانسداد الرئوي",
+          "related_drugs": [
+            {
+              "slug": "adrenaline",
+              "name": "Adrenaline",
+              "url": "/drugs/adrenaline/"
+            },
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            },
+            {
+              "slug": "norepinephrine",
+              "name": "Norepinephrine",
+              "url": "/drugs/norepinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fc4728430071",
+      "title": "«شد لحاف الشتا من البرد».. تفاصيل مرض تسبب في وفاة محمد منير",
+      "published": "2026-12-21T09:28:13+00:00",
+      "sources": [
+        {
+          "name": "الوطن",
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mX2VyQ0tEeTVVdzJ5YktQUjBnMV8teThFenZvQzZ6ZTF1NG00LXNtT2tFTktRb2NCOEZ5Nm16bU1EeWYydHEtMHUwN0ljeVlpUFVRQVg3OU5yQjJU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "common cold",
+          "keyword": "البرد",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2900f46df3c0",
+      "title": "ضبط شخص وسيدة بتهمة تعاطي المخدرات وحيازة فرد خرطوش في الجيزة - بوابة الشروق",
+      "published": "2026-12-27T22:06:14+00:00",
+      "sources": [
+        {
+          "name": "بوابة الشروق",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEU4djUxT1VhbmtMZmFaRngzaTlLRXZYWjFUNENDRU5BZ1plYTV3N2xNUWdvMHYxMUl3aGRZemxSdklPUHZrNm5rUlRlOHFYaW9TWEx0R0dRN0RERzlQdF9tclUwX0xyVGJlVE5BRVRzNFhpbExTMFV5eTEzNXl2N3dDZDJDLWdueW5NSUNHMVh4MHE3SjRGd1JSU2R4NlREQ1YxdU56TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "substance abuse/dependence",
+          "keyword": "تعاطي المخدرات",
+          "related_drugs": [
+            {
+              "slug": "thiopental",
+              "name": "Thiopental",
+              "url": "/drugs/thiopental/"
             }
           ]
         }
@@ -3936,31 +4080,6 @@
               "slug": "niclosamide",
               "name": "Niclosamide",
               "url": "/drugs/niclosamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bd89bf657408",
-      "title": "أمراض المرارة تتسبب في 82% من حالات التهاب البنكرياس بعسير",
-      "published": "2026-12-23T17:45:00+00:00",
-      "sources": [
-        {
-          "name": "https://capsulah.com/",
-          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBFNF9EaW85Vk95OVhvMjdSVWVEN05oVVlkNmprLWpralpqbGdqUE8wdVFTcC1CckFxSG1TZUFUdGRoMERS?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "التهاب البنكرياس",
-          "related_drugs": [
-            {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Methotrexate. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/methotrexate/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # أخبار عن Methotrexate
@@ -40,6 +40,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [الإمارات ثاني دولة عالمياً تعتمد دواء «ويلسردلي» لعلاج فئات محددة من مرضى سرطان الثدي - الإمارات اليوم](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUE43UnpxSkhzcTFyVDE4Z0VDVU5KV0NGQkNuRzdCY0Itd3pobm1rX1EzTU1kV3NmUE5sWUhMc0ZVUmwwR2l6bnNZWHc4M1JOU2p3TDR0QlctN1pMRk91anpKMFFZekVoanp1Z2xFbE1Helc2MzRiQ2dDRkJJTVpJaGlUYw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
+
+المصدر: [الإمارات اليوم](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUE43UnpxSkhzcTFyVDE4Z0VDVU5KV0NGQkNuRzdCY0Itd3pobm1rX1EzTU1kV3NmUE5sWUhMc0ZVUmwwR2l6bnNZWHc4M1JOU2p3TDR0QlctN1pMRk91anpKMFFZekVoanp1Z2xFbE1Helc2MzRiQ2dDRkJJTVpJaGlUYw?oc=5)
+
+---
 
 ### [اختراق علاجي محتمل في سرطان نخاع العظم](https://news.google.com/rss/articles/CBMixAJBVV95cUxPaXlOT1QzaGJOSmJGOGNPdFJDSXpqRkZVWDFJSEJLWTJMV2Vvc0tUOVR6V1I4T3ZlWWd6MDhaclNrc3lBT1NnQTVpWjl5NGNBTTktWXJjTmdNSDlKeEVrNFFXVDVEZ2JhNXpIamdsMmphWG12Qnh5TFdrUS0tYjI2LWt6S2JjU2pWNnI3a29uTkwxay0zTWk3TURMN0ZzOXkyd2pMOUVWTTAyMWdvVnZuX1J0Rkc3bXV4NDNTOU04M1Z1d1dqaVVmRVFMWmhfazh6VDFnT3VzYkFQaE5TWmFxNW9DRVNxekxCUWFjV1VoMEh2WUlEOVdIRi0ta1JTbERVTUNWbVZuOUZBUlN1NmRMTEU2ZUpoTUctbEF6eTZBam1mUjUzTGM2LVh2UXZDX191X0UtTm50TndwY0dOUnpTQnBjaE0?oc=5)
 
@@ -528,16 +538,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZU052S3l6eUNuQmUzajB6MW5IMmFmV1FGX0phLVhLbnJ5aThzRUxnMWtqcVp1MjZSYVA4X2xseHkyb1Y3?oc=5)
-
----
-
-### [ذكاء اصطناعي يحقق حساسية 90.8% في تشخيص نادر سرطان الكلى](https://news.google.com/rss/articles/CBMiREFVX3lxTE1sdEsweXIwNFBGVXFJRDUydS1mdDVncXBfUXhnc3RxTU1NWVlPSkFTa3RSVnluSzM3SzlOOU5wd3cxQjZL?oc=5)
-
-2026-12-20 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «لمفومة هودجكين (Hodgkins lymphoma)» (L3)</span>
-
-المصدر: [capsulah.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE1sdEsweXIwNFBGVXFJRDUydS1mdDVncXBfUXhnc3RxTU1NWVlPSkFTa3RSVnluSzM3SzlOOU5wd3cxQjZL?oc=5)
 
 ---
 
