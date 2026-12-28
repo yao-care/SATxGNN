@@ -157,12 +157,12 @@
     {
       "url": "/news/agomelatine/",
       "title": "أخبار عن Agomelatine",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/alanine/": [
@@ -970,18 +970,6 @@
       "count": 50
     }
   ],
-  "/drugs/chlorambucil/": [
-    {
-      "url": "/news/chlorambucil/",
-      "title": "أخبار عن Chlorambucil",
-      "count": 1
-    },
-    {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
-      "count": 1
-    }
-  ],
   "/drugs/chlordiazepoxide/": [
     {
       "url": "/news/chlordiazepoxide/",
@@ -1333,11 +1321,6 @@
       "url": "/news/neuroblastoma/",
       "title": "أخبار عن الورم الأرومي العصبي (neuroblastoma)",
       "count": 1
-    },
-    {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
-      "count": 1
     }
   ],
   "/drugs/daclatasvir/": [
@@ -1464,11 +1447,6 @@
       "url": "/news/neuroblastoma/",
       "title": "أخبار عن الورم الأرومي العصبي (neuroblastoma)",
       "count": 1
-    },
-    {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
-      "count": 1
     }
   ],
   "/drugs/deferasirox/": [
@@ -1516,12 +1494,12 @@
     {
       "url": "/news/desvenlafaxine/",
       "title": "أخبار عن Desvenlafaxine",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/obsessive-compulsive-disorder/",
@@ -1975,16 +1953,11 @@
     {
       "url": "/news/epirubicin/",
       "title": "أخبار عن Epirubicin",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "أخبار عن ابيضاض الدم النقوي (myeloid leukemia)",
-      "count": 1
-    },
-    {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
       "count": 1
     }
   ],
@@ -3305,16 +3278,11 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "أخبار عن Mercaptopurine",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/myeloid-leukemia/",
       "title": "أخبار عن ابيضاض الدم النقوي (myeloid leukemia)",
-      "count": 1
-    },
-    {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
       "count": 1
     }
   ],
@@ -3503,28 +3471,23 @@
     {
       "url": "/news/mirtazapine/",
       "title": "أخبار عن Mirtazapine",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 14
+      "count": 16
     }
   ],
   "/drugs/mitoxantrone/": [
     {
       "url": "/news/mitoxantrone/",
       "title": "أخبار عن Mitoxantrone",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/head-and-neck-cancer/",
       "title": "أخبار عن سرطان الرأس والعنق (head and neck cancer)",
-      "count": 1
-    },
-    {
-      "url": "/news/small-cell-lung-carcinoma/",
-      "title": "أخبار عن سرطان الرئة صغير الخلايا (small cell lung carcinoma)",
       "count": 1
     }
   ],
@@ -3921,7 +3884,7 @@
     {
       "url": "/news/depression/",
       "title": "أخبار عن الاكتئاب (depression)",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/anxiety-disorder/",
