@@ -38,6 +38,16 @@ last_modified_at: 2026-12-28
 
 ## أخبار ذات صلة (50)
 
+### [سرطان البنكرياس.. معركة مريضة مع الزمن تصل إلى الإليزيه](https://news.google.com/rss/articles/CBMicEFVX3lxTE9lWGwwTnRxY1o5NUFqSG9yalM1Y2VFQnpma1UxUUJNNEVhcW1vem5Henk4dERlNmNJa1BQTjF2clVRVEFwOEFaOHZJRzdUNHo3em9UNjFTVUNxbmY5d3hLaTIxWU9HXzd4dzI5NkFXVUI?oc=5)
+
+2026-12-28 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
+
+المصدر: [ARABNEWS24.CA](https://news.google.com/rss/articles/CBMicEFVX3lxTE9lWGwwTnRxY1o5NUFqSG9yalM1Y2VFQnpma1UxUUJNNEVhcW1vem5Henk4dERlNmNJa1BQTjF2clVRVEFwOEFaOHZJRzdUNHo3em9UNjFTVUNxbmY5d3hLaTIxWU9HXzd4dzI5NkFXVUI?oc=5)
+
+---
+
 ### [الإمارات ثاني دولة عالمياً تعتمد دواء «ويلسردلي» لعلاج فئات محددة من مرضى سرطان الثدي - الإمارات اليوم](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUE43UnpxSkhzcTFyVDE4Z0VDVU5KV0NGQkNuRzdCY0Itd3pobm1rX1EzTU1kV3NmUE5sWUhMc0ZVUmwwR2l6bnNZWHc4M1JOU2p3TDR0QlctN1pMRk91anpKMFFZekVoanp1Z2xFbE1Helc2MzRiQ2dDRkJJTVpJaGlUYw?oc=5)
 
 2026-12-28 <span class="news-indication-tag">سرطان</span>
@@ -115,6 +125,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitgNBVV95cUxPMzR3RGczU2I1SV9VRG5xaEFGOXdpRlhSb0FPcXNxSkZyc1FzZXlwdzJjZnRtblRfWGFvWnpSamJVRHZrcEdEeG4tZUxacTYtSE01b2FMSFRLVF93OTVZMi14M1doLU1GNEFHNUVhZnFJQlpvTjRsUnlWVHFSR29waFRnQUUtWUZCY09yeUVCdi1KRzFsald5RFM4YVdOQ3BIeC10ZFM0ZXZ4cm5vOVVkdXc0VTVORy1pTjlzWENYV1JTRGJoZnZydW5vQmVrLXY0RTJibl9VWFFsYmgyVXAycGl5YWVpU3k0V1ZCLUJaVHlhME9tWDd1Z1BJYmdxcE5JS3RHWnpHeS1IODEzelkwZG5KQjNvdElLNjVTalFicU4teVBXUmo0WU55R3lMaDVQQi1Xb0VMTGF0SDRtaFFKd1FkckhCbXBacDhGMG5ycUJDVHpJZm9STWlTMUE1ME8yRVhMVC1IZ3I2Y1FQMjNtTjI3TGgtUEJmMFB6enJYeFlKNmdIS09TNDJvMzEzWkZvYmxfTHFDNmVwMlpIUGljOFhRRGpxT2M2MEdCSEdBQmI1VlFZX0E?oc=5)
+
+---
+
+### [أكثر من 100 ألف مريض سرطان في إنجلترا ينتظرون العلاج - عرب لندن](https://news.google.com/rss/articles/CBMinANBVV95cUxNQlZBMERCdVZybjJ2RWdab3QxdFlaZHRVbEdCUVVBN2Z6WUxSeG9yam9TYU5vSHJLcE9Ud1p0MDNWZXhYUGxpdEZMR1hvZE9zbzhHN2dWTERjSWFEWlVJNTIyekxnWmlSTnRRTFVhRUJGVWpZZkpnUzFBSlZqWlcyWGcyQUtSTVh1RHcwV0NuRG8ycmlITHR0LUZYWVQ4aUd4RkotaW02V0ppZHc3ZlZra1c4WkJlZ3NYTHZCcU1YTjZqTllHRTJHWXNYbHFUc3NCZTA4dkM5ZzZFWThkY2dwUVcwTHBtZmtXM053WXhkQ0JqVUdnMkt4bzA5c3dLb1FuTi10MmV3alFiQlZ3RENQaEdhdTRMS0lWWlRRX0NYWGZsQXhsSnd1bkhUQ3Fsb25SWUs1dDZFOGZ5Vm9MVWYxdmZXbVZOTHFaY1doWlFhbmxPNEhHOTk0bDFwM2J3SUZCRW9wOFRxckpUbEY3NFMtMVVGNnJGQXV4amtMbGJWNndOMC1OME1YVzlVdzg3bzNCb05fbWd6Qm03aUFS?oc=5)
+
+2026-12-26 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
+
+المصدر: [عرب لندن](https://news.google.com/rss/articles/CBMinANBVV95cUxNQlZBMERCdVZybjJ2RWdab3QxdFlaZHRVbEdCUVVBN2Z6WUxSeG9yam9TYU5vSHJLcE9Ud1p0MDNWZXhYUGxpdEZMR1hvZE9zbzhHN2dWTERjSWFEWlVJNTIyekxnWmlSTnRRTFVhRUJGVWpZZkpnUzFBSlZqWlcyWGcyQUtSTVh1RHcwV0NuRG8ycmlITHR0LUZYWVQ4aUd4RkotaW02V0ppZHc3ZlZra1c4WkJlZ3NYTHZCcU1YTjZqTllHRTJHWXNYbHFUc3NCZTA4dkM5ZzZFWThkY2dwUVcwTHBtZmtXM053WXhkQ0JqVUdnMkt4bzA5c3dLb1FuTi10MmV3alFiQlZ3RENQaEdhdTRMS0lWWlRRX0NYWGZsQXhsSnd1bkhUQ3Fsb25SWUs1dDZFOGZ5Vm9MVWYxdmZXbVZOTHFaY1doWlFhbmxPNEhHOTk0bDFwM2J3SUZCRW9wOFRxckpUbEY3NFMtMVVGNnJGQXV4amtMbGJWNndOMC1OME1YVzlVdzg3bzNCb05fbWd6Qm03aUFS?oc=5)
 
 ---
 
@@ -515,26 +535,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
 
 المصدر: [Masrawy](https://news.google.com/rss/articles/CBMigARBVV95cUxQTzRLdlYzTkFralFuRzBfRV9jMEV6aHoxR2xoNjFNVTktYVpBTmRFdWR1bWJpRGE2UHllcFZYdUJsNlVrNTZFV1puajg3YUwzcFpNTmxUTlk4TlBsdy1leGh6SmJLWDhqX2JwNU5vMWlVM2lEbEloQU1jMVcxR21idWdWeUJDeVVXTDlHZjJJVm9mWjBNRl9ySlVDdWl2NVd4SmdkVTFhTEt4M0lTZUxXZjFabXJydGhyUWxCclB0N19ZRFdLSUJXOGd0bndlWkpZaElZdUgxVXA1UDJxSlloa1VUOXRMX0tSbm9kLWFGSEZCVlgtaWtiWHR3Ml9LbXlyQU1abEFIbTVqOC1TVzNwUWxRcE8xTkRNZU8zT3NYa0JkY1pjbXNtZjFiS0xDaHBHN3NVSDlobW1YbExIc1NLSDU0SzVYN190MEFCbFNVb3ZDSmJOUm5jSGxiMzBMazFPRHByb2E1LXU4QnpDWjIxdC1YRHk1bktCN3VFSzNPVnlva1lUQ29TckdVZnNPbXpmdGNEOUFzTlJRbnVWcl83VXdaTGFhVXJGU0RxeVUyUXQydUFmUExNUVhKVHd3TWRKU2dtZVB5N0g0bUwzYUVkQ3diUC1aTVo4Rl9tSGd3YlBIMDJKdkxVVS1uQldWcF9Bb21YVGVvd19HV2xUdW4tUdIBhgRBVV95cUxPdGF4Q0RXU1JYS0tsVUJucEhtNWRLSmwwaGJmdDdVRmZxaE4ta0RET0hWbm9xb1NmdU8yb3lQblUyQmMyRGp4RnpGZ01rTm9mSlJlTzhfODZpRkVVNXRBaU5DbDBjNmNocUJhd0tuOVdNQUQzOFR2djVqem5mUkV5NmJNa0IyVXBFdHpUenU2eXFYWndYZ09fUjdZdGQ1OHlJQjNwRUk4RzZGcHUwdkU4N2Z6UjBUb253NXFVUVQ3OVdTMW5WU1M2ai1haUpULUZaeHFSZlVwekV1OF9FVHhsMnM5b2lGM2ZERFlEZzZ5MHVuSFBLWEZZWW5USjJReVpWYkVrODNrOXBYMFF1TG5udWtBRUx2bC1HUkkyNmdEWXJhVWRDS2VfX2hIRWs0SDdvbHdyRlVJQUU2VnUwdDd5bTdwMUtTZUh5eXV2b0NQNXgwN3ZiZm45cUViX2l5Q28wdFJ0QzZxejRRLXMzQ082V0Q3Q1VBblRTRlBiMUZFWEtndi1MMGoza1hKQkdrYVczY0pKUTVtbElpU09zOG1oU1NlZ3pqVFdmdzZnZHZCTXZLVEE3UU1TTHNYbThHTjBRRkRaNGZQalh1TlNTU28tVDFOOWNnX2xkc1FmQWwtd1FqelpGYVk3ZkxSbWFFQ0ZBNXNNMi1xSW9ZXzJPb1U4bmtjMnJUUQ?oc=5)
-
----
-
-### [استراتيجية جديدة تحد من سرطان نخاع العظم - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9NUEc4ejdmS1ZzbFNZa05MVlpyOGF6OVluMTVvN2dHeXpUV3ozNndPUDRDTFJOakpGUXRmazhjQVlJaFQ2?oc=5)
-
-2026-12-21 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
-
-المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTE9NUEc4ejdmS1ZzbFNZa05MVlpyOGF6OVluMTVvN2dHeXpUV3ozNndPUDRDTFJOakpGUXRmazhjQVlJaFQ2?oc=5)
-
----
-
-### [أبحاث بالرياض تكشف صعوبات ناجين من سرطان الرأس والعنق مع أداة ذكاء اصطناعي](https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZU052S3l6eUNuQmUzajB6MW5IMmFmV1FGX0phLVhLbnJ5aThzRUxnMWtqcVp1MjZSYVA4X2xseHkyb1Y3?oc=5)
-
-2026-12-21 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الرأس والعنق</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الابيضاض النقوي (myeloid leukemia)» (L4)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1ZU052S3l6eUNuQmUzajB6MW5IMmFmV1FGX0phLVhLbnJ5aThzRUxnMWtqcVp1MjZSYVA4X2xseHkyb1Y3?oc=5)
 
 ---
 

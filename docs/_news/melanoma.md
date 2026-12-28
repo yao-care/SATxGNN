@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الميلانوما (melanoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الميلانوما (melanoma). 8 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الميلانوما (melanoma). 10 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-28
 ---
 
 # أخبار عن الميلانوما (melanoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الميلانوما (melanoma)؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>الميلانوما (melanoma)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>الميلانوما (melanoma)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,23 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (10)
+
+### [سماكة الميلانوما تحدد فرص البقاء على قيد الحياة](https://news.google.com/rss/articles/CBMiREFVX3lxTFB5OEM0UFFRZEY2ZHhUVmpBa0JMSUtYQ3QycXFWd2FVYTYxbExfS3p1dWVhVU9yMm5MWXFybWpYU0w3SlN4?oc=5)
+
+2026-12-27
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTFB5OEM0UFFRZEY2ZHhUVmpBa0JMSUtYQ3QycXFWd2FVYTYxbExfS3p1dWVhVU9yMm5MWXFybWpYU0w3SlN4?oc=5)
+
+---
+
+### [4 تغيرات في الشامة قد تكشف الميلانوما مبكراً وتحسن فرص الشفاء](https://news.google.com/rss/articles/CBMiREFVX3lxTE1vSFF2RC1PWEo4NXNKR1RGVUx2VDFJc21yZy1lUDREbE5hMDR2V3V1MVJIeW5YLUZkLUt0c3lBOU9RSXR0?oc=5)
+
+2026-12-23
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE1vSFF2RC1PWEo4NXNKR1RGVUx2VDFJc21yZy1lUDREbE5hMDR2V3V1MVJIeW5YLUZkLUt0c3lBOU9RSXR0?oc=5)
+
+---
 
 ### [سرطان الميلانوما.. 4 علامات تحذيرية قد تظهر على شكل شامة](https://news.google.com/rss/articles/CBMiSEFVX3lxTE0xMVFMWlh2WXpRRTdldTBFRDhtUFNXRVRPcXMwUW1faWl2MzA3WjEtSzMwSVpBSXF5RVBiai1lem01ek8tRTYyeQ?oc=5)
 

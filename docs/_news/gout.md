@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن النقرس (gout)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن النقرس (gout). 13 خبرًا، 11 من الأدوية ذات الصلة."
+description: "أخبار صحية عن النقرس (gout). 16 خبرًا، 11 من الأدوية ذات الصلة."
 permalink: /news/gout/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-28
 ---
 
 # أخبار عن النقرس (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ النقرس (gout)؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>النقرس (gout)</strong> و11 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>النقرس (gout)</strong> و11 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,31 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (16)
+
+### [ظن الرجل أن مرض النقرس قد عاوده، لكنه صُدم عندما اكتشف أنه مصاب بسرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmxSU2NTU280bHpnUVFRa2lxQ2o0bnhIWXdBVDUzeC1Xc2E5eDZ2c3VhYldMQWd6NVAzdW80ODliVE8zRHdaS0o1NG9oem0ybHVGT1IxX2pGNmR4SlREY2xBa1VXOHNld3BxYjZRNjVNZGFobjFjeFJUWWZTZW5xYVNLVDhTcU9fS0lXMnN4T19pY0d3T0ZFeDFsN1l5TzQ?oc=5)
+
+2026-12-27
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmxSU2NTU280bHpnUVFRa2lxQ2o0bnhIWXdBVDUzeC1Xc2E5eDZ2c3VhYldMQWd6NVAzdW80ODliVE8zRHdaS0o1NG9oem0ybHVGT1IxX2pGNmR4SlREY2xBa1VXOHNld3BxYjZRNjVNZGFobjFjeFJUWWZTZW5xYVNLVDhTcU9fS0lXMnN4T19pY0d3T0ZFeDFsN1l5TzQ?oc=5)
+
+---
+
+### [هل تناول مرق العظام يسبب تفاقم النقرس؟](https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZcGdMaVA2M3JpM0pZSGNldnBiNklPcnZlVlNPUUhCT1BnVXFZbU5uM1ZkS0hVQXF4dVJ2ZDhEVV9UeVBKTHp3SHhFSWdEeU50NTF4TFhUQ0xsc0R5S2tYTUdST0Y5QXVHWGhPN0Qxbkk5cWlV?oc=5)
+
+2026-12-27
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZcGdMaVA2M3JpM0pZSGNldnBiNklPcnZlVlNPUUhCT1BnVXFZbU5uM1ZkS0hVQXF4dVJ2ZDhEVV9UeVBKTHp3SHhFSWdEeU50NTF4TFhUQ0xsc0R5S2tYTUdST0Y5QXVHWGhPN0Qxbkk5cWlV?oc=5)
+
+---
+
+### [يمكن أن يؤدي تناول طبق مفضل خلال عيد رأس السنة القمرية (تيت) بسهولة إلى نوبات النقرس لدى الأشخاص المصابين بهذا المرض.](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVY2bVVYY3JTNHliLUpYb09nSlVvVEF0Q2EyZDB1UzZNN1ppclRDWGpJU2JtQUwxYXBvSUlDUnVfdkdlVjFURmNPRTJieDZvN1dqelNrblNlRnhDa2dmUGN2SE9BeEJubTlvcnFBaWVVWXhiWHJuQVJwT3llMUQtOVNTVENXOXBFd0xMVVZkaw?oc=5)
+
+2026-12-26
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVY2bVVYY3JTNHliLUpYb09nSlVvVEF0Q2EyZDB1UzZNN1ppclRDWGpJU2JtQUwxYXBvSUlDUnVfdkdlVjFURmNPRTJieDZvN1dqelNrblNlRnhDa2dmUGN2SE9BeEJubTlvcnFBaWVVWXhiWHJuQVJwT3llMUQtOVNTVENXOXBFd0xMVVZkaw?oc=5)
+
+---
 
 ### [خمسة أخطاء في الطقس البارد تؤدي إلى نوبات النقرس الحادة.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUlQ4WGh6ZjU4eFNKZEZjTzh4WnlMczhzamRxMEV4Wmk2Mm9QRDRmMi1naVRLNExDY3pZaXludHNhbGlSY3BzeDZRREZuX0o1NmtJeF9sR3RZV0lyVkl6dUQzTExmc3NNYW1PanBjQ1UtN0NxaVFqZ1QzMlJxRE5MaVl1V1UwQkdnNmFJ?oc=5)
 

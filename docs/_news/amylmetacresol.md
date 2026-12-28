@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Amylmetacresol. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/amylmetacresol/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # أخبار عن Amylmetacresol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Amylmetacresol؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Amylmetacresol</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Amylmetacresol</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (17)
 
 ### [أربع عادات في عطلة نهاية الأسبوع قد تفاقم أعراض القولون العصبي - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
 
@@ -211,16 +211,6 @@ last_modified_at: 2026-12-25
 <span class="news-basis">الصلة: “التهاب القزحية” → داعي الاستعمال المتوقع «uveitis» (L5)</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTFA4WjY4Rm1TbVp5Y2FuVlVxWW5LUHFzRmszQzFvMkVaTlNxTDJFbWpXVWtkdG5ub2hRbGF2T2N5Z0ctd21C?oc=5)
-
----
-
-### [تناول الفشار لمرضى القولون العصبي.. مفيد أم ضار؟](https://news.google.com/rss/articles/CBMiywNBVV95cUxOemJvdGxWSFVpanFobGgwRm1FblNtcjVrU2NCX0FnWEdiQkRybk5vdTk1Vzg1MHlUTk1WMW5IOWpOVWVhbzg2LWJBRzVxNnFuR1Mxdk5YQ2dMeVczRmllT09RYU8yVjVibTdIZkczRjhFTzBabmo5N0NRUEpwUWI4LVRhaDYyaXVzTWIxa0J1MTNMWVl0d2NaTVFQTmNIZTA2bVZTM3M0cEUxa3k5Y244aUt3cDRHWmNtZmxjWklVZGxHNk5ab3FSNDlFcUdrNDBUVVluUXd0SEJNYXBNUjY2c0o1bU15d2ZRZ2trRHZaRjVqS1lyZEhzdnNqeDAwazZSOGJLLTB2WWtVQUo5X1l1OXM1TUVoMDBqekxXQ1dKTm9aeWtic0hpMklmanF6OXJFZDEzc3Fnako2TUlMSkJxOUZNS1RmTmtseVk3QS1fcndUU0JBU2czZ3l0ZWIxR21neG1lRjhOdlFoMEZaZi1QNV93T19yOUR3UXBBZ3hnVWhiYmh1bS1yVFo2RktleHptblpCTWY4QV9ISDB3emsyeTA3U3ZKZFNKLWZtbnE3VG9SSnNZa3lsWmlBRWZTVmFZNjZhZzZlZHhHRzjSAdADQVVfeXFMT0tZRXFoRi1ucVVkanlPbDZ2TkFrVlNPVDBrVXJIQnZEZUtPbTZyMXFIcllYRzZMQmdVUlhUVy1VbV9ZRVZTbE1qVFkyWG50MWVxUV9URVFQMVRjTHlma2t4Q3FoLUxJNkd0b1lYTVBJMExLSF92VjIyVVBKaUdMZndOMEwySWlmRVFGQmozdTh6MWVGUmVyWjBCQkdFVjlOaDgzTFVCSkJaaVBEOWE3dFZhdUFScldGb0Z1Yjc5b3BxMnAxVnhLUWZWZXFtMlV2VDNqYVU2aUF3ZzN1Rnd3bUxpN2E3MWFtdkpVRlJ3NDlxanFlYTB1VE1kMjNCbUNocnNCampqaGF1TkNUbHlFOFJYZE9HMVhiYlJNaldRTHNQUkNtbDFXNlFpUlFkX191TG03YXhzZkh3bnowTkhIQmZLRk1IM1lrVlVtR2tHam01cGNNLVlrN0FrT2dkSDdrX1NRUXpNYlJMalNKVnJueVktM0c0a1VPN2hpakxaSmM2VElyTzJLc3pDM0RsOW41UXFZRlljZjJ5ekdQQnI5QVJlaUsyd2FGcTRwMVpHcHdsV3JUV0hlQktOcjZWa1hhUlZLTlcwYmJ6Y2wxRFFDaDM?oc=5)
-
-2026-11-28 <span class="news-indication-tag">القولون العصبي</span>
-
-<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
-
-المصدر: [الكونسلتو](https://news.google.com/rss/articles/CBMiywNBVV95cUxOemJvdGxWSFVpanFobGgwRm1FblNtcjVrU2NCX0FnWEdiQkRybk5vdTk1Vzg1MHlUTk1WMW5IOWpOVWVhbzg2LWJBRzVxNnFuR1Mxdk5YQ2dMeVczRmllT09RYU8yVjVibTdIZkczRjhFTzBabmo5N0NRUEpwUWI4LVRhaDYyaXVzTWIxa0J1MTNMWVl0d2NaTVFQTmNIZTA2bVZTM3M0cEUxa3k5Y244aUt3cDRHWmNtZmxjWklVZGxHNk5ab3FSNDlFcUdrNDBUVVluUXd0SEJNYXBNUjY2c0o1bU15d2ZRZ2trRHZaRjVqS1lyZEhzdnNqeDAwazZSOGJLLTB2WWtVQUo5X1l1OXM1TUVoMDBqekxXQ1dKTm9aeWtic0hpMklmanF6OXJFZDEzc3Fnako2TUlMSkJxOUZNS1RmTmtseVk3QS1fcndUU0JBU2czZ3l0ZWIxR21neG1lRjhOdlFoMEZaZi1QNV93T19yOUR3UXBBZ3hnVWhiYmh1bS1yVFo2RktleHptblpCTWY4QV9ISDB3emsyeTA3U3ZKZFNKLWZtbnE3VG9SSnNZa3lsWmlBRWZTVmFZNjZhZzZlZHhHRzjSAdADQVVfeXFMT0tZRXFoRi1ucVVkanlPbDZ2TkFrVlNPVDBrVXJIQnZEZUtPbTZyMXFIcllYRzZMQmdVUlhUVy1VbV9ZRVZTbE1qVFkyWG50MWVxUV9URVFQMVRjTHlma2t4Q3FoLUxJNkd0b1lYTVBJMExLSF92VjIyVVBKaUdMZndOMEwySWlmRVFGQmozdTh6MWVGUmVyWjBCQkdFVjlOaDgzTFVCSkJaaVBEOWE3dFZhdUFScldGb0Z1Yjc5b3BxMnAxVnhLUWZWZXFtMlV2VDNqYVU2aUF3ZzN1Rnd3bUxpN2E3MWFtdkpVRlJ3NDlxanFlYTB1VE1kMjNCbUNocnNCampqaGF1TkNUbHlFOFJYZE9HMVhiYlJNaldRTHNQUkNtbDFXNlFpUlFkX191TG03YXhzZkh3bnowTkhIQmZLRk1IM1lrVlVtR2tHam01cGNNLVlrN0FrT2dkSDdrX1NRUXpNYlJMalNKVnJueVktM0c0a1VPN2hpakxaSmM2VElyTzJLc3pDM0RsOW41UXFZRlljZjJ5ekdQQnI5QVJlaUsyd2FGcTRwMVpHcHdsV3JUV0hlQktOcjZWa1hhUlZLTlcwYmJ6Y2wxRFFDaDM?oc=5)
 
 ---
 
