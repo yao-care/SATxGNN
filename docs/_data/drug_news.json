@@ -345,17 +345,12 @@
     {
       "url": "/news/amylmetacresol/",
       "title": "أخبار عن Amylmetacresol",
-      "count": 18
+      "count": 17
     },
     {
       "url": "/news/irritable-bowel-syndrome/",
       "title": "أخبار عن القولون العصبي (irritable bowel syndrome)",
       "count": 17
-    },
-    {
-      "url": "/news/uveitis/",
-      "title": "أخبار عن التهاب القزحية (uveitis)",
-      "count": 1
     }
   ],
   "/drugs/anastrozole/": [
@@ -853,12 +848,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "أخبار عن Carfilzomib",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -1242,12 +1237,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "أخبار عن Cobimetinib",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -1931,7 +1926,7 @@
     {
       "url": "/news/epinephrine/",
       "title": "أخبار عن Epinephrine",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/obstructive-lung-disease/",
@@ -1942,11 +1937,6 @@
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
       "count": 13
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "أخبار عن الحساسية المفرطة (anaphylaxis)",
-      "count": 1
     }
   ],
   "/drugs/epirubicin/": [
@@ -2111,6 +2101,11 @@
       "url": "/news/cancer/",
       "title": "أخبار عن سرطان (cancer)",
       "count": 50
+    },
+    {
+      "url": "/news/renal-cell-carcinoma/",
+      "title": "أخبار عن سرطان الخلايا الكلوية (renal cell carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/exemestane/": [
@@ -2233,18 +2228,6 @@
     {
       "url": "/news/leprosy/",
       "title": "أخبار عن الجذام (leprosy)",
-      "count": 1
-    }
-  ],
-  "/drugs/fluorometholone/": [
-    {
-      "url": "/news/fluorometholone/",
-      "title": "أخبار عن Fluorometholone",
-      "count": 1
-    },
-    {
-      "url": "/news/uveitis/",
-      "title": "أخبار عن التهاب القزحية (uveitis)",
       "count": 1
     }
   ],
@@ -2592,18 +2575,6 @@
       "count": 2
     }
   ],
-  "/drugs/homatropine/": [
-    {
-      "url": "/news/homatropine/",
-      "title": "أخبار عن Homatropine",
-      "count": 1
-    },
-    {
-      "url": "/news/uveitis/",
-      "title": "أخبار عن التهاب القزحية (uveitis)",
-      "count": 1
-    }
-  ],
   "/drugs/hyaluronidase/": [
     {
       "url": "/news/hyaluronidase/",
@@ -2851,24 +2822,12 @@
     {
       "url": "/news/ipilimumab/",
       "title": "أخبار عن Ipilimumab",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 10
-    }
-  ],
-  "/drugs/ipratropium/": [
-    {
-      "url": "/news/ipratropium/",
-      "title": "أخبار عن Ipratropium",
-      "count": 1
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "أخبار عن الحساسية المفرطة (anaphylaxis)",
-      "count": 1
+      "count": 9
     }
   ],
   "/drugs/iron/": [
@@ -3907,6 +3866,11 @@
       "url": "/news/fibroblastic-neoplasm/",
       "title": "أخبار عن الأورام الليفية (fibroblastic neoplasm)",
       "count": 2
+    },
+    {
+      "url": "/news/renal-cell-carcinoma/",
+      "title": "أخبار عن سرطان الخلايا الكلوية (renal cell carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/pefloxacin/": [
@@ -4363,18 +4327,6 @@
       "count": 3
     }
   ],
-  "/drugs/rimexolone/": [
-    {
-      "url": "/news/rimexolone/",
-      "title": "أخبار عن Rimexolone",
-      "count": 1
-    },
-    {
-      "url": "/news/uveitis/",
-      "title": "أخبار عن التهاب القزحية (uveitis)",
-      "count": 1
-    }
-  ],
   "/drugs/risankizumab/": [
     {
       "url": "/news/risankizumab/",
@@ -4563,17 +4515,12 @@
     {
       "url": "/news/salbutamol/",
       "title": "أخبار عن Salbutamol",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/asthma/",
       "title": "أخبار عن الربو (asthma)",
       "count": 13
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "أخبار عن الحساسية المفرطة (anaphylaxis)",
-      "count": 1
     }
   ],
   "/drugs/selegiline/": [
@@ -4786,6 +4733,18 @@
       "count": 9
     }
   ],
+  "/drugs/sunitinib/": [
+    {
+      "url": "/news/sunitinib/",
+      "title": "أخبار عن Sunitinib",
+      "count": 1
+    },
+    {
+      "url": "/news/renal-cell-carcinoma/",
+      "title": "أخبار عن سرطان الخلايا الكلوية (renal cell carcinoma)",
+      "count": 1
+    }
+  ],
   "/drugs/tamsulosin/": [
     {
       "url": "/news/tamsulosin/",
@@ -4883,6 +4842,18 @@
       "url": "/news/intracerebral-hemorrhage/",
       "title": "أخبار عن نزيف المخ (intracerebral hemorrhage)",
       "count": 11
+    }
+  ],
+  "/drugs/temsirolimus/": [
+    {
+      "url": "/news/temsirolimus/",
+      "title": "أخبار عن Temsirolimus",
+      "count": 1
+    },
+    {
+      "url": "/news/renal-cell-carcinoma/",
+      "title": "أخبار عن سرطان الخلايا الكلوية (renal cell carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/tenoxicam/": [
@@ -5030,18 +5001,6 @@
       "url": "/news/migraine-disorder/",
       "title": "أخبار عن الشقيقة (migraine disorder)",
       "count": 46
-    }
-  ],
-  "/drugs/tobramycin/": [
-    {
-      "url": "/news/tobramycin/",
-      "title": "أخبار عن Tobramycin",
-      "count": 1
-    },
-    {
-      "url": "/news/uveitis/",
-      "title": "أخبار عن التهاب القزحية (uveitis)",
-      "count": 1
     }
   ],
   "/drugs/tocilizumab/": [
@@ -5313,12 +5272,17 @@
     {
       "url": "/news/vandetanib/",
       "title": "أخبار عن Vandetanib",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/renal-carcinoma/",
       "title": "أخبار عن سرطان الكلى (renal carcinoma)",
       "count": 25
+    },
+    {
+      "url": "/news/renal-cell-carcinoma/",
+      "title": "أخبار عن سرطان الخلايا الكلوية (renal cell carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/varenicline/": [

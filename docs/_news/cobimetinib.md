@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cobimetinib. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن Cobimetinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cobimetinib؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Cobimetinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Cobimetinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (11)
 
 ### [سماكة الميلانوما تحدد فرص البقاء على قيد الحياة](https://news.google.com/rss/articles/CBMiREFVX3lxTFB5OEM0UFFRZEY2ZHhUVmpBa0JMSUtYQ3QycXFWd2FVYTYxbExfS3p1dWVhVU9yMm5MWXFybWpYU0w3SlN4?oc=5)
 
@@ -150,16 +150,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">الصلة: “الميلانوما” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Daily Beirut](https://news.google.com/rss/articles/CBMi7ANBVV95cUxON29hODdsWGFZUG82dmI4TWg5REJfZHgwS09ZOUtUUkxEQVA5eWluenlHWjRiT1lMaW1EelBKRl82RHVPY3h1Sm1IaXAtUmprQUNHcWRTYkJ2amhpVnluenNBWnFBWW5NOHhobjI3SWpFZ0dIQlJmWVdlZE5wQ1RSdjFWaHJBODVDX2xZNFJTZGpGdFE1TFNrT2RQZGw5djhGeFItQ0RYU1Y3QUd1X0FnamZ3QUtUZ0pXOElMSEtPNEdILXZRN2M5dHpSMmQxZVA4akFmREJmN0h1YUNROEtmdGdHUkM3X0VOSVBDOHlfTEZMdVl6Ri13eXpLNnNlUk12VTFEd1BoaVFpc3lwMG9ZWUN0UEhYbE9Cdnp6VUJ6VWdVY2lHTm5wUDR6aFFIeHg5emMyQ1lCdTZwbkVjLTJFdDFzTWV5a3VnTUxlTXM1VVpPWDlzTV9KSUhQU3VxTWM0NjRwY3B4bWMtZ05xbHBMTmstZlBXZE51QjduYzU5emlJLXRkYXhLb2R4U0xsUjNYUFBhV1NCNkp3bTd5cnBvX1dQQWJ2U0ZZZ3NtM1V1NGplTlZoLTlQZVo1bDB6TGFKN1JZWUZUM0pZNEppNG5XY3Z3U0VESWhHY0tlVUNlZFJxV3pCUlFGYUtQSGg?oc=5)
-
----
-
-### [علاج خلوي يستهدف الميلانوما المتقدمة - جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kcjJ1ZDFEUDJOU2lnaVZiM01VdElzOXFPQVBuSnFEdGRMbTV0a1hUdmduYVRQNl9zR0IydDBSUVd1VlJna2pONTRHV0F3WlZGNW9mRtIBWEFVX3lxTE9ILXZRLWZSamp2M3ZVNC01RVRUX2pqWkIzdmg4OHR0UTVsdXFuTS1UTDZfb2VhLW51S0V2ZDh3dmVEb0ZPVVJXQld3dnBPbFNULWdBdDBLYUY?oc=5)
-
-2026-11-29 <span class="news-indication-tag">الميلانوما</span>
-
-<span class="news-basis">الصلة: “الميلانوما” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [جريدة الوطن السعودية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kcjJ1ZDFEUDJOU2lnaVZiM01VdElzOXFPQVBuSnFEdGRMbTV0a1hUdmduYVRQNl9zR0IydDBSUVd1VlJna2pONTRHV0F3WlZGNW9mRtIBWEFVX3lxTE9ILXZRLWZSamp2M3ZVNC01RVRUX2pqWkIzdmg4OHR0UTVsdXFuTS1UTDZfb2VhLW51S0V2ZDh3dmVEb0ZPVVJXQld3dnBPbFNULWdBdDBLYUY?oc=5)
 
 ---
 

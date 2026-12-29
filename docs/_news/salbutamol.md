@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Salbutamol. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/salbutamol/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن Salbutamol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Salbutamol؟">
-يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Salbutamol</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>20 خبرًا</strong> عن <strong>Salbutamol</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/salbutamol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (21)
+## أخبار ذات صلة (20)
 
 ### [كيف تهدد الجسيمات الدقيقة مرضى الربو والقلب والأطفال وكبار السن؟ تحذير من تلوث الهواء](https://news.google.com/rss/articles/CBMiwgVBVV95cUxNQ3ozUFk2YU9QMnIweUNJVWpHdm9IQUhDTS1mZGhSNGFMQXh3OURyeFlNVDMwYV9oM19KSWhuNWtPeTlKWWt0SDBHU2dyMWFHVlJudE1xNGZnNWdPZkVReExNcl9Uc0xLSWZUY0JqMldKc3dNYkY0RDlRdS1qS3Z3WXU0RU1GRG5oSWRYdUdEaXhWbFVjOEx2MlRCUjRIVDhBREFTb2otQUg4a25SanFFWkphdDJ2b1piLS04dVRRQkgwV1g5NXJKQmpReFpkU1dxR2laNXkwb295bGRmNE9PWjZWRlVxTEFjV1Zfd0FubjNsWVFzYlljY1R5dE9faTNIem05R0t6Q0FiTGJ4ZjhPNkRvc3huMlRnbU1LOE1jR0Y2emtzeDZ4RjBweWoteWpSRXdaaVhDSmRlR1dMaXJKVHRTdDVWZC1kNVhKblpwNE1PWGhPVXJLM1ZhYzh2NlNNQUhRNjBsWG9xZWFtQ09MVFRKSmk2OVRuU2NhVWVCOVI0eTRYakdFRmxSZXZ3LTV0c2hIMGJ3ZUpadU10NldsbFkwS3JRUXotSXZwRkZwUms0SS15YWpMNzUtYkhoLVBsMW9QTXBGTUpBdmtiTEpPN0h5cXM0T1FqZF8ySkFhei1rSHlZbTRWTmJhY3Z0UEF2dGI0bHpTTGFFaUhmREItWTJTQnFpSy1vdWFpcEd6MkR6SXF4c3J5dEJDRzc4dmxLUUF6VzVqOWxJTkdVOExVdktBcWJ1R1VGNUdJTmtkWDByXzVQTzFOeGRQcG5qT1FlV1JDSWhnOWI3Vkh0LWswMzRFMXRlS2xSSG15NGFCcWVKdFdEeVVxMzhkTVdyQjNmaDRwOVhjWTR4dkU1Smc2bmM2THA1a01ucTU2UE5aTVdIMjVjcEVlN2FRMFNrNEgwN0M3Si1IaEI3Y0FhUzBFb3hR0gHHBUFVX3lxTFB5TXFOZmxHcVpZY3RWOV95eDduY3BWdVF1OU9iemRxUkdpQk4tRHNJalFQQ19fbmxnazk4dXloM2RWTHFoU1BHY1p5LXNZUHRRNktTcDBKWjhtNDFmNEJFYXUzQzI1SUkxSFlRdmU5eFBIaVFpVzRkR2pGdERRYVhYQTBCazNJTTBCdjlPS085bC1GWUpmcUZTUFo0alV2Yl9kM0hjaTZVVDY0bDFjcTVDYmJuN3RNeU1iQThzUzJHX1g0azR6QnJmS3VpYm1FUVEzQWxCMFZaWVJaeTA1UlpxSnpXSEF4MHhUY0t4UW9yNW1wVGgzeE1TblhPaEdGeGp6NWc0bXhKVlgtYzFnY3JZYkk3QTUzWmRYeXNZcDJod1pocHpjTS00dEtxTUFWV1JoZndNdy1yZVpiQW5mbVhBaHVXTlFSZjhScURXaXRyTndCc2JGV0VpYU5HQVhWaERwRmFvdGxoQjBraEt3MXloczFvcERpWF81U1I4Y0pqd3VYWkljUFB5TEtoTW0yOGM5NUVxZW9SeDZ0NEpCOVoybjRvaTg4Y1VZRlRVWGxZVmltSWU2aW0tRGxyXzFaRVlfTUhlR2J0aHdHVTYzZEx1VkRUSlAzSG5XaEtBOFpTWTVsbGFKVEhSYzNSMkhDb19CY3BubXdvdFFDNlRsRXhlSTkyZC1hSTd3UmhIY0pvUTgtS294eTVlMk9ZWWNkZmdxWDFOVmxSM1U3N2kxZDdKeHlnTURMSXdlQzdpTng2Vnc3c0Z6Vmd5eklibkZCbWVibHBWYTRPMGN4LWZMTEwxTEhfdFNVNVFHeVk3VmhjT2ZDS3ZBS0sxMklSZnl4YTA1Z09oVG00cmNXcG9Sb3hLUlZUdFFUV1hOSXViR3dINFJZMjVaaURHVWJHbWo2ZzJROGJvMlpBNTJqZTBCNWhibGpqNDZXbw?oc=5)
 
@@ -239,16 +239,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “نزلة البرد” → داعي الاستعمال المتوقع «الزكام (common cold)» (L5)</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMirgNBVV95cUxQOGN2SEVVZGN3MW9KZFlQNDNYemVPRW1SVXFEbmtDakN1elp6WUJXUTMzbC16UmFxbU9NUkZhaUVET055NkYweHZCWlQxdEloZ05yUzNmU3R4SEFsaEdpOU0yUHRjb0pvR3hKazZDanJZNU52XzdZdjVYbGF6VzhMdWc1SzYxaURlZ2Zkb2lyLWVtdEtBX1JJZkV0Qk02blVzc3E4ZDZBMm1DZ0hqXzlLdmZ1N3RhNDhtV1BxT2gzQ3ZOdnVvWk41cm1ORmJKZ3p3djNzMWpGNDVaVkhYY0RKRnBoTzJLd1FnRzlUQmR1MjA3d0c0QmMtU3JGOXZLdzM4aEE3cWZYaklxUG5pZlcycldGM0c4NWxXTmg2QnVYdkRiZThqbWczRlg1WXJOeXNiTEhYN1VDclE3R19ZRDN5RzhPWWRRUlB2bGFlNzJmT1BZYVpCbUNuMG9ULWhTZmx0ajgxSmxodnVUUldrTTBpT1VTNU1GcEtZaHlTZXN6ZDNQanVUQTBZc2lsMmRneDZIdmFnM0FOQXBjSmVScjB0NE1pV0lSSTkyVUxWaG530gGoA0FVX3lxTFBsVTdJYTNGZjdDc0xKMW1kMVBoTS10UHEtcXc4SDV2dW1fcl9BS3JYSllTSnpOY0xTRU51UUtFWFBWSFBwdkFlZy13enBaMW5wQXdORGhwZ19lcEFPck5oSjdwUTVLeUNsOWRSUE5kdndTYzh5SUlkdFlHQkNobUliNzIxR0hTQ3g3azBUTEEzS01menpfT3lGTU9mcHFoZERPU0l5RFU5V05DNVExbFZkNzZtNFZMcHV0dlh4MmIzSDhGaUstVlhmQm1ncEhtOEN5VUh1R2drZDRGc2hqbEhYcjNRQ2FLemV3bXl1c2pDUDI4Vk1zdlZrSkVfNWZDUzM5WUtpcDNBZ19OTk5fbHlOOWM5VG1CZ2pmOTFQRC1EV1JJcWdOTXdKeFNmNktDRDcyMzFpNndUR0J6and4em5LdFBSRG9fbG5IZXdlVWFoTFE1S1ZnMFBoZXByRkdjR1dvWGJnNzBDcXdDTjdabXo0bzBPcl94WVRBZXhxZzNELVJ6OWhaT2syOTlEd1Y4cHlsMU54Mld4dm01ZGVzZmdRck5VMVZOOXg?oc=5)
-
----
-
-### [اكتشاف آلية دماغية وراء الحساسية المفرطة للمس والحرارة لدى المصابين بالتوحد](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TXzNhemZhV1FkcDJwSWpHQ3BDUkdVeEhFeFRtQXZ6ZjlQaWdCY09YTEZQbFdrTk96d3AwekhSY3FjQW4xNVlvVmRiSjBseVU?oc=5)
-
-2026-11-29 <span class="news-indication-tag">الحساسية المفرطة</span>
-
-<span class="news-basis">الصلة: “الحساسية المفرطة” → داعي الاستعمال المتوقع «الحساسية المفرطة (anaphylaxis)» (L5)</span>
-
-المصدر: [سانا](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TXzNhemZhV1FkcDJwSWpHQ3BDUkdVeEhFeFRtQXZ6ZjlQaWdCY09YTEZQbFdrTk96d3AwekhSY3FjQW4xNVlvVmRiSjBseVU?oc=5)
 
 ---
 

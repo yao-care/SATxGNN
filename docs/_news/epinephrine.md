@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Epinephrine. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Epinephrine؟">
-يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>30 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (31)
+## أخبار ذات صلة (30)
 
 ### [دراسة تربط مسكنات الألم بمضاعفات تنفسية لدى مرضى الانسداد الرئوي - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1tY2lmYWpKOHdJdkpjUFZfQkkzakNROE5LYlNvZmN6a3pwOXhnY0Vpbk0tTEE5MWFZTldVd2MwcDYxTEtHQXZz?oc=5)
 
@@ -334,16 +334,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
 
 المصدر: [العالم اليوم](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9NSkFudnBiRjFrS0JnWUhpUm85b0VpdmctT3NYLW5Ock1kNGczeG1tNG12UmZQQjh3a1BXUmwzUFJ0UU1Ma1E?oc=5)
-
----
-
-### [اكتشاف آلية دماغية وراء الحساسية المفرطة للمس والحرارة لدى المصابين بالتوحد](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TXzNhemZhV1FkcDJwSWpHQ3BDUkdVeEhFeFRtQXZ6ZjlQaWdCY09YTEZQbFdrTk96d3AwekhSY3FjQW4xNVlvVmRiSjBseVU?oc=5)
-
-2026-11-29 <span class="news-indication-tag">الحساسية المفرطة</span>
-
-<span class="news-basis">الصلة: “الحساسية المفرطة” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [سانا](https://news.google.com/rss/articles/CBMiT0FVX3lxTE1TXzNhemZhV1FkcDJwSWpHQ3BDUkdVeEhFeFRtQXZ6ZjlQaWdCY09YTEZQbFdrTk96d3AwekhSY3FjQW4xNVlvVmRiSjBseVU?oc=5)
 
 ---
 

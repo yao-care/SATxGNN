@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Hydromorphone. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/hydromorphone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن Hydromorphone
@@ -39,6 +39,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [عاجل.. «الصحة» تحذر من حقنة البرد ووصفات السوشيال ميديا: لا تستخدمها لهذا السبب](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BXzZGckVrcFlndVpuZlJnaUJtT3VDOHpPVGxBRmpqeWNFdzc2UWxRQUxNemF6d0IwRE50azNTRmZPb1JYMUp0Ny1SWnZSa0JIWGpmTk9uVXBIX3hS?oc=5)
+
+2026-12-29 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BXzZGckVrcFlndVpuZlJnaUJtT3VDOHpPVGxBRmpqeWNFdzc2UWxRQUxNemF6d0IwRE50azNTRmZPb1JYMUp0Ny1SWnZSa0JIWGpmTk9uVXBIX3hS?oc=5)
+
+---
 
 ### [طرق التعامل مع ارتفاع السكر أثناء نزلات البرد والقيء عند الأطفال](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85U0JiUDJVV2pyRFEzLVBsMFVteV9QQThsNkJ4bDlXZW45dnVfUG1zbVpoampWRHNtaVU2akQxNTdBR0d6d3A4VGFrcWk3SUtFUE1mc2NIQVNwMlF5?oc=5)
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNblRKY1MycnRfTVlCaDdPNlJCUUR0bjlEWjVVMVRoSnNYLXNVcjhHNGd3OXlRUXpJWmlWcnFodndxbndBSUsxN1QwaFh2Z2hXRWNNdkEyTk9HLW9TdnpXUjMyWGhXam9RVzc4N3pHeXFiRWxnWUVMMGFGS05HVTluTERfa1FQT0VmcjIybnNHYWh1blA3b0c1c0dSNmh1NkozNW40Tg?oc=5)
-
----
-
-### [6 إجراءات للوقاية من تطور دور البرد: إهمالها قد يصيبك بمرض رئوي - المصري لايت](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BbEVBcWRQYWFjaU5ZUEdpa3MyU3BsRk9LY1FJMGpSa0I0NExHLTFkVlhWRy1OaXlCMUxMRlJiSUJrRElSaHNSX1FRZHlkem1oaWxtbGZkaUVsV1JWQTRiNkxHZWg?oc=5)
-
-2026-12-11 <span class="news-indication-tag">البرد</span>
-
-<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [المصري لايت](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BbEVBcWRQYWFjaU5ZUEdpa3MyU3BsRk9LY1FJMGpSa0I0NExHLTFkVlhWRy1OaXlCMUxMRlJiSUJrRElSaHNSX1FRZHlkem1oaWxtbGZkaUVsV1JWQTRiNkxHZWg?oc=5)
 
 ---
 

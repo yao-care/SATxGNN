@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية عن البرد (common cold). 50 خبرًا، 9 من الأدوية ذات الصلة."
 permalink: /news/common-cold/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن البرد (common cold)
@@ -45,6 +45,14 @@ last_modified_at: 2026-12-27
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [عاجل.. «الصحة» تحذر من حقنة البرد ووصفات السوشيال ميديا: لا تستخدمها لهذا السبب](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BXzZGckVrcFlndVpuZlJnaUJtT3VDOHpPVGxBRmpqeWNFdzc2UWxRQUxNemF6d0IwRE50azNTRmZPb1JYMUp0Ny1SWnZSa0JIWGpmTk9uVXBIX3hS?oc=5)
+
+2026-12-29
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BXzZGckVrcFlndVpuZlJnaUJtT3VDOHpPVGxBRmpqeWNFdzc2UWxRQUxNemF6d0IwRE50azNTRmZPb1JYMUp0Ny1SWnZSa0JIWGpmTk9uVXBIX3hS?oc=5)
+
+---
 
 ### [طرق التعامل مع ارتفاع السكر أثناء نزلات البرد والقيء عند الأطفال](https://news.google.com/rss/articles/CBMiXEFVX3lxTE85U0JiUDJVV2pyRFEzLVBsMFVteV9QQThsNkJ4bDlXZW45dnVfUG1zbVpoampWRHNtaVU2akQxNTdBR0d6d3A4VGFrcWk3SUtFUE1mc2NIQVNwMlF5?oc=5)
 
@@ -435,14 +443,6 @@ last_modified_at: 2026-12-27
 2026-12-12
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxNblRKY1MycnRfTVlCaDdPNlJCUUR0bjlEWjVVMVRoSnNYLXNVcjhHNGd3OXlRUXpJWmlWcnFodndxbndBSUsxN1QwaFh2Z2hXRWNNdkEyTk9HLW9TdnpXUjMyWGhXam9RVzc4N3pHeXFiRWxnWUVMMGFGS05HVTluTERfa1FQT0VmcjIybnNHYWh1blA3b0c1c0dSNmh1NkozNW40Tg?oc=5)
-
----
-
-### [6 إجراءات للوقاية من تطور دور البرد: إهمالها قد يصيبك بمرض رئوي - المصري لايت](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BbEVBcWRQYWFjaU5ZUEdpa3MyU3BsRk9LY1FJMGpSa0I0NExHLTFkVlhWRy1OaXlCMUxMRlJiSUJrRElSaHNSX1FRZHlkem1oaWxtbGZkaUVsV1JWQTRiNkxHZWg?oc=5)
-
-2026-12-11
-
-المصدر: [المصري لايت](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BbEVBcWRQYWFjaU5ZUEdpa3MyU3BsRk9LY1FJMGpSa0I0NExHLTFkVlhWRy1OaXlCMUxMRlJiSUJrRElSaHNSX1FRZHlkem1oaWxtbGZkaUVsV1JWQTRiNkxHZWg?oc=5)
 
 ---
 
