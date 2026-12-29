@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Minoxidil. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/minoxidil/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن Minoxidil

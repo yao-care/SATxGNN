@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن القولون العصبي (irritable bowel syndrome)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 16 خبرًا، 15 من الأدوية ذات الصلة."
+description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 17 خبرًا، 15 من الأدوية ذات الصلة."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن القولون العصبي (irritable bowel syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ القولون العصبي (irritable bowel syndrome)؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و15 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و15 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
+
+### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93cmN1MTlpYWdTeVMyNmZaV3ExZzRZWXI3T1RFcFJFX1Q3MTllMElSWDIweldhbDU5QWJ0WG5hMWE2bUxGMzlrUDhBVlNwNVdkbXpiZzZiS0c3aHlWNWc?oc=5)
+
+2026-12-28
+
+المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93cmN1MTlpYWdTeVMyNmZaV3ExZzRZWXI3T1RFcFJFX1Q3MTllMElSWDIweldhbDU5QWJ0WG5hMWE2bUxGMzlrUDhBVlNwNVdkbXpiZzZiS0c3aHlWNWc?oc=5)
+
+---
 
 ### [أربع عادات في عطلة نهاية الأسبوع قد تفاقم أعراض القولون العصبي - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1DX21Yb0ZoeVNTLVhQajNOWnBKNWhiNm9tbWVMMXB5UU93WmxwM1owRGJGSmdTaHhoVllTT3BueVFKMldwV3Z4dWVVbjJOOTlhVFEtRTBnelg4UkhxalNwRzZocUo?oc=5)
 

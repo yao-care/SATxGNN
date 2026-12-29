@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cisatracurium. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن Cisatracurium
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-27
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93cmN1MTlpYWdTeVMyNmZaV3ExZzRZWXI3T1RFcFJFX1Q3MTllMElSWDIweldhbDU5QWJ0WG5hMWE2bUxGMzlrUDhBVlNwNVdkbXpiZzZiS0c3aHlWNWc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93cmN1MTlpYWdTeVMyNmZaV3ExZzRZWXI3T1RFcFJFX1Q3MTllMElSWDIweldhbDU5QWJ0WG5hMWE2bUxGMzlrUDhBVlNwNVdkbXpiZzZiS0c3aHlWNWc?oc=5)
+
+---
 
 ### [رئيس مجلس الوزراء بجمهورية مصر العربية الشقيقة يصل إلى البلاد](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcEtqQm9MRGxIenVZVjVwaWRlLU1SMl9VaVg3bzRsd1ZKR1hsaEpFTnRxeWRUQ0xIa09meFhfTENiUTVHbWtuNjd6bm1XWllkN1BCN0JRUXpWU0pqUk5uWFBlWQ?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMitAZBVV95cUxNUWxHbXVPQzNpeGgyWHlQejdOdVhJMmdVRlNmdEtWNHRDSjI5WGFPNmd5YXpRbVBtVnBxeHg1TkdYVU03Ny1JXzBUS1V0eDRPRGc5dkZWS2s5YldhZzZLZGxjYUV0VGZkc3YyajZ5LWd1UUVZWDc4R2swdW5oaWVvNXJtbUhMR0xQNW5odEdjVGJZMlR5cjhhVXdrZ0xPRVlTdm42RVNCb0pYU081Wm1ncUJCdjdzcVJhSG1WUjlXbGc5ZXBzdi1tLXpQSmRWNmRLNFZmOURlUGhpWjNPWjVJLVVLOXB1Q3JlVFkzLU8zeUhGbGtiYmhLdTBTbUVxVFZVdkN2X1BXOEp6a2tkOEFBQ2NxR2o2bkJsNWRUTWdrdldKZm95dTVlUmNqbmJ3SFlxMEljMUlHb0VES0pPRVpBN0tTUTNkOUlsejNfRVpMOVJhUUhDaGs4MU1ZQ0tKUFdmM0NnTUt3anhDNzNhU3UwNEg1ZUVZRGItTlBQN25PbllUeHJ6aTM4emMtd21RXzAtc1Bza1JqdEZCb1lyb3lJU19HMDZEb1FFZ2hXTnM5NWJNZUh5NGU1WlU4d3ctU1FMYWJiYUU5OURsVkRoLXItcjNHZUNtdm15ckluanQyV0NjU2VHZGhmRVF5YWwwWWN0THZ6WnJ0WV81aTl2NVVIS2NoT0k3cEpITHBxUVczY0tOTWpXN0tLY3BMMVJrUWNZaWFMdkVvZkdTbFFROUhnTmYzUzBjRlhfRkF2aTdqeGs5OEt5ZHVTeWxZYjlJR2kxVFdWcm1rSmJSazBXdUdrNlRfQnplbFZYdmtGNlRfaUh3TmtBdzFFdWpMRHMxcUhxTnQyRDE0V3duOUgxZDJ5dWtNQTVESVpHRGYxa0ozNm9Cd3l2d2k1TG0tdXNndlZ1blBNSU1OOVIwWnFKVEpUTkFUX1AySDlYckR6ZU5ydXc2Z2wzS1ZEZVBLM3JnR2xmU1VQMlpZYm5MWEJ5Z0tPNjhJeWVhaGJlaDh5Q3d5VnVCb3o4R05VcWp1QUhONmZxUndHcGpUV2tPX1FhQzF6Zm1wX1pQVHBBOW5XMzJnZDJMOUlp?oc=5)
-
----
-
-### [دراسة جديدة: تناول «السناك» بشكل منتظم يقلل أعراض القولون العصبي - الشرق الأوسط](https://news.google.com/rss/articles/CBMijgRBVV95cUxPV210WUFCTEFHR1ZpZ3FLM3paZ2tOVGVxMGswZVpXUVZ6MExDUG9ydmZ5U1Zhc2I5N3BTVWQ1ZlNQbkw1Q1puRUNsRm51WnZ1am1ZRjRqNDZfTFJfa25ObTc5STk2WHE2YVc1VXp0NFlISEg3RTU3VlpOUGNjNXNaei0xMWRuSDVIWXFRYXlfaXZCcnpkczQ5Uk4yRU5tZlVodjNjbDJHOFE1OFlNbWRtMWJUV3ZIUUlsQm91Y0U1Y3dlMkNaUHhLcVQ1UzNrVmRaV2FWMDJUSTJVSTJJS3dETFRuZ1Y0NXJxb01GN3A2bVBrdDROWUFNOFdJMnh4NUVfWDdmeHN5emJGaWNjU2RiVno0RUhETlhVdlZSdk1acDk4MEFuRmFoN0VZWVVLaHJRTnB6bjdYeXI0eTJoOXhfLXZweGVZMWpxUGlNYk5RMExWeDBJbnJhRnJIeUFJbWRmTkNnSXgyaEJYX0VEckc0N3BBbXl4V0h6Sy11M2hfaExkNjJZWTJydS1JM0lmSVFueTlLQ2ZIQ3VZX09zdldQOXBBRkdfZjJVOW1VeURQVmE2SW9DTm9fTGlIZ1ZNQWhjbUVGc3BfSW9QRVNMVzlfa25aWU9KcHF6VFBNMFhGeWI2X1BYbVR1RklxRDZZNmQtWkw4UTk5TDNya0V5Y0FpZkNlTTgydWhVUGNMdExB?oc=5)
-
-2026-12-02 <span class="news-indication-tag">القولون العصبي</span>
-
-<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMijgRBVV95cUxPV210WUFCTEFHR1ZpZ3FLM3paZ2tOVGVxMGswZVpXUVZ6MExDUG9ydmZ5U1Zhc2I5N3BTVWQ1ZlNQbkw1Q1puRUNsRm51WnZ1am1ZRjRqNDZfTFJfa25ObTc5STk2WHE2YVc1VXp0NFlISEg3RTU3VlpOUGNjNXNaei0xMWRuSDVIWXFRYXlfaXZCcnpkczQ5Uk4yRU5tZlVodjNjbDJHOFE1OFlNbWRtMWJUV3ZIUUlsQm91Y0U1Y3dlMkNaUHhLcVQ1UzNrVmRaV2FWMDJUSTJVSTJJS3dETFRuZ1Y0NXJxb01GN3A2bVBrdDROWUFNOFdJMnh4NUVfWDdmeHN5emJGaWNjU2RiVno0RUhETlhVdlZSdk1acDk4MEFuRmFoN0VZWVVLaHJRTnB6bjdYeXI0eTJoOXhfLXZweGVZMWpxUGlNYk5RMExWeDBJbnJhRnJIeUFJbWRmTkNnSXgyaEJYX0VEckc0N3BBbXl4V0h6Sy11M2hfaExkNjJZWTJydS1JM0lmSVFueTlLQ2ZIQ3VZX09zdldQOXBBRkdfZjJVOW1VeURQVmE2SW9DTm9fTGlIZ1ZNQWhjbUVGc3BfSW9QRVNMVzlfa25aWU9KcHF6VFBNMFhGeWI2X1BYbVR1RklxRDZZNmQtWkw4UTk5TDNya0V5Y0FpZkNlTTgydWhVUGNMdExB?oc=5)
 
 ---
 

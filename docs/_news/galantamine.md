@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Galantamine. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/galantamine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن Galantamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Galantamine؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Galantamine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Galantamine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/galantamine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (12)
 
 ### [إيلي ليلي والملك فيصل التخصصي ينجحان في توطين تصنيع مستحضرين مشعين لتشخيص الزهايمر بالسعودية - Dawaa News MENA](https://news.google.com/rss/articles/CBMijAFBVV95cUxPekVCTjNrV0pVbEJkR0J4M3ZMa1RuUDFtQklBZG5aRFpqbm1tOWo1Vkt4N2NrWUFseDJYQURvVFFBbmlVczRRYU4yaVBPUGJMT0otbXcxWWlaNlNfdFNDU21EajlRVzF0R2lYWk5LSHR0NlQ4am1VTVg4LWtra1NrckVyRzV1V1R6ZmI1Zw?oc=5)
 
@@ -60,6 +60,16 @@ last_modified_at: 2026-12-28
 <span class="news-basis">الصلة: “الزهايمر” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxPdm05Y19yeXI1c1ZSdEFZb2pwWFBRWE9XbnZJSFNrU3ZXdXJuRTVpUDhCeElqXzhDT2g1UHZOQzVzM1MxVTB0ZENjdVF2Ni1mZUhuU05aLVg5QnpUUV9mdVVOOHI2QWR0ZVNrUHEtdmlYRkU1ZDRaOVlRY2ZjTkxxRTVua0NDT3VLbHlLQkpsdGJ5S3M?oc=5)
+
+---
+
+### [التوت الأزرق.. يحارب الخرف وألزهايمر والشيخوخة - الجريدة ـ لبنان](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aOVVMTFFWa3MtN1hTc2hHbk9ZWVFyTVFTbG84ZVJWS0tNME5QWGFGVUpueGFrbE5UVGZDOGpWZFhHZF9hY3Vaa0pqNWtncEk?oc=5)
+
+2026-12-26 <span class="news-indication-tag">الخرف</span>
+
+<span class="news-basis">الصلة: “الخرف” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الجريدة ـ لبنان](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aOVVMTFFWa3MtN1hTc2hHbk9ZWVFyTVFTbG84ZVJWS0tNME5QWGFGVUpueGFrbE5UVGZDOGpWZFhHZF9hY3Vaa0pqNWtncEk?oc=5)
 
 ---
 

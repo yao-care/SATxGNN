@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Metformin. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/metformin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن Metformin
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-19
 
 ### [علاج جديد لـ«متلازمة الشخص المتيبس» التي تعاني منها سيلين ديون - الشرق الأوسط](https://news.google.com/rss/articles/CBMihgRBVV95cUxPMWdUWENYby0yMlA3cjRUczFrRTladldfeXZwWFBTTHdVYlpzLVVfNDdOWEdkRHhsZ0RicFJDSW5nbTg5c3pVZXRxY3hrRFBHanNXN3NNWDY0ZGNTdmtSby1FQnlraENicUpYVXNFTktNSkhXUlJZUW1ZMUtYNE8wOXNMcVY1ZDFybUZMcGUzYUQyZUU4U0Q4dXlJc0xzNDd1R2IwVUlfZ0VTckNOM3pIRjBBNnpVT3FSTlM2MWVmaE03bWpyVUhWcDR5MVc2ZXJHSXJXTDhsVTlxOURMYktpVlJSRm42VGt3a1NpUDdEOEI4Yk1HaDc5WUdpY2QzWU9KQjBZOVBRSndGcVprcFNiN1U1NjZOdlVPUFZiUUI0LUlmNEF4NjBBb1IyMVVpMHJac3JlZGI1WV93U3pTcGRIRkZreVJPXzFzcFg4TDZNd1RjUWlTQllVUFVUSkVPZDlJVXZtVTNyX1QzVmRPY1VMTTBfR1VtWkxGR3Z6cHgydUVBYWtPeDFUMVh6cF93aHBLa2ZQNkpyLVRqaFk4MDk0Q0xTY3I1ZDRNTnMyOVdyTlJ4T1hFVkZuak1CVnl5Y1lTbW51TFEtZkU2QkVMU0t2Zld0WGdPY1RQSkp0WDlFVFVTdTlscFUyVW9jdkRLRWoxY0hVU2VjVkk4YURlNm5jQTkxcG9QUQ?oc=5)
 
-2026-12-18 <span class="news-indication-tag">متلازمة الشخص المتيبس</span>
+2026-12-28 <span class="news-indication-tag">متلازمة الشخص المتيبس</span>
 
 <span class="news-basis">الصلة: “متلازمة الشخص المتيبس” → داعي الاستعمال المتوقع «متلازمة الرجل المتيبس الكلاسيكية (classic stiff person syndrome)» (L5)</span>
 
