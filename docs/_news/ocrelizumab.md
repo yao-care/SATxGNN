@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ocrelizumab. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن Ocrelizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ocrelizumab؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-22
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (16)
+
+### [الصحة تقدم نصائح لدعم مريض التصلب المتعدد داخل الأسرة](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqWU5PUGpvcWE5Mk5ZM2N1SFdINmxaMzgtcGhFZEZDb0N4Y0lOeExEVlMtV0hWWDM0bnI2NWZxWEVGcHJIV2hN?oc=5)
+
+2026-12-25 <span class="news-indication-tag">التصلب المتعدد</span>
+
+<span class="news-basis">الصلة: “التصلب المتعدد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [فيتو](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqWU5PUGpvcWE5Mk5ZM2N1SFdINmxaMzgtcGhFZEZDb0N4Y0lOeExEVlMtV0hWWDM0bnI2NWZxWEVGcHJIV2hN?oc=5)
+
+---
 
 ### [تقنية روسية جديدة لإنتاج مادة فعالة تدخل في علاج التصلب المتعدد والصدفية - البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxZkF2WFJXVl9TMmduVFNiZGZ4VW9WMmg3amV3eXNhVUI1S1RkOVFRVXV5cWxLM2ZnTF9BTUsxaFY2RzRaTlJjaS1IbGY?oc=5)
 
@@ -186,26 +196,6 @@ last_modified_at: 2026-12-22
 <span class="news-basis">الصلة: “التصلب المتعدد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Dawaa News MENA](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDdQcC1sakhzbnh2OXZTYVVYQ2dHUXAzRElFcUVVSGY5RXpVX05YUG55Q1ZNSjIyVmtLVlU4VFk0TzdFTUtGUm9mZzV0RW85YTVVMnFUdGZLc3o0SV9ydFl1NUhrU3hLanVjWW1pSm45bGdTTG5Sb1QxVzgyT2hxcjd0bnBXcmczV0hpOHJyTnVDSW5tc0w3eQ?oc=5)
-
----
-
-### [الهيئة العامة للرعاية الصحية وإليكسير فارما توقّعان مذكرة تفاهم لدعم رعاية مرضى التصلب المتعدد](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJOUlrVnFGZ1VUTlo5Nm9SWkRScTVERm0zaDlqaGtuRmhsM3pHYTI5azFlM3MxSTFramJNZ0xLVEtFRDIwZ3Ffc1RLTTVzalA1RTl1QnZRZk9pOW5JV0E?oc=5)
-
-2026-11-29 <span class="news-indication-tag">التصلب المتعدد</span>
-
-<span class="news-basis">الصلة: “التصلب المتعدد” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [almotawwer.com](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJOUlrVnFGZ1VUTlo5Nm9SWkRScTVERm0zaDlqaGtuRmhsM3pHYTI5azFlM3MxSTFramJNZ0xLVEtFRDIwZ3Ffc1RLTTVzalA1RTl1QnZRZk9pOW5JV0E?oc=5)
-
----
-
-### [إليكسير فارما تتعاون مع الرعاية الصحية لتعزيز رعاية مرضى التصلب المتعدد - أموال الغد](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQNUZyd1AxRnlPVy1oMVJMWlFoRTNOalAyS0g3MVlmdnQ4QnlUMUZtTVRSYkM1Y1FpczZLbXJGdnNVdFlKZ1dQWFUxZXRsMndaMzMwQTJqSHJtRGFRR0Fnemp2UEVYYW9xeVBoa2Ytell1VEtLZDZyMUlQTnVVd3dwSExndWh0TzNuaFRWVHBMcElIQjBaUHZyZmprTk1qS3ZWbnhhRkZ2OUVhLXlhSDBkakx3NXFTRmVYc0tVZnQyQ3lPY251Ujh5NXhDZ2l0TXVXZU5kTUtOY3h4Vm1XeG9oaUtGVHRyXzFha1dyTVI3TWNHYW1YNjh3X0ZhLTFiazlJZzRfNGNzaXRyU21LTHI2b1ZtMUNRVnBtekNNQ1pGQ05lSS1qY1RuOWw5aHRNVWhORldiWUJaZExiUXNrV2pFNkc5M0xuZFBhUTBkY3hjUU1nZzQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">التصلب المتعدد</span>
-
-<span class="news-basis">الصلة: “التصلب المتعدد” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [أموال الغد](https://news.google.com/rss/articles/CBMi0wJBVV95cUxQNUZyd1AxRnlPVy1oMVJMWlFoRTNOalAyS0g3MVlmdnQ4QnlUMUZtTVRSYkM1Y1FpczZLbXJGdnNVdFlKZ1dQWFUxZXRsMndaMzMwQTJqSHJtRGFRR0Fnemp2UEVYYW9xeVBoa2Ytell1VEtLZDZyMUlQTnVVd3dwSExndWh0TzNuaFRWVHBMcElIQjBaUHZyZmprTk1qS3ZWbnhhRkZ2OUVhLXlhSDBkakx3NXFTRmVYc0tVZnQyQ3lPY251Ujh5NXhDZ2l0TXVXZU5kTUtOY3h4Vm1XeG9oaUtGVHRyXzFha1dyTVI3TWNHYW1YNjh3X0ZhLTFiazlJZzRfNGNzaXRyU21LTHI2b1ZtMUNRVnBtekNNQ1pGQ05lSS1qY1RuOWw5aHRNVWhORldiWUJaZExiUXNrV2pFNkc5M0xuZFBhUTBkY3hjUU1nZzQ?oc=5)
 
 ---
 

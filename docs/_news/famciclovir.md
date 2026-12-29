@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Famciclovir. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
 # أخبار عن Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Famciclovir؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (10)
+
+### [فاكسيرا تحذر البالغين من مخاطر الجديري المائي - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5halNFV3hsNl9oNVM1aHM1MGQtUHAtdHlQaXNuSmNuQ1R3VmNfY2JKLTdPVE56ZjZFNHVUdVI3MXU4V08yOWVyWXFvVTNQOHJJ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">الجديري المائي</span>
+
+<span class="news-basis">الصلة: “الجديري المائي” → داعي الاستعمال المتوقع «جدري الماء (chickenpox)» (L5)</span>
+
+المصدر: [جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5halNFV3hsNl9oNVM1aHM1MGQtUHAtdHlQaXNuSmNuQ1R3VmNfY2JKLTdPVE56ZjZFNHVUdVI3MXU4V08yOWVyWXFvVTNQOHJJ?oc=5)
+
+---
+
+### [الجديري المائي يهدد الأطفال والكبار، كيف تنتقل العدوى وطرق الوقاية؟](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tbUhsRFMxcVBrRHF2cGliVklDTXhwcFdnVndFVFpYbDlCaTlCQTNjRUV2bkJBWWlmMVYtbXB5bkVjTGR3X0R3?oc=5)
+
+2026-12-25 <span class="news-indication-tag">الجديري المائي</span>
+
+<span class="news-basis">الصلة: “الجديري المائي” → داعي الاستعمال المتوقع «جدري الماء (chickenpox)» (L5)</span>
+
+المصدر: [فيتو](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tbUhsRFMxcVBrRHF2cGliVklDTXhwcFdnVndFVFpYbDlCaTlCQTNjRUV2bkJBWWlmMVYtbXB5bkVjTGR3X0R3?oc=5)
+
+---
 
 ### [يقوم مركز مكافحة الأمراض والوقاية منها بمراقبة جهود الوقاية من جدري الماء ومكافحته في مدرسة هوانغ تونغ الابتدائية والثانوية.](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMU5yNkhCbWFadTdGaU5xaWRpel9feEExUUViRUFoUm43SGpiN2FZMlZrdE1FVTZUc1p2czd0NmxYdUZ2VUVuNGNrMU1Mb2tOX0ZVYlppS05Gc0RaaURaa25XYko2NE96UUZiMFB2OGQzTjRZakY3QXB2N2JoYUc1MWhyZjMwSGJXMW9JR1BsVF9lNUhCdG5TY1JxSGh2aVZkS0FZR2JWT1JBdlkxR2xXckpxRC1UMlFaUXVSN3d0Ri1DVllacTR2LWhFMHRTaTZiMWZF?oc=5)
 

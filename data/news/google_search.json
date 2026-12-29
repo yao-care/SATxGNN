@@ -1,213 +1,577 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-29T03:46:05.221868+00:00",
-  "count": 11,
+  "fetched_at": "2026-12-29T12:46:11.011842+00:00",
+  "count": 39,
   "queries": [
-    "متلازمة الحليب والقلويات",
-    "متلازمة الرباط المقوس المتوسط",
-    "متلازمة الرجل المتيبس",
-    "متلازمة الرجل المتيبس الكلاسيكية",
-    "متلازمة الساق المضطربة",
-    "متلازمة الساقين المضطربتين",
-    "متلازمة الشخص المتصلب",
-    "متلازمة الشخص المتيبس",
-    "متلازمة الصرع المرتبط بالعدوى الحموية",
-    "متلازمة الطرف المتيبس البؤرية",
-    "متلازمة العقدة الجيبية المريضة",
-    "متلازمة القولون العصبي",
-    "متلازمة الكالسيوم والقلويات",
-    "متلازمة الوجه والأصابع والأعضاء التناسلية",
-    "متلازمة انحلال الدم اليوريمية",
-    "متلازمة بروكيولميا مع نقص تكوّن المينا",
-    "متلازمة بقايا المبيض",
-    "متلازمة بلامر فينسون",
-    "متلازمة بلامر-فينسون",
-    "متلازمة بلاو",
-    "متلازمة بندريد",
-    "متلازمة بوتر",
-    "متلازمة بوتس",
-    "متلازمة تسرع القلب الانتصابي",
-    "متلازمة تضيق الجفن",
-    "متلازمة تململ الساقين",
-    "متلازمة توريت",
-    "متلازمة تيرنر",
-    "متلازمة جفاف العين",
-    "متلازمة جفاف العين، جفاف الملتحمة والقرنية",
-    "متلازمة جوغرن",
-    "متلازمة حرقة الفم",
-    "متلازمة خلل التنسج النخاعي",
-    "متلازمة خلل التنسج النقوي",
-    "متلازمة ذيل الفرس",
-    "متلازمة راسموسن",
-    "متلازمة ريختر",
-    "متلازمة رينو",
-    "متلازمة سانفيليبو",
-    "متلازمة ستيل",
-    "متلازمة سجوغرن",
-    "متلازمة سرطان الثدي والمبيض الوراثي",
-    "متلازمة سيزاري",
-    "متلازمة شاي",
-    "متلازمة شوغرن",
-    "متلازمة ضغط الجذع البطني",
-    "متلازمة غريسيلي",
-    "متلازمة فايرز",
-    "متلازمة فرط الحمضات والألم العضلي",
-    "متلازمة فرط اللزوجة متعدد النسائل",
-    "متلازمة فرط اللزوجة متعددة النسائل",
-    "متلازمة فيرنيك كورساكوف",
-    "متلازمة فيرنيكه كورساكوف",
-    "متلازمة فيلان ماكديرميد",
-    "متلازمة قصر الأصابع والتصاق الأصابع",
-    "متلازمة كارني",
-    "متلازمة كالمان",
-    "متلازمة ليش نيهان",
-    "متلازمة ما بعد استئصال المعدة",
-    "متلازمة ما بعد كوفيد"
+    "التهاب المستقيم",
+    "التهاب المستقيم والقولون السيني التقرحي",
+    "التهاب المعدة التصلبي",
+    "التهاب المعدة والاثني عشر",
+    "التهاب المفاصل الإنتاني",
+    "التهاب المفاصل البكتيري",
+    "التهاب المفاصل التنكسي",
+    "التهاب المفاصل الجرثومي",
+    "التهاب المفاصل الرثياني",
+    "التهاب المفاصل الروماتويدي",
+    "التهاب المفاصل الشبابي مجهول السبب",
+    "التهاب المفاصل الصدفي، الصدفية، شبه الصدفية",
+    "التهاب المفاصل الصديدي",
+    "التهاب المفاصل اليفعي مجهول السبب",
+    "التهاب الملتحمة",
+    "التهاب الملتحمة الجريبي المزمن",
+    "التهاب الملتحمة الحليمي",
+    "التهاب الملتحمة الخشبي",
+    "التهاب الملتحمة الغشائي الكاذب",
+    "التهاب الملتحمة النزفي الحاد",
+    "التهاب الملتحمة الوردي",
+    "التهاب المهبل",
+    "التهاب المهبل البكتيري",
+    "التهاب المهبل الضموري",
+    "التهاب المهبل الضموري بعد سن اليأس",
+    "التهاب المهبل والفرج التريكوموناسي",
+    "التهاب النخاع",
+    "التهاب النخاع الشوكي",
+    "التهاب الوتر",
+    "التهاب بطانة الرحم والعضل",
+    "التهاب حويضة الكلية",
+    "التهاب دماغ راسموسن",
+    "التهاب دماغ راسموسن تحت الحاد",
+    "التهاب رئوي بالميكوبلازما",
+    "التهاب زاوية الفم",
+    "التهاب قناة استاكيوس",
+    "التهاب لسان المزمار",
+    "التهاب ما حول التاج",
+    "التهاب ما حول الذروة",
+    "التيفوئيد",
+    "التيفود",
+    "التينيا الملونة",
+    "الثآليل",
+    "الثآليل التناسلية",
+    "الثآليل الشائعة",
+    "الثؤلول الشائع",
+    "الثدي الليفي الكيسي",
+    "الثعلبة",
+    "الثعلبة البقعية",
+    "الثعلبة الكربية",
+    "الثعلبة المخاطينية",
+    "الثعلبة الندبية الكاذبة لبروك",
+    "الثلاسيميا المنجلية",
+    "الجالاكتوسيميا",
+    "الجدرة الشبابية",
+    "الجديري المائي",
+    "الجذام",
+    "الجفن الأرنبي",
+    "الجلطات الوريدية",
+    "الجلوكوما"
   ],
-  "failed": 1,
+  "failed": 6,
   "news": [
     {
-      "id": "19e4dfabbfd2",
-      "title": "علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - وكالة الأنباء العمانية (العمانية)",
-      "published": "2026-12-28T06:22:10+00:00",
-      "summary": "علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي&nbsp;&nbsp;وكالة الأنباء العمانية (العمانية)",
+      "id": "7dc5754576a4",
+      "title": "اللبان قد يخفف آلام الركبة ويحفز إصلاح الغضروف - جهينة نيوز",
+      "published": "2026-12-24T23:05:53+00:00",
+      "summary": "اللبان قد يخفف آلام الركبة ويحفز إصلاح الغضروف&nbsp;&nbsp;جهينة نيوز",
       "sources": [
         {
-          "name": "وكالة الأنباء العمانية (العمانية)",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93cmN1MTlpYWdTeVMyNmZaV3ExZzRZWXI3T1RFcFJFX1Q3MTllMElSWDIweldhbDU5QWJ0WG5hMWE2bUxGMzlrUDhBVlNwNVdkbXpiZzZiS0c3aHlWNWc?oc=5"
+          "name": "جهينة نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5UMGV0QnZLMUZFam9oeFNjZ0JWelp5Y19iOGdDdkJ3TlE3RTJVTkllUDRrU1BzRlB4djZPMkgtSDVfY01xUlMtcWpfbTBkQQ?oc=5"
         }
       ],
-      "query": "متلازمة القولون العصبي"
+      "query": "التهاب المفاصل التنكسي"
     },
     {
-      "id": "03091e9a048e",
-      "title": "النعناع ليس مجرد نكهة منعشة... 4 فوائد صحية تكشف عنها الأبحاث - الشرق الأوسط",
-      "published": "2026-12-27T15:22:04+00:00",
-      "summary": "النعناع ليس مجرد نكهة منعشة... 4 فوائد صحية تكشف عنها الأبحاث&nbsp;&nbsp;الشرق الأوسط",
+      "id": "76f775c8ec9a",
+      "title": "بطريرك القدس للاتين: في غزة لا ماء ولا أكل ولا كهرباء لكن كرامة - السبيل",
+      "published": "2026-12-24T18:21:00+00:00",
+      "summary": "بطريرك القدس للاتين: في غزة لا ماء ولا أكل ولا كهرباء لكن كرامة&nbsp;&nbsp;السبيل",
+      "sources": [
+        {
+          "name": "السبيل",
+          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE9aVWtoVlIzeEZ0YkJnLV9tRnZqYVBEVURYVkdlcmVyRzNaVF9vaktHMDRURy1OZDYtQ2VkUnBhNA?oc=5"
+        }
+      ],
+      "query": "التهاب المفاصل التنكسي"
+    },
+    {
+      "id": "5e9731104020",
+      "title": "مطعم ياباني يثير الغضب بحظر دخول زبائن من 4 دول - السبيل",
+      "published": "2026-12-24T17:17:00+00:00",
+      "summary": "مطعم ياباني يثير الغضب بحظر دخول زبائن من 4 دول&nbsp;&nbsp;السبيل",
+      "sources": [
+        {
+          "name": "السبيل",
+          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBNWmhWVFlHeUFraWtIVng2VGY5bEdPQXZ2cGxpSk1pdjZXZ2RzQnB1d0p4ZDAxRFZzN3JGUEdZVQ?oc=5"
+        }
+      ],
+      "query": "التهاب المفاصل التنكسي"
+    },
+    {
+      "id": "fefa1b0e0754",
+      "title": "كيف يُمكن لـ«اللبان» أن يُعالج آلام الركبتين؟.. باحثون يكشفون - المصري اليوم",
+      "published": "2026-12-24T17:14:00+00:00",
+      "summary": "كيف يُمكن لـ«اللبان» أن يُعالج آلام الركبتين؟.. باحثون يكشفون&nbsp;&nbsp;المصري اليوم",
+      "sources": [
+        {
+          "name": "المصري اليوم",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wcHhIRVhIRmNJZHE4MVdNR0lQaTNoRmZIUmRYMFNaaEZUeW82bmlZWmZNYkdiZ2gtbkRLT1g3RE5pT0ZIUFZjTDVPVXdFZTJkSFRPNzFncTJJOVEwZjdR?oc=5"
+        }
+      ],
+      "query": "التهاب المفاصل التنكسي"
+    },
+    {
+      "id": "f8d4a9884104",
+      "title": "اللبان يخفف آلام الركبة ويحفز إصلاح الغضروف - السبيل",
+      "published": "2026-12-24T17:12:00+00:00",
+      "summary": "اللبان يخفف آلام الركبة ويحفز إصلاح الغضروف&nbsp;&nbsp;السبيل",
+      "sources": [
+        {
+          "name": "السبيل",
+          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE5kN2xodHVHdlQxVllRVmtibDN5eFBMdF9uX0xDMzlLQmpBeFlEWFEwM3Z1LWxTN0ZXamQ5RGtnNA?oc=5"
+        }
+      ],
+      "query": "التهاب المفاصل التنكسي"
+    },
+    {
+      "id": "6a9198c61fa4",
+      "title": "الأردن يدين تفجير في دمشق: وقوف كامل مع حكومة وشعب سوريا - السبيل",
+      "published": "2026-12-24T17:00:00+00:00",
+      "summary": "الأردن يدين تفجير في دمشق: وقوف كامل مع حكومة وشعب سوريا&nbsp;&nbsp;السبيل",
+      "sources": [
+        {
+          "name": "السبيل",
+          "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBQb3l2RnNWa3J2WFpab3BUblItZWRFWENfdnZQaXNVNklZdk1BS3ZUMDUxNkxVWWZLbWE3cjlrMA?oc=5"
+        }
+      ],
+      "query": "التهاب المفاصل التنكسي"
+    },
+    {
+      "id": "9cec04fa2aa9",
+      "title": "اللبان قد يخفف آلام الركبة ويحفز إصلاح الغضروف - هذا اليوم",
+      "published": "2026-12-24T10:51:59+00:00",
+      "summary": "اللبان قد يخفف آلام الركبة ويحفز إصلاح الغضروف&nbsp;&nbsp;هذا اليوم",
+      "sources": [
+        {
+          "name": "هذا اليوم",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBIMEtBLWltekdrNld2aTJEMHJyYXU5cjI4T2NKN2Q2alk0VHQ0UHhaQ0hva0dWejZMSTJEd1Q5SE1BcVpfanc4WGNn0gFKQVVfeXFMUEgwS0EtaW16R2s2V3ZpMkQwcnJhdTlyMjhPY0o3ZDZqWTRUdDRQeFpDSG9rR1Z6NkxJMkR3VDlITUFxWl9qdzhYY2c?oc=5"
+        }
+      ],
+      "query": "التهاب المفاصل التنكسي"
+    },
+    {
+      "id": "00c32beb2f59",
+      "title": "هل تعاني من خشونة الركبة؟.. ما علاقة اللبان؟! - صدى البلد",
+      "published": "2026-12-24T10:00:00+00:00",
+      "summary": "هل تعاني من خشونة الركبة؟.. ما علاقة اللبان؟!&nbsp;&nbsp;صدى البلد",
+      "sources": [
+        {
+          "name": "صدى البلد",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE90bDBtd1JMUkpBaDhubUJkUjlIajlWQkhXbEhJNTZfS3FlZXhtMHFrcWZwaml2anBzUE5xQUJJRW85VVpCVGc0?oc=5"
+        }
+      ],
+      "query": "التهاب المفاصل التنكسي"
+    },
+    {
+      "id": "c1d42a007898",
+      "title": "دواء مضاد للملاريا يظهر قدرة على علاج عدوى منقولة جنسيا - اخبار ليبيا",
+      "published": "2026-12-24T18:36:26+00:00",
+      "summary": "دواء مضاد للملاريا يظهر قدرة على علاج عدوى منقولة جنسيا&nbsp;&nbsp;اخبار ليبيا",
+      "sources": [
+        {
+          "name": "اخبار ليبيا",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xWEVPLVlZU3RTNUVFZnJEaWRhdlFNUjc1SEJmU3ZDaEN1SXlRNUhZRVFzdE9fOTJtV3ZjMVVMTmtfcm1SaFhMLW85SGR1Tk9JeUZQbDBUak1jaktBZkpXSTRNRUI?oc=5"
+        }
+      ],
+      "query": "التهاب المهبل البكتيري"
+    },
+    {
+      "id": "b28d04ea4b46",
+      "title": "كيف يمكن تخفيف ألم الإبهام بسبب الكتابة والتصفح على الهاتف؟ - الشرق الأوسط",
+      "published": "2026-12-27T18:12:03+00:00",
+      "summary": "كيف يمكن تخفيف ألم الإبهام بسبب الكتابة والتصفح على الهاتف؟&nbsp;&nbsp;الشرق الأوسط",
       "sources": [
         {
           "name": "الشرق الأوسط",
-          "link": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxOTkYySnFnUjJMSmxGNnA0WEYxLUt6cURBenRBWVF6dEQ2M0lEWm5kMzRuVDJMTVVVb0pnR0puSzJUVEE5U29nOUpFWElBMUZtcVo2amxNZDRYQTl3NGV3dVRsRlowbGZaM21BUl9QZHFhYnhLblVDTGVUczJYcnlsVHlsM0Q3dTNVWEQ4WWp1RTY2b0dMVkVJSV91bUZPb3BtSERUWGJnUk15MGR1VmJRSTNsQUI1cEF0NUVBRHRWWHRQbGY0Wi02N3NvS2dNQ1Roc0h2eFViaFNVN3ZYaVpkaklTMEhHR1hkWFZzcDc2M19UcnZYZTJ6WG01LWdhaEhoaU9XUmd5Z3g3N2laYmNmckw0ODd0Q0lBZ2dtX1ROSEhSa0gtdUcxNEhpU3BFYTV1V1laeXRDNnpYaTJrcFNmek1tY1NUUWRXdXNqOHlYeUltdEJtbDk3ellhQVljOHZENVFZRnp2Wm1SbkkwS1RGUmh6SFFuZWtuQ1dnSnlsaGFYdzBLRUwteHRTc0ozVERON2lCakZ4UG9XS0ppVzVwR0Q4VTRfR040dWFxN3VUUktBRXRtNWI2RDlTQUJtZTVkYVhaSVpVYm1NM3kwQmgxQ0xHeFctN2dFX0V2czBYNjlRNG82SGdXZQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipgRBVV95cUxNaGM4TVdIT3BmWnNzam9aV2owOXp6RERLSVVXVUhoWGVRakdjS2RlYzRFZ3hhdnNMVTJxdkFlWUI2Nl96d09yYmZfVVJoOHJieEpmVHltZVZha3pHLWw3M2F2MEJ1MnVmb2UwTWUwYkpKWXYxMlpteHVnUHlKZzR5MTdTaV9oX21nRnpsV2pLTVRQa3A5YU92bS11bGY0Y0F2NlR0T3hrbmhhbTN0RVlUajJiUDBNR0tETzFJS21VZWM3cDc3bGRwR2F4clYtNl9TMkMzSTFhc0xzSE0wQjJfLVNubzQwMGw4WEdmUkJTODJERzBJakNBR2lpMk1weWUtNml6SGFxZUNIZHZURThpTWh0WTlybXRXcWVpMG9YbzlGdFdVLWVacDVjc1BxRG1oSVB6TXIxaDFOelpEV1hYanZrUGlTb2ExbUg0TVpyVVhFVTRNR0FRcVJwbFJoTkRfc3Rka2swaHYtcE5PTTVrUkVmMGRkZkRNdlg2TzNSX2RsUkFaSW5VX0EyTmFJNUZCLUhwcERITXJ3c3NoMUZfb21vQWdPakdNUVc5UWQzWDBob09Tb3lsNVZPeDBFbHNhVEhMdFBEWnhTYnFIc19XUnJRT3lxT2RJVHdaenNhSU9XZDVtY01rZkdialBmY3NWWlNkX19zbC0wVWg3SjN2OEJSc1NfRTN3NEczZXdESVZBanZrc0tXWjFFVTFfYTRiX1Z6X2NB?oc=5"
         }
       ],
-      "query": "متلازمة القولون العصبي"
+      "query": "التهاب الوتر"
     },
     {
-      "id": "77cd3201391d",
-      "title": "تناول ثمرتي كيوي يومياً... يخفّف الإمساك - الراي",
-      "published": "2026-12-26T19:00:00+00:00",
-      "summary": "تناول ثمرتي كيوي يومياً... يخفّف الإمساك&nbsp;&nbsp;الراي",
-      "sources": [
-        {
-          "name": "الراي",
-          "link": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOSkVXWFE3MElzdWVWYkhjRmpaVFFLa2VRYW1lamlqS05zVFNKLTUxXzlyMTN3RXJ6QmItZ2ZSRGxuVktKWE55b2x5WVdWT0hUUk9NV0c4cHpUZXNoQ2V2R1VhWnVOWU5PNmttaUctbjNRMVRMWGpUWWpsVE5odGU2MFpKT0hIblZDeS1LR19DSXVEWFNITlZNYU9abDNuWWxGNmM5MENjNDBNVEdNM3R4MXNvWlE2ME5IbFdZVTlXb2NWQlVReG5mVkNITFVfN2tvREc4MC16OWNrRmk5M0Z1cHFvNXUzaFJ1TDFWbHBMcGtjY2c1X21oZXBLRUhQU2h6NVFzeGM5bUg1S2hoNmdYNVB4YWxfbUJZQnhXS3JXWjFSSjVjZGM0b1J3VjVUbG13bkoxOWdIT1YtUURLcElJSU9KV1dRdHFXRnphN0xDRkEtV0s5ak90V09pT0ZYM2M5VXNmYVp4dVZYdHBTRHhqZXAyVkpVOXdVcFhxOVlIWlR1WnFwRWhaZUdiampvak1ORDFodTlSTFRtNXlBdlBNWGRXMHNDWnE3STB1Z2lFMWhhaEdBbzNydXVVYU5ROGxOMGtLUTlqV3B5d9IBWkFVX3lxTE94eVV0TlFPUGdiTUNNT1ZRNTFRSDFHM1phUmFrd0hadmNoN1BVTkdJYjhBU3BRbFlBYUprdzBnc283Zlp4M1V0M1dVcjZpb05DQWFsMFRheXhIdw?oc=5"
-        }
-      ],
-      "query": "متلازمة القولون العصبي"
-    },
-    {
-      "id": "b038ced07800",
-      "title": "التوت الأزرق.. يحارب الخرف وألزهايمر والشيخوخة - الجريدة ـ لبنان",
-      "published": "2026-12-26T12:36:11+00:00",
-      "summary": "التوت الأزرق.. يحارب الخرف وألزهايمر والشيخوخة&nbsp;&nbsp;الجريدة ـ لبنان",
-      "sources": [
-        {
-          "name": "الجريدة ـ لبنان",
-          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aOVVMTFFWa3MtN1hTc2hHbk9ZWVFyTVFTbG84ZVJWS0tNME5QWGFGVUpueGFrbE5UVGZDOGpWZFhHZF9hY3Vaa0pqNWtncEk?oc=5"
-        }
-      ],
-      "query": "متلازمة القولون العصبي"
-    },
-    {
-      "id": "57b2027dc80f",
-      "title": "لماذا نشعر بالحاجة إلى دخول الحمام فور تناول الطعام؟ - Masrawy",
-      "published": "2026-12-26T05:00:00+00:00",
-      "summary": "لماذا نشعر بالحاجة إلى دخول الحمام فور تناول الطعام؟&nbsp;&nbsp;Masrawy",
-      "sources": [
-        {
-          "name": "Masrawy",
-          "link": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxOM29FQzNEVS03OVk1clhSZFNGZk1zdUhsM0tTRFJVRFVSODREQXpXQVA1akdZOWw3RVc3U21uUEtPeThUem9iNVMtdWJBWklORU15cEZ2cG5kWkRicmgtdEV2YWNNXzFlMUpKZUpXUlZtYmVNVTFyVlR4LXZEWFlOUTcxNUQ5dUpzYkdjeGlfd2ZtV3JKMnVsMmZaOVk0ZmdmRWI0bHhiOWE0YnZJamVMelV0YlRhM2RUeE82bUE3MTBmOUZIR2hzZmEtaGE3eTN5bzQwN1RYcXlMUC00RkhFUFlQY2xUSmVBZE1TZDU1QjZrZTJDNnZxcmpFRXFZcm0wNGlzZTVUWE5WWGxNNEpfcVluX3VDNzlfaVMwWkkxTWxlTndycHZVcGJjTU5lU0kzVFRRZ2RFYU5TczBuV1R4YXRveUM0RHY0bGw3TzYtTEtwSXZjUDJKSU5EaTNHNDJtZ2txVWNPVDBuTmRuLWNNWldBcFVCMWpKZWtxNkwxbnVodzBMOHlyMVpuYzBTVm1DXzRHZnAwdXlrTnZUY2xlaWpLYkZKa3pNeE9mcllKRWZ2Q0VQQzNGRjg1TG11THBtOVZzcVRYN3E5ajlmUk1PVU03Mk5qTGt4N0FnbXNVQlp2T3dP0gHqA0FVX3lxTE41ZmFja1lSTmo5elVDZTd2cDdVeVNGT1pvVlZxQm1OajZUWEZ2ZHRxZkJFQ0Y5QURmU294UF9OLXA2UEZscktHQkZPTGJNc0RILWp5U3oxazVSSzVwdXo0aDFXeERfNXJwM0RPOENvN1BSUUNBMnAxQTM1RGJLcGl3X2pBZ3NtQTJIZ09Yc2ItUlU2RUI0c19CMGQ0WVQzLVZRMnhNR09zMXlJWlNWTUpuX050VzMtUjU1aXdJM3IyemxEdGZycVphcDZPR0tvRWozSl90bHBXZ1dZdlZZVGJuTERIeElHUXZfSnhqV1ZueHFpYmJ5emJ5WTF2dmRsakRXTTJYRWhxNDhmZmtlZzZQMlN6YTRGSTNjMnhfZjVBMGNQNi1nT1IyVjNsZWtWSGxLUVlYTmQ0SUxyaVd3V3A1RmkwbXJmek9BU0hKSEl1eTN1UHpMZS1FMW1YTUs0UzgtYzJGYk1GeHZ4SUxvcDRVdUJOSlBhV1ZtaU4tVXhPY2x6R0w5T2l0cUZXbVlZdHkzTjNIb2d6alozTVRFZFRodTNwdTY3UTROU0cxUXFoYVdwMmJwSEFfZUtCOVpSZENJVUZoU2d3bERzTENYNko5Q1E2S0NTSjY1Mzd0SFJPOFh6VHEtYm5rMHc?oc=5"
-        }
-      ],
-      "query": "متلازمة القولون العصبي"
-    },
-    {
-      "id": "6c6f57e5278b",
-      "title": "بين الفوائد والمخاطر الصحية.. ماذا يحدث لجسمك عندما تتناول الشوكولاتة كل يوم؟ - Euronews.com",
-      "published": "2026-12-25T23:00:25+00:00",
-      "summary": "بين الفوائد والمخاطر الصحية.. ماذا يحدث لجسمك عندما تتناول الشوكولاتة كل يوم؟&nbsp;&nbsp;Euronews.com",
-      "sources": [
-        {
-          "name": "Euronews.com",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd3hmdnR4R3N6OWdyVkJzWVpLcnJtSTVaZTF1UjFIaWdSUUZjR2o1LVl1M3ppWFJfaEdVdDhuV3BybWEzdHlJR1BRYzR0X3MwVXZQV3pzQTMwVWhHUFdiRGJwaTVoSWFkb050Mkt3dE5zR21ILTJqYjV2OXdzb01iMkhMcE5KZlA5a0ZpR2VuU3ZpX2dlakxwOTJfaURHSWluV2M0QldETGVDN2hO?oc=5"
-        }
-      ],
-      "query": "متلازمة القولون العصبي"
-    },
-    {
-      "id": "6ede135e6264",
-      "title": "أحدث أخبار مصر والعالم - ekhbary24.com",
-      "published": "2026-12-25T08:12:44+00:00",
-      "summary": "أحدث أخبار مصر والعالم&nbsp;&nbsp;ekhbary24.com",
-      "sources": [
-        {
-          "name": "ekhbary24.com",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KMFFkUjIzQmpHWnJPcE1hS3UwZnlvWGpVUUZrVWtkY3pmN3VObUo1aUNfaGNETUFmUVRnQlBDck9QbUFyYUVaT3JBbw?oc=5"
-        }
-      ],
-      "query": "متلازمة القولون العصبي"
-    },
-    {
-      "id": "9098fcc080d8",
-      "title": "المواد الكيميائية الأبدية.. علاقة مختلفة بخطر سرطان الكبد بين الرجال والنساء - شبكة الساعة",
-      "published": "2026-12-24T14:58:47+00:00",
-      "summary": "المواد الكيميائية الأبدية.. علاقة مختلفة بخطر سرطان الكبد بين الرجال والنساء&nbsp;&nbsp;شبكة الساعة",
-      "sources": [
-        {
-          "name": "شبكة الساعة",
-          "link": "https://news.google.com/rss/articles/CBMi2ARBVV95cUxOSEJXS3kxcEdITVFEVnJIWUdrNllkMHBLOWliMHVxOFlCR1p6REE0LWp2aDFLdGpobjZyMExWZE5hWUVzbF93RjVZM0VQV3hWQ2thdFBQS2NhU3F5QWhqdU9VZ190eFVXVWV5VEVLV1E0ZDFmQkJyNVZrUUJDcE16SzQzNTJGY25PblgtZ3ZveWRYNXUzeTRXZS1HeGo4c3ItNERqUS1oMDJHVVB2Tk1EUjVNTDAyQmpPVDhuUFlKQ3QwNnpFSW5iUHFnM3lkaGcxZ3hMQUpEWU42VWQ0dWFZMndHOTJtaVdlRmd1ajVQYWJfT3lFMW9vNUpqS0JiWGNTTFY2V1hxMTlVT1JHWW55YU1yek1sZ0xqTWcwMml6NUdMaUE1dXB1cTUtR0gxNldFUGwzT2VySTN3enM3OHhleWo5V1M2QWR4QkdVR3hWcW93TTFrbU5hU3FITEY0WVlYTDR2UFdrdktTbkZWZk9zdVlOTmk2Q1hObVB2TmF2SFNOUHVrdnN0MkUzUFBmSklmY0dub2ZQN0wxZXpIdExHOVhieVZZYy1fZ3QxUWZxS1RKS3VkWlJ3RTBsRm5KVUJzNWdiTnBMZE9uR2huZVhfbGdVbTJXeGtiMGJPcS1LMzgzVkFRMXM2U1Y5d1NvVVlfTWFsaE1vR1hwRnoyNWpNZTgwLTRmczBvNnNXSXA1WnM1VnBtNHF1Yk94ckF1alhuSk5xbVdGSDUxcUlnOWIwY0pWendRZTB4YzdKUkc1YlBzYm5QUjdMcDZiMUdpZ3ZTQURUVWF0cEQ?oc=5"
-        }
-      ],
-      "query": "متلازمة القولون العصبي"
-    },
-    {
-      "id": "4849b97d912e",
-      "title": "تناول الشوكولاتة يومياً.. 6 تأثيرات صحية بينها فوائد للقلب والدماغ » وكالة الانباء العراقية (واع) | اخبار العراق - وكالة الانباء العراقية (واع)",
-      "published": "2026-12-24T14:01:14+00:00",
-      "summary": "تناول الشوكولاتة يومياً.. 6 تأثيرات صحية بينها فوائد للقلب والدماغ » وكالة الانباء العراقية (واع) | اخبار العراق&nbsp;&nbsp;وكالة الانباء العراقية (واع)",
-      "sources": [
-        {
-          "name": "وكالة الانباء العراقية (واع)",
-          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TSEdwNVdIVFNfOXdyQ1h2bTFleXpiZ3h1QW1nWmpzeW02ejhlMXZwaVgtY0tkNFlVOWNTS2wtOFc1dF90TEZ5QTZnVQ?oc=5"
-        }
-      ],
-      "query": "متلازمة القولون العصبي"
-    },
-    {
-      "id": "55df48f8749f",
-      "title": "يُساهم \"أبناء\" كوانغ تري بهدوء في إثراء المجتمع. - Vietnam.vn",
-      "published": "2026-12-23T09:32:17+00:00",
-      "summary": "يُساهم \"أبناء\" كوانغ تري بهدوء في إثراء المجتمع.&nbsp;&nbsp;Vietnam.vn",
+      "id": "eb438c5295d7",
+      "title": "لم يفت الأوان بعد للأم لوضع خطة طوارئ صحية لجميع أفراد الأسرة. - Vietnam.vn",
+      "published": "2026-12-23T13:55:26+00:00",
+      "summary": "لم يفت الأوان بعد للأم لوضع خطة طوارئ صحية لجميع أفراد الأسرة.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYU15MjBKaS1IRFp5QW1xT2haNFRJVk5VRTd1cnk2WUZpanNzVGNnS29DSUNTQzJSV3FGYzBtbHFscV9KM1RCNFZDNkRlajNwT29qWUw2YkF5bWk3akNiRXM4cmtJUkcwS0F5LUswYUdUMU50eWhzUDhfbnluUHRaSGJKTjFhSXNfTEFZTXRoTzZBZGp5SWE3dA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNXFGeG9sZHVyck52VmhnbnUxNzJhbWc5ejROYU05ZElVR1l1NTVMWTZFdkZVSGh5MDh4R3ZZcnUtRjIyNFpWcGdZcFpCdXNvSEVvbkVYTUNzMHlMSENjaVdWY0xWS0xqTUtPdV8xMXpBTG4yNkl0VVZTa0haaURzVmhkTEtwV0hSakVjLTZSdw?oc=5"
         }
       ],
-      "query": "متلازمة توريت"
+      "query": "الثآليل"
     },
     {
-      "id": "4a4502a23696",
-      "title": "لا تزال لقاحات كوفيد-19 الحالية فعالة في الوقاية من الأمراض الخطيرة والوفاة. - Vietnam.vn",
-      "published": "2026-12-24T06:51:28+00:00",
-      "summary": "لا تزال لقاحات كوفيد-19 الحالية فعالة في الوقاية من الأمراض الخطيرة والوفاة.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f64a0a362d62",
+      "title": "انتهى مهرجان تومورولاند تايلاند، لكن روح الحياة الجديدة تنتقل إلى جيل زد. - Vietnam.vn",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "انتهى مهرجان تومورولاند تايلاند، لكن روح الحياة الجديدة تنتقل إلى جيل زد.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSkJoNlZILTNYNFdDVUlvRnJQYXZtRnQ3M0JIaEZ1SFRwNDgtX3V5WHFMeHY2aUxCS1kyemFhanRDNkhVN3dnY2V4SzNkNDJuREtKX2s1WjFkR2plMlVxZEJ0S3Q1bm90TEJQak94ZnFIYk9xTVBjNDZZdUpkTG42WTEzTk1tZkxxdXp5d0tqWEJaNzhMTm0yaGtLNF9rNU0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDBzYTRGQ1A3aVlKUG5WMkEySkc3VWdFa1RweC1VU292UFJrdEM4Vlo0dUN0NDA2bjQ5R2FGVlpYYlV3UnNldE5LTVE1NFFVcnhHTi1YaWVlMkxScU8yM1ctZWgtU2ROYlRndW5nMEdwVG56Xzdma3ozS09Mcmw4ZnNtNXR5cER6bW5WT2hZZFoxdF9wVG5yNm5OMXlwNVdiV3E5VXl6RGFCZw?oc=5"
         }
       ],
-      "query": "متلازمة ما بعد كوفيد"
+      "query": "الثآليل التناسلية"
+    },
+    {
+      "id": "fdda2c42d1fe",
+      "title": "تشكيلة مباراة المصراتي والأهلي طرابلس | الدوري الليبي · 28 ديسمبر 2026 - YSscores",
+      "published": "2026-12-28T14:31:27+00:00",
+      "summary": "تشكيلة مباراة المصراتي والأهلي طرابلس | الدوري الليبي · 28 ديسمبر 2026&nbsp;&nbsp;YSscores",
+      "sources": [
+        {
+          "name": "YSscores",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnJIMTk3M0s1RlV5a3FNSXBVRHF2Qk50VjVsUXZ2V0Voak5abEZHcXpLeTZiT3VzUldRNlZmNXpBRDlQenRkc0U0TFBxQUh6b1BST0dVc28xYlJjYnJMdlhIby1nX0FnNk11VmtQbXUyNjdhbW44WXppNVE5RW5wTEkxYzhXeFZZNkFZT1BJS2d2Zw?oc=5"
+        }
+      ],
+      "query": "الثعلبة"
+    },
+    {
+      "id": "d319872fb8a1",
+      "title": "بعد تجربة نور الغندور.. ما أنواع مرض الثعلبة؟ - سكاي نيوز عربية",
+      "published": "2026-12-27T07:12:43+00:00",
+      "summary": "بعد تجربة نور الغندور.. ما أنواع مرض الثعلبة؟&nbsp;&nbsp;سكاي نيوز عربية",
+      "sources": [
+        {
+          "name": "سكاي نيوز عربية",
+          "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxNZ1hSVFhfTnAtZFpuUldUVEVzRmk0eVNTWEo5LWhqbWd5YlRkbXNWMTZQanVFZE5qNmxpT0tXMGRBT1BESWNrdlRral85X2Y0SUlKNC1wOUhjT3Y5WWNuZmhfVWtadTd2UktNZ3hJck16a3cyWUV3ejJ1VG5FUnZ1M1hXYTUtRUxiU0lZczNZMTd6ZXNBZHFlc0hjbEN4QUU1NUJhN2tyZzYzNnRvdGlxalUwdEtodHhaUTMwYkhwSkJtWVlMSEtqVWRMVjJKT0JIci0zdmVkSk9IaFVxeEh2VkwxcjlOODFKdG5wTVdCa1JlX3JlNHJhUXl4c09pNi1uaW5jU3d3MDRUM2pFTUdsa3VwMjN2TlBpYmw3bGo0cno5X1N6SHFwYTdUZFA5VndqaDVpMi0xNW9QS3FhbDJuVU5TbXJqSF9vSVZYWms0ZjFXbi1QbUgwRmtUdkRXNWZ3LVh5MnZxeXVIaVNLU1FOY2g1MmkzNmNzRWNmR0dnd1VhU0x5ZHZlRms3emVLbW52dHZHMk1pbl9CX3VBUEdPeGtTN2otZWo3cDI5QmQxQ0hFTl9sWGJWdkJrNVJvQQ?oc=5"
+        }
+      ],
+      "query": "الثعلبة"
+    },
+    {
+      "id": "b9747be3cd64",
+      "title": "ترقق الجزء الخارجي من الحاجبين قد ينذر باضطراب في الغدة الدرقية - https://capsulah.com/",
+      "published": "2026-12-26T11:00:00+00:00",
+      "summary": "ترقق الجزء الخارجي من الحاجبين قد ينذر باضطراب في الغدة الدرقية&nbsp;&nbsp;https://capsulah.com/",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBQT1lNdVI1ZHVoU1pIQnpkNzFjNTlTTW5yRkNZQzJMMTVKTXZWVUN0dHNqQTU2RXJaWWQ3emRBZDNHenVj?oc=5"
+        }
+      ],
+      "query": "الثعلبة"
+    },
+    {
+      "id": "297f192ab55d",
+      "title": "بعد تصريحات نور الغندور.. هل الثعلبة حكم دائم بفقدان الشعر؟ استشارية جلدية تجيب - مجلة سيدتي",
+      "published": "2026-12-25T10:24:40+00:00",
+      "summary": "بعد تصريحات نور الغندور.. هل الثعلبة حكم دائم بفقدان الشعر؟ استشارية جلدية تجيب&nbsp;&nbsp;مجلة سيدتي",
+      "sources": [
+        {
+          "name": "مجلة سيدتي",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUDJ4clY4UjNvSF9XUkJ6WHIya3FzV0RmMF9iMmxRaktKWVFfamtDa01IeXh4MGx3R1Bpb05pOElBOGcxOGhlZ29DbTdPZjFqVmdSb1VQM1d5bHM4d0lnZU9hOWFMTzFKNlRLZk1pTkxDTFZnUC1zZm5mWHFwcjRqY1IwbmNzWGNLazg1ZV9yX3dSc0RnWFc5cFVWVlFRdl8yYkZMVTFJQTJwelZldzRKdE5oNUdla3BjYnFFWll4TWxtM2ZlNWQzazVPUVRsakYtWXY5Y2dSSVpvOEUzbnVQelBwd3pvMHRZbDVnSEtnaUVsOUdpcU9ic1lvdXBJVEpuOGM5akNn?oc=5"
+        }
+      ],
+      "query": "الثعلبة"
+    },
+    {
+      "id": "cc280d9b1cf8",
+      "title": "اكتشاف آلية خفية تساعد سرطان البروستاتا على النمو - صحيفة الخليج",
+      "published": "2026-12-23T14:12:30+00:00",
+      "summary": "اكتشاف آلية خفية تساعد سرطان البروستاتا على النمو&nbsp;&nbsp;صحيفة الخليج",
+      "sources": [
+        {
+          "name": "صحيفة الخليج",
+          "link": "https://news.google.com/rss/articles/CBMigARBVV95cUxNY1czWnROQ182VU1nck9VNzB0SEFVVU5KbGwyRWJRQUo0ejZQdGhaV1hORHp5OHBoVmMtMjQ2REEzVVVfejd2djR6el9oVFNoY0tUR083cXpSaVJlWlE0cGRPWllESVRIMFFhUEplelV3SXA2U2Q5Z3JsUTJkcjNTaHg2NHFKalk1UnF6ZlNtMk9yUnFndjV3ZThRVlZxc3JLQWh3aS1oalFNRW9HYXpzdktLRFFUM0hBZHlwSThlYXEwLU1qWGlIQ25yZ09iWmxzT3Z5b3B0TUFtVy1BS1pSeE82d0RIdkpHbk5kR3Q2M1pXbGRxUy1zYW1ZLTdSOW5DS0ctVXFlc1A4N0lDUXplUzNNaThIcUE5am5KLXRiOUw0NEhsYldIUW02ZzcyRFQxeml5Mmg0QkpIM0Qzc1FvWTZtNXNGUnE2R1ZDMVYxWGxZS0hqdGc1cjk2Wk5mYUNuRDlUanlncGJQS2RVMVZHaDlfdDVzMjcybGpUTWtnbGprV2VzYjJtalI0N25qalJ2M0ZKQzJvckhfYUl2S3ZVeExiV2l0aUtydVFfdWc1RXJzdmg0YVhVa2YxQmZiSWhueUlzWEx1d2ZYRi1VX19QTGRVMGVVQUtoTUc3dWpMUGE3d2llYXVLdHFkUmFsZmdQZENBbjgwVlRhT0RDaVZCYg?oc=5"
+        }
+      ],
+      "query": "الثعلبة"
+    },
+    {
+      "id": "e67722037e0f",
+      "title": "عاصم فرج يحذر من تأخر علاج الصلع الوراثي لدى السيدات ويكشف أسباب تساقط الشعر بعد الولادة - المصري اليوم",
+      "published": "2026-12-22T17:25:00+00:00",
+      "summary": "عاصم فرج يحذر من تأخر علاج الصلع الوراثي لدى السيدات ويكشف أسباب تساقط الشعر بعد الولادة&nbsp;&nbsp;المصري اليوم",
+      "sources": [
+        {
+          "name": "المصري اليوم",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XaUZDbncwQy1HR29VSDZRYU1HRXdaV01jMEhack1xZHNPVEg5LVNxcERiX3c0dWVSU0RlODhia2hiZ1J1YmtyZmpzNktOVTRraGhsdUIzd2hsWFptc0dJ?oc=5"
+        }
+      ],
+      "query": "الثعلبة"
+    },
+    {
+      "id": "3bab0851b554",
+      "title": "طالبة تعثر على سن ماموث عمرها 700 ألف عام - صحيفة الخليج",
+      "published": "2026-12-24T19:47:01+00:00",
+      "summary": "طالبة تعثر على سن ماموث عمرها 700 ألف عام&nbsp;&nbsp;صحيفة الخليج",
+      "sources": [
+        {
+          "name": "صحيفة الخليج",
+          "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxNVzRMOVBzck1mclQ2VVh2NFV5NEtjRTdPU3ljRmtpMU5LQ2JrUVpZVkphdWMxQXhGdF95Ung5cG5WcE9nR3d3TDlmc2F5Z1dqMjdJbDlkeEYxNS1yRXBrX1hhMDBzc2N5VzNvcjNKaG9OUkdEYWZGVlNMSzRJazFzRjJCVTJxaVh1bHJFNFdQOGY4dTQwc1k1end0a2RrTlRiZjZRTWdFTGZSU0ZvRllVZk1VUnRXZjFhWGVlMlBZeXA2UTNHeGNsamdyVXdHdnpabFRCRWxuNmRmUnVlM0M1c2I4RHh3QjJqODN5MjZPZ1NSaXQ5TDRnVy1oeWFsc1NLakVyU2VCanMwVUJUcU9Ob1R6SFZlR1NmVkp6ZEdNYmF3akUxZUhReVp6X1oyNTdCWGpaVnJPY0xaQ2tUdDVBQ2hoaVZkaE9tb2tNblhNNkFlU2tNZEdzRWlLUUdxeXZCLTg2RnN3UWdlOXBDbG5EaUhTNEJXM0hwa0RSRFhEcmsxSk02cHdCVFg4eGowclM5R0VIbE92alkyVUxfTENqbDU4MEprdw?oc=5"
+        }
+      ],
+      "query": "الثعلبة البقعية"
+    },
+    {
+      "id": "00419a9daaf8",
+      "title": "خالد عبد الغفار يفتتح مؤتمر المعامل المركزية - جريدة الأهالي المصرية",
+      "published": "2026-12-28T15:34:30+00:00",
+      "summary": "خالد عبد الغفار يفتتح مؤتمر المعامل المركزية&nbsp;&nbsp;جريدة الأهالي المصرية",
+      "sources": [
+        {
+          "name": "جريدة الأهالي المصرية",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1iYjlxTmlFaEdTQVZNdG1pVFdSUlU2Xzg3ZUFzaHduSnV5UWllOUlYd3EyekJPdjZxcnV0UzVyMDdrcjhYNmtMMDB1eDhueldi?oc=5"
+        }
+      ],
+      "query": "الجديري المائي"
+    },
+    {
+      "id": "fe4d65a37780",
+      "title": "فاكسيرا تحذر البالغين من مخاطر الجديري المائي - جريدة الأهالي المصرية",
+      "published": "2026-12-28T15:33:42+00:00",
+      "summary": "فاكسيرا تحذر البالغين من مخاطر الجديري المائي&nbsp;&nbsp;جريدة الأهالي المصرية",
+      "sources": [
+        {
+          "name": "جريدة الأهالي المصرية",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5halNFV3hsNl9oNVM1aHM1MGQtUHAtdHlQaXNuSmNuQ1R3VmNfY2JKLTdPVE56ZjZFNHVUdVI3MXU4V08yOWVyWXFvVTNQOHJJ?oc=5"
+        }
+      ],
+      "query": "الجديري المائي"
+    },
+    {
+      "id": "60b476074d3b",
+      "title": "ضوابط جديدة لسحب الأدوية منتهية الصلاحية - جريدة الأهالي المصرية",
+      "published": "2026-12-28T15:32:31+00:00",
+      "summary": "ضوابط جديدة لسحب الأدوية منتهية الصلاحية&nbsp;&nbsp;جريدة الأهالي المصرية",
+      "sources": [
+        {
+          "name": "جريدة الأهالي المصرية",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81WTdKV2lxa2xZRjZPM1N3Z3RUOTZCNGF2UFJPTmNXMjI4V085LS1OQlpzQ25HakhCcC0xdW5lRmNsSHFZWkNBVzQzTFpWbVZQ?oc=5"
+        }
+      ],
+      "query": "الجديري المائي"
+    },
+    {
+      "id": "00b406e3f33c",
+      "title": "الصحة تقدم نصائح لدعم مريض التصلب المتعدد داخل الأسرة - فيتو",
+      "published": "2026-12-25T15:42:00+00:00",
+      "summary": "الصحة تقدم نصائح لدعم مريض التصلب المتعدد داخل الأسرة&nbsp;&nbsp;فيتو",
+      "sources": [
+        {
+          "name": "فيتو",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqWU5PUGpvcWE5Mk5ZM2N1SFdINmxaMzgtcGhFZEZDb0N4Y0lOeExEVlMtV0hWWDM0bnI2NWZxWEVGcHJIV2hN?oc=5"
+        }
+      ],
+      "query": "الجديري المائي"
+    },
+    {
+      "id": "61b3975eb03b",
+      "title": "نقابة الأطباء: 6 مطالب نقابية حاسمة لتصحيح مشروع قانون المنشآت الطبية 2026 - فيتو",
+      "published": "2026-12-25T15:38:00+00:00",
+      "summary": "نقابة الأطباء: 6 مطالب نقابية حاسمة لتصحيح مشروع قانون المنشآت الطبية 2026&nbsp;&nbsp;فيتو",
+      "sources": [
+        {
+          "name": "فيتو",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1wWkZzd3BOaDdnTS0zVHJyN3hWb0JpanJLX0xsWWQ4Ukd6THpkeUprR2I5YXVSdGRiaVY3MFY3MHBLakVYcTYw?oc=5"
+        }
+      ],
+      "query": "الجديري المائي"
+    },
+    {
+      "id": "922cfb489023",
+      "title": "أسامة عبد الحي: نرفض مشروع قانون المنشآت الطبية، والرسوم الباهظة وحبس الأطباء - فيتو",
+      "published": "2026-12-25T14:40:00+00:00",
+      "summary": "أسامة عبد الحي: نرفض مشروع قانون المنشآت الطبية، والرسوم الباهظة وحبس الأطباء&nbsp;&nbsp;فيتو",
+      "sources": [
+        {
+          "name": "فيتو",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9PeTJRZlVHXzhxMEdJaTNhZnJ4cm01YWJXbHp6MWJqc1dEeTZrOG5qQmNoZEVJQXItdDBydXdmQTVwU3YtRC00?oc=5"
+        }
+      ],
+      "query": "الجديري المائي"
+    },
+    {
+      "id": "00e21108def7",
+      "title": "الصحة تدرب 35 طبيب أسنان على أساسيات لغة الإشارة - فيتو",
+      "published": "2026-12-25T13:42:00+00:00",
+      "summary": "الصحة تدرب 35 طبيب أسنان على أساسيات لغة الإشارة&nbsp;&nbsp;فيتو",
+      "sources": [
+        {
+          "name": "فيتو",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBvR0tudy1jN0gzYklUVWJTSzVoOHg5Y0hOZDFPMy1CUW5Yc1ZROExDMVJjZVdSYlNFMDBtX3lrQ2wyNWw0TkVv?oc=5"
+        }
+      ],
+      "query": "الجديري المائي"
+    },
+    {
+      "id": "3b69be05f38e",
+      "title": "22.5 مليون خدمة علاجية و381 ألف عملية جراحية، حصاد المستشفيات التعليمية بـ2026 - فيتو",
+      "published": "2026-12-25T12:18:00+00:00",
+      "summary": "22.5 مليون خدمة علاجية و381 ألف عملية جراحية، حصاد المستشفيات التعليمية بـ2026&nbsp;&nbsp;فيتو",
+      "sources": [
+        {
+          "name": "فيتو",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4yM1lfZngzRzVBZERwYi0ybkNxRjdzRHQwUFJuRUVSektPYnZPT290NFRJV1ctaUVkSHV1T21Ic29OQkFaZTRZ?oc=5"
+        }
+      ],
+      "query": "الجديري المائي"
+    },
+    {
+      "id": "77e37b39dd01",
+      "title": "الجديري المائي يهدد الأطفال والكبار، كيف تنتقل العدوى وطرق الوقاية؟ - فيتو",
+      "published": "2026-12-25T02:45:00+00:00",
+      "summary": "الجديري المائي يهدد الأطفال والكبار، كيف تنتقل العدوى وطرق الوقاية؟&nbsp;&nbsp;فيتو",
+      "sources": [
+        {
+          "name": "فيتو",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tbUhsRFMxcVBrRHF2cGliVklDTXhwcFdnVndFVFpYbDlCaTlCQTNjRUV2bkJBWWlmMVYtbXB5bkVjTGR3X0R3?oc=5"
+        }
+      ],
+      "query": "الجديري المائي"
+    },
+    {
+      "id": "113b80639f6d",
+      "title": "19 نقطة للاتحاد السكندري قبل مواجهة زد في الدوري الممتاز - إقرأ نيوز",
+      "published": "2026-12-24T14:43:19+00:00",
+      "summary": "19 نقطة للاتحاد السكندري قبل مواجهة زد في الدوري الممتاز&nbsp;&nbsp;إقرأ نيوز",
+      "sources": [
+        {
+          "name": "إقرأ نيوز",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrcVFFbkxXRVljMXlPQ2Y3QUhqbmpTZm95UWxQYVlkRVN4OTFnclBYQzZfX1Z0VTBOOXVqZUVPSU1tWDY0M3RjbTNwQ0NSTTQ?oc=5"
+        }
+      ],
+      "query": "الجديري المائي"
+    },
+    {
+      "id": "d023432cc86b",
+      "title": "اتفاقية بين موريتانيا و”فرسان مالطا فرنسا” لصالح المصابين بالجذام وتشوهاته - mithak.com",
+      "published": "2026-12-25T17:40:35+00:00",
+      "summary": "اتفاقية بين موريتانيا و”فرسان مالطا فرنسا” لصالح المصابين بالجذام وتشوهاته&nbsp;&nbsp;mithak.com",
+      "sources": [
+        {
+          "name": "mithak.com",
+          "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQSTVYQk5YeU05dWlXVDMxV3Z3NzdmNzUxdmd3V3V6VnFiUnQ4eFNULS1lZE8tS2QxbVI4RjJDa2ljX2xhSlBXVm1VbTNzVjExZnpub1ZqV1BTTEFrbEJIamdtZ2pRQmFLdnA2c1VCUEJOdEV5OTI1OVBvd3F5RFlSQWs1Yy1XbnhjWUxodWVSOUtuM3FXVk5JVEJWdGJZVFZTcDU1VnVmYnZIMmxOS2YyOE9OblVLY1dORDJ1dEpQNTN1T0pCSk1YRlpCVF9Cd2I4ZFVod1hGb2Z5OGpRejFleXVuV3NDemdJM3U4bXFuSzlqcWU1YkRwZlRMVWZzUUpEMnhPX2JkODRVazFjLXNUbXRSbzd1Rk1SU1cxeDlpSHNRcXpnS0dvaWxFM3pGeDRGTkFaZ0JKbDNLYVVuRXc?oc=5"
+        }
+      ],
+      "query": "الجذام"
+    },
+    {
+      "id": "753f6884d2f5",
+      "title": "تجربة سعودية: أبيكسابان يقلل النزف 49% لدى مرضى الغسيل الكلوي - https://capsulah.com/",
+      "published": "2026-12-28T05:51:00+00:00",
+      "summary": "تجربة سعودية: أبيكسابان يقلل النزف 49% لدى مرضى الغسيل الكلوي&nbsp;&nbsp;https://capsulah.com/",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9lekhZdzgxMW5VVDhkZ3VuRUoweFRlekVYOFhsSnd4eXlXZXVBbkRSUzFNUXRIUG51T3ZiakxmYzBwTXBQ?oc=5"
+        }
+      ],
+      "query": "الجلطات الوريدية"
+    },
+    {
+      "id": "cc9de8f2b248",
+      "title": "في موسم الاعياد .. احذر ان تتحول الفرحة الى ازمة صحية! - وكالة رم للأنباء",
+      "published": "2026-12-26T09:56:46+00:00",
+      "summary": "في موسم الاعياد .. احذر ان تتحول الفرحة الى ازمة صحية!&nbsp;&nbsp;وكالة رم للأنباء",
+      "sources": [
+        {
+          "name": "وكالة رم للأنباء",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QRDlqVGIzZWl4T25hQVE5OHZET0ZjWWtma0RrMzZsbHhfSlBmeU5xRHgzOTBERW82VWg5RHFNaTJlazJsQ1Z6SjdGYkNoOU05TGc?oc=5"
+        }
+      ],
+      "query": "الجلطات الوريدية"
+    },
+    {
+      "id": "8b2dabb3cb83",
+      "title": "احذر سبرتو رأس السنة.. الكحوليات بها سم قاتل وتسبب العمى - تليجراف مصر",
+      "published": "2026-12-28T14:02:30+00:00",
+      "summary": "احذر سبرتو رأس السنة.. الكحوليات بها سم قاتل وتسبب العمى&nbsp;&nbsp;تليجراف مصر",
+      "sources": [
+        {
+          "name": "تليجراف مصر",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UV3NNbnZHQ0Z3SUgzVVVHR1hXRXZZa2dKeE1xcmhCdnhHX0lGR1RrYkVRZkxrWUFoU05uYnA2bzV0ZGZwMlpXeDRJaHJ1YlNmZWJ1Qg?oc=5"
+        }
+      ],
+      "query": "الجلوكوما"
+    },
+    {
+      "id": "263fa331b298",
+      "title": "تعمل جمعية هاي فونغ لطب العيون على تحديث خبراتها وتحسين جودة علاج أمراض العيون. - Vietnam.vn",
+      "published": "2026-12-26T17:47:10+00:00",
+      "summary": "تعمل جمعية هاي فونغ لطب العيون على تحديث خبراتها وتحسين جودة علاج أمراض العيون.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmdkR2QtX2dCZnhJOTNKMUhsSXhpTHFNV19fcW9rTTBVaEY2eEE4WjluMUF4NnBHcDJxTG55R1RaZExIWVhmOWp1WWt4T1NtbGRwcHVpRWdzVC1fZDNUdTRuV1FzazhBa25KREVVTzJUMWNVak9ZQ1FDOGlISUhkVzFrMW1pMTBHNFNyRXo2bTRzSndobjNESjYzdGFUc0R2VkhHSjJJbXp2dlRQME5rVzd6VFhGUnlVVENZR1JiZ1Vqdw?oc=5"
+        }
+      ],
+      "query": "الجلوكوما"
+    },
+    {
+      "id": "8cf036c94f69",
+      "title": "تقرير طبي يحدد خمس علامات تحذيرية لمشاكل العين بعد سن الأربعين - https://capsulah.com/",
+      "published": "2026-12-24T17:25:00+00:00",
+      "summary": "تقرير طبي يحدد خمس علامات تحذيرية لمشاكل العين بعد سن الأربعين&nbsp;&nbsp;https://capsulah.com/",
+      "sources": [
+        {
+          "name": "https://capsulah.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9fVW1YYzRMb2k5bG5vck1lWktsV0ZabjdVR2pjazlZQnphMFVBaDQxS3VrVlBFU1RHekZMNHhPNzVWM2Zi?oc=5"
+        }
+      ],
+      "query": "الجلوكوما"
+    },
+    {
+      "id": "84bab3b6d34b",
+      "title": "الذكاء الاصطناعي يحدث ثورة في المستشفيات الحكومية للكشف المبكر عن أمراض العيون والوقاية - بوابة الزهراء الإخبارية",
+      "published": "2026-12-24T16:34:18+00:00",
+      "summary": "الذكاء الاصطناعي يحدث ثورة في المستشفيات الحكومية للكشف المبكر عن أمراض العيون والوقاية&nbsp;&nbsp;بوابة الزهراء الإخبارية",
+      "sources": [
+        {
+          "name": "بوابة الزهراء الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOTFFXT2xvOTFJd3QzOGRIREdZTWxOS0JJOVEzNG5Nd2pOQzAtVXZ1SlJGNzZrdnpRaU4wQl8zS1VibXJnZmFFUTFfam9aamtTc1hFVEJCWHh4NDB0VHFDWDY4Z3ZoRmZoY3YxeUJOeWhxVWJaUkpDb28tQ2FBMDdCQWtycUFfVFNpaDFvSHhQM3NHMEJhdWJVR2tJRTRZZzEtQk1DT3BiWDU4d2ZZaldhamdWTlVMOUNyOGZnS1VoU3FEb3BfX090bGVwWjJxQURxdG9oanBvLXZPdnFMVjg0cnFBSWF0T19xMF8xWFcxbC1QS0tMQ25qTGJ0c050bWdyclFneFZHY3N3Wlk1S3RIc0FuVFFxS3ZPdTBLX1U1aVhjdnJ3TE53SVU5Q05nOWtOTWVFc0xQNUtuNDdsRGg2T0xmN2owTUV5VXJB?oc=5"
+        }
+      ],
+      "query": "الجلوكوما"
+    },
+    {
+      "id": "9780c016e335",
+      "title": "صحة الجيزة تدخل الذكاء الاصطناعي إلى مستشفى رمد إمبابة للكشف المبكر عن أمراض العيون - https://www.youlyou.com/",
+      "published": "2026-12-23T13:14:54+00:00",
+      "summary": "صحة الجيزة تدخل الذكاء الاصطناعي إلى مستشفى رمد إمبابة للكشف المبكر عن أمراض العيون&nbsp;&nbsp;https://www.youlyou.com/",
+      "sources": [
+        {
+          "name": "https://www.youlyou.com/",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5mT3kwZjN6VkxGSkFSQ1A1cnZTcnYxbVVtaEV4aVFhRkRxVmRVVWFYUktZWHcyU3lOcVY4R25JMktrbDgw?oc=5"
+        }
+      ],
+      "query": "الجلوكوما"
+    },
+    {
+      "id": "725062f25120",
+      "title": "الذكاء الاصطناعي يكشف أمراض العيون مبكرًا بمستشفى رمد إمبابة - اليوم السابع",
+      "published": "2026-12-23T12:55:00+00:00",
+      "summary": "الذكاء الاصطناعي يكشف أمراض العيون مبكرًا بمستشفى رمد إمبابة&nbsp;&nbsp;اليوم السابع",
+      "sources": [
+        {
+          "name": "اليوم السابع",
+          "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxOU2NzQXU0RzJWdEVRMlFIR2c4cGgwNzhnay1fcm1vUjdWRGdaVy0tSXpsenhvWlk4YWZvclU0SXZmal9BWHV1T2o3b1pwdjhHRTBYZEFnR252bU9UX1BzakZXQ0VGeGNaQVRFTmtzWWNiR29pN241UkdJOW9FcldVblFZSV9pRW10MXRKR3pVRC1ieEVibElNWXYtcExUZlV5SHo3NmlQaWpoZHVIWm1mUUNDRktXTUtlYnNrYUFGa0hldXhCQW5YeHBWdEEycFJmYmctajRDdEk1SDFGMWxUb2JVekp4VEJVbTNrQ2hHai1lTzJxRFcyNGU3b18zQmowOFgyejZDTmRFWXV2bTk2OGdBY0xJSk40UFhCcUIzRG5ub1FRRUJiRjdfSXJ3TTg0M2paMGpJbG1qbi1NV0VBVmRWbUVZaUU1bEVhSGVWbXBEenhnMDRWV0xjV05kYlo1UU9yVE5OS0l5QU1zZ2VEd2hZTHVzSXlISjlJRTlvc3RRTkRlTG1fWXpHM1V4NVJoZ3hFM1pCRkQyQ0FDblNHaXJjREN4aTZKVTlDek8zZk9DeG5DTklwOS1SUnVxdHVKSmhVamFlTzFKc3EycTE5OXdSUUlWOHRINmQzSnVKR1FTZ0FfMnV1UzFsMzQtTFlacVQtSURlbU1SX2piTEFjSGM1cmFUd9IBgARBVV95cUxPaWlsOXE4UnJxNDU5b0hER05OVGg3MHdUQXl6U3U2TjdURXJjbXFIeFdxUmQxWDZQR3JvM0FZRU1sMWd1S28wbERZU2dMZHdMNFBNdTVxNFNldGU3NHdJMFhzTWY5M1hNVHQ5MFB1eU53VUhvMlNsdGVKdXg4OVQ1cTlqVXFuTFNBQlphZ09MXzZTYWNqaWZBRVIyUHZMWnRyZU9nRC1aT0ZFemFZSmVqLWRjSEJCcWs3MHFxWmZFdG5nMUZ0dDAyWlhKaFptNkRwYVZtZkxfREVMVmJ5VFJUcVFrSnJOMHFvQldxX3ZZek5FYS1aSEloOHNpbURVc3BROTdTbE9RVkpLdld3MVo4eWFHbzVoQlF6ck9QQnFFYk5jbFA0ZF93RzF4SlVwOG9sdXp5WXFKZktsNzY2M0R0R3ZQUEFBQ29hdlBROWZSZW1WaDhnaFN5MHMycDB3azFQeW85Y3VQdGR6dEpaM0tFNG1jZ0ZxVGJudXI4bC1ybmd3a3hzdG1sVm1KSlhTa3ZmaUFIN2h1VFRyaktXVlpCcDRRNWxkZUppMEVWVlA2VTloR0tnYWZrQ05OTE1raEpGZmZSbDNSdGlQZmkzcDYyNUN2OFFiMFBqZEMwOXJ4bFJxWkdNTnJHVUpnV1NLb2tQdmxnQzlMZWhkeVFZdmNGTA?oc=5"
+        }
+      ],
+      "query": "الجلوكوما"
+    },
+    {
+      "id": "94031096f1ea",
+      "title": "صحة الجيزة: الذكاء الاصطناعي يدخل مستشفى رمد إمبابة لدعم الكشف المبكر عن أمراض العيون - صدى البلد",
+      "published": "2026-12-23T12:19:00+00:00",
+      "summary": "صحة الجيزة: الذكاء الاصطناعي يدخل مستشفى رمد إمبابة لدعم الكشف المبكر عن أمراض العيون&nbsp;&nbsp;صدى البلد",
+      "sources": [
+        {
+          "name": "صدى البلد",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE94dDZDOTNqU25DcGZhMWVseVRGdDVwclZfMkVQWGoxa2ExZkhBQlNZOHplb2x2TEx1QmlqLXhDc2VzeG9DRUpN?oc=5"
+        }
+      ],
+      "query": "الجلوكوما"
     }
   ]
 }

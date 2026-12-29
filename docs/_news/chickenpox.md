@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن جدري الماء (chickenpox)"
+title: "أخبار عن الجديري المائي (chickenpox)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن جدري الماء (chickenpox). 4 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الجديري المائي (chickenpox). 6 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-29
 ---
 
-# أخبار عن جدري الماء (chickenpox)
+# أخبار عن الجديري المائي (chickenpox)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ جدري الماء (chickenpox)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>جدري الماء (chickenpox)</strong> و1 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الجديري المائي (chickenpox)؟">
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>الجديري المائي (chickenpox)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «جدري الماء» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الجديري المائي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (6)
+
+### [فاكسيرا تحذر البالغين من مخاطر الجديري المائي - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5halNFV3hsNl9oNVM1aHM1MGQtUHAtdHlQaXNuSmNuQ1R3VmNfY2JKLTdPVE56ZjZFNHVUdVI3MXU4V08yOWVyWXFvVTNQOHJJ?oc=5)
+
+2026-12-28
+
+المصدر: [جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5halNFV3hsNl9oNVM1aHM1MGQtUHAtdHlQaXNuSmNuQ1R3VmNfY2JKLTdPVE56ZjZFNHVUdVI3MXU4V08yOWVyWXFvVTNQOHJJ?oc=5)
+
+---
+
+### [الجديري المائي يهدد الأطفال والكبار، كيف تنتقل العدوى وطرق الوقاية؟](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tbUhsRFMxcVBrRHF2cGliVklDTXhwcFdnVndFVFpYbDlCaTlCQTNjRUV2bkJBWWlmMVYtbXB5bkVjTGR3X0R3?oc=5)
+
+2026-12-25
+
+المصدر: [فيتو](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5tbUhsRFMxcVBrRHF2cGliVklDTXhwcFdnVndFVFpYbDlCaTlCQTNjRUV2bkJBWWlmMVYtbXB5bkVjTGR3X0R3?oc=5)
+
+---
 
 ### [يقوم مركز مكافحة الأمراض والوقاية منها بمراقبة جهود الوقاية من جدري الماء ومكافحته في مدرسة هوانغ تونغ الابتدائية والثانوية.](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMU5yNkhCbWFadTdGaU5xaWRpel9feEExUUViRUFoUm43SGpiN2FZMlZrdE1FVTZUc1p2czd0NmxYdUZ2VUVuNGNrMU1Mb2tOX0ZVYlppS05Gc0RaaURaa25XYko2NE96UUZiMFB2OGQzTjRZakY3QXB2N2JoYUc1MWhyZjMwSGJXMW9JR1BsVF9lNUhCdG5TY1JxSGh2aVZkS0FZR2JWT1JBdlkxR2xXckpxRC1UMlFaUXVSN3d0Ri1DVllacTR2LWhFMHRTaTZiMWZF?oc=5)
 
