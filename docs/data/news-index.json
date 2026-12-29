@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T03:15:57.820897+00:00",
+  "generated": "2026-12-29T03:49:33.006687+00:00",
   "count": 1083,
   "news": [
     {
@@ -38,106 +38,6 @@
       ]
     },
     {
-      "id": "e1f84765d75b",
-      "title": "سرطان البنكرياس.. معركة مريضة مع الزمن تصل إلى الإليزيه",
-      "published": "2026-12-28T11:32:00+00:00",
-      "sources": [
-        {
-          "name": "ARABNEWS24.CA",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lWGwwTnRxY1o5NUFqSG9yalM1Y2VFQnpma1UxUUJNNEVhcW1vem5Henk4dERlNmNJa1BQTjF2clVRVEFwOEFaOHZJRzdUNHo3em9UNjFTVUNxbmY5d3hLaTIxWU9HXzd4dzI5NkFXVUI?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "سرطان",
-          "related_drugs": [
-            {
-              "slug": "bendamustine",
-              "name": "Bendamustine",
-              "url": "/drugs/bendamustine/"
-            },
-            {
-              "slug": "ceritinib",
-              "name": "Ceritinib",
-              "url": "/drugs/ceritinib/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "lamotrigine",
-              "name": "Lamotrigine",
-              "url": "/drugs/lamotrigine/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "methotrexate",
-              "name": "Methotrexate",
-              "url": "/drugs/methotrexate/"
-            },
-            {
-              "slug": "oxaliplatin",
-              "name": "Oxaliplatin",
-              "url": "/drugs/oxaliplatin/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "ribociclib",
-              "name": "Ribociclib",
-              "url": "/drugs/ribociclib/"
-            },
-            {
-              "slug": "vinorelbine",
-              "name": "Vinorelbine",
-              "url": "/drugs/vinorelbine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f51cdbc36c98",
       "title": "إيلي ليلي والملك فيصل التخصصي ينجحان في توطين تصنيع مستحضرين مشعين لتشخيص الزهايمر بالسعودية - Dawaa News MENA",
       "published": "2026-12-28T11:01:27+00:00",
@@ -153,56 +53,6 @@
           "name": "alzheimer disease",
           "keyword": "الزهايمر",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "02e5aab64a72",
-      "title": "علاج جديد لـ«متلازمة الشخص المتيبس» التي تعاني منها سيلين ديون - الشرق الأوسط",
-      "published": "2026-12-28T09:38:53+00:00",
-      "sources": [
-        {
-          "name": "الشرق الأوسط",
-          "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPMWdUWENYby0yMlA3cjRUczFrRTladldfeXZwWFBTTHdVYlpzLVVfNDdOWEdkRHhsZ0RicFJDSW5nbTg5c3pVZXRxY3hrRFBHanNXN3NNWDY0ZGNTdmtSby1FQnlraENicUpYVXNFTktNSkhXUlJZUW1ZMUtYNE8wOXNMcVY1ZDFybUZMcGUzYUQyZUU4U0Q4dXlJc0xzNDd1R2IwVUlfZ0VTckNOM3pIRjBBNnpVT3FSTlM2MWVmaE03bWpyVUhWcDR5MVc2ZXJHSXJXTDhsVTlxOURMYktpVlJSRm42VGt3a1NpUDdEOEI4Yk1HaDc5WUdpY2QzWU9KQjBZOVBRSndGcVprcFNiN1U1NjZOdlVPUFZiUUI0LUlmNEF4NjBBb1IyMVVpMHJac3JlZGI1WV93U3pTcGRIRkZreVJPXzFzcFg4TDZNd1RjUWlTQllVUFVUSkVPZDlJVXZtVTNyX1QzVmRPY1VMTTBfR1VtWkxGR3Z6cHgydUVBYWtPeDFUMVh6cF93aHBLa2ZQNkpyLVRqaFk4MDk0Q0xTY3I1ZDRNTnMyOVdyTlJ4T1hFVkZuak1CVnl5Y1lTbW51TFEtZkU2QkVMU0t2Zld0WGdPY1RQSkp0WDlFVFVTdTlscFUyVW9jdkRLRWoxY0hVU2VjVkk4YURlNm5jQTkxcG9QUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "classic stiff person syndrome",
-          "keyword": "متلازمة الشخص المتيبس",
-          "related_drugs": [
-            {
-              "slug": "acarbose",
-              "name": "Acarbose",
-              "url": "/drugs/acarbose/"
-            },
-            {
-              "slug": "empagliflozin",
-              "name": "Empagliflozin",
-              "url": "/drugs/empagliflozin/"
-            },
-            {
-              "slug": "glimepiride",
-              "name": "Glimepiride",
-              "url": "/drugs/glimepiride/"
-            },
-            {
-              "slug": "metformin",
-              "name": "Metformin",
-              "url": "/drugs/metformin/"
-            },
-            {
-              "slug": "pioglitazone",
-              "name": "Pioglitazone",
-              "url": "/drugs/pioglitazone/"
-            },
-            {
-              "slug": "vildagliptin",
-              "name": "Vildagliptin",
-              "url": "/drugs/vildagliptin/"
-            }
-          ]
         }
       ]
     },
@@ -752,6 +602,156 @@
           "name": "obesity",
           "keyword": "السمنة",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e1f84765d75b",
+      "title": "سرطان البنكرياس.. معركة مريضة مع الزمن تصل إلى الإليزيه",
+      "published": "2026-12-28T11:32:00+00:00",
+      "sources": [
+        {
+          "name": "ARABNEWS24.CA",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9lWGwwTnRxY1o5NUFqSG9yalM1Y2VFQnpma1UxUUJNNEVhcW1vem5Henk4dERlNmNJa1BQTjF2clVRVEFwOEFaOHZJRzdUNHo3em9UNjFTVUNxbmY5d3hLaTIxWU9HXzd4dzI5NkFXVUI?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "سرطان",
+          "related_drugs": [
+            {
+              "slug": "bendamustine",
+              "name": "Bendamustine",
+              "url": "/drugs/bendamustine/"
+            },
+            {
+              "slug": "ceritinib",
+              "name": "Ceritinib",
+              "url": "/drugs/ceritinib/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "lamotrigine",
+              "name": "Lamotrigine",
+              "url": "/drugs/lamotrigine/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "methotrexate",
+              "name": "Methotrexate",
+              "url": "/drugs/methotrexate/"
+            },
+            {
+              "slug": "oxaliplatin",
+              "name": "Oxaliplatin",
+              "url": "/drugs/oxaliplatin/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "ribociclib",
+              "name": "Ribociclib",
+              "url": "/drugs/ribociclib/"
+            },
+            {
+              "slug": "vinorelbine",
+              "name": "Vinorelbine",
+              "url": "/drugs/vinorelbine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02e5aab64a72",
+      "title": "علاج جديد لـ«متلازمة الشخص المتيبس» التي تعاني منها سيلين ديون - الشرق الأوسط",
+      "published": "2026-12-28T09:38:53+00:00",
+      "sources": [
+        {
+          "name": "الشرق الأوسط",
+          "link": "https://news.google.com/rss/articles/CBMihgRBVV95cUxPMWdUWENYby0yMlA3cjRUczFrRTladldfeXZwWFBTTHdVYlpzLVVfNDdOWEdkRHhsZ0RicFJDSW5nbTg5c3pVZXRxY3hrRFBHanNXN3NNWDY0ZGNTdmtSby1FQnlraENicUpYVXNFTktNSkhXUlJZUW1ZMUtYNE8wOXNMcVY1ZDFybUZMcGUzYUQyZUU4U0Q4dXlJc0xzNDd1R2IwVUlfZ0VTckNOM3pIRjBBNnpVT3FSTlM2MWVmaE03bWpyVUhWcDR5MVc2ZXJHSXJXTDhsVTlxOURMYktpVlJSRm42VGt3a1NpUDdEOEI4Yk1HaDc5WUdpY2QzWU9KQjBZOVBRSndGcVprcFNiN1U1NjZOdlVPUFZiUUI0LUlmNEF4NjBBb1IyMVVpMHJac3JlZGI1WV93U3pTcGRIRkZreVJPXzFzcFg4TDZNd1RjUWlTQllVUFVUSkVPZDlJVXZtVTNyX1QzVmRPY1VMTTBfR1VtWkxGR3Z6cHgydUVBYWtPeDFUMVh6cF93aHBLa2ZQNkpyLVRqaFk4MDk0Q0xTY3I1ZDRNTnMyOVdyTlJ4T1hFVkZuak1CVnl5Y1lTbW51TFEtZkU2QkVMU0t2Zld0WGdPY1RQSkp0WDlFVFVTdTlscFUyVW9jdkRLRWoxY0hVU2VjVkk4YURlNm5jQTkxcG9QUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "classic stiff person syndrome",
+          "keyword": "متلازمة الشخص المتيبس",
+          "related_drugs": [
+            {
+              "slug": "acarbose",
+              "name": "Acarbose",
+              "url": "/drugs/acarbose/"
+            },
+            {
+              "slug": "empagliflozin",
+              "name": "Empagliflozin",
+              "url": "/drugs/empagliflozin/"
+            },
+            {
+              "slug": "glimepiride",
+              "name": "Glimepiride",
+              "url": "/drugs/glimepiride/"
+            },
+            {
+              "slug": "metformin",
+              "name": "Metformin",
+              "url": "/drugs/metformin/"
+            },
+            {
+              "slug": "pioglitazone",
+              "name": "Pioglitazone",
+              "url": "/drugs/pioglitazone/"
+            },
+            {
+              "slug": "vildagliptin",
+              "name": "Vildagliptin",
+              "url": "/drugs/vildagliptin/"
+            }
+          ]
         }
       ]
     },
