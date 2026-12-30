@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الملاريا (malaria)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الملاريا (malaria). 31 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الملاريا (malaria). 32 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/malaria/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن الملاريا (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الملاريا (malaria)؟">
-يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>الملاريا (malaria)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>الملاريا (malaria)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## أخبار ذات صلة (31)
+## أخبار ذات صلة (32)
+
+### [بعد عودته من أنغولا بعد أربع سنوات، أصيب الشاب بمرض الملاريا الحاد، حيث وصلت مستويات الطفيليات إلى ما يقرب من 100000/مم³ من الدم.](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmRSbkN2ellWcGlpV1BHOTFhd01jQ0sxLW55cmpSN3UyWUVwb1BOYTEyb2Z0UXN4Y0dhcU8wbjlHbzc1MFY2QnNqWDZ0U3EwajZfeUdJOUhndm5ScVJjek5ON213ZEtyWG9BdjhrcjNqanIxYzQxX1dQbDUxUE5lRGw2WFZiTkZLMmZrQUwzV00wOFFEZ0w3UjVIeWRkdktRcTI4QnluaHlfSVdtajhha1ZhdjR6LTdIRFZ3OThn?oc=5)
+
+2026-12-29
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmRSbkN2ellWcGlpV1BHOTFhd01jQ0sxLW55cmpSN3UyWUVwb1BOYTEyb2Z0UXN4Y0dhcU8wbjlHbzc1MFY2QnNqWDZ0U3EwajZfeUdJOUhndm5ScVJjek5ON213ZEtyWG9BdjhrcjNqanIxYzQxX1dQbDUxUE5lRGw2WFZiTkZLMmZrQUwzV00wOFFEZ0w3UjVIeWRkdktRcTI4QnluaHlfSVdtajhha1ZhdjR6LTdIRFZ3OThn?oc=5)
+
+---
 
 ### [مراجعة ترتيبات مراقبة الحملة الوطنية لمكافحة الملاريا في باكستان لعام 2026](https://news.google.com/rss/articles/CBMiZEFVX3lxTE43dDA1cVFyOVdTV2h6R280UG13dU9kaG1FZjVqdHliM3RoTEZlZ0RIMVpKMU9obkxucVpHekhQSUljMEZaMkhVMUdDR1ZtTUY1SlRxeVdDcDlYNTNfSWRJTWtMRnE?oc=5)
 

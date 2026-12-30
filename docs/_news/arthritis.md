@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن التهاب المفاصل (arthritis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التهاب المفاصل (arthritis). 10 خبرًا، 15 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التهاب المفاصل (arthritis). 9 خبرًا، 15 من الأدوية ذات الصلة."
 permalink: /news/arthritis/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن التهاب المفاصل (arthritis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التهاب المفاصل (arthritis)؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>التهاب المفاصل (arthritis)</strong> و15 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>التهاب المفاصل (arthritis)</strong> و15 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,7 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (9)
 
 ### [اللُّبان معجزة في التخفيف من التهاب المفاصل اخبارمحلية](https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4UTJidHM3TjNCek9mbWJkU203SEdHZEc2VUtZd3c1dGE2aUxEVkhjbE85SDR2THphUTJzMVBhVFJ3VkFFVG5YY0VERDg2N0dRQnc?oc=5)
 
@@ -114,14 +114,6 @@ last_modified_at: 2026-12-25
 2026-12-08
 
 المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mV0ZBaGpndUwxS2hFVTB5djNLUDNYRk1pVHhmNlJySFpxUzRBQ0lwU3dmYW5TRjZnUHhWWmx4eHhYSFY1cnhyeEtFTTNZMVJM?oc=5)
-
----
-
-### [لماذا تزداد آلام التهاب المفاصل في الشتاء؟.. طبيب يوضح الأسباب وطرق الوقاية - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YSFdzZHVaMXJ3VTA2VnMta0RxbTMyQVVIUXc2R0laNnR6QkFON05jMVNqMTBDbmFzZlI2Zl9MTWcyZjNCenc?oc=5)
-
-2026-11-30
-
-المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YSFdzZHVaMXJ3VTA2VnMta0RxbTMyQVVIUXc2R0laNnR6QkFON05jMVNqMTBDbmFzZlI2Zl9MTWcyZjNCenc?oc=5)
 
 ---
 

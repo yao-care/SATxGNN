@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Meclizine. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/meclizine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Meclizine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Meclizine؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Meclizine</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Meclizine</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/meclizine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### [بعد تعافيه من نزلة البرد.. مدرب الأهلي يعود للتدريبات استعدادا لمواجهة سيراميكا - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBocHpjcDVFNVRwc1BLTEhfb0lKbWlCQWxidnBITERsOWJGMU5vLUV6UFVfdE9rd3R5b2k3OUpZdG92NDYwTUE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">نزلة البرد</span>
+
+<span class="news-basis">الصلة: “نزلة البرد” → داعي الاستعمال المتوقع «الزكام (common cold)» (L5)</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBocHpjcDVFNVRwc1BLTEhfb0lKbWlCQWxidnBITERsOWJGMU5vLUV6UFVfdE9rd3R5b2k3OUpZdG92NDYwTUE?oc=5)
+
+---
 
 ### [مع انتشار الفيروسات التنفسية بالمغرب.. طبيب أطفال يوصي الفئات الأكثر عرضة بالتلقيح ضد الزكام](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE82UDVra2hGYnowYm9QdUZqSHh1blpFU0JmRGtNWVJQRWtjWnF4Y1pnQ3ltUVVxOGFfbUxvN0N4N04wR2c?oc=5)
 

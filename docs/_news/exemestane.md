@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Exemestane. 7 من دواعي الاستعمال المتوقعة."
 permalink: /news/exemestane/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Exemestane
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Exemestane؟">
-يوجد حاليًا <strong>44 خبرًا</strong> عن <strong>Exemestane</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>46 خبرًا</strong> عن <strong>Exemestane</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/exemestane/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (44)
+## أخبار ذات صلة (46)
+
+### [تحذير طبي للنساء.. انقطاع الطمث قد يزيد مخاطر الإصابة بأمراض القلب - جـريـدة الوطن](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YYnpxQkhLdE1POXNLZWNUVUlXbWFlX3JIUnl0VW9XN2dLZW12NnlVdnBERG1ybzlwMzBfUFVYd01tcDRsY1MxUGxWOEYxRUJWb1Y2QVh0TFdMTVhteDNNbFEwT3ItUjBlSzE4MUJDdU1nUDVZbXRzNFh1dTY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [جـريـدة الوطن](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YYnpxQkhLdE1POXNLZWNUVUlXbWFlX3JIUnl0VW9XN2dLZW12NnlVdnBERG1ybzlwMzBfUFVYd01tcDRsY1MxUGxWOEYxRUJWb1Y2QVh0TFdMTVhteDNNbFEwT3ItUjBlSzE4MUJDdU1nUDVZbXRzNFh1dTY?oc=5)
+
+---
+
+### [انقطاع الطمث محطة فارقة في صحة قلب المرأة - صحيفة الخليج](https://news.google.com/rss/articles/CBMiwANBVV95cUxOYzVIb0ZjNllwcTBwSXFMc09uaU9pVUpuc1k5dFF0ME5zSlgzb3BZQnJwMjRtbWtNOGJFbTFycVc5TW9wRWpaR1JSaEZkbWV6bVZmYjlSZmE0Ry1yVU1yLThBblhrMnF1R25PdHNRajFaek82U2txcUZSOGZRbldoNnBQYWkwWEdKTUYta011YlFBaU12N24yZ2xEcHd4d0xkNVdCZlR4a0VKbUVLWXl5VVgzc01vRHpaekFwVmxIeVJDcFlsQUpVcUNybXRaR3NDZUQ3NUZCeDlaNjV5UWNjRWl1SHVrTm03SDZIbVl4SUZaU3A0UHQ0NktRdjhGMFI3Q0JlZmpUSjdublZEY1A5U1JtVzZ1eVpieUhxVzBUYXYyS2RYeGNPdnRGX2FJdnhtS3JiQ3ptRUYyRzFMa2dUQnNfMjBCRjhuaGJLUUlUSUFFVDdmM3g3WEQ5ZkM0XzJSakRfbHhZakxzaWRzX2hhODZjVC01ejBaLUh6Tm5WSWdRVDFPYjE0ZlNhZjFjY1FkWFJ6cmZ0cmdGWTZTeTN3aHF1ekJWRl9HcUtkZnlSelhtYzQ4alJ2c180UDZMM1Bk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [صحيفة الخليج](https://news.google.com/rss/articles/CBMiwANBVV95cUxOYzVIb0ZjNllwcTBwSXFMc09uaU9pVUpuc1k5dFF0ME5zSlgzb3BZQnJwMjRtbWtNOGJFbTFycVc5TW9wRWpaR1JSaEZkbWV6bVZmYjlSZmE0Ry1yVU1yLThBblhrMnF1R25PdHNRajFaek82U2txcUZSOGZRbldoNnBQYWkwWEdKTUYta011YlFBaU12N24yZ2xEcHd4d0xkNVdCZlR4a0VKbUVLWXl5VVgzc01vRHpaekFwVmxIeVJDcFlsQUpVcUNybXRaR3NDZUQ3NUZCeDlaNjV5UWNjRWl1SHVrTm03SDZIbVl4SUZaU3A0UHQ0NktRdjhGMFI3Q0JlZmpUSjdublZEY1A5U1JtVzZ1eVpieUhxVzBUYXYyS2RYeGNPdnRGX2FJdnhtS3JiQ3ptRUYyRzFMa2dUQnNfMjBCRjhuaGJLUUlUSUFFVDdmM3g3WEQ5ZkM0XzJSakRfbHhZakxzaWRzX2hhODZjVC01ejBaLUh6Tm5WSWdRVDFPYjE0ZlNhZjFjY1FkWFJ6cmZ0cmdGWTZTeTN3aHF1ekJWRl9HcUtkZnlSelhtYzQ4alJ2c180UDZMM1Bk?oc=5)
+
+---
 
 ### [رئيس مجلس الوزراء بجمهورية مصر العربية الشقيقة يصل إلى البلاد](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcEtqQm9MRGxIenVZVjVwaWRlLU1SMl9VaVg3bzRsd1ZKR1hsaEpFTnRxeWRUQ0xIa09meFhfTENiUTVHbWtuNjd6bm1XWllkN1BCN0JRUXpWU0pqUk5uWFBlWQ?oc=5)
 

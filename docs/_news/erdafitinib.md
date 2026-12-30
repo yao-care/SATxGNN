@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Erdafitinib. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/erdafitinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Erdafitinib؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (18)
+
+### [تحذير طبي للنساء.. انقطاع الطمث قد يزيد مخاطر الإصابة بأمراض القلب - جـريـدة الوطن](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YYnpxQkhLdE1POXNLZWNUVUlXbWFlX3JIUnl0VW9XN2dLZW12NnlVdnBERG1ybzlwMzBfUFVYd01tcDRsY1MxUGxWOEYxRUJWb1Y2QVh0TFdMTVhteDNNbFEwT3ItUjBlSzE4MUJDdU1nUDVZbXRzNFh1dTY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [جـريـدة الوطن](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YYnpxQkhLdE1POXNLZWNUVUlXbWFlX3JIUnl0VW9XN2dLZW12NnlVdnBERG1ybzlwMzBfUFVYd01tcDRsY1MxUGxWOEYxRUJWb1Y2QVh0TFdMTVhteDNNbFEwT3ItUjBlSzE4MUJDdU1nUDVZbXRzNFh1dTY?oc=5)
+
+---
+
+### [انقطاع الطمث محطة فارقة في صحة قلب المرأة - صحيفة الخليج](https://news.google.com/rss/articles/CBMiwANBVV95cUxOYzVIb0ZjNllwcTBwSXFMc09uaU9pVUpuc1k5dFF0ME5zSlgzb3BZQnJwMjRtbWtNOGJFbTFycVc5TW9wRWpaR1JSaEZkbWV6bVZmYjlSZmE0Ry1yVU1yLThBblhrMnF1R25PdHNRajFaek82U2txcUZSOGZRbldoNnBQYWkwWEdKTUYta011YlFBaU12N24yZ2xEcHd4d0xkNVdCZlR4a0VKbUVLWXl5VVgzc01vRHpaekFwVmxIeVJDcFlsQUpVcUNybXRaR3NDZUQ3NUZCeDlaNjV5UWNjRWl1SHVrTm03SDZIbVl4SUZaU3A0UHQ0NktRdjhGMFI3Q0JlZmpUSjdublZEY1A5U1JtVzZ1eVpieUhxVzBUYXYyS2RYeGNPdnRGX2FJdnhtS3JiQ3ptRUYyRzFMa2dUQnNfMjBCRjhuaGJLUUlUSUFFVDdmM3g3WEQ5ZkM0XzJSakRfbHhZakxzaWRzX2hhODZjVC01ejBaLUh6Tm5WSWdRVDFPYjE0ZlNhZjFjY1FkWFJ6cmZ0cmdGWTZTeTN3aHF1ekJWRl9HcUtkZnlSelhtYzQ4alJ2c180UDZMM1Bk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [صحيفة الخليج](https://news.google.com/rss/articles/CBMiwANBVV95cUxOYzVIb0ZjNllwcTBwSXFMc09uaU9pVUpuc1k5dFF0ME5zSlgzb3BZQnJwMjRtbWtNOGJFbTFycVc5TW9wRWpaR1JSaEZkbWV6bVZmYjlSZmE0Ry1yVU1yLThBblhrMnF1R25PdHNRajFaek82U2txcUZSOGZRbldoNnBQYWkwWEdKTUYta011YlFBaU12N24yZ2xEcHd4d0xkNVdCZlR4a0VKbUVLWXl5VVgzc01vRHpaekFwVmxIeVJDcFlsQUpVcUNybXRaR3NDZUQ3NUZCeDlaNjV5UWNjRWl1SHVrTm03SDZIbVl4SUZaU3A0UHQ0NktRdjhGMFI3Q0JlZmpUSjdublZEY1A5U1JtVzZ1eVpieUhxVzBUYXYyS2RYeGNPdnRGX2FJdnhtS3JiQ3ptRUYyRzFMa2dUQnNfMjBCRjhuaGJLUUlUSUFFVDdmM3g3WEQ5ZkM0XzJSakRfbHhZakxzaWRzX2hhODZjVC01ejBaLUh6Tm5WSWdRVDFPYjE0ZlNhZjFjY1FkWFJ6cmZ0cmdGWTZTeTN3aHF1ekJWRl9HcUtkZnlSelhtYzQ4alJ2c180UDZMM1Bk?oc=5)
+
+---
 
 ### [التهاب الروماتويد - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaTRqQUdWcnU3MGpGQmUwTmVtUDhOX1ZqTnhYd3FxUFEzSGxpQ29zMUdIT3ZmVURFWlBaV1NkS0lNNWZVcURtekI4Mjk3MzJOUExYekdxTVBCdnZWUS1jZjA5ZXJSNG9nNzN4X0RyQ1lxZFZzYnhwb1FPWkJkUXhvM1ZrcHV2Y1FWWnVhZ2R2MnRQZHlfdS1vcnplLTNZRXRocDZrNE5GUFJYMmpnUTdiWm5Yek0zSnRxVTJNcEJ4RTV3djhETWVxT0JfRUZsTldUWF9wM05kUXlFNUJIZGVjV210akM?oc=5)
 

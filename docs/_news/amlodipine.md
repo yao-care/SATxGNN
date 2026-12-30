@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Amlodipine. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/amlodipine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Amlodipine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Amlodipine؟">
-يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>Amlodipine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Amlodipine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (22)
+## أخبار ذات صلة (23)
+
+### [مادلين طبر لـ«تليفزيون الوطن»: أعاني آلام شديدة بعد جراحة نزيف المخ](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aMWU5b0loWW0tSWI4dFZPelFzSlZWT3E1TkR5RXB6X3VqcVlRbVVvRWRORG1TRXE0VkxiQXoxU3dTb1E4ZVpmeDVUN3JKQVh2cFg1dUYzdi1nb1RB?oc=5)
+
+2026-12-27 <span class="news-indication-tag">نزيف المخ</span>
+
+<span class="news-basis">الصلة: “نزيف المخ” → داعي الاستعمال المتوقع «النزف داخل المخ (intracerebral hemorrhage)» (L5)</span>
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aMWU5b0loWW0tSWI4dFZPelFzSlZWT3E1TkR5RXB6X3VqcVlRbVVvRWRORG1TRXE0VkxiQXoxU3dTb1E4ZVpmeDVUN3JKQVh2cFg1dUYzdi1nb1RB?oc=5)
+
+---
 
 ### [النوم 90 دقيقة إضافية قد يقلل احتمالات ارتفاع ضغط الدم | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMivANBVV95cUxPdWhOY25wQ0UzdGhDTXJ2WGlKOFhpWHNvZmFFYTF4cXBub3lRUUEzWHJEWHltYWxSS2dwZmE0RV9kY2NZdHluYngtRXlwRDVYNzVZbEMyQnREeHNkQ3l2d2diVllvRkpCbVRkaUI5dzREazZUT2RHbnM1dWxCUmZ5b2pBVzl0UVl2enVmd1I0TGh1LWFhWVY0YlZjZlNORDZ0bkFBY0hBby1nS3c4RGFxRF9XQTJlRFZMclJYamdrZEx3VXJjQzU0amV3WnNENlBlNjhpdVBsUFoySWloSHkzNzUyTXJLdTZ1c3NtelZvdGl4YW1wSzMyV1pyZHUxTFU5UDgyVUJMWEltSDExRlEya1BMTE51aTRIRkN3ZUNBcHJQenVDZ3hvcGtQVm00OXFxMmxiSTNuNUIzdGhha2h0SjM3ZjJHVEZoVE1Ic2ZqRy11eVhQaG1ob1VINzM0UjQ0eDZyVkUwMmQ4cWFCRUc2ZmdMOVE2NjhPNFM0V1VSbGxNZDQzSERjdHl6REF6MUZwX3FveGVLUkcycmdtdGxDa1A4TVRZdG9pRWtIVG9DR2dQOWNPQ3pXYUtsbGI?oc=5)
 

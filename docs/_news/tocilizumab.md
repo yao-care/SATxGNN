@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Tocilizumab. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Tocilizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Tocilizumab؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Tocilizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Tocilizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (15)
 
 ### [التعليم العالي:معمل الذكاء الاصطناعي بقصر العيني يطور نموذجًا للتنبؤ بنتائج علاج أمراض العمود الفقري بدقة بلغت 94.13% - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EZzNVb2hSTzdzdXhhVkRQZTBUTnVrS2paaUVhMXJPS0hlaFZzV0RGMUlTaXNvelJTclNDbFl5azBjajlhYTNQMUNSSXBsWGFM?oc=5)
 
@@ -186,16 +186,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “الروماتويد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
-
----
-
-### [لماذا تزداد آلام التهاب المفاصل في الشتاء؟.. طبيب يوضح الأسباب وطرق الوقاية - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YSFdzZHVaMXJ3VTA2VnMta0RxbTMyQVVIUXc2R0laNnR6QkFON05jMVNqMTBDbmFzZlI2Zl9MTWcyZjNCenc?oc=5)
-
-2026-11-30 <span class="news-indication-tag">التهاب المفاصل</span>
-
-<span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9YSFdzZHVaMXJ3VTA2VnMta0RxbTMyQVVIUXc2R0laNnR6QkFON05jMVNqMTBDbmFzZlI2Zl9MTWcyZjNCenc?oc=5)
 
 ---
 

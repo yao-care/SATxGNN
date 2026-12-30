@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ocrelizumab. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/ocrelizumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Ocrelizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ocrelizumab؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (15)
 
 ### [الصحة تقدم نصائح لدعم مريض التصلب المتعدد داخل الأسرة](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqWU5PUGpvcWE5Mk5ZM2N1SFdINmxaMzgtcGhFZEZDb0N4Y0lOeExEVlMtV0hWWDM0bnI2NWZxWEVGcHJIV2hN?oc=5)
 
@@ -186,16 +186,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">الصلة: “التصلب اللويحي” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الواجهة - المربد](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96OGlNTWhxeVVYUXdqX2hTSHZRNTVIcXFTRzljRUk3RDJDU3hnUDR4d0l1bjNMQUlJcU56Vy15dnllMkJmTmhjMWlnaUNnYXFm?oc=5)
-
----
-
-### [إليكسير فارما والهيئة العامة للرعاية الصحية توقعان شراكة لتطوير مراكز التميز لعلاج التصلب المتعدد في مصر - Dawaa News MENA](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDdQcC1sakhzbnh2OXZTYVVYQ2dHUXAzRElFcUVVSGY5RXpVX05YUG55Q1ZNSjIyVmtLVlU4VFk0TzdFTUtGUm9mZzV0RW85YTVVMnFUdGZLc3o0SV9ydFl1NUhrU3hLanVjWW1pSm45bGdTTG5Sb1QxVzgyT2hxcjd0bnBXcmczV0hpOHJyTnVDSW5tc0w3eQ?oc=5)
-
-2026-11-29 <span class="news-indication-tag">التصلب المتعدد</span>
-
-<span class="news-basis">الصلة: “التصلب المتعدد” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Dawaa News MENA](https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDdQcC1sakhzbnh2OXZTYVVYQ2dHUXAzRElFcUVVSGY5RXpVX05YUG55Q1ZNSjIyVmtLVlU4VFk0TzdFTUtGUm9mZzV0RW85YTVVMnFUdGZLc3o0SV9ydFl1NUhrU3hLanVjWW1pSm45bGdTTG5Sb1QxVzgyT2hxcjd0bnBXcmczV0hpOHJyTnVDSW5tc0w3eQ?oc=5)
 
 ---
 

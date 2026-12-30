@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن نزيف المخ (intracerebral hemorrhage)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن نزيف المخ (intracerebral hemorrhage). 11 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن نزيف المخ (intracerebral hemorrhage). 12 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/intracerebral-hemorrhage/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن نزيف المخ (intracerebral hemorrhage)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ نزيف المخ (intracerebral hemorrhage)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>نزيف المخ (intracerebral hemorrhage)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>نزيف المخ (intracerebral hemorrhage)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (12)
+
+### [مادلين طبر لـ«تليفزيون الوطن»: أعاني آلام شديدة بعد جراحة نزيف المخ](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aMWU5b0loWW0tSWI4dFZPelFzSlZWT3E1TkR5RXB6X3VqcVlRbVVvRWRORG1TRXE0VkxiQXoxU3dTb1E4ZVpmeDVUN3JKQVh2cFg1dUYzdi1nb1RB?oc=5)
+
+2026-12-27
+
+المصدر: [الوطن](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aMWU5b0loWW0tSWI4dFZPelFzSlZWT3E1TkR5RXB6X3VqcVlRbVVvRWRORG1TRXE0VkxiQXoxU3dTb1E4ZVpmeDVUN3JKQVh2cFg1dUYzdi1nb1RB?oc=5)
+
+---
 
 ### [مادلين طبر تطمئن جمهورها عبر "فوشيا" بعد نزيف المخ](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9teVJ4WVl4ZEJtWE5JX1RXSmJROWtYd3d4c0VadXZNSmdnU3QycVFVUkxvN2N2NGNkLThxTlQtaFo2WVdaV2RadVNuaTBrajJjNlQxTXJn?oc=5)
 

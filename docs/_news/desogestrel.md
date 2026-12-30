@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Desogestrel. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/desogestrel/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Desogestrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Desogestrel؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Desogestrel</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Desogestrel</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/desogestrel/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (15)
+
+### [تحذير طبي للنساء.. انقطاع الطمث قد يزيد مخاطر الإصابة بأمراض القلب - جـريـدة الوطن](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YYnpxQkhLdE1POXNLZWNUVUlXbWFlX3JIUnl0VW9XN2dLZW12NnlVdnBERG1ybzlwMzBfUFVYd01tcDRsY1MxUGxWOEYxRUJWb1Y2QVh0TFdMTVhteDNNbFEwT3ItUjBlSzE4MUJDdU1nUDVZbXRzNFh1dTY?oc=5)
+
+2026-12-29 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [جـريـدة الوطن](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YYnpxQkhLdE1POXNLZWNUVUlXbWFlX3JIUnl0VW9XN2dLZW12NnlVdnBERG1ybzlwMzBfUFVYd01tcDRsY1MxUGxWOEYxRUJWb1Y2QVh0TFdMTVhteDNNbFEwT3ItUjBlSzE4MUJDdU1nUDVZbXRzNFh1dTY?oc=5)
+
+---
+
+### [انقطاع الطمث محطة فارقة في صحة قلب المرأة - صحيفة الخليج](https://news.google.com/rss/articles/CBMiwANBVV95cUxOYzVIb0ZjNllwcTBwSXFMc09uaU9pVUpuc1k5dFF0ME5zSlgzb3BZQnJwMjRtbWtNOGJFbTFycVc5TW9wRWpaR1JSaEZkbWV6bVZmYjlSZmE0Ry1yVU1yLThBblhrMnF1R25PdHNRajFaek82U2txcUZSOGZRbldoNnBQYWkwWEdKTUYta011YlFBaU12N24yZ2xEcHd4d0xkNVdCZlR4a0VKbUVLWXl5VVgzc01vRHpaekFwVmxIeVJDcFlsQUpVcUNybXRaR3NDZUQ3NUZCeDlaNjV5UWNjRWl1SHVrTm03SDZIbVl4SUZaU3A0UHQ0NktRdjhGMFI3Q0JlZmpUSjdublZEY1A5U1JtVzZ1eVpieUhxVzBUYXYyS2RYeGNPdnRGX2FJdnhtS3JiQ3ptRUYyRzFMa2dUQnNfMjBCRjhuaGJLUUlUSUFFVDdmM3g3WEQ5ZkM0XzJSakRfbHhZakxzaWRzX2hhODZjVC01ejBaLUh6Tm5WSWdRVDFPYjE0ZlNhZjFjY1FkWFJ6cmZ0cmdGWTZTeTN3aHF1ekJWRl9HcUtkZnlSelhtYzQ4alJ2c180UDZMM1Bk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [صحيفة الخليج](https://news.google.com/rss/articles/CBMiwANBVV95cUxOYzVIb0ZjNllwcTBwSXFMc09uaU9pVUpuc1k5dFF0ME5zSlgzb3BZQnJwMjRtbWtNOGJFbTFycVc5TW9wRWpaR1JSaEZkbWV6bVZmYjlSZmE0Ry1yVU1yLThBblhrMnF1R25PdHNRajFaek82U2txcUZSOGZRbldoNnBQYWkwWEdKTUYta011YlFBaU12N24yZ2xEcHd4d0xkNVdCZlR4a0VKbUVLWXl5VVgzc01vRHpaekFwVmxIeVJDcFlsQUpVcUNybXRaR3NDZUQ3NUZCeDlaNjV5UWNjRWl1SHVrTm03SDZIbVl4SUZaU3A0UHQ0NktRdjhGMFI3Q0JlZmpUSjdublZEY1A5U1JtVzZ1eVpieUhxVzBUYXYyS2RYeGNPdnRGX2FJdnhtS3JiQ3ptRUYyRzFMa2dUQnNfMjBCRjhuaGJLUUlUSUFFVDdmM3g3WEQ5ZkM0XzJSakRfbHhZakxzaWRzX2hhODZjVC01ejBaLUh6Tm5WSWdRVDFPYjE0ZlNhZjFjY1FkWFJ6cmZ0cmdGWTZTeTN3aHF1ekJWRl9HcUtkZnlSelhtYzQ4alJ2c180UDZMM1Bk?oc=5)
+
+---
 
 ### [حب الشباب لدى البالغين.. لماذا يصيب النساء أكثر من الرجال وما أسبابه؟ - تليجراف مصر](https://news.google.com/rss/articles/CBMiVEFVX3lxTFBqblJueC1GblVaR29uTm1pV3VqcmJOWEY2aXJLeFRMNVlOMkhWTmlnZU1RYldzNmZ1YV9ydXFkdXA0SlBmeEVTVE9BTWY2ZHlvMkcwaQ?oc=5)
 
