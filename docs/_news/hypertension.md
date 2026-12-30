@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن ارتفاع ضغط الدم (hypertension)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن ارتفاع ضغط الدم (hypertension). 11 خبرًا، 14 من الأدوية ذات الصلة."
+description: "أخبار صحية عن ارتفاع ضغط الدم (hypertension). 12 خبرًا، 14 من الأدوية ذات الصلة."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ ارتفاع ضغط الدم (hypertension)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>ارتفاع ضغط الدم (hypertension)</strong> و14 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>ارتفاع ضغط الدم (hypertension)</strong> و14 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (12)
+
+### [مختص في أمراض القلب: علاج ارتفاع ضغط الدم لدى مرضى الزهايمر يستوجب الحذر من التداخلات الدوائية والانخفاض المفرط للضغط](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
+
+2026-12-30
+
+المصدر: [Babnet](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
+
+---
 
 ### [النوم 90 دقيقة إضافية قد يقلل احتمالات ارتفاع ضغط الدم | صحة و جمال | وكالة أنباء سرايا الإخبارية - حرية سقفها السماء - وكالة أنباء سرايا الإخبارية - حرية سقفها السماء](https://news.google.com/rss/articles/CBMivANBVV95cUxPdWhOY25wQ0UzdGhDTXJ2WGlKOFhpWHNvZmFFYTF4cXBub3lRUUEzWHJEWHltYWxSS2dwZmE0RV9kY2NZdHluYngtRXlwRDVYNzVZbEMyQnREeHNkQ3l2d2diVllvRkpCbVRkaUI5dzREazZUT2RHbnM1dWxCUmZ5b2pBVzl0UVl2enVmd1I0TGh1LWFhWVY0YlZjZlNORDZ0bkFBY0hBby1nS3c4RGFxRF9XQTJlRFZMclJYamdrZEx3VXJjQzU0amV3WnNENlBlNjhpdVBsUFoySWloSHkzNzUyTXJLdTZ1c3NtelZvdGl4YW1wSzMyV1pyZHUxTFU5UDgyVUJMWEltSDExRlEya1BMTE51aTRIRkN3ZUNBcHJQenVDZ3hvcGtQVm00OXFxMmxiSTNuNUIzdGhha2h0SjM3ZjJHVEZoVE1Ic2ZqRy11eVhQaG1ob1VINzM0UjQ0eDZyVkUwMmQ4cWFCRUc2ZmdMOVE2NjhPNFM0V1VSbGxNZDQzSERjdHl6REF6MUZwX3FveGVLUkcycmdtdGxDa1A4TVRZdG9pRWtIVG9DR2dQOWNPQ3pXYUtsbGI?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن السمنة (obesity)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السمنة (obesity). 28 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السمنة (obesity). 29 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/obesity/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السمنة (obesity)؟">
-يوجد حاليًا <strong>28 خبرًا</strong> عن <strong>السمنة (obesity)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>السمنة (obesity)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## أخبار ذات صلة (28)
+## أخبار ذات صلة (29)
+
+### [مضاعفات تهدد الحياة.. عمليات السمنة حلم محفوف بالخطر... - جريدة الغد](https://news.google.com/rss/articles/CBMi6wNBVV95cUxOQVFwOTJBaW5uT2w4WHRXNi1BRlRDUThJNWpQN1U0S25rVzIxd01VQ0pSU0JhSXQ5dm5xRmFxMHBxTlEzWHMwa2R6WElRMjMtT1I4UUVhYVdTNjhUM2FHZ01HaWVuWkpsc3h5Q094UmN5SktfVDdhaHRIYVdmZ1FONHd3UFRLSmNwM1pmNm5PLXpkMzJONHdDMkp2Rkh2bDVuRHA0Y1N0VGZkUXBLaDVYbDdJYkhlQXNqUUhtcmpnWVZDQTI4cEFCd25IbU44SkJlMU5NQ0duWk1KWmlnMnVTSV9GVmdjVUdrbnNBWHVHNEV4cjBGNjVPc3FYNEpDLWZ6M05NS045alRRODdfZ1ROcm5HT0hXTWZRQjIxaWVVSFZKUGIteU1BNVoxdDdsZFFHLUc0SmtUUVZYR3ROcm9ZOVVaUktZdXVYb3ZWX3ZpWUxYQ3F0bXVaakpRelEzcmhidktiQ2ZHUG02dkxtSmpId0Q2R3A2SW1YYlV5QmJaVkI5Uzc3bTBJSHR0SG9SSEI0bmp5SnIwdHlXNWlFYnlDUUtDd0pVemEwR1J6cGRLZy1TSFVHeU1DNFBjZUYwZ2gxYWREaVNydXA3ZVlYNmpXTDdkRnR3ZlNXdGlwX2J1U1FDWS1DVUl2WXhBOA?oc=5)
+
+2026-12-28
+
+المصدر: [جريدة الغد](https://news.google.com/rss/articles/CBMi6wNBVV95cUxOQVFwOTJBaW5uT2w4WHRXNi1BRlRDUThJNWpQN1U0S25rVzIxd01VQ0pSU0JhSXQ5dm5xRmFxMHBxTlEzWHMwa2R6WElRMjMtT1I4UUVhYVdTNjhUM2FHZ01HaWVuWkpsc3h5Q094UmN5SktfVDdhaHRIYVdmZ1FONHd3UFRLSmNwM1pmNm5PLXpkMzJONHdDMkp2Rkh2bDVuRHA0Y1N0VGZkUXBLaDVYbDdJYkhlQXNqUUhtcmpnWVZDQTI4cEFCd25IbU44SkJlMU5NQ0duWk1KWmlnMnVTSV9GVmdjVUdrbnNBWHVHNEV4cjBGNjVPc3FYNEpDLWZ6M05NS045alRRODdfZ1ROcm5HT0hXTWZRQjIxaWVVSFZKUGIteU1BNVoxdDdsZFFHLUc0SmtUUVZYR3ROcm9ZOVVaUktZdXVYb3ZWX3ZpWUxYQ3F0bXVaakpRelEzcmhidktiQ2ZHUG02dkxtSmpId0Q2R3A2SW1YYlV5QmJaVkI5Uzc3bTBJSHR0SG9SSEI0bmp5SnIwdHlXNWlFYnlDUUtDd0pVemEwR1J6cGRLZy1TSFVHeU1DNFBjZUYwZ2gxYWREaVNydXA3ZVlYNmpXTDdkRnR3ZlNXdGlwX2J1U1FDWS1DVUl2WXhBOA?oc=5)
+
+---
 
 ### [أبرز تطورات علاجات السمنة فى 2026.. أهمها حبوب جديدة بدلًا من الحقن - اليوم السابع](https://news.google.com/rss/articles/CBMixANBVV95cUxOU2ZJd1NSSmRTS1ozRk5ERUEwSWF6YTROUkJHcDhrZEFJamlWZV9xQ05iZ3A1dFJkYktKOWVTeXFmYXRqZkx4N092M1k3bnU1d3YwTTRLT2VwTVhTZUFkQjA2V20tQ0VKMklJVVYzVE5fQ0JqaGlodWtHS3VsaEdVV0VtT05YdXQtdHpuZGlfWUpSdVdOTTROOGNBRGxvcHVDWU1COEVBQWpjNHBVZk51Z1F4end3b19BWXExYU16SXEwb1RMNGZySmhMb2JremJzYVV0bEo0dFZBb2t3aTVaNDAwN2ZrMEtIVERfem9JTlI4ci16aXJXblN0RGdiWjduVnQxVVJ6OS1NTTlSdW9qelVkeERLUERVQ1dXQURCcWctV1puSUFIMDRZR1o1Z204R2VwZmd4YmdheXYwdTNEbEwwMjN3UVVjZkNNdVMwNC0xSHEtazBoWlhjalNhT0FjdkF0SnFQUk1COFk5U0JnaWhIb1pKeGc0aWNNMW1NYkxFclRxOGdRTlBjbVJQbENoU29OSU90OWR5SEFHTVcwNWR2VTNXS052YzB5dklTaWJrSElzeVhYWkkwa3ZrY0ZoWldJStIBvwNBVV95cUxQOS1zMnQxSWFmNG5lUzM2d3hOYzNFMVF4Q1EzYzlhZ3dxbUxYQnREaURBZmFGUlNUMExOX1hlaWNSRXptQTVBTlhtcWNjY1YxZmtmcktkRElLS2RUaWJmYkJnYzJQcW0tZUd3MjNzbmNrbC1yT3poRWRKbktJM1JaYk5KTXRyTDFmcnZRUTVIUU91TFE5STFZVGNYajJMZjhkR2xMRHNBQ1hrdVdxazd4a0lYM1VmTGFLUVdDSVdzRGVxUzVhUi1GYXZRNjEzQktWNGc5bm5adEVuWkJNeTRWV3FJYnJCUzhBRnZjYm5XbFRZS1RQSE45aVVvcGxBZzJoR25WUjZoRjBKeGdRUVZnQ1k1dGFBU3M0SXVDcV9CeDBaLWF1SlBpRlhKRHlZd1I5SDJQQ0toTUUtQXhhS1M2Y09YOVZGSXU5dkQ5VHJ3NnlyYnlpb2dPRThIWkJfVzd3ZDIta2xORkt5OWktSXMtUHBFRlUxVzZob1lwR0c5V1dUYzhDTG1oQkVSREhPYmp1TlNtSElPdXJGRDVKaG9ZZ2VjVFRXX1pmUDBMOGJ1eFNoSERrUWtwU1doeTFnNGc?oc=5)
 

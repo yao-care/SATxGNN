@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Amlodipine؟">
-يوجد حاليًا <strong>23 خبرًا</strong> عن <strong>Amlodipine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>24 خبرًا</strong> عن <strong>Amlodipine</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/amlodipine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (23)
+## أخبار ذات صلة (24)
+
+### [مختص في أمراض القلب: علاج ارتفاع ضغط الدم لدى مرضى الزهايمر يستوجب الحذر من التداخلات الدوائية والانخفاض المفرط للضغط](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ارتفاع ضغط الدم</span> <span class="news-indication-tag">أمراض القلب</span> <span class="news-indication-tag">الزهايمر</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Babnet](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
+
+---
 
 ### [مادلين طبر لـ«تليفزيون الوطن»: أعاني آلام شديدة بعد جراحة نزيف المخ](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aMWU5b0loWW0tSWI4dFZPelFzSlZWT3E1TkR5RXB6X3VqcVlRbVVvRWRORG1TRXE0VkxiQXoxU3dTb1E4ZVpmeDVUN3JKQVh2cFg1dUYzdi1nb1RB?oc=5)
 

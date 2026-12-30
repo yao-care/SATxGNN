@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Heparin. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/heparin/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Heparin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Heparin؟">
-يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Heparin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Heparin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/heparin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (19)
+## أخبار ذات صلة (18)
 
 ### [دراسة تربط مسكنات الألم بمضاعفات تنفسية لدى مرضى الانسداد الرئوي - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1tY2lmYWpKOHdJdkpjUFZfQkkzakNROE5LYlNvZmN6a3pwOXhnY0Vpbk0tTEE5MWFZTldVd2MwcDYxTEtHQXZz?oc=5)
 
@@ -213,16 +213,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “الانسداد الرئوي” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [صحيفة السوسنة الأردنية](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvVC10RmJlWGhFN0FEZ0RLWU5BdmhSdzFtQnpkNHJMdmdrazc4Y3BueXdJVmdKcnJTd0NNdE5HZWtJRXFiWFJmdXVvN0pEdVR1UVE?oc=5)
-
----
-
-### [أسترازينيكا مصر والهيئة العامة للرعاية الصحية توقعان اتفاقية تعاون لتعزيز جودة رعاية مرضى الانسداد الرئوي المزمن - العالم اليوم](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9NSkFudnBiRjFrS0JnWUhpUm85b0VpdmctT3NYLW5Ock1kNGczeG1tNG12UmZQQjh3a1BXUmwzUFJ0UU1Ma1E?oc=5)
-
-2026-11-30 <span class="news-indication-tag">الانسداد الرئوي</span>
-
-<span class="news-basis">الصلة: “الانسداد الرئوي” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [العالم اليوم](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9NSkFudnBiRjFrS0JnWUhpUm85b0VpdmctT3NYLW5Ock1kNGczeG1tNG12UmZQQjh3a1BXUmwzUFJ0UU1Ma1E?oc=5)
 
 ---
 

@@ -133,12 +133,12 @@
     {
       "url": "/news/adrenaline/",
       "title": "أخبار عن Adrenaline",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
-      "count": 19
+      "count": 18
     }
   ],
   "/drugs/aflibercept/": [
@@ -292,17 +292,17 @@
     {
       "url": "/news/amlodipine/",
       "title": "أخبار عن Amlodipine",
-      "count": 23
+      "count": 24
+    },
+    {
+      "url": "/news/hypertension/",
+      "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
+      "count": 12
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "أخبار عن نزيف المخ (intracerebral hemorrhage)",
       "count": 12
-    },
-    {
-      "url": "/news/hypertension/",
-      "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
     }
   ],
   "/drugs/amodiaquine/": [
@@ -824,12 +824,12 @@
     {
       "url": "/news/caplacizumab/",
       "title": "أخبار عن Caplacizumab",
-      "count": 17
+      "count": 14
     },
     {
       "url": "/news/hemophilia/",
       "title": "أخبار عن الهيموفيليا (hemophilia)",
-      "count": 17
+      "count": 14
     }
   ],
   "/drugs/carbocisteine/": [
@@ -865,12 +865,12 @@
     {
       "url": "/news/carvedilol/",
       "title": "أخبار عن Carvedilol",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/cefazolin/": [
@@ -993,12 +993,12 @@
     {
       "url": "/news/chlorthalidone/",
       "title": "أخبار عن Chlorthalidone",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/chlorzoxazone/": [
@@ -1750,7 +1750,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/doxycycline/": [
@@ -1931,12 +1931,12 @@
     {
       "url": "/news/epinephrine/",
       "title": "أخبار عن Epinephrine",
-      "count": 32
+      "count": 31
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/asthma/",
@@ -2337,12 +2337,12 @@
     {
       "url": "/news/galantamine/",
       "title": "أخبار عن Galantamine",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alzheimer-disease/",
       "title": "أخبار عن الزهايمر (alzheimer disease)",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/extrapyramidal-and-movement-disease/",
@@ -2524,7 +2524,7 @@
     {
       "url": "/news/guanfacine/",
       "title": "أخبار عن Guanfacine",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2534,7 +2534,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/guselkumab/": [
@@ -2553,12 +2553,12 @@
     {
       "url": "/news/heparin/",
       "title": "أخبار عن Heparin",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
-      "count": 19
+      "count": 18
     }
   ],
   "/drugs/histidine/": [
@@ -2662,12 +2662,12 @@
     {
       "url": "/news/iloprost/",
       "title": "أخبار عن Iloprost",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/imatinib/": [
@@ -3438,7 +3438,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/mirtazapine/": [
@@ -3520,7 +3520,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/naproxen/": [
@@ -3699,12 +3699,12 @@
     {
       "url": "/news/norepinephrine/",
       "title": "أخبار عن Norepinephrine",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "أخبار عن الانسداد الرئوي (obstructive lung disease)",
-      "count": 19
+      "count": 18
     }
   ],
   "/drugs/nortriptyline/": [
@@ -3733,12 +3733,12 @@
     {
       "url": "/news/ocrelizumab/",
       "title": "أخبار عن Ocrelizumab",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/multiple-sclerosis/",
       "title": "أخبار عن التصلب المتعدد (multiple sclerosis)",
-      "count": 15
+      "count": 14
     }
   ],
   "/drugs/olaparib/": [
@@ -3752,12 +3752,12 @@
     {
       "url": "/news/orlistat/",
       "title": "أخبار عن Orlistat",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/obesity/",
       "title": "أخبار عن السمنة (obesity)",
-      "count": 28
+      "count": 29
     }
   ],
   "/drugs/orphenadrine/": [
@@ -4182,12 +4182,12 @@
     {
       "url": "/news/propranolol/",
       "title": "أخبار عن Propranolol",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/prucalopride/": [
@@ -4206,12 +4206,12 @@
     {
       "url": "/news/quinapril/",
       "title": "أخبار عن Quinapril",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/quinidine/": [
@@ -4409,7 +4409,7 @@
     {
       "url": "/news/rivastigmine/",
       "title": "أخبار عن Rivastigmine",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/glaucoma/",
@@ -4419,7 +4419,7 @@
     {
       "url": "/news/alzheimer-disease/",
       "title": "أخبار عن الزهايمر (alzheimer disease)",
-      "count": 10
+      "count": 11
     }
   ],
   "/drugs/ropinirole/": [
@@ -4709,12 +4709,12 @@
     {
       "url": "/news/spironolactone/",
       "title": "أخبار عن Spironolactone",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/sulfacetamide/": [
@@ -4907,7 +4907,7 @@
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/teriparatide/": [
@@ -5102,12 +5102,12 @@
     {
       "url": "/news/triamterene/",
       "title": "أخبار عن Triamterene",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/hypertension/",
       "title": "أخبار عن ارتفاع ضغط الدم (hypertension)",
-      "count": 11
+      "count": 12
     }
   ],
   "/drugs/triclocarban/": [

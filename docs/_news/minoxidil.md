@@ -44,6 +44,16 @@ last_modified_at: 2026-12-30
 
 ## أخبار ذات صلة (50)
 
+### [مختص في أمراض القلب: علاج ارتفاع ضغط الدم لدى مرضى الزهايمر يستوجب الحذر من التداخلات الدوائية والانخفاض المفرط للضغط](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
+
+2026-12-30 <span class="news-indication-tag">ارتفاع ضغط الدم</span> <span class="news-indication-tag">أمراض القلب</span> <span class="news-indication-tag">الزهايمر</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Babnet](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
+
+---
+
 ### [يتزايد عدد الشباب الذين يسعون للحصول على رعاية طبية لعلاج تساقط الشعر والصلع.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYVphM0lBaVZtZnVtN2k3czNvblRYdHcySXZlQS1rbTJzM0xZb2dLZWljZ0I1VE5hbldpZkpBWFVJWnBQNXpWYXNJNEhFZHN0bHl1M3l6UV9iMFVjUTg1SWd2M0g1cWhZOFhHb1ZQaFRmcFVZZ0Fjdk1vaHZuNFNSTHF0WVN5QQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">تساقط الشعر</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “الصلع” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVlQ4OEJRSXgwS241UTBfUXdVUDJueWI5VlhJNEJfOWJfTkNWc3dFelNYMVdaS2pHa05SWGptd2JZQ3pZMlZhN0Z6NzNHZTMyX3p6VFJZd1JRaXZ5N0NpRmFibU11dWNV?oc=5)
-
----
-
-### [هل اقتربت نهاية الصلع؟ حبة دواء تحمل نتائج واعدة - نافذة العرب](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbEN1TFFfUDBPM2N6U3dUYXBqdVlKZjlsS1dxZ2FPYm5IRG1IUnBLTmE4NnItUjM0SXZReVRGdUNMa056RUFGdGpIWWpaNU9qd3dpTjBZSXpvc3U2YW9vR2RBNU1SQnRXak9WQzhiVFhjckNtdmdnZGdGRkd6RmtfQm1WSGlZSGFlRk1nblliLWQtOVVCQlItTG1WRllJTHMyelZEcmxlMnpiZ2Jmb0tSQmRxU2ZuNFl6Tnd0bGNOOG1QczVMZVVQNThhZDVFQ3I1ZWgwaVlkTXlYekI2ZjFvZy1SUmtKU3BibXlhbjNqUlplTVAyZUFEMExtMHRrUDMyTDA5QXVMbVBzb0ozblhCai1YZVVkTG9NUWgwQUhtcF9CQXdra09yTlJ2amZzSzI0MUNGT0J6MTJzdk11MmZ3WV9ZNnZxUVM5eEt3c3dIMGpvV2NrRU82UU10dERtSTQ?oc=5)
-
-2026-12-12 <span class="news-indication-tag">الصلع</span>
-
-<span class="news-basis">الصلة: “الصلع” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [نافذة العرب](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbEN1TFFfUDBPM2N6U3dUYXBqdVlKZjlsS1dxZ2FPYm5IRG1IUnBLTmE4NnItUjM0SXZReVRGdUNMa056RUFGdGpIWWpaNU9qd3dpTjBZSXpvc3U2YW9vR2RBNU1SQnRXak9WQzhiVFhjckNtdmdnZGdGRkd6RmtfQm1WSGlZSGFlRk1nblliLWQtOVVCQlItTG1WRllJTHMyelZEcmxlMnpiZ2Jmb0tSQmRxU2ZuNFl6Tnd0bGNOOG1QczVMZVVQNThhZDVFQ3I1ZWgwaVlkTXlYekI2ZjFvZy1SUmtKU3BibXlhbjNqUlplTVAyZUFEMExtMHRrUDMyTDA5QXVMbVBzb0ozblhCai1YZVVkTG9NUWgwQUhtcF9CQXdra09yTlJ2amZzSzI0MUNGT0J6MTJzdk11MmZ3WV9ZNnZxUVM5eEt3c3dIMGpvV2NrRU82UU10dERtSTQ?oc=5)
 
 ---
 

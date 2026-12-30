@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Epinephrine؟">
-يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (32)
+## أخبار ذات صلة (31)
 
 ### [النوبة الأولى لا تكشف شدة التأق الغذائي لاحقا لدى الأطفال](https://news.google.com/rss/articles/CBMiREFVX3lxTE81TUJYbVVYTUg5U3laQVFIeW5DN2U3XzQtc0pDQUhqQ3Q3MVVKRmZXMXZManQtd2lqT19fRWJ5MC1idnNh?oc=5)
 
@@ -344,16 +344,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
 
 المصدر: [صحيفة السوسنة الأردنية](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvVC10RmJlWGhFN0FEZ0RLWU5BdmhSdzFtQnpkNHJMdmdrazc4Y3BueXdJVmdKcnJTd0NNdE5HZWtJRXFiWFJmdXVvN0pEdVR1UVE?oc=5)
-
----
-
-### [أسترازينيكا مصر والهيئة العامة للرعاية الصحية توقعان اتفاقية تعاون لتعزيز جودة رعاية مرضى الانسداد الرئوي المزمن - العالم اليوم](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9NSkFudnBiRjFrS0JnWUhpUm85b0VpdmctT3NYLW5Ock1kNGczeG1tNG12UmZQQjh3a1BXUmwzUFJ0UU1Ma1E?oc=5)
-
-2026-11-30 <span class="news-indication-tag">الانسداد الرئوي</span>
-
-<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
-
-المصدر: [العالم اليوم](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9NSkFudnBiRjFrS0JnWUhpUm85b0VpdmctT3NYLW5Ock1kNGczeG1tNG12UmZQQjh3a1BXUmwzUFJ0UU1Ma1E?oc=5)
 
 ---
 

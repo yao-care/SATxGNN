@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ocrelizumab؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Ocrelizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/ocrelizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (14)
 
 ### [الصحة تقدم نصائح لدعم مريض التصلب المتعدد داخل الأسرة](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqWU5PUGpvcWE5Mk5ZM2N1SFdINmxaMzgtcGhFZEZDb0N4Y0lOeExEVlMtV0hWWDM0bnI2NWZxWEVGcHJIV2hN?oc=5)
 
@@ -176,16 +176,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “التصلب المتعدد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTFB4UUFrUFMzZjZwMmRDeG9qTkNramtkc19CM1ZlZzZmb3kxM0tYTHRRYlBuMWRWYXpCTS1JYWJnR0dmbUw3QTdZ?oc=5)
-
----
-
-### [مناشدة حول توفير علاج مرضى التصلب اللويحي المتعدد .. الرد مكفول - الواجهة](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96OGlNTWhxeVVYUXdqX2hTSHZRNTVIcXFTRzljRUk3RDJDU3hnUDR4d0l1bjNMQUlJcU56Vy15dnllMkJmTmhjMWlnaUNnYXFm?oc=5)
-
-2026-11-30 <span class="news-indication-tag">التصلب اللويحي</span>
-
-<span class="news-basis">الصلة: “التصلب اللويحي” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الواجهة - المربد](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96OGlNTWhxeVVYUXdqX2hTSHZRNTVIcXFTRzljRUk3RDJDU3hnUDR4d0l1bjNMQUlJcU56Vy15dnllMkJmTmhjMWlnaUNnYXFm?oc=5)
 
 ---
 

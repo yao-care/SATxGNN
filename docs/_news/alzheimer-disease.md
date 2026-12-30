@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الزهايمر (alzheimer disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الزهايمر (alzheimer disease). 10 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الزهايمر (alzheimer disease). 11 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن الزهايمر (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الزهايمر (alzheimer disease)؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>الزهايمر (alzheimer disease)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>الزهايمر (alzheimer disease)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (11)
+
+### [مختص في أمراض القلب: علاج ارتفاع ضغط الدم لدى مرضى الزهايمر يستوجب الحذر من التداخلات الدوائية والانخفاض المفرط للضغط](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
+
+2026-12-30
+
+المصدر: [Babnet](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
+
+---
 
 ### [إيلي ليلي والملك فيصل التخصصي ينجحان في توطين تصنيع مستحضرين مشعين لتشخيص الزهايمر بالسعودية - Dawaa News MENA](https://news.google.com/rss/articles/CBMijAFBVV95cUxPekVCTjNrV0pVbEJkR0J4M3ZMa1RuUDFtQklBZG5aRFpqbm1tOWo1Vkt4N2NrWUFseDJYQURvVFFBbmlVczRRYU4yaVBPUGJMT0otbXcxWWlaNlNfdFNDU21EajlRVzF0R2lYWk5LSHR0NlQ4am1VTVg4LWtra1NrckVyRzV1V1R6ZmI1Zw?oc=5)
 

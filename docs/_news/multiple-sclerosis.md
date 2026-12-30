@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن التصلب المتعدد (multiple sclerosis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التصلب المتعدد (multiple sclerosis). 15 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التصلب المتعدد (multiple sclerosis). 14 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/multiple-sclerosis/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التصلب المتعدد (multiple sclerosis)؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>التصلب المتعدد (multiple sclerosis)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>التصلب المتعدد (multiple sclerosis)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (14)
 
 ### [الصحة تقدم نصائح لدعم مريض التصلب المتعدد داخل الأسرة](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBqWU5PUGpvcWE5Mk5ZM2N1SFdINmxaMzgtcGhFZEZDb0N4Y0lOeExEVlMtV0hWWDM0bnI2NWZxWEVGcHJIV2hN?oc=5)
 
@@ -141,14 +141,6 @@ last_modified_at: 2026-12-30
 2026-12-08
 
 المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTFB4UUFrUFMzZjZwMmRDeG9qTkNramtkc19CM1ZlZzZmb3kxM0tYTHRRYlBuMWRWYXpCTS1JYWJnR0dmbUw3QTdZ?oc=5)
-
----
-
-### [مناشدة حول توفير علاج مرضى التصلب اللويحي المتعدد .. الرد مكفول - الواجهة](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96OGlNTWhxeVVYUXdqX2hTSHZRNTVIcXFTRzljRUk3RDJDU3hnUDR4d0l1bjNMQUlJcU56Vy15dnllMkJmTmhjMWlnaUNnYXFm?oc=5)
-
-2026-11-30
-
-المصدر: [الواجهة - المربد](https://news.google.com/rss/articles/CBMiUEFVX3lxTE96OGlNTWhxeVVYUXdqX2hTSHZRNTVIcXFTRzljRUk3RDJDU3hnUDR4d0l1bjNMQUlJcU56Vy15dnllMkJmTmhjMWlnaUNnYXFm?oc=5)
 
 ---
 

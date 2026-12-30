@@ -34,6 +34,14 @@ last_modified_at: 2026-12-30
 
 ## أخبار ذات صلة (50)
 
+### [مختص في أمراض القلب: علاج ارتفاع ضغط الدم لدى مرضى الزهايمر يستوجب الحذر من التداخلات الدوائية والانخفاض المفرط للضغط](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
+
+2026-12-30
+
+المصدر: [Babnet](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
+
+---
+
 ### [دراسة حديثة: عقاقير الكوليسترول تقلل خطر أمراض القلب الجسيمة لدى الشباب دون الأربعين. - وكالة الأنباء الليبية](https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TN0xZcDdXT3VjdEQyT3haUzEybG9RWFk3dWtBam1Pc0lMcjVWNV9lc1psdk5HTVF3aFd0dFBoREtWeGgyS0FZSVFzaVVKUXFPd0FPY0NHTDA5QQ?oc=5)
 
 2026-12-29
@@ -423,14 +431,6 @@ last_modified_at: 2026-12-30
 2026-12-14
 
 المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMigwNBVV95cUxOZnJ1bjBnXzZsR18tSzVRcTlwbUZjdTBsTDZtQTJkaTlHSmNBYnd3SFZQM1hkTURsV1VOS3VPVTRxYlJ5ZXNWdlFiaUcxengxa09jQVJZZHBuZTFzUUR0TFpMRWw0eDlKdnQtdmhhYmF4WV8wZmZWbGxWcnl0SHN4eVJ5ZTF0dk9DVG9zbGREMlJDSTlQOHFmMmlQdUdUdW9aQW1tcUlONlFfdXYwclRtMlhNblpkeDBNWVA1UFdZaTZKN29LSmxoREJqZFkxdFN6ZFZhRnkzdVIyVTFVZnFJZkhhaWtLWjdsNFBJRXdDSEtWVWVJSW4zYmpNZ0dNWXJUSng3RmhST3prdGtwYjMyaGY5UVRSM1dYVlgxUXd2aW1ndDlRbEJwT0tKZGpIalVId1ZqSDBQZHNjcjlwS2ZtbW9SNGdwcHBxWW13WXFFVEdTMHVFaU5oT1hOTkVhTllpQXhoVlU4eHd1SUZmZjd5NHpDSXZHb1Q2S2g1SjdrbDFLdWs?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uSWFpN1FqWU5oRmMzU3NwblE3WWdxZGp6RDJheXlvQlhDTUVJR2dBeG1YWDRCb2xucjJ3?oc=5)
-
----
-
-### [الرمان والجوز والتوت.. مركبات طبيعية تدخل أبحاث علاج قصور القلب - إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCOFltUWw4QlBZYWp3akRTb1JQSFBxZlVDcVg3d1VVWS1sYmdlRDg4UWE0YmZMdUx3SFBLdnRYeHlXNDV5RFJzY291emxLS1kw?oc=5)
-
-2026-12-14
-
-المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBCOFltUWw4QlBZYWp3akRTb1JQSFBxZlVDcVg3d1VVWS1sYmdlRDg4UWE0YmZMdUx3SFBLdnRYeHlXNDV5RFJzY291emxLS1kw?oc=5)
 
 ---
 
