@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن سرطان المبيض (ovarian cancer)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن سرطان المبيض (ovarian cancer). 7 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن سرطان المبيض (ovarian cancer). 8 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/ovarian-cancer/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن سرطان المبيض (ovarian cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان المبيض (ovarian cancer)؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>سرطان المبيض (ovarian cancer)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>سرطان المبيض (ovarian cancer)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### [جونسون آند جونسون تفتح خزائنها: 5.5 مليار دولار لدعاوى سرطان المبيض - نيو ترك بوست](https://news.google.com/rss/articles/CBMirgFBVV95cUxQenJHc3hQVzdsY0RRNW5vT2g0X0RmbS1oanpWTWlmbzl6TktaMFBGZDhheFhKRi1sd1VTTHpZRVpTXy1faHVqMzRscTFPNklPZkpnVktGblN5d3BxdUVpY2ZFYldfY0xacXptWVpGbHcxaHd2UUp1T2pHaW9KQmZYUTlGMkVxRVZYYzNBN1pkZmpSVHQ0UzdZd1JEb2pHd1M1bGZJdVUxdkZSdlltdmc?oc=5)
+
+2026-12-30
+
+المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMirgFBVV95cUxQenJHc3hQVzdsY0RRNW5vT2g0X0RmbS1oanpWTWlmbzl6TktaMFBGZDhheFhKRi1sd1VTTHpZRVpTXy1faHVqMzRscTFPNklPZkpnVktGblN5d3BxdUVpY2ZFYldfY0xacXptWVpGbHcxaHd2UUp1T2pHaW9KQmZYUTlGMkVxRVZYYzNBN1pkZmpSVHQ0UzdZd1JEb2pHd1M1bGZJdVUxdkZSdlltdmc?oc=5)
+
+---
+
+### [دواء صيني مطور بالذكاء الاصطناعي يحقق نتائج واعدة ضد سرطان المبيض المتقدم - تليكسبريس](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GTkU0SGhtZU5KNWxNZjQ0TTlVcmFPdVNxMXZqV1BNcDVTTFczT1dvVHB3WHh0SVd3THE5QXhWYVNKUUE1dGFsLWhSRdIBU0FVX3lxTE1YckVSV3R4U3J6cFpOU05NSmx1WE8zenRYWE9KdnFkUGZjZmJpMS05bF9SUnZ5bFl4VldIZHhnZEdWaXRTOFJUNVVTVk52R1FVRVJV?oc=5)
+
+2026-12-30
+
+المصدر: [تليكسبريس](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5GTkU0SGhtZU5KNWxNZjQ0TTlVcmFPdVNxMXZqV1BNcDVTTFczT1dvVHB3WHh0SVd3THE5QXhWYVNKUUE1dGFsLWhSRdIBU0FVX3lxTE1YckVSV3R4U3J6cFpOU05NSmx1WE8zenRYWE9KdnFkUGZjZmJpMS05bF9SUnZ5bFl4VldIZHhnZEdWaXRTOFJUNVVTVk52R1FVRVJV?oc=5)
+
+---
 
 ### [تحليل دم قد يُساعد في الكشف المبكر عن سرطان المبيض - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgNBVV95cUxPMzR3RGczU2I1SV9VRG5xaEFGOXdpRlhSb0FPcXNxSkZyc1FzZXlwdzJjZnRtblRfWGFvWnpSamJVRHZrcEdEeG4tZUxacTYtSE01b2FMSFRLVF93OTVZMi14M1doLU1GNEFHNUVhZnFJQlpvTjRsUnlWVHFSR29waFRnQUUtWUZCY09yeUVCdi1KRzFsald5RFM4YVdOQ3BIeC10ZFM0ZXZ4cm5vOVVkdXc0VTVORy1pTjlzWENYV1JTRGJoZnZydW5vQmVrLXY0RTJibl9VWFFsYmgyVXAycGl5YWVpU3k0V1ZCLUJaVHlhME9tWDd1Z1BJYmdxcE5JS3RHWnpHeS1IODEzelkwZG5KQjNvdElLNjVTalFicU4teVBXUmo0WU55R3lMaDVQQi1Xb0VMTGF0SDRtaFFKd1FkckhCbXBacDhGMG5ycUJDVHpJZm9STWlTMUE1ME8yRVhMVC1IZ3I2Y1FQMjNtTjI3TGgtUEJmMFB6enJYeFlKNmdIS09TNDJvMzEzWkZvYmxfTHFDNmVwMlpIUGljOFhRRGpxT2M2MEdCSEdBQmI1VlFZX0E?oc=5)
 
@@ -78,14 +94,6 @@ last_modified_at: 2026-12-27
 2026-12-02
 
 المصدر: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZXVfYlNCXzhQZEtKS3BuUnBENjd3ZmRsYnJQVGtiSkh5RG11XzlGU1hKVklyVXRxU1lMWlJzcGVQSmg1YkRkaVRKTjNvejNMMDVHMlk2NU1mb3hLT3U1SWlxanNjUnUwa2JRYjZkYTZrOHMzUHBWYnJ1YnN5cFJDWUxQUURuYTRpa3ljLXd6alllNWp6ZmprY3l4V2dPQ1FvVTRXdTJrMFdFQQ?oc=5)
-
----
-
-### [تحليل دم جديد يرصد مؤشرات مبكرة تسبق سرطان المبيض.. ما القصة؟](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FWi1zS1lMaHpKeEt6WUxuYWx4QVRzMWh2M1F5NmhKaXZURXJwWmJaLUxOMnRQWUxHZ25aN09EcDlwdDk5S3ZhV0R3?oc=5)
-
-2026-11-30
-
-المصدر: [خليجيون](https://news.google.com/rss/articles/CBMiSkFVX3lxTE5FWi1zS1lMaHpKeEt6WUxuYWx4QVRzMWh2M1F5NmhKaXZURXJwWmJaLUxOMnRQWUxHZ25aN09EcDlwdDk5S3ZhV0R3?oc=5)
 
 ---
 

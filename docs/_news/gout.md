@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن النقرس (gout)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن النقرس (gout). 16 خبرًا، 11 من الأدوية ذات الصلة."
+description: "أخبار صحية عن النقرس (gout). 15 خبرًا، 11 من الأدوية ذات الصلة."
 permalink: /news/gout/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن النقرس (gout)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ النقرس (gout)؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>النقرس (gout)</strong> و11 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>النقرس (gout)</strong> و11 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -47,7 +47,7 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (15)
 
 ### [ظن الرجل أن مرض النقرس قد عاوده، لكنه صُدم عندما اكتشف أنه مصاب بسرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmxSU2NTU280bHpnUVFRa2lxQ2o0bnhIWXdBVDUzeC1Xc2E5eDZ2c3VhYldMQWd6NVAzdW80ODliVE8zRHdaS0o1NG9oem0ybHVGT1IxX2pGNmR4SlREY2xBa1VXOHNld3BxYjZRNjVNZGFobjFjeFJUWWZTZW5xYVNLVDhTcU9fS0lXMnN4T19pY0d3T0ZFeDFsN1l5TzQ?oc=5)
 
@@ -166,14 +166,6 @@ last_modified_at: 2026-12-28
 2026-12-05
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWZiR1N3ZXVWRWtyVVFJbGhMbG1IcThnX3hVLVhtVDBxblVrVkU0aEc3NDFqcmc1R0xaS1pkSUtCQmlPX1I0Z0hYSHFkZTJLYjBaNnlQalg0UjdZcnY2TjlaclhpeUdsX0JBOGFmekY5YUlMOXFFcjZweDhfLXFVWFJxakxtZjRQY1hYdS1mWTRYQXdI?oc=5)
-
----
-
-### [النقرس - شبكة أجيال](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EQTI3bVFOTW9ES1gyS0k2VTQxbGFHR0dkajJzMm1UcnBWM3NScV9PSjJQY3RLVmpKY0R1R0pCeGQ4RlpEbUIwRkVMVQ?oc=5)
-
-2026-11-30
-
-المصدر: [شبكة أجيال](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EQTI3bVFOTW9ES1gyS0k2VTQxbGFHR0dkajJzMm1UcnBWM3NScV9PSjJQY3RLVmpKY0R1R0pCeGQ4RlpEbUIwRkVMVQ?oc=5)
 
 ---
 

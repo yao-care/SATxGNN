@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن سرطان الكلى (renal carcinoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن سرطان الكلى (renal carcinoma). 25 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن سرطان الكلى (renal carcinoma). 26 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن سرطان الكلى (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان الكلى (renal carcinoma)؟">
-يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>سرطان الكلى (renal carcinoma)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>سرطان الكلى (renal carcinoma)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (25)
+## أخبار ذات صلة (26)
+
+### [فحص روتيني يكشف سرطان الكلى لشاب في دبي بعمر 27 عاماً.. والجراحة تنقذ كليته - Al Wahda News](https://news.google.com/rss/articles/CBMiowRBVV95cUxQM25IRFVXcTJnX0FYVHVUVUJuTW5POFR0aDNIV05KSm9heWVURi1tUXpfMExiUkhFNTV5cFprQ3BIa1c1cVRQMVl2TVcyT3NBdXFjRmRmTDdxQjhMd2s2OVdpNWRZVERMNE5TSmVFRUF3SjBKcWRmb3JreTRNdThMWW1YU1Yzam0zWFZMbWVwOHJnMnNpU29hUjhCNE43UXVCazgzQkxhUGlPYTlkdURjOV9kQnp6V1FMYXZUN2tGam5fOXVzeVVSclpaN0JuOEhMZVhTYURsSnRjU0FYbHQtXzBEa0ZDU1dzSTREQnRpN3pFejF1TWNaSU52M3FPMGF6dGZYb25qZnZ5SmtNRTExZnlLM1JYTXdQeTZmMzhrYkpobm5faDRuNkRwWFVkQ1VPT3JnaVBYSTBTTGZxUXRxUmExS2tpZzZ2RzJkS05KN1ozV2FlWkRadVBDSXpka0FaN0N4R3RyaGV2eUxNWHlXUzUtaGtuUkdQYUlRODAySEM1Wmk4cTdCN28xQzh3Wm9acWx3c2p5NVp1emZ0LUJFelZQYjBZZWlSYk1zdE83cFhyOHA4SXBBTVRsYVBsYWZ0OUU1b2d3VWFsc2hWRUs0amdGRDdDYVdxVFJkV2dyTXF5V2NxdmtFZ0NIdUdpcXRxb2NpbjVHczR3cm9nME9jc2VoeU5LVkZGc05fNnNNYlptblBoZEVpYkRfNXhPQXE0MGhF?oc=5)
+
+2026-12-29
+
+المصدر: [Al Wahda News](https://news.google.com/rss/articles/CBMiowRBVV95cUxQM25IRFVXcTJnX0FYVHVUVUJuTW5POFR0aDNIV05KSm9heWVURi1tUXpfMExiUkhFNTV5cFprQ3BIa1c1cVRQMVl2TVcyT3NBdXFjRmRmTDdxQjhMd2s2OVdpNWRZVERMNE5TSmVFRUF3SjBKcWRmb3JreTRNdThMWW1YU1Yzam0zWFZMbWVwOHJnMnNpU29hUjhCNE43UXVCazgzQkxhUGlPYTlkdURjOV9kQnp6V1FMYXZUN2tGam5fOXVzeVVSclpaN0JuOEhMZVhTYURsSnRjU0FYbHQtXzBEa0ZDU1dzSTREQnRpN3pFejF1TWNaSU52M3FPMGF6dGZYb25qZnZ5SmtNRTExZnlLM1JYTXdQeTZmMzhrYkpobm5faDRuNkRwWFVkQ1VPT3JnaVBYSTBTTGZxUXRxUmExS2tpZzZ2RzJkS05KN1ozV2FlWkRadVBDSXpka0FaN0N4R3RyaGV2eUxNWHlXUzUtaGtuUkdQYUlRODAySEM1Wmk4cTdCN28xQzh3Wm9acWx3c2p5NVp1emZ0LUJFelZQYjBZZWlSYk1zdE83cFhyOHA4SXBBTVRsYVBsYWZ0OUU1b2d3VWFsc2hWRUs0amdGRDdDYVdxVFJkV2dyTXF5V2NxdmtFZ0NIdUdpcXRxb2NpbjVHczR3cm9nME9jc2VoeU5LVkZGc05fNnNNYlptblBoZEVpYkRfNXhPQXE0MGhF?oc=5)
+
+---
 
 ### [ذكاء اصطناعي يحقق حساسية 90.8% في تشخيص نادر سرطان الكلى](https://news.google.com/rss/articles/CBMiREFVX3lxTE1sdEsweXIwNFBGVXFJRDUydS1mdDVncXBfUXhnc3RxTU1NWVlPSkFTa3RSVnluSzM3SzlOOU5wd3cxQjZL?oc=5)
 

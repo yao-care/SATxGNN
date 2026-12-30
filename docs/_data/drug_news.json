@@ -217,12 +217,12 @@
     {
       "url": "/news/allopurinol/",
       "title": "أخبار عن Allopurinol",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/alprostadil/": [
@@ -275,12 +275,12 @@
     {
       "url": "/news/amiodarone/",
       "title": "أخبار عن Amiodarone",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -412,12 +412,12 @@
     {
       "url": "/news/articaine/",
       "title": "أخبار عن Articaine",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/atorvastatin/": [
@@ -583,12 +583,12 @@
     {
       "url": "/news/bevacizumab/",
       "title": "أخبار عن Bevacizumab",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "أخبار عن سرطان المبيض (ovarian cancer)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/bicalutamide/": [
@@ -624,7 +624,7 @@
     {
       "url": "/news/biotin/",
       "title": "أخبار عن Biotin",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/gastroparesis/",
@@ -634,7 +634,7 @@
     {
       "url": "/news/dyspepsia/",
       "title": "أخبار عن عسر الهضم (dyspepsia)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/biperiden/": [
@@ -653,12 +653,12 @@
     {
       "url": "/news/bosentan/",
       "title": "أخبار عن Bosentan",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -836,12 +836,12 @@
     {
       "url": "/news/carbocisteine/",
       "title": "أخبار عن Carbocisteine",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/carfilzomib/": [
@@ -889,22 +889,17 @@
     {
       "url": "/news/cefoperazone/",
       "title": "أخبار عن Cefoperazone",
-      "count": 21
+      "count": 19
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 4
-    },
-    {
-      "url": "/news/meningococcal-infection/",
-      "title": "أخبار عن الحمى الشوكية (meningococcal infection)",
-      "count": 1
     }
   ],
   "/drugs/cefpodoxime/": [
@@ -969,12 +964,12 @@
     {
       "url": "/news/chlordiazepoxide/",
       "title": "أخبار عن Chlordiazepoxide",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 50
+      "count": 49
     }
   ],
   "/drugs/chloroquine/": [
@@ -1264,12 +1259,12 @@
     {
       "url": "/news/colchicine/",
       "title": "أخبار عن Colchicine",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 16
+      "count": 15
     }
   ],
   "/drugs/colistin/": [
@@ -1390,12 +1385,12 @@
     {
       "url": "/news/daptomycin/",
       "title": "أخبار عن Daptomycin",
-      "count": 27
+      "count": 26
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1692,12 +1687,12 @@
     {
       "url": "/news/domperidone/",
       "title": "أخبار عن Domperidone",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/dyspepsia/",
       "title": "أخبار عن عسر الهضم (dyspepsia)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/donepezil/": [
@@ -1820,18 +1815,6 @@
     {
       "url": "/news/myeloid-leukemia/",
       "title": "أخبار عن ابيضاض الدم النقوي (myeloid leukemia)",
-      "count": 1
-    }
-  ],
-  "/drugs/ebastine/": [
-    {
-      "url": "/news/ebastine/",
-      "title": "أخبار عن Ebastine",
-      "count": 1
-    },
-    {
-      "url": "/news/myocardial-ischemia/",
-      "title": "أخبار عن نقص تروية عضلة القلب (myocardial ischemia)",
       "count": 1
     }
   ],
@@ -2016,12 +1999,12 @@
     {
       "url": "/news/esketamine/",
       "title": "أخبار عن Esketamine",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -2051,18 +2034,6 @@
       "url": "/news/varicose-disease/",
       "title": "أخبار عن الدوالي (varicose disease)",
       "count": 6
-    }
-  ],
-  "/drugs/ethambutol/": [
-    {
-      "url": "/news/ethambutol/",
-      "title": "أخبار عن Ethambutol",
-      "count": 1
-    },
-    {
-      "url": "/news/meningococcal-infection/",
-      "title": "أخبار عن الحمى الشوكية (meningococcal infection)",
-      "count": 1
     }
   ],
   "/drugs/ethinylestradiol/": [
@@ -2652,12 +2623,12 @@
     {
       "url": "/news/hymecromone/",
       "title": "أخبار عن Hymecromone",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/type-1-diabetes-mellitus/",
@@ -2747,7 +2718,7 @@
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -2798,12 +2769,12 @@
     {
       "url": "/news/iohexol/",
       "title": "أخبار عن Iohexol",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 50
+      "count": 49
     }
   ],
   "/drugs/iopromide/": [
@@ -3165,12 +3136,12 @@
     {
       "url": "/news/lorazepam/",
       "title": "أخبار عن Lorazepam",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -3411,12 +3382,12 @@
     {
       "url": "/news/midazolam/",
       "title": "أخبار عن Midazolam",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 50
+      "count": 49
     }
   ],
   "/drugs/midodrine/": [
@@ -3498,12 +3469,12 @@
     {
       "url": "/news/moclobemide/",
       "title": "أخبار عن Moclobemide",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/anxiety-disorder/",
@@ -3672,12 +3643,12 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "أخبار عن Nitrofurantoin",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -3745,7 +3716,7 @@
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -3781,12 +3752,12 @@
     {
       "url": "/news/orlistat/",
       "title": "أخبار عن Orlistat",
-      "count": 27
+      "count": 28
     },
     {
       "url": "/news/obesity/",
       "title": "أخبار عن السمنة (obesity)",
-      "count": 27
+      "count": 28
     }
   ],
   "/drugs/orphenadrine/": [
@@ -3882,7 +3853,7 @@
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/depression/",
@@ -4416,12 +4387,12 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "أخبار عن Rivaroxaban",
-      "count": 21
+      "count": 20
     },
     {
       "url": "/news/gout/",
       "title": "أخبار عن النقرس (gout)",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -5078,12 +5049,12 @@
     {
       "url": "/news/trabectedin/",
       "title": "أخبار عن Trabectedin",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/ovarian-cancer/",
       "title": "أخبار عن سرطان المبيض (ovarian cancer)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/travoprost/": [
@@ -5172,7 +5143,7 @@
     {
       "url": "/news/anxiety/",
       "title": "أخبار عن القلق (anxiety)",
-      "count": 50
+      "count": 49
     },
     {
       "url": "/news/schizophrenia/",
@@ -5321,12 +5292,12 @@
     {
       "url": "/news/vandetanib/",
       "title": "أخبار عن Vandetanib",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/renal-carcinoma/",
       "title": "أخبار عن سرطان الكلى (renal carcinoma)",
-      "count": 25
+      "count": 26
     },
     {
       "url": "/news/renal-cell-carcinoma/",

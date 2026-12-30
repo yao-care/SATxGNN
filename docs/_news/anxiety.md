@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن القلق (anxiety)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن القلق (anxiety). 50 خبرًا، 11 من الأدوية ذات الصلة."
+description: "أخبار صحية عن القلق (anxiety). 49 خبرًا، 11 من الأدوية ذات الصلة."
 permalink: /news/anxiety/
 last_modified_at: 2026-12-30
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ القلق (anxiety)؟">
-يوجد حاليًا <strong>50 خبرًا</strong> عن <strong>القلق (anxiety)</strong> و11 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>49 خبرًا</strong> عن <strong>القلق (anxiety)</strong> و11 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## أخبار ذات صلة (50)
+## أخبار ذات صلة (49)
 
 ### [سلالة متحورة من الإنفلونزا تثير القلق في بريطانيا.. 8 أعراض رئيسية لا تتجاهلها](https://news.google.com/rss/articles/CBMiggVBVV95cUxOMFJscEd3cjZrMVZlNU9zT29RYms2bUZkRGwyUTdZSW45dmdNa0xsaFI4RHpkemYzT2EwdkZON0VwY3lCbDhCel9KWGtHX1dBUFlZRWRQWmQyS0VlYktXX0xOUHFoanBOX1Vic0hHNzliMTM4X2tQOEYzMG0zOFFKVldWQVdRWXFQRzhpWnhNOWRENG9meHRsZDhwbE1tbFRlSkFYQkpXZl9ocnRPRjJsNUpfTm9tanVZYlgxT1l5M3EwUWp3dnJyaXpMZmxjNXk5RWlwWERuWGhlamZRaUhWZExHbXFiZ0hGU3NCak1WVXJlNjJVTXNBNldsQWhIQ3ByOEUydlNsS3JaNGlxaHFSWDFDeDZhV0V3eU1fVUJBNlJuZkd5dF9HbUJPX1JRaTdyVWZCbnNZSFQ3WHF6MnZaSkoteVBaMmRZSmtTczd5QjdRQ0MzeTFnN0ZsNjNWREpOaVdUeU5QVkpNMS1jTEsycXdXVnBoa1NpY0F5VXFlWlRjeTcxa1I5dHU0WXl5X25JOWI5blg3WVUycUJLX2FST05BN2VwQXVkS2Y0N3R2eWJKNVNrVzBweGtGYy1xOXZZYXJCRndxWWhOZ200Z3ZOY2gyQkp0eE5nSl9BZkUwa1RPSHdicFhHQ3RjVnItRUk1ZUxWZEtZa3ZWVGIyQXNHUmhveV85RC1JVU9FWHI1c0VHYVh6YlVqazBLQm0yaVFuamQ5cklRa1FkZndBSE5vazBaSW9JRVQyNy1NQ196eVlKUkVXNTduajV2SkRpWmlQRkt5ZF9US3Z4V3dadGJmMkRiWDBCQ1JEd1dzMjUtdDVnUW5WVnFLWXQ0VU5odERRVFHSAYcFQVVfeXFMTlE1aExRWGpHb0tQaDRKSTNzbkdSbE1yd3IwZHE2S1NkREpSNXhTMl93LXlPeUZnek1GTWlyTC0tdDNIUHM2MU5xeTJHeDVqQzFOQzZjdTI0aHZVTEZxX2RLZzN5QnNkbXd2MlViVTVOR3oyemREeDJIZmpfbEZjWDF5a2pPaUVHTXpZMlA2WGc5WGE5eXhyZ2QtUHhsdmZuYkxoVXc2LWlEbFZwbU1wZWQ5bF9wSDExWWhwQ09NREo1eW5sUm5YVmlsRkRqX3NnUzh0czh6a0k4eC1iRTVqUFY0aG1Kd2FFa0RnYnNVUlFLWFhDMUs5dlRtei1Bc0dMMzJiQ1ZuTnFRU2dFT0V5UFNIZmtRM1BjdXNJdzlqNV9QMVNZUjlJa0d2cHdTVTdUZ2ZNT2J3Mm9ybVU4RVd0c1N1cDNZZ0x6cWxTZGw5R0V2NC1xY1o1NjFSS2xKS3k3cmVWSXFBSHpzYnM3QkpzNnYtOXJWSjBFdHNWYklzN2hrTDBWdG1UaGtqZTU5eVdtUWY5MjhtbzR5MGtUdDhLME9iTjNVTmJEUlhxbGlUUG1TRlNFSVlkaWg1RFM5STB3SE9kLWFBcVdzZWpHSXpnZmZxVjB2bjZ1WHg4bVFUUUVCbUY1YkRWM05Lc21GZ0ZMczUwOEEtN0xDRFU2M3BIVVNMOUFWMnJ4VlBEamNqYVladExZQTBrc3lKZWFEN3I5SEc2Wlh2dXlOdEF0cFlWN0lqdVhPdUx1azlmWnUwUS0teVNtVWZjeHAwMnZua1JDenlHTXJBV1hNUDBDdXZsZkZzRFBLd2VSdEJuQzQtWnA4VGVsd0d6eExVX2syaktaRDFVYzlVTlE?oc=5)
 
@@ -437,14 +437,6 @@ last_modified_at: 2026-12-30
 2026-12-02
 
 المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfazNyNmJKUkZLNWdrYndISk95dUdSU0p4RG1rVEhablJXZ2hncGx5UkV4Y3EydFlPbXFLcHd5R2wyazBUaUZOaDBMd1N0MXUyRWZtQk1mTHN3LU0xTmc?oc=5)
-
----
-
-### [السبيرولينا لمحاربة القلق.. مكمل غذائي قد يعزز الذاكرة والتركيز - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0psYmNqUG92MnlWUFpVVzcxaHFzbHgzN0wyaHo4V3czWUZPb240NDB0N3NUdGVPNzZBRERiejdsOXdRcHRvNE5jRWV1WkpqNy1WUGQtdVA5ejgzSTRHRm03cDljQ2Itc082YkN1TkN5YWZMMTkybVBDVmU4ZHp5SzhudmFtaVF0bWxEQlc2dnhnZXZobjY5ZVRfZDJiWEpDdm5HS2t3UGduUFNmTjBYUVNHWU9xQVBOZVc3eTB2NmRRNGRQSnVsZVU3bmRXNVhUUHZEZkhJYUF5VUxNVXJ4VF8zUQ?oc=5)
-
-2026-11-30
-
-المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0psYmNqUG92MnlWUFpVVzcxaHFzbHgzN0wyaHo4V3czWUZPb240NDB0N3NUdGVPNzZBRERiejdsOXdRcHRvNE5jRWV1WkpqNy1WUGQtdVA5ejgzSTRHRm03cDljQ2Itc082YkN1TkN5YWZMMTkybVBDVmU4ZHp5SzhudmFtaVF0bWxEQlc2dnhnZXZobjY5ZVRfZDJiWEpDdm5HS2t3UGduUFNmTjBYUVNHWU9xQVBOZVc3eTB2NmRRNGRQSnVsZVU3bmRXNVhUUHZEZkhJYUF5VUxNVXJ4VF8zUQ?oc=5)
 
 ---
 
