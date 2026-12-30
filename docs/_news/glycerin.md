@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Glycerin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/glycerin/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Glycerin
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [يتزايد عدد الشباب الذين يسعون للحصول على رعاية طبية لعلاج تساقط الشعر والصلع.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYVphM0lBaVZtZnVtN2k3czNvblRYdHcySXZlQS1rbTJzM0xZb2dLZWljZ0I1VE5hbldpZkpBWFVJWnBQNXpWYXNJNEhFZHN0bHl1M3l6UV9iMFVjUTg1SWd2M0g1cWhZOFhHb1ZQaFRmcFVZZ0Fjdk1vaHZuNFNSTHF0WVN5QQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">تساقط الشعر</span>
+
+<span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYVphM0lBaVZtZnVtN2k3czNvblRYdHcySXZlQS1rbTJzM0xZb2dLZWljZ0I1VE5hbldpZkpBWFVJWnBQNXpWYXNJNEhFZHN0bHl1M3l6UV9iMFVjUTg1SWd2M0g1cWhZOFhHb1ZQaFRmcFVZZ0Fjdk1vaHZuNFNSTHF0WVN5QQ?oc=5)
+
+---
 
 ### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93cmN1MTlpYWdTeVMyNmZaV3ExZzRZWXI3T1RFcFJFX1Q3MTllMElSWDIweldhbDU5QWJ0WG5hMWE2bUxGMzlrUDhBVlNwNVdkbXpiZzZiS0c3aHlWNWc?oc=5)
 
@@ -161,6 +171,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [مجلة سيدتي](https://news.google.com/rss/articles/CBMihgJBVV95cUxNUDJ4clY4UjNvSF9XUkJ6WHIya3FzV0RmMF9iMmxRaktKWVFfamtDa01IeXh4MGx3R1Bpb05pOElBOGcxOGhlZ29DbTdPZjFqVmdSb1VQM1d5bHM4d0lnZU9hOWFMTzFKNlRLZk1pTkxDTFZnUC1zZm5mWHFwcjRqY1IwbmNzWGNLazg1ZV9yX3dSc0RnWFc5cFVWVlFRdl8yYkZMVTFJQTJwelZldzRKdE5oNUdla3BjYnFFWll4TWxtM2ZlNWQzazVPUVRsakYtWXY5Y2dSSVpvOEUzbnVQelBwd3pvMHRZbDVnSEtnaUVsOUdpcU9ic1lvdXBJVEpuOGM5akNn?oc=5)
+
+---
+
+### [بدء مرحلة ثالثة من تجربة عقار لعلاج الثعلبة البقعية - صحيفة الخليج](https://news.google.com/rss/articles/CBMiigRBVV95cUxNS0lkMU5GN09EWVU5RVFVQUNNMjUxcTdzQllocG9jeTh5Tm5OMW5ZSUJkcF9tVFBkSDNIdWFmczNRSlgzZjhTeERDeWluRzlBRGdGVFh5MkY3YnhZcUg5dVlhTWlUV0JvU2N2TGpXNUZ2dGhQSHlYS3pWbjBrNldWREZwSVVPTGQ2WjR3SzR1dXRBU25IdUNHN20xanVKTGt5ZG5kTE1ySWNPdzZkZ0RxajR3WFVrU2xWWno2d0pGTG56NEhYUUhxS3k2ZnRfVXRmbWdYTzBMQjFyQVdxQVMxM2VjRlRmREEtN0NRQ1hBWTZCQXZSMHlRRXRYdEE5YUVURVJKMURKYktqTnpTeVJYR1FTVkRXQks2RWQxbkhyR08tcnZYRGUtVnhvZkxSZ1dQQkEyRFFWZ3J0TVlGbUlZWlBod0c0azZLTUhKODZjNkU3REpJRjJaN19DVFR1eW5HbE03Q3pjWmt2c00yUTZlTGJkWHd1WnJrNHJvLTdzQ1BzVUpwMkxsTG9BTWMyZzBPZExyTzlIQnBXcnY5RjdIaGNPcU5MTW9NNkdITkV5RW5CdmJzSllscXhvTjlKeEpkUlh6Wnd5eUhXaXdHMmJRb0JLWHUzX1k1MTBBbk1ETHZSM3l3RWFFOHpObFd1X2lvdE96VDFjbDJSWWNrX0RxbEc2UVhSaDZDNEE?oc=5)
+
+2026-12-23 <span class="news-indication-tag">الثعلبة</span> <span class="news-indication-tag">الثعلبة البقعية</span>
+
+<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [صحيفة الخليج](https://news.google.com/rss/articles/CBMiigRBVV95cUxNS0lkMU5GN09EWVU5RVFVQUNNMjUxcTdzQllocG9jeTh5Tm5OMW5ZSUJkcF9tVFBkSDNIdWFmczNRSlgzZjhTeERDeWluRzlBRGdGVFh5MkY3YnhZcUg5dVlhTWlUV0JvU2N2TGpXNUZ2dGhQSHlYS3pWbjBrNldWREZwSVVPTGQ2WjR3SzR1dXRBU25IdUNHN20xanVKTGt5ZG5kTE1ySWNPdzZkZ0RxajR3WFVrU2xWWno2d0pGTG56NEhYUUhxS3k2ZnRfVXRmbWdYTzBMQjFyQVdxQVMxM2VjRlRmREEtN0NRQ1hBWTZCQXZSMHlRRXRYdEE5YUVURVJKMURKYktqTnpTeVJYR1FTVkRXQks2RWQxbkhyR08tcnZYRGUtVnhvZkxSZ1dQQkEyRFFWZ3J0TVlGbUlZWlBod0c0azZLTUhKODZjNkU3REpJRjJaN19DVFR1eW5HbE03Q3pjWmt2c00yUTZlTGJkWHd1WnJrNHJvLTdzQ1BzVUpwMkxsTG9BTWMyZzBPZExyTzlIQnBXcnY5RjdIaGNPcU5MTW9NNkdITkV5RW5CdmJzSllscXhvTjlKeEpkUlh6Wnd5eUhXaXdHMmJRb0JLWHUzX1k1MTBBbk1ETHZSM3l3RWFFOHpObFd1X2lvdE96VDFjbDJSWWNrX0RxbEc2UVhSaDZDNEE?oc=5)
 
 ---
 
@@ -521,26 +541,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [Masrawy](https://news.google.com/rss/articles/CBMi5gNBVV95cUxPX0ZVdVJQSzZaSGtDWW9RenpHTmlxNFdCb0hxYTVzUWpsTlhEd0pPZFg1NlZsWkxBMk10QXlETTcySTFZQWY1YjlZZTV0Wm55MEhiTkE4UHlQa1BkVHdIZlJKZVdBRXRLOEZXYWtDaUlNdmZLRGF3Um4wckRLNzhNMUZqVDduNUU2OE9EcnVNaENHNlVvT2xHVnJGdFZNUTJFeTZ5U0JvM2UtZEZUUktpQ3BiMXdnU2ZsRnhyNnN4NHFvYThsNlJydVg0Sl82UnNwSjRPbFVTd2JpcHA0WmRJa0phNUpnWHNlQWpueDFXS043TThkSHdOT1gzRTdKcU5BLXdvVXpPTXVMZjliOXlpV1RzZE9EUDAyYVpkT0pqOTBXQkd6Q1V1QlVoWXgwR3BGTHVueXZkN0ZrNmVueGJBYkNfaGpGSnpPWHlvb2wwemtBN2E0cEZFWk1uWDcwMEJsTGN5R1p3cDF4WTFpNWNPcHJaRzBISlJXamFVSjc2VTJKc1I4cmdVTkR4U2JLTnowamFoQWViTFBObVpuN3A5SThUX2Nad0ZNMHZ0Qm9vLUFuTXRlc3h1djN3Q2VFSzZIMDJyREhtYV9xTmd2cnBaV3p5NkFMYmFHSnBlcTFvUUs4VjkyREHSAesDQVVfeXFMTm5NTHhWNUdnUE83TGFnUGpUS0lKSXhfZVo2aDVZV0NQODRnM0t5UGNUOVZ4a2o5dG5STlRhVDRqelI3SmxYVnNzcmQ1VVZuUWpGWjVrVXpJOW81eGhjTURtS25nMGFMRklPQUg3c3kzM2FIY3pPeEJPYlo2bXJoWFhyY3BzMGNidk56bXdvR0xSWTQxOU85OGhvc3VkU3gweWJCd2k3QmZBTWtrWEpkcXN6RDR5Zk1GT1pVeGR4RXZzcTlLYjNRaE54bjUtUk9YRThlcFRVX0JEQU50T2xzTFZNTTRFcVdKR0gwTkkzcjlFdGxEZTRQYndxZ0VPM05FZGlhb1RRbXFkT2JLZnNvZzZxX3JVVUhMYktIbWtvYVpUTmtMb0VVcHhMRjNrSjVBbEdzWU9HMkZXaEZJdUdvQWVoWW9Yb08zV0o5WFBBZjBGQzV5QUcwV1VqYkR1SjJwUXJYRzdGZ2oyeHBjZDNISG9QR0VzRGV1T2p6X2JpOGxQTkZYam1uMllMWU9MeThGVm9DazROZXlmUWxwVTdsN1IxMGhXbEpHSi1kN0t2czJsSHlqMC1Lbi11Q1QyZDBfOVdZRVBLLUdpYkRoXzN4ekdVU3N3WmhUcE96SHNjcHdmN0tlTjNUX3hhbUk?oc=5)
-
----
-
-### [#علاج القولون العصبي - مرسال قطر](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZlNSTzNkUTFkX1lLaFNFOVNhZXdyM0hTZW5nUnFrczB1NEYyOFp3S2psYU0yNzRCUDhITXZSSmRNNktTSVd0SzgxbXh4bVdKRVE3Qlpsd0hiWFg1S0lKTjg3ZkQtTGdzTFJCTENyMm4zSnkwZF9YZTlMbGhQbEhLWXl6QmdqYXZXTThzVHFUZEpKLW01SDVNTndxVkpyb042SXYzVVI0Rk5LbWZJM2FaTF9JZlVDbkRHclRkcmctUklaa1R0REZ0NGF6RkhxTU5KQmRlUU5TZ2c?oc=5)
-
-2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
-
-<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
-
-المصدر: [مرسال قطر](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOZlNSTzNkUTFkX1lLaFNFOVNhZXdyM0hTZW5nUnFrczB1NEYyOFp3S2psYU0yNzRCUDhITXZSSmRNNktTSVd0SzgxbXh4bVdKRVE3Qlpsd0hiWFg1S0lKTjg3ZkQtTGdzTFJCTENyMm4zSnkwZF9YZTlMbGhQbEhLWXl6QmdqYXZXTThzVHFUZEpKLW01SDVNTndxVkpyb042SXYzVVI0Rk5LbWZJM2FaTF9JZlVDbkRHclRkcmctUklaa1R0REZ0NGF6RkhxTU5KQmRlUU5TZ2c?oc=5)
-
----
-
-### [أسلوب طبي جديد لتحسين علاج القولون العصبي - مرسال قطر](https://news.google.com/rss/articles/CBMimAJBVV95cUxNcjZDYVlHcUtQU0E5MGxlQ2hpdFRYdnpzclFmTkNrVDJ4eEJVZ3BMaTFBcnlxLTF3QS1idzY4Qm03dTA5V0Q2bHlVWDFKcUluUC1YTDFab1hFM1ZlaG9mTDJSUmZOTTN1VHJMbVZYUDJmZWliNzljRUtocUZPQ3pLMFRTOTBKRlpUTk9JckFLWHRsWHNxbXAwSldSMElGbVJKUGFtNUR4c0hXUEJuSlFWYThBVEtDand2SndGUEJTX0xyaThURHpPM0hFSG5EMG9tSDhEZFE3cktmOE9pN0Y1N092bktjZXNXa00ydGRjVnB3SlhFMUZRTHlUUXZPZ0VwVnBGYXFFY3NGSHItQ1ZEemhzaFlwRXNM?oc=5)
-
-2026-12-18 <span class="news-indication-tag">القولون العصبي</span>
-
-<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
-
-المصدر: [مرسال قطر](https://news.google.com/rss/articles/CBMimAJBVV95cUxNcjZDYVlHcUtQU0E5MGxlQ2hpdFRYdnpzclFmTkNrVDJ4eEJVZ3BMaTFBcnlxLTF3QS1idzY4Qm03dTA5V0Q2bHlVWDFKcUluUC1YTDFab1hFM1ZlaG9mTDJSUmZOTTN1VHJMbVZYUDJmZWliNzljRUtocUZPQ3pLMFRTOTBKRlpUTk9JckFLWHRsWHNxbXAwSldSMElGbVJKUGFtNUR4c0hXUEJuSlFWYThBVEtDand2SndGUEJTX0xyaThURHpPM0hFSG5EMG9tSDhEZFE3cktmOE9pN0Y1N092bktjZXNXa00ydGRjVnB3SlhFMUZRTHlUUXZPZ0VwVnBGYXFFY3NGSHItQ1ZEemhzaFlwRXNM?oc=5)
 
 ---
 

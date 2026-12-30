@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن الشقيقة (migraine disorder)"
+title: "أخبار عن الصداع النصفي (migraine disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الشقيقة (migraine disorder). 46 خبرًا، 57 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الصداع النصفي (migraine disorder). 48 خبرًا، 57 من الأدوية ذات الصلة."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
-# أخبار عن الشقيقة (migraine disorder)
+# أخبار عن الصداع النصفي (migraine disorder)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الشقيقة (migraine disorder)؟">
-يوجد حاليًا <strong>46 خبرًا</strong> عن <strong>الشقيقة (migraine disorder)</strong> و57 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الصداع النصفي (migraine disorder)؟">
+يوجد حاليًا <strong>48 خبرًا</strong> عن <strong>الصداع النصفي (migraine disorder)</strong> و57 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «الشقيقة» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «الصداع النصفي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -73,7 +73,23 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## أخبار ذات صلة (46)
+## أخبار ذات صلة (48)
+
+### [استشاري: التغيرات المفاجئة في درجات الحرارة وراء زيادة نوبات الصداع النصفي في الشتاء](https://news.google.com/rss/articles/CBMilgVBVV95cUxQQ1BhMEpzb2JfSjJ5ZUM0MFdIUWxNWWtpNG9yYjBoZEpiSGktUnFWVDRmR200UEkxaEhzMDBfSjF2UXAtNU45cS0xUWgxelhWbXJLOU02ZEx0WThwZWhYTWZ3bmFGYXFsZzdlV3ZHWndIUGEwOXktOW0zQmt2cmk2SEJrXzhmTkhmRUFackVhekhnY1RJSGZvekxtUTBjcGM3Z3d5OGtMdmp3QVNXOHhzS0NoYzV1VTV5RUVOeUp2YTJhQXBPTzhKMldXNUtfb01OWlVCcE1Rb25zRlVPdWs5TmNkZlNiZDVMSGpLUEJIV3VjQnFoLUFKemM5eWVtQVBwTjlMdHVOd2VfOXdDcXBmV0lKMkNUN2t5WGhXbFMwSkw1bzZSdEFSYk8xQUp2cnF0M0MxQ1c3UzFKMnZhUGx1ejR0dmplM1Rjb3JHSlladzZYVE5TbmQ1Vm0zRHhJNVBTSThjVmNkZlJtal9GUTB3dURYejhFSHJ3WGxpR2prNWRhMzRhZm9UZEs5bTM4SlpzUUtudFdXZlJDQXFHNl9nVmV5bEZyWnFocldHN25qRFpycFNwRGU2SUFVd1VPTmpmYTdBNlB4aV9GUlFXR09Yd1BnMDZqOWczcFd0UnJBdy1kamd4VEVNeTc1aFVjYnN1amd0WW5kOHd1YjlxcXpBWlRyM2pPY1ptNVNyMk1MSkF3NWc1Wk5CcmZCM19KTlczZmlUcFFBaFZ3NURwbk1MVW5JdWZVOVVnd1lYYnUxck83LVA0c0lHYXBTZ21XUGdwZVVGQzVNSG0tVnluWXg3M2RFc05BTTl5clhfOWJ0M1pLSjJqUVd6UXUwb285VElSaUtBMVVnVWJjQldpRU5DV19lbHdqZw?oc=5)
+
+2026-12-29
+
+المصدر: [مبتدا](https://news.google.com/rss/articles/CBMilgVBVV95cUxQQ1BhMEpzb2JfSjJ5ZUM0MFdIUWxNWWtpNG9yYjBoZEpiSGktUnFWVDRmR200UEkxaEhzMDBfSjF2UXAtNU45cS0xUWgxelhWbXJLOU02ZEx0WThwZWhYTWZ3bmFGYXFsZzdlV3ZHWndIUGEwOXktOW0zQmt2cmk2SEJrXzhmTkhmRUFackVhekhnY1RJSGZvekxtUTBjcGM3Z3d5OGtMdmp3QVNXOHhzS0NoYzV1VTV5RUVOeUp2YTJhQXBPTzhKMldXNUtfb01OWlVCcE1Rb25zRlVPdWs5TmNkZlNiZDVMSGpLUEJIV3VjQnFoLUFKemM5eWVtQVBwTjlMdHVOd2VfOXdDcXBmV0lKMkNUN2t5WGhXbFMwSkw1bzZSdEFSYk8xQUp2cnF0M0MxQ1c3UzFKMnZhUGx1ejR0dmplM1Rjb3JHSlladzZYVE5TbmQ1Vm0zRHhJNVBTSThjVmNkZlJtal9GUTB3dURYejhFSHJ3WGxpR2prNWRhMzRhZm9UZEs5bTM4SlpzUUtudFdXZlJDQXFHNl9nVmV5bEZyWnFocldHN25qRFpycFNwRGU2SUFVd1VPTmpmYTdBNlB4aV9GUlFXR09Yd1BnMDZqOWczcFd0UnJBdy1kamd4VEVNeTc1aFVjYnN1amd0WW5kOHd1YjlxcXpBWlRyM2pPY1ptNVNyMk1MSkF3NWc1Wk5CcmZCM19KTlczZmlUcFFBaFZ3NURwbk1MVW5JdWZVOVVnd1lYYnUxck83LVA0c0lHYXBTZ21XUGdwZVVGQzVNSG0tVnluWXg3M2RFc05BTTl5clhfOWJ0M1pLSjJqUVd6UXUwb285VElSaUtBMVVnVWJjQldpRU5DV19lbHdqZw?oc=5)
+
+---
+
+### [نصائح طبية لتفادي نوبات الصداع النصفي خلال فصل الشتاء - جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTFBlcXViQmlHd1NHaFBnTkE1a3JxeGRVYW9QQjgxUTlYbG9iLTh6MnFDT0J6Q3BjTFVZQjY5cXNBUGcwa3pE?oc=5)
+
+2026-12-29
+
+المصدر: [جريدة الدستور](https://news.google.com/rss/articles/CBMiREFVX3lxTFBlcXViQmlHd1NHaFBnTkE1a3JxeGRVYW9QQjgxUTlYbG9iLTh6MnFDT0J6Q3BjTFVZQjY5cXNBUGcwa3pE?oc=5)
+
+---
 
 ### [رئيس مجلس الوزراء بجمهورية مصر العربية الشقيقة يصل إلى البلاد](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9NcEtqQm9MRGxIenVZVjVwaWRlLU1SMl9VaVg3bzRsd1ZKR1hsaEpFTnRxeWRUQ0xIa09meFhfTENiUTVHbWtuNjd6bm1XWllkN1BCN0JRUXpWU0pqUk5uWFBlWQ?oc=5)
 

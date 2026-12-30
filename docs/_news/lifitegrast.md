@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Lifitegrast. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/lifitegrast/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Lifitegrast
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Lifitegrast؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Lifitegrast</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Lifitegrast</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/lifitegrast/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (11)
 
 ### [نتيجة انخفاض الرطوبة والهواء البارد والرياح.. الأطباء يحذرون من جفاف العين في الشتاء - الحق والضلال](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mZXBRR3REZ1RKVExIem1XbnhUWWU3NC11WDFFTHFiM3FMdVNiZGJJSzY4T2FQclpnN1dQOEhRLUl1REVURFNhZ0pnOFlxV2tq?oc=5)
 
@@ -147,16 +147,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">الصلة: “اعتلال الشبكية السكري” → داعي الاستعمال المتوقع «اعتلال الشبكية السكري (diabetic retinopathy)» (L5)</span>
 
 المصدر: [سانا](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9FZ21qOXRaNzhfN3JDQ1ZaeFdjWkRlcUxrOHIxU2NaTnViT0hxdUZGZjJtT0lfZjY5em1MM0xERlptRGU4eHc?oc=5) · [سانا](https://news.google.com/rss/articles/CBMiREFVX3lxTFBveXQwTHpmVEt6dkJvVUF4eDdwTzVxVHJhTW9ZSzNiNjg1cFdhNGFnN2NkZkZtNjMtQU5PaXJ0OWpPOFJp?oc=5)
-
----
-
-### [غشاء بيولوجي تحت عدسة لاصقة يقلص أعراض جفاف العين بنسبة 36% خلال ستة أيام](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOGl0MjItMlAwX3dNX1dlcG95VTBhY3ZZVjVTLVVkMmJMaVBfV1M0a3lycW1IM2NvRk8zTF9DOXVyemNr?oc=5)
-
-2026-11-30 <span class="news-indication-tag">جفاف العين</span>
-
-<span class="news-basis">الصلة: “جفاف العين” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOGl0MjItMlAwX3dNX1dlcG95VTBhY3ZZVjVTLVVkMmJMaVBfV1M0a3lycW1IM2NvRk8zTF9DOXVyemNr?oc=5)
 
 ---
 

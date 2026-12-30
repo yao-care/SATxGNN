@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Roxadustat. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/roxadustat/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Roxadustat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Roxadustat؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Roxadustat</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Roxadustat</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-24
 <p><a href="{{ '/drugs/roxadustat/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (9)
 
 ### [نتيجة انخفاض الرطوبة والهواء البارد والرياح.. الأطباء يحذرون من جفاف العين في الشتاء - الحق والضلال](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mZXBRR3REZ1RKVExIem1XbnhUWWU3NC11WDFFTHFiM3FMdVNiZGJJSzY4T2FQclpnN1dQOEhRLUl1REVURFNhZ0pnOFlxV2tq?oc=5)
 
@@ -125,16 +125,6 @@ last_modified_at: 2026-12-24
 <span class="news-basis">الصلة: “جفاف العين” → داعي الاستعمال المتوقع «متلازمة جفاف العين (dry eye syndrome)» (L5)</span>
 
 المصدر: [Dawaa News MENA](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTC1wbk1kOWVQYmRKck1lbmc2eG10bkdFY0tlSFpqXzQ4bFQ5NC1FU3FpNG1fS3FtUDlVLXlWMWFHMmJxVHlRYTBTMEZTNURYTFlMd1lMZzJ5OW96c2VoV2VIOUdGY0Zick5sQV9DVDQ5QXYyaGZEa2kxWXJnYU1ZRmdRdXpQUlYyMFNF?oc=5)
-
----
-
-### [غشاء بيولوجي تحت عدسة لاصقة يقلص أعراض جفاف العين بنسبة 36% خلال ستة أيام](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOGl0MjItMlAwX3dNX1dlcG95VTBhY3ZZVjVTLVVkMmJMaVBfV1M0a3lycW1IM2NvRk8zTF9DOXVyemNr?oc=5)
-
-2026-11-30 <span class="news-indication-tag">جفاف العين</span>
-
-<span class="news-basis">الصلة: “جفاف العين” → داعي الاستعمال المتوقع «متلازمة جفاف العين (dry eye syndrome)» (L5)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOGl0MjItMlAwX3dNX1dlcG95VTBhY3ZZVjVTLVVkMmJMaVBfV1M0a3lycW1IM2NvRk8zTF9DOXVyemNr?oc=5)
 
 ---
 

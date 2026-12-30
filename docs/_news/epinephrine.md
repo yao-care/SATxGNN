@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Epinephrine. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Epinephrine؟">
-يوجد حاليًا <strong>30 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,27 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (30)
+## أخبار ذات صلة (32)
+
+### [النوبة الأولى لا تكشف شدة التأق الغذائي لاحقا لدى الأطفال](https://news.google.com/rss/articles/CBMiREFVX3lxTE81TUJYbVVYTUg5U3laQVFIeW5DN2U3XzQtc0pDQUhqQ3Q3MVVKRmZXMXZManQtd2lqT19fRWJ5MC1idnNh?oc=5)
+
+2026-12-29 <span class="news-indication-tag">التأق</span>
+
+<span class="news-basis">الصلة: “التأق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE81TUJYbVVYTUg5U3laQVFIeW5DN2U3XzQtc0pDQUhqQ3Q3MVVKRmZXMXZManQtd2lqT19fRWJ5MC1idnNh?oc=5)
+
+---
+
+### [تحذير بشأن خطر الإصابة بصدمة الحساسية المفرطة نتيجة تناول طبق خاص.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1NdENMeEtWZVg3TkZZVWtiNnFLOHdKdkNsTm90R21WaFpNdm96UDZLWUhCZE9yRkU1RHFjRmsyWGdMYVdiaFNYOW5rWHRDY3l0eGR5UzZqaUxKREhVSkpNeTlIYk5jcjJTRVJqNkpLUGh6eTVOTUZB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">الحساسية المفرطة</span>
+
+<span class="news-basis">الصلة: “الحساسية المفرطة” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1NdENMeEtWZVg3TkZZVWtiNnFLOHdKdkNsTm90R21WaFpNdm96UDZLWUhCZE9yRkU1RHFjRmsyWGdMYVdiaFNYOW5rWHRDY3l0eGR5UzZqaUxKREhVSkpNeTlIYk5jcjJTRVJqNkpLUGh6eTVOTUZB?oc=5)
+
+---
 
 ### [دراسة تربط مسكنات الألم بمضاعفات تنفسية لدى مرضى الانسداد الرئوي - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1tY2lmYWpKOHdJdkpjUFZfQkkzakNROE5LYlNvZmN6a3pwOXhnY0Vpbk0tTEE5MWFZTldVd2MwcDYxTEtHQXZz?oc=5)
 

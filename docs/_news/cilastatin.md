@@ -1,16 +1,120 @@
 ---
-layout: id_redirect
-permalink: /news/cilastatin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "أخبار عن Cilastatin"
+parent: أخبار صحية
 nav_exclude: true
+description: "أخبار صحية متعلقة بـ Cilastatin. 9 من دواعي الاستعمال المتوقعة."
+permalink: /news/cilastatin/
+last_modified_at: 2026-12-30
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/cilastatin/">
-<meta http-equiv="refresh" content="0; url=/drugs/cilastatin/">
-<script>location="/drugs/cilastatin/"</script>
-<a href="/drugs/cilastatin/">/drugs/cilastatin/</a>
-</html>
+
+# أخبار عن Cilastatin
+
+[← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cilastatin؟">
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Cilastatin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+</p>
+
+<div class="key-takeaway">
+تجمع هذه الصفحة بين دواعي الاستعمال التي تنبأ بها الذكاء الاصطناعي لـ Cilastatin وأحدث الأخبار الصحية. الدواعي المميزة باللون البرتقالي وردت في أخبار حديثة.
+</div>
+
+<div class="drug-info-card">
+<strong>معلومات الدواء</strong>
+<ul>
+<li><strong>مستوى الأدلة</strong>: L3</li>
+<li><strong>دواعي الاستعمال المتوقعة (9)</strong>:<ul>
+<li>عدوى المكورات العنقودية الذهبية (staphylococcus aureus infection)</li>
+<li>chronic rhinosinusitis</li>
+<li>chronic ethmoidal sinusitis</li>
+<li class="indication-matched">sinusitis<span class="indication-tag">📰 التهاب الجيوب الأنفية</span></li>
+<li>paranasal sinus neoplasm (disease)</li>
+<li>الحمى نظيرة التيفية (paratyphoid fever)</li>
+<li>التهاب القصبات (bronchitis)</li>
+<li>تصلب الجلد المنتشر (diffuse scleroderma)</li>
+<li>salmonellosis</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/cilastatin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
+</div>
+
+## أخبار ذات صلة (3)
+
+### [نصائح لتفادى التهاب الجيوب الأنفية خلال الشتاء - أمد للإعلام](https://news.google.com/rss/articles/CBMihANBVV95cUxPUWFDcnhsV3FGeWFmUlR5Sm9sUy1MNElsYnlNMDhjOV9LbGpkcHROQVU0M3F5c2ZZWlhDQndvbmRWM2FfT3VEc0RIenJDZmxOcl9rMEtRWFhISDdLVmlmbGxvY2lWZlpkdTZGazVCVUd5S0tuN0p5VXVTWnlTVUdldm5MQXM0OHlpU0lvWl9WbkVjNGNUYXVtUHk5Z0tzbWdPQjhOS2ZFcUxfWjRGaHgzTm1XdGplaXFzV0QxUEVIS0NyTDFqYmJoS2d6d2s0YktsekFmUWZBbFpTWW9Wc05odDQ2UXVvYVBFRUtCYXkzWHdLOV92ZndnRjBONG5ZY2xoc3JGRkFwcGlDckxRWmJEVDJ0THk2cFlWYjF5dnJTMmF1cFRraFViR0ZhVktQV01ORlBidGU0WE9yTzhjRk00N253SVBobGpDd3M0blFpeWZhTGVjQXcxNkZHdmNGY1Axc2g4SXA2OGZWc2FkbGgwcUo1Yi1MSWdRMjNaRWpjQ2xzUHZz?oc=5)
+
+2026-12-29 <span class="news-indication-tag">التهاب الجيوب الأنفية</span>
+
+<span class="news-basis">الصلة: “التهاب الجيوب الأنفية” → داعي الاستعمال المتوقع «sinusitis» (L5)</span>
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMihANBVV95cUxPUWFDcnhsV3FGeWFmUlR5Sm9sUy1MNElsYnlNMDhjOV9LbGpkcHROQVU0M3F5c2ZZWlhDQndvbmRWM2FfT3VEc0RIenJDZmxOcl9rMEtRWFhISDdLVmlmbGxvY2lWZlpkdTZGazVCVUd5S0tuN0p5VXVTWnlTVUdldm5MQXM0OHlpU0lvWl9WbkVjNGNUYXVtUHk5Z0tzbWdPQjhOS2ZFcUxfWjRGaHgzTm1XdGplaXFzV0QxUEVIS0NyTDFqYmJoS2d6d2s0YktsekFmUWZBbFpTWW9Wc05odDQ2UXVvYVBFRUtCYXkzWHdLOV92ZndnRjBONG5ZY2xoc3JGRkFwcGlDckxRWmJEVDJ0THk2cFlWYjF5dnJTMmF1cFRraFViR0ZhVktQV01ORlBidGU0WE9yTzhjRk00N253SVBobGpDd3M0blFpeWZhTGVjQXcxNkZHdmNGY1Axc2g4SXA2OGZWc2FkbGgwcUo1Yi1MSWdRMjNaRWpjQ2xzUHZz?oc=5)
+
+---
+
+### [التهاب الجيوب الأنفية الحاد يسبب جحوظ العينين؛ ويحتاج صبي يبلغ من العمر 14 عامًا إلى جراحة طارئة.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQazlYVHFMeTNwQUZtTGhpbDJaVHpSNDJWNnhtNVkyT1BadnhKMmdmMkVRZTBjZndXbmQtZGJ4a1FQNE1GN2JtRmpkbWp3aVJmeFZWS3VhRWRqSVFOaTVWLVhSeWtYMDByQ0k4aVNMaWR4RFZTaVZ1TTdyUU5fOVFMRTVYa2pmX3pMc1FqS0VvU1llSkFuSUdB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">التهاب الجيوب الأنفية</span>
+
+<span class="news-basis">الصلة: “التهاب الجيوب الأنفية” → داعي الاستعمال المتوقع «sinusitis» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQazlYVHFMeTNwQUZtTGhpbDJaVHpSNDJWNnhtNVkyT1BadnhKMmdmMkVRZTBjZndXbmQtZGJ4a1FQNE1GN2JtRmpkbWp3aVJmeFZWS3VhRWRqSVFOaTVWLVhSeWtYMDByQ0k4aVNMaWR4RFZTaVZ1TTdyUU5fOVFMRTVYa2pmX3pMc1FqS0VvU1llSkFuSUdB?oc=5)
+
+---
+
+### [انسداد الأنف وصداع الأطفال شتاءً.. 7 طرق لتخفيف التهاب الجيوب الأنفية - اليوم السابع](https://news.google.com/rss/articles/CBMi8ANBVV95cUxQZ3dkbTBFbFd1b2dtRklFSUwzd2QzTkdrSjFvNXc5akhoVXo1U0pkejVmdm40cWdPRmpSN18wbEYxSVMzWmk2TVU5NkVRYnRJN1ZRXy05ZTI5WEN5WWNfYlh4a3Fwa05MZFBmWFBUR0sxcWI4eHJnSE9IXzJ2RzZTSkNXWVc4QnNoeFZhX0xKekZIRkg4MHJLMjVsdUl2ZFEtdXI4NmF1UlRnTUNSb0R1ai16cWxSbWZ3YVBBUEtMbzhOSjk4SXJzTmxvTHlLVU9UX2xyMUVrcEtkZ21SUUFxdlE4OGhxRmVnLUlRNmM1MUJKakZLYU1laWVyOExRWHRFeUlXQVpjajY3b1hpMEN5NEpRR0VjSmpDdkZIYVR5a1A1WV9fQmhxRHNZeGlIb2tMLXZ5NFhDYWh1dDZVTE50d0pqeXFEdy1ra1ZEMTZ6YmRCaFVCNnJJVXFNM2k5NFVnblVpalV0aWlUeV9RV3RzUi1zWS1SS09OaHpLajNONVFEeFhwRWZaRVJGMTFOeEctSjg1bkx0YW1NR1FpXzdFQjhvV1hMRnZ6cktOZm9fZlJsbmlYTmZVM20wdVQ5Sm5HWHpGYS1VeEFCVkhfQ1dCVWxlZ0hhaVEtYTZyNzdJWjR6UUJpSlBzV0pFckt2LUxS0gHrA0FVX3lxTE1fU2JUX0ZvTFEwZnhCTzRRc0FTeGFHeGZIUkZLU1FTLWFycnQ1ZHhWN1h4SGVTWW5rUVlaSk12QTVBdVlnM1FTUXdVbWVOdGhiQXd4R1EteXFfUTVUelRLQUVqRUtoSnNTRXFhYjczeEFKWXlXVnJXVTFEQXFEV0JVSXUzYzY2REZ0d3pZc3dRQ2tYOXl0cjR0aU42YTZobEttTjRUZF91MXdHUjFlaHlJeGdjaHhlMXh3ekdPNmFDcjdrTHZlWURtUExrcjJHczcyd29RZl9ISE5HRDF6MU43SmpTclIwVE10ZE1maF90OWdzQUNyQ3ljQm1vaE5Ub1lnNHJPc2V3X3BSS0dmWHEyUFk1SjNyTEhNNnhSMU96X2N3T21JTHFLVHlOQWxHal9KZDhDTlZ2dkdBcTJ1VkdFUDBNSUxqUk5kSF9adXBwbng2aDRWN3cwM09jY3g2WVJSMTNuVXVCMTZCS3g5cDdDU3NMY2VidTNjNi16ZnpWVGdwRzlzUzVBVjktdUdqYllsSG1ORnJYcGZ0eHM1aFZGX0M5dFM4YlFJVFdjeWdGNHQ1TVVNMzJIcmNBcHZxTUtjSFVrREZFM0JlZ1pzbllFRElRbnprdTE0U2VYZjVvVDlyQW14dnkwNUNB?oc=5)
+
+2026-12-29 <span class="news-indication-tag">التهاب الجيوب الأنفية</span>
+
+<span class="news-basis">الصلة: “التهاب الجيوب الأنفية” → داعي الاستعمال المتوقع «sinusitis» (L5)</span>
+
+المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi8ANBVV95cUxQZ3dkbTBFbFd1b2dtRklFSUwzd2QzTkdrSjFvNXc5akhoVXo1U0pkejVmdm40cWdPRmpSN18wbEYxSVMzWmk2TVU5NkVRYnRJN1ZRXy05ZTI5WEN5WWNfYlh4a3Fwa05MZFBmWFBUR0sxcWI4eHJnSE9IXzJ2RzZTSkNXWVc4QnNoeFZhX0xKekZIRkg4MHJLMjVsdUl2ZFEtdXI4NmF1UlRnTUNSb0R1ai16cWxSbWZ3YVBBUEtMbzhOSjk4SXJzTmxvTHlLVU9UX2xyMUVrcEtkZ21SUUFxdlE4OGhxRmVnLUlRNmM1MUJKakZLYU1laWVyOExRWHRFeUlXQVpjajY3b1hpMEN5NEpRR0VjSmpDdkZIYVR5a1A1WV9fQmhxRHNZeGlIb2tMLXZ5NFhDYWh1dDZVTE50d0pqeXFEdy1ra1ZEMTZ6YmRCaFVCNnJJVXFNM2k5NFVnblVpalV0aWlUeV9RV3RzUi1zWS1SS09OaHpLajNONVFEeFhwRWZaRVJGMTFOeEctSjg1bkx0YW1NR1FpXzdFQjhvV1hMRnZ6cktOZm9fZlJsbmlYTmZVM20wdVQ5Sm5HWHpGYS1VeEFCVkhfQ1dCVWxlZ0hhaVEtYTZyNzdJWjR6UUJpSlBzV0pFckt2LUxS0gHrA0FVX3lxTE1fU2JUX0ZvTFEwZnhCTzRRc0FTeGFHeGZIUkZLU1FTLWFycnQ1ZHhWN1h4SGVTWW5rUVlaSk12QTVBdVlnM1FTUXdVbWVOdGhiQXd4R1EteXFfUTVUelRLQUVqRUtoSnNTRXFhYjczeEFKWXlXVnJXVTFEQXFEV0JVSXUzYzY2REZ0d3pZc3dRQ2tYOXl0cjR0aU42YTZobEttTjRUZF91MXdHUjFlaHlJeGdjaHhlMXh3ekdPNmFDcjdrTHZlWURtUExrcjJHczcyd29RZl9ISE5HRDF6MU43SmpTclIwVE10ZE1maF90OWdzQUNyQ3ljQm1vaE5Ub1lnNHJPc2V3X3BSS0dmWHEyUFk1SjNyTEhNNnhSMU96X2N3T21JTHFLVHlOQWxHal9KZDhDTlZ2dkdBcTJ1VkdFUDBNSUxqUk5kSF9adXBwbng2aDRWN3cwM09jY3g2WVJSMTNuVXVCMTZCS3g5cDdDU3NMY2VidTNjNi16ZnpWVGdwRzlzUzVBVjktdUdqYllsSG1ORnJYcGZ0eHM1aFZGX0M5dFM4YlFJVFdjeWdGNHQ1TVVNMzJIcmNBcHZxTUtjSFVrREZFM0JlZ1pzbllFRElRbnprdTE0U2VYZjVvVDlyQW14dnkwNUNB?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>إخلاء المسؤولية</strong>: تُجمع أخبار هذه الصفحة تلقائيًا وهي للاطلاع البحثي فقط ولا تشكل نصيحة طبية.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

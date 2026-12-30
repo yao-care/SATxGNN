@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن جفاف العين (dry eye syndrome)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن جفاف العين (dry eye syndrome). 10 خبرًا، 10 من الأدوية ذات الصلة."
+description: "أخبار صحية عن جفاف العين (dry eye syndrome). 9 خبرًا، 10 من الأدوية ذات الصلة."
 permalink: /news/dry-eye-syndrome/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-30
 ---
 
 # أخبار عن جفاف العين (dry eye syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ جفاف العين (dry eye syndrome)؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>جفاف العين (dry eye syndrome)</strong> و10 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>جفاف العين (dry eye syndrome)</strong> و10 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-24
 </ul>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (9)
 
 ### [نتيجة انخفاض الرطوبة والهواء البارد والرياح.. الأطباء يحذرون من جفاف العين في الشتاء - الحق والضلال](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mZXBRR3REZ1RKVExIem1XbnhUWWU3NC11WDFFTHFiM3FMdVNiZGJJSzY4T2FQclpnN1dQOEhRLUl1REVURFNhZ0pnOFlxV2tq?oc=5)
 
@@ -112,14 +112,6 @@ last_modified_at: 2026-12-24
 2026-12-15
 
 المصدر: [Dawaa News MENA](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTC1wbk1kOWVQYmRKck1lbmc2eG10bkdFY0tlSFpqXzQ4bFQ5NC1FU3FpNG1fS3FtUDlVLXlWMWFHMmJxVHlRYTBTMEZTNURYTFlMd1lMZzJ5OW96c2VoV2VIOUdGY0Zick5sQV9DVDQ5QXYyaGZEa2kxWXJnYU1ZRmdRdXpQUlYyMFNF?oc=5)
-
----
-
-### [غشاء بيولوجي تحت عدسة لاصقة يقلص أعراض جفاف العين بنسبة 36% خلال ستة أيام](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOGl0MjItMlAwX3dNX1dlcG95VTBhY3ZZVjVTLVVkMmJMaVBfV1M0a3lycW1IM2NvRk8zTF9DOXVyemNr?oc=5)
-
-2026-11-30
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zOGl0MjItMlAwX3dNX1dlcG95VTBhY3ZZVjVTLVVkMmJMaVBfV1M0a3lycW1IM2NvRk8zTF9DOXVyemNr?oc=5)
 
 ---
 
