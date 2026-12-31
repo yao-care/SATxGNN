@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السكري من النوع الأول (type 1 diabetes mellitus). 11 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن السكري من النوع الأول (type 1 diabetes mellitus). 10 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/type-1-diabetes-mellitus/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ السكري من النوع الأول (type 1 diabetes mellitus)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>السكري من النوع الأول (type 1 diabetes mellitus)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>السكري من النوع الأول (type 1 diabetes mellitus)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (10)
 
 ### [الصحة توجه تحذيرًا لأولياء الأمور بشأن السكري من النوع الأول لدى الأطفال](https://news.google.com/rss/articles/CBMiREFVX3lxTE4wR3A5TGYtak1ucjVNUUdLYnoxaG9BT3BiWk44Mll1a0VNVVdMRXgyWkRwZUdKRTB0cWtTQVBJV1hRUEhj?oc=5)
 
@@ -109,14 +109,6 @@ last_modified_at: 2026-12-27
 2026-12-12
 
 المصدر: [RojNews.News](https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hckpSUFhpR0JVaTh1SkRUU2NfSU1Zdkg0NE1icC1fYjB0Z0JPU0l6dkZqNmRLSnp4VU8tMWFrbm4tVnpQYXVXcw?oc=5)
-
----
-
-### [الصحة العامة تعلن عن ندوة حول المراحل الصامتة لداء السكري من النوع الأول](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VaXBOR1ZFNU5PcjMtN0VuNUdiMS1qMVNCZHVMUXBrSDZqaG54QV9DWEZoOGctMW11d09kNWlyVVNtM2xZ?oc=5)
-
-2026-12-01
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VaXBOR1ZFNU5PcjMtN0VuNUdiMS1qMVNCZHVMUXBrSDZqaG54QV9DWEZoOGctMW11d09kNWlyVVNtM2xZ?oc=5)
 
 ---
 

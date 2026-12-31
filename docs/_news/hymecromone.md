@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Hymecromone. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/hymecromone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Hymecromone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hymecromone؟">
-يوجد حاليًا <strong>27 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/hymecromone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (27)
+## أخبار ذات صلة (26)
 
 ### [ظن الرجل أن مرض النقرس قد عاوده، لكنه صُدم عندما اكتشف أنه مصاب بسرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmxSU2NTU280bHpnUVFRa2lxQ2o0bnhIWXdBVDUzeC1Xc2E5eDZ2c3VhYldMQWd6NVAzdW80ODliVE8zRHdaS0o1NG9oem0ybHVGT1IxX2pGNmR4SlREY2xBa1VXOHNld3BxYjZRNjVNZGFobjFjeFJUWWZTZW5xYVNLVDhTcU9fS0lXMnN4T19pY0d3T0ZFeDFsN1l5TzQ?oc=5)
 
@@ -301,16 +301,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWZiR1N3ZXVWRWtyVVFJbGhMbG1IcThnX3hVLVhtVDBxblVrVkU0aEc3NDFqcmc1R0xaS1pkSUtCQmlPX1I0Z0hYSHFkZTJLYjBaNnlQalg0UjdZcnY2TjlaclhpeUdsX0JBOGFmekY5YUlMOXFFcjZweDhfLXFVWFJxakxtZjRQY1hYdS1mWTRYQXdI?oc=5)
-
----
-
-### [الصحة العامة تعلن عن ندوة حول المراحل الصامتة لداء السكري من النوع الأول](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VaXBOR1ZFNU5PcjMtN0VuNUdiMS1qMVNCZHVMUXBrSDZqaG54QV9DWEZoOGctMW11d09kNWlyVVNtM2xZ?oc=5)
-
-2026-12-01 <span class="news-indication-tag">السكري</span> <span class="news-indication-tag">السكري من النوع الأول</span>
-
-<span class="news-basis">الصلة: “السكري من النوع الأول” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE5VaXBOR1ZFNU5PcjMtN0VuNUdiMS1qMVNCZHVMUXBrSDZqaG54QV9DWEZoOGctMW11d09kNWlyVVNtM2xZ?oc=5)
 
 ---
 

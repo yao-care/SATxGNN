@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن ارتفاع ضغط الدم (hypertension)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن ارتفاع ضغط الدم (hypertension). 12 خبرًا، 14 من الأدوية ذات الصلة."
+description: "أخبار صحية عن ارتفاع ضغط الدم (hypertension). 13 خبرًا، 14 من الأدوية ذات الصلة."
 permalink: /news/hypertension/
 last_modified_at: 2026-12-31
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ ارتفاع ضغط الدم (hypertension)؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>ارتفاع ضغط الدم (hypertension)</strong> و14 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>ارتفاع ضغط الدم (hypertension)</strong> و14 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,15 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (13)
+
+### [ارتفاع ضغط الدم لدى الشباب: احذر من اضطرابات الغدد الصماء كسبب محتمل.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd25naWJldGdmZFFxRDEycFBnaVNxaDB3QjdXZkozbVR1Y1h6NzR1dl9jR3R0QXB1RW9JRW5yc3RkeDV4aGM0dTduQ01tS0NoWDFKTGRSRzlEZkI5VXZZVnZEMnN4MTUzajROUE5QREt6NkwzcTctRnlqRVFKdTJjeVA2dUhxVFZ1dHVQX3dobC1QMDdxOHFTcA?oc=5)
+
+2026-12-31
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd25naWJldGdmZFFxRDEycFBnaVNxaDB3QjdXZkozbVR1Y1h6NzR1dl9jR3R0QXB1RW9JRW5yc3RkeDV4aGM0dTduQ01tS0NoWDFKTGRSRzlEZkI5VXZZVnZEMnN4MTUzajROUE5QREt6NkwzcTctRnlqRVFKdTJjeVA2dUhxVFZ1dHVQX3dobC1QMDdxOHFTcA?oc=5)
+
+---
 
 ### [مختص في أمراض القلب: علاج ارتفاع ضغط الدم لدى مرضى الزهايمر يستوجب الحذر من التداخلات الدوائية والانخفاض المفرط للضغط](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
 

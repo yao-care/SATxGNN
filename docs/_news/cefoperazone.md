@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cefoperazone؟">
-يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Cefoperazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>Cefoperazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/cefoperazone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (21)
+## أخبار ذات صلة (22)
+
+### [الوقاية من خطر التهاب السحايا بالمكورات السحائية من خلال الدفاع المناعي النشط.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNenBwTDJNLV9GV1FwcmpycnFvVUd0d0YxMllyeGU0OHREc1ktY3pucVA4NEtJbjkxeVhUYU5Gcm43TThyNnlFejlwOUVobFVpcVY3cS1YMXNzOXRWVXF0ZWJkbThGRXR1dXlnaFdSTDQwZy1sTHVpclJOeXFIRG9waUJvTS1Gcnh1RDNFYUFOVENLdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">التهاب السحايا بالمكورات السحائية</span>
+
+<span class="news-basis">الصلة: “التهاب السحايا بالمكورات السحائية” → داعي الاستعمال المتوقع «meningococcal infection» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNenBwTDJNLV9GV1FwcmpycnFvVUd0d0YxMllyeGU0OHREc1ktY3pucVA4NEtJbjkxeVhUYU5Gcm43TThyNnlFejlwOUVobFVpcVY3cS1YMXNzOXRWVXF0ZWJkbThGRXR1dXlnaFdSTDQwZy1sTHVpclJOeXFIRG9waUJvTS1Gcnh1RDNFYUFOVENLdw?oc=5)
+
+---
 
 ### [ظن الرجل أن مرض النقرس قد عاوده، لكنه صُدم عندما اكتشف أنه مصاب بسرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmxSU2NTU280bHpnUVFRa2lxQ2o0bnhIWXdBVDUzeC1Xc2E5eDZ2c3VhYldMQWd6NVAzdW80ODliVE8zRHdaS0o1NG9oem0ybHVGT1IxX2pGNmR4SlREY2xBa1VXOHNld3BxYjZRNjVNZGFobjFjeFJUWWZTZW5xYVNLVDhTcU9fS0lXMnN4T19pY0d3T0ZFeDFsN1l5TzQ?oc=5)
 

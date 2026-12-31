@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)"
+title: "أخبار عن تشتت الانتباه (attention deficit-hyperactivity disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder). 18 خبرًا، 18 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تشتت الانتباه (attention deficit-hyperactivity disorder). 20 خبرًا، 18 من الأدوية ذات الصلة."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-31
 ---
 
-# أخبار عن اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)
+# أخبار عن تشتت الانتباه (attention deficit-hyperactivity disorder)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)</strong> و18 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ تشتت الانتباه (attention deficit-hyperactivity disorder)؟">
+يوجد حاليًا <strong>20 خبرًا</strong> عن <strong>تشتت الانتباه (attention deficit-hyperactivity disorder)</strong> و18 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «اضطراب فرط الحركة وتشتت الانتباه» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «تشتت الانتباه» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -53,11 +53,27 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (20)
+
+### [تشتت الانتباه ليس تهمة.. وفرط الحركة ليس سوء تربية.. اقتراح برلماني لنائبة إسكندرية - بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5kM2M2NFlvUlc1dU90SmxyWTJoZ25wTU1jT21PcWZtZ0xxVEQtcGdBVEE0VkRtaTB0dlVyNm5lUEs?oc=5)
+
+2026-12-30
+
+المصدر: [بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5kM2M2NFlvUlc1dU90SmxyWTJoZ25wTU1jT21PcWZtZ0xxVEQtcGdBVEE0VkRtaTB0dlVyNm5lUEs?oc=5)
+
+---
+
+### [دراسة تكشف وجود نمطين مختلفين في أدمغة الأطفال المصابين باضطراب فرط الحركة ونقص الانتباه - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIbnFKdWQyYWJ3WWVSVG5GbzZ1R3NCQTE1dDQ3R2VnV3Y4M29KZUlyVzF2VXEyUlNKT0o4Yk5DV0NReF9Hdmc?oc=5)
+
+2026-12-30
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIbnFKdWQyYWJ3WWVSVG5GbzZ1R3NCQTE1dDQ3R2VnV3Y4M29KZUlyVzF2VXEyUlNKT0o4Yk5DV0NReF9Hdmc?oc=5)
+
+---
 
 ### [اضطراب فرط الحركة وتشتت الانتباه قد يرفع خطر الإصابة بالخرف - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
 
-2026-12-24
+2026-12-30
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
 

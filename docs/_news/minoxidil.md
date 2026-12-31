@@ -44,6 +44,16 @@ last_modified_at: 2026-12-31
 
 ## أخبار ذات صلة (50)
 
+### [ارتفاع ضغط الدم لدى الشباب: احذر من اضطرابات الغدد الصماء كسبب محتمل.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd25naWJldGdmZFFxRDEycFBnaVNxaDB3QjdXZkozbVR1Y1h6NzR1dl9jR3R0QXB1RW9JRW5yc3RkeDV4aGM0dTduQ01tS0NoWDFKTGRSRzlEZkI5VXZZVnZEMnN4MTUzajROUE5QREt6NkwzcTctRnlqRVFKdTJjeVA2dUhxVFZ1dHVQX3dobC1QMDdxOHFTcA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd25naWJldGdmZFFxRDEycFBnaVNxaDB3QjdXZkozbVR1Y1h6NzR1dl9jR3R0QXB1RW9JRW5yc3RkeDV4aGM0dTduQ01tS0NoWDFKTGRSRzlEZkI5VXZZVnZEMnN4MTUzajROUE5QREt6NkwzcTctRnlqRVFKdTJjeVA2dUhxVFZ1dHVQX3dobC1QMDdxOHFTcA?oc=5)
+
+---
+
 ### [مختص في أمراض القلب: علاج ارتفاع ضغط الدم لدى مرضى الزهايمر يستوجب الحذر من التداخلات الدوائية والانخفاض المفرط للضغط](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ارتفاع ضغط الدم</span> <span class="news-indication-tag">أمراض القلب</span> <span class="news-indication-tag">الزهايمر</span>
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الراي](https://news.google.com/rss/articles/CBMijgRBVV95cUxOTzRwbDhlVzBWTlNyNFJCdVZIR2FKSEdpaGZlY0UwVW9FYTRZUElZdnpFMzNXcEk0SndDUVRRMjlvdFdTTXBBZFZXZkFWeExxZEpHUXBSX3llVGdfMUpvUWctSlkxSGF2MXhZcFBIYTVTMFM3RDgzQzZ4QjNLNThvNF81RklDaEFXSjhINUw3Z2hDZ2V4aExKajNSRVRIcWVtMElvcWxBZFI3TURUTlYteVR1OXBNbkxNS3loUzdndTktX1J2UXByVWVqNF9wajRvTzdKTzBrQWt1SERNQkJDbFhWczc2Vy1rZEwxajhXYzJxRW5wVEdfbXpkZ3hzZmkyZEZ6MnhRRnFYbkRjc09mcG9WNm55RFFuZjZBeV9OWGptNHFDWlRrcXBDZU0wZGx2OUJvQjlfQTZadlNrcmF0Y2RIQnVDazRsTDNVbFN5OGoxYmoyYW9HUzVjSjk1Vi1Gc2U1eWYzWTEtYVNzTUxGUG9MMlJlNEhkdV85eW9fcWw4NXl1UWEtek1hbllmODlCc25KSWtBLXR1VXlnYmg1aUREVm0xQ3JWZjVJLUV0X1Y1ckhBNWpyRXNXX3FpQTd2VU5sN29TMk9QTEU0UUdlRXRUSmUwbVdWU2tQUXZOWGVNRG9wazh3NElJWTY3UDRNeUFmcklpQmQ1V3p5d2QzV3dZLUdZT1lOeElNSWtR0gFaQVVfeXFMTzdwOV90LXJKUFVTUExodnRMdnBkOHR4TmJBZFg2VU1xS0J1OVZxZHNxVkphZEV1S2FLWUJtaVlERlVxOXFlUXRZTWQyVUZUaUtlbWZyV3RtOUFR?oc=5)
-
----
-
-### [هل اقترب علاج الصلع؟ حبة دواء جديدة تحقق نتائج واعدة - زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVlQ4OEJRSXgwS241UTBfUXdVUDJueWI5VlhJNEJfOWJfTkNWc3dFelNYMVdaS2pHa05SWGptd2JZQ3pZMlZhN0Z6NzNHZTMyX3p6VFJZd1JRaXZ5N0NpRmFibU11dWNV?oc=5)
-
-2026-12-14 <span class="news-indication-tag">الصلع</span>
-
-<span class="news-basis">الصلة: “الصلع” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9aVlQ4OEJRSXgwS241UTBfUXdVUDJueWI5VlhJNEJfOWJfTkNWc3dFelNYMVdaS2pHa05SWGptd2JZQ3pZMlZhN0Z6NzNHZTMyX3p6VFJZd1JRaXZ5N0NpRmFibU11dWNV?oc=5)
 
 ---
 

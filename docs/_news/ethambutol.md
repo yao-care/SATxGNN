@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Ethambutol؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Ethambutol</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Ethambutol</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/ethambutol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [الوقاية من خطر التهاب السحايا بالمكورات السحائية من خلال الدفاع المناعي النشط.](https://news.google.com/rss/articles/CBMikgFBVV95cUxNenBwTDJNLV9GV1FwcmpycnFvVUd0d0YxMllyeGU0OHREc1ktY3pucVA4NEtJbjkxeVhUYU5Gcm43TThyNnlFejlwOUVobFVpcVY3cS1YMXNzOXRWVXF0ZWJkbThGRXR1dXlnaFdSTDQwZy1sTHVpclJOeXFIRG9waUJvTS1Gcnh1RDNFYUFOVENLdw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">التهاب السحايا بالمكورات السحائية</span>
+
+<span class="news-basis">الصلة: “التهاب السحايا بالمكورات السحائية” → داعي الاستعمال المتوقع «meningococcal infection» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxNenBwTDJNLV9GV1FwcmpycnFvVUd0d0YxMllyeGU0OHREc1ktY3pucVA4NEtJbjkxeVhUYU5Gcm43TThyNnlFejlwOUVobFVpcVY3cS1YMXNzOXRWVXF0ZWJkbThGRXR1dXlnaFdSTDQwZy1sTHVpclJOeXFIRG9waUJvTS1Gcnh1RDNFYUFOVENLdw?oc=5)
+
+---
 
 ### [حج 1448 هـ.. «الصحة» تفتح مواعيد التطعيم وتشترط «الحمى الشوكية» - جهات الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE54dUtCcXd2UWNZTlFnZXNIanV4VnJkWG4xMGVhMHdkX1JmYzlFNmFyWkc5MTExb1lGNXl5cmJHVUx3aHZPTGg2MjQzSmxhckU1T2ZN?oc=5)
 

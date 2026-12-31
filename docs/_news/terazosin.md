@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Terazosin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/terazosin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Terazosin
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [ارتفاع ضغط الدم لدى الشباب: احذر من اضطرابات الغدد الصماء كسبب محتمل.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd25naWJldGdmZFFxRDEycFBnaVNxaDB3QjdXZkozbVR1Y1h6NzR1dl9jR3R0QXB1RW9JRW5yc3RkeDV4aGM0dTduQ01tS0NoWDFKTGRSRzlEZkI5VXZZVnZEMnN4MTUzajROUE5QREt6NkwzcTctRnlqRVFKdTJjeVA2dUhxVFZ1dHVQX3dobC1QMDdxOHFTcA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd25naWJldGdmZFFxRDEycFBnaVNxaDB3QjdXZkozbVR1Y1h6NzR1dl9jR3R0QXB1RW9JRW5yc3RkeDV4aGM0dTduQ01tS0NoWDFKTGRSRzlEZkI5VXZZVnZEMnN4MTUzajROUE5QREt6NkwzcTctRnlqRVFKdTJjeVA2dUhxVFZ1dHVQX3dobC1QMDdxOHFTcA?oc=5)
+
+---
 
 ### [مختص في أمراض القلب: علاج ارتفاع ضغط الدم لدى مرضى الزهايمر يستوجب الحذر من التداخلات الدوائية والانخفاض المفرط للضغط](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOeE51MXFVZ2hCVjhmYUt6bjNBWWExc2NfeDYyc0Nsb1NIZDBVMGh5YlNqQ05PSEdWM0NaVERhN01YNkRRVlhOV2swdDYyWldGaUR3VnlDZlpJNWotYjFEa2c1dXpiSjhxM3VpN2VtcTlGeHVDUHc5cXhRV3ZUS0FZSHhBMkFETndnVE1iNjFqY3JYU1U1aUJhY0hkeFZnT1kybS0wQkI4NGd3YVQ2RlU5bmZrR3BlT2JsdXAzRDN1YlpjaEVsWk9ENlZ4d1B1WUlRRTJxWU1BQ1dWYXJTOE1iYV85UjVGdlBwOTdKdmk0elhiSVQ4a2JCSWk1MzEyM0dobGNtZ2paaEd6Y04wd29DR1pEZmE0QVlRSmk1Tk5KNHZfY05JYXdITm5R?oc=5)
-
----
-
-### [167 أسرة يتيمة تقترب من بيت جديد: حجر الأساس لمشروع «الأسرة الشقيقة» في إسطنبول - نيو ترك بوست](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXllR1JMZkd3YS1LcEhfbVdqRDlRelJTdnBtZnhMS2VFcGJMX2R2VEttZVE2eUlJVU9RT2llZF95OEkwcWhvT3IxYk9EYmkwT1NpWUlvcFpsZUR0YUh2RkpJYWtlSFpzaXhMbXBlUzdBbXBnU0xuUnBSSTFhUjZadnJIV1NPMFktWXNLS19xemMyVy04TWktNnZsSlhHLS12MEZxMFJpakljcTJsOUZTbTYxQkZaYkpfd1E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXllR1JMZkd3YS1LcEhfbVdqRDlRelJTdnBtZnhMS2VFcGJMX2R2VEttZVE2eUlJVU9RT2llZF95OEkwcWhvT3IxYk9EYmkwT1NpWUlvcFpsZUR0YUh2RkpJYWtlSFpzaXhMbXBlUzdBbXBnU0xuUnBSSTFhUjZadnJIV1NPMFktWXNLS19xemMyVy04TWktNnZsSlhHLS12MEZxMFJpakljcTJsOUZTbTYxQkZaYkpfd1E?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Biotin. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/biotin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Biotin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Biotin؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Biotin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Biotin</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/biotin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [احذروا «عسر الهضم» ليلة رأس السنة.. قد يكون قلبكم!](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zZGlINk9ERXliLWhaQTVQQWhwQU9QZVh4ZzRPREhYSU9vS0s4ZFVqRTlSU0xpeXBYcVRFNE1xclAzQ2JaX1F1UkpUdk15RktkUDNGNzRaLUhNZG8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">عسر الهضم</span>
+
+<span class="news-basis">الصلة: “عسر الهضم” → داعي الاستعمال المتوقع «عسر الهضم (dyspepsia)» (L5)</span>
+
+المصدر: [Elaph](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zZGlINk9ERXliLWhaQTVQQWhwQU9QZVh4ZzRPREhYSU9vS0s4ZFVqRTlSU0xpeXBYcVRFNE1xclAzQ2JaX1F1UkpUdk15RktkUDNGNzRaLUhNZG8?oc=5)
+
+---
 
 ### [Vogenx تتقدم بطلب IND لتجربة mizagliflozin في علاج شلل المعدة](https://news.google.com/rss/articles/CBMicEFVX3lxTFBJS3NiUE9jT2JpenVQN0xBNmVFR2NkVW9XREt2WmRMN0lVVzY4QlllQ0pmTHJORlZsNU9Sc1ZZc2tWR05kS1E0UUZLUW9rYk9ncjVuMmg4MUE4QTZ0QUFsVUpnYXR2RTFDQllJVFZ4OXE?oc=5)
 

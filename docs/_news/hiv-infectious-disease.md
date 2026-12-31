@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية عن فيروس نقص المناعة البشرية (hiv infectious disease). 13 خبرًا، 41 من الأدوية ذات الصلة."
 permalink: /news/hiv-infectious-disease/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)
@@ -75,6 +75,14 @@ last_modified_at: 2026-12-26
 </div>
 
 ## أخبار ذات صلة (13)
+
+### [اكتشاف خلايا جديدة يختبئ فيها فيروس نقص المناعة البشرية - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQMl9sSXZndlFuaHJQTFpNQ3lYU0FNTG5GamlRMDllb3NlaFhoblhmdVE0VE5IMGNDc2RwNWJoekpfcWdWcFN6dEExV2Z4UWhuOXdpdGEzSVpjQjVxcVZoTGJCQmZiUWJFRWtaZHFOQjYzazRHbTh2R2pCTVgzaEh6d2ZQcWdlc0lqT0hkVkZaMEsxck1mcjBIUUw3akstUXc2ZkhnRl8wbjlIUDBpNi1xZURZQzVGZUdocDZFTXJ0TGhnSmMzOUQ2cGQzcHV6T2p5WjhTWmtuZnpteGtwQjR1MnNVcW5Dc2tzQUtjQ3ZmYUZCRkpESGhnRGo3VlQ4dlJuMGlycllyX1EydG90bE5yRzJJR3ZscnhCSERCOHRTTlVqV3NzUlVzVUczZk1CZnpnMU96d3g4MWpIUTAtY2x2VV9YNHl0M2ludmVXWFktZFI1VWhFSGNiejE5UFM1NGIwaDF5NDllX2VpQTFqdHlab3FtX0tNZ2JEbTQ5SkY5NDI0YlhSZ3NsanRvZkRMZ2NXZ2hicVlKSjFYY1hyUnJIVmpSOU1oOGhyZEpYdHBDWHRkMzNaOVNCWmpyRlJDU211dkRPZDJOaXhKSm9uY1Bzd0VTS2twWWs0WlpuNjV0c0E3aTl6?oc=5)
+
+2026-12-29
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQMl9sSXZndlFuaHJQTFpNQ3lYU0FNTG5GamlRMDllb3NlaFhoblhmdVE0VE5IMGNDc2RwNWJoekpfcWdWcFN6dEExV2Z4UWhuOXdpdGEzSVpjQjVxcVZoTGJCQmZiUWJFRWtaZHFOQjYzazRHbTh2R2pCTVgzaEh6d2ZQcWdlc0lqT0hkVkZaMEsxck1mcjBIUUw3akstUXc2ZkhnRl8wbjlIUDBpNi1xZURZQzVGZUdocDZFTXJ0TGhnSmMzOUQ2cGQzcHV6T2p5WjhTWmtuZnpteGtwQjR1MnNVcW5Dc2tzQUtjQ3ZmYUZCRkpESGhnRGo3VlQ4dlJuMGlycllyX1EydG90bE5yRzJJR3ZscnhCSERCOHRTTlVqV3NzUlVzVUczZk1CZnpnMU96d3g4MWpIUTAtY2x2VV9YNHl0M2ludmVXWFktZFI1VWhFSGNiejE5UFM1NGIwaDF5NDllX2VpQTFqdHlab3FtX0tNZ2JEbTQ5SkY5NDI0YlhSZ3NsanRvZkRMZ2NXZ2hicVlKSjFYY1hyUnJIVmpSOU1oOGhyZEpYdHBDWHRkMzNaOVNCWmpyRlJDU211dkRPZDJOaXhKSm9uY1Bzd0VTS2twWWs0WlpuNjV0c0E3aTl6?oc=5)
+
+---
 
 ### [الصحة العالمية: علاج فيروس نقص المناعة البشرية بات أسهل وأكثر يسرا - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1qXzJEVDZCTzdXQ2lNdDdOUENSX1dld0JSNU0tOXZJZF95ZW1EY19DakdQbThEcG1qOGx0TVBYVHB0UmNLWWFzM2ozbFZUd1phMG0wbmI0MUJybXMxQUs3ZlZLaDg?oc=5)
 
@@ -169,14 +177,6 @@ last_modified_at: 2026-12-26
 2026-12-02
 
 المصدر: [الأيام نيوز](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTDkzMEFRZFY0R3M4Y2RtR1BDRE9vZmZ0TmdYYmlWNm1oMmpwUG5wa1ZWc2tSR0RZZkVYa2xuZXFWSEFPUDU2NUNFWS02cy1VN0hhcW9RTUtnZnhKQ251VGNvb2JYcmhSWVRRYUR6RFZOWWVOUTBmNHg5b01nOGFQc0lMYWlkRzE1OXBEamZydnNhSXYwN0sxbVBuR2pUQXhVT3REdjVjMHlrUzAzYmdiMXVrdVVlODd2VGZuWDJJenA5SDc0akIyZ0tGWVNWOWNnWHhKNmxwVzR5V2NsTHZJRm14RmViQmx4SzRhV0hkajVjc0dpcFR6QkZ4eVV4V25sbmxyblotMEZUSzB2RVVkTGtFS1NFRjB1eVcxa2pNVUR0MGROTEJsV3NTRDRSLXdtVnpCNmh1c2pLdGVYTXlDMA?oc=5)
-
----
-
-### [اليوم العالمي للإيدز.. كيف ينتقل فيروس نقص المناعة البشرية؟.. حقائق طبية تصحح أشهر المفاهيم الخاطئة وتنهي الخوف من التعامل مع المصابين - البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzTFhCbFIwZlNOa2lkTFlaUllPbG12ejNyQmRxbVhpRUZhVVBub2F6YnVSd3NlTVhLXzFqWlAyUFk2bGlib3RlZWVoQU8?oc=5)
-
-2026-12-01
-
-المصدر: [البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzTFhCbFIwZlNOa2lkTFlaUllPbG12ejNyQmRxbVhpRUZhVVBub2F6YnVSd3NlTVhLXzFqWlAyUFk2bGlib3RlZWVoQU8?oc=5)
 
 ---
 

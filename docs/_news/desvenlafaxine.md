@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Desvenlafaxine. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/desvenlafaxine/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Desvenlafaxine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Desvenlafaxine؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Desvenlafaxine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Desvenlafaxine</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/desvenlafaxine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
+
+### [الاكتئاب بعد الأربعين... أسباب خفية قد لا تخطر على البال - الشرق الأوسط](https://news.google.com/rss/articles/CBMizgNBVV95cUxQa2lxbFRVZWgtZ1I3OXJtWENEaFFSYUk1X1YwT3JHaWdXbENYeGVsc3huVUNZTENZRXJheVBianhpTG93anlGdFk5ZVdrWWVSRmstMV9mVlI0SldCTWt2VUFRWVJPYXZFcTlxY3gxcXNtTFA0VHdBS2UzdkFZS2ZQaVl6Yy14NzlkLTEtV2RGQVFObjE2XzZ5SUxRbFBtUHJrZXFYcnR3MmsyM193OW9xRlJnQ0dFSXNGcUI2MnV6bVJqZ0llT1ZuUUpBNy1PZzdWN2p6RWE3ZUJ6Ni0wYzRwckNIOXhpaDlLQThVTzhrY045Q3VVODZzZW5CeUM3V0NxZXlNdGNFYlpkSkNmZlpOX2k1WW0zVmZKNzY3ZEh3OVNCMnh3TmRDWm5pSzFYTFc4Ul9QZy1xZTFOdEZ2N3pISWRGclBoT29UWGM5R2FjUVV3Q1R6V1EzMGRSVXVIa3FHOXpqSWluMVBLYXZlUUh3bXgyNS1RTUthaFV0Q3VpdkVqeVpPekt0cV9kT0JyVkNkdjh3eEE4a1ZXWEpUZXlTV2FTWlZhNnVuWGx0R2c3OEV5YXlVd1A1S0ZtSkRYTjZReXJyWlV1ZXQ4RjZjR3c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">الاكتئاب</span>
+
+<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMizgNBVV95cUxQa2lxbFRVZWgtZ1I3OXJtWENEaFFSYUk1X1YwT3JHaWdXbENYeGVsc3huVUNZTENZRXJheVBianhpTG93anlGdFk5ZVdrWWVSRmstMV9mVlI0SldCTWt2VUFRWVJPYXZFcTlxY3gxcXNtTFA0VHdBS2UzdkFZS2ZQaVl6Yy14NzlkLTEtV2RGQVFObjE2XzZ5SUxRbFBtUHJrZXFYcnR3MmsyM193OW9xRlJnQ0dFSXNGcUI2MnV6bVJqZ0llT1ZuUUpBNy1PZzdWN2p6RWE3ZUJ6Ni0wYzRwckNIOXhpaDlLQThVTzhrY045Q3VVODZzZW5CeUM3V0NxZXlNdGNFYlpkSkNmZlpOX2k1WW0zVmZKNzY3ZEh3OVNCMnh3TmRDWm5pSzFYTFc4Ul9QZy1xZTFOdEZ2N3pISWRGclBoT29UWGM5R2FjUVV3Q1R6V1EzMGRSVXVIa3FHOXpqSWluMVBLYXZlUUh3bXgyNS1RTUthaFV0Q3VpdkVqeVpPekt0cV9kT0JyVkNkdjh3eEE4a1ZXWEpUZXlTV2FTWlZhNnVuWGx0R2c3OEV5YXlVd1A1S0ZtSkRYTjZReXJyWlV1ZXQ4RjZjR3c?oc=5)
+
+---
 
 ### [هل جينات الاكتئاب ترتبط بأمراض القلب والسكري؟ - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1SDZ4VUdfcUJPcGttMjR6MksxdkFoNVdQcjVVZUV0NGZ0YW5NVHl2SE5xZjFMaUN6QWFpcmw0eUtTbkhTZlE?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن عسر الهضم (dyspepsia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن عسر الهضم (dyspepsia). 1 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن عسر الهضم (dyspepsia). 2 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/dyspepsia/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن عسر الهضم (dyspepsia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ عسر الهضم (dyspepsia)؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>عسر الهضم (dyspepsia)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>عسر الهضم (dyspepsia)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [احذروا «عسر الهضم» ليلة رأس السنة.. قد يكون قلبكم!](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zZGlINk9ERXliLWhaQTVQQWhwQU9QZVh4ZzRPREhYSU9vS0s4ZFVqRTlSU0xpeXBYcVRFNE1xclAzQ2JaX1F1UkpUdk15RktkUDNGNzRaLUhNZG8?oc=5)
+
+2026-12-29
+
+المصدر: [Elaph](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zZGlINk9ERXliLWhaQTVQQWhwQU9QZVh4ZzRPREhYSU9vS0s4ZFVqRTlSU0xpeXBYcVRFNE1xclAzQ2JaX1F1UkpUdk15RktkUDNGNzRaLUhNZG8?oc=5)
+
+---
 
 ### [Sante 2024 د. سعاده إبراهيم - عسر الهضم - MTV Lebanon](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OSWFYZlBjSHFxaVI3REhxdndaQW9nTG9IdkdzMnRQOEFSbTVYVWY0NU9TQWJZcnBHdkVHX1YxRW4xTkRHZnF2WVpDYkZyYTZ1cGlTSE1n?oc=5)
 

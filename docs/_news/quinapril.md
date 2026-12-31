@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Quinapril؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Quinapril</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Quinapril</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/quinapril/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (13)
+
+### [ارتفاع ضغط الدم لدى الشباب: احذر من اضطرابات الغدد الصماء كسبب محتمل.](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd25naWJldGdmZFFxRDEycFBnaVNxaDB3QjdXZkozbVR1Y1h6NzR1dl9jR3R0QXB1RW9JRW5yc3RkeDV4aGM0dTduQ01tS0NoWDFKTGRSRzlEZkI5VXZZVnZEMnN4MTUzajROUE5QREt6NkwzcTctRnlqRVFKdTJjeVA2dUhxVFZ1dHVQX3dobC1QMDdxOHFTcA?oc=5)
+
+2026-12-31 <span class="news-indication-tag">ارتفاع ضغط الدم</span>
+
+<span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxOd25naWJldGdmZFFxRDEycFBnaVNxaDB3QjdXZkozbVR1Y1h6NzR1dl9jR3R0QXB1RW9JRW5yc3RkeDV4aGM0dTduQ01tS0NoWDFKTGRSRzlEZkI5VXZZVnZEMnN4MTUzajROUE5QREt6NkwzcTctRnlqRVFKdTJjeVA2dUhxVFZ1dHVQX3dobC1QMDdxOHFTcA?oc=5)
+
+---
 
 ### [مختص في أمراض القلب: علاج ارتفاع ضغط الدم لدى مرضى الزهايمر يستوجب الحذر من التداخلات الدوائية والانخفاض المفرط للضغط](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
 

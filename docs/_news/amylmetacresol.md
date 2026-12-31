@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Amylmetacresol. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/amylmetacresol/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Amylmetacresol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Amylmetacresol؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Amylmetacresol</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Amylmetacresol</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/amylmetacresol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (18)
+
+### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hYVdfQ0g5QWdncXJJSHRWa0JuRDg1Mks3cmduUFNOQ0RXbWZhd0dDQ3BUNXVlT2NjUEhieUZ2VjEzbXQ4eHJpcDVlNmVsR0ttd01KendHYnU2clF2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hYVdfQ0g5QWdncXJJSHRWa0JuRDg1Mks3cmduUFNOQ0RXbWZhd0dDQ3BUNXVlT2NjUEhieUZ2VjEzbXQ4eHJpcDVlNmVsR0ttd01KendHYnU2clF2?oc=5)
+
+---
 
 ### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93cmN1MTlpYWdTeVMyNmZaV3ExZzRZWXI3T1RFcFJFX1Q3MTllMElSWDIweldhbDU5QWJ0WG5hMWE2bUxGMzlrUDhBVlNwNVdkbXpiZzZiS0c3aHlWNWc?oc=5)
 

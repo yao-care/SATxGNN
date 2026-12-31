@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cisatracurium. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/cisatracurium/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Cisatracurium
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-29
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hYVdfQ0g5QWdncXJJSHRWa0JuRDg1Mks3cmduUFNOQ0RXbWZhd0dDQ3BUNXVlT2NjUEhieUZ2VjEzbXQ4eHJpcDVlNmVsR0ttd01KendHYnU2clF2?oc=5)
+
+2026-12-28 <span class="news-indication-tag">القولون العصبي</span>
+
+<span class="news-basis">الصلة: “القولون العصبي” → داعي الاستعمال المتوقع «متلازمة القولون العصبي (irritable bowel syndrome)» (L5)</span>
+
+المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hYVdfQ0g5QWdncXJJSHRWa0JuRDg1Mks3cmduUFNOQ0RXbWZhd0dDQ3BUNXVlT2NjUEhieUZ2VjEzbXQ4eHJpcDVlNmVsR0ttd01KendHYnU2clF2?oc=5)
+
+---
 
 ### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTE93cmN1MTlpYWdTeVMyNmZaV3ExZzRZWXI3T1RFcFJFX1Q3MTllMElSWDIweldhbDU5QWJ0WG5hMWE2bUxGMzlrUDhBVlNwNVdkbXpiZzZiS0c3aHlWNWc?oc=5)
 
@@ -531,16 +541,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [الديار](https://news.google.com/rss/articles/CBMikgJBVV95cUxPRmEwUVJmdGl3RlpNVUtIVzlQQ29FclRpZk5sczdLNGY0YmFvMUFFa3NUTTN5RzlwRFV6cUtGampENV9hVFFMN1VVdEJpc2EtRjEyUThMb0M3Wkw4dGwya3pEaG4xb2xjQUIzcUNTZ3N4N2NIeEJEUmxaZEl5cld1V0R3eURiTndPcEtZMHpVNTVtUDZCc0R2dmhva0JpQnZqamdtME1zdElBVWl0c0U2TzZyVF9fZEtwOThBZlJEZk9kNnlod01EVndYYVFzbkw1WW56UzVVYVVzcUhKOTVxQWZITE9wVDRfb1FaMVg4NmdUaWdJcTNFX1Q3cnFBaFVzSndpclRrbXZUNEIzT0REenV3?oc=5)
-
----
-
-### [الحكومة الأردنية تؤكد اعتزازها بالعلاقات الأخوية التي تربط المملكة بالجمهورية العربية السورية الشقيقة - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMitAZBVV95cUxNUWxHbXVPQzNpeGgyWHlQejdOdVhJMmdVRlNmdEtWNHRDSjI5WGFPNmd5YXpRbVBtVnBxeHg1TkdYVU03Ny1JXzBUS1V0eDRPRGc5dkZWS2s5YldhZzZLZGxjYUV0VGZkc3YyajZ5LWd1UUVZWDc4R2swdW5oaWVvNXJtbUhMR0xQNW5odEdjVGJZMlR5cjhhVXdrZ0xPRVlTdm42RVNCb0pYU081Wm1ncUJCdjdzcVJhSG1WUjlXbGc5ZXBzdi1tLXpQSmRWNmRLNFZmOURlUGhpWjNPWjVJLVVLOXB1Q3JlVFkzLU8zeUhGbGtiYmhLdTBTbUVxVFZVdkN2X1BXOEp6a2tkOEFBQ2NxR2o2bkJsNWRUTWdrdldKZm95dTVlUmNqbmJ3SFlxMEljMUlHb0VES0pPRVpBN0tTUTNkOUlsejNfRVpMOVJhUUhDaGs4MU1ZQ0tKUFdmM0NnTUt3anhDNzNhU3UwNEg1ZUVZRGItTlBQN25PbllUeHJ6aTM4emMtd21RXzAtc1Bza1JqdEZCb1lyb3lJU19HMDZEb1FFZ2hXTnM5NWJNZUh5NGU1WlU4d3ctU1FMYWJiYUU5OURsVkRoLXItcjNHZUNtdm15ckluanQyV0NjU2VHZGhmRVF5YWwwWWN0THZ6WnJ0WV81aTl2NVVIS2NoT0k3cEpITHBxUVczY0tOTWpXN0tLY3BMMVJrUWNZaWFMdkVvZkdTbFFROUhnTmYzUzBjRlhfRkF2aTdqeGs5OEt5ZHVTeWxZYjlJR2kxVFdWcm1rSmJSazBXdUdrNlRfQnplbFZYdmtGNlRfaUh3TmtBdzFFdWpMRHMxcUhxTnQyRDE0V3duOUgxZDJ5dWtNQTVESVpHRGYxa0ozNm9Cd3l2d2k1TG0tdXNndlZ1blBNSU1OOVIwWnFKVEpUTkFUX1AySDlYckR6ZU5ydXc2Z2wzS1ZEZVBLM3JnR2xmU1VQMlpZYm5MWEJ5Z0tPNjhJeWVhaGJlaDh5Q3d5VnVCb3o4R05VcWp1QUhONmZxUndHcGpUV2tPX1FhQzF6Zm1wX1pQVHBBOW5XMzJnZDJMOUlp?oc=5)
-
-2026-12-06 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMitAZBVV95cUxNUWxHbXVPQzNpeGgyWHlQejdOdVhJMmdVRlNmdEtWNHRDSjI5WGFPNmd5YXpRbVBtVnBxeHg1TkdYVU03Ny1JXzBUS1V0eDRPRGc5dkZWS2s5YldhZzZLZGxjYUV0VGZkc3YyajZ5LWd1UUVZWDc4R2swdW5oaWVvNXJtbUhMR0xQNW5odEdjVGJZMlR5cjhhVXdrZ0xPRVlTdm42RVNCb0pYU081Wm1ncUJCdjdzcVJhSG1WUjlXbGc5ZXBzdi1tLXpQSmRWNmRLNFZmOURlUGhpWjNPWjVJLVVLOXB1Q3JlVFkzLU8zeUhGbGtiYmhLdTBTbUVxVFZVdkN2X1BXOEp6a2tkOEFBQ2NxR2o2bkJsNWRUTWdrdldKZm95dTVlUmNqbmJ3SFlxMEljMUlHb0VES0pPRVpBN0tTUTNkOUlsejNfRVpMOVJhUUhDaGs4MU1ZQ0tKUFdmM0NnTUt3anhDNzNhU3UwNEg1ZUVZRGItTlBQN25PbllUeHJ6aTM4emMtd21RXzAtc1Bza1JqdEZCb1lyb3lJU19HMDZEb1FFZ2hXTnM5NWJNZUh5NGU1WlU4d3ctU1FMYWJiYUU5OURsVkRoLXItcjNHZUNtdm15ckluanQyV0NjU2VHZGhmRVF5YWwwWWN0THZ6WnJ0WV81aTl2NVVIS2NoT0k3cEpITHBxUVczY0tOTWpXN0tLY3BMMVJrUWNZaWFMdkVvZkdTbFFROUhnTmYzUzBjRlhfRkF2aTdqeGs5OEt5ZHVTeWxZYjlJR2kxVFdWcm1rSmJSazBXdUdrNlRfQnplbFZYdmtGNlRfaUh3TmtBdzFFdWpMRHMxcUhxTnQyRDE0V3duOUgxZDJ5dWtNQTVESVpHRGYxa0ozNm9Cd3l2d2k1TG0tdXNndlZ1blBNSU1OOVIwWnFKVEpUTkFUX1AySDlYckR6ZU5ydXc2Z2wzS1ZEZVBLM3JnR2xmU1VQMlpZYm5MWEJ5Z0tPNjhJeWVhaGJlaDh5Q3d5VnVCb3o4R05VcWp1QUhONmZxUndHcGpUV2tPX1FhQzF6Zm1wX1pQVHBBOW5XMzJnZDJMOUlp?oc=5)
 
 ---
 

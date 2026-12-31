@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Domperidone. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/domperidone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Domperidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Domperidone؟">
-يوجد حاليًا <strong>1 خبرًا</strong> عن <strong>Domperidone</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Domperidone</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/domperidone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (1)
+## أخبار ذات صلة (2)
+
+### [احذروا «عسر الهضم» ليلة رأس السنة.. قد يكون قلبكم!](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zZGlINk9ERXliLWhaQTVQQWhwQU9QZVh4ZzRPREhYSU9vS0s4ZFVqRTlSU0xpeXBYcVRFNE1xclAzQ2JaX1F1UkpUdk15RktkUDNGNzRaLUhNZG8?oc=5)
+
+2026-12-29 <span class="news-indication-tag">عسر الهضم</span>
+
+<span class="news-basis">الصلة: “عسر الهضم” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Elaph](https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zZGlINk9ERXliLWhaQTVQQWhwQU9QZVh4ZzRPREhYSU9vS0s4ZFVqRTlSU0xpeXBYcVRFNE1xclAzQ2JaX1F1UkpUdk15RktkUDNGNzRaLUhNZG8?oc=5)
+
+---
 
 ### [Sante 2024 د. سعاده إبراهيم - عسر الهضم - MTV Lebanon](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OSWFYZlBjSHFxaVI3REhxdndaQW9nTG9IdkdzMnRQOEFSbTVYVWY0NU9TQWJZcnBHdkVHX1YxRW4xTkRHZnF2WVpDYkZyYTZ1cGlTSE1n?oc=5)
 

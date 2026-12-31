@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Paroxetine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/paroxetine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Paroxetine
@@ -34,6 +34,16 @@ last_modified_at: 2026-12-30
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [الاكتئاب بعد الأربعين... أسباب خفية قد لا تخطر على البال - الشرق الأوسط](https://news.google.com/rss/articles/CBMizgNBVV95cUxQa2lxbFRVZWgtZ1I3OXJtWENEaFFSYUk1X1YwT3JHaWdXbENYeGVsc3huVUNZTENZRXJheVBianhpTG93anlGdFk5ZVdrWWVSRmstMV9mVlI0SldCTWt2VUFRWVJPYXZFcTlxY3gxcXNtTFA0VHdBS2UzdkFZS2ZQaVl6Yy14NzlkLTEtV2RGQVFObjE2XzZ5SUxRbFBtUHJrZXFYcnR3MmsyM193OW9xRlJnQ0dFSXNGcUI2MnV6bVJqZ0llT1ZuUUpBNy1PZzdWN2p6RWE3ZUJ6Ni0wYzRwckNIOXhpaDlLQThVTzhrY045Q3VVODZzZW5CeUM3V0NxZXlNdGNFYlpkSkNmZlpOX2k1WW0zVmZKNzY3ZEh3OVNCMnh3TmRDWm5pSzFYTFc4Ul9QZy1xZTFOdEZ2N3pISWRGclBoT29UWGM5R2FjUVV3Q1R6V1EzMGRSVXVIa3FHOXpqSWluMVBLYXZlUUh3bXgyNS1RTUthaFV0Q3VpdkVqeVpPekt0cV9kT0JyVkNkdjh3eEE4a1ZXWEpUZXlTV2FTWlZhNnVuWGx0R2c3OEV5YXlVd1A1S0ZtSkRYTjZReXJyWlV1ZXQ4RjZjR3c?oc=5)
+
+2026-12-30 <span class="news-indication-tag">الاكتئاب</span>
+
+<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMizgNBVV95cUxQa2lxbFRVZWgtZ1I3OXJtWENEaFFSYUk1X1YwT3JHaWdXbENYeGVsc3huVUNZTENZRXJheVBianhpTG93anlGdFk5ZVdrWWVSRmstMV9mVlI0SldCTWt2VUFRWVJPYXZFcTlxY3gxcXNtTFA0VHdBS2UzdkFZS2ZQaVl6Yy14NzlkLTEtV2RGQVFObjE2XzZ5SUxRbFBtUHJrZXFYcnR3MmsyM193OW9xRlJnQ0dFSXNGcUI2MnV6bVJqZ0llT1ZuUUpBNy1PZzdWN2p6RWE3ZUJ6Ni0wYzRwckNIOXhpaDlLQThVTzhrY045Q3VVODZzZW5CeUM3V0NxZXlNdGNFYlpkSkNmZlpOX2k1WW0zVmZKNzY3ZEh3OVNCMnh3TmRDWm5pSzFYTFc4Ul9QZy1xZTFOdEZ2N3pISWRGclBoT29UWGM5R2FjUVV3Q1R6V1EzMGRSVXVIa3FHOXpqSWluMVBLYXZlUUh3bXgyNS1RTUthaFV0Q3VpdkVqeVpPekt0cV9kT0JyVkNkdjh3eEE4a1ZXWEpUZXlTV2FTWlZhNnVuWGx0R2c3OEV5YXlVd1A1S0ZtSkRYTjZReXJyWlV1ZXQ4RjZjR3c?oc=5)
+
+---
 
 ### [هل جينات الاكتئاب ترتبط بأمراض القلب والسكري؟ - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFA1SDZ4VUdfcUJPcGttMjR6MksxdkFoNVdQcjVVZUV0NGZ0YW5NVHl2SE5xZjFMaUN6QWFpcmw0eUtTbkhTZlE?oc=5)
 
@@ -522,16 +532,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Elsport](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQdFpNQ1hqOTZPbnJoTlBVb3pGT1dYR1VnMnJjQzAtaFdnMFdGYm94bXI4ZDlER0VjTmxaalRzR1diRG5EUzUzSENLVWM4b0JnQVdMbmdDUEJjZ0h0aVItVGtPNjFQSk1rMl9FSm8yNExoaE5nRlZmNGU3d2lBeHFFSEFHNnhMSVc4S3hQUWlUMjFhdHZjVlpoUkpmdnZ5NUFmMnYtaExhYXNzZUV5SzlDVnBTa0RtSzhLdndDSzdNWExIWHlTZ2FhUlloYVJqVXFzTDlUZzAwOFoycHZHbnFnVGptZU5xeTFJNC1DaG1COGZ0ZDZLMVU3c3M3Q19nWHhWeW00UFhpQjg1SVo3blpqeXpyRFh2eWQ3Wk9pUGRIaUhCUDMzUGhnY3oxSE9GQmxCX2ZiaG5ZMW5NWWN3clJSYlRJallqUDY0aHF1RGU5UW83STFCeEtSMTRSTEhaSkRiMmpiQTdOTF9HNHNnNFhWeVdaYUdldw?oc=5)
-
----
-
-### [غريب آبادي: تصريح المفوض السامي لحقوق الإنسان بشأن إيران مضلل ويثير القلق - وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZ182TDkxbXZCd1JiWGVTWWhOZmxPeFJOemJ5RlBSN2cwSHlGQnRvT3Q2bEt0NWJ2MzZfQlBsbWNLaG1JN2J2Q002QlBVNTg?oc=5)
-
-2026-12-09 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [وكالة سبأ](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZ182TDkxbXZCd1JiWGVTWWhOZmxPeFJOemJ5RlBSN2cwSHlGQnRvT3Q2bEt0NWJ2MzZfQlBsbWNLaG1JN2J2Q002QlBVNTg?oc=5)
 
 ---
 
