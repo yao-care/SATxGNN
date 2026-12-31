@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الملاريا (malaria)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الملاريا (malaria). 32 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الملاريا (malaria). 31 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/malaria/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن الملاريا (malaria)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الملاريا (malaria)؟">
-يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>الملاريا (malaria)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>الملاريا (malaria)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## أخبار ذات صلة (32)
+## أخبار ذات صلة (31)
 
 ### [بعد عودته من أنغولا بعد أربع سنوات، أصيب الشاب بمرض الملاريا الحاد، حيث وصلت مستويات الطفيليات إلى ما يقرب من 100000/مم³ من الدم.](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmRSbkN2ellWcGlpV1BHOTFhd01jQ0sxLW55cmpSN3UyWUVwb1BOYTEyb2Z0UXN4Y0dhcU8wbjlHbzc1MFY2QnNqWDZ0U3EwajZfeUdJOUhndm5ScVJjek5ON213ZEtyWG9BdjhrcjNqanIxYzQxX1dQbDUxUE5lRGw2WFZiTkZLMmZrQUwzV00wOFFEZ0w3UjVIeWRkdktRcTI4QnluaHlfSVdtajhha1ZhdjR6LTdIRFZ3OThn?oc=5)
 
@@ -285,14 +285,6 @@ last_modified_at: 2026-12-30
 2026-12-02
 
 المصدر: [تحت المجهر](https://news.google.com/rss/articles/CBMinAVBVV95cUxQdHF3OFJEZjdDRGN4ekhibDVsenhNeTJzRDBXQkFZTEtLZ1VCd2x3cFpwZDM5MzRXZl9WNHhOd0xfNjBZRXZWREJYLXdYd01MaG1lX2JLN2NHeVFwbXVKNjliUWxUYmZxTW1BcWJ2VE1TZl9tR0F4SnduaHhFbEpBRlMyTDAtSUhYYWo1ejBPR3lrVjN6U01XTVpxNWZaN3hjdXp5RjBKbW5EeWtDSWNaZnFSZDNrT0dQUFE4Z0ZfR3I5dXloczBjVFBsckhURUFXUzE3cm9VOFNnM0RYOFY4cjY3c2NnV05xOWJ0S2ktVzFDa3lJNVg4cXl0NnpRUXd5OGV0aUQ1QWtnYmxZMnI1Z2hVaTd5QjRUYnVPNHdEU1dTdzhDMkNzWEItRFktZFRuajMtY2M2eF9NSm9Ma3hTMEdmNzlwNm5PVEV0OVcyV0lfSFlLTmdDVVdpVmNlRDJ6X1pYTkhrQUdnTThOdndhNDZ2aXpuYllzQ3dmVU9IUVdPR1p2VkQxZjJPV3QzaUhCdHgtUkJRVV96MUl0STVzVDA5TnRXUzhXVHVfXy11ZDM4MUdURTBGLVJVOTlkZVVlTy1CU2pPYllyZ2h3QnlYeEJncVdyOTRhZkRjdTgxMlQ5RmJ5WVkydGVBcTljMG5ObTItTzVReHBmaDg0NWI0ZUctbHdtbmRxSjFxUWp3NDMyN3E5MHNNQVZyWDNxd0lkQ2dxdGpxWEtFN19IZHJFeWtaXzY2dEFmcDZ0Njh6NzFuajU4dzF3SXU1TWw1QmpkeFBNZmVIMkhKTldzRjdudzB1eHFxSGstMEJWcHZFMXRVTkJ3QUJDZnowdDFna1BvY0ZTdWFYSF9oWEdPS1dkX1FmWWlmOERYRlBXaw?oc=5)
-
----
-
-### [مجتمع مدني - البرنامج الوطني لمكافحة الملاريا يطلق حملة واسعة لحماية مليون نازح بتوزيع نصف مليون ناموسية مشبعة بالمبيد - عدن تايم](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UMFFzUDlDaUw3RkllOUZEam5xazZLSTZIZFNIR1REd0hnbk84U3ZqQnpoaUx3eHpPZUtZT2FBd3ExT3Q5UFZTZi1UTQ?oc=5)
-
-2026-12-01
-
-المصدر: [عدن تايم](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1UMFFzUDlDaUw3RkllOUZEam5xazZLSTZIZFNIR1REd0hnbk84U3ZqQnpoaUx3eHpPZUtZT2FBd3ExT3Q5UFZTZi1UTQ?oc=5)
 
 ---
 

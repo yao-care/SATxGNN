@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن انقطاع الطمث (amenorrhea)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن انقطاع الطمث (amenorrhea). 12 خبرًا، 18 من الأدوية ذات الصلة."
+description: "أخبار صحية عن انقطاع الطمث (amenorrhea). 13 خبرًا، 18 من الأدوية ذات الصلة."
 permalink: /news/amenorrhea/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن انقطاع الطمث (amenorrhea)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ انقطاع الطمث (amenorrhea)؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>انقطاع الطمث (amenorrhea)</strong> و18 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>انقطاع الطمث (amenorrhea)</strong> و18 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (13)
+
+### [تسارع مقاومة الأنسولين خلال انقطاع الطمث](https://news.google.com/rss/articles/CBMizwJBVV95cUxOZUwyYU85SEVMYjZ5VXBvc0tVVGd0SmV6TURTNzBJTDd0Rm9iV1JSNWhqSExBVldnN29vSWtYVV9abUF3ZjRkUm9FOVVOQy02Sld3TGVRb1dNQmpsbmFsYXExeUxEcmxIazZWUnlmbEhqX1NwVmhaRlo3MGYtUmtPNnk4eFE2bTJPWTE3WUhWLTBZX19rZ0l4OFhfQW9DNjVqLXVaOXRfTV9Eem1iWVNZYzZsY1lqWWxTX3R5UUFINTRzdDcxS2JpSkMtUUZNRERRc3hPblhHWjVtV2NkdFNQRWxuSUtrNFVGNDg4anJRc2phVHJfZG8ta1hoT3RfRkdiRG5NU0cyalVJR25yY1ZBZ1pPUjlXbHcwbnlhem9vbXlBSFZqc3VPbkk3cGZ5a3pkMkZyUG9EMkJENGU2OWltZ01TS2tHTDdWSGZVR1ZxYw?oc=5)
+
+2026-12-31
+
+المصدر: [ida2at.org](https://news.google.com/rss/articles/CBMizwJBVV95cUxOZUwyYU85SEVMYjZ5VXBvc0tVVGd0SmV6TURTNzBJTDd0Rm9iV1JSNWhqSExBVldnN29vSWtYVV9abUF3ZjRkUm9FOVVOQy02Sld3TGVRb1dNQmpsbmFsYXExeUxEcmxIazZWUnlmbEhqX1NwVmhaRlo3MGYtUmtPNnk4eFE2bTJPWTE3WUhWLTBZX19rZ0l4OFhfQW9DNjVqLXVaOXRfTV9Eem1iWVNZYzZsY1lqWWxTX3R5UUFINTRzdDcxS2JpSkMtUUZNRERRc3hPblhHWjVtV2NkdFNQRWxuSUtrNFVGNDg4anJRc2phVHJfZG8ta1hoT3RfRkdiRG5NU0cyalVJR25yY1ZBZ1pPUjlXbHcwbnlhem9vbXlBSFZqc3VPbkk3cGZ5a3pkMkZyUG9EMkJENGU2OWltZ01TS2tHTDdWSGZVR1ZxYw?oc=5)
+
+---
 
 ### [تحذير طبي للنساء.. انقطاع الطمث قد يزيد مخاطر الإصابة بأمراض القلب - جـريـدة الوطن](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YYnpxQkhLdE1POXNLZWNUVUlXbWFlX3JIUnl0VW9XN2dLZW12NnlVdnBERG1ybzlwMzBfUFVYd01tcDRsY1MxUGxWOEYxRUJWb1Y2QVh0TFdMTVhteDNNbFEwT3ItUjBlSzE4MUJDdU1nUDVZbXRzNFh1dTY?oc=5)
 

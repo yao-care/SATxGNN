@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Calcitriol. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/calcitriol/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Calcitriol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Calcitriol؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Calcitriol</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Calcitriol</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-20
 <p><a href="{{ '/drugs/calcitriol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (2)
 
 ### [طرق علاج نقص فيتامين د - صدى البلد](https://news.google.com/rss/articles/CBMiWkFVX3lxTE44eVprVUlHNFBRdmMwV0NqTWVXUjdSV1JjMlA4Q2VWeFhxbUhDMW03OE1NRFVGOVhXMENzUkxGckw1enJZVGhqTFFlTG1RSjVkQW80Y25LZXVaQQ?oc=5)
 
@@ -56,16 +56,6 @@ last_modified_at: 2026-12-20
 <span class="news-basis">الصلة: “نقص فيتامين د” → داعي الاستعمال المتوقع «obsolete vitamin D deficiency» (L5)</span>
 
 المصدر: [الوقائع الإخبارية](https://news.google.com/rss/articles/CBMiS0FVX3lxTFBqZG9CU0ZuTzdrTjh2dVlNLTZWMkYzVmlZSVB5LVBPeDJsc0pOZXFrSk84VEhzSUNkZElBRmxGU1lCRDQzZTk4ejlSQQ?oc=5)
-
----
-
-### [دراسة: نقص فيتامين د يقلل مدة النوم - المنتصف نت](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aNlVZaGs0SnRVaVBvYlR3QnppWXloVXJ4XzVNRHYzVF9ZSjRveUdKcV9Iek93VnI4ODBwUWNnMVRZSDVKXzZNS3REV2JJcFZLUWFUTg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">نقص فيتامين د</span>
-
-<span class="news-basis">الصلة: “نقص فيتامين د” → داعي الاستعمال المتوقع «obsolete vitamin D deficiency» (L5)</span>
-
-المصدر: [المنتصف نت](https://news.google.com/rss/articles/CBMiVEFVX3lxTE1aNlVZaGs0SnRVaVBvYlR3QnppWXloVXJ4XzVNRHYzVF9ZSjRveUdKcV9Iek93VnI4ODBwUWNnMVRZSDVKXzZNS3REV2JJcFZLUWFUTg?oc=5)
 
 ---
 

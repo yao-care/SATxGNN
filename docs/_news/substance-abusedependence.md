@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن تعاطي المخدرات (substance abuse/dependence)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تعاطي المخدرات (substance abuse/dependence). 14 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تعاطي المخدرات (substance abuse/dependence). 16 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن تعاطي المخدرات (substance abuse/dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ تعاطي المخدرات (substance abuse/dependence)؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>تعاطي المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>تعاطي المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (16)
+
+### [منع الانتكاس في تعاطي المخدرات: نهجان، مساران بعد العودة إلى المنزل.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzlVaEVHUWdyYkdud0xtdDJzM1ljOHZSRzJLNkU1VWd5T2JxSzVmSDczRGRsS2hCTTcwVVBldWVPQUg5ZXBBR2tXdnhuWTRaX3p1SE5mblpTcWk1MjV3ZFFsV2pzYmxDamtWQ1ZSa1hQM2FKampjXy1Jb3VHbnVleXBLRmNVWlEwN2l4VkpzQXpobjg2SzR2UFVR?oc=5)
+
+2026-12-31
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzlVaEVHUWdyYkdud0xtdDJzM1ljOHZSRzJLNkU1VWd5T2JxSzVmSDczRGRsS2hCTTcwVVBldWVPQUg5ZXBBR2tXdnhuWTRaX3p1SE5mblpTcWk1MjV3ZFFsV2pzYmxDamtWQ1ZSa1hQM2FKampjXy1Jb3VHbnVleXBLRmNVWlEwN2l4VkpzQXpobjg2SzR2UFVR?oc=5)
+
+---
+
+### [مركز العزيمة بالزقازيق يحتفل بتعافي 100 شخص من إدمان المخدرات](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Ddk03SFFSTWdSMVQtaDc4a1A0QktENXhWX211eXFIXzFZVTR2Z2xJTnRBUzc2YmdHX0Z5clJKcUJuWVRT?oc=5)
+
+2026-12-31
+
+المصدر: [www.youlyou.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Ddk03SFFSTWdSMVQtaDc4a1A0QktENXhWX211eXFIXzFZVTR2Z2xJTnRBUzc2YmdHX0Z5clJKcUJuWVRT?oc=5)
+
+---
 
 ### [ضبط شخص وسيدة بتهمة تعاطي المخدرات وحيازة فرد خرطوش في الجيزة - بوابة الشروق](https://news.google.com/rss/articles/CBMipwFBVV95cUxNUEU4djUxT1VhbmtMZmFaRngzaTlLRXZYWjFUNENDRU5BZ1plYTV3N2xNUWdvMHYxMUl3aGRZemxSdklPUHZrNm5rUlRlOHFYaW9TWEx0R0dRN0RERzlQdF9tclUwX0xyVGJlVE5BRVRzNFhpbExTMFV5eTEzNXl2N3dDZDJDLWdueW5NSUNHMVh4MHE3SjRGd1JSU2R4NlREQ1YxdU56TQ?oc=5)
 

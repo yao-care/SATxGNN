@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Hyaluronidase. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/hyaluronidase/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Hyaluronidase
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hyaluronidase؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Hyaluronidase</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Hyaluronidase</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/hyaluronidase/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
+
+### [تسارع مقاومة الأنسولين خلال انقطاع الطمث](https://news.google.com/rss/articles/CBMizwJBVV95cUxOZUwyYU85SEVMYjZ5VXBvc0tVVGd0SmV6TURTNzBJTDd0Rm9iV1JSNWhqSExBVldnN29vSWtYVV9abUF3ZjRkUm9FOVVOQy02Sld3TGVRb1dNQmpsbmFsYXExeUxEcmxIazZWUnlmbEhqX1NwVmhaRlo3MGYtUmtPNnk4eFE2bTJPWTE3WUhWLTBZX19rZ0l4OFhfQW9DNjVqLXVaOXRfTV9Eem1iWVNZYzZsY1lqWWxTX3R5UUFINTRzdDcxS2JpSkMtUUZNRERRc3hPblhHWjVtV2NkdFNQRWxuSUtrNFVGNDg4anJRc2phVHJfZG8ta1hoT3RfRkdiRG5NU0cyalVJR25yY1ZBZ1pPUjlXbHcwbnlhem9vbXlBSFZqc3VPbkk3cGZ5a3pkMkZyUG9EMkJENGU2OWltZ01TS2tHTDdWSGZVR1ZxYw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">انقطاع الطمث</span>
+
+<span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
+
+المصدر: [ida2at.org](https://news.google.com/rss/articles/CBMizwJBVV95cUxOZUwyYU85SEVMYjZ5VXBvc0tVVGd0SmV6TURTNzBJTDd0Rm9iV1JSNWhqSExBVldnN29vSWtYVV9abUF3ZjRkUm9FOVVOQy02Sld3TGVRb1dNQmpsbmFsYXExeUxEcmxIazZWUnlmbEhqX1NwVmhaRlo3MGYtUmtPNnk4eFE2bTJPWTE3WUhWLTBZX19rZ0l4OFhfQW9DNjVqLXVaOXRfTV9Eem1iWVNZYzZsY1lqWWxTX3R5UUFINTRzdDcxS2JpSkMtUUZNRERRc3hPblhHWjVtV2NkdFNQRWxuSUtrNFVGNDg4anJRc2phVHJfZG8ta1hoT3RfRkdiRG5NU0cyalVJR25yY1ZBZ1pPUjlXbHcwbnlhem9vbXlBSFZqc3VPbkk3cGZ5a3pkMkZyUG9EMkJENGU2OWltZ01TS2tHTDdWSGZVR1ZxYw?oc=5)
+
+---
 
 ### [تحذير طبي للنساء.. انقطاع الطمث قد يزيد مخاطر الإصابة بأمراض القلب - جـريـدة الوطن](https://news.google.com/rss/articles/CBMifEFVX3lxTE9YYnpxQkhLdE1POXNLZWNUVUlXbWFlX3JIUnl0VW9XN2dLZW12NnlVdnBERG1ybzlwMzBfUFVYd01tcDRsY1MxUGxWOEYxRUJWb1Y2QVh0TFdMTVhteDNNbFEwT3ItUjBlSzE4MUJDdU1nUDVZbXRzNFh1dTY?oc=5)
 

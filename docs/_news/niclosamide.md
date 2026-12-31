@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Niclosamide. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/niclosamide/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Niclosamide
@@ -44,6 +44,86 @@ last_modified_at: 2026-12-30
 
 ## أخبار ذات صلة (50)
 
+### [الوقاية من أمراض القلب وأهمية الكشف المبك - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi-wJBVV95cUxPMFdfbW1RcmUzUDFtb3YteUUxR2FvYXVNUmh3MFItbUhxYjJGXzVoUW84TWNxNzFOVVlOUHdCWi1QUjg0OUlXY1FjZlBfU3oyV00zZ2pKLWlDY08zWFdzR18wTVg5OS1hUWZXS0c5VEpXUGRfdkIyTlZvWHpkQVJVVEpGckhXc3MwUkotaUxIS3JSTVNDaXo0SVBoZDh5SmVkZmlMa1dRRFpETV9KOTlmbUl5aFVQMHd1cmFyYUV2ZHUtTWk0aWswZ3Mxclc1aUZtdDdNSm5nV0hrUHVDeTBYeTRMZjBlZGpZbXRpTFpUb1dLMmotZFV0dHdQeU9sd3FCRWwwdTdtQkpucHFlUktkTG9rNDZ2cDd1ZDQxM1h5SVNrdnA2QUp3ZnhJM2dFd1BmYi04RzBQcXZzUU1sMFNCT1UzQ1FLb0l0ZVZUZFAwN21TclE4Qy1veklnbzdvY0hQVkpBWDlkdWNIMV9IYndoVjBCQk1jZHQ5TmtV?oc=5)
+
+2026-12-31 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi-wJBVV95cUxPMFdfbW1RcmUzUDFtb3YteUUxR2FvYXVNUmh3MFItbUhxYjJGXzVoUW84TWNxNzFOVVlOUHdCWi1QUjg0OUlXY1FjZlBfU3oyV00zZ2pKLWlDY08zWFdzR18wTVg5OS1hUWZXS0c5VEpXUGRfdkIyTlZvWHpkQVJVVEpGckhXc3MwUkotaUxIS3JSTVNDaXo0SVBoZDh5SmVkZmlMa1dRRFpETV9KOTlmbUl5aFVQMHd1cmFyYUV2ZHUtTWk0aWswZ3Mxclc1aUZtdDdNSm5nV0hrUHVDeTBYeTRMZjBlZGpZbXRpTFpUb1dLMmotZFV0dHdQeU9sd3FCRWwwdTdtQkpucHFlUktkTG9rNDZ2cDd1ZDQxM1h5SVNrdnA2QUp3ZnhJM2dFd1BmYi04RzBQcXZzUU1sMFNCT1UzQ1FLb0l0ZVZUZFAwN21TclE4Qy1veklnbzdvY0hQVkpBWDlkdWNIMV9IYndoVjBCQk1jZHQ5TmtV?oc=5)
+
+---
+
+### [الأوقاف تنظم ندوة توعوية بعنوان «قلب سليم.. الوقاية من أمراض القلب» - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi9wJBVV95cUxPMFVvaEozWWlZWnJ1NFQ1OFU5b0R4Y29wVVNmX3g4U05Xb2lmLU1jLXJnY2pDeTZzYVprOWgwN3F6U08yQ3N4VWVhZElOTFlIMFY0YTgxYTBMT3RfUkh6cFNFMGh2WEVOZnBHOHJXUlFsWmxjQUNyS3ZHblZOdWhXbC1zVkNoSFpjM29XbzVNOElRMDRTZXA1QTVaTkN0QldwZnZJZ1hGaTMtOXRrTUkxTVdXN21ZRE1IT1R6cFZrdXdnSjVaS0YyTC0wNnBQX291WHNLc3phaDRkbERrdm15ZVVMdmJMQlg5blFZVVYzbHFpYUM4MzNnSkFuQ014WDA4M0tUMEc1MkVrYk83cmJEampuZkNocUE1N2NXTjFFeEtKakVVWk0xR0N5STJ2bXN0V1JXQV9vclZsWVFVM0xFLWtwSUhISWpYOURQTlJ1dWt1dFUyV1MxMWcwTWpQaFRWRl96ZlM0VldVandVUWRVNTJBVDJFYlE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi9wJBVV95cUxPMFVvaEozWWlZWnJ1NFQ1OFU5b0R4Y29wVVNmX3g4U05Xb2lmLU1jLXJnY2pDeTZzYVprOWgwN3F6U08yQ3N4VWVhZElOTFlIMFY0YTgxYTBMT3RfUkh6cFNFMGh2WEVOZnBHOHJXUlFsWmxjQUNyS3ZHblZOdWhXbC1zVkNoSFpjM29XbzVNOElRMDRTZXA1QTVaTkN0QldwZnZJZ1hGaTMtOXRrTUkxTVdXN21ZRE1IT1R6cFZrdXdnSjVaS0YyTC0wNnBQX291WHNLc3phaDRkbERrdm15ZVVMdmJMQlg5blFZVVYzbHFpYUM4MzNnSkFuQ014WDA4M0tUMEc1MkVrYk83cmJEampuZkNocUE1N2NXTjFFeEtKakVVWk0xR0N5STJ2bXN0V1JXQV9vclZsWVFVM0xFLWtwSUhISWpYOURQTlJ1dWt1dFUyV1MxMWcwTWpQaFRWRl96ZlM0VldVandVUWRVNTJBVDJFYlE?oc=5)
+
+---
+
+### [تفتح أدوية الجيل الجديد آفاقاً جديدة لعلاج قصور القلب وأمراض الكلى المزمنة.](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbERPLWMxZWVZbi0tZzNJUjlsazhINjdweE9SUF82TkVhcmxpNGtqbzctdzZMb2lmcWlyNi1nWnRJUDQ1aVBzNWc4dk1kMXBYdFBNeVJpTDNhcWtFcldaZVJROHBoMEMwTV84UjNxZnNPNGxvM1p2MkVNVEIydTFlTjFMejZSV1RyOFBkdndWYVY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">قصور القلب</span>
+
+<span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxQbERPLWMxZWVZbi0tZzNJUjlsazhINjdweE9SUF82TkVhcmxpNGtqbzctdzZMb2lmcWlyNi1nWnRJUDQ1aVBzNWc4dk1kMXBYdFBNeVJpTDNhcWtFcldaZVJROHBoMEMwTV84UjNxZnNPNGxvM1p2MkVNVEIydTFlTjFMejZSV1RyOFBkdndWYVY?oc=5)
+
+---
+
+### [وزارة الأوقاف تنظم ندوة توعوية للعاملين حول الوقاية من أمراض القلب وأهمية الكشف المبكر - نيوز رووم](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCRGRIVjh5eThtN2kzMUxfbTZKOUdSWnU3Wm91VDNlR3phRkFHZVJkZ3dIc0FTZDZVc0ktTzdjbjFocXNqbVpV?oc=5)
+
+2026-12-31 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [نيوز رووم](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBCRGRIVjh5eThtN2kzMUxfbTZKOUdSWnU3Wm91VDNlR3phRkFHZVJkZ3dIc0FTZDZVc0ktTzdjbjFocXNqbVpV?oc=5)
+
+---
+
+### [فوائد لا تتوقعها للطحينة للحماية من أمراض القلب - الشرق الأوسط](https://news.google.com/rss/articles/CBMilwRBVV95cUxPQVBRT0k3cURHeXd2eTFlcERUSVpKNlUzRzlwU3lIeFdvX3JweHg1LVdQVHBFeERNSWVIai1ZM3c3ZTBTaGt3a1ZTYnllQXVMME9PNlItd053VWllQzIxT1Z3X0x4bW16VjdNQ3p1TWJHb0lELWktZnNuMThqbVFLRURDeXFiUGpzcXEweHNUVDJvdDdXYTZuN3BnNDlCVVZCUVMzRHM1SGhhUVd0SVVsYnEweHNVLWZobi1QX1hZRXNNZTNsY2xfdXFob3R6NzhFR1NlVnBGZmwzYlRDbHptb0hLX1N6ei1fOGYzYVhYM2cxNGtfRVhVMVRvckRlZ2dCSy1fR19wX3VaWEZQWnk2MmxXbjhvOFVFZWszN2V3UlB6djV0YTVpUG52SlVqV1pMVWlfZW50ZHlyeFBBVUJ6d0ZhS3BRWGV4RExNTVo4X01MSXJKU0lrNjZZbUM5M2JWN0NhVldEQXdnTW9IT3plZWhjUWVxNl9UTzlnMGJLNWxEVFBlT3BpSzhSNUxsSVk2dEhrd0NRbm9RaE1DQWdDQzlXN0lPVzdWSWlZSnNDQzNmOVFVSF9WQ2RocDRLN3pCYl9aem1YYm4tdVpXSTBybXFLYmVKcjV4Y0VQLTlhdl9tLUFXa3Z4NW11UTVwZWp4cE83VUdDaXZrZGdGcjAweFJlRktSNlBfTWl1bjB3VTdOM1hxYWpn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMilwRBVV95cUxPQVBRT0k3cURHeXd2eTFlcERUSVpKNlUzRzlwU3lIeFdvX3JweHg1LVdQVHBFeERNSWVIai1ZM3c3ZTBTaGt3a1ZTYnllQXVMME9PNlItd053VWllQzIxT1Z3X0x4bW16VjdNQ3p1TWJHb0lELWktZnNuMThqbVFLRURDeXFiUGpzcXEweHNUVDJvdDdXYTZuN3BnNDlCVVZCUVMzRHM1SGhhUVd0SVVsYnEweHNVLWZobi1QX1hZRXNNZTNsY2xfdXFob3R6NzhFR1NlVnBGZmwzYlRDbHptb0hLX1N6ei1fOGYzYVhYM2cxNGtfRVhVMVRvckRlZ2dCSy1fR19wX3VaWEZQWnk2MmxXbjhvOFVFZWszN2V3UlB6djV0YTVpUG52SlVqV1pMVWlfZW50ZHlyeFBBVUJ6d0ZhS3BRWGV4RExNTVo4X01MSXJKU0lrNjZZbUM5M2JWN0NhVldEQXdnTW9IT3plZWhjUWVxNl9UTzlnMGJLNWxEVFBlT3BpSzhSNUxsSVk2dEhrd0NRbm9RaE1DQWdDQzlXN0lPVzdWSWlZSnNDQzNmOVFVSF9WQ2RocDRLN3pCYl9aem1YYm4tdVpXSTBybXFLYmVKcjV4Y0VQLTlhdl9tLUFXa3Z4NW11UTVwZWp4cE83VUdDaXZrZGdGcjAweFJlRktSNlBfTWl1bjB3VTdOM1hxYWpn?oc=5)
+
+---
+
+### [الذكاء الاصطناعي يكشف مؤشرات أمراض القلب قبل ظهور الأعراض - زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HTnc5VVdIeGZFRXRLSVR4VEprRFU2aDc2enRLekdUMlFCZTZVMDd3QTlmR0djWC1NSVJTeDgtTm16Tl9qcTVlRWF0NVRkdzB2UWFPbzBreWd6ZVMyY1FxaS1kZURRQ1V2?oc=5)
+
+2026-12-31 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [زاد الاردن الاخباري](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HTnc5VVdIeGZFRXRLSVR4VEprRFU2aDc2enRLekdUMlFCZTZVMDd3QTlmR0djWC1NSVJTeDgtTm16Tl9qcTVlRWF0NVRkdzB2UWFPbzBreWd6ZVMyY1FxaS1kZURRQ1V2?oc=5)
+
+---
+
+### [جامعة الباحة ممثلةً في عمادة الابتكار والبحث العلمي تنظم لقاءً علميًا بعنوان ” أمراض القلب والأوعية الدموية](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fU21OZFd3WDV1VEh6aUZ2RnhOYzNOX1p3U0pJenZQTXVWamk1enVsdWxOQzhyR2J1NVhZ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE5fU21OZFd3WDV1VEh6aUZ2RnhOYzNOX1p3U0pJenZQTXVWamk1enVsdWxOQzhyR2J1NVhZ?oc=5)
+
+---
+
+### [نائب مدير قسم أمراض القلب في مستشفى باخ ماي يحذر من مخاطر ارتفاع نسبة الكوليسترول في الدم.](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRmJzSFN5QWpla1piclU5aEJRRUlLdVVSVHV5c3ZpUVJFTWN1aXpxZnpxMUc2T2QzdmJBbktOdFNQMjREcmVfWmFjTGdudTNBRjBPaENwU3FhdXlMcGMxWGRiUTRoLWFmMWNoTVZtV0RiRHNvLVpLekJCR3hWODVITExyUGMxWDBOa1BLN19YR3VCc1FRZEE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxNRmJzSFN5QWpla1piclU5aEJRRUlLdVVSVHV5c3ZpUVJFTWN1aXpxZnpxMUc2T2QzdmJBbktOdFNQMjREcmVfWmFjTGdudTNBRjBPaENwU3FhdXlMcGMxWGRiUTRoLWFmMWNoTVZtV0RiRHNvLVpLekJCR3hWODVITExyUGMxWDBOa1BLN19YR3VCc1FRZEE?oc=5)
+
+---
+
 ### [مختص في أمراض القلب: علاج ارتفاع ضغط الدم لدى مرضى الزهايمر يستوجب الحذر من التداخلات الدوائية والانخفاض المفرط للضغط](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
 
 2026-12-30 <span class="news-indication-tag">ارتفاع ضغط الدم</span> <span class="news-indication-tag">أمراض القلب</span> <span class="news-indication-tag">الزهايمر</span>
@@ -81,6 +161,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMiqwNBVV95cUxNTWg1elJWYUJPaGNwT2ZmQ2dGRENmQjNIMmNTZjNVcjNkVEM3X2RuRU4yR2xXd0ptaEhmNm94QjlyT0p1R2RYNklvSGhYOGstLV9JQzBUeDNpdlUxQW5WSTM1QkluS0FBTlB5ZFBoSHJ4NUxHdE80aVo0S0xPSXp6VnBSREVHWUdDU25BZG1GUFNwcU0xclBrN3Bab2F5MTRrZnhuXzhybEJqejVsRUZqaXZPY0V5M3NveFp0SUU4bzE3MWJKMk9KelZOWWNyZ1g2WUtjekJIV1QzaXl6QVlsdmJOR0dhZWtQZThLdWlQVGZ1REFfWDZiRGpKZTVyczNjWkw3Sy1pM0FpZllrZnZqdnljTDFkVmxHMXlKZ2VxVG1XLURDaFlDUnhDeHFBdzZjQU1TMUszam1ueVZBYjhWaDZoUG5uUnNPZW9qOWRFT2dOTjNYaUxQN2VqNndlQTRLZUtncENmWHl3R01qbEpDMl9VQ2pCUG4tTDAtRXpoQVBMY2hhbHo2TWhtLTdIQ2tPVWxialVSWmVfNkhVTFR2LW1RY0JZdUlOQ21Z?oc=5)
+
+---
+
+### [خارج أسوار المستشفى.. كوادر «القطيف المركزي» ترسم خارطة الوقاية من أمراض القلب](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Pc0QxOEQzTjdUVXRVaXhxUzVyUC1ETUxzM1pmbXZ4aU5vbjg3MmEzVW9hNXhwbjZQQ1lNZlZxdXk?oc=5)
+
+2026-12-29 <span class="news-indication-tag">أمراض القلب</span>
+
+<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
+
+المصدر: [alqhat.com](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5Pc0QxOEQzTjdUVXRVaXhxUzVyUC1ETUxzM1pmbXZ4aU5vbjg3MmEzVW9hNXhwbjZQQ1lNZlZxdXk?oc=5)
 
 ---
 
@@ -451,96 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
 
 المصدر: [مانكيش نت](https://news.google.com/rss/articles/CBMivwJBVV95cUxPanNvd0l1eVNMM2Z0djdneWxKeTFpWGJaYjRKNHhuUThkYmVybGdxdUNNZ2ZSeEhSd2R5eUw0YjQxTTE3TXFmRVBQZEZmZ3RLY2tGTjdaQ3NOZmZ2NXczYmtUZ1EyQ1RjbDRMWm9SaDVEYXByZW5VbE9WRExTRlNKa21RM3FBbW5LUlVaem0xVHlRUG1BVG9TdG9pWGxzZk8zbk5DT1gzUFJqV1hQRUVyVFZiVzhIWUpGby01VWlsNEFfaV9uTS05eGVjVVF3NmhOOHlldXBtZUxXaEg1cUE2cVNsOUZudDl6NFpILU5aZTNyNmE2SWNkU3A4VExmaU5zNjVSYnJKQlAwRGpTMjdPdEcwWnR3ODljZTlpTzE4LXZXODlia3kyUUVJb1pjM1dKWVlsa2lNRVJrZkJTLUdz?oc=5)
-
----
-
-### [استهلاك الأطعمة فائقة المعالجة يرتبط بخطر قصور القلب.. دراسة تحذر - اليوم السابع](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBWNHBBcjdlQjdrU215aVRCazN2LU1oalpjMERTSzhJUG8xTGd1OFo1R0UtTVBmb1kza1ViNTlsN092YUnSAZIEQVVfeXFMTTJSeHZGMFNuTHVRZ19MODNPaF9BcUpibWkxM2JCbkdmc001MkZXc1FrbzlrVWg5cjBDVFlhWHowb0xOWk9kQWEzTkZ3WlVjRi1ZWFJFS3l3NEU1Y1B6S1pTZDdMYTUwQkt2YVd3ZG1LTkFJcFk1TUJHS1VVU0FuRGZLS2REZFh2Qm91eXRHREtIcFpJZktpbWduUno2ME5PV1ZwLUJjRzRzUUM5SnFXcnBMQ0FCak0tYWM4QjI2OUM1Q2ZWM3BtMXRhMmVmblNMMVNlYmFsUVZxVDVsVl9oNWtGelM4QkpWTEJ0c2hTV0sxMUVaTTJaRXRRTWhDZHNkUy0wMVNyOXF4cHoyYzYzdXJuTFNMay1BcHJab2xieVBfY1dVWFQxekQ2Q3Z4MFhtal9UakZVSXFHNzdNSkpzaGNuby1sNmlVQW9sc1JOZWp5eUowSTR5NGFVSUdCbFVmaVlCb0ZJRENnNU1kYmFJc0JVeFlSbGJySmhGRTZNTm1KUUpRWXdqaF9uY2NxaFdaOEtlTlJsak5OVmgzQ0R4TDcwYmxnSHh6YS1YUm5iVHIyRWFrLVpJb3Z3VjV0OHJjU2RGYUVJRzBvdmhOejBSLWpJZXkxalNLTEltTUp6ZjZsVWlzMkZ5d3hxNWhTZS1xYk1paUl4NmszWXFrTDdCaUdYQWlrR2x6YWNhdWpVMDlRUmc?oc=5)
-
-2026-12-16 <span class="news-indication-tag">قصور القلب</span>
-
-<span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
-
-المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBWNHBBcjdlQjdrU215aVRCazN2LU1oalpjMERTSzhJUG8xTGd1OFo1R0UtTVBmb1kza1ViNTlsN092YUnSAZIEQVVfeXFMTTJSeHZGMFNuTHVRZ19MODNPaF9BcUpibWkxM2JCbkdmc001MkZXc1FrbzlrVWg5cjBDVFlhWHowb0xOWk9kQWEzTkZ3WlVjRi1ZWFJFS3l3NEU1Y1B6S1pTZDdMYTUwQkt2YVd3ZG1LTkFJcFk1TUJHS1VVU0FuRGZLS2REZFh2Qm91eXRHREtIcFpJZktpbWduUno2ME5PV1ZwLUJjRzRzUUM5SnFXcnBMQ0FCak0tYWM4QjI2OUM1Q2ZWM3BtMXRhMmVmblNMMVNlYmFsUVZxVDVsVl9oNWtGelM4QkpWTEJ0c2hTV0sxMUVaTTJaRXRRTWhDZHNkUy0wMVNyOXF4cHoyYzYzdXJuTFNMay1BcHJab2xieVBfY1dVWFQxekQ2Q3Z4MFhtal9UakZVSXFHNzdNSkpzaGNuby1sNmlVQW9sc1JOZWp5eUowSTR5NGFVSUdCbFVmaVlCb0ZJRENnNU1kYmFJc0JVeFlSbGJySmhGRTZNTm1KUUpRWXdqaF9uY2NxaFdaOEtlTlJsak5OVmgzQ0R4TDcwYmxnSHh6YS1YUm5iVHIyRWFrLVpJb3Z3VjV0OHJjU2RGYUVJRzBvdmhOejBSLWpJZXkxalNLTEltTUp6ZjZsVWlzMkZ5d3hxNWhTZS1xYk1paUl4NmszWXFrTDdCaUdYQWlrR2x6YWNhdWpVMDlRUmc?oc=5)
-
----
-
-### [اختراق علمي يبعث الأمل.. علماء يعكسون أكثر أشكال قصور القلب شيوعاً لدى الفئران - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE82RkV5RTJDYjFWZGVueFZKUEM1MWhPTFVNOHZuM09RM25Xc3psUDRBUV8wbUxOclo5amxISUJiTmtBSmFQZHozUmhJbzdLWU0?oc=5)
-
-2026-12-15 <span class="news-indication-tag">قصور القلب</span>
-
-<span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
-
-المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE82RkV5RTJDYjFWZGVueFZKUEM1MWhPTFVNOHZuM09RM25Xc3psUDRBUV8wbUxOclo5amxISUJiTmtBSmFQZHozUmhJbzdLWU0?oc=5)
-
----
-
-### [مجدي يعقوب: أمراض القلب تتصدر أسباب الوفاة عالميا.. و90% من العبء يقع على الدول النامية - صوت الأمة](https://news.google.com/rss/articles/CBMixANBVV95cUxNRXE3a0NOVXR0OXc5Uk43MEJZeWNKOGFTRHNoWFVxMXBqUWZoazdVT292d21pamRrbGs2UHkxWEVIeUY5UE5fanlEbzJIajJfQ1hrNXU4eXpQOFB3SnF2Q1Y0WFAyRzgtSTVhYktTOWg4cng1X3FYeG03NVJaeEYwbHYxQ0pSbjFzRzNIcnkyT2U0WkVTVmpJMHNkbENDbmNHaEpETFhXVl94NzBDU1hXaDQxckU3MHo0TUNmRUxQcUpEdEQ4WEQ2T2tDSGtEanJ5TDB2Q25yeThhOG8wOUVtNFFod0g3OC1BeUdfeFhHaTZ1Rk94b0c5ODh1OVk1bHdUaERqT1FDbG1iTFVJcVNiTjNjZWs4S0hHd19KU3BnZFZuUUxGaG81Q1c3MW1SOWFxYUVYZEpuVVdmblpYX0NEX2ZlT0R4dnJGQ21paGU1WDl6a1pCbWVHYXpfRndJTHlnbVdQcUpZcEVuSk5IYXRIM1ZSM0JJa0ZBMkVDVjhNUHVYX0c4MmFUUnhGZzN5NXNYRHl5NFJreWE4TlVqNS0tYzdIbjROVmx6T0g1VXVCS2VDRDhKaUFwUnFSbUU4RDhfZ3FEQQ?oc=5)
-
-2026-12-15 <span class="news-indication-tag">أمراض القلب</span>
-
-<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
-
-المصدر: [صوت الأمة](https://news.google.com/rss/articles/CBMixANBVV95cUxNRXE3a0NOVXR0OXc5Uk43MEJZeWNKOGFTRHNoWFVxMXBqUWZoazdVT292d21pamRrbGs2UHkxWEVIeUY5UE5fanlEbzJIajJfQ1hrNXU4eXpQOFB3SnF2Q1Y0WFAyRzgtSTVhYktTOWg4cng1X3FYeG03NVJaeEYwbHYxQ0pSbjFzRzNIcnkyT2U0WkVTVmpJMHNkbENDbmNHaEpETFhXVl94NzBDU1hXaDQxckU3MHo0TUNmRUxQcUpEdEQ4WEQ2T2tDSGtEanJ5TDB2Q25yeThhOG8wOUVtNFFod0g3OC1BeUdfeFhHaTZ1Rk94b0c5ODh1OVk1bHdUaERqT1FDbG1iTFVJcVNiTjNjZWs4S0hHd19KU3BnZFZuUUxGaG81Q1c3MW1SOWFxYUVYZEpuVVdmblpYX0NEX2ZlT0R4dnJGQ21paGU1WDl6a1pCbWVHYXpfRndJTHlnbVdQcUpZcEVuSk5IYXRIM1ZSM0JJa0ZBMkVDVjhNUHVYX0c4MmFUUnhGZzN5NXNYRHl5NFJreWE4TlVqNS0tYzdIbjROVmx6T0g1VXVCS2VDRDhKaUFwUnFSbUU4RDhfZ3FEQQ?oc=5)
-
----
-
-### [مجدي يعقوب: أمراض القلب السبب الأول للوفاة والمعاناة على مستوى العالم - جريدة المال](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNTzNqR0hQcWhuVUVVR056MDVFc0NxYlVvRjdTal9lYUJTekZDNktoQUxPejFsY241MVFiUUJLdVl2Zld4MEtmVE9rRXg1NnBoUGczYUl5alVNQTIxZktLZlhac09mTW9oU0VKYVBMRm1Bck0zVVZyVGRYSVBtOHFPTVBVNUk2VERSWHduUTZOQmJ3REVFX2I0ZG9ienF1UUlOM1pQMEZVT19GRDN1VVdhMFdmanBlQXJsdl9qTUlZSUZuMmRmU01qLURyWXlyakF0V1VVYmZtOGhRWHNKSFpQODZFTXMyWWc5X0p2LTZtajZ1VXBzQV9Kb1UycFJQVUlPeFlDMXZuNS1aNmEtTFV3c1c4Zmg3RkpfZFpSTjJtY3hKY1A1ZGFTQVc1NmI1RmRjenlfN3BranF5NHdPMmJ0dTlrUmZwWHpFZmdYV2Z2VUVlZmlzNEJXSE9zZmNyTVc3TGZiSGZ3?oc=5)
-
-2026-12-15 <span class="news-indication-tag">أمراض القلب</span>
-
-<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
-
-المصدر: [جريدة المال](https://news.google.com/rss/articles/CBMi5gJBVV95cUxNTzNqR0hQcWhuVUVVR056MDVFc0NxYlVvRjdTal9lYUJTekZDNktoQUxPejFsY241MVFiUUJLdVl2Zld4MEtmVE9rRXg1NnBoUGczYUl5alVNQTIxZktLZlhac09mTW9oU0VKYVBMRm1Bck0zVVZyVGRYSVBtOHFPTVBVNUk2VERSWHduUTZOQmJ3REVFX2I0ZG9ienF1UUlOM1pQMEZVT19GRDN1VVdhMFdmanBlQXJsdl9qTUlZSUZuMmRmU01qLURyWXlyakF0V1VVYmZtOGhRWHNKSFpQODZFTXMyWWc5X0p2LTZtajZ1VXBzQV9Kb1UycFJQVUlPeFlDMXZuNS1aNmEtTFV3c1c4Zmg3RkpfZFpSTjJtY3hKY1A1ZGFTQVc1NmI1RmRjenlfN3BranF5NHdPMmJ0dTlrUmZwWHpFZmdYV2Z2VUVlZmlzNEJXSE9zZmNyTVc3TGZiSGZ3?oc=5) · [اليوم السابع](https://news.google.com/rss/articles/CBMihwRBVV95cUxPQlp5WkxCX0M2YXRfM1JmU3M0c09YMlVJZENjY1RtRzR6NlJybHFGM0FpZXhpTFZMLUJzeEpvSW9ENUZvaGJlel9tRklDMEdqdVZqY1BTU2hkU1NDTkVOMkRPRlFLZ2tsb2VxMnJWQWUzOEJVOGdrTmE0RkFxOHNuUE1TQWdHZEpNdF9QQUZtSHhYOVV6Y0Iyb1hnakp3a1dZdW1TQ05Gcng0WDY5Mm9KSkZnUzVQTFVZdGNnQ0hqOF9aU01LVzFZWTA2U2d6X0pFT0ZJQmdSWVlzRnlQTERCR0t5THFoQlh6RnRWN3JhWmZMZFlZQzJVVlJzZ2lnZko3Rm9mal9kaHBha1lIeHRYUXZ1dS1idFduemJvRWdKanhuVC1kNFY1WlVSeWZ5MEI2ZlRwNWJSa3FCNDAzMkJTb3NoMS1nTmRtcXF6NDlFellPeWtRQkhHRnlCNmd2NzNiZDhPWnIzb0ZsUjF3Mi1pSENfR191alRCbFBRb0xJN0VEcFI5NHg1UUZHRHFvZ1QzTUhLSjBNd3R3OXRKXzBibVZEdE52T0Mzd01BYkFTY2lzMnh5a3Rxa0hYdk96M3BaMkV6RWNxVVdZeU5LZTM4cGZOSVVaU2Q0NnJvWnNwRC1UWnV4TzE0OXN3U3N0QURoS1EyUlNLSm1hUXN4M2FQQ0JraVg4WE3SAYIEQVVfeXFMT28xYUVhOG1mZDN2U2dBX1FrYmtzdUxnZzdtMmxvZ0x5ZzRoa2RnaVVyMWlkNnBXZ3NJUXN3VnNUbFVUUlVzTUx3QWZTdmg1MjZlZEkwUzRjcHdJWWtaTFlKcmR5b3JCb1JTWFZBeUpXNG9GMV9IMkVGS3pFXzFZMThTamZtZkNJRkxKRGhzeTNGQ05vdkhxSkZrb29JNXRGd0lzMi05clVoVy15UEJGTy1BbHZNWGxqWkd3aFptVUVELXpVRGJsMlZHT1hNb1dtSEE0d0FTVzdKTXByZWphLXNSYWhZX0ZoY2VGMU1ZVnlxVW5NaFpFeTlBN1ZSODZ0NjBtajFQLVJnQWJBT1RjZWVxSkEwaU1YakJET2VvWmRIV2ZaZEtZQXgzUFFXVXlDRnpwa2ZGYklYcjhQZmFxTDdUWFo1eVY4ZC1IX2xiM21iWWVLUHIzNTZvbGprM2hvMFFXSHgxOUxqYnhrYnVYVkcwSXhnZG5UVU01OTFBWGE1d04xN0U5TVBiQU1OQ3pXT2J6SE1qZGlqaFFER0JCeXhhNHJJS0FRenlVN0VCUVMtdkFGZUJrSlBoaVFIZUxOT3VYbjF5X2Z2RXViSUpxR0o5em9PaHVPTEtldTltWU11OVZzdkNBUlVFTUh5eHdkeXllZFZIZW0xSFVnVjJ4QW1Ldw?oc=5)
-
----
-
-### [مجدي يعقوب: نحتاج إلى العمل معًا لمواجهة أمراض القلب وتقليل معاناة المرضى - صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ScTY3ZGVPdlRwRmpUMWRZbTFVQkVlUF9qd2lnT1dEazdKNFpTMGsyNDJyS3dCTXpUY1VTd2dnZUdnTVlMVnNn?oc=5)
-
-2026-12-15 <span class="news-indication-tag">أمراض القلب</span>
-
-<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
-
-المصدر: [صدى البلد](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1ScTY3ZGVPdlRwRmpUMWRZbTFVQkVlUF9qd2lnT1dEazdKNFpTMGsyNDJyS3dCTXpUY1VTd2dnZUdnTVlMVnNn?oc=5)
-
----
-
-### [مجدي يعقوب: أمراض القلب تعد من أكبر أسباب الوفاة والمعاناة حول العالم - مصر تايمز](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sbW9GQlRXQ01taGJSVW4zTHI4TC0tTkNveUxETC1QakxlUEpNaHR4SHFDUWFEaHYtRnhuYmdxbnB3VlMxZ3Fz?oc=5)
-
-2026-12-15 <span class="news-indication-tag">أمراض القلب</span>
-
-<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
-
-المصدر: [مصر تايمز](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5sbW9GQlRXQ01taGJSVW4zTHI4TC0tTkNveUxETC1QakxlUEpNaHR4SHFDUWFEaHYtRnhuYmdxbnB3VlMxZ3Fz?oc=5)
-
----
-
-### [هل يكون الرمان مفتاح علاج قصور القلب؟ اكتشاف طبي مذهل](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPc3E0V1k0TUE0MW4wNkg0WmZDUy1OTXBxVnBlbjZjeVZ0QUcxRzdvUjU1NjNxNTdUcFNCSXl6bXl3OUdFQWZZZzctQUJLemdTSUYxNGZES3hqb1MwWkUwYkpzUDBSMS1LcW01VFV5dW9hVkczaFZ2aU1wZDhqWmtTSjFjLXB4V3RrRXdQMW4waFFnM3JxekpEM1VidG5INk5WWFZaWjhyNXBNcjBkd0dqSVJNVlZqejctNjV4SDJhdTJWbFYyb01maXlZVGpJWGZXV0FZV09Td3hmSUZJX1p6T1NyMTJmZHYyQ2tZdDc0b0ZGU2FudGFyTGp1dC1nQWIyR3hXOVpNYUk0UHlnUEg3R05mR2Q4X3dMZDliZmtXcW1ZYlNxd0l0ZHNucXFPRUF5UVRNdmZwdTZKWFU0amN4VnA4ZXBhWlZVQnRpUnBlcTRBcmVmbUc5RHpqdF9vSGo0VURmUUJaM1ZITXo4aDMzWEFROFBoWUttb3lFajlfbHRuanNGQVJJU2tJaWhyUnZNbFVOaUhCT2JGRjZseXdRNXdyLTJsaG5JZV9kU0trMTgtNVhGUEJpMUtmOA?oc=5)
-
-2026-12-15 <span class="news-indication-tag">قصور القلب</span>
-
-<span class="news-basis">الصلة: “قصور القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
-
-المصدر: [Kurdistan24](https://news.google.com/rss/articles/CBMiuwNBVV95cUxPc3E0V1k0TUE0MW4wNkg0WmZDUy1OTXBxVnBlbjZjeVZ0QUcxRzdvUjU1NjNxNTdUcFNCSXl6bXl3OUdFQWZZZzctQUJLemdTSUYxNGZES3hqb1MwWkUwYkpzUDBSMS1LcW01VFV5dW9hVkczaFZ2aU1wZDhqWmtTSjFjLXB4V3RrRXdQMW4waFFnM3JxekpEM1VidG5INk5WWFZaWjhyNXBNcjBkd0dqSVJNVlZqejctNjV4SDJhdTJWbFYyb01maXlZVGpJWGZXV0FZV09Td3hmSUZJX1p6T1NyMTJmZHYyQ2tZdDc0b0ZGU2FudGFyTGp1dC1nQWIyR3hXOVpNYUk0UHlnUEg3R05mR2Q4X3dMZDliZmtXcW1ZYlNxd0l0ZHNucXFPRUF5UVRNdmZwdTZKWFU0amN4VnA4ZXBhWlZVQnRpUnBlcTRBcmVmbUc5RHpqdF9vSGo0VURmUUJaM1ZITXo4aDMzWEFROFBoWUttb3lFajlfbHRuanNGQVJJU2tJaWhyUnZNbFVOaUhCT2JGRjZseXdRNXdyLTJsaG5JZV9kU0trMTgtNVhGUEJpMUtmOA?oc=5)
-
----
-
-### [دراسة: النظام الغذائي النباتي الصحي يقلل مخاطر أمراض القلب والسكري والوفاة المبكرة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE11dzdpWHRQYXFtLUVsR24yR3FrYzZvWmlEcFhfTl9CeURjSzV2cm00ZXAzUmFVTU5oR2xWVjVJMFNxZTJkSXdJWVFZa1FLdVZZdlZn?oc=5)
-
-2026-12-14 <span class="news-indication-tag">أمراض القلب</span>
-
-<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE11dzdpWHRQYXFtLUVsR24yR3FrYzZvWmlEcFhfTl9CeURjSzV2cm00ZXAzUmFVTU5oR2xWVjVJMFNxZTJkSXdJWVFZa1FLdVZZdlZn?oc=5)
-
----
-
-### [جودة الغذاء تحد من مخاطر أمراض القلب والأيض - أخبار 24](https://news.google.com/rss/articles/CBMigwNBVV95cUxOZnJ1bjBnXzZsR18tSzVRcTlwbUZjdTBsTDZtQTJkaTlHSmNBYnd3SFZQM1hkTURsV1VOS3VPVTRxYlJ5ZXNWdlFiaUcxengxa09jQVJZZHBuZTFzUUR0TFpMRWw0eDlKdnQtdmhhYmF4WV8wZmZWbGxWcnl0SHN4eVJ5ZTF0dk9DVG9zbGREMlJDSTlQOHFmMmlQdUdUdW9aQW1tcUlONlFfdXYwclRtMlhNblpkeDBNWVA1UFdZaTZKN29LSmxoREJqZFkxdFN6ZFZhRnkzdVIyVTFVZnFJZkhhaWtLWjdsNFBJRXdDSEtWVWVJSW4zYmpNZ0dNWXJUSng3RmhST3prdGtwYjMyaGY5UVRSM1dYVlgxUXd2aW1ndDlRbEJwT0tKZGpIalVId1ZqSDBQZHNjcjlwS2ZtbW9SNGdwcHBxWW13WXFFVEdTMHVFaU5oT1hOTkVhTllpQXhoVlU4eHd1SUZmZjd5NHpDSXZHb1Q2S2g1SjdrbDFLdWs?oc=5)
-
-2026-12-14 <span class="news-indication-tag">أمراض القلب</span>
-
-<span class="news-basis">الصلة: “أمراض القلب” → داعي الاستعمال المتوقع «أمراض القلب (heart disease)» (L4)</span>
-
-المصدر: [أخبار 24](https://news.google.com/rss/articles/CBMigwNBVV95cUxOZnJ1bjBnXzZsR18tSzVRcTlwbUZjdTBsTDZtQTJkaTlHSmNBYnd3SFZQM1hkTURsV1VOS3VPVTRxYlJ5ZXNWdlFiaUcxengxa09jQVJZZHBuZTFzUUR0TFpMRWw0eDlKdnQtdmhhYmF4WV8wZmZWbGxWcnl0SHN4eVJ5ZTF0dk9DVG9zbGREMlJDSTlQOHFmMmlQdUdUdW9aQW1tcUlONlFfdXYwclRtMlhNblpkeDBNWVA1UFdZaTZKN29LSmxoREJqZFkxdFN6ZFZhRnkzdVIyVTFVZnFJZkhhaWtLWjdsNFBJRXdDSEtWVWVJSW4zYmpNZ0dNWXJUSng3RmhST3prdGtwYjMyaGY5UVRSM1dYVlgxUXd2aW1ndDlRbEJwT0tKZGpIalVId1ZqSDBQZHNjcjlwS2ZtbW9SNGdwcHBxWW13WXFFVEdTMHVFaU5oT1hOTkVhTllpQXhoVlU4eHd1SUZmZjd5NHpDSXZHb1Q2S2g1SjdrbDFLdWs?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1uSWFpN1FqWU5oRmMzU3NwblE3WWdxZGp6RDJheXlvQlhDTUVJR2dBeG1YWDRCb2xucjJ3?oc=5)
 
 ---
 

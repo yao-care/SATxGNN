@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Nepafenac. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/nepafenac/
-last_modified_at: 2026-12-29
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Nepafenac
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Nepafenac؟">
-يوجد حاليًا <strong>27 خبرًا</strong> عن <strong>Nepafenac</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>Nepafenac</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/nepafenac/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (27)
+## أخبار ذات صلة (29)
 
 ### [الرباط تحتضن مؤتمرا حول دور الذكاء الاصطناعي في تشخيص أمراض العيون وتطوير تقنيات الجراحة - تليكسبريس](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9STWlfLXdRYTVrX3d0UFlKNXpqRFI3WmxObUFNUnNGTVhVVml4aU15cFA1MWNBWnhBc3ZuRlFzcXBFbmVEZXRTX0tFd9IBU0FVX3lxTE1qYjQ0bDUwNm9lblhVU19sbkE5eURlMXFGUnRSZE1yTEVlZ0xpT0wtZ0oxYVZmWUNmSkMwdk12YTRuRHZtcElleVItMmUyOFVxU0NF?oc=5)
 
@@ -54,6 +54,16 @@ last_modified_at: 2026-12-29
 
 ---
 
+### [مجتمع مدني - المهرة تفتح نافذة جديدة لعلاج أمراض العيون.. تدشين عيادة متخصصة للشبكية والمياه البيضاء - عدن الغد](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43MDJwbUU2Wk9pWXJVT0g2dGFVWkJTRVFFei1ETjBXcDVNZnp3SHpnSjZiTE10R0t5aHRLNHVUNjFjVTRSN0ZIbVhn?oc=5)
+
+2026-12-28 <span class="news-indication-tag">أمراض العيون</span>
+
+<span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
+
+المصدر: [عدن الغد](https://news.google.com/rss/articles/CBMiSkFVX3lxTE43MDJwbUU2Wk9pWXJVT0g2dGFVWkJTRVFFei1ETjBXcDVNZnp3SHpnSjZiTE10R0t5aHRLNHVUNjFjVTRSN0ZIbVhn?oc=5)
+
+---
+
 ### [البنك الزراعي المصري يطلق قافلة طبية مجانية للكشف عن أمراض العيون بمحافظة دمياط - خبر صح](https://news.google.com/rss/articles/CBMi8gRBVV95cUxQUV9LS2c5RW1JRnZ5NHBDM3ZESkJvalp4OTlMaWo1NHdVTHZIRTVSa2w0Mm9oZDUyd2NDcFRESHA3X1NjaXdZZUtZNkdFOVhNek5WNmx0WDdWVE4yYXo1eEZSSHVXWnlGallTeVZlTkNFSF9yUFR3NzRlbTVaejdEMDlSX3pEYWlJZEw3c1BwZjcxSnRQUHZJSnRVU0Y4akVnamNPY0EyZmpYV3p1Um8xZDU5ZlhVcngxS2ZWYXVnT2RFZ3MyMmVWRlN2aUU0Q1p4cHV4bXV2S29COWRQdmtNWXUyZVYwRjZ1NjRBelY5WGxQQzk0RGJBWXNPazVFVVpETXZ6d01mNHh3Qm9tdGJnTE1CZVNNSWo3R2lGQ1dUR2psaWJDOVl0NjBiSTY4LUphc0NFWWs5Sm95SzJPeTBUNmtsNWg5OWY4UjZfSm5ReXpDLUlzdnVVZU1sZjJ2QmdDVzBtUENaT3V1ODBDdTJEejhKbUlpelFmRUdaMXVadHJCc095RTNxeWd1MnFRclZxa3RCUkZEZmduaW1LQjM4Mjk1YVlEM3Q5Y3dlTURIT3FoNW9VNjdPODJFdTJpejRBZEEzVWNHam9Xam9QU2QwU0Z2QndPRDdhSjZBMXFnWG90UVBMMTNJaDYxM01qVUUxbUdvdV9PSTNJNG42ZFRqWjZHSzd3MHh5NEtaSERCOU9SZFlSNGxBZ05BV2VUQ041dUVzcHZzQlNZMm8wSUZDeEZYeWJwZFVtMlRmblBVWmJpWlBqVEtmWjJ6Q01FZnNzRFRkbWRsY1E5aHZESzNxUnRPc09FRHpHZmdPM2toRkhLQQ?oc=5)
 
 2026-12-27 <span class="news-indication-tag">أمراض العيون</span>
@@ -61,6 +71,16 @@ last_modified_at: 2026-12-29
 <span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
 
 المصدر: [خبر صح](https://news.google.com/rss/articles/CBMi8gRBVV95cUxQUV9LS2c5RW1JRnZ5NHBDM3ZESkJvalp4OTlMaWo1NHdVTHZIRTVSa2w0Mm9oZDUyd2NDcFRESHA3X1NjaXdZZUtZNkdFOVhNek5WNmx0WDdWVE4yYXo1eEZSSHVXWnlGallTeVZlTkNFSF9yUFR3NzRlbTVaejdEMDlSX3pEYWlJZEw3c1BwZjcxSnRQUHZJSnRVU0Y4akVnamNPY0EyZmpYV3p1Um8xZDU5ZlhVcngxS2ZWYXVnT2RFZ3MyMmVWRlN2aUU0Q1p4cHV4bXV2S29COWRQdmtNWXUyZVYwRjZ1NjRBelY5WGxQQzk0RGJBWXNPazVFVVpETXZ6d01mNHh3Qm9tdGJnTE1CZVNNSWo3R2lGQ1dUR2psaWJDOVl0NjBiSTY4LUphc0NFWWs5Sm95SzJPeTBUNmtsNWg5OWY4UjZfSm5ReXpDLUlzdnVVZU1sZjJ2QmdDVzBtUENaT3V1ODBDdTJEejhKbUlpelFmRUdaMXVadHJCc095RTNxeWd1MnFRclZxa3RCUkZEZmduaW1LQjM4Mjk1YVlEM3Q5Y3dlTURIT3FoNW9VNjdPODJFdTJpejRBZEEzVWNHam9Xam9QU2QwU0Z2QndPRDdhSjZBMXFnWG90UVBMMTNJaDYxM01qVUUxbUdvdV9PSTNJNG42ZFRqWjZHSzd3MHh5NEtaSERCOU9SZFlSNGxBZ05BV2VUQ041dUVzcHZzQlNZMm8wSUZDeEZYeWJwZFVtMlRmblBVWmJpWlBqVEtmWjJ6Q01FZnNzRFRkbWRsY1E5aHZESzNxUnRPc09FRHpHZmdPM2toRkhLQQ?oc=5)
+
+---
+
+### [البنك الزراعي المصري يطلق قافلة طبية مجانية للكشف عن أمراض العيون بمحافظة دمياط - البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LV3JGZjNMa0RvMVItQ3lGczNURnVxN09oaXRMaGZ3MExUN3hEUDRKdlFTRDlINGZkaVFhZ0pGd2tJY0hqNXp1bTVCNms?oc=5)
+
+2026-12-27 <span class="news-indication-tag">أمراض العيون</span>
+
+<span class="news-basis">الصلة: “أمراض العيون” → داعي الاستعمال المتوقع «أمراض العين (eye disease)» (L2)</span>
+
+المصدر: [البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1LV3JGZjNMa0RvMVItQ3lGczNURnVxN09oaXRMaGZ3MExUN3hEUDRKdlFTRDlINGZkaVFhZ0pGd2tJY0hqNXp1bTVCNms?oc=5)
 
 ---
 
