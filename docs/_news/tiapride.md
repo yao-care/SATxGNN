@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Tiapride. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/tiapride/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Tiapride
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Tiapride؟">
-يوجد حاليًا <strong>48 خبرًا</strong> عن <strong>Tiapride</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>49 خبرًا</strong> عن <strong>Tiapride</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/tiapride/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (48)
+## أخبار ذات صلة (49)
+
+### [استشاري مخ وأعصاب: انخفاض درجات الحرارة والتغير المفاجئ في الطقس يزيدان نوبات الصداع النصفي - موقع الموقع](https://news.google.com/rss/articles/CBMivwJBVV95cUxQZnQxMkxLT2lKYlRVVlhHWVk4SkZ4ellfaHFPZ3BIQUltQUxobEt4Y1k1ZzdSSV9tYzR5V2gyMDA2bGxJVmpoVUNkc0FIMm5XNXA2X3FsbS1OS1d5NUtIMFdGekZjd0l6dEpDbEZYYmFhOEctNDE4bFhmWTlwdm0yUnZQNXFlMzFlYjRRZlI2TmF5NjFKblpjSkQzeDB3djdHZncxUWs0b2hVUzZ5bjNoVjU4VThFemNDQWRPZjlwTDBpd3dKN3lnaEV5cEhPLW5PR19RVkE5RnFrWlEyeHRyOFN4akN6dmhDWmR4dXc4UXkzY01pSUEwUHNQS1JlSEZtWTNvVmdzQVJiY1RlX3ZKbngzbHJDMUVFVUY0OGVqNTZMVmlnOEVTUXFSSWE1ekNzOUhBLWt3aWQzdWZ2bDVF?oc=5)
+
+2026-12-29 <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L3)</span>
+
+المصدر: [موقع الموقع](https://news.google.com/rss/articles/CBMivwJBVV95cUxQZnQxMkxLT2lKYlRVVlhHWVk4SkZ4ellfaHFPZ3BIQUltQUxobEt4Y1k1ZzdSSV9tYzR5V2gyMDA2bGxJVmpoVUNkc0FIMm5XNXA2X3FsbS1OS1d5NUtIMFdGekZjd0l6dEpDbEZYYmFhOEctNDE4bFhmWTlwdm0yUnZQNXFlMzFlYjRRZlI2TmF5NjFKblpjSkQzeDB3djdHZncxUWs0b2hVUzZ5bjNoVjU4VThFemNDQWRPZjlwTDBpd3dKN3lnaEV5cEhPLW5PR19RVkE5RnFrWlEyeHRyOFN4akN6dmhDWmR4dXc4UXkzY01pSUEwUHNQS1JlSEZtWTNvVmdzQVJiY1RlX3ZKbngzbHJDMUVFVUY0OGVqNTZMVmlnOEVTUXFSSWE1ekNzOUhBLWt3aWQzdWZ2bDVF?oc=5)
+
+---
 
 ### [استشاري: التغيرات المفاجئة في درجات الحرارة وراء زيادة نوبات الصداع النصفي في الشتاء](https://news.google.com/rss/articles/CBMilgVBVV95cUxQQ1BhMEpzb2JfSjJ5ZUM0MFdIUWxNWWtpNG9yYjBoZEpiSGktUnFWVDRmR200UEkxaEhzMDBfSjF2UXAtNU45cS0xUWgxelhWbXJLOU02ZEx0WThwZWhYTWZ3bmFGYXFsZzdlV3ZHWndIUGEwOXktOW0zQmt2cmk2SEJrXzhmTkhmRUFackVhekhnY1RJSGZvekxtUTBjcGM3Z3d5OGtMdmp3QVNXOHhzS0NoYzV1VTV5RUVOeUp2YTJhQXBPTzhKMldXNUtfb01OWlVCcE1Rb25zRlVPdWs5TmNkZlNiZDVMSGpLUEJIV3VjQnFoLUFKemM5eWVtQVBwTjlMdHVOd2VfOXdDcXBmV0lKMkNUN2t5WGhXbFMwSkw1bzZSdEFSYk8xQUp2cnF0M0MxQ1c3UzFKMnZhUGx1ejR0dmplM1Rjb3JHSlladzZYVE5TbmQ1Vm0zRHhJNVBTSThjVmNkZlJtal9GUTB3dURYejhFSHJ3WGxpR2prNWRhMzRhZm9UZEs5bTM4SlpzUUtudFdXZlJDQXFHNl9nVmV5bEZyWnFocldHN25qRFpycFNwRGU2SUFVd1VPTmpmYTdBNlB4aV9GUlFXR09Yd1BnMDZqOWczcFd0UnJBdy1kamd4VEVNeTc1aFVjYnN1amd0WW5kOHd1YjlxcXpBWlRyM2pPY1ptNVNyMk1MSkF3NWc1Wk5CcmZCM19KTlczZmlUcFFBaFZ3NURwbk1MVW5JdWZVOVVnd1lYYnUxck83LVA0c0lHYXBTZ21XUGdwZVVGQzVNSG0tVnluWXg3M2RFc05BTTl5clhfOWJ0M1pLSjJqUVd6UXUwb285VElSaUtBMVVnVWJjQldpRU5DV19lbHdqZw?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cilastatin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cilastatin؟">
-يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Cilastatin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Cilastatin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (3)
+## أخبار ذات صلة (4)
+
+### [خراج مداري ناتج عن التهاب الجيوب الأنفية: صبي يبلغ من العمر 14 عامًا يخضع لعملية جراحية طارئة.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVG4tSUIzdUlLZEQ2NEVkUnFZNHVkdjdVY25TNUlCR0ItdDM3UmZweXE1SDFBYi1MTkhRZG45YXhFNktPT24xdE1icU9KcloyNnJzYVctdS15c3lJaWhNYWZWeF9UNUlIcVhDZFpuWGtSdmFhQW5SVkpBVEwybllrUGNieWFUNWsyZE1jTUUzaXFfaTRXeHc?oc=5)
+
+2026-12-30 <span class="news-indication-tag">التهاب الجيوب الأنفية</span>
+
+<span class="news-basis">الصلة: “التهاب الجيوب الأنفية” → داعي الاستعمال المتوقع «sinusitis» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVG4tSUIzdUlLZEQ2NEVkUnFZNHVkdjdVY25TNUlCR0ItdDM3UmZweXE1SDFBYi1MTkhRZG45YXhFNktPT24xdE1icU9KcloyNnJzYVctdS15c3lJaWhNYWZWeF9UNUlIcVhDZFpuWGtSdmFhQW5SVkpBVEwybllrUGNieWFUNWsyZE1jTUUzaXFfaTRXeHc?oc=5)
+
+---
 
 ### [نصائح لتفادى التهاب الجيوب الأنفية خلال الشتاء - أمد للإعلام](https://news.google.com/rss/articles/CBMihANBVV95cUxPUWFDcnhsV3FGeWFmUlR5Sm9sUy1MNElsYnlNMDhjOV9LbGpkcHROQVU0M3F5c2ZZWlhDQndvbmRWM2FfT3VEc0RIenJDZmxOcl9rMEtRWFhISDdLVmlmbGxvY2lWZlpkdTZGazVCVUd5S0tuN0p5VXVTWnlTVUdldm5MQXM0OHlpU0lvWl9WbkVjNGNUYXVtUHk5Z0tzbWdPQjhOS2ZFcUxfWjRGaHgzTm1XdGplaXFzV0QxUEVIS0NyTDFqYmJoS2d6d2s0YktsekFmUWZBbFpTWW9Wc05odDQ2UXVvYVBFRUtCYXkzWHdLOV92ZndnRjBONG5ZY2xoc3JGRkFwcGlDckxRWmJEVDJ0THk2cFlWYjF5dnJTMmF1cFRraFViR0ZhVktQV01ORlBidGU0WE9yTzhjRk00N253SVBobGpDd3M0blFpeWZhTGVjQXcxNkZHdmNGY1Axc2g4SXA2OGZWc2FkbGgwcUo1Yi1MSWdRMjNaRWpjQ2xzUHZz?oc=5)
 

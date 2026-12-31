@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cefoperazone. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/cefoperazone/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Cefoperazone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cefoperazone؟">
-يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Cefoperazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>21 خبرًا</strong> عن <strong>Cefoperazone</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2026-12-30
 <li>متلازمة قصر الأصابع والتصاق الأصابع (brachydactyly-syndactyly syndrome)</li>
 <li>النقرس (gout)</li>
 <li>التهاب القصبات (bronchitis)</li>
-<li>meningococcal infection</li>
+<li class="indication-matched">meningococcal infection<span class="indication-tag">📰 الحمى الشوكية</span></li>
 <li>التهاب الأذن الوسطى الخمجي (infectious otitis media)</li>
 <li>IgG4-related sclerosing cholangitis</li>
 </ul></li>
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/cefoperazone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (19)
+## أخبار ذات صلة (21)
 
 ### [ظن الرجل أن مرض النقرس قد عاوده، لكنه صُدم عندما اكتشف أنه مصاب بسرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmxSU2NTU280bHpnUVFRa2lxQ2o0bnhIWXdBVDUzeC1Xc2E5eDZ2c3VhYldMQWd6NVAzdW80ODliVE8zRHdaS0o1NG9oem0ybHVGT1IxX2pGNmR4SlREY2xBa1VXOHNld3BxYjZRNjVNZGFobjFjeFJUWWZTZW5xYVNLVDhTcU9fS0lXMnN4T19pY0d3T0ZFeDFsN1l5TzQ?oc=5)
 
@@ -70,6 +70,26 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVY2bVVYY3JTNHliLUpYb09nSlVvVEF0Q2EyZDB1UzZNN1ppclRDWGpJU2JtQUwxYXBvSUlDUnVfdkdlVjFURmNPRTJieDZvN1dqelNrblNlRnhDa2dmUGN2SE9BeEJubTlvcnFBaWVVWXhiWHJuQVJwT3llMUQtOVNTVENXOXBFd0xMVVZkaw?oc=5)
+
+---
+
+### [حج 1448 هـ.. «الصحة» تفتح مواعيد التطعيم وتشترط «الحمى الشوكية» - جهات الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE54dUtCcXd2UWNZTlFnZXNIanV4VnJkWG4xMGVhMHdkX1JmYzlFNmFyWkc5MTExb1lGNXl5cmJHVUx3aHZPTGg2MjQzSmxhckU1T2ZN?oc=5)
+
+2026-12-25 <span class="news-indication-tag">الحمى الشوكية</span>
+
+<span class="news-basis">الصلة: “الحمى الشوكية” → داعي الاستعمال المتوقع «meningococcal infection» (L5)</span>
+
+المصدر: [جهات الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE54dUtCcXd2UWNZTlFnZXNIanV4VnJkWG4xMGVhMHdkX1JmYzlFNmFyWkc5MTExb1lGNXl5cmJHVUx3aHZPTGg2MjQzSmxhckU1T2ZN?oc=5)
+
+---
+
+### [الحج 1448: الحمى الشوكية شرط والتطعيم عبر «صحتي» من الآن - أقرأ 24](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVI0a3MtYzNsaDZGUXRxZjZyb1JRdEl0UDN2T2lCbTdKVlFwVzZQbk9mRFFvYVphNjlGZ3ZwZ0oxcGJYQXFkbHZEWnNxeWtjc2w0ZWcyck1WQzI0ZmY1SDNKYjl1NFhhdm5pdm5WOUtFUlRFOEg3UlVYU2J4ZXhYT29BVFNUUEJKYk5HZQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">الحمى الشوكية</span>
+
+<span class="news-basis">الصلة: “الحمى الشوكية” → داعي الاستعمال المتوقع «meningococcal infection» (L5)</span>
+
+المصدر: [أقرأ 24](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTVI0a3MtYzNsaDZGUXRxZjZyb1JRdEl0UDN2T2lCbTdKVlFwVzZQbk9mRFFvYVphNjlGZ3ZwZ0oxcGJYQXFkbHZEWnNxeWtjc2w0ZWcyck1WQzI0ZmY1SDNKYjl1NFhhdm5pdm5WOUtFUlRFOEg3UlVYU2J4ZXhYT29BVFNUUEJKYk5HZQ?oc=5)
 
 ---
 

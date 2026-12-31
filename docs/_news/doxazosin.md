@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Doxazosin. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/doxazosin/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Doxazosin
@@ -43,6 +43,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Babnet](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
+
+---
+
+### [استشاري مخ وأعصاب: انخفاض درجات الحرارة والتغير المفاجئ في الطقس يزيدان نوبات الصداع النصفي - موقع الموقع](https://news.google.com/rss/articles/CBMivwJBVV95cUxQZnQxMkxLT2lKYlRVVlhHWVk4SkZ4ellfaHFPZ3BIQUltQUxobEt4Y1k1ZzdSSV9tYzR5V2gyMDA2bGxJVmpoVUNkc0FIMm5XNXA2X3FsbS1OS1d5NUtIMFdGekZjd0l6dEpDbEZYYmFhOEctNDE4bFhmWTlwdm0yUnZQNXFlMzFlYjRRZlI2TmF5NjFKblpjSkQzeDB3djdHZncxUWs0b2hVUzZ5bjNoVjU4VThFemNDQWRPZjlwTDBpd3dKN3lnaEV5cEhPLW5PR19RVkE5RnFrWlEyeHRyOFN4akN6dmhDWmR4dXc4UXkzY01pSUEwUHNQS1JlSEZtWTNvVmdzQVJiY1RlX3ZKbngzbHJDMUVFVUY0OGVqNTZMVmlnOEVTUXFSSWE1ekNzOUhBLWt3aWQzdWZ2bDVF?oc=5)
+
+2026-12-29 <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [موقع الموقع](https://news.google.com/rss/articles/CBMivwJBVV95cUxQZnQxMkxLT2lKYlRVVlhHWVk4SkZ4ellfaHFPZ3BIQUltQUxobEt4Y1k1ZzdSSV9tYzR5V2gyMDA2bGxJVmpoVUNkc0FIMm5XNXA2X3FsbS1OS1d5NUtIMFdGekZjd0l6dEpDbEZYYmFhOEctNDE4bFhmWTlwdm0yUnZQNXFlMzFlYjRRZlI2TmF5NjFKblpjSkQzeDB3djdHZncxUWs0b2hVUzZ5bjNoVjU4VThFemNDQWRPZjlwTDBpd3dKN3lnaEV5cEhPLW5PR19RVkE5RnFrWlEyeHRyOFN4akN6dmhDWmR4dXc4UXkzY01pSUEwUHNQS1JlSEZtWTNvVmdzQVJiY1RlX3ZKbngzbHJDMUVFVUY0OGVqNTZMVmlnOEVTUXFSSWE1ekNzOUhBLWt3aWQzdWZ2bDVF?oc=5)
 
 ---
 
@@ -523,16 +533,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
 
 المصدر: [Euronews.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTVRiU1ZzQjN0amYwRXM3N1ZUdWJlSk1YMHZCYzFiTkRKZVJkVkdrZnJsbS1NbkFLejdYWnpsQUFySE1TZmQ1WTBWQVIxMXQ1MjNqUFliWXJZbFMxTFZqZG1OQ1h1YVprNUlxaHg5ckRCeGFOeVJubjRIdl9WaWsyNFZBU0I0WjdMR2FEc1pLSkFmQktYSVlvMXRIQmpheHJWR1ppVHhWRkxKQQ?oc=5)
-
----
-
-### [مصر تدين الاعتداءات على أراضي الكويت الشقيقة](https://news.google.com/rss/articles/CBMiS0FVX3lxTE12QlpIeFNpc2kzc2dpUUJ5Xy1EMFpDa3FlWnJjT1JXNXQ3ejZwY19IdFVKa0s5NmhfU1F2MXB6MmV1UUdyS1NFSG9hdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
-
-المصدر: [https://ekhbary24.com/](https://news.google.com/rss/articles/CBMiS0FVX3lxTE12QlpIeFNpc2kzc2dpUUJ5Xy1EMFpDa3FlWnJjT1JXNXQ3ejZwY19IdFVKa0s5NmhfU1F2MXB6MmV1UUdyS1NFSG9hdw?oc=5)
 
 ---
 

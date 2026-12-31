@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Rivastigmine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/rivastigmine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Rivastigmine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Rivastigmine؟">
-يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>30 خبرًا</strong> عن <strong>Rivastigmine</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/rivastigmine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (29)
+## أخبار ذات صلة (30)
+
+### [«المياه الزرقاء سارق البصر الصامت».. أ.د. حازم حلمي: قد ترى جيدًا وعينك مريضة - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nVFZ2V085TURfclY4WWhKam1XOS15S0FwVktTN3YtTFhsTU5ZUGFadklPeE4zdERFMHJLY3RfZUxuRllfZnRnckpMSzJqdTFpaGNvLU9B?oc=5)
+
+2026-12-30 <span class="news-indication-tag">المياه الزرقاء</span>
+
+<span class="news-basis">الصلة: “المياه الزرقاء” → داعي الاستعمال المتوقع «الزرق (glaucoma)» (L5)</span>
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nVFZ2V085TURfclY4WWhKam1XOS15S0FwVktTN3YtTFhsTU5ZUGFadklPeE4zdERFMHJLY3RfZUxuRllfZnRnckpMSzJqdTFpaGNvLU9B?oc=5)
+
+---
 
 ### [مختص في أمراض القلب: علاج ارتفاع ضغط الدم لدى مرضى الزهايمر يستوجب الحذر من التداخلات الدوائية والانخفاض المفرط للضغط](https://news.google.com/rss/articles/CBMiWEFVX3lxTE05TV9LQkhPUHBGN01XRmJ2TENCbGtCemZBUFRkM0Fha2JoZFp4Ul9JaVVQS2RBZkZlclUyODdpSDI4Z0dwTW44U2I3R3R2S2J2dGpTYmRJa1I?oc=5)
 

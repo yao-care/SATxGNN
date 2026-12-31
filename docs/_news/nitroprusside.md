@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Nitroprusside. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/nitroprusside/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # أخبار عن Nitroprusside
@@ -50,6 +50,16 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYVphM0lBaVZtZnVtN2k3czNvblRYdHcySXZlQS1rbTJzM0xZb2dLZWljZ0I1VE5hbldpZkpBWFVJWnBQNXpWYXNJNEhFZHN0bHl1M3l6UV9iMFVjUTg1SWd2M0g1cWhZOFhHb1ZQaFRmcFVZZ0Fjdk1vaHZuNFNSTHF0WVN5QQ?oc=5)
+
+---
+
+### [استشاري مخ وأعصاب: انخفاض درجات الحرارة والتغير المفاجئ في الطقس يزيدان نوبات الصداع النصفي - موقع الموقع](https://news.google.com/rss/articles/CBMivwJBVV95cUxQZnQxMkxLT2lKYlRVVlhHWVk4SkZ4ellfaHFPZ3BIQUltQUxobEt4Y1k1ZzdSSV9tYzR5V2gyMDA2bGxJVmpoVUNkc0FIMm5XNXA2X3FsbS1OS1d5NUtIMFdGekZjd0l6dEpDbEZYYmFhOEctNDE4bFhmWTlwdm0yUnZQNXFlMzFlYjRRZlI2TmF5NjFKblpjSkQzeDB3djdHZncxUWs0b2hVUzZ5bjNoVjU4VThFemNDQWRPZjlwTDBpd3dKN3lnaEV5cEhPLW5PR19RVkE5RnFrWlEyeHRyOFN4akN6dmhDWmR4dXc4UXkzY01pSUEwUHNQS1JlSEZtWTNvVmdzQVJiY1RlX3ZKbngzbHJDMUVFVUY0OGVqNTZMVmlnOEVTUXFSSWE1ekNzOUhBLWt3aWQzdWZ2bDVF?oc=5)
+
+2026-12-29 <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [موقع الموقع](https://news.google.com/rss/articles/CBMivwJBVV95cUxQZnQxMkxLT2lKYlRVVlhHWVk4SkZ4ellfaHFPZ3BIQUltQUxobEt4Y1k1ZzdSSV9tYzR5V2gyMDA2bGxJVmpoVUNkc0FIMm5XNXA2X3FsbS1OS1d5NUtIMFdGekZjd0l6dEpDbEZYYmFhOEctNDE4bFhmWTlwdm0yUnZQNXFlMzFlYjRRZlI2TmF5NjFKblpjSkQzeDB3djdHZncxUWs0b2hVUzZ5bjNoVjU4VThFemNDQWRPZjlwTDBpd3dKN3lnaEV5cEhPLW5PR19RVkE5RnFrWlEyeHRyOFN4akN6dmhDWmR4dXc4UXkzY01pSUEwUHNQS1JlSEZtWTNvVmdzQVJiY1RlX3ZKbngzbHJDMUVFVUY0OGVqNTZMVmlnOEVTUXFSSWE1ekNzOUhBLWt3aWQzdWZ2bDVF?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
 
 المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiqgJBVV95cUxOeE51MXFVZ2hCVjhmYUt6bjNBWWExc2NfeDYyc0Nsb1NIZDBVMGh5YlNqQ05PSEdWM0NaVERhN01YNkRRVlhOV2swdDYyWldGaUR3VnlDZlpJNWotYjFEa2c1dXpiSjhxM3VpN2VtcTlGeHVDUHc5cXhRV3ZUS0FZSHhBMkFETndnVE1iNjFqY3JYU1U1aUJhY0hkeFZnT1kybS0wQkI4NGd3YVQ2RlU5bmZrR3BlT2JsdXAzRDN1YlpjaEVsWk9ENlZ4d1B1WUlRRTJxWU1BQ1dWYXJTOE1iYV85UjVGdlBwOTdKdmk0elhiSVQ4a2JCSWk1MzEyM0dobGNtZ2paaEd6Y04wd29DR1pEZmE0QVlRSmk1Tk5KNHZfY05JYXdITm5R?oc=5)
-
----
-
-### [167 أسرة يتيمة تقترب من بيت جديد: حجر الأساس لمشروع «الأسرة الشقيقة» في إسطنبول - نيو ترك بوست](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXllR1JMZkd3YS1LcEhfbVdqRDlRelJTdnBtZnhMS2VFcGJMX2R2VEttZVE2eUlJVU9RT2llZF95OEkwcWhvT3IxYk9EYmkwT1NpWUlvcFpsZUR0YUh2RkpJYWtlSFpzaXhMbXBlUzdBbXBnU0xuUnBSSTFhUjZadnJIV1NPMFktWXNLS19xemMyVy04TWktNnZsSlhHLS12MEZxMFJpakljcTJsOUZTbTYxQkZaYkpfd1E?oc=5)
-
-2026-12-18 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
-
-المصدر: [نيو ترك بوست](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaXllR1JMZkd3YS1LcEhfbVdqRDlRelJTdnBtZnhMS2VFcGJMX2R2VEttZVE2eUlJVU9RT2llZF95OEkwcWhvT3IxYk9EYmkwT1NpWUlvcFpsZUR0YUh2RkpJYWtlSFpzaXhMbXBlUzdBbXBnU0xuUnBSSTFhUjZadnJIV1NPMFktWXNLS19xemMyVy04TWktNnZsSlhHLS12MEZxMFJpakljcTJsOUZTbTYxQkZaYkpfd1E?oc=5)
 
 ---
 

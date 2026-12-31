@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن الزرق (glaucoma)"
+title: "أخبار عن المياه الزرقاء (glaucoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الزرق (glaucoma). 18 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن المياه الزرقاء (glaucoma). 19 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/glaucoma/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
-# أخبار عن الزرق (glaucoma)
+# أخبار عن المياه الزرقاء (glaucoma)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الزرق (glaucoma)؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>الزرق (glaucoma)</strong> و3 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ المياه الزرقاء (glaucoma)؟">
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>المياه الزرقاء (glaucoma)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «الزرق» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «المياه الزرقاء» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (19)
+
+### [«المياه الزرقاء سارق البصر الصامت».. أ.د. حازم حلمي: قد ترى جيدًا وعينك مريضة - بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nVFZ2V085TURfclY4WWhKam1XOS15S0FwVktTN3YtTFhsTU5ZUGFadklPeE4zdERFMHJLY3RfZUxuRllfZnRnckpMSzJqdTFpaGNvLU9B?oc=5)
+
+2026-12-30
+
+المصدر: [بوابة الأهرام](https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nVFZ2V085TURfclY4WWhKam1XOS15S0FwVktTN3YtTFhsTU5ZUGFadklPeE4zdERFMHJLY3RfZUxuRllfZnRnckpMSzJqdTFpaGNvLU9B?oc=5)
+
+---
 
 ### [طقس الزرق – ساعة بساعة، صور أقمار صناعية مباشرة · توقعات 15 يومًا](https://news.google.com/rss/articles/CBMiugFBVV95cUxOd1VXVDM5ZklFcTU5dUdoZjUxbmlXRTU5eUxtcUJQVVMwblNuU1YwUjU0UmExMk9CUGJSZjMxMmZzQlF5MmhOSjdmNjNLS19rOHlvczdfVmNCNWUyb0c4OFZTNVlIZGc3SGJpVnFmYUExWUJ4T0M2UjB1QUxMc2k5RG84LTY1cjBVWENKa1VjUWpxTlY2ZXV0Ym5XRktrdmpWa1ZXWmxBYTl3R2R1eTBLUzZxd2VXaHZOWVE?oc=5)
 
