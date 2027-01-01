@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Spironolactone. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/spironolactone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Spironolactone

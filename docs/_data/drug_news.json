@@ -73,12 +73,17 @@
     {
       "url": "/news/aciclovir/",
       "title": "أخبار عن Aciclovir",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "أخبار عن كوفيد طويل الأمد (sequela of covid-19)",
       "count": 4
+    },
+    {
+      "url": "/news/common-wart/",
+      "title": "أخبار عن الثآليل الشائعة (common wart)",
+      "count": 1
     }
   ],
   "/drugs/acitretin/": [
@@ -97,12 +102,17 @@
     {
       "url": "/news/acyclovir/",
       "title": "أخبار عن Acyclovir",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sequela-of-covid-19/",
       "title": "أخبار عن كوفيد طويل الأمد (sequela of covid-19)",
       "count": 4
+    },
+    {
+      "url": "/news/common-wart/",
+      "title": "أخبار عن الثآليل الشائعة (common wart)",
+      "count": 1
     }
   ],
   "/drugs/adalimumab/": [
@@ -812,12 +822,12 @@
     {
       "url": "/news/caplacizumab/",
       "title": "أخبار عن Caplacizumab",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/hemophilia/",
       "title": "أخبار عن الهيموفيليا (hemophilia)",
-      "count": 11
+      "count": 10
     }
   ],
   "/drugs/carbocisteine/": [
@@ -1150,12 +1160,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "أخبار عن Clofazimine",
-      "count": 32
+      "count": 31
     },
     {
       "url": "/news/malaria/",
       "title": "أخبار عن الملاريا (malaria)",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/leprosy/",
@@ -2724,6 +2734,18 @@
       "count": 1
     }
   ],
+  "/drugs/imiquimod/": [
+    {
+      "url": "/news/imiquimod/",
+      "title": "أخبار عن Imiquimod",
+      "count": 1
+    },
+    {
+      "url": "/news/common-wart/",
+      "title": "أخبار عن الثآليل الشائعة (common wart)",
+      "count": 1
+    }
+  ],
   "/drugs/inclisiran/": [
     {
       "url": "/news/migraine-disorder/",
@@ -2921,12 +2943,12 @@
     {
       "url": "/news/lactulose/",
       "title": "أخبار عن Lactulose",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/nephrolithiasis/",
-      "title": "أخبار عن حصوات الكلى (nephrolithiasis)",
-      "count": 12
+      "title": "أخبار عن حصى الكلى (nephrolithiasis)",
+      "count": 13
     }
   ],
   "/drugs/lamivudine/": [
@@ -4184,12 +4206,12 @@
     {
       "url": "/news/quinidine/",
       "title": "أخبار عن Quinidine",
-      "count": 31
+      "count": 30
     },
     {
       "url": "/news/malaria/",
       "title": "أخبار عن الملاريا (malaria)",
-      "count": 31
+      "count": 30
     }
   ],
   "/drugs/raloxifene/": [

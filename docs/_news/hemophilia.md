@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الهيموفيليا (hemophilia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الهيموفيليا (hemophilia). 11 خبرًا، 6 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الهيموفيليا (hemophilia). 10 خبرًا، 6 من الأدوية ذات الصلة."
 permalink: /news/hemophilia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن الهيموفيليا (hemophilia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الهيموفيليا (hemophilia)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>الهيموفيليا (hemophilia)</strong> و6 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>الهيموفيليا (hemophilia)</strong> و6 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (10)
 
 ### [من البحر الميت إلى البحر الأحمر.. متعايشون مع "الهيموفيليا" يبعثون برسالة أمل وإنجاز - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMiigVBVV95cUxQZ2pEaFRRcm55RlFYWHBqbl9HNWZsazRNTmxjNlFzRW9iSEk5QUZpM0RXU0EyT2VnMVpGempHWVVtRy01ZEdOVEc2Q0FVTXJWYTZ0RDhtcjJMM2JkSUQwWW41dy1xM1ZReXFzbHBCYlpzYzlPQlQ0X3M2OEFZYWFGc1FvVEdqUFkya3FGR2RCRXBGVnVHSFd1bGdaLXNXWFp4RDVneG5lSkQ3WG1zcm9meEVjWnJhZEM4R0k3TWoxSXM5QlZBSkwySlBwZnYyMGRWTEQxb2FEMlhEQlF5aDB3ZW5YVjZFdUFMUGhwZGNWb2hLQkppOXJiOU95bGpGYU1Sc1NXVXc1QmdkdjduYzM2c29LR3ZzUFFjTjljNW1vSFAwMDhXMldxMEVZcFhkM3lJelRQTm5YMjRWb2FhdjdUNTRCMU9Wa1MxeEZLQzVXLW0wNC1hNmFlRXBtaVRyUUYzWlJEX1JMMUZ4VFZObUNEZ2FORUdSQnNrbFNSZlhsZ2E1WldBR1JhbGRGa0QwcnBBWS1lbzBEM0tEM2YtQXpEZ1NpX1dBLXROVVptdzRTekwwaXpFMS13dGxOaUQyX2tHS1FuNmJEZVFLWlhLZkJoc1BkSkRGbGNUV2hNY3YwbGZBeDNnNkM1VWNlTXplOGZBX1FES21LWGljTjcwNkN5NmJKcDBpUUpuX291ekJCT2ZkOFZVTzRoajJnLWRZc1Z0eVhPSDQ1bzdNajBRZ3dXczFZbWkwMUNMOVFKRDhKSElSLV9QdzkwcTNYNF9ud3FJTF9jVllBUUdRSFRsb0VlS2pLZFJvWlNORnZPZHBoVXRISnN6dExTZWFFNXhCY2c2N0NDemRQV2lCUQ?oc=5)
 
@@ -109,14 +109,6 @@ last_modified_at: 2026-12-31
 2026-12-04
 
 المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Gei15ZERuSVFCQ2ZYUXZSV0lSNmtzNVA2dTFoTEJkbGdZUUtQbTBiVklMNURrRWxadWlMNEdSY3RWX3RDVnc?oc=5)
-
----
-
-### [من البحر الميت إلى البحر الأحمر.. متعايشون مع "الهيموفيليا" يبعثون برسالة أمل وإنجاز - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMijAVBVV95cUxPOEJhSS04X0xrM0JXaGJfNllFdmZuV2xMSlRfdTV2TW9JZklNTFRHRS1rQzZqVWFMNXBRcHMtMG04QVZtTi00SXR2VHBqTUlzdjAxM1JWYmRRVWJ1WEdCb1RiQW9RREVWbmZqRTJQMFNKWTdaaG5IdzFWRC1VVnVnM1lYdlRxcGhBUlJiREczekZ4Q25WYTJIMS1yMkhfWDRxdXZzZFFpa2ZQWHM0alQ0UmRXb1NBUnZZYW1wZWM2eXRZZ1U1M2ZnS1I0dHFCQzdrenZucnY4RnNvS0RnUHJfSFNuXzNYMkVkUjhiQm1yV25scG5RX1BMU054ZVF2c0xWdmR4QXo1ZUc5eHI1U3hEQVNqSzU2cWdZZWxoZUl4OTA0eWFnclBJYjF1Z21GTUNLaW9oV3g5dlpWVzdKb014Y1NBeTdkdWRmWHpSRUNVejY2dVd6YWpkWndxTnNFMjd4TV9XeXRia3FmejlfMzJjRWU2R0RFWElEX3AtNzl1LVBVdklncEg1eFFYMXo5Y2ZIdlhHQ3dldnl0bkZ0dkJ0d0N2Z0FhSEdXWWUtSFFVN1lzS3JEenFpdEt1MGFFOS1aYkVxNndqQnJsazh4UzFNR1VVSlkwclladWJaRVNLbmxnbzBHOTFGRHFKajgxak94bkZtWjFseVcyRUFkdEpVVGVyVmtIeTNQTUhldEF1UTFVTTY2bElTNVF6bEpjNGhmMzZaTGFxSDRoRmRYNHBHLTBBN2l0Z1FRNWMtSXVzX182V0xkaE14UkxRYU9yNVNuRThGLTdlT21rWTJWdmRreDg3d3RfV1JEckp1amJaMm1ZTkxsSHM5aXNnR003UlB6dmRqR29HeVM5dFZu?oc=5)
-
-2026-12-02
-
-المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMijAVBVV95cUxPOEJhSS04X0xrM0JXaGJfNllFdmZuV2xMSlRfdTV2TW9JZklNTFRHRS1rQzZqVWFMNXBRcHMtMG04QVZtTi00SXR2VHBqTUlzdjAxM1JWYmRRVWJ1WEdCb1RiQW9RREVWbmZqRTJQMFNKWTdaaG5IdzFWRC1VVnVnM1lYdlRxcGhBUlJiREczekZ4Q25WYTJIMS1yMkhfWDRxdXZzZFFpa2ZQWHM0alQ0UmRXb1NBUnZZYW1wZWM2eXRZZ1U1M2ZnS1I0dHFCQzdrenZucnY4RnNvS0RnUHJfSFNuXzNYMkVkUjhiQm1yV25scG5RX1BMU054ZVF2c0xWdmR4QXo1ZUc5eHI1U3hEQVNqSzU2cWdZZWxoZUl4OTA0eWFnclBJYjF1Z21GTUNLaW9oV3g5dlpWVzdKb014Y1NBeTdkdWRmWHpSRUNVejY2dVd6YWpkWndxTnNFMjd4TV9XeXRia3FmejlfMzJjRWU2R0RFWElEX3AtNzl1LVBVdklncEg1eFFYMXo5Y2ZIdlhHQ3dldnl0bkZ0dkJ0d0N2Z0FhSEdXWWUtSFFVN1lzS3JEenFpdEt1MGFFOS1aYkVxNndqQnJsazh4UzFNR1VVSlkwclladWJaRVNLbmxnbzBHOTFGRHFKajgxak94bkZtWjFseVcyRUFkdEpVVGVyVmtIeTNQTUhldEF1UTFVTTY2bElTNVF6bEpjNGhmMzZaTGFxSDRoRmRYNHBHLTBBN2l0Z1FRNWMtSXVzX182V0xkaE14UkxRYU9yNVNuRThGLTdlT21rWTJWdmRreDg3d3RfV1JEckp1amJaMm1ZTkxsSHM5aXNnR003UlB6dmRqR29HeVM5dFZu?oc=5)
 
 ---
 

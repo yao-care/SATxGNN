@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Lactulose. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/lactulose/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Lactulose
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Lactulose؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Lactulose</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Lactulose</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ last_modified_at: 2026-12-28
 <p><a href="{{ '/drugs/lactulose/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (13)
+
+### [تفتيت حصى الكلى بالليزر لرضيعة في تركيا.. تفاصيل إنقاذ حياة طفلة بكهرمان مرعش - تركيا عاجل](https://news.google.com/rss/articles/CBMilgJBVV95cUxNX2JHV0F2dkJ0YTFMaUlzNFVXRloyZXdZSHpkSTVjVFhQLU1wMVFZTkNwcG1XOG9aVURCaVA0TlV4eXBTZFJ5dFJ1OEIwSzFZbXpTWnhLalYtTEJyWjNZTnZYM21vSzBjbS1Ga1MtVGkyOF81ajFzM3lnSnlTZzExeEFHU0VfNzBNT2NyX0xiSXEwamZVRVBSZ2JlRWRJNGxIWm9XTVlrbmRPZzFpQ2FudzNPWndvcDI4dkpCR0VKWmlSS1ZUZjFadmN5SXB2ZVFQUGV1aDlldjF3MVFOUmNqRkhUbHRXVThGS1MwNlBzUUpiRVBaaVUtY2E5N0x1ZkkwRGdsaFowZVNLcGdqcFoybWJfX0FVQQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">حصى الكلى</span>
+
+<span class="news-basis">الصلة: “حصى الكلى” → داعي الاستعمال المتوقع «الحصيات الكلوية (nephrolithiasis)» (L5)</span>
+
+المصدر: [تركيا عاجل](https://news.google.com/rss/articles/CBMilgJBVV95cUxNX2JHV0F2dkJ0YTFMaUlzNFVXRloyZXdZSHpkSTVjVFhQLU1wMVFZTkNwcG1XOG9aVURCaVA0TlV4eXBTZFJ5dFJ1OEIwSzFZbXpTWnhLalYtTEJyWjNZTnZYM21vSzBjbS1Ga1MtVGkyOF81ajFzM3lnSnlTZzExeEFHU0VfNzBNT2NyX0xiSXEwamZVRVBSZ2JlRWRJNGxIWm9XTVlrbmRPZzFpQ2FudzNPWndvcDI4dkpCR0VKWmlSS1ZUZjFadmN5SXB2ZVFQUGV1aDlldjF3MVFOUmNqRkhUbHRXVThGS1MwNlBzUUpiRVBaaVUtY2E5N0x1ZkkwRGdsaFowZVNLcGdqcFoybWJfX0FVQQ?oc=5)
+
+---
 
 ### [تحذير من الإفراط في تناول الطماطم.. قد تسبب حرقة المعدة وتزيد خطر حصوات الكلى - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxQeFRnNDVHbTJubVl6SUYzdGk3a0J2ODA5cTBJT21rQU9uc2NacFQtME1hVUxKUVF6UlJxTzl3SDNIcDRiY0RjLVdpQmNjY01sTTlFXzNoSVVYSXJuRG1ndW9YaF83YThiMmRXZ1h1RTFVTVYxRk1kQnRBMXBYXzNLak5wSVRreDF3Y0Q2cE1VRjJPMmVDUTJod1dwS1gyaWh5X01ub3BvV1BveElRdUdCalFSQmtVTDhKSnVHekhuWVVTSHBsbGM3Tl9lX0tUcy1US0tjbzhQLWx1dDZWZUFDSmhIZnJhcmYzdUhuS2YwNHJwWWd2MUR0RTltY29nOC10WWNfaUFvRnU5dy1OM1ZockhuM0RsdEhwMXFBaEVOOEFQWldTNkljaW9VNnFwOVZZbW11dHRMWGR6MllOT0cwaG5NbVpWTC1aVGlrVVBnWU5DMlRvRzlwWm81dk9xd3dwYkQ0TVFvMzN4TnVRb0xsRQ?oc=5)
 

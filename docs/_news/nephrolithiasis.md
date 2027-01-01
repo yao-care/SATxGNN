@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن حصوات الكلى (nephrolithiasis)"
+title: "أخبار عن حصى الكلى (nephrolithiasis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن حصوات الكلى (nephrolithiasis). 12 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن حصى الكلى (nephrolithiasis). 13 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/nephrolithiasis/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
-# أخبار عن حصوات الكلى (nephrolithiasis)
+# أخبار عن حصى الكلى (nephrolithiasis)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ حصوات الكلى (nephrolithiasis)؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>حصوات الكلى (nephrolithiasis)</strong> و2 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ حصى الكلى (nephrolithiasis)؟">
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>حصى الكلى (nephrolithiasis)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «حصوات الكلى» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «حصى الكلى» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (13)
+
+### [تفتيت حصى الكلى بالليزر لرضيعة في تركيا.. تفاصيل إنقاذ حياة طفلة بكهرمان مرعش - تركيا عاجل](https://news.google.com/rss/articles/CBMilgJBVV95cUxNX2JHV0F2dkJ0YTFMaUlzNFVXRloyZXdZSHpkSTVjVFhQLU1wMVFZTkNwcG1XOG9aVURCaVA0TlV4eXBTZFJ5dFJ1OEIwSzFZbXpTWnhLalYtTEJyWjNZTnZYM21vSzBjbS1Ga1MtVGkyOF81ajFzM3lnSnlTZzExeEFHU0VfNzBNT2NyX0xiSXEwamZVRVBSZ2JlRWRJNGxIWm9XTVlrbmRPZzFpQ2FudzNPWndvcDI4dkpCR0VKWmlSS1ZUZjFadmN5SXB2ZVFQUGV1aDlldjF3MVFOUmNqRkhUbHRXVThGS1MwNlBzUUpiRVBaaVUtY2E5N0x1ZkkwRGdsaFowZVNLcGdqcFoybWJfX0FVQQ?oc=5)
+
+2026-12-29
+
+المصدر: [تركيا عاجل](https://news.google.com/rss/articles/CBMilgJBVV95cUxNX2JHV0F2dkJ0YTFMaUlzNFVXRloyZXdZSHpkSTVjVFhQLU1wMVFZTkNwcG1XOG9aVURCaVA0TlV4eXBTZFJ5dFJ1OEIwSzFZbXpTWnhLalYtTEJyWjNZTnZYM21vSzBjbS1Ga1MtVGkyOF81ajFzM3lnSnlTZzExeEFHU0VfNzBNT2NyX0xiSXEwamZVRVBSZ2JlRWRJNGxIWm9XTVlrbmRPZzFpQ2FudzNPWndvcDI4dkpCR0VKWmlSS1ZUZjFadmN5SXB2ZVFQUGV1aDlldjF3MVFOUmNqRkhUbHRXVThGS1MwNlBzUUpiRVBaaVUtY2E5N0x1ZkkwRGdsaFowZVNLcGdqcFoybWJfX0FVQQ?oc=5)
+
+---
 
 ### [تحذير من الإفراط في تناول الطماطم.. قد تسبب حرقة المعدة وتزيد خطر حصوات الكلى - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxQeFRnNDVHbTJubVl6SUYzdGk3a0J2ODA5cTBJT21rQU9uc2NacFQtME1hVUxKUVF6UlJxTzl3SDNIcDRiY0RjLVdpQmNjY01sTTlFXzNoSVVYSXJuRG1ndW9YaF83YThiMmRXZ1h1RTFVTVYxRk1kQnRBMXBYXzNLak5wSVRreDF3Y0Q2cE1VRjJPMmVDUTJod1dwS1gyaWh5X01ub3BvV1BveElRdUdCalFSQmtVTDhKSnVHekhuWVVTSHBsbGM3Tl9lX0tUcy1US0tjbzhQLWx1dDZWZUFDSmhIZnJhcmYzdUhuS2YwNHJwWWd2MUR0RTltY29nOC10WWNfaUFvRnU5dy1OM1ZockhuM0RsdEhwMXFBaEVOOEFQWldTNkljaW9VNnFwOVZZbW11dHRMWGR6MllOT0cwaG5NbVpWTC1aVGlrVVBnWU5DMlRvRzlwWm81dk9xd3dwYkQ0TVFvMzN4TnVRb0xsRQ?oc=5)
 

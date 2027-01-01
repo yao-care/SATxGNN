@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Clofazimine. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/clofazimine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Clofazimine؟">
-يوجد حاليًا <strong>32 خبرًا</strong> عن <strong>Clofazimine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>Clofazimine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (32)
+## أخبار ذات صلة (31)
 
 ### [بعد عودته من أنغولا بعد أربع سنوات، أصيب الشاب بمرض الملاريا الحاد، حيث وصلت مستويات الطفيليات إلى ما يقرب من 100000/مم³ من الدم.](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmRSbkN2ellWcGlpV1BHOTFhd01jQ0sxLW55cmpSN3UyWUVwb1BOYTEyb2Z0UXN4Y0dhcU8wbjlHbzc1MFY2QnNqWDZ0U3EwajZfeUdJOUhndm5ScVJjek5ON213ZEtyWG9BdjhrcjNqanIxYzQxX1dQbDUxUE5lRGw2WFZiTkZLMmZrQUwzV00wOFFEZ0w3UjVIeWRkdktRcTI4QnluaHlfSVdtajhha1ZhdjR6LTdIRFZ3OThn?oc=5)
 
@@ -344,16 +344,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">الصلة: “الملاريا” → داعي الاستعمال المتوقع «malaria» (L5)</span>
 
 المصدر: [وزارة الخارجية المصرية](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xbjgzcjNsaFZoLWRqSXZYUTMzNDB4ekhaZG10VjhyeVU2MFRySmFleVNybEc2NmgtUTk0eTBsNkZOY0ZidDlpSnVGRUszRGNPMkFsS0JtMnJpZ2kwSkJjdjRuQ3N4ZDV4bzFQdlRn?oc=5)
-
----
-
-### [مصر تتحرك قبل فوات الأوان: بعثة طبية عاجلة إلى السودان لوقف زحف الملاريا نحو الحدود - تحت المجهر](https://news.google.com/rss/articles/CBMinAVBVV95cUxQdHF3OFJEZjdDRGN4ekhibDVsenhNeTJzRDBXQkFZTEtLZ1VCd2x3cFpwZDM5MzRXZl9WNHhOd0xfNjBZRXZWREJYLXdYd01MaG1lX2JLN2NHeVFwbXVKNjliUWxUYmZxTW1BcWJ2VE1TZl9tR0F4SnduaHhFbEpBRlMyTDAtSUhYYWo1ejBPR3lrVjN6U01XTVpxNWZaN3hjdXp5RjBKbW5EeWtDSWNaZnFSZDNrT0dQUFE4Z0ZfR3I5dXloczBjVFBsckhURUFXUzE3cm9VOFNnM0RYOFY4cjY3c2NnV05xOWJ0S2ktVzFDa3lJNVg4cXl0NnpRUXd5OGV0aUQ1QWtnYmxZMnI1Z2hVaTd5QjRUYnVPNHdEU1dTdzhDMkNzWEItRFktZFRuajMtY2M2eF9NSm9Ma3hTMEdmNzlwNm5PVEV0OVcyV0lfSFlLTmdDVVdpVmNlRDJ6X1pYTkhrQUdnTThOdndhNDZ2aXpuYllzQ3dmVU9IUVdPR1p2VkQxZjJPV3QzaUhCdHgtUkJRVV96MUl0STVzVDA5TnRXUzhXVHVfXy11ZDM4MUdURTBGLVJVOTlkZVVlTy1CU2pPYllyZ2h3QnlYeEJncVdyOTRhZkRjdTgxMlQ5RmJ5WVkydGVBcTljMG5ObTItTzVReHBmaDg0NWI0ZUctbHdtbmRxSjFxUWp3NDMyN3E5MHNNQVZyWDNxd0lkQ2dxdGpxWEtFN19IZHJFeWtaXzY2dEFmcDZ0Njh6NzFuajU4dzF3SXU1TWw1QmpkeFBNZmVIMkhKTldzRjdudzB1eHFxSGstMEJWcHZFMXRVTkJ3QUJDZnowdDFna1BvY0ZTdWFYSF9oWEdPS1dkX1FmWWlmOERYRlBXaw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">الملاريا</span>
-
-<span class="news-basis">الصلة: “الملاريا” → داعي الاستعمال المتوقع «malaria» (L5)</span>
-
-المصدر: [تحت المجهر](https://news.google.com/rss/articles/CBMinAVBVV95cUxQdHF3OFJEZjdDRGN4ekhibDVsenhNeTJzRDBXQkFZTEtLZ1VCd2x3cFpwZDM5MzRXZl9WNHhOd0xfNjBZRXZWREJYLXdYd01MaG1lX2JLN2NHeVFwbXVKNjliUWxUYmZxTW1BcWJ2VE1TZl9tR0F4SnduaHhFbEpBRlMyTDAtSUhYYWo1ejBPR3lrVjN6U01XTVpxNWZaN3hjdXp5RjBKbW5EeWtDSWNaZnFSZDNrT0dQUFE4Z0ZfR3I5dXloczBjVFBsckhURUFXUzE3cm9VOFNnM0RYOFY4cjY3c2NnV05xOWJ0S2ktVzFDa3lJNVg4cXl0NnpRUXd5OGV0aUQ1QWtnYmxZMnI1Z2hVaTd5QjRUYnVPNHdEU1dTdzhDMkNzWEItRFktZFRuajMtY2M2eF9NSm9Ma3hTMEdmNzlwNm5PVEV0OVcyV0lfSFlLTmdDVVdpVmNlRDJ6X1pYTkhrQUdnTThOdndhNDZ2aXpuYllzQ3dmVU9IUVdPR1p2VkQxZjJPV3QzaUhCdHgtUkJRVV96MUl0STVzVDA5TnRXUzhXVHVfXy11ZDM4MUdURTBGLVJVOTlkZVVlTy1CU2pPYllyZ2h3QnlYeEJncVdyOTRhZkRjdTgxMlQ5RmJ5WVkydGVBcTljMG5ObTItTzVReHBmaDg0NWI0ZUctbHdtbmRxSjFxUWp3NDMyN3E5MHNNQVZyWDNxd0lkQ2dxdGpxWEtFN19IZHJFeWtaXzY2dEFmcDZ0Njh6NzFuajU4dzF3SXU1TWw1QmpkeFBNZmVIMkhKTldzRjdudzB1eHFxSGstMEJWcHZFMXRVTkJ3QUJDZnowdDFna1BvY0ZTdWFYSF9oWEdPS1dkX1FmWWlmOERYRlBXaw?oc=5)
 
 ---
 

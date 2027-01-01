@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Acyclovir. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/acyclovir/
-last_modified_at: 2026-12-17
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Acyclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Acyclovir؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Acyclovir</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Acyclovir</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-17
 <p><a href="{{ '/drugs/acyclovir/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [مايو كلينيك.. الثآليل الشائعة](https://news.google.com/rss/articles/CBMilgJBVV95cUxPdExKVWFDcUREMVM3SEVRZE5tWXFuZWZwMk9GNDBpV1VWM1JQeG52RGs3cU5DVHFFdi1RNEJreDJUUFA0SHhLc0VNNUZJV29xMlFDQkIwYndFdUtHNEJSNTk0dnBfLXMzVGFwWTRmRmRLLXotVmxnLVVxVEJIRjlOYnhtWkM2ZTJCbm1CMDU4TUJhRTZuTEVJSXFzcElsME9oS2xyMXpybFZxY0tMT0RRaElfUmFnUXF5bExlX3VZS05zcjl0X3VmaTdGcWtKNVNIdGZVUEZsR2xBNFRCWUE3TUpQLVpzNzd3UkpoMkVCNHJSN2F6WXhRcG5OMUc1M0sySDE4VktSRmc5T3FjYW9udEpCZmVMZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الثآليل الشائعة</span>
+
+<span class="news-basis">الصلة: “الثآليل الشائعة” → داعي الاستعمال المتوقع «الثآليل الشائعة (common wart)» (L5)</span>
+
+المصدر: [الشرق](https://news.google.com/rss/articles/CBMilgJBVV95cUxPdExKVWFDcUREMVM3SEVRZE5tWXFuZWZwMk9GNDBpV1VWM1JQeG52RGs3cU5DVHFFdi1RNEJreDJUUFA0SHhLc0VNNUZJV29xMlFDQkIwYndFdUtHNEJSNTk0dnBfLXMzVGFwWTRmRmRLLXotVmxnLVVxVEJIRjlOYnhtWkM2ZTJCbm1CMDU4TUJhRTZuTEVJSXFzcElsME9oS2xyMXpybFZxY0tMT0RRaElfUmFnUXF5bExlX3VZS05zcjl0X3VmaTdGcWtKNVNIdGZVUEZsR2xBNFRCWUE3TUpQLVpzNzd3UkpoMkVCNHJSN2F6WXhRcG5OMUc1M0sySDE4VktSRmc5T3FjYW9udEpCZmVMZw?oc=5)
+
+---
 
 ### [دراسة أميركية لاختبار فاعلية "سيماغلوتايد" في علاج كوفيد طويل الأمد](https://news.google.com/rss/articles/CBMiRkFVX3lxTE1yQ1pzZ2ZyWTN5dHFUMU5kLV9qWUhNeGlFMDFubjQtcUlURnVPQjZadlp6dHlkb2tsUUNYMjJ1d3A5SWRQZlE?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Caplacizumab. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/caplacizumab/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Caplacizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Caplacizumab؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Caplacizumab</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Caplacizumab</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/caplacizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (10)
 
 ### [من البحر الميت إلى البحر الأحمر.. متعايشون مع "الهيموفيليا" يبعثون برسالة أمل وإنجاز - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMiigVBVV95cUxQZ2pEaFRRcm55RlFYWHBqbl9HNWZsazRNTmxjNlFzRW9iSEk5QUZpM0RXU0EyT2VnMVpGempHWVVtRy01ZEdOVEc2Q0FVTXJWYTZ0RDhtcjJMM2JkSUQwWW41dy1xM1ZReXFzbHBCYlpzYzlPQlQ0X3M2OEFZYWFGc1FvVEdqUFkya3FGR2RCRXBGVnVHSFd1bGdaLXNXWFp4RDVneG5lSkQ3WG1zcm9meEVjWnJhZEM4R0k3TWoxSXM5QlZBSkwySlBwZnYyMGRWTEQxb2FEMlhEQlF5aDB3ZW5YVjZFdUFMUGhwZGNWb2hLQkppOXJiOU95bGpGYU1Sc1NXVXc1QmdkdjduYzM2c29LR3ZzUFFjTjljNW1vSFAwMDhXMldxMEVZcFhkM3lJelRQTm5YMjRWb2FhdjdUNTRCMU9Wa1MxeEZLQzVXLW0wNC1hNmFlRXBtaVRyUUYzWlJEX1JMMUZ4VFZObUNEZ2FORUdSQnNrbFNSZlhsZ2E1WldBR1JhbGRGa0QwcnBBWS1lbzBEM0tEM2YtQXpEZ1NpX1dBLXROVVptdzRTekwwaXpFMS13dGxOaUQyX2tHS1FuNmJEZVFLWlhLZkJoc1BkSkRGbGNUV2hNY3YwbGZBeDNnNkM1VWNlTXplOGZBX1FES21LWGljTjcwNkN5NmJKcDBpUUpuX291ekJCT2ZkOFZVTzRoajJnLWRZc1Z0eVhPSDQ1bzdNajBRZ3dXczFZbWkwMUNMOVFKRDhKSElSLV9QdzkwcTNYNF9ud3FJTF9jVllBUUdRSFRsb0VlS2pLZFJvWlNORnZPZHBoVXRISnN6dExTZWFFNXhCY2c2N0NDemRQV2lCUQ?oc=5)
 
@@ -140,16 +140,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">الصلة: “الهيموفيليا” → داعي الاستعمال المتوقع «hemophilia» (L5)</span>
 
 المصدر: [بوابة الوفد الإلكترونية](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9Gei15ZERuSVFCQ2ZYUXZSV0lSNmtzNVA2dTFoTEJkbGdZUUtQbTBiVklMNURrRWxadWlMNEdSY3RWX3RDVnc?oc=5)
-
----
-
-### [من البحر الميت إلى البحر الأحمر.. متعايشون مع "الهيموفيليا" يبعثون برسالة أمل وإنجاز - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMijAVBVV95cUxPOEJhSS04X0xrM0JXaGJfNllFdmZuV2xMSlRfdTV2TW9JZklNTFRHRS1rQzZqVWFMNXBRcHMtMG04QVZtTi00SXR2VHBqTUlzdjAxM1JWYmRRVWJ1WEdCb1RiQW9RREVWbmZqRTJQMFNKWTdaaG5IdzFWRC1VVnVnM1lYdlRxcGhBUlJiREczekZ4Q25WYTJIMS1yMkhfWDRxdXZzZFFpa2ZQWHM0alQ0UmRXb1NBUnZZYW1wZWM2eXRZZ1U1M2ZnS1I0dHFCQzdrenZucnY4RnNvS0RnUHJfSFNuXzNYMkVkUjhiQm1yV25scG5RX1BMU054ZVF2c0xWdmR4QXo1ZUc5eHI1U3hEQVNqSzU2cWdZZWxoZUl4OTA0eWFnclBJYjF1Z21GTUNLaW9oV3g5dlpWVzdKb014Y1NBeTdkdWRmWHpSRUNVejY2dVd6YWpkWndxTnNFMjd4TV9XeXRia3FmejlfMzJjRWU2R0RFWElEX3AtNzl1LVBVdklncEg1eFFYMXo5Y2ZIdlhHQ3dldnl0bkZ0dkJ0d0N2Z0FhSEdXWWUtSFFVN1lzS3JEenFpdEt1MGFFOS1aYkVxNndqQnJsazh4UzFNR1VVSlkwclladWJaRVNLbmxnbzBHOTFGRHFKajgxak94bkZtWjFseVcyRUFkdEpVVGVyVmtIeTNQTUhldEF1UTFVTTY2bElTNVF6bEpjNGhmMzZaTGFxSDRoRmRYNHBHLTBBN2l0Z1FRNWMtSXVzX182V0xkaE14UkxRYU9yNVNuRThGLTdlT21rWTJWdmRreDg3d3RfV1JEckp1amJaMm1ZTkxsSHM5aXNnR003UlB6dmRqR29HeVM5dFZu?oc=5)
-
-2026-12-02 <span class="news-indication-tag">الهيموفيليا</span>
-
-<span class="news-basis">الصلة: “الهيموفيليا” → داعي الاستعمال المتوقع «hemophilia» (L5)</span>
-
-المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMijAVBVV95cUxPOEJhSS04X0xrM0JXaGJfNllFdmZuV2xMSlRfdTV2TW9JZklNTFRHRS1rQzZqVWFMNXBRcHMtMG04QVZtTi00SXR2VHBqTUlzdjAxM1JWYmRRVWJ1WEdCb1RiQW9RREVWbmZqRTJQMFNKWTdaaG5IdzFWRC1VVnVnM1lYdlRxcGhBUlJiREczekZ4Q25WYTJIMS1yMkhfWDRxdXZzZFFpa2ZQWHM0alQ0UmRXb1NBUnZZYW1wZWM2eXRZZ1U1M2ZnS1I0dHFCQzdrenZucnY4RnNvS0RnUHJfSFNuXzNYMkVkUjhiQm1yV25scG5RX1BMU054ZVF2c0xWdmR4QXo1ZUc5eHI1U3hEQVNqSzU2cWdZZWxoZUl4OTA0eWFnclBJYjF1Z21GTUNLaW9oV3g5dlpWVzdKb014Y1NBeTdkdWRmWHpSRUNVejY2dVd6YWpkWndxTnNFMjd4TV9XeXRia3FmejlfMzJjRWU2R0RFWElEX3AtNzl1LVBVdklncEg1eFFYMXo5Y2ZIdlhHQ3dldnl0bkZ0dkJ0d0N2Z0FhSEdXWWUtSFFVN1lzS3JEenFpdEt1MGFFOS1aYkVxNndqQnJsazh4UzFNR1VVSlkwclladWJaRVNLbmxnbzBHOTFGRHFKajgxak94bkZtWjFseVcyRUFkdEpVVGVyVmtIeTNQTUhldEF1UTFVTTY2bElTNVF6bEpjNGhmMzZaTGFxSDRoRmRYNHBHLTBBN2l0Z1FRNWMtSXVzX182V0xkaE14UkxRYU9yNVNuRThGLTdlT21rWTJWdmRreDg3d3RfV1JEckp1amJaMm1ZTkxsSHM5aXNnR003UlB6dmRqR29HeVM5dFZu?oc=5)
 
 ---
 
