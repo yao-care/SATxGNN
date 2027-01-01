@@ -56,7 +56,13 @@ description: "Sorafenib: الاستطباب الجديد المتوقع السا
 
 وفقًا لقسم «Mechanism of Action» في معلومات الوصف المعتمدة من إدارة الغذاء والدواء الأمريكية (Prescribing Information) لـ Sorafenib (ترجمة غير رسمية): «سورافينيب مثبط للكينازات يقلل تكاثر الخلايا الورمية في المختبر. وقد ثبت أن سورافينيب يثبط كينازات متعددة داخل الخلايا (c-CRAF وBRAF وBRAF الطافر) وكينازات على سطح الخلية (KIT وFLT- 3 وRET وRET/PTC وVEGFR-1 وVEGFR- 2 وVEGFR- 3 وPDGFR-ß).» النص الأصلي بالإنجليزية: "Sorafenib is a kinase inhibitor that decreases tumor cell proliferation in vitro. Sorafenib was shown to inhibit multiple intracellular (c-CRAF, BRAF and mutant BRAF) and cell surface kinases (KIT, FLT- 3, RET, RET/PTC, VEGFR-1, VEGFR- 2, VEGFR- 3, and PDGFR-ß)." ([DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0)، إصدار 2023-08-28؛ تاريخ الاطلاع 2026-11-20). غير أن المعروف أن سورافينيب يثبّط مسار RAF/MEK/ERK، ويثبّط أيضاً مستقبلات VEGFR وPDGFR التي تقود تكوّن الأوعية الدموية ونمو الورم في الساركومات الرخوة.
 
-تدعم دراسات ما قبل السريرية صلة هذه المسارات بالمرض. فقد درست إحداها خطوطاً خلوية لساركومة شحمية غير متمايزة ولأورام غمد العصب المحيطي الخبيثة، وأظهرت نماذج الطعوم ال異種 للساركومة الشحمية غير المتمايزة انخفاضاً في PTEN واستجابة لتثبيط مسار PI3K.
+تدعم دراسات ما قبل السريرية صلة هذه المسارات بالمرض. فقد درست إحداها خطوطاً خلوية لساركومة شحمية غير متمايزة ولأورام غمد العصب المحيطي الخبيثة، وأظهرت نماذج الطعوم الغيرية (xenograft) للساركومة الشحمية غير المتمايزة انخفاضاً في PTEN واستجابة لتثبيط مسار PI3K.
+
+<!-- review:begin sa-lang-20270101-sorafenib-1 -->
+
+> **تصحيح بعد المراجعة (2027-01-01)**: كان النص الأصلي: «تدعم دراسات ما قبل السريرية صلة هذه المسارات بالمرض. فقد درست إحداها خطوطاً خلوية لساركومة شحمية غير متمايزة ولأورام غمد العصب المحيطي الخبيثة، وأظهرت نماذج الطعوم ال異種 للساركومة الشحمية غير المتمايزة انخفاضاً في PTEN واستجابة لتثبيط مسار PI3K.» تصحيح: احتوى النص على كلمات بلغة أخرى دخلت عند توليد التقرير. لم يتغيّر سوى الصياغة؛ أما الحقائق وتنبؤ النموذج ومستوى الأدلة والقرار فلم تتغيّر. المصدر: [本站語言設定 SATxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SATxGNN/blob/main/docs/_config.yml)؛ [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end sa-lang-20270101-sorafenib-1 -->
 
 في المقابل، النشاط السريري في الساركوما يعتمد على النمط النسيجي، وقد أظهرت الساركومة الشحمية تاريخياً استجابة محدودة لسورافينيب. لذلك يبقى التنبؤ فرضية بحثية تحتاج إلى اختبار مباشر، وليس دليلاً على فعالية.
 
@@ -73,10 +79,22 @@ description: "Sorafenib: الاستطباب الجديد المتوقع السا
 | [21751200](https://pubmed.ncbi.nlm.nih.gov/21751200/) | 2012 | تجربة المرحلة الثانية | Cancer | تجربة SWOG S0505 لسورافينيب في الساركوما الرخوة المتقدمة، وهو دواء متعدد الكينازات يستهدف RAF وVEGFR وPDGF وغيرها |
 | [24554062](https://pubmed.ncbi.nlm.nih.gov/24554062/) | 2014 | تجربة المرحلة الأولى | Annals of Surgical Oncology | سورافينيب مع العلاج الإشعاعي المطابق قبل الجراحة في الساركوما الرخوة الموضعية المتقدمة في الأطراف |
 | [18413802](https://pubmed.ncbi.nlm.nih.gov/18413802/) | 2008 | دراسة ما قبل سريرية | Molecular Cancer Therapeutics | تثبيط النمو وإشارات MAPK في خلايا أورام غمد العصب، مع اختبار خطين خلويين للساركومة الشحمية غير المتمايزة |
-| [23416162](https://pubmed.ncbi.nlm.nih.gov/23416162/) | 2013 | دراسة ما قبل سريرية | The American Journal of Pathology | نماذج طعوم異種 للساركومة الشحمية غير المتمايزة تُظهر انخفاض PTEN واستجابة لتثبيط مسار PI3K |
+| [23416162](https://pubmed.ncbi.nlm.nih.gov/23416162/) | 2013 | دراسة ما قبل سريرية | The American Journal of Pathology | نماذج طعوم غيرية (xenograft) للساركومة الشحمية غير المتمايزة تُظهر انخفاض PTEN واستجابة لتثبيط مسار PI3K |
 | [22987955](https://pubmed.ncbi.nlm.nih.gov/22987955/) | 2012 | مراجعة | Annals of Oncology | العلاج الدوائي للساركومات الرخوة يتحدد بالنمط النسيجي، مع نشاط مرتفع لتراكتيدين في الساركومة الشحمية المخاطانية |
 | [24712007](https://pubmed.ncbi.nlm.nih.gov/24712007/) | 2014 | مراجعة | Magyar Onkologia | العلاج الدوائي للساركومات الرخوة لدى البالغين موجَّه بالنمط النسيجي |
-| [36003796](https://pubmed.ncbi.nlm.nih.gov/36003796/) | 2022 | مراجعة | Frontiers in Oncology | نماذج الطعوم異種 المشتقة من المرضى للساركوما واختبار مثبطات CDK، وليس سورافينيب |
+| [36003796](https://pubmed.ncbi.nlm.nih.gov/36003796/) | 2022 | مراجعة | Frontiers in Oncology | نماذج الطعوم الغيرية (xenograft) المشتقة من المرضى للساركوما واختبار مثبطات CDK، وليس سورافينيب |
+
+<!-- review:begin sa-lang-20270101-sorafenib-2 -->
+
+> **تصحيح بعد المراجعة (2027-01-01)**: كان النص الأصلي: «[23416162](https://pubmed.ncbi.nlm.nih.gov/23416162/) / 2013 / دراسة ما قبل سريرية / The American Journal of Pathology / نماذج طعوم異種 للساركومة الشحمية غير المتمايزة تُظهر انخفاض PTEN واستجابة لتثبيط مسار PI3K» تصحيح: احتوى النص على كلمات بلغة أخرى دخلت عند توليد التقرير. لم يتغيّر سوى الصياغة؛ أما الحقائق وتنبؤ النموذج ومستوى الأدلة والقرار فلم تتغيّر. المصدر: [本站語言設定 SATxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SATxGNN/blob/main/docs/_config.yml)؛ [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end sa-lang-20270101-sorafenib-2 -->
+
+<!-- review:begin sa-lang-20270101-sorafenib-3 -->
+
+> **تصحيح بعد المراجعة (2027-01-01)**: كان النص الأصلي: «[36003796](https://pubmed.ncbi.nlm.nih.gov/36003796/) / 2022 / مراجعة / Frontiers in Oncology / نماذج الطعوم異種 المشتقة من المرضى للساركوما واختبار مثبطات CDK، وليس سورافينيب» تصحيح: احتوى النص على كلمات بلغة أخرى دخلت عند توليد التقرير. لم يتغيّر سوى الصياغة؛ أما الحقائق وتنبؤ النموذج ومستوى الأدلة والقرار فلم تتغيّر. المصدر: [本站語言設定 SATxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SATxGNN/blob/main/docs/_config.yml)؛ [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end sa-lang-20270101-sorafenib-3 -->
 
 <!-- review:begin sa-lt-20261225-sorafenib-1 -->
 
@@ -168,6 +186,9 @@ description: "Sorafenib: الاستطباب الجديد المتوقع السا
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: Nexavar (sorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b50667e4-5ebc-4968-a646-d605058dbef0) |
 | 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 2) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
 | 2026-12-25 | تجارب سريرية مسجلة في السعودية: 4 (مصفاة من ClinicalTrials.gov حسب دولة موقع البحث) | أُضيف قسم موثّق بالمصادر | [ClinicalTrials.gov](https://clinicaltrials.gov/) |
+| 2027-01-01 | تدعم دراسات ما قبل السريرية صلة هذه المسارات بالمرض. فقد درست إحداها خطوطاً خلوية لساركومة شحمية غير متمايزة ولأورام غمد العصب المحيطي الخبيثة، وأظهرت نماذج الطعوم ال異種 للساركومة الشحمية غير المتمايزة انخفاضاً في PTEN واستجابة لتثبيط مسار PI3K. | صُحّح | [本站語言設定 SATxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SATxGNN/blob/main/docs/_config.yml)؛ [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | [23416162](https://pubmed.ncbi.nlm.nih.gov/23416162/) / 2013 / دراسة ما قبل سريرية / The American Journal of Pathology / نماذج طعوم異種 للساركومة الشحمية غير المتمايزة تُظهر انخفاض PTEN واستجابة لتثبيط مسار PI3K | صُحّح | [本站語言設定 SATxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SATxGNN/blob/main/docs/_config.yml)؛ [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
+| 2027-01-01 | [36003796](https://pubmed.ncbi.nlm.nih.gov/36003796/) / 2022 / مراجعة / Frontiers in Oncology / نماذج الطعوم異種 المشتقة من المرضى للساركوما واختبار مثبطات CDK، وليس سورافينيب | صُحّح | [本站語言設定 SATxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SATxGNN/blob/main/docs/_config.yml)؛ [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

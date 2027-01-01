@@ -33,8 +33,14 @@ predicted_indications: ["amenorrhea (disease)"]
 
 </div>
 
-## نوريلجيستромين: من الاستطباب الأصلي غير المحدد إلى انقطاع الطمث (Amenorrhea)
+## نوريلجيسترومين: من الاستطباب الأصلي غير المحدد إلى انقطاع الطمث (Amenorrhea)
 {: .text-alpha }
+
+<!-- review:begin sa-lang-20270101-norelgestromin-1 -->
+
+> **تصحيح بعد المراجعة (2027-01-01)**: كان النص الأصلي: «## نوريلجيستромين: من الاستطباب الأصلي غير المحدد إلى انقطاع الطمث (Amenorrhea)» تصحيح: احتوى النص على كلمات بلغة أخرى دخلت عند توليد التقرير. لم يتغيّر سوى الصياغة؛ أما الحقائق وتنبؤ النموذج ومستوى الأدلة والقرار فلم تتغيّر. المصدر: [本站語言設定 SATxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SATxGNN/blob/main/docs/_config.yml)؛ [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end sa-lang-20270101-norelgestromin-1 -->
 
 ## ملخص في جملة واحدة
 
@@ -160,6 +166,7 @@ predicted_indications: ["amenorrhea (disease)"]
 | 2026-11-06 | حُذف: «التراخيص المحلية ملغاة» | صُحّح (عُدّل في 2026-11-24؛ النسخة السابقة محفوظة في السجل) | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data)؛ [الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/) |
 | 2026-11-20 | استُبدلت عبارة «لا تتوفر بيانات عن آلية العمل» بمقتطف من معلومات الوصف الأمريكية | استُبدلت عبارة عدم توفر بيانات آلية العمل بمقتطف موثق المصدر | [DailyMed: norelgestromin and ethinyl estradiol prescribing information, Zydus Pharmaceuticals USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10fa1458-c8ed-4197-922a-1ba7271d2b02) |
 | 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 1) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2027-01-01 | ## نوريلجيستромين: من الاستطباب الأصلي غير المحدد إلى انقطاع الطمث (Amenorrhea) | صُحّح | [本站語言設定 SATxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SATxGNN/blob/main/docs/_config.yml)؛ [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

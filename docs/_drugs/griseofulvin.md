@@ -72,7 +72,13 @@ predicted_indications: ["myiasis", "creeping myiasis", "furuncular myiasis", "wo
 | 2 | داء الذباب الزاحف (Creeping myiasis) | 0.9934 | L5 | لا صلة آلية مثبتة؛ لا نشاط معروف مبيد لليرقات |
 | 3 | داء الذباب الدمّلي (Furuncular myiasis) | 0.9934 | L5 | لا نشاط موثق ضد يرقات الذباب |
 | 4 | داء الذباب الجرحي (Wound myiasis) | 0.9934 | L5 | الدرجة صادرة عن نموذج TxGNN (تعلّم عميق)، وقد تعكس أوجه تشابه تعلّمها النموذج بين أمراض مترابطة، وليست دليلاً بيولوجياً |
-| 5 | داء المشوكات الحبيبية (Echinococcus granulosus) | 0.9932 | L5 | صلة ضعيفة وتخمينية عبر التوبولين؛ يتوفر علاج معياري (ألبендازول، جراحة) |
+| 5 | داء المشوكات الحبيبية (Echinococcus granulosus) | 0.9932 | L5 | صلة ضعيفة وتخمينية عبر التوبولين؛ يتوفر علاج معياري (ألبيندازول، جراحة) |
+
+<!-- review:begin sa-lang-20270101-griseofulvin-1 -->
+
+> **تصحيح بعد المراجعة (2027-01-01)**: كان النص الأصلي: «5 / داء المشوكات الحبيبية (Echinococcus granulosus) / 0.9932 / L5 / صلة ضعيفة وتخمينية عبر التوبولين؛ يتوفر علاج معياري (ألبендازول، جراحة)» تصحيح: احتوى النص على كلمات بلغة أخرى دخلت عند توليد التقرير. لم يتغيّر سوى الصياغة؛ أما الحقائق وتنبؤ النموذج ومستوى الأدلة والقرار فلم تتغيّر. المصدر: [本站語言設定 SATxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SATxGNN/blob/main/docs/_config.yml)؛ [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end sa-lang-20270101-griseofulvin-1 -->
 
 ---
 
@@ -182,6 +188,7 @@ predicted_indications: ["myiasis", "creeping myiasis", "furuncular myiasis", "wo
 | 2026-12-01 | «الدواء مسوّق حالياً، وجميع التراخيص الخمسة سارية (5 من 5).» ← «الأعداد الحالية للتراخيص وحالاتها في جدول النظرة السريعة وجدول التراخيص في هذا القسم.» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-01 | «- الدواء مسوّق في المملكة وجميع التراخيص سارية (5 من 5)، وبيانات» ← «- بيانات» | صُحّح | [SFDA – البيانات المفتوحة (قائمة الأدوية المسجلة)](https://www.sfda.gov.sa/en/open-data) |
 | 2026-12-25 | ملخص وقائع التسجيل في السعودية (عدد المستحضرات المدرجة حالياً: 5) | أُضيف قسم موثّق بالمصادر | [قائمة المستحضرات المسجلة لدى الهيئة العامة للغذاء والدواء (SFDA)](https://www.sfda.gov.sa/en/drugs-list) |
+| 2027-01-01 | 5 / داء المشوكات الحبيبية (Echinococcus granulosus) / 0.9932 / L5 / صلة ضعيفة وتخمينية عبر التوبولين؛ يتوفر علاج معياري (ألبендازول، جراحة) | صُحّح | [本站語言設定 SATxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/SATxGNN/blob/main/docs/_config.yml)؛ [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 
