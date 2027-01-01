@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Aflibercept. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/aflibercept/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Aflibercept
@@ -34,6 +34,36 @@ last_modified_at: 2026-12-28
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [الصحة تحذر أسر أطفال السكري من مضاعفة جرعات الإنسولين - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tYXF6RHB0NEEweERGek1fcDN5UHR3bF9sWFo1X3RKYkp5MG9aM3Nlbl95aDd4MUFkTVVUQUxuNE9zMDFOYnhzOTB6VUJzYkJC?oc=5)
+
+2026-12-29 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tYXF6RHB0NEEweERGek1fcDN5UHR3bF9sWFo1X3RKYkp5MG9aM3Nlbl95aDd4MUFkTVVUQUxuNE9zMDFOYnhzOTB6VUJzYkJC?oc=5)
+
+---
+
+### [جمعية السكري البحرينية تعقد ورشة «المدرسة الآمنة لطلبة السكري» بالتعاون مع وزارة التربية والتعليم - جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTE04aW1YcGVPcHA5aUxGUmxoWDIyZG1OLUNjSjZFOHprdG5ILTA2Yl8tOEFNY2xpdmFGYWFHSE9paEV4UHlDZk1Ec2JSNnFtTGtMMnNiYWdiaVdFeHB5WmxVN2NrTUtFTkMxQlJpVWViZTFsdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTE04aW1YcGVPcHA5aUxGUmxoWDIyZG1OLUNjSjZFOHprdG5ILTA2Yl8tOEFNY2xpdmFGYWFHSE9paEV4UHlDZk1Ec2JSNnFtTGtMMnNiYWdiaVdFeHB5WmxVN2NrTUtFTkMxQlJpVWViZTFsdw?oc=5)
+
+---
+
+### [الحركة اليومية تساعد مرضى السكري على ضبط السكر - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iTE4xYjVmQ3NPSnhoTmJCVFFxZk91dGpxUnpkZmtkNGVEbEZKNWlVQ0VsZGVWak9KeWNKUnVTN3ZUaXZYREVwMloza3pqdGxk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iTE4xYjVmQ3NPSnhoTmJCVFFxZk91dGpxUnpkZmtkNGVEbEZKNWlVQ0VsZGVWak9KeWNKUnVTN3ZUaXZYREVwMloza3pqdGxk?oc=5)
+
+---
 
 ### [من ضغط الدم إلى السكري.. فوائد غير متوقعة للموز - اخبارك نت](https://news.google.com/rss/articles/CBMijANBVV95cUxOTDRrNUpJYlN4TWQ3dkhkS2gtdUpvanU2UlRvZ08zZnFWUEV3VzNVTFlVTEYxY2x4T21CY0JYejBOYW1tNlJuRURvOUlfNVZFcFBNcEFMRC1mZVZfbEVWTUlKRHp3VVNibXh4NmFKVnMtTDVQQXQ2M0c1U0tBM1pyek9sMVh5aGlrZ2tFbWVEVWlsRjdqVThkVURmeEVOU1dTbERkZzY4akdLdFVWNzg4RUlOZEJ0bFhRWXJjS2NWWmR1MndDajhoWmZNY3hteDdqSldJUVVtckN1aWlVWU9TelBldzF1ZEpib1EzOHRGMi10QkFxazVHSWtjSnhVcExwbUdQellzUGk4SHJTLUtCWHZSOXFNb0ZqbkloMVBDRzJrWmJSbnUycjFmcG1GajBOOHlWeXZsZV9seHhTTzhRMEU1eFZKLW0tRXVXd3pJWmpPZDg0ejMwTzB1VFhuTWVvaTlLd2Q2MlBLNm5tT1NMTkRvQW5RTlFCWXBwejFNa0xhclk5d0F1RGhvcFg?oc=5)
 
@@ -502,36 +532,6 @@ last_modified_at: 2026-12-28
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE43RURKXzdWem1oTF9fNHQySkNLbW85aXd4d2FDWHVBR3pETkNmQ1FLTjN5T1ZRZ3NNLWozamJhd0hyZzlP?oc=5)
-
----
-
-### [دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5)
-
-2026-12-15 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5)
-
----
-
-### [الصحة العالمية تعتمد مادة حقن التخسيس من نوفو نورديسك لعلاج السكري ضمن النوع الثاني - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRjA5Tnh1TGx5MkpzZ043Y2trWFN3dl9DMUdLZHNsZWtlT1RtcHlwajVNbDQ2cnZZYjBWeW9udHNFcTMxLUFUdnR2VU9EeTg0S2RV?oc=5)
-
-2026-12-15 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRjA5Tnh1TGx5MkpzZ043Y2trWFN3dl9DMUdLZHNsZWtlT1RtcHlwajVNbDQ2cnZZYjBWeW9udHNFcTMxLUFUdnR2VU9EeTg0S2RV?oc=5)
-
----
-
-### [مادة تجريبية قد تحمي شبكية العين من أضرار السكري - البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XWTdjN2ZrZmNNbENoNDVmcFp3Y0JIM0RhTFowc3FGbWlNYVhtSUNkaTJRQnF3Rm1QRWFHZ2FNMlA2amd5T3dKS05tSFI?oc=5)
-
-2026-12-15 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [البوابة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XWTdjN2ZrZmNNbENoNDVmcFp3Y0JIM0RhTFowc3FGbWlNYVhtSUNkaTJRQnF3Rm1QRWFHZ2FNMlA2amd5T3dKS05tSFI?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Acarbose. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/acarbose/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Acarbose
@@ -42,6 +42,36 @@ last_modified_at: 2026-12-29
 </div>
 
 ## أخبار ذات صلة (50)
+
+### [الصحة تحذر أسر أطفال السكري من مضاعفة جرعات الإنسولين - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tYXF6RHB0NEEweERGek1fcDN5UHR3bF9sWFo1X3RKYkp5MG9aM3Nlbl95aDd4MUFkTVVUQUxuNE9zMDFOYnhzOTB6VUJzYkJC?oc=5)
+
+2026-12-29 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tYXF6RHB0NEEweERGek1fcDN5UHR3bF9sWFo1X3RKYkp5MG9aM3Nlbl95aDd4MUFkTVVUQUxuNE9zMDFOYnhzOTB6VUJzYkJC?oc=5)
+
+---
+
+### [جمعية السكري البحرينية تعقد ورشة «المدرسة الآمنة لطلبة السكري» بالتعاون مع وزارة التربية والتعليم - جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTE04aW1YcGVPcHA5aUxGUmxoWDIyZG1OLUNjSjZFOHprdG5ILTA2Yl8tOEFNY2xpdmFGYWFHSE9paEV4UHlDZk1Ec2JSNnFtTGtMMnNiYWdiaVdFeHB5WmxVN2NrTUtFTkMxQlJpVWViZTFsdw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة البلاد](https://news.google.com/rss/articles/CBMickFVX3lxTE04aW1YcGVPcHA5aUxGUmxoWDIyZG1OLUNjSjZFOHprdG5ILTA2Yl8tOEFNY2xpdmFGYWFHSE9paEV4UHlDZk1Ec2JSNnFtTGtMMnNiYWdiaVdFeHB5WmxVN2NrTUtFTkMxQlJpVWViZTFsdw?oc=5)
+
+---
+
+### [الحركة اليومية تساعد مرضى السكري على ضبط السكر - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iTE4xYjVmQ3NPSnhoTmJCVFFxZk91dGpxUnpkZmtkNGVEbEZKNWlVQ0VsZGVWak9KeWNKUnVTN3ZUaXZYREVwMloza3pqdGxk?oc=5)
+
+2026-12-28 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5iTE4xYjVmQ3NPSnhoTmJCVFFxZk91dGpxUnpkZmtkNGVEbEZKNWlVQ0VsZGVWak9KeWNKUnVTN3ZUaXZYREVwMloza3pqdGxk?oc=5)
+
+---
 
 ### [علاج جديد لـ«متلازمة الشخص المتيبس» التي تعاني منها سيلين ديون - الشرق الأوسط](https://news.google.com/rss/articles/CBMihgRBVV95cUxPMWdUWENYby0yMlA3cjRUczFrRTladldfeXZwWFBTTHdVYlpzLVVfNDdOWEdkRHhsZ0RicFJDSW5nbTg5c3pVZXRxY3hrRFBHanNXN3NNWDY0ZGNTdmtSby1FQnlraENicUpYVXNFTktNSkhXUlJZUW1ZMUtYNE8wOXNMcVY1ZDFybUZMcGUzYUQyZUU4U0Q4dXlJc0xzNDd1R2IwVUlfZ0VTckNOM3pIRjBBNnpVT3FSTlM2MWVmaE03bWpyVUhWcDR5MVc2ZXJHSXJXTDhsVTlxOURMYktpVlJSRm42VGt3a1NpUDdEOEI4Yk1HaDc5WUdpY2QzWU9KQjBZOVBRSndGcVprcFNiN1U1NjZOdlVPUFZiUUI0LUlmNEF4NjBBb1IyMVVpMHJac3JlZGI1WV93U3pTcGRIRkZreVJPXzFzcFg4TDZNd1RjUWlTQllVUFVUSkVPZDlJVXZtVTNyX1QzVmRPY1VMTTBfR1VtWkxGR3Z6cHgydUVBYWtPeDFUMVh6cF93aHBLa2ZQNkpyLVRqaFk4MDk0Q0xTY3I1ZDRNTnMyOVdyTlJ4T1hFVkZuak1CVnl5Y1lTbW51TFEtZkU2QkVMU0t2Zld0WGdPY1RQSkp0WDlFVFVTdTlscFUyVW9jdkRLRWoxY0hVU2VjVkk4YURlNm5jQTkxcG9QUQ?oc=5)
 
@@ -510,36 +540,6 @@ last_modified_at: 2026-12-29
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lNkRQc3p3RTZiVzg4emFLdU90bDZxWFNra2ViSkNlZXl5X0lIcjhyNnJaM2NRSHFWNnhKcW1ldWJOWHRsVWRRRUpBS0lGZGk1alBB?oc=5)
-
----
-
-### [الصحة العالمية تصنف سيماغلوتيد لعلاج السكري النوع الثاني](https://news.google.com/rss/articles/CBMiREFVX3lxTE43RURKXzdWem1oTF9fNHQySkNLbW85aXd4d2FDWHVBR3pETkNmQ1FLTjN5T1ZRZ3NNLWozamJhd0hyZzlP?oc=5)
-
-2026-12-15 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE43RURKXzdWem1oTF9fNHQySkNLbW85aXd4d2FDWHVBR3pETkNmQ1FLTjN5T1ZRZ3NNLWozamJhd0hyZzlP?oc=5)
-
----
-
-### [دراسة: أدوية السكري من فئة SGLT2 تكبح التهابات القلب خلال أسبوعين - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5)
-
-2026-12-15 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE41Z25pT0p6eDJ6b25tVURFNmJrSm5JeHZseHE2enYtbmxBYnpXb2FvVFdROUFOa0ZTcWh4YXJDQi1WY2U3ZF9B?oc=5)
-
----
-
-### [الصحة العالمية تعتمد مادة حقن التخسيس من نوفو نورديسك لعلاج السكري ضمن النوع الثاني - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRjA5Tnh1TGx5MkpzZ043Y2trWFN3dl9DMUdLZHNsZWtlT1RtcHlwajVNbDQ2cnZZYjBWeW9udHNFcTMxLUFUdnR2VU9EeTg0S2RV?oc=5)
-
-2026-12-15 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kRjA5Tnh1TGx5MkpzZ043Y2trWFN3dl9DMUdLZHNsZWtlT1RtcHlwajVNbDQ2cnZZYjBWeW9udHNFcTMxLUFUdnR2VU9EeTg0S2RV?oc=5)
 
 ---
 

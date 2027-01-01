@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن تساقط الشعر (alopecia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تساقط الشعر (alopecia). 47 خبرًا، 22 من الأدوية ذات الصلة."
+description: "أخبار صحية عن تساقط الشعر (alopecia). 46 خبرًا، 22 من الأدوية ذات الصلة."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن تساقط الشعر (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ تساقط الشعر (alopecia)؟">
-يوجد حاليًا <strong>47 خبرًا</strong> عن <strong>تساقط الشعر (alopecia)</strong> و22 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>46 خبرًا</strong> عن <strong>تساقط الشعر (alopecia)</strong> و22 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -53,7 +53,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## أخبار ذات صلة (47)
+## أخبار ذات صلة (46)
 
 ### [يتزايد عدد الشباب الذين يسعون للحصول على رعاية طبية لعلاج تساقط الشعر والصلع.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYVphM0lBaVZtZnVtN2k3czNvblRYdHcySXZlQS1rbTJzM0xZb2dLZWljZ0I1VE5hbldpZkpBWFVJWnBQNXpWYXNJNEhFZHN0bHl1M3l6UV9iMFVjUTg1SWd2M0g1cWhZOFhHb1ZQaFRmcFVZZ0Fjdk1vaHZuNFNSTHF0WVN5QQ?oc=5)
 
@@ -420,14 +420,6 @@ last_modified_at: 2026-12-31
 2026-12-04
 
 المصدر: [الكونسلتو](https://news.google.com/rss/articles/CBMipARBVV95cUxPNE53ZFlKZWlISEw0X1VHTnZ5SWNOUVRkNU5uLWtzQ25VQ2F3SFJwY0ZhUmlOMkZvcEo4QWNna0wzNkxVX083OFdWMFhQSDUxWFg4REVZSHJycXhzUlNNYnFPXzdvYnJuclp5Tm9kcHlCdVplTTRqazVQVFpjUmFPdmpVR3lMaEc2eTlDRTBnZ01CNEZndV80YjVWNEJzci1oZXBPeEtJR1hfem12RWVGX3ZQdUMyUUNWMlZFZ25QMDhQakloUGJscmFyV3lGWEI4Z3FSSXpVVGlpOVpTN0VfeFE0bTlHWE8zZWVoaGc4VS0tUndScXVWZlBnU2M3NjFlRE83bmNDa0hYSXFyNnQyZlpaMDNxUUUyWkR0cG9SNGpSYnRxbTRscGNMQmh4R2hTVFpTRkdRZkJkVS1XZXdEQmJibmlNN2pnMXliRXpYMUxYaE1NMXZNZzB6dUVNYUlHNnhxSS1KT3kzY1pRa0NPUTN0RmFtbzU1T1M5dWk0ZnRCdUZkYktNbjFlSWkzWVpnS2R6eU9KZTBZb2t1ME9BcFphUmNrQlBEcVh5QW5oWEVJbzVlNjZ4QjhWZEllazdFRG9vdC1yd3ZzQkstbVVrZUEtRzhTNkl1Q3p1SWhQX0RFS1hGXzNBNWVvM1lISTdKMUxISkh3UTNrWlpsaFJIU3Yyb290UlZYYWxIZFJMcjFhLXRyeXJMMHNMM2xDaFR5ZkJGUNIBqgRBVV95cUxOSWRoZ2hhZkZ0dmhlSnFjam5Gd0RCekFwYTZZV1JYc2tBd2Q0WEZRLUxxSmJudlpNRUttUG5qZlV3OGlkYW1RaENvQXhiSGEwN2loVnpmMjZOVGJoeVRHa2xnUnlhRko4ZV80TW0xWS1CaFpOekxvTGZzWmZvbTBxcTlnbWxCU1BBZF91U0g1NVhaZXJENmUtRTdLMjN4SlMxRmVBY2Y1dVlPV1FJdGxmV0p0c0F6U0VTWnVTZ1ZiM092emVUQ05feENtemV4cE03bFo3Nmd4dzFvUldCSkJyRjhvclp3ek1PcVRrbFJ3QmVFS093TGhTR0tSbmdtSm8xVU5mZTRJMmVycE9ablVzS3JuNGNYcWxCWG9Hb1Z0ekZCcnFHV19ySEt4RlNLbTN3UG80N1ZTNVNyR01uZ2NTLUp1eHZZR194X0JuQnozMkF3ZW1ib21IaHJONUd2Q1FfbHJRVEMzXzl6QVBkTHkzNWxIX3Y1dzdCMUtlSTlSNmdzUFhXQ2FzUG1TWUtTMkZ3MGhGczJTSDg5VlBzeF92am9rTThhbnBRcDQ3TTJmX0t3Y1ZzYnVKQXRHU2p4Rl9pcklRVjdueVBtOVM5ZVBzYk95MkRjd2F0R3lmUGJ4VXkwMW52UmFHZWpEWldGQ0JQZVVlUUxDcGh4SGlfMncwVUlQdG5PSk44UmRiSUE0djhIZ1hqLUgzY1pNLWRIc0hzQlNQa21weC04Zw?oc=5)
-
----
-
-### [مشط ذكي بتقنية صينية يفتح آفاقا جديدة لعلاج الصلع وتحفيز نمو الشعر - العالم 24](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hbkFHTUtISzFIcHhYMmJGUFg5TUJBUnZfbThKUjYyclg3S3F5UFpiZWVlTzIzSEZGTnFZNjJjRHdKNUlpZlNaXw?oc=5)
-
-2026-12-02
-
-المصدر: [العالم 24](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9hbkFHTUtISzFIcHhYMmJGUFg5TUJBUnZfbThKUjYyclg3S3F5UFpiZWVlTzIzSEZGTnFZNjJjRHdKNUlpZlNaXw?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)"
+title: "أخبار عن سكري الأطفال (type 1 diabetes mellitus)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن السكري من النوع الأول (type 1 diabetes mellitus). 10 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن سكري الأطفال (type 1 diabetes mellitus). 12 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/type-1-diabetes-mellitus/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)
+# أخبار عن سكري الأطفال (type 1 diabetes mellitus)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ السكري من النوع الأول (type 1 diabetes mellitus)؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>السكري من النوع الأول (type 1 diabetes mellitus)</strong> و1 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ سكري الأطفال (type 1 diabetes mellitus)؟">
+يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>سكري الأطفال (type 1 diabetes mellitus)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «السكري من النوع الأول» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «سكري الأطفال» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (12)
+
+### [حصاد 2026.. هل اقترب الطب من تغيير مستقبل سكري الأطفال؟ - صحيفة مكة](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QeWZCTXpySC1kQnFySlNMLUhDbnRidnkwZXZlemNaMjM5dGt6aFJhNGplOW00Q0ZuLS0wVmE5OWpGeXFKdmlNNjNIdWtoRGZfR3hCX3ZB0gFaQVVfeXFMUEVkcGQ3YWVXS0RmTGVpUWVWVllTdXQtRE9OYzdhSVMtM0U4VWpiNEpOQjlYV1J2bUs4TlpkYmFVeTNqeEFZQjNrcGVNd1FqMTExcTlxMFEtaDBn?oc=5)
+
+2026-12-31
+
+المصدر: [صحيفة مكة](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QeWZCTXpySC1kQnFySlNMLUhDbnRidnkwZXZlemNaMjM5dGt6aFJhNGplOW00Q0ZuLS0wVmE5OWpGeXFKdmlNNjNIdWtoRGZfR3hCX3ZB0gFaQVVfeXFMUEVkcGQ3YWVXS0RmTGVpUWVWVllTdXQtRE9OYzdhSVMtM0U4VWpiNEpOQjlYV1J2bUs4TlpkYmFVeTNqeEFZQjNrcGVNd1FqMTExcTlxMFEtaDBn?oc=5)
+
+---
+
+### [الصحة تحذر من إهمال سكري الأطفال أثناء المرض - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UMWF2ZEJzMmNmUG5jSDFLdHBRamhxaUs2d1UyWklVUHlmYm03WDV5VXhZUUQtNWdWd09ZdUNSSG1HOVNwU1czMWlVY2QzWlZW?oc=5)
+
+2026-12-28
+
+المصدر: [جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UMWF2ZEJzMmNmUG5jSDFLdHBRamhxaUs2d1UyWklVUHlmYm03WDV5VXhZUUQtNWdWd09ZdUNSSG1HOVNwU1czMWlVY2QzWlZW?oc=5)
+
+---
 
 ### [الصحة توجه تحذيرًا لأولياء الأمور بشأن السكري من النوع الأول لدى الأطفال](https://news.google.com/rss/articles/CBMiREFVX3lxTE4wR3A5TGYtak1ucjVNUUdLYnoxaG9BT3BiWk44Mll1a0VNVVdMRXgyWkRwZUdKRTB0cWtTQVBJV1hRUEhj?oc=5)
 

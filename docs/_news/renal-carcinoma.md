@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن سرطان الكلى (renal carcinoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن سرطان الكلى (renal carcinoma). 26 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن سرطان الكلى (renal carcinoma). 25 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن سرطان الكلى (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ سرطان الكلى (renal carcinoma)؟">
-يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>سرطان الكلى (renal carcinoma)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>سرطان الكلى (renal carcinoma)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## أخبار ذات صلة (26)
+## أخبار ذات صلة (25)
 
 ### [فحص روتيني يكشف سرطان الكلى لشاب في دبي بعمر 27 عاماً.. والجراحة تنقذ كليته - Al Wahda News](https://news.google.com/rss/articles/CBMiowRBVV95cUxQM25IRFVXcTJnX0FYVHVUVUJuTW5POFR0aDNIV05KSm9heWVURi1tUXpfMExiUkhFNTV5cFprQ3BIa1c1cVRQMVl2TVcyT3NBdXFjRmRmTDdxQjhMd2s2OVdpNWRZVERMNE5TSmVFRUF3SjBKcWRmb3JreTRNdThMWW1YU1Yzam0zWFZMbWVwOHJnMnNpU29hUjhCNE43UXVCazgzQkxhUGlPYTlkdURjOV9kQnp6V1FMYXZUN2tGam5fOXVzeVVSclpaN0JuOEhMZVhTYURsSnRjU0FYbHQtXzBEa0ZDU1dzSTREQnRpN3pFejF1TWNaSU52M3FPMGF6dGZYb25qZnZ5SmtNRTExZnlLM1JYTXdQeTZmMzhrYkpobm5faDRuNkRwWFVkQ1VPT3JnaVBYSTBTTGZxUXRxUmExS2tpZzZ2RzJkS05KN1ozV2FlWkRadVBDSXpka0FaN0N4R3RyaGV2eUxNWHlXUzUtaGtuUkdQYUlRODAySEM1Wmk4cTdCN28xQzh3Wm9acWx3c2p5NVp1emZ0LUJFelZQYjBZZWlSYk1zdE83cFhyOHA4SXBBTVRsYVBsYWZ0OUU1b2d3VWFsc2hWRUs0amdGRDdDYVdxVFJkV2dyTXF5V2NxdmtFZ0NIdUdpcXRxb2NpbjVHczR3cm9nME9jc2VoeU5LVkZGc05fNnNNYlptblBoZEVpYkRfNXhPQXE0MGhF?oc=5)
 
@@ -229,14 +229,6 @@ last_modified_at: 2026-12-30
 2026-12-02
 
 المصدر: [صحيفة الخليج](https://news.google.com/rss/articles/CBMirgRBVV95cUxOWHhaejN2YzF2aEVKWXNlYzRaeDIzOTAzTF9aSGtNSGpoMk5abDNhcm9icHRvdGhxRXI5MVRIeDBsb1BfYThZdGhkcm9zZjU2SUlBb2lveWU2TzVzTU1WS2UxT1h4cGlYLVJKM3pVRGtmZDVYUF9EUnRBRVpreTVRNWtsdm0yNHV4cU95V1h2eFExZTJTYTRsNmpIcnNVR3NPSEJnSUx1eThnQnNkTXg5ZHZzdzhqeXFQUl8wbzEtNFhoZGstWkJKc1ByRk80SDFsX284V2p2U3o4YzM5RGp4cXRWNFBtVm5lOFdfc2d6ZkhPZG1lM3Niazh0N0l0cV9zMF9MX2hHV2dKcWUwaURoU1FQV1VUSkVCVVhpTHpjUF8wUDc3bkNvaERfbGhJSzRfdlVzdm5YYWRfNEtSd1Zhb21LNHdpM0RvOVI0OExrRGQ5dkN5TEwtM1Z2NTRFLUhrTzZEdlUzamtjb081SEl2SmVseUJYQ2VmQVA5bzU5VkxTQldsMWZ3UGVxZFVTblpvU0xhX0FfR1pxM3gwNjRUTHFfRG8wZHA0Zk1jMklvejI3OE9PM3NKQlBRTHc2UTd3NDBLa1ZiRU1QZkhieFpoTG9XcW5Xb3BsZHg1cjNlMHVGbVdUVmx1NWZGN09WdDdIbFVQMUpSZzJESWhaSkFQdHh4LXk4LXhSREtUcTBRWVR0UUp1Y1lrUlZOZ1JrWmFuVDhVOWtOWG03b2hGZEE?oc=5)
-
----
-
-### [إرشادات روسية تحذر من عادات تزيد خطر سرطان الكلى والحالب - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPWHJhOUlsY3RlTEt0Y1BkajVUWmkwT29LWU0wUnNWSE4yRWtZcGZYcHg2ektPY3EyenFIWFY0V1NYcmk0REZKTlpYYTJjY3ZGNDQ1MUdrR2JJZnhMQ1hobGVhZkM4OHdENF9KR24wN2MtbDdVUERrQmZKSGgtOFl4cDVpMjUtTEpYa0dlNE1ad21NQVpxOTdvRzdGUzQxZ2poQXMwcE1PMlNNNnRuT3FuX1VySnhEUlpvN3pyTEFDaC1wX3BOTk5ndzRwN0EwN0Nod3Y2Mm9jVGRwUEFsRVBwTTBlVzFLTGNKTDFTNUR5SWhpNDA0UWZwcExPODdEQmdqVEhQVVpSLXBndDVqU0VQaHdUZV9vaWJ1T2trbl9QUEVoNWxFTndFUTFiQTMtTzRYYUZQV2hBWVMyNFlVZUxjdkYwXzl4UUZFUXM1eHBIWnBfMXhZUW82YnJXNHZNT2xuZ2RZcEpNckdMbEtPVkpKYw?oc=5)
-
-2026-12-02
-
-المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi8AJBVV95cUxPWHJhOUlsY3RlTEt0Y1BkajVUWmkwT29LWU0wUnNWSE4yRWtZcGZYcHg2ektPY3EyenFIWFY0V1NYcmk0REZKTlpYYTJjY3ZGNDQ1MUdrR2JJZnhMQ1hobGVhZkM4OHdENF9KR24wN2MtbDdVUERrQmZKSGgtOFl4cDVpMjUtTEpYa0dlNE1ad21NQVpxOTdvRzdGUzQxZ2poQXMwcE1PMlNNNnRuT3FuX1VySnhEUlpvN3pyTEFDaC1wX3BOTk5ndzRwN0EwN0Nod3Y2Mm9jVGRwUEFsRVBwTTBlVzFLTGNKTDFTNUR5SWhpNDA0UWZwcExPODdEQmdqVEhQVVpSLXBndDVqU0VQaHdUZV9vaWJ1T2trbl9QUEVoNWxFTndFUTFiQTMtTzRYYUZQV2hBWVMyNFlVZUxjdkYwXzl4UUZFUXM1eHBIWnBfMXhZUW82YnJXNHZNT2xuZ2RZcEpNckdMbEtPVkpKYw?oc=5)
 
 ---
 

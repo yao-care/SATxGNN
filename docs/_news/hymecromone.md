@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Hymecromone. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/hymecromone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Hymecromone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Hymecromone؟">
-يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>28 خبرًا</strong> عن <strong>Hymecromone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/hymecromone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (26)
+## أخبار ذات صلة (28)
+
+### [حصاد 2026.. هل اقترب الطب من تغيير مستقبل سكري الأطفال؟ - صحيفة مكة](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QeWZCTXpySC1kQnFySlNMLUhDbnRidnkwZXZlemNaMjM5dGt6aFJhNGplOW00Q0ZuLS0wVmE5OWpGeXFKdmlNNjNIdWtoRGZfR3hCX3ZB0gFaQVVfeXFMUEVkcGQ3YWVXS0RmTGVpUWVWVllTdXQtRE9OYzdhSVMtM0U4VWpiNEpOQjlYV1J2bUs4TlpkYmFVeTNqeEFZQjNrcGVNd1FqMTExcTlxMFEtaDBn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">سكري الأطفال</span>
+
+<span class="news-basis">الصلة: “سكري الأطفال” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [صحيفة مكة](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QeWZCTXpySC1kQnFySlNMLUhDbnRidnkwZXZlemNaMjM5dGt6aFJhNGplOW00Q0ZuLS0wVmE5OWpGeXFKdmlNNjNIdWtoRGZfR3hCX3ZB0gFaQVVfeXFMUEVkcGQ3YWVXS0RmTGVpUWVWVllTdXQtRE9OYzdhSVMtM0U4VWpiNEpOQjlYV1J2bUs4TlpkYmFVeTNqeEFZQjNrcGVNd1FqMTExcTlxMFEtaDBn?oc=5)
+
+---
+
+### [الصحة تحذر من إهمال سكري الأطفال أثناء المرض - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UMWF2ZEJzMmNmUG5jSDFLdHBRamhxaUs2d1UyWklVUHlmYm03WDV5VXhZUUQtNWdWd09ZdUNSSG1HOVNwU1czMWlVY2QzWlZW?oc=5)
+
+2026-12-28 <span class="news-indication-tag">سكري الأطفال</span>
+
+<span class="news-basis">الصلة: “سكري الأطفال” → داعي الاستعمال المتوقع «type 1 diabetes mellitus» (L5)</span>
+
+المصدر: [جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1UMWF2ZEJzMmNmUG5jSDFLdHBRamhxaUs2d1UyWklVUHlmYm03WDV5VXhZUUQtNWdWd09ZdUNSSG1HOVNwU1czMWlVY2QzWlZW?oc=5)
+
+---
 
 ### [ظن الرجل أن مرض النقرس قد عاوده، لكنه صُدم عندما اكتشف أنه مصاب بسرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmxSU2NTU280bHpnUVFRa2lxQ2o0bnhIWXdBVDUzeC1Xc2E5eDZ2c3VhYldMQWd6NVAzdW80ODliVE8zRHdaS0o1NG9oem0ybHVGT1IxX2pGNmR4SlREY2xBa1VXOHNld3BxYjZRNjVNZGFobjFjeFJUWWZTZW5xYVNLVDhTcU9fS0lXMnN4T19pY0d3T0ZFeDFsN1l5TzQ?oc=5)
 

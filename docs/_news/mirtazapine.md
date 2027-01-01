@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Mirtazapine. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/mirtazapine/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Mirtazapine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Mirtazapine؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Mirtazapine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Mirtazapine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/mirtazapine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (16)
 
 ### [الاكتئاب بعد الأربعين... أسباب خفية قد لا تخطر على البال - الشرق الأوسط](https://news.google.com/rss/articles/CBMizgNBVV95cUxQa2lxbFRVZWgtZ1I3OXJtWENEaFFSYUk1X1YwT3JHaWdXbENYeGVsc3huVUNZTENZRXJheVBianhpTG93anlGdFk5ZVdrWWVSRmstMV9mVlI0SldCTWt2VUFRWVJPYXZFcTlxY3gxcXNtTFA0VHdBS2UzdkFZS2ZQaVl6Yy14NzlkLTEtV2RGQVFObjE2XzZ5SUxRbFBtUHJrZXFYcnR3MmsyM193OW9xRlJnQ0dFSXNGcUI2MnV6bVJqZ0llT1ZuUUpBNy1PZzdWN2p6RWE3ZUJ6Ni0wYzRwckNIOXhpaDlLQThVTzhrY045Q3VVODZzZW5CeUM3V0NxZXlNdGNFYlpkSkNmZlpOX2k1WW0zVmZKNzY3ZEh3OVNCMnh3TmRDWm5pSzFYTFc4Ul9QZy1xZTFOdEZ2N3pISWRGclBoT29UWGM5R2FjUVV3Q1R6V1EzMGRSVXVIa3FHOXpqSWluMVBLYXZlUUh3bXgyNS1RTUthaFV0Q3VpdkVqeVpPekt0cV9kT0JyVkNkdjh3eEE4a1ZXWEpUZXlTV2FTWlZhNnVuWGx0R2c3OEV5YXlVd1A1S0ZtSkRYTjZReXJyWlV1ZXQ4RjZjR3c?oc=5)
 
@@ -194,16 +194,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYldsbWtfb3FXZExyUGRJSXBnQ0RNTEI4Tmd0dVVEaWV6cExhRlptNktJRFZiS1BuUGNrT21aalM5cGV2X1dGVjNlLWtLOW5HZ0xjdWowY1VzMExsWnZWbHhuOFJvcGJ0SXJlNlBJOFdUem13cGppQzhWcmNjSkFFVW45NFQwVWpZNmFFcm00djVnWkl2bTFraElYb2FBUjlTUTBlSHprdGdTd2p4ZGZCUEt6Z18wSHVQU0hJ?oc=5)
-
----
-
-### [عقار Ketamine وتحفيز الدماغ.. نهج جديد لتخفيف الاكتئاب المقاوم للأدوية](https://news.google.com/rss/articles/CBMivwNBVV95cUxPX1BKNjFyeFFnUUFxQ042RlFpZVhoZlpSajZaaHN6cnR0dHJaQW0yam14dTEtLVc4Z2pVbnNzNERXUzhsS2JfQ3g0Zm9WMU5STk1acXJPME9qMFJIWHl3ZC15Rm91a1lWNGY3Zml1eUY2NzY2eWgtSDBBSWV3WGdyYWxNajZiSjZJejNPbUY2ZnNBZ1VQNnhtTEl6VlRDTEVXajV2NlAwN0QxQXU5RWxKT1RvRVpKMmFNQndCZFFuQWs5VHVIeE5RTXZOMFVlVDZFRmY5S3hLeUtVbkd6RE9JMUhfaHN4NVhKZGtoTkhZZ1RMU21oSk4xdlZQdmxIMjhidjRFcUJ3eDQ1UVk3Wk1acFZmX0xCbjIwNWU4VmVuNFhzbFY4aTVJb0tLcXh3OWZOc20wbTNBSDc1VkhTMEFOOU5OaUVZU1RlVXBCVlh5aVZ2bU5mMlBDeEJGSHVNc1VfejVHUW9sdWN3Y213N281Wm1pcG9KWWYtY2pMWE44RC15ZHQxeHZYel9ZT1ZwMC0zZE9vVm94RWV4eFdneGRUM0x1Zjl0dC1OUEpLWmhyX1FVSkFwZUFadmk3ZnR3dDg?oc=5)
-
-2026-12-02 <span class="news-drug-tag">Ketamine</span> <span class="news-indication-tag">الاكتئاب</span>
-
-<span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الشرق](https://news.google.com/rss/articles/CBMivwNBVV95cUxPX1BKNjFyeFFnUUFxQ042RlFpZVhoZlpSajZaaHN6cnR0dHJaQW0yam14dTEtLVc4Z2pVbnNzNERXUzhsS2JfQ3g0Zm9WMU5STk1acXJPME9qMFJIWHl3ZC15Rm91a1lWNGY3Zml1eUY2NzY2eWgtSDBBSWV3WGdyYWxNajZiSjZJejNPbUY2ZnNBZ1VQNnhtTEl6VlRDTEVXajV2NlAwN0QxQXU5RWxKT1RvRVpKMmFNQndCZFFuQWs5VHVIeE5RTXZOMFVlVDZFRmY5S3hLeUtVbkd6RE9JMUhfaHN4NVhKZGtoTkhZZ1RMU21oSk4xdlZQdmxIMjhidjRFcUJ3eDQ1UVk3Wk1acFZmX0xCbjIwNWU4VmVuNFhzbFY4aTVJb0tLcXh3OWZOc20wbTNBSDc1VkhTMEFOOU5OaUVZU1RlVXBCVlh5aVZ2bU5mMlBDeEJGSHVNc1VfejVHUW9sdWN3Y213N281Wm1pcG9KWWYtY2pMWE44RC15ZHQxeHZYel9ZT1ZwMC0zZE9vVm94RWV4eFdneGRUM0x1Zjl0dC1OUEpLWmhyX1FVSkFwZUFadmk3ZnR3dDg?oc=5)
 
 ---
 
