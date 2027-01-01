@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الالتهاب الرئوي (pneumonia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الالتهاب الرئوي (pneumonia). 11 خبرًا، 10 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الالتهاب الرئوي (pneumonia). 13 خبرًا، 10 من الأدوية ذات الصلة."
 permalink: /news/pneumonia/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن الالتهاب الرئوي (pneumonia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الالتهاب الرئوي (pneumonia)؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>الالتهاب الرئوي (pneumonia)</strong> و10 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>الالتهاب الرئوي (pneumonia)</strong> و10 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,13 +46,29 @@ last_modified_at: 2026-12-25
 </ul>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (13)
 
 ### [الفحوصات السريرية وحدها لا تكفي لتشخيص الالتهاب الرئوي لدى الأطفال - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
 
-2026-12-23
+2026-12-31
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
+
+---
+
+### [فحوص الالتهاب الرئوي لا تكشف المسبب في 74% من حالات التنويم](https://news.google.com/rss/articles/CBMiREFVX3lxTE00TUhFc3Byd1lzc1ZxdlNlam1BNUF4UzBYSFZ1NGZYc0JnSGJkRG1fbHl0bE92MDZqdm1HUC1TR1ROTTBn?oc=5)
+
+2026-12-31
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE00TUhFc3Byd1lzc1ZxdlNlam1BNUF4UzBYSFZ1NGZYc0JnSGJkRG1fbHl0bE92MDZqdm1HUC1TR1ROTTBn?oc=5)
+
+---
+
+### [دراسة سويدية تكشف متغيرا جينيا يرفع خطر الالتهاب الرئوي بنسبة 12 في المائة - جريدة القدس](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDZvcmtYUFY0a3RxU2NEemZEcnhGcjQzb1RhMDNwSjE5R0xOS2NoNUdXZFFad2ZKb3hWVDNMTEtpS2F3bmNvWnk2YW5CbGtSczVfY21mOHphNzFzSUlwS1RldC1MVVh3RzRXMUVjeHh5aTlPVDRwekl6NzQ3b3FuTGtrX1NZZw?oc=5)
+
+2026-12-31
+
+المصدر: [جريدة القدس](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDZvcmtYUFY0a3RxU2NEemZEcnhGcjQzb1RhMDNwSjE5R0xOS2NoNUdXZFFad2ZKb3hWVDNMTEtpS2F3bmNvWnk2YW5CbGtSczVfY21mOHphNzFzSUlwS1RldC1MVVh3RzRXMUVjeHh5aTlPVDRwekl6NzQ3b3FuTGtrX1NZZw?oc=5)
 
 ---
 

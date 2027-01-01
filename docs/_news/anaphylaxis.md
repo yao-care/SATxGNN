@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن التأق (anaphylaxis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التأق (anaphylaxis). 2 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التأق (anaphylaxis). 3 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن التأق (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التأق (anaphylaxis)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>التأق (anaphylaxis)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>التأق (anaphylaxis)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-30
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [كومان يزور تدريبات برشلونة.. وخوان جارسيا يواصل التأق… | يلا شووت](https://news.google.com/rss/articles/CBMikARBVV95cUxPYnhJWnl1cXhlM1lZMGJPbDZORTJjME1yX0xKYWgzRlhFamlRVnFRR1QtNkRlWE5JR0RtbFJBV3BWaW95UUViQ0lPUGZDcFIydjJXTlJNTmp5cFVJTmtrVHZOaElnU0IydU9zYlVaekx6UFIzVTBtYi1nQVBNb3U4Y2x6djFzWEtRWDlpQm1MSzkxOVRlYTUtTnViRHhPajQ3Y3k2aEwwakljQnR3YVlCZDF2c0xwd3JKQlRObDBpM3dwaWNnVlp6U0ZXZll5SE1BOUFLUWMyRmVVcGtiS1pxMDA1UDRhd1BXUVJhR2pMQlFERk0ySGYxWFJ4d0UwMzM3SVZmTFc2QnQtbGVHUTBDaHJjUVRfYU9COUJWVWdSamFJVHAtR1RZRXNVNW5zQkV2dVg3dnhyU3pfTTBUUGZMTVNTQzVLUmhrZ2pwMWZGLVVTN1VZS2lfMGhReWdRaDlGckc2ajdlTXpCZk5ycTdXcllBbmhqeGd5QnFOd29weXZHbzNyUnZwWHZaUFBobFNfNnl0R0RiMWphT0pSeGJJdzhDLU1NbmkzdHhRSUYyVm1oM2ZZT2FjZlI0clNQS09xTXZkYUpQMEF5a1A1alFLNkJRRzF3dGZ6SzRmTjB1TkItVGJZZXU4WGRWQWFnYzM1YWtVQzg5eGwzRGRjQ0FYSzNtNm9ZWkUxWXpnZW0xbDY?oc=5)
+
+2026-12-31
+
+المصدر: [YSscores](https://news.google.com/rss/articles/CBMikARBVV95cUxPYnhJWnl1cXhlM1lZMGJPbDZORTJjME1yX0xKYWgzRlhFamlRVnFRR1QtNkRlWE5JR0RtbFJBV3BWaW95UUViQ0lPUGZDcFIydjJXTlJNTmp5cFVJTmtrVHZOaElnU0IydU9zYlVaekx6UFIzVTBtYi1nQVBNb3U4Y2x6djFzWEtRWDlpQm1MSzkxOVRlYTUtTnViRHhPajQ3Y3k2aEwwakljQnR3YVlCZDF2c0xwd3JKQlRObDBpM3dwaWNnVlp6U0ZXZll5SE1BOUFLUWMyRmVVcGtiS1pxMDA1UDRhd1BXUVJhR2pMQlFERk0ySGYxWFJ4d0UwMzM3SVZmTFc2QnQtbGVHUTBDaHJjUVRfYU9COUJWVWdSamFJVHAtR1RZRXNVNW5zQkV2dVg3dnhyU3pfTTBUUGZMTVNTQzVLUmhrZ2pwMWZGLVVTN1VZS2lfMGhReWdRaDlGckc2ajdlTXpCZk5ycTdXcllBbmhqeGd5QnFOd29weXZHbzNyUnZwWHZaUFBobFNfNnl0R0RiMWphT0pSeGJJdzhDLU1NbmkzdHhRSUYyVm1oM2ZZT2FjZlI0clNQS09xTXZkYUpQMEF5a1A1alFLNkJRRzF3dGZ6SzRmTjB1TkItVGJZZXU4WGRWQWFnYzM1YWtVQzg5eGwzRGRjQ0FYSzNtNm9ZWkUxWXpnZW0xbDY?oc=5)
+
+---
 
 ### [النوبة الأولى لا تكشف شدة التأق الغذائي لاحقا لدى الأطفال](https://news.google.com/rss/articles/CBMiREFVX3lxTE81TUJYbVVYTUg5U3laQVFIeW5DN2U3XzQtc0pDQUhqQ3Q3MVVKRmZXMXZManQtd2lqT19fRWJ5MC1idnNh?oc=5)
 

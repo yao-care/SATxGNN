@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Bevacizumab؟">
-يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Bevacizumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>Bevacizumab</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/bevacizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (9)
+## أخبار ذات صلة (8)
 
 ### [سكر شائع قد يساعد سرطان المبيض على الانتشار... دراسة تكشف التفاصيل - الشرق الأوسط](https://news.google.com/rss/articles/CBMilwRBVV95cUxQNG9feWVvNXNUcEZPLXI0WF9zU29lWUFKNlBieWJqZ2ZEQTQ5S18xSkJWRjNDYWh1WHd6dmhJSDBISXpUdUNzbnQxNWp4X2c1M1M0eG82a3daaTVvMFVLa203U3Y0ZVZpZHFNNC12UFdNLUpmdUMxLWdabVFCSDRYd0NpaVRPeVUxUzFBaUNtMnFlRUY2RmJoOFRJVjVKeWhaX0Q5SWxJbk1lZENFU21pbEVWb3htY0FzT3BsQXhNenN6d2cwSDQ5bUQ1ZEFCbndTeUFjaHNSNHdBd3Mzd1lTNVh6dFZGRzJ0NXg1SEF5RHd6LURxTUliWkdRdEZfQi01MEZCbmo4Q0JjdGFoRUtUUWZjUm5BNU5xRmkxRWtWLU9WTW5Pd2tybkJWSnBWSGQ3TlRrcEthemx2ZG9PTUZ3Unh6RjJiS1hhRXotZHVxVnJQWXhWc0lkWTBNUG52c0xDU1ZDamF3SU1wRzVRTHh2bENJTzVvRnNxQjJiTkFnRGVtM1U0Q0dfcVdmZndJLWEyR2ItOFBOQXNxT0xpTlJDRzAxYmtQTmxock9SdFdUdGRXZm43bWUzNml6Z09Jcl8wOHFyM1AwZUdTMVk1VEhuTWNKandnZ294SVpuMWhVX3kxcXEwemVTZVhkdV8tclNGMEVZenk1X3h4aXA0eE9qVmZQRU5Zc2ZlX3dNQnBFVlg3cW5LeGRZ?oc=5)
 
@@ -121,16 +121,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “سرطان المبيض” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [جهات الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5mUmlRQTNKcEpzSjZoOWwyLTg3eUl4akpNNmd5bmw5UDB6RTNSLWxrcHVFNW85MjRhdWdyb0EyVzNEbnNZV21ud003THowUmQ2SlRj?oc=5)
-
----
-
-### [الذكاء الاصطناعي يساعد في التنبؤ باستجابة مريضات سرطان المبيض للعلاج](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZXVfYlNCXzhQZEtKS3BuUnBENjd3ZmRsYnJQVGtiSkh5RG11XzlGU1hKVklyVXRxU1lMWlJzcGVQSmg1YkRkaVRKTjNvejNMMDVHMlk2NU1mb3hLT3U1SWlxanNjUnUwa2JRYjZkYTZrOHMzUHBWYnJ1YnN5cFJDWUxQUURuYTRpa3ljLXd6alllNWp6ZmprY3l4V2dPQ1FvVTRXdTJrMFdFQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان المبيض</span>
-
-<span class="news-basis">الصلة: “سرطان المبيض” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [arabcanadanews.ca](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZXVfYlNCXzhQZEtKS3BuUnBENjd3ZmRsYnJQVGtiSkh5RG11XzlGU1hKVklyVXRxU1lMWlJzcGVQSmg1YkRkaVRKTjNvejNMMDVHMlk2NU1mb3hLT3U1SWlxanNjUnUwa2JRYjZkYTZrOHMzUHBWYnJ1YnN5cFJDWUxQUURuYTRpa3ljLXd6alllNWp6ZmprY3l4V2dPQ1FvVTRXdTJrMFdFQQ?oc=5)
 
 ---
 

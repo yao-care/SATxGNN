@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cobimetinib. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/cobimetinib/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Cobimetinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cobimetinib؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Cobimetinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Cobimetinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (11)
+
+### [الدوري البولندي: مهاجم بولندي شُخّص بمرض التصلب الجانبي الضموري بعد إسقاطه مصباحاً يأمل في بناء منزل جديد](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOZC1uUzg1ZVVGSTRfUFdTcmhEZUdrODZLVTBmancyc1YtN3FCNlhkSTdWM1pja0pNMHQzMmc5aFp6aTlFV3l1WF90V2tNOHVOd29MQ0hrcw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">التصلب الجانبي الضموري</span>
+
+<span class="news-basis">الصلة: “التصلب الجانبي الضموري” → داعي الاستعمال المتوقع «التصلب الجانبي الضموري (amyotrophic lateral sclerosis)» (L5)</span>
+
+المصدر: [懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOZC1uUzg1ZVVGSTRfUFdTcmhEZUdrODZLVTBmancyc1YtN3FCNlhkSTdWM1pja0pNMHQzMmc5aFp6aTlFV3l1WF90V2tNOHVOd29MQ0hrcw?oc=5)
+
+---
 
 ### [سماكة الميلانوما تحدد فرص البقاء على قيد الحياة](https://news.google.com/rss/articles/CBMiREFVX3lxTFB5OEM0UFFRZEY2ZHhUVmpBa0JMSUtYQ3QycXFWd2FVYTYxbExfS3p1dWVhVU9yMm5MWXFybWpYU0w3SlN4?oc=5)
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن مرض العصبون الحركي (amyotrophic lateral sclerosis)"
+title: "أخبار عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن مرض العصبون الحركي (amyotrophic lateral sclerosis). 2 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis). 3 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/amyotrophic-lateral-sclerosis/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
-# أخبار عن مرض العصبون الحركي (amyotrophic lateral sclerosis)
+# أخبار عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ مرض العصبون الحركي (amyotrophic lateral sclerosis)؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>مرض العصبون الحركي (amyotrophic lateral sclerosis)</strong> و4 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ التصلب الجانبي الضموري (amyotrophic lateral sclerosis)؟">
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>التصلب الجانبي الضموري (amyotrophic lateral sclerosis)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «مرض العصبون الحركي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «التصلب الجانبي الضموري» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -33,7 +33,15 @@ last_modified_at: 2026-12-23
 </ul>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [الدوري البولندي: مهاجم بولندي شُخّص بمرض التصلب الجانبي الضموري بعد إسقاطه مصباحاً يأمل في بناء منزل جديد](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOZC1uUzg1ZVVGSTRfUFdTcmhEZUdrODZLVTBmancyc1YtN3FCNlhkSTdWM1pja0pNMHQzMmc5aFp6aTlFV3l1WF90V2tNOHVOd29MQ0hrcw?oc=5)
+
+2027-01-01
+
+المصدر: [懂球帝](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOZC1uUzg1ZVVGSTRfUFdTcmhEZUdrODZLVTBmancyc1YtN3FCNlhkSTdWM1pja0pNMHQzMmc5aFp6aTlFV3l1WF90V2tNOHVOd29MQ0hrcw?oc=5)
+
+---
 
 ### [مرض العصبون الحركي](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbzV6MDZqUGZUaUMtNHNJMXBQRFlpbjZsWkJ4MEthbjhEMU0zRnJUNDhNQ0Z1VlA2cHY3NW91OUdYYWRWRzNaRXBseFN5czdjLXNXN3gzQ2dLTlJRSmF1ZFpQQ05jczVxM1FPeC1kbXltYjZfLTM1TnZHaWJLU3liQzFBX1hNY01EV1ZJVm9yZlA3d2lKcG9nU0RHOHR5QmR6ZTkyS0lKLVBMZVRrTS1OZ1BkQUJIYXJ5SHVrVi1FSzI0dHIxNk9YUm9UdkZhNG5fMFFSTXpfbU8?oc=5)
 

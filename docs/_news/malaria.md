@@ -3,7 +3,7 @@ layout: default
 title: "أخبار عن الملاريا (malaria)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الملاريا (malaria). 30 خبرًا، 2 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الملاريا (malaria). 29 خبرًا، 2 من الأدوية ذات الصلة."
 permalink: /news/malaria/
 last_modified_at: 2027-01-01
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الملاريا (malaria)؟">
-يوجد حاليًا <strong>30 خبرًا</strong> عن <strong>الملاريا (malaria)</strong> و2 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>الملاريا (malaria)</strong> و2 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## أخبار ذات صلة (30)
+## أخبار ذات صلة (29)
 
 ### [بعد عودته من أنغولا بعد أربع سنوات، أصيب الشاب بمرض الملاريا الحاد، حيث وصلت مستويات الطفيليات إلى ما يقرب من 100000/مم³ من الدم.](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmRSbkN2ellWcGlpV1BHOTFhd01jQ0sxLW55cmpSN3UyWUVwb1BOYTEyb2Z0UXN4Y0dhcU8wbjlHbzc1MFY2QnNqWDZ0U3EwajZfeUdJOUhndm5ScVJjek5ON213ZEtyWG9BdjhrcjNqanIxYzQxX1dQbDUxUE5lRGw2WFZiTkZLMmZrQUwzV00wOFFEZ0w3UjVIeWRkdktRcTI4QnluaHlfSVdtajhha1ZhdjR6LTdIRFZ3OThn?oc=5)
 
@@ -269,14 +269,6 @@ last_modified_at: 2027-01-01
 2026-12-02
 
 المصدر: [اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4NF9uMFc1bGVpX1NNdzBmcmY0bXplZ0ZFUzJaSGNrcE53THREbmhDLTJHS0Y4SVo2TlBwV0lnN21YNi1QZ3duVHh1Zw?oc=5)
-
----
-
-### [القنصل العام بالإنابة في وادي حلفا يستقبل قافلة وزارة الصحة والإسكان لمكافحة نواقل الملاريا بالولاية الشمالية بالسودان - وزارة الخارجية المصرية](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xbjgzcjNsaFZoLWRqSXZYUTMzNDB4ekhaZG10VjhyeVU2MFRySmFleVNybEc2NmgtUTk0eTBsNkZOY0ZidDlpSnVGRUszRGNPMkFsS0JtMnJpZ2kwSkJjdjRuQ3N4ZDV4bzFQdlRn?oc=5)
-
-2026-12-02
-
-المصدر: [وزارة الخارجية المصرية](https://news.google.com/rss/articles/CBMibkFVX3lxTE9xbjgzcjNsaFZoLWRqSXZYUTMzNDB4ekhaZG10VjhyeVU2MFRySmFleVNybEc2NmgtUTk0eTBsNkZOY0ZidDlpSnVGRUszRGNPMkFsS0JtMnJpZ2kwSkJjdjRuQ3N4ZDV4bzFQdlRn?oc=5)
 
 ---
 

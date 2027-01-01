@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Adrenaline. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/adrenaline/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Adrenaline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Adrenaline؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Adrenaline</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>Adrenaline</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,47 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/adrenaline/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (22)
+
+### [تمارين تُحسّن تدفق الهواء لدى مرضى الانسداد الرئوي - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxNTFEtUkJJTjd6dmUzU3FvaGlSUzdiQ0V2MVRaX3JCTVJReHRjOFZldlpRSFg3d2FlNmNwWjVjYkFMNzU5RUdOVW9FbkszLUdycERPbzNSRm1qS0luNV9wdGJRbklZWTJ1X0JPdEMyR0VrY1FtbGtCdkFOcjNud0xBYnRXdWxXVlAwU0hrblRDMDFDUm9ibmxaczg3S0hqTS1sd0hNczdJS0I0bW5ZajdoMy1XdDlVLUlleVlhM0ZNaXNMQmdPNmVvT2lfVElZQS1mNlFkVjdNSldyeUNoNUZXZTBqWXQyaEhLa3hfaWVZeWw3R3VWZThzQzBJZFBZX3A3akFoWDNHeVV6WjVtUklGbVhoU3loY1d2VW00VENmQzZkM2JzczdWR01walhjLTRyUkEwbFZXUWRhNWNNNkwxdzFkUHNGMTBRc1gxUkhFc004dzVZNHg0bWdNbUNXZFVzd29MY2NpczZNRXpleEdlUkNYaG1saEtaX21XcFdqVHBtNlQ4allOX0dzRUs4UHk3dTdmN0d2TGpMaHZFbVdNbnhDNkJsWWF6VlhNNXRhNlVWQnczT1VKUklEaVNoQ01hdG1pRGhnTnczQmFQTk1SME1LWFJqbU9QZVBFZTVsY1ZKMWZCdmk0UnFSYWdkcUN4YTVqS25QeGlmbm1F?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «مرض الرئة الانسدادي (obstructive lung disease)» (L1)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxNTFEtUkJJTjd6dmUzU3FvaGlSUzdiQ0V2MVRaX3JCTVJReHRjOFZldlpRSFg3d2FlNmNwWjVjYkFMNzU5RUdOVW9FbkszLUdycERPbzNSRm1qS0luNV9wdGJRbklZWTJ1X0JPdEMyR0VrY1FtbGtCdkFOcjNud0xBYnRXdWxXVlAwU0hrblRDMDFDUm9ibmxaczg3S0hqTS1sd0hNczdJS0I0bW5ZajdoMy1XdDlVLUlleVlhM0ZNaXNMQmdPNmVvT2lfVElZQS1mNlFkVjdNSldyeUNoNUZXZTBqWXQyaEhLa3hfaWVZeWw3R3VWZThzQzBJZFBZX3A3akFoWDNHeVV6WjVtUklGbVhoU3loY1d2VW00VENmQzZkM2JzczdWR01walhjLTRyUkEwbFZXUWRhNWNNNkwxdzFkUHNGMTBRc1gxUkhFc004dzVZNHg0bWdNbUNXZFVzd29MY2NpczZNRXpleEdlUkNYaG1saEtaX21XcFdqVHBtNlQ4allOX0dzRUs4UHk3dTdmN0d2TGpMaHZFbVdNbnhDNkJsWWF6VlhNNXRhNlVWQnczT1VKUklEaVNoQ01hdG1pRGhnTnczQmFQTk1SME1LWFJqbU9QZVBFZTVsY1ZKMWZCdmk0UnFSYWdkcUN4YTVqS25QeGlmbm1F?oc=5)
+
+---
+
+### [يُسبب مرض الانسداد الرئوي المزمن (COPD) عبئاً اقتصادياً قدره 2.6 تريليون دونغ فيتنامي سنوياً.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjg2ekRNVW81R2RmWi1lc3RqUmJzTnVDdGpWeXpCekVSdThvUkNCRFl6WmJmcVk5c3hrV2Fqb0hjd0lEVUgtRWI4TmhSc2ZoTHdodV9aaUpYX3llU2Z2eG9DS3ZDQVFwc0tvbFVfUUduV1pPMGFEN3ppc2llb2tVS0l1ZGo1ZFpGMmcwdEZ3d1dWQktqSzdrdXhlUnlnQUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «مرض الرئة الانسدادي (obstructive lung disease)» (L1)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjg2ekRNVW81R2RmWi1lc3RqUmJzTnVDdGpWeXpCekVSdThvUkNCRFl6WmJmcVk5c3hrV2Fqb0hjd0lEVUgtRWI4TmhSc2ZoTHdodV9aaUpYX3llU2Z2eG9DS3ZDQVFwc0tvbFVfUUduV1pPMGFEN3ppc2llb2tVS0l1ZGo1ZFpGMmcwdEZ3d1dWQktqSzdrdXhlUnlnQUE?oc=5)
+
+---
+
+### [تمارين بسيطة قد تحسن التنفس لدى مرضى الانسداد الرئوي المزمن](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GU2dIWUViZGRQSk5GWHJBblEwLWxLbWFlUUtQOGVxRUk1ZHVQZWd1NHVzODdCSmlQVExWVm5qMU0tdkVieVVXY2dQNHFVWjQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «مرض الرئة الانسدادي (obstructive lung disease)» (L1)</span>
+
+المصدر: [سانا](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GU2dIWUViZGRQSk5GWHJBblEwLWxLbWFlUUtQOGVxRUk1ZHVQZWd1NHVzODdCSmlQVExWVm5qMU0tdkVieVVXY2dQNHFVWjQ?oc=5)
+
+---
+
+### ["العلوم والتكنولوجيا" تنظم فعالية توعوية حول الانسداد الرئوي المزمن - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMiakFVX3lxTE95TUhmVl84M2ozU3hBY1hXUmswNW1GNkp5RTQyeE5kT1FYbzZkeHJPZHJWLVptcU9YaS1PZm5QUkduUW9XWWN6RXhKdXVwR1pGaWhfNnlET1AxZDMzdm45OVg2MldaZm0tR2c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «مرض الرئة الانسدادي (obstructive lung disease)» (L1)</span>
+
+المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMiakFVX3lxTE95TUhmVl84M2ozU3hBY1hXUmswNW1GNkp5RTQyeE5kT1FYbzZkeHJPZHJWLVptcU9YaS1PZm5QUkduUW9XWWN6RXhKdXVwR1pGaWhfNnlET1AxZDMzdm45OVg2MldaZm0tR2c?oc=5)
+
+---
 
 ### [دراسة تربط مسكنات الألم بمضاعفات تنفسية لدى مرضى الانسداد الرئوي - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE1tY2lmYWpKOHdJdkpjUFZfQkkzakNROE5LYlNvZmN6a3pwOXhnY0Vpbk0tTEE5MWFZTldVd2MwcDYxTEtHQXZz?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Gemfibrozil. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/gemfibrozil/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Gemfibrozil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Gemfibrozil؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Gemfibrozil</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Gemfibrozil</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (16)
 
 ### [اكتشاف خلايا جديدة يختبئ فيها فيروس نقص المناعة البشرية - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQMl9sSXZndlFuaHJQTFpNQ3lYU0FNTG5GamlRMDllb3NlaFhoblhmdVE0VE5IMGNDc2RwNWJoekpfcWdWcFN6dEExV2Z4UWhuOXdpdGEzSVpjQjVxcVZoTGJCQmZiUWJFRWtaZHFOQjYzazRHbTh2R2pCTVgzaEh6d2ZQcWdlc0lqT0hkVkZaMEsxck1mcjBIUUw3akstUXc2ZkhnRl8wbjlIUDBpNi1xZURZQzVGZUdocDZFTXJ0TGhnSmMzOUQ2cGQzcHV6T2p5WjhTWmtuZnpteGtwQjR1MnNVcW5Dc2tzQUtjQ3ZmYUZCRkpESGhnRGo3VlQ4dlJuMGlycllyX1EydG90bE5yRzJJR3ZscnhCSERCOHRTTlVqV3NzUlVzVUczZk1CZnpnMU96d3g4MWpIUTAtY2x2VV9YNHl0M2ludmVXWFktZFI1VWhFSGNiejE5UFM1NGIwaDF5NDllX2VpQTFqdHlab3FtX0tNZ2JEbTQ5SkY5NDI0YlhSZ3NsanRvZkRMZ2NXZ2hicVlKSjFYY1hyUnJIVmpSOU1oOGhyZEpYdHBDWHRkMzNaOVNCWmpyRlJDU211dkRPZDJOaXhKSm9uY1Bzd0VTS2twWWs0WlpuNjV0c0E3aTl6?oc=5)
 
@@ -200,16 +200,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L4)</span>
 
 المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
-
----
-
-### [فيروس نقص المناعة البشرية في الجزائر.. الكشف المبكر يعزز فرص العلاج - الأيام نيوز](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTDkzMEFRZFY0R3M4Y2RtR1BDRE9vZmZ0TmdYYmlWNm1oMmpwUG5wa1ZWc2tSR0RZZkVYa2xuZXFWSEFPUDU2NUNFWS02cy1VN0hhcW9RTUtnZnhKQ251VGNvb2JYcmhSWVRRYUR6RFZOWWVOUTBmNHg5b01nOGFQc0lMYWlkRzE1OXBEamZydnNhSXYwN0sxbVBuR2pUQXhVT3REdjVjMHlrUzAzYmdiMXVrdVVlODd2VGZuWDJJenA5SDc0akIyZ0tGWVNWOWNnWHhKNmxwVzR5V2NsTHZJRm14RmViQmx4SzRhV0hkajVjc0dpcFR6QkZ4eVV4V25sbmxyblotMEZUSzB2RVVkTGtFS1NFRjB1eVcxa2pNVUR0MGROTEJsV3NTRDRSLXdtVnpCNmh1c2pLdGVYTXlDMA?oc=5)
-
-2026-12-02 <span class="news-indication-tag">فيروس نقص المناعة البشرية</span>
-
-<span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L2)</span>
-
-المصدر: [الأيام نيوز](https://news.google.com/rss/articles/CBMiwAJBVV95cUxQTDkzMEFRZFY0R3M4Y2RtR1BDRE9vZmZ0TmdYYmlWNm1oMmpwUG5wa1ZWc2tSR0RZZkVYa2xuZXFWSEFPUDU2NUNFWS02cy1VN0hhcW9RTUtnZnhKQ251VGNvb2JYcmhSWVRRYUR6RFZOWWVOUTBmNHg5b01nOGFQc0lMYWlkRzE1OXBEamZydnNhSXYwN0sxbVBuR2pUQXhVT3REdjVjMHlrUzAzYmdiMXVrdVVlODd2VGZuWDJJenA5SDc0akIyZ0tGWVNWOWNnWHhKNmxwVzR5V2NsTHZJRm14RmViQmx4SzRhV0hkajVjc0dpcFR6QkZ4eVV4V25sbmxyblotMEZUSzB2RVVkTGtFS1NFRjB1eVcxa2pNVUR0MGROTEJsV3NTRDRSLXdtVnpCNmh1c2pLdGVYTXlDMA?oc=5)
 
 ---
 

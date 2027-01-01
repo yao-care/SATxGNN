@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Epinephrine. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Epinephrine؟">
-يوجد حاليًا <strong>31 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>36 خبرًا</strong> عن <strong>Epinephrine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,37 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (31)
+## أخبار ذات صلة (36)
+
+### [تمارين تُحسّن تدفق الهواء لدى مرضى الانسداد الرئوي - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxNTFEtUkJJTjd6dmUzU3FvaGlSUzdiQ0V2MVRaX3JCTVJReHRjOFZldlpRSFg3d2FlNmNwWjVjYkFMNzU5RUdOVW9FbkszLUdycERPbzNSRm1qS0luNV9wdGJRbklZWTJ1X0JPdEMyR0VrY1FtbGtCdkFOcjNud0xBYnRXdWxXVlAwU0hrblRDMDFDUm9ibmxaczg3S0hqTS1sd0hNczdJS0I0bW5ZajdoMy1XdDlVLUlleVlhM0ZNaXNMQmdPNmVvT2lfVElZQS1mNlFkVjdNSldyeUNoNUZXZTBqWXQyaEhLa3hfaWVZeWw3R3VWZThzQzBJZFBZX3A3akFoWDNHeVV6WjVtUklGbVhoU3loY1d2VW00VENmQzZkM2JzczdWR01walhjLTRyUkEwbFZXUWRhNWNNNkwxdzFkUHNGMTBRc1gxUkhFc004dzVZNHg0bWdNbUNXZFVzd29MY2NpczZNRXpleEdlUkNYaG1saEtaX21XcFdqVHBtNlQ4allOX0dzRUs4UHk3dTdmN0d2TGpMaHZFbVdNbnhDNkJsWWF6VlhNNXRhNlVWQnczT1VKUklEaVNoQ01hdG1pRGhnTnczQmFQTk1SME1LWFJqbU9QZVBFZTVsY1ZKMWZCdmk0UnFSYWdkcUN4YTVqS25QeGlmbm1F?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxNTFEtUkJJTjd6dmUzU3FvaGlSUzdiQ0V2MVRaX3JCTVJReHRjOFZldlpRSFg3d2FlNmNwWjVjYkFMNzU5RUdOVW9FbkszLUdycERPbzNSRm1qS0luNV9wdGJRbklZWTJ1X0JPdEMyR0VrY1FtbGtCdkFOcjNud0xBYnRXdWxXVlAwU0hrblRDMDFDUm9ibmxaczg3S0hqTS1sd0hNczdJS0I0bW5ZajdoMy1XdDlVLUlleVlhM0ZNaXNMQmdPNmVvT2lfVElZQS1mNlFkVjdNSldyeUNoNUZXZTBqWXQyaEhLa3hfaWVZeWw3R3VWZThzQzBJZFBZX3A3akFoWDNHeVV6WjVtUklGbVhoU3loY1d2VW00VENmQzZkM2JzczdWR01walhjLTRyUkEwbFZXUWRhNWNNNkwxdzFkUHNGMTBRc1gxUkhFc004dzVZNHg0bWdNbUNXZFVzd29MY2NpczZNRXpleEdlUkNYaG1saEtaX21XcFdqVHBtNlQ4allOX0dzRUs4UHk3dTdmN0d2TGpMaHZFbVdNbnhDNkJsWWF6VlhNNXRhNlVWQnczT1VKUklEaVNoQ01hdG1pRGhnTnczQmFQTk1SME1LWFJqbU9QZVBFZTVsY1ZKMWZCdmk0UnFSYWdkcUN4YTVqS25QeGlmbm1F?oc=5)
+
+---
+
+### [كومان يزور تدريبات برشلونة.. وخوان جارسيا يواصل التأق… | يلا شووت](https://news.google.com/rss/articles/CBMikARBVV95cUxPYnhJWnl1cXhlM1lZMGJPbDZORTJjME1yX0xKYWgzRlhFamlRVnFRR1QtNkRlWE5JR0RtbFJBV3BWaW95UUViQ0lPUGZDcFIydjJXTlJNTmp5cFVJTmtrVHZOaElnU0IydU9zYlVaekx6UFIzVTBtYi1nQVBNb3U4Y2x6djFzWEtRWDlpQm1MSzkxOVRlYTUtTnViRHhPajQ3Y3k2aEwwakljQnR3YVlCZDF2c0xwd3JKQlRObDBpM3dwaWNnVlp6U0ZXZll5SE1BOUFLUWMyRmVVcGtiS1pxMDA1UDRhd1BXUVJhR2pMQlFERk0ySGYxWFJ4d0UwMzM3SVZmTFc2QnQtbGVHUTBDaHJjUVRfYU9COUJWVWdSamFJVHAtR1RZRXNVNW5zQkV2dVg3dnhyU3pfTTBUUGZMTVNTQzVLUmhrZ2pwMWZGLVVTN1VZS2lfMGhReWdRaDlGckc2ajdlTXpCZk5ycTdXcllBbmhqeGd5QnFOd29weXZHbzNyUnZwWHZaUFBobFNfNnl0R0RiMWphT0pSeGJJdzhDLU1NbmkzdHhRSUYyVm1oM2ZZT2FjZlI0clNQS09xTXZkYUpQMEF5a1A1alFLNkJRRzF3dGZ6SzRmTjB1TkItVGJZZXU4WGRWQWFnYzM1YWtVQzg5eGwzRGRjQ0FYSzNtNm9ZWkUxWXpnZW0xbDY?oc=5)
+
+2026-12-31 <span class="news-indication-tag">التأق</span>
+
+<span class="news-basis">الصلة: “التأق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [YSscores](https://news.google.com/rss/articles/CBMikARBVV95cUxPYnhJWnl1cXhlM1lZMGJPbDZORTJjME1yX0xKYWgzRlhFamlRVnFRR1QtNkRlWE5JR0RtbFJBV3BWaW95UUViQ0lPUGZDcFIydjJXTlJNTmp5cFVJTmtrVHZOaElnU0IydU9zYlVaekx6UFIzVTBtYi1nQVBNb3U4Y2x6djFzWEtRWDlpQm1MSzkxOVRlYTUtTnViRHhPajQ3Y3k2aEwwakljQnR3YVlCZDF2c0xwd3JKQlRObDBpM3dwaWNnVlp6U0ZXZll5SE1BOUFLUWMyRmVVcGtiS1pxMDA1UDRhd1BXUVJhR2pMQlFERk0ySGYxWFJ4d0UwMzM3SVZmTFc2QnQtbGVHUTBDaHJjUVRfYU9COUJWVWdSamFJVHAtR1RZRXNVNW5zQkV2dVg3dnhyU3pfTTBUUGZMTVNTQzVLUmhrZ2pwMWZGLVVTN1VZS2lfMGhReWdRaDlGckc2ajdlTXpCZk5ycTdXcllBbmhqeGd5QnFOd29weXZHbzNyUnZwWHZaUFBobFNfNnl0R0RiMWphT0pSeGJJdzhDLU1NbmkzdHhRSUYyVm1oM2ZZT2FjZlI0clNQS09xTXZkYUpQMEF5a1A1alFLNkJRRzF3dGZ6SzRmTjB1TkItVGJZZXU4WGRWQWFnYzM1YWtVQzg5eGwzRGRjQ0FYSzNtNm9ZWkUxWXpnZW0xbDY?oc=5)
+
+---
+
+### [يُسبب مرض الانسداد الرئوي المزمن (COPD) عبئاً اقتصادياً قدره 2.6 تريليون دونغ فيتنامي سنوياً.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjg2ekRNVW81R2RmWi1lc3RqUmJzTnVDdGpWeXpCekVSdThvUkNCRFl6WmJmcVk5c3hrV2Fqb0hjd0lEVUgtRWI4TmhSc2ZoTHdodV9aaUpYX3llU2Z2eG9DS3ZDQVFwc0tvbFVfUUduV1pPMGFEN3ppc2llb2tVS0l1ZGo1ZFpGMmcwdEZ3d1dWQktqSzdrdXhlUnlnQUE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNWjg2ekRNVW81R2RmWi1lc3RqUmJzTnVDdGpWeXpCekVSdThvUkNCRFl6WmJmcVk5c3hrV2Fqb0hjd0lEVUgtRWI4TmhSc2ZoTHdodV9aaUpYX3llU2Z2eG9DS3ZDQVFwc0tvbFVfUUduV1pPMGFEN3ppc2llb2tVS0l1ZGo1ZFpGMmcwdEZ3d1dWQktqSzdrdXhlUnlnQUE?oc=5)
+
+---
 
 ### [النوبة الأولى لا تكشف شدة التأق الغذائي لاحقا لدى الأطفال](https://news.google.com/rss/articles/CBMiREFVX3lxTE81TUJYbVVYTUg5U3laQVFIeW5DN2U3XzQtc0pDQUhqQ3Q3MVVKRmZXMXZManQtd2lqT19fRWJ5MC1idnNh?oc=5)
 
@@ -54,6 +84,26 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “الحساسية المفرطة” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1NdENMeEtWZVg3TkZZVWtiNnFLOHdKdkNsTm90R21WaFpNdm96UDZLWUhCZE9yRkU1RHFjRmsyWGdMYVdiaFNYOW5rWHRDY3l0eGR5UzZqaUxKREhVSkpNeTlIYk5jcjJTRVJqNkpLUGh6eTVOTUZB?oc=5)
+
+---
+
+### [تمارين بسيطة قد تحسن التنفس لدى مرضى الانسداد الرئوي المزمن](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GU2dIWUViZGRQSk5GWHJBblEwLWxLbWFlUUtQOGVxRUk1ZHVQZWd1NHVzODdCSmlQVExWVm5qMU0tdkVieVVXY2dQNHFVWjQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
+
+المصدر: [سانا](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9GU2dIWUViZGRQSk5GWHJBblEwLWxLbWFlUUtQOGVxRUk1ZHVQZWd1NHVzODdCSmlQVExWVm5qMU0tdkVieVVXY2dQNHFVWjQ?oc=5)
+
+---
+
+### ["العلوم والتكنولوجيا" تنظم فعالية توعوية حول الانسداد الرئوي المزمن - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMiakFVX3lxTE95TUhmVl84M2ozU3hBY1hXUmswNW1GNkp5RTQyeE5kT1FYbzZkeHJPZHJWLVptcU9YaS1PZm5QUkduUW9XWWN6RXhKdXVwR1pGaWhfNnlET1AxZDMzdm45OVg2MldaZm0tR2c?oc=5)
+
+2026-12-28 <span class="news-indication-tag">الانسداد الرئوي</span>
+
+<span class="news-basis">الصلة: “الانسداد الرئوي” → داعي الاستعمال المتوقع «الانسداد الرئوي (obstructive lung disease)» (L5)</span>
+
+المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMiakFVX3lxTE95TUhmVl84M2ozU3hBY1hXUmswNW1GNkp5RTQyeE5kT1FYbzZkeHJPZHJWLVptcU9YaS1PZm5QUkduUW9XWWN6RXhKdXVwR1pGaWhfNnlET1AxZDMzdm45OVg2MldaZm0tR2c?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Imipenem. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Imipenem؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Imipenem</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Imipenem</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (17)
+
+### [الفحوصات السريرية وحدها لا تكفي لتشخيص الالتهاب الرئوي لدى الأطفال - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
+
+---
+
+### [فحوص الالتهاب الرئوي لا تكشف المسبب في 74% من حالات التنويم](https://news.google.com/rss/articles/CBMiREFVX3lxTE00TUhFc3Byd1lzc1ZxdlNlam1BNUF4UzBYSFZ1NGZYc0JnSGJkRG1fbHl0bE92MDZqdm1HUC1TR1ROTTBn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE00TUhFc3Byd1lzc1ZxdlNlam1BNUF4UzBYSFZ1NGZYc0JnSGJkRG1fbHl0bE92MDZqdm1HUC1TR1ROTTBn?oc=5)
+
+---
+
+### [دراسة سويدية تكشف متغيرا جينيا يرفع خطر الالتهاب الرئوي بنسبة 12 في المائة - جريدة القدس](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDZvcmtYUFY0a3RxU2NEemZEcnhGcjQzb1RhMDNwSjE5R0xOS2NoNUdXZFFad2ZKb3hWVDNMTEtpS2F3bmNvWnk2YW5CbGtSczVfY21mOHphNzFzSUlwS1RldC1MVVh3RzRXMUVjeHh5aTlPVDRwekl6NzQ3b3FuTGtrX1NZZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [جريدة القدس](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDZvcmtYUFY0a3RxU2NEemZEcnhGcjQzb1RhMDNwSjE5R0xOS2NoNUdXZFFad2ZKb3hWVDNMTEtpS2F3bmNvWnk2YW5CbGtSczVfY21mOHphNzFzSUlwS1RldC1MVVh3RzRXMUVjeHh5aTlPVDRwekl6NzQ3b3FuTGtrX1NZZw?oc=5)
+
+---
 
 ### [خراج مداري ناتج عن التهاب الجيوب الأنفية: صبي يبلغ من العمر 14 عامًا يخضع لعملية جراحية طارئة.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVG4tSUIzdUlLZEQ2NEVkUnFZNHVkdjdVY25TNUlCR0ItdDM3UmZweXE1SDFBYi1MTkhRZG45YXhFNktPT24xdE1icU9KcloyNnJzYVctdS15c3lJaWhNYWZWeF9UNUlIcVhDZFpuWGtSdmFhQW5SVkpBVEwybllrUGNieWFUNWsyZE1jTUUzaXFfaTRXeHc?oc=5)
 
@@ -80,16 +110,6 @@ last_modified_at: 2026-12-31
 <span class="news-basis">الصلة: “التهاب الجيوب الأنفية” → داعي الاستعمال المتوقع «sinusitis» (L5)</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi8ANBVV95cUxQZ3dkbTBFbFd1b2dtRklFSUwzd2QzTkdrSjFvNXc5akhoVXo1U0pkejVmdm40cWdPRmpSN18wbEYxSVMzWmk2TVU5NkVRYnRJN1ZRXy05ZTI5WEN5WWNfYlh4a3Fwa05MZFBmWFBUR0sxcWI4eHJnSE9IXzJ2RzZTSkNXWVc4QnNoeFZhX0xKekZIRkg4MHJLMjVsdUl2ZFEtdXI4NmF1UlRnTUNSb0R1ai16cWxSbWZ3YVBBUEtMbzhOSjk4SXJzTmxvTHlLVU9UX2xyMUVrcEtkZ21SUUFxdlE4OGhxRmVnLUlRNmM1MUJKakZLYU1laWVyOExRWHRFeUlXQVpjajY3b1hpMEN5NEpRR0VjSmpDdkZIYVR5a1A1WV9fQmhxRHNZeGlIb2tMLXZ5NFhDYWh1dDZVTE50d0pqeXFEdy1ra1ZEMTZ6YmRCaFVCNnJJVXFNM2k5NFVnblVpalV0aWlUeV9RV3RzUi1zWS1SS09OaHpLajNONVFEeFhwRWZaRVJGMTFOeEctSjg1bkx0YW1NR1FpXzdFQjhvV1hMRnZ6cktOZm9fZlJsbmlYTmZVM20wdVQ5Sm5HWHpGYS1VeEFCVkhfQ1dCVWxlZ0hhaVEtYTZyNzdJWjR6UUJpSlBzV0pFckt2LUxS0gHrA0FVX3lxTE1fU2JUX0ZvTFEwZnhCTzRRc0FTeGFHeGZIUkZLU1FTLWFycnQ1ZHhWN1h4SGVTWW5rUVlaSk12QTVBdVlnM1FTUXdVbWVOdGhiQXd4R1EteXFfUTVUelRLQUVqRUtoSnNTRXFhYjczeEFKWXlXVnJXVTFEQXFEV0JVSXUzYzY2REZ0d3pZc3dRQ2tYOXl0cjR0aU42YTZobEttTjRUZF91MXdHUjFlaHlJeGdjaHhlMXh3ekdPNmFDcjdrTHZlWURtUExrcjJHczcyd29RZl9ISE5HRDF6MU43SmpTclIwVE10ZE1maF90OWdzQUNyQ3ljQm1vaE5Ub1lnNHJPc2V3X3BSS0dmWHEyUFk1SjNyTEhNNnhSMU96X2N3T21JTHFLVHlOQWxHal9KZDhDTlZ2dkdBcTJ1VkdFUDBNSUxqUk5kSF9adXBwbng2aDRWN3cwM09jY3g2WVJSMTNuVXVCMTZCS3g5cDdDU3NMY2VidTNjNi16ZnpWVGdwRzlzUzVBVjktdUdqYllsSG1ORnJYcGZ0eHM1aFZGX0M5dFM4YlFJVFdjeWdGNHQ1TVVNMzJIcmNBcHZxTUtjSFVrREZFM0JlZ1pzbllFRElRbnprdTE0U2VYZjVvVDlyQW14dnkwNUNB?oc=5)
-
----
-
-### [الفحوصات السريرية وحدها لا تكفي لتشخيص الالتهاب الرئوي لدى الأطفال - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
-
-2026-12-23 <span class="news-indication-tag">الالتهاب الرئوي</span>
-
-<span class="news-basis">الصلة: “الالتهاب الرئوي” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
 
 ---
 

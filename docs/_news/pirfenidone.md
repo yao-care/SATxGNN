@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Pirfenidone. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/pirfenidone/
-last_modified_at: 2026-12-25
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن Pirfenidone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Pirfenidone؟">
-يوجد حاليًا <strong>2 خبرًا</strong> عن <strong>Pirfenidone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>3 خبرًا</strong> عن <strong>Pirfenidone</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ last_modified_at: 2026-12-25
 <p><a href="{{ '/drugs/pirfenidone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (2)
+## أخبار ذات صلة (3)
+
+### [رغم التصاق الأورام الليفية بالرحم.. مجمع الأقصر الطبي ينجح في ولادة قيصرية دقيقة - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE55bGJtT1RLTll4UHhmMXVsSk9ITFpEZXd2cWktMEQwRFhPZVh6Um5CYzNrUGNYbHFocG5ubXdTbldENlJnNmc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">الأورام الليفية</span>
+
+<span class="news-basis">الصلة: “الأورام الليفية” → داعي الاستعمال المتوقع «الأورام الليفية (fibroblastic neoplasm)» (L5)</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE55bGJtT1RLTll4UHhmMXVsSk9ITFpEZXd2cWktMEQwRFhPZVh6Um5CYzNrUGNYbHFocG5ubXdTbldENlJnNmc?oc=5)
+
+---
 
 ### [كندا.. تقنية طبية مبتكرة تتيح علاج الأورام الليفية الرحمية دون جراحة](https://news.google.com/rss/articles/CBMinARBVV95cUxNNlNOQ1RUNEk1X2hvWVZJaldBaDhQSkhURGJjMHp5R3RtRzdISTRGV2p1QW55ekJkTmNoZ3ZIdWlsZWlTakZBSjRiVXJ1T0tTQXFGcXAtRXVZQmRHMExfMnh6Wm1lNElSb1JEa3VlWDVWZXpleHVhajJVbHE2azNfTE9WclpyQkZOanhrRDZMVHF0RG1yLTZnT1h6QlhORmcwdVpZb0ljVGpyOUJrUDhUcWd2bGF3Sm1hVmxwM3VrcGdVNkIwZ0tBX2JJcHhvM19ZbGltZVBMM0ZhNHVUSzhnM3FoQ2pKbFEydGtlOHZ0b01fUWNaU20xSzRTVGxoNmRLMDQ2SVNXaWhiX2J1ZHJLdG5LdHFEck9oWUhtNTE0LVBBWFZ4MGhBX2xxWWlfOWoxRGZRR19xRlJ1Mmt3VXE0WnNnUWdKRTBCd0l5Y3AwWS1KZDVzLUk1ZmRLZ2lHQmlTVmtBNThJVEhWZjl0ZXVzSzUwbklmZU1ScEZSTGZDVmo3WEtLTVhGSkxuMlU4blIyY2VHSnNxUUhpbl95RjhSQXE3c083LWxGZXVOV2psUTNtVEFpa1ZEaFVZQ0x1UGlYWkNYYnlBNFlJUTktcjIxblVYTXUxbXhrSEphYjh4ajVtT25XYjRyTXpJMTNxX2xlYzU1Q1hUdEtYaHY1Vm81M1NUbVVRa0RIVU9OVXItSnJBMzVMOXM5eWkweGI?oc=5)
 

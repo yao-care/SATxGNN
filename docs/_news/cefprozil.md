@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cefprozil؟">
-يوجد حاليًا <strong>12 خبرًا</strong> عن <strong>Cefprozil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Cefprozil</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,15 +42,35 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/cefprozil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (12)
+## أخبار ذات صلة (14)
 
 ### [الفحوصات السريرية وحدها لا تكفي لتشخيص الالتهاب الرئوي لدى الأطفال - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
 
-2026-12-23 <span class="news-indication-tag">الالتهاب الرئوي</span>
+2026-12-31 <span class="news-indication-tag">الالتهاب الرئوي</span>
 
 <span class="news-basis">الصلة: “الالتهاب الرئوي” → داعي الاستعمال المتوقع «الالتهاب الرئوي (pneumonia)» (L5)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
+
+---
+
+### [فحوص الالتهاب الرئوي لا تكشف المسبب في 74% من حالات التنويم](https://news.google.com/rss/articles/CBMiREFVX3lxTE00TUhFc3Byd1lzc1ZxdlNlam1BNUF4UzBYSFZ1NGZYc0JnSGJkRG1fbHl0bE92MDZqdm1HUC1TR1ROTTBn?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → داعي الاستعمال المتوقع «الالتهاب الرئوي (pneumonia)» (L5)</span>
+
+المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE00TUhFc3Byd1lzc1ZxdlNlam1BNUF4UzBYSFZ1NGZYc0JnSGJkRG1fbHl0bE92MDZqdm1HUC1TR1ROTTBn?oc=5)
+
+---
+
+### [دراسة سويدية تكشف متغيرا جينيا يرفع خطر الالتهاب الرئوي بنسبة 12 في المائة - جريدة القدس](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDZvcmtYUFY0a3RxU2NEemZEcnhGcjQzb1RhMDNwSjE5R0xOS2NoNUdXZFFad2ZKb3hWVDNMTEtpS2F3bmNvWnk2YW5CbGtSczVfY21mOHphNzFzSUlwS1RldC1MVVh3RzRXMUVjeHh5aTlPVDRwekl6NzQ3b3FuTGtrX1NZZw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الالتهاب الرئوي</span>
+
+<span class="news-basis">الصلة: “الالتهاب الرئوي” → داعي الاستعمال المتوقع «الالتهاب الرئوي (pneumonia)» (L5)</span>
+
+المصدر: [جريدة القدس](https://news.google.com/rss/articles/CBMihgFBVV95cUxPWDZvcmtYUFY0a3RxU2NEemZEcnhGcjQzb1RhMDNwSjE5R0xOS2NoNUdXZFFad2ZKb3hWVDNMTEtpS2F3bmNvWnk2YW5CbGtSczVfY21mOHphNzFzSUlwS1RldC1MVVh3RzRXMUVjeHh5aTlPVDRwekl6NzQ3b3FuTGtrX1NZZw?oc=5)
 
 ---
 

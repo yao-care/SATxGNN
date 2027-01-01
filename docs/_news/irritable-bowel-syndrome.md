@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن القولون العصبي (irritable bowel syndrome)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 18 خبرًا، 15 من الأدوية ذات الصلة."
+description: "أخبار صحية عن القولون العصبي (irritable bowel syndrome). 17 خبرًا، 15 من الأدوية ذات الصلة."
 permalink: /news/irritable-bowel-syndrome/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # أخبار عن القولون العصبي (irritable bowel syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ القولون العصبي (irritable bowel syndrome)؟">
-يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و15 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>القولون العصبي (irritable bowel syndrome)</strong> و15 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -46,7 +46,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## أخبار ذات صلة (18)
+## أخبار ذات صلة (17)
 
 ### [علماء يتوصلون لطريقة لتحسين علاج مشكلات القولون العصبي - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hYVdfQ0g5QWdncXJJSHRWa0JuRDg1Mks3cmduUFNOQ0RXbWZhd0dDQ3BUNXVlT2NjUEhieUZ2VjEzbXQ4eHJpcDVlNmVsR0ttd01KendHYnU2clF2?oc=5)
 
@@ -181,14 +181,6 @@ last_modified_at: 2026-12-31
 2026-12-07
 
 المصدر: [مصر تايمز](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5obFFaU3NsQjlnQjFtdUlrZ2luODVXR0lGamptYk5RdmotSVk4b3U5ZkFQZjlEckRFenpVWkFRNVNIZlBWS01J?oc=5)
-
----
-
-### [دراسة جديدة: تناول «السناك» بشكل منتظم يقلل أعراض القولون العصبي - الشرق الأوسط](https://news.google.com/rss/articles/CBMijgRBVV95cUxPV210WUFCTEFHR1ZpZ3FLM3paZ2tOVGVxMGswZVpXUVZ6MExDUG9ydmZ5U1Zhc2I5N3BTVWQ1ZlNQbkw1Q1puRUNsRm51WnZ1am1ZRjRqNDZfTFJfa25ObTc5STk2WHE2YVc1VXp0NFlISEg3RTU3VlpOUGNjNXNaei0xMWRuSDVIWXFRYXlfaXZCcnpkczQ5Uk4yRU5tZlVodjNjbDJHOFE1OFlNbWRtMWJUV3ZIUUlsQm91Y0U1Y3dlMkNaUHhLcVQ1UzNrVmRaV2FWMDJUSTJVSTJJS3dETFRuZ1Y0NXJxb01GN3A2bVBrdDROWUFNOFdJMnh4NUVfWDdmeHN5emJGaWNjU2RiVno0RUhETlhVdlZSdk1acDk4MEFuRmFoN0VZWVVLaHJRTnB6bjdYeXI0eTJoOXhfLXZweGVZMWpxUGlNYk5RMExWeDBJbnJhRnJIeUFJbWRmTkNnSXgyaEJYX0VEckc0N3BBbXl4V0h6Sy11M2hfaExkNjJZWTJydS1JM0lmSVFueTlLQ2ZIQ3VZX09zdldQOXBBRkdfZjJVOW1VeURQVmE2SW9DTm9fTGlIZ1ZNQWhjbUVGc3BfSW9QRVNMVzlfa25aWU9KcHF6VFBNMFhGeWI2X1BYbVR1RklxRDZZNmQtWkw4UTk5TDNya0V5Y0FpZkNlTTgydWhVUGNMdExB?oc=5)
-
-2026-12-02
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMijgRBVV95cUxPV210WUFCTEFHR1ZpZ3FLM3paZ2tOVGVxMGswZVpXUVZ6MExDUG9ydmZ5U1Zhc2I5N3BTVWQ1ZlNQbkw1Q1puRUNsRm51WnZ1am1ZRjRqNDZfTFJfa25ObTc5STk2WHE2YVc1VXp0NFlISEg3RTU3VlpOUGNjNXNaei0xMWRuSDVIWXFRYXlfaXZCcnpkczQ5Uk4yRU5tZlVodjNjbDJHOFE1OFlNbWRtMWJUV3ZIUUlsQm91Y0U1Y3dlMkNaUHhLcVQ1UzNrVmRaV2FWMDJUSTJVSTJJS3dETFRuZ1Y0NXJxb01GN3A2bVBrdDROWUFNOFdJMnh4NUVfWDdmeHN5emJGaWNjU2RiVno0RUhETlhVdlZSdk1acDk4MEFuRmFoN0VZWVVLaHJRTnB6bjdYeXI0eTJoOXhfLXZweGVZMWpxUGlNYk5RMExWeDBJbnJhRnJIeUFJbWRmTkNnSXgyaEJYX0VEckc0N3BBbXl4V0h6Sy11M2hfaExkNjJZWTJydS1JM0lmSVFueTlLQ2ZIQ3VZX09zdldQOXBBRkdfZjJVOW1VeURQVmE2SW9DTm9fTGlIZ1ZNQWhjbUVGc3BfSW9QRVNMVzlfa25aWU9KcHF6VFBNMFhGeWI2X1BYbVR1RklxRDZZNmQtWkw4UTk5TDNya0V5Y0FpZkNlTTgydWhVUGNMdExB?oc=5)
 
 ---
 

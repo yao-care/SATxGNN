@@ -35,6 +35,26 @@ last_modified_at: 2027-01-01
 
 ## أخبار ذات صلة (50)
 
+### [2050 درهماً شهرياً لعلاج السكري.. أدوية وأجهزة خارج التعويض](https://news.google.com/rss/articles/CBMiPkFVX3lxTE5OM240WGNPTWVSdHR3WGN1UUF4MTdXT0pueFdzaFpYTHJUT0JtZzhrYzdJRlFkX0p6TlBlSUdR?oc=5)
+
+2027-01-01 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [Nichan.ma](https://news.google.com/rss/articles/CBMiPkFVX3lxTE5OM240WGNPTWVSdHR3WGN1UUF4MTdXT0pueFdzaFpYTHJUT0JtZzhrYzdJRlFkX0p6TlBlSUdR?oc=5)
+
+---
+
+### [معاناة مرضى السكري درجة أولى من ارتفاع أسعار الأدوية وضعف التعويض تجر وزير الصحة للمساءلة البرلمانية - لكم-lakome2 – لكم :موقع إخباري مستقل](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uYk1NdHRtV0ozSWQ3dFl3cjBTbkhIdnduOC1UaDBPSWYtakJBblcybUVEWDg4ZXFDeFN2dGVEMmVzcy1IM09UcnNfYw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">السكري</span>
+
+<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [لكم-lakome2 – لكم :موقع إخباري مستقل](https://news.google.com/rss/articles/CBMiS0FVX3lxTE1uYk1NdHRtV0ozSWQ3dFl3cjBTbkhIdnduOC1UaDBPSWYtakJBblcybUVEWDg4ZXFDeFN2dGVEMmVzcy1IM09UcnNfYw?oc=5)
+
+---
+
 ### [الصحة تحذر أسر أطفال السكري من مضاعفة جرعات الإنسولين - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE4tYXF6RHB0NEEweERGek1fcDN5UHR3bF9sWFo1X3RKYkp5MG9aM3Nlbl95aDd4MUFkTVVUQUxuNE9zMDFOYnhzOTB6VUJzYkJC?oc=5)
 
 2026-12-29 <span class="news-indication-tag">السكري</span>
@@ -512,26 +532,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [| MapNews](https://news.google.com/rss/articles/CBMiqwVBVV95cUxONDV6UDQ4OHpCN2dKRW40endpZnpaaEFBNV9GVl9Fb01NMzFoSnVLMGhVYnVTX3hsYUNpeUJnSGJBZGM0dUg0eGM4YnNpbVlyRzFKZjhGUlpPQTBBTUhqZlRXRnh0dEV0dVlJNkt1Yk9MbmVvbzJaTmUwemtwRzJaaEhrVGlqNEpjd1NlRGdfYXVYalFsangxenc0NUVyd0FBeElTOUhFSmFSMHpQUndtc1YxSTV1aV9EazVKYU1vUTd2dld1Z19SeWJZLVZqdXEzdFp5Rk8tOTdBZFBBanZaYXZPZ1NDdmk1b2VzQ244SDdDQk5Bd1pfeWFiemZSN3dJR0ItMXhTVjJNc1NwODBTNE01R2ltTE9adWJHYlR4eEtzYWdWOUZLRzBGV2Uyc20ySjM1YXVyc3lvVUZtTS1FWXhrRHFQWlI3U0F5dnpYU0ZqWWh2aEVjT2VheG1DbW5DLTlRNTEyUHVXeUVTSGNzaWl4VGswRTA1VzIxUEgtMC1HQ1JUSjNta095MFpIQkdDUGhmZlVUSlVCNjZFM1diZ211bTJtYW9TSVIxTWhOczdRUHFsdTVOS1M3VVNXOG5QenF2anFyeHFGR2xjbzV1WE1xSmJQWTlFOUd4dFVMRTVvSV95cWhieUtPWk9yOFdTX3NkNWJoWjhlR2F5UDI5X2JFamxDX3hkZTlyWFVKNktNcm5PSVhlTXhpZHNHSDNPZjQ2TWlUMUlXUXRqcHlreWFKZEpsdjUwMG52MVpSSmlMVzRabGV5cHBEMm9zSWhPdzlMa3NRT1FDTWlPNTcyME5XZk83RFQzbUFGOHBRQWd3X1VEeGtPbl9HZ0NldVNpbUpHcXA5dGFmeUl2cHlZbzJDWU1yb01WbkpCRWNyVDJwRVZRLWRHZDNtUQ?oc=5)
-
----
-
-### [الصحة العالمية تمنح دواء سيماجلوتيد التأهيل المسبق لعلاج مرضى السكري - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lNkRQc3p3RTZiVzg4emFLdU90bDZxWFNra2ViSkNlZXl5X0lIcjhyNnJaM2NRSHFWNnhKcW1ldWJOWHRsVWRRRUpBS0lGZGk1alBB?oc=5)
-
-2026-12-15 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1lNkRQc3p3RTZiVzg4emFLdU90bDZxWFNra2ViSkNlZXl5X0lIcjhyNnJaM2NRSHFWNnhKcW1ldWJOWHRsVWRRRUpBS0lGZGk1alBB?oc=5)
-
----
-
-### [الصحة العالمية تصنف سيماغلوتيد لعلاج السكري النوع الثاني](https://news.google.com/rss/articles/CBMiREFVX3lxTE43RURKXzdWem1oTF9fNHQySkNLbW85aXd4d2FDWHVBR3pETkNmQ1FLTjN5T1ZRZ3NNLWozamJhd0hyZzlP?oc=5)
-
-2026-12-15 <span class="news-indication-tag">السكري</span>
-
-<span class="news-basis">الصلة: “السكري” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE43RURKXzdWem1oTF9fNHQySkNLbW85aXd4d2FDWHVBR3pETkNmQ1FLTjN5T1ZRZ3NNLWozamJhd0hyZzlP?oc=5)
 
 ---
 

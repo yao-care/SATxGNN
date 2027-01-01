@@ -36,6 +36,16 @@ last_modified_at: 2027-01-01
 
 ## أخبار ذات صلة (50)
 
+### [من الصداع النصفي إلى أورام الأطفال.. دواء القلب الذي يعالج ما لا تتوقعه - جو 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIMF9fRGJ1RkdTMHM5QXNLbS1kbDRfUmlEZU1OY0xwX1V4YURDZXYwcE44bnZqVE9xczJQUGlCeGVPekJDTVE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">أورام</span> <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “الصداع النصفي” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
+
+المصدر: [جو 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIMF9fRGJ1RkdTMHM5QXNLbS1kbDRfUmlEZU1OY0xwX1V4YURDZXYwcE44bnZqVE9xczJQUGlCeGVPekJDTVE?oc=5)
+
+---
+
 ### [من الصداع النصفي إلى أورام الأطفال.. دواء القلب الذي يعالج ما لا تتوقعه](https://news.google.com/rss/articles/CBMiwARBVV95cUxQbFdjcEZwcWNZcE5TOU45UTZQcl96VVN3ODR1QldFZlliNlBXcGlEbmdVSEdxQkx3QXFHY2ZSb2w0NjJ5ZGRKNmZxekdQS3Z3akMycmt0cWI3WWdWbUZsMWhhWmVLQWtFTkxac0tJZlhkbjhOTDR4UG9BdndsSGNOd25NLUpDVnpvdU4xYlBGNkluNm50R0E2d0h2WDJUZ3phekR5aVg1czRPdEhnVkppOWpLVFIzNzI1d2JGTnctOENZd0d3ZzZmZXhkbVc1a1pzX0hqakxwX0xaOWtRajVuc1gxWS1sTW16VldMM0pubXpySFR5aDdhQnJuZHBwT2U1d0w1eWx6U3ZYd3BHMDkzT3hmb0lSWlZzVTlTeW5HTFh4SGhobDZCM3BlVlVVTUlDME5TZnVybEdHYnlRSFN6RGVnMWFrLTczeU9JVHlrVEZOWUwzdXR3UjlscnByN2ZhT1VMS3NqeHkyQ0ZhMkRYU1Fkd1FRWEdydjVUa1RrNjhFZkY1Z2VXdXBlS1VpaGZIRHhBVEt4WGNnR0NqWHNrNFdTVDBfNmZhcTBxeWRMR25UUFp2d1dXTWg1S0JlaWl0WC1lM3lVMTlpQU51S1J4UU1xNm0xUVJCMC01X1M4U3hINnRSd2xNOGVEZzJEWU8xMzdmZGRQNlhaT3VhZ2RJbUF3QUtEbEhVTWZKQlNxd2d0ZmxrMmxvSWJiM0hMSGFXcm5XanloX1ZDa0ZNWkEwUlVXa3BFTlVZdTNsajI1S3LSAcYEQVVfeXFMTkhQVkF6SDlWX2JrQ3k2ZEJ0TXk0OU91MmdrNGVwSVNoaVpKTHFiMUJuNUtQcGh6Mkp6MFFONHlzUV9QT3ctcTFHM0M1SXpNTV9ZNTBoSW1qQUJUcWJPS1RtelF5ODZ0N1QzWlhLN1NQYlFORXY3MmhEOTZId08xYU8zaGxjZXhlUlRsWTlnbXJUTnNqRjFoSlU0Q1QwTlJHZWFVRGpBZlNTRmVtaEdQN3NUa1M4U3BwVlRVNXA0bmljQjFqb0tQNEFYc1FtNkVXYVVKNTVTVkhzNnNMRDdBa2JlZXRVeUhOTjFVNGVybWs2NU9TS0NSWEdwOUtLQklFV0xOVkE5TzVqSmlEWFZLNHFYeHNWemdya1lWV2oxMFUzUnRFWl9PdTNETVBVdUxXamVkdTl5VmpGNjQxSnpkcEpYTmNWLUh2ZDc0TXlhTG9Zb1ZJaTlrSGFsOW1kSnY0dHFkUUtQSlpDbzl6VDNSZWt5U01CVlFkaGRoX1B1UmVVbkxSazJIbUVZdmRQaEpDR0J3UnlXWml4SnY3bndFX3lVc3U0aUlVTXNCaHVKaDJKMFo0UFYxbGpBWUNvS3p1WkRwbEU3LTNJQVZBVnBZRm1iSmZITEkxQ2tzVkgwUjJIRGhCVVpPWnExN1ZDcWFfaldOemRlVlJzR01wTDZmSk5iMkpMbVA0RFJWcHpBa1dZSHUycnFjV2xSOXBQQ3pZNGI5VGJsSHN6NjNXLU96VnpmZkpiVnUyRmkxNHF0cENwd09Gc2FB?oc=5)
 
 2026-12-31 <span class="news-indication-tag">أورام</span> <span class="news-indication-tag">الصداع النصفي</span>
@@ -523,16 +533,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “ارتفاع ضغط الدم” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOV2VpYUlXYVN1RUkxYXNfTGdZSTNueG9icVh3ZDBGd0dZUHhyTFU4NnZadU1vU0NHVnRNR1ZqNHFiVVctbEFVTmtacGNnbDJqaUNqaGVRMi01NkVJb2Z3OW9Sdld0S2xNVlVHX3lDcGpnU3JhRUF5dXNYNGpWRUV4ZWFfQ2dSYnRBWnBSaFZHWV8wLW5Ib1lLOVhYZkk?oc=5)
-
----
-
-### [محافظ الدرعية يستقبل سفير مملكة البحرين لدى المملكة العربية السعودية الشقيقة - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
-
-2026-12-09 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L4)</span>
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
 
 ---
 

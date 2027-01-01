@@ -40,6 +40,16 @@ last_modified_at: 2027-01-01
 
 ## أخبار ذات صلة (50)
 
+### [من الصداع النصفي إلى أورام الأطفال.. دواء القلب الذي يعالج ما لا تتوقعه - جو 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIMF9fRGJ1RkdTMHM5QXNLbS1kbDRfUmlEZU1OY0xwX1V4YURDZXYwcE44bnZqVE9xczJQUGlCeGVPekJDTVE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">أورام</span> <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [جو 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIMF9fRGJ1RkdTMHM5QXNLbS1kbDRfUmlEZU1OY0xwX1V4YURDZXYwcE44bnZqVE9xczJQUGlCeGVPekJDTVE?oc=5)
+
+---
+
 ### [4 سم عقبة مستمرة في مواجهة سرطان الرئة - صحيفة الخليج](https://news.google.com/rss/articles/CBMiogNBVV95cUxNdTVVdWh6blY0MTdGbmZjOVpuSm1qbk5KcnN1cGQweTBSWVY5UUlWVnlycXBwSTUxTHBNcXhkVEg4a1FYRkVxVG9ydGI3aEQ3WHhrS2pNT09tbGpMeUI5TnNxcmx4UkpLeUc3WTNhRng2c20yNHE5QmNjZ0lLbnZaWG0xdW9QWUVQTC1nWnd3S0h4cVZvMmFKWU1rZ0p6ZjJVU0V5ME9YdW5lSkhZSExZVXBxZDdPSm5NbWRTb3B0RWx1UDhBWW9Pa1hUNTU4OVVCYl9fdmc0NVVycDZQSTRZNERTS2hxd0U2aVA3Y0Q1M0NPRlgwSU15VUhmMmJhaUxxSGxobHhpd2pHdHpnMTlybWtUNEZPZENZRDNDSUg4ZTRmZFN3NEI0NFRHYjZnN0VkenhMMkhjdG5jYlJ1T081VmFqZHI3Z01nc0dKMjJZT3ZndGhKUnVtemR1eGloWnZvWUhwUXp1OC0yWTNvU0pHRDc1UjVZdHhvbUY4WnNCUE1IMDUxTWlNYTc2VklDT3pqQVNJNnFLQmpUVHFXZTNWdjF3?oc=5)
 
 2026-12-31 <span class="news-indication-tag">سرطان</span>
@@ -127,6 +137,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [شبكة سرمد الإعلامية](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5EaUtwM0NwelI4NUZPVWlvalpSVHdhU0lpVy1mQ1piQTBsZl9VV3pIYXM4Zi0yU3hsNXRpOUJ2QQ?oc=5)
+
+---
+
+### [صندوق مكافحة السرطان يقود شراكة علمية متخصصة.. مؤتمر علمي بصنعاء يفتح آفاقاً جديدة لمواجهة أورام الدم والغدد الليمفاوية - صعدة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLcFFwX09aTXlVeWduOEdENDlnSnBtUFE0UkhmanFzVGtZcVBnc2FtNWsyLWF6V2pXbDhOU3dSZmc0Q01xRmx5bTQ2cEE?oc=5)
+
+2026-12-30 <span class="news-indication-tag">أورام</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
+
+المصدر: [صعدة نيوز](https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLcFFwX09aTXlVeWduOEdENDlnSnBtUFE0UkhmanFzVGtZcVBnc2FtNWsyLWF6V2pXbDhOU3dSZmc0Q01xRmx5bTQ2cEE?oc=5)
 
 ---
 
@@ -247,6 +267,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNclZvN0J6SERBeVN2N3BFQVBsbHpXTUx1Z2JPZVhFUHA1c1lvMnRVMjlKVXpOMU1ueGppTlNGTW5lb1lJSkw0VzZYS3h6MkNTMEVuR01lYktxUW5PR25Ob3diRHprWWpVUnA0ZzYxRENzR1N2Y0xPQ0QwWkJYWEhva2dCWXAtb1hsMGZMSVpmZi1PTzllZ2RNbjgtZ2w?oc=5)
+
+---
+
+### [رغم التصاق الأورام الليفية بالرحم.. مجمع الأقصر الطبي ينجح في ولادة قيصرية دقيقة - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE55bGJtT1RLTll4UHhmMXVsSk9ITFpEZXd2cWktMEQwRFhPZVh6Um5CYzNrUGNYbHFocG5ubXdTbldENlJnNmc?oc=5)
+
+2026-12-28 <span class="news-indication-tag">الأورام الليفية</span>
+
+<span class="news-basis">الصلة: “الأورام الليفية” → داعي الاستعمال المتوقع «الأورام الليفية (fibroblastic neoplasm)» (L5)</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE55bGJtT1RLTll4UHhmMXVsSk9ITFpEZXd2cWktMEQwRFhPZVh6Um5CYzNrUGNYbHFocG5ubXdTbldENlJnNmc?oc=5)
 
 ---
 
@@ -507,36 +537,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
 
 المصدر: [الحقيقة الدولية](https://news.google.com/rss/articles/CBMiREFVX3lxTFBXWUlBN3NrZkxrM3Z2UGhJYlFYTXNEak1TTHh4ZVROdURpTGFUVEJQcUxuSWtPRTZPQ2FuejRZblhFSk9Q?oc=5)
-
----
-
-### [كندا.. تقنية طبية مبتكرة تتيح علاج الأورام الليفية الرحمية دون جراحة](https://news.google.com/rss/articles/CBMinARBVV95cUxNNlNOQ1RUNEk1X2hvWVZJaldBaDhQSkhURGJjMHp5R3RtRzdISTRGV2p1QW55ekJkTmNoZ3ZIdWlsZWlTakZBSjRiVXJ1T0tTQXFGcXAtRXVZQmRHMExfMnh6Wm1lNElSb1JEa3VlWDVWZXpleHVhajJVbHE2azNfTE9WclpyQkZOanhrRDZMVHF0RG1yLTZnT1h6QlhORmcwdVpZb0ljVGpyOUJrUDhUcWd2bGF3Sm1hVmxwM3VrcGdVNkIwZ0tBX2JJcHhvM19ZbGltZVBMM0ZhNHVUSzhnM3FoQ2pKbFEydGtlOHZ0b01fUWNaU20xSzRTVGxoNmRLMDQ2SVNXaWhiX2J1ZHJLdG5LdHFEck9oWUhtNTE0LVBBWFZ4MGhBX2xxWWlfOWoxRGZRR19xRlJ1Mmt3VXE0WnNnUWdKRTBCd0l5Y3AwWS1KZDVzLUk1ZmRLZ2lHQmlTVmtBNThJVEhWZjl0ZXVzSzUwbklmZU1ScEZSTGZDVmo3WEtLTVhGSkxuMlU4blIyY2VHSnNxUUhpbl95RjhSQXE3c083LWxGZXVOV2psUTNtVEFpa1ZEaFVZQ0x1UGlYWkNYYnlBNFlJUTktcjIxblVYTXUxbXhrSEphYjh4ajVtT25XYjRyTXpJMTNxX2xlYzU1Q1hUdEtYaHY1Vm81M1NUbVVRa0RIVU9OVXItSnJBMzVMOXM5eWkweGI?oc=5)
-
-2026-12-24 <span class="news-indication-tag">الأورام الليفية</span>
-
-<span class="news-basis">الصلة: “الأورام الليفية” → داعي الاستعمال المتوقع «الأورام الليفية (fibroblastic neoplasm)» (L5)</span>
-
-المصدر: [Maroc24](https://news.google.com/rss/articles/CBMinARBVV95cUxNNlNOQ1RUNEk1X2hvWVZJaldBaDhQSkhURGJjMHp5R3RtRzdISTRGV2p1QW55ekJkTmNoZ3ZIdWlsZWlTakZBSjRiVXJ1T0tTQXFGcXAtRXVZQmRHMExfMnh6Wm1lNElSb1JEa3VlWDVWZXpleHVhajJVbHE2azNfTE9WclpyQkZOanhrRDZMVHF0RG1yLTZnT1h6QlhORmcwdVpZb0ljVGpyOUJrUDhUcWd2bGF3Sm1hVmxwM3VrcGdVNkIwZ0tBX2JJcHhvM19ZbGltZVBMM0ZhNHVUSzhnM3FoQ2pKbFEydGtlOHZ0b01fUWNaU20xSzRTVGxoNmRLMDQ2SVNXaWhiX2J1ZHJLdG5LdHFEck9oWUhtNTE0LVBBWFZ4MGhBX2xxWWlfOWoxRGZRR19xRlJ1Mmt3VXE0WnNnUWdKRTBCd0l5Y3AwWS1KZDVzLUk1ZmRLZ2lHQmlTVmtBNThJVEhWZjl0ZXVzSzUwbklmZU1ScEZSTGZDVmo3WEtLTVhGSkxuMlU4blIyY2VHSnNxUUhpbl95RjhSQXE3c083LWxGZXVOV2psUTNtVEFpa1ZEaFVZQ0x1UGlYWkNYYnlBNFlJUTktcjIxblVYTXUxbXhrSEphYjh4ajVtT25XYjRyTXpJMTNxX2xlYzU1Q1hUdEtYaHY1Vm81M1NUbVVRa0RIVU9OVXItSnJBMzVMOXM5eWkweGI?oc=5)
-
----
-
-### [تجربة تكشف تزايد فرص البقاء لمرضى سرطان الرئة غير المنتشر مع الوقت](https://news.google.com/rss/articles/CBMiREFVX3lxTE9TYVM0Nm5VaWlfdGhFVkdsVFpVdEFtYWJPXzRtTG4zQjBfeld6MnRNanJNR1BhTG1hdWFYc0psMWQ4YnBq?oc=5)
-
-2026-12-24 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9TYVM0Nm5VaWlfdGhFVkdsVFpVdEFtYWJPXzRtTG4zQjBfeld6MnRNanJNR1BhTG1hdWFYc0psMWQ4YnBq?oc=5)
-
----
-
-### [المواد الكيميائية الأبدية.. علاقة مختلفة بخطر سرطان الكبد بين الرجال والنساء - شبكة الساعة](https://news.google.com/rss/articles/CBMi2ARBVV95cUxOSEJXS3kxcEdITVFEVnJIWUdrNllkMHBLOWliMHVxOFlCR1p6REE0LWp2aDFLdGpobjZyMExWZE5hWUVzbF93RjVZM0VQV3hWQ2thdFBQS2NhU3F5QWhqdU9VZ190eFVXVWV5VEVLV1E0ZDFmQkJyNVZrUUJDcE16SzQzNTJGY25PblgtZ3ZveWRYNXUzeTRXZS1HeGo4c3ItNERqUS1oMDJHVVB2Tk1EUjVNTDAyQmpPVDhuUFlKQ3QwNnpFSW5iUHFnM3lkaGcxZ3hMQUpEWU42VWQ0dWFZMndHOTJtaVdlRmd1ajVQYWJfT3lFMW9vNUpqS0JiWGNTTFY2V1hxMTlVT1JHWW55YU1yek1sZ0xqTWcwMml6NUdMaUE1dXB1cTUtR0gxNldFUGwzT2VySTN3enM3OHhleWo5V1M2QWR4QkdVR3hWcW93TTFrbU5hU3FITEY0WVlYTDR2UFdrdktTbkZWZk9zdVlOTmk2Q1hObVB2TmF2SFNOUHVrdnN0MkUzUFBmSklmY0dub2ZQN0wxZXpIdExHOVhieVZZYy1fZ3QxUWZxS1RKS3VkWlJ3RTBsRm5KVUJzNWdiTnBMZE9uR2huZVhfbGdVbTJXeGtiMGJPcS1LMzgzVkFRMXM2U1Y5d1NvVVlfTWFsaE1vR1hwRnoyNWpNZTgwLTRmczBvNnNXSXA1WnM1VnBtNHF1Yk94ckF1alhuSk5xbVdGSDUxcUlnOWIwY0pWendRZTB4YzdKUkc1YlBzYm5QUjdMcDZiMUdpZ3ZTQURUVWF0cEQ?oc=5)
-
-2026-12-24 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «الساركوما الشحمية (liposarcoma)» (L2)</span>
-
-المصدر: [شبكة الساعة](https://news.google.com/rss/articles/CBMi2ARBVV95cUxOSEJXS3kxcEdITVFEVnJIWUdrNllkMHBLOWliMHVxOFlCR1p6REE0LWp2aDFLdGpobjZyMExWZE5hWUVzbF93RjVZM0VQV3hWQ2thdFBQS2NhU3F5QWhqdU9VZ190eFVXVWV5VEVLV1E0ZDFmQkJyNVZrUUJDcE16SzQzNTJGY25PblgtZ3ZveWRYNXUzeTRXZS1HeGo4c3ItNERqUS1oMDJHVVB2Tk1EUjVNTDAyQmpPVDhuUFlKQ3QwNnpFSW5iUHFnM3lkaGcxZ3hMQUpEWU42VWQ0dWFZMndHOTJtaVdlRmd1ajVQYWJfT3lFMW9vNUpqS0JiWGNTTFY2V1hxMTlVT1JHWW55YU1yek1sZ0xqTWcwMml6NUdMaUE1dXB1cTUtR0gxNldFUGwzT2VySTN3enM3OHhleWo5V1M2QWR4QkdVR3hWcW93TTFrbU5hU3FITEY0WVlYTDR2UFdrdktTbkZWZk9zdVlOTmk2Q1hObVB2TmF2SFNOUHVrdnN0MkUzUFBmSklmY0dub2ZQN0wxZXpIdExHOVhieVZZYy1fZ3QxUWZxS1RKS3VkWlJ3RTBsRm5KVUJzNWdiTnBMZE9uR2huZVhfbGdVbTJXeGtiMGJPcS1LMzgzVkFRMXM2U1Y5d1NvVVlfTWFsaE1vR1hwRnoyNWpNZTgwLTRmczBvNnNXSXA1WnM1VnBtNHF1Yk94ckF1alhuSk5xbVdGSDUxcUlnOWIwY0pWendRZTB4YzdKUkc1YlBzYm5QUjdMcDZiMUdpZ3ZTQURUVWF0cEQ?oc=5)
 
 ---
 
