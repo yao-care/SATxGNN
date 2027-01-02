@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Allantoin. 8 من دواعي الاستعمال المتوقعة."
 permalink: /news/allantoin/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Allantoin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Allantoin؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Allantoin</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Allantoin</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/allantoin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (15)
+
+### [دراسة تربط مستقبل GPR35 العصبي بالحكة المزمنة في الصدفية والإكزيما - لحظات نيوز](https://news.google.com/rss/articles/CBMi-gNBVV95cUxPcHUzTnh0OUJkV05fTmhtdTBfZmd5RkljbUdXVVJiNmFTenl1NkRlZ2V0XzRHYU1lS0ZnMEVhQ2NUT1duY2ZwR0RiVEV1RWQzSl9vM3lISlNWbkJXRzY2OTNiUW1BaHpidGZ1STVjNnJXazd6ZDlyTjFyMDlxbVhSZy03bHI1Qm1SNHBiQmNWUlFEazljQkNlTnExT25qZHhLcFhKRFlHOS0wemFjMGJVNXYtSEdzMElwOENfdHFWOGdyYUJsTjZHM2UyU1lEU0FRcWE5REE1dms3aTJJNGI0b0xaTWhyTVFLQVlYNkFnYlctNDJocjRNa1BoZmt5UzZOOXVXU3RhbjFzSUdmUGVnVEdfdUZZVWM0UkFmVTFuM2VEemJhaHRWc0FXSDlJd1ktckkzZXpJTXhCMEs0SEJpREx0TWVxbXo5bDlwZHlTOXFGWjV1YkkyVXBIOFBVZUdtb2FqVXEzWkw1UGw1SF9VblYwalQ1OTN1ZVRIUTVzT2xySUYwcmljaktOSWhtUVlibHVfV04zeEZIV3Z5VjBmTWRlZUJjMndBdl8xY004SkZlRnpwNURHNUp6S3ZmNmNyYlhDNGJ1RXZrUjhHZk1uWEVPR20tXzc0RnB3M05sVS02OEdZaGZibEI0czFNclB0b3hGcFlNTmFrdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [لحظات نيوز](https://news.google.com/rss/articles/CBMi-gNBVV95cUxPcHUzTnh0OUJkV05fTmhtdTBfZmd5RkljbUdXVVJiNmFTenl1NkRlZ2V0XzRHYU1lS0ZnMEVhQ2NUT1duY2ZwR0RiVEV1RWQzSl9vM3lISlNWbkJXRzY2OTNiUW1BaHpidGZ1STVjNnJXazd6ZDlyTjFyMDlxbVhSZy03bHI1Qm1SNHBiQmNWUlFEazljQkNlTnExT25qZHhLcFhKRFlHOS0wemFjMGJVNXYtSEdzMElwOENfdHFWOGdyYUJsTjZHM2UyU1lEU0FRcWE5REE1dms3aTJJNGI0b0xaTWhyTVFLQVlYNkFnYlctNDJocjRNa1BoZmt5UzZOOXVXU3RhbjFzSUdmUGVnVEdfdUZZVWM0UkFmVTFuM2VEemJhaHRWc0FXSDlJd1ktckkzZXpJTXhCMEs0SEJpREx0TWVxbXo5bDlwZHlTOXFGWjV1YkkyVXBIOFBVZUdtb2FqVXEzWkw1UGw1SF9VblYwalQ1OTN1ZVRIUTVzT2xySUYwcmljaktOSWhtUVlibHVfV04zeEZIV3Z5VjBmTWRlZUJjMndBdl8xY004SkZlRnpwNURHNUp6S3ZmNmNyYlhDNGJ1RXZrUjhHZk1uWEVPR20tXzc0RnB3M05sVS02OEdZaGZibEI0czFNclB0b3hGcFlNTmFrdw?oc=5)
+
+---
+
+### [دراسة: حجب مستشعر عصبي يقلّل حكة الصدفية والأكزيما - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EeXhqVlUxVk1uZlo4Y1hKbzNwQ0JWSktKYVdwdVNtTUtyQzlmbzZjUkY4ZmR2RC1rN2RMTlYycW1hdmUtQm1F?oc=5)
+
+2026-12-29 <span class="news-indication-tag">الصدفية</span>
+
+<span class="news-basis">الصلة: “الصدفية” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EeXhqVlUxVk1uZlo4Y1hKbzNwQ0JWSktKYVdwdVNtTUtyQzlmbzZjUkY4ZmR2RC1rN2RMTlYycW1hdmUtQm1F?oc=5)
+
+---
 
 ### [العراق يطلق للمرة الأولى مستحضراً لعلاج الصدفية والأكزيما](https://news.google.com/rss/articles/CBMixAJBVV95cUxNWW1WYzdSTlZld20wWTJKUXlrX1l0LW9taVk5ZkN1UFgzeGtJdDFXQ3FRejFvQUxJbkY4VGJONmp2S0hqMWJYRFVSeFAxNGYxWUFpSmpPOVYtV2lEZkZ1VnBhallNbzVMRjhfMWFTZ3Z6bDRmb2Z5Mks1dmk1M1haTVRDMTdkcEw3MU0wR1IycVlCNVVSVFJYdG5wdVFvdDEyaUlPOGJad2E2TTRPUEJ6WmcxMFU2VlJxWlJtOXkwU1JHRUZmak9lYlVheFhTeTJqYXpaS2hkTko0anktVUJDc292OXo1NzczSURYSmlURUFyYW9CTE1PLTBKWTF5SDhNNmZYdTBXQWxPXzdfMlJyZTREODBpMk96Z24wdU9DbkdqdWJaSGRqaURfMENmQ2FvMDBmXzJOSWVIVVJJY2tJb0hON1U?oc=5)
 

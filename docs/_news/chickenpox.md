@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن الجديري المائي (chickenpox)"
+title: "أخبار عن العنقز (chickenpox)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الجديري المائي (chickenpox). 6 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن العنقز (chickenpox). 7 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/chickenpox/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
-# أخبار عن الجديري المائي (chickenpox)
+# أخبار عن العنقز (chickenpox)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ الجديري المائي (chickenpox)؟">
-يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>الجديري المائي (chickenpox)</strong> و1 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ العنقز (chickenpox)؟">
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>العنقز (chickenpox)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «الجديري المائي» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «العنقز» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-29
 </ul>
 </div>
 
-## أخبار ذات صلة (6)
+## أخبار ذات صلة (7)
+
+### [انتشار مرض" العنقز" بين طلبة المدارس في قطاع غزة .. العلاج والوقاية - أمد للإعلام](https://news.google.com/rss/articles/CBMi6gNBVV95cUxOeGNGaUdYcElsdnNhSU9sa05RckltVUdfMFd3OVBtT1ZOdlZCWThoeXJkZHhhN01MeFFybDlZN2RrUHdUNnlpekhZTTc2a3VkblFtMXNMRFBNTF93QkVuS3hEY0l6VjhiWkNGdGFiN3dMVDdIQUZ3N0NIbVRGYzZYbXNkNlRvSnBxTVNXZGo0ZkRqdnowZ2gycXpHVmZIaW51Q01NVktEUGtLWWZlNEYxbHdrZl9fSEdZLW8zc08zb3lkSEMwWHJZSU53d1VkZFhsTEszVjBVN3ZnYzdzbWFHRTAxdy13M0hUU1BYT2FQel8xRGs1N25TMUxTbzh5X0ZESTI2YmlyaFN5ZTVYZElHdkdRbkRreDRIbTRwY2lOZDhUYnhyUmI3TGl6VGpkZFVvYUcxU0FXRmM0eWt0Vml5Q21UTTFjOVE1SVBDY2JyVkhwZDVodTZkV0ZtaXJvUU5PQXJqbk82dXdkNzFDWWtjemNWV092SV9zdlZ3b21WS2lZbnhWaHpVWHR6VzVNNTJfS2FDZ1JMXzdZSnRvM295Si1vRGJxY3BTSURZZ2t6d3pKVkV3QXIxU2tFLXU4QnlzMUZrSm9Ec3RJSkVTOW9wNWZFSUlLdE04TWlfcWJtQlZzTjJub1I2NUd3?oc=5)
+
+2026-12-29
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMi6gNBVV95cUxOeGNGaUdYcElsdnNhSU9sa05RckltVUdfMFd3OVBtT1ZOdlZCWThoeXJkZHhhN01MeFFybDlZN2RrUHdUNnlpekhZTTc2a3VkblFtMXNMRFBNTF93QkVuS3hEY0l6VjhiWkNGdGFiN3dMVDdIQUZ3N0NIbVRGYzZYbXNkNlRvSnBxTVNXZGo0ZkRqdnowZ2gycXpHVmZIaW51Q01NVktEUGtLWWZlNEYxbHdrZl9fSEdZLW8zc08zb3lkSEMwWHJZSU53d1VkZFhsTEszVjBVN3ZnYzdzbWFHRTAxdy13M0hUU1BYT2FQel8xRGs1N25TMUxTbzh5X0ZESTI2YmlyaFN5ZTVYZElHdkdRbkRreDRIbTRwY2lOZDhUYnhyUmI3TGl6VGpkZFVvYUcxU0FXRmM0eWt0Vml5Q21UTTFjOVE1SVBDY2JyVkhwZDVodTZkV0ZtaXJvUU5PQXJqbk82dXdkNzFDWWtjemNWV092SV9zdlZ3b21WS2lZbnhWaHpVWHR6VzVNNTJfS2FDZ1JMXzdZSnRvM295Si1vRGJxY3BTSURZZ2t6d3pKVkV3QXIxU2tFLXU4QnlzMUZrSm9Ec3RJSkVTOW9wNWZFSUlLdE04TWlfcWJtQlZzTjJub1I2NUd3?oc=5)
+
+---
 
 ### [فاكسيرا تحذر البالغين من مخاطر الجديري المائي - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5halNFV3hsNl9oNVM1aHM1MGQtUHAtdHlQaXNuSmNuQ1R3VmNfY2JKLTdPVE56ZjZFNHVUdVI3MXU4V08yOWVyWXFvVTNQOHJJ?oc=5)
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Fidaxomicin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/fidaxomicin/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Fidaxomicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Fidaxomicin؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Fidaxomicin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Fidaxomicin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/fidaxomicin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [توقعات سوق خيوط الجراحة أحادية الشعيرة حتى 2035: نمو مدفوع بزيادة العمليات الجراحية - الأخبار والإحصاءات](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZkRWMHNyZENMaS1KLWNMOXZYOXotUEFhZ2VSQTY1bzBQZXlabUN5YkE3MjBrUWRib2tSWVBWejhoQmFGWVpEdWNuN05rZzBobWUyMEtjbjVVU2QyQnFfeFNiVkowRkVFVjJGcnYtaUFVMjFvclIya1ZDYXgxVmw4ZEk4YjFQV1k0QkVuR1ZGZ1BYYUJRZzFqc2lmemRnZzhoQ09ib241SWRLdF9RcThyUmNJa1pPNEltWXZnaw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الشعيرة</span>
+
+<span class="news-basis">الصلة: “الشعيرة” → داعي الاستعمال المتوقع «hordeolum» (L5)</span>
+
+المصدر: [IndexBox](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZkRWMHNyZENMaS1KLWNMOXZYOXotUEFhZ2VSQTY1bzBQZXlabUN5YkE3MjBrUWRib2tSWVBWejhoQmFGWVpEdWNuN05rZzBobWUyMEtjbjVVU2QyQnFfeFNiVkowRkVFVjJGcnYtaUFVMjFvclIya1ZDYXgxVmw4ZEk4YjFQV1k0QkVuR1ZGZ1BYYUJRZzFqc2lmemRnZzhoQ09ib241SWRLdF9RcThyUmNJa1pPNEltWXZnaw?oc=5)
+
+---
 
 ### [عندما دافع الأزمي عن حارس المعبد ولم يدافع عن الشعيرة](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9td2ZZRVVLQ3hrQW5WX0gxMWdSSEQtbVNBS0FZX1lzRzl0Sy1QNkpWSlB6RDhEd1ZHdWJvRVBrbWdURzZXYXNfcA?oc=5)
 

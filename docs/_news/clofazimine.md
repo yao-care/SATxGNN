@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Clofazimine. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/clofazimine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Clofazimine
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Clofazimine؟">
-يوجد حاليًا <strong>30 خبرًا</strong> عن <strong>Clofazimine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>Clofazimine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (30)
+## أخبار ذات صلة (29)
 
 ### [بعد عودته من أنغولا بعد أربع سنوات، أصيب الشاب بمرض الملاريا الحاد، حيث وصلت مستويات الطفيليات إلى ما يقرب من 100000/مم³ من الدم.](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmRSbkN2ellWcGlpV1BHOTFhd01jQ0sxLW55cmpSN3UyWUVwb1BOYTEyb2Z0UXN4Y0dhcU8wbjlHbzc1MFY2QnNqWDZ0U3EwajZfeUdJOUhndm5ScVJjek5ON213ZEtyWG9BdjhrcjNqanIxYzQxX1dQbDUxUE5lRGw2WFZiTkZLMmZrQUwzV00wOFFEZ0w3UjVIeWRkdktRcTI4QnluaHlfSVdtajhha1ZhdjR6LTdIRFZ3OThn?oc=5)
 
@@ -324,16 +324,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “الملاريا” → داعي الاستعمال المتوقع «malaria» (L5)</span>
 
 المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMbDBlRXhIaUsxZ1hxcGk0OFJHUkJMckNBTFR5TFFPbkNHdmdvNXdtOE1ZenBFaVI0dlVmZzRWMWM5eWxCU0xQN0hKOWlYMnc?oc=5)
-
----
-
-### [حزمة من المخرجات لبرنامج الملاريا بولاية سنار لدعم خطط المكافحة - اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4NF9uMFc1bGVpX1NNdzBmcmY0bXplZ0ZFUzJaSGNrcE53THREbmhDLTJHS0Y4SVo2TlBwV0lnN21YNi1QZ3duVHh1Zw?oc=5)
-
-2026-12-02 <span class="news-indication-tag">الملاريا</span>
-
-<span class="news-basis">الصلة: “الملاريا” → داعي الاستعمال المتوقع «malaria» (L5)</span>
-
-المصدر: [اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4NF9uMFc1bGVpX1NNdzBmcmY0bXplZ0ZFUzJaSGNrcE53THREbmhDLTJHS0Y4SVo2TlBwV0lnN21YNi1QZ3duVHh1Zw?oc=5)
 
 ---
 

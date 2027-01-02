@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الشعيرة (hordeolum)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الشعيرة (hordeolum). 4 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الشعيرة (hordeolum). 5 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/hordeolum/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن الشعيرة (hordeolum)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الشعيرة (hordeolum)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الشعيرة (hordeolum)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>الشعيرة (hordeolum)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [توقعات سوق خيوط الجراحة أحادية الشعيرة حتى 2035: نمو مدفوع بزيادة العمليات الجراحية - الأخبار والإحصاءات](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZkRWMHNyZENMaS1KLWNMOXZYOXotUEFhZ2VSQTY1bzBQZXlabUN5YkE3MjBrUWRib2tSWVBWejhoQmFGWVpEdWNuN05rZzBobWUyMEtjbjVVU2QyQnFfeFNiVkowRkVFVjJGcnYtaUFVMjFvclIya1ZDYXgxVmw4ZEk4YjFQV1k0QkVuR1ZGZ1BYYUJRZzFqc2lmemRnZzhoQ09ib241SWRLdF9RcThyUmNJa1pPNEltWXZnaw?oc=5)
+
+2026-12-31
+
+المصدر: [IndexBox](https://news.google.com/rss/articles/CBMivAFBVV95cUxQZkRWMHNyZENMaS1KLWNMOXZYOXotUEFhZ2VSQTY1bzBQZXlabUN5YkE3MjBrUWRib2tSWVBWejhoQmFGWVpEdWNuN05rZzBobWUyMEtjbjVVU2QyQnFfeFNiVkowRkVFVjJGcnYtaUFVMjFvclIya1ZDYXgxVmw4ZEk4YjFQV1k0QkVuR1ZGZ1BYYUJRZzFqc2lmemRnZzhoQ09ib241SWRLdF9RcThyUmNJa1pPNEltWXZnaw?oc=5)
+
+---
 
 ### [عندما دافع الأزمي عن حارس المعبد ولم يدافع عن الشعيرة](https://news.google.com/rss/articles/CBMiSEFVX3lxTE9td2ZZRVVLQ3hrQW5WX0gxMWdSSEQtbVNBS0FZX1lzRzl0Sy1QNkpWSlB6RDhEd1ZHdWJvRVBrbWdURzZXYXNfcA?oc=5)
 

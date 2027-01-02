@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Isoprenaline. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/isoprenaline/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Isoprenaline
@@ -121,6 +121,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [اندبندنت عربية](https://news.google.com/rss/articles/CBMiggRBVV95cUxOZUJZSGQ2ZTNQSk85R3piQmlyX2tGemdJd1BHR0t4TGw5eWcxMkpacnpwODRma21GcXBFX2Itd1U3bTcyc2FRTG5KaVF4ZTNqYjZSRXNXdXo2UV9xWTlaa09pMjBUNFpXcElkSjlpM1dZLW9SajhWZnZieWVPZG1GOUp1MU4ycFRhUHBWY21wQVNhenE5cWV2d2txZk9EeWhlQTRENlJ3bG1fLWtaSUpKSkJhSFhTcFRFaXZUODgyYkk1UEFpbHdzSXR0NkFuQVl1S2VUQUk3RGxsX2pTTkJvWkgyU3pjR0pnQ3Rub2gyOWlwNXc2U2pZb0VCUUJkRUM3eXgyaHZrZHNDTnVBYjJfTUNFWjhta0kwSDItTlg1SnlxSmNrVDQtTDBhMHBCb1daQlN2Ui1BX1pheUV3ODJRYzFBS3BHT2JMaU54bnlEaHRQY2JET0lzMVlUa3FsbnAzMjItTGdCbVRFcHlUWGRPWHdYMkpSRndaa2pFUXhxZjRMbEFpX2loQV96N3lVb05NV20weHBVRDk1dEI3ajZNeVI5OVFhanNUVVdiMFdzaU9IeTByWWx5STRtVFZiTHA3bnN0ZURkT1haNlhXMGs0cVRCQ0RqVFRsRnQ3R3F3MXZWcWZkcEFKdC1lNS1WbFpyaWdVSkh1Uk5ZR3VuR19GN1VB?oc=5)
+
+---
+
+### [قبل استخدامها في الشتاء.. الصحة تكشف مخاطر حقنة البرد السحرية](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpTmRZdDVxUnNXdUxDQjRfbjdZUlpvMEdxU253TFJDQndrc1I2Q2pyaTRWbzNqd0xqQVFob2xIZXhUWTFscDllcg?oc=5)
+
+2027-01-01 <span class="news-indication-tag">البرد</span>
+
+<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [https://www.elzmannews.com/](https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpTmRZdDVxUnNXdUxDQjRfbjdZUlpvMEdxU253TFJDQndrc1I2Q2pyaTRWbzNqd0xqQVFob2xIZXhUWTFscDllcg?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [Arabisk London](https://news.google.com/rss/articles/CBMi0AJBVV95cUxNdF9ZQjk2YWNVLTF2Mlpfal9YNW54QXdRc2VDcVQwLVp1TUNta002ejlrSjcyaGxBaUV2LU1CZGFhWkhlcjB4TG1HeGtfSTlLamlBTDZ5RDRkV18zRTlxNkJLcFdwMGhTT0RKX1MtN3RZSDUyc01ocG9uSUVLci1peFI4dVJiLU1mMUJNTmJDUENWMXdYXy1nUzZvNEhGVWtqWnlzTVk0OW5tbDZvMzh1TFdYbkJsbzNmYjNPcnV2MWxyN21rUl9ycGVwX05TQUNDUVV3Uko4N2NoVkwwVkc0MEltUVR3Zl9BaHUwenByNmVkZjhRWGlIdkFaRmN3aUxhS1pJRWVRWlRSU1VveTJ3TWQ5X0JkM01KeHgwSzBXT05KZ3RyRGthaGU0eUp3TlhaLUlDOEZQRXg0TXpzOWhlRWdSZy0xbEJvTEFnWUNncWs?oc=5)
-
----
-
-### [مع انتشار نزلات البرد والإنفلونزا.. 5 طرق فعالة للتعافي وتخفيف الأعراض في المنزل - بوابة دار الهلال](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DbXFNd1hXcTVyeXphVlVFbm1mSllkTlVnR3R4ZjU4MldjRGdjb2RRNXFGa2xRQUo1eGpVcGo1R0V6ckpnWXo3czFyRGJKbmw1X2c?oc=5)
-
-2026-12-16 <span class="news-indication-tag">البرد</span>
-
-<span class="news-basis">الصلة: “البرد” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [بوابة دار الهلال](https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DbXFNd1hXcTVyeXphVlVFbm1mSllkTlVnR3R4ZjU4MldjRGdjb2RRNXFGa2xRQUo1eGpVcGo1R0V6ckpnWXo3czFyRGJKbmw1X2c?oc=5)
 
 ---
 

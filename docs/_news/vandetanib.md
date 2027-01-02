@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Vandetanib. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/vandetanib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Vandetanib
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Vandetanib؟">
-يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Vandetanib</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>Vandetanib</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (26)
+## أخبار ذات صلة (25)
 
 ### [فحص روتيني يكشف سرطان الكلى لشاب في دبي بعمر 27 عاماً.. والجراحة تنقذ كليته - Al Wahda News](https://news.google.com/rss/articles/CBMiowRBVV95cUxQM25IRFVXcTJnX0FYVHVUVUJuTW5POFR0aDNIV05KSm9heWVURi1tUXpfMExiUkhFNTV5cFprQ3BIa1c1cVRQMVl2TVcyT3NBdXFjRmRmTDdxQjhMd2s2OVdpNWRZVERMNE5TSmVFRUF3SjBKcWRmb3JreTRNdThMWW1YU1Yzam0zWFZMbWVwOHJnMnNpU29hUjhCNE43UXVCazgzQkxhUGlPYTlkdURjOV9kQnp6V1FMYXZUN2tGam5fOXVzeVVSclpaN0JuOEhMZVhTYURsSnRjU0FYbHQtXzBEa0ZDU1dzSTREQnRpN3pFejF1TWNaSU52M3FPMGF6dGZYb25qZnZ5SmtNRTExZnlLM1JYTXdQeTZmMzhrYkpobm5faDRuNkRwWFVkQ1VPT3JnaVBYSTBTTGZxUXRxUmExS2tpZzZ2RzJkS05KN1ozV2FlWkRadVBDSXpka0FaN0N4R3RyaGV2eUxNWHlXUzUtaGtuUkdQYUlRODAySEM1Wmk4cTdCN28xQzh3Wm9acWx3c2p5NVp1emZ0LUJFelZQYjBZZWlSYk1zdE83cFhyOHA4SXBBTVRsYVBsYWZ0OUU1b2d3VWFsc2hWRUs0amdGRDdDYVdxVFJkV2dyTXF5V2NxdmtFZ0NIdUdpcXRxb2NpbjVHczR3cm9nME9jc2VoeU5LVkZGc05fNnNNYlptblBoZEVpYkRfNXhPQXE0MGhF?oc=5)
 
@@ -291,16 +291,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
 
 المصدر: [الاستاد الرياضي](https://news.google.com/rss/articles/CBMizgJBVV95cUxOZVZVa0taa2JxVllwSDEtVUE1SGxMTnh3TS1PMmluYlFKaFVfdmUyN0F5Mno0dEhNOEJIaGVxaVY3Mi1DYS1MTFBJTGVCZDFZOS1PVHlSb3l3X2ZqazZlWjRKNWxhc2ZNQnlXME15eXd3cDFwU1AxMjlNYldVQlRkYXhMZmJ5ckd6TnV6RS14YWpmMDdwd25adnlwQ0Z2cHhDamVRd2l2UFJ5NkFSdGxGbktnWEdIeExPeGRwbTdHSDd3MW12aVBtRVJaZUQzei1jZkxUT2ZVTGxONU1XS0d2dy1va2ZqWnQ1NWpiT0QzNC1CVUZ6d0NkZ242SXdINHEzbzZVT1FrN2R0RmhyOS1YS2U4Vlh3dTVfU1ItRFpDd21aM0J3a0JOTnhnZUpSVE0yU2dVMVdaYjhnMlpQRUV5Qi1mZmdnU0otVy1FYnBB?oc=5) · [البيان](https://news.google.com/rss/articles/CBMijAFBVV95cUxPT0wxVHpLclM0RWRLSVNGVjh6REpQUG0wNTBzekxGWlNRMGJXakFHaDFJZlZUcUhkZVNLaUpxcHU5bWFFREVuSEJ6Qm9ScjVQNlhETUs1aDQ2NzNJeFF6TzcyS3FWZ1BHUC1IZ190Ul9tZ29wQkRRa3pmVlU2c2pZTWpZVExBNXpNb3BROQ?oc=5)
-
----
-
-### [«روبوت دافنشي» يستأصل سرطان الكلى في 7 ساعات.. ماذا حدث للمريض؟ - صحيفة الخليج](https://news.google.com/rss/articles/CBMirgRBVV95cUxOWHhaejN2YzF2aEVKWXNlYzRaeDIzOTAzTF9aSGtNSGpoMk5abDNhcm9icHRvdGhxRXI5MVRIeDBsb1BfYThZdGhkcm9zZjU2SUlBb2lveWU2TzVzTU1WS2UxT1h4cGlYLVJKM3pVRGtmZDVYUF9EUnRBRVpreTVRNWtsdm0yNHV4cU95V1h2eFExZTJTYTRsNmpIcnNVR3NPSEJnSUx1eThnQnNkTXg5ZHZzdzhqeXFQUl8wbzEtNFhoZGstWkJKc1ByRk80SDFsX284V2p2U3o4YzM5RGp4cXRWNFBtVm5lOFdfc2d6ZkhPZG1lM3Niazh0N0l0cV9zMF9MX2hHV2dKcWUwaURoU1FQV1VUSkVCVVhpTHpjUF8wUDc3bkNvaERfbGhJSzRfdlVzdm5YYWRfNEtSd1Zhb21LNHdpM0RvOVI0OExrRGQ5dkN5TEwtM1Z2NTRFLUhrTzZEdlUzamtjb081SEl2SmVseUJYQ2VmQVA5bzU5VkxTQldsMWZ3UGVxZFVTblpvU0xhX0FfR1pxM3gwNjRUTHFfRG8wZHA0Zk1jMklvejI3OE9PM3NKQlBRTHc2UTd3NDBLa1ZiRU1QZkhieFpoTG9XcW5Xb3BsZHg1cjNlMHVGbVdUVmx1NWZGN09WdDdIbFVQMUpSZzJESWhaSkFQdHh4LXk4LXhSREtUcTBRWVR0UUp1Y1lrUlZOZ1JrWmFuVDhVOWtOWG03b2hGZEE?oc=5)
-
-2026-12-02 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الكلى</span>
-
-<span class="news-basis">الصلة: “سرطان الكلى” → داعي الاستعمال المتوقع «renal carcinoma» (L5)</span>
-
-المصدر: [صحيفة الخليج](https://news.google.com/rss/articles/CBMirgRBVV95cUxOWHhaejN2YzF2aEVKWXNlYzRaeDIzOTAzTF9aSGtNSGpoMk5abDNhcm9icHRvdGhxRXI5MVRIeDBsb1BfYThZdGhkcm9zZjU2SUlBb2lveWU2TzVzTU1WS2UxT1h4cGlYLVJKM3pVRGtmZDVYUF9EUnRBRVpreTVRNWtsdm0yNHV4cU95V1h2eFExZTJTYTRsNmpIcnNVR3NPSEJnSUx1eThnQnNkTXg5ZHZzdzhqeXFQUl8wbzEtNFhoZGstWkJKc1ByRk80SDFsX284V2p2U3o4YzM5RGp4cXRWNFBtVm5lOFdfc2d6ZkhPZG1lM3Niazh0N0l0cV9zMF9MX2hHV2dKcWUwaURoU1FQV1VUSkVCVVhpTHpjUF8wUDc3bkNvaERfbGhJSzRfdlVzdm5YYWRfNEtSd1Zhb21LNHdpM0RvOVI0OExrRGQ5dkN5TEwtM1Z2NTRFLUhrTzZEdlUzamtjb081SEl2SmVseUJYQ2VmQVA5bzU5VkxTQldsMWZ3UGVxZFVTblpvU0xhX0FfR1pxM3gwNjRUTHFfRG8wZHA0Zk1jMklvejI3OE9PM3NKQlBRTHc2UTd3NDBLa1ZiRU1QZkhieFpoTG9XcW5Xb3BsZHg1cjNlMHVGbVdUVmx1NWZGN09WdDdIbFVQMUpSZzJESWhaSkFQdHh4LXk4LXhSREtUcTBRWVR0UUp1Y1lrUlZOZ1JrWmFuVDhVOWtOWG03b2hGZEE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Ioversol. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/ioversol/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Ioversol
@@ -43,6 +43,26 @@ last_modified_at: 2026-12-30
 
 ## أخبار ذات صلة (50)
 
+### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+---
+
+### [حقيقة أم خيال؟..الرجال الصلع وحدهم سيتمكنون من توليد الكهرباء ذاتياً! - أمد للإعلام](https://news.google.com/rss/articles/CBMiiARBVV95cUxNOWY3c2JpM3pOQXdoZmN3a2x5NVE5MGFfVGVEQVA3SERiemRpc1NQNjZXWnludnBkRVpieFZDOVA1RzMyX2NjVC10Q1Z3VVYyR0tHZ1IzVjUtUVNuYzkzdDhCa1FYdFRnaDVqdzRSamJMaElPWmU3M1NzSG9Nb1VWTldMRFVyRW9uWmZERWNRVEZndFpMSThjUUc1aDRNclJmWjRheVNFUkFrcWN5eVJYdkktaHNfZHdIMHBERlN2NlExRW5DNFZlOC1Xekl6djU4RFVUdXdjVjh0VlJXRTkxbHl0S3lVWGFXd3pybW5YS2puTHJkQk56dXZTZGQ4UzRQSEIzbVZLMUxPZjJ5MFJtZF8tSDd1WTZQd3AwbXpfODlrWnRWMXAtWVhWZmlTT3dzY2xDd2JOZUxrUFBBNUN0YjZhZkJVdVc2VVdzZ0ZVOHpaU3lsd05GZnU4bHdpS0VKdDY0TXdycjdBS19aTGEtaGtZd3VXSTZDaTNWMXZxMW5UeFltTXBqLUMyLTA3bFU4SHBXY1ZiOHR0M2VEcG5ueW9qLXNaelV3MDlRMTdQRWI4aG9xREpJd1RSLUhYMEFlU3FXRGFHLTJkX04zbXk4Z3BDdTJLdWZ0SWFYVmJIOWxGYXpOSzM2Y0R5Vy1UZ0dGNGFTVklMMXVOMG1xTWJhamFuS2RjTmdS?oc=5)
+
+2026-12-30 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMiiARBVV95cUxNOWY3c2JpM3pOQXdoZmN3a2x5NVE5MGFfVGVEQVA3SERiemRpc1NQNjZXWnludnBkRVpieFZDOVA1RzMyX2NjVC10Q1Z3VVYyR0tHZ1IzVjUtUVNuYzkzdDhCa1FYdFRnaDVqdzRSamJMaElPWmU3M1NzSG9Nb1VWTldMRFVyRW9uWmZERWNRVEZndFpMSThjUUc1aDRNclJmWjRheVNFUkFrcWN5eVJYdkktaHNfZHdIMHBERlN2NlExRW5DNFZlOC1Xekl6djU4RFVUdXdjVjh0VlJXRTkxbHl0S3lVWGFXd3pybW5YS2puTHJkQk56dXZTZGQ4UzRQSEIzbVZLMUxPZjJ5MFJtZF8tSDd1WTZQd3AwbXpfODlrWnRWMXAtWVhWZmlTT3dzY2xDd2JOZUxrUFBBNUN0YjZhZkJVdVc2VVdzZ0ZVOHpaU3lsd05GZnU4bHdpS0VKdDY0TXdycjdBS19aTGEtaGtZd3VXSTZDaTNWMXZxMW5UeFltTXBqLUMyLTA3bFU4SHBXY1ZiOHR0M2VEcG5ueW9qLXNaelV3MDlRMTdQRWI4aG9xREpJd1RSLUhYMEFlU3FXRGFHLTJkX04zbXk4Z3BDdTJLdWZ0SWFYVmJIOWxGYXpOSzM2Y0R5Vy1UZ0dGNGFTVklMMXVOMG1xTWJhamFuS2RjTmdS?oc=5)
+
+---
+
 ### [يتزايد عدد الشباب الذين يسعون للحصول على رعاية طبية لعلاج تساقط الشعر والصلع.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYVphM0lBaVZtZnVtN2k3czNvblRYdHcySXZlQS1rbTJzM0xZb2dLZWljZ0I1VE5hbldpZkpBWFVJWnBQNXpWYXNJNEhFZHN0bHl1M3l6UV9iMFVjUTg1SWd2M0g1cWhZOFhHb1ZQaFRmcFVZZ0Fjdk1vaHZuNFNSTHF0WVN5QQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">تساقط الشعر</span>
@@ -60,16 +80,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [سكاي نيوز عربية](https://news.google.com/rss/articles/CBMivgNBVV95cUxNZ1hSVFhfTnAtZFpuUldUVEVzRmk0eVNTWEo5LWhqbWd5YlRkbXNWMTZQanVFZE5qNmxpT0tXMGRBT1BESWNrdlRral85X2Y0SUlKNC1wOUhjT3Y5WWNuZmhfVWtadTd2UktNZ3hJck16a3cyWUV3ejJ1VG5FUnZ1M1hXYTUtRUxiU0lZczNZMTd6ZXNBZHFlc0hjbEN4QUU1NUJhN2tyZzYzNnRvdGlxalUwdEtodHhaUTMwYkhwSkJtWVlMSEtqVWRMVjJKT0JIci0zdmVkSk9IaFVxeEh2VkwxcjlOODFKdG5wTVdCa1JlX3JlNHJhUXl4c09pNi1uaW5jU3d3MDRUM2pFTUdsa3VwMjN2TlBpYmw3bGo0cno5X1N6SHFwYTdUZFA5VndqaDVpMi0xNW9QS3FhbDJuVU5TbXJqSF9vSVZYWms0ZjFXbi1QbUgwRmtUdkRXNWZ3LVh5MnZxeXVIaVNLU1FOY2g1MmkzNmNzRWNmR0dnd1VhU0x5ZHZlRms3emVLbW52dHZHMk1pbl9CX3VBUEdPeGtTN2otZWo3cDI5QmQxQ0hFTl9sWGJWdkJrNVJvQQ?oc=5)
-
----
-
-### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
-
-2026-12-26 <span class="news-indication-tag">الصلع</span>
-
-<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
 
 ---
 
@@ -530,16 +540,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [نافذة العرب](https://news.google.com/rss/articles/CBMi3wJBVV95cUxQbEN1TFFfUDBPM2N6U3dUYXBqdVlKZjlsS1dxZ2FPYm5IRG1IUnBLTmE4NnItUjM0SXZReVRGdUNMa056RUFGdGpIWWpaNU9qd3dpTjBZSXpvc3U2YW9vR2RBNU1SQnRXak9WQzhiVFhjckNtdmdnZGdGRkd6RmtfQm1WSGlZSGFlRk1nblliLWQtOVVCQlItTG1WRllJTHMyelZEcmxlMnpiZ2Jmb0tSQmRxU2ZuNFl6Tnd0bGNOOG1QczVMZVVQNThhZDVFQ3I1ZWgwaVlkTXlYekI2ZjFvZy1SUmtKU3BibXlhbjNqUlplTVAyZUFEMExtMHRrUDMyTDA5QXVMbVBzb0ozblhCai1YZVVkTG9NUWgwQUhtcF9CQXdra09yTlJ2amZzSzI0MUNGT0J6MTJzdk11MmZ3WV9ZNnZxUVM5eEt3c3dIMGpvV2NrRU82UU10dERtSTQ?oc=5)
-
----
-
-### [أعراض التهاب المفاصل الروماتويدي - تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
-
-2026-12-11 <span class="news-indication-tag">التهاب المفاصل</span> <span class="news-indication-tag">التهاب المفاصل الروماتويدي</span>
-
-<span class="news-basis">الصلة: “التهاب المفاصل الروماتويدي” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
-
-المصدر: [تليجراف مصر](https://news.google.com/rss/articles/CBMiyAJBVV95cUxQMHNJMDFxTDA4NVF1Uzg2WTFyWUFmRENWMmRTVGgyMl9CRFdELUF3WHJjdTZnNGVYTnRxeFVobzR1aG8zSVBvVkh0dkxnNkI3MGYwY29ncFRtN0N5Q3pVVC12X3RVUGx1cFhjR3V3eTUybVZ1cXNnYWcxMTR3d0xuaEVHMnZ1ZE5kZ2pXYWNkQ21wdXJUWTRtbUV6UXppWW1pYW1SSXVHTEs5VXNWSlI3eFc0dU9xanZCWlhRTzF4di1UcjVoQzM3OUJrMHctYlNuOFdOSFFJZjJlV1RLVG0zUm1ZLWtFcGUtUTlRM1hlQmZ6c29OYlNGd09MVHE5cURSaHdkNVNmUG9lc1lZRjhOeW1paWNMRmltY0VpRm5iZ0EtR1ZVUEpYZGhoNGtzbXlRS3BIMG5vcVpTbVhFNDM1VmZ3clNPUUZ6?oc=5)
 
 ---
 

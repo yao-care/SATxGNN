@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Nicorandil. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/nicorandil/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Nicorandil
@@ -40,6 +40,26 @@ last_modified_at: 2026-12-30
 
 ## أخبار ذات صلة (50)
 
+### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+---
+
+### [حقيقة أم خيال؟..الرجال الصلع وحدهم سيتمكنون من توليد الكهرباء ذاتياً! - أمد للإعلام](https://news.google.com/rss/articles/CBMiiARBVV95cUxNOWY3c2JpM3pOQXdoZmN3a2x5NVE5MGFfVGVEQVA3SERiemRpc1NQNjZXWnludnBkRVpieFZDOVA1RzMyX2NjVC10Q1Z3VVYyR0tHZ1IzVjUtUVNuYzkzdDhCa1FYdFRnaDVqdzRSamJMaElPWmU3M1NzSG9Nb1VWTldMRFVyRW9uWmZERWNRVEZndFpMSThjUUc1aDRNclJmWjRheVNFUkFrcWN5eVJYdkktaHNfZHdIMHBERlN2NlExRW5DNFZlOC1Xekl6djU4RFVUdXdjVjh0VlJXRTkxbHl0S3lVWGFXd3pybW5YS2puTHJkQk56dXZTZGQ4UzRQSEIzbVZLMUxPZjJ5MFJtZF8tSDd1WTZQd3AwbXpfODlrWnRWMXAtWVhWZmlTT3dzY2xDd2JOZUxrUFBBNUN0YjZhZkJVdVc2VVdzZ0ZVOHpaU3lsd05GZnU4bHdpS0VKdDY0TXdycjdBS19aTGEtaGtZd3VXSTZDaTNWMXZxMW5UeFltTXBqLUMyLTA3bFU4SHBXY1ZiOHR0M2VEcG5ueW9qLXNaelV3MDlRMTdQRWI4aG9xREpJd1RSLUhYMEFlU3FXRGFHLTJkX04zbXk4Z3BDdTJLdWZ0SWFYVmJIOWxGYXpOSzM2Y0R5Vy1UZ0dGNGFTVklMMXVOMG1xTWJhamFuS2RjTmdS?oc=5)
+
+2026-12-30 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMiiARBVV95cUxNOWY3c2JpM3pOQXdoZmN3a2x5NVE5MGFfVGVEQVA3SERiemRpc1NQNjZXWnludnBkRVpieFZDOVA1RzMyX2NjVC10Q1Z3VVYyR0tHZ1IzVjUtUVNuYzkzdDhCa1FYdFRnaDVqdzRSamJMaElPWmU3M1NzSG9Nb1VWTldMRFVyRW9uWmZERWNRVEZndFpMSThjUUc1aDRNclJmWjRheVNFUkFrcWN5eVJYdkktaHNfZHdIMHBERlN2NlExRW5DNFZlOC1Xekl6djU4RFVUdXdjVjh0VlJXRTkxbHl0S3lVWGFXd3pybW5YS2puTHJkQk56dXZTZGQ4UzRQSEIzbVZLMUxPZjJ5MFJtZF8tSDd1WTZQd3AwbXpfODlrWnRWMXAtWVhWZmlTT3dzY2xDd2JOZUxrUFBBNUN0YjZhZkJVdVc2VVdzZ0ZVOHpaU3lsd05GZnU4bHdpS0VKdDY0TXdycjdBS19aTGEtaGtZd3VXSTZDaTNWMXZxMW5UeFltTXBqLUMyLTA3bFU4SHBXY1ZiOHR0M2VEcG5ueW9qLXNaelV3MDlRMTdQRWI4aG9xREpJd1RSLUhYMEFlU3FXRGFHLTJkX04zbXk4Z3BDdTJLdWZ0SWFYVmJIOWxGYXpOSzM2Y0R5Vy1UZ0dGNGFTVklMMXVOMG1xTWJhamFuS2RjTmdS?oc=5)
+
+---
+
 ### [يتزايد عدد الشباب الذين يسعون للحصول على رعاية طبية لعلاج تساقط الشعر والصلع.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYVphM0lBaVZtZnVtN2k3czNvblRYdHcySXZlQS1rbTJzM0xZb2dLZWljZ0I1VE5hbldpZkpBWFVJWnBQNXpWYXNJNEhFZHN0bHl1M3l6UV9iMFVjUTg1SWd2M0g1cWhZOFhHb1ZQaFRmcFVZZ0Fjdk1vaHZuNFNSTHF0WVN5QQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">تساقط الشعر</span>
@@ -57,16 +77,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [سكاي نيوز عربية](https://news.google.com/rss/articles/CBMivgNBVV95cUxNZ1hSVFhfTnAtZFpuUldUVEVzRmk0eVNTWEo5LWhqbWd5YlRkbXNWMTZQanVFZE5qNmxpT0tXMGRBT1BESWNrdlRral85X2Y0SUlKNC1wOUhjT3Y5WWNuZmhfVWtadTd2UktNZ3hJck16a3cyWUV3ejJ1VG5FUnZ1M1hXYTUtRUxiU0lZczNZMTd6ZXNBZHFlc0hjbEN4QUU1NUJhN2tyZzYzNnRvdGlxalUwdEtodHhaUTMwYkhwSkJtWVlMSEtqVWRMVjJKT0JIci0zdmVkSk9IaFVxeEh2VkwxcjlOODFKdG5wTVdCa1JlX3JlNHJhUXl4c09pNi1uaW5jU3d3MDRUM2pFTUdsa3VwMjN2TlBpYmw3bGo0cno5X1N6SHFwYTdUZFA5VndqaDVpMi0xNW9QS3FhbDJuVU5TbXJqSF9vSVZYWms0ZjFXbi1QbUgwRmtUdkRXNWZ3LVh5MnZxeXVIaVNLU1FOY2g1MmkzNmNzRWNmR0dnd1VhU0x5ZHZlRms3emVLbW52dHZHMk1pbl9CX3VBUEdPeGtTN2otZWo3cDI5QmQxQ0hFTl9sWGJWdkJrNVJvQQ?oc=5)
-
----
-
-### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
-
-2026-12-26 <span class="news-indication-tag">الصلع</span>
-
-<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
 
 ---
 
@@ -527,16 +537,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [Investing.com](https://news.google.com/rss/articles/CBMicEFVX3lxTFBibEhZSmxFWmF6T25nUVZUbFJfalltaGl1X2lFNjM3b2k1blI2MlhPQmRNcGg3cm5mcGpiU3BBMmZYRm9XM3RqeEpnSTMyWmJNSVlYV05Jd2pPa1ctN0phTWNvVW1jY3V4N0FlTjJ3R1E?oc=5)
-
----
-
-### [مستشفى الطاهر صفر بالمهدية: إجراء أول عملية إزالة تضخم البروستاتا الحميد بتقنية الليزر في تونس](https://news.google.com/rss/articles/CBMi9gVBVV95cUxPUHgtZXJLbVQ5X3AzVHZyVGJSMmNQTS13b191dE9RT2xBUGZHd2xfUmpmN0xFeDI1cGVRY0F0VFZVR0ZOQ3QxU3czaWo0b0lEWW1Ed2xSWmFvMlNxZS1teTNiVWxURlM5U0pKcEhmZHpBNnZLcG1hNzMwVWFzNkQwbUkya2xFelJvRG0ta1djRl9vX1g0Vm8wU3hjTVJDZmtqRHBEU1JWTFVTejdrTjVNM0NmX0pJajV4UHE3SE5BWWNOMDAyOGtUNmxMc0FHQV9nQk14NmFTRlM5UWk1RzVIVkR4VU1oNk1iRTViaEpVekY5dDhfc2cwbUNtV3dIQ0lfQURxSEh2bmV1SnFMRUZnU0NmWG5KLWVuYmJ0M1Y5d3o4STNkSHVybHZmbnhEcUhNS3BROHZWOVZtR0IxblpSYjdZakhnWUJ1WkNVX2NZNDhVWU0wQVVKWjh4QXEtajZCMmlqR2JOYjZOalR2a0tsVXVuRUp3b0RRaEdnR1V0MkVsMmt2YXlHWk15enZDdUNOTmN5X0R1WEtCVm5kbHZwN2p6alFIUDNlYUVpMU9YbzNhSG80TzY5bXA3VHlhVVN6aTdJRHhqUVlyWTJkS0VQdmRtQXViU0R4bFB4UURPTU9Ic2xrTjh5TVJtYzNOLUFhNG1LSzVUWThOSFZCR1FZenFKSWU2MjRkVDRBdXhCb0l0cmJRVUNRUV9PeHV3a01uZW8zODIwZk9ab0UzNDNqTHFKaWt0akZVN05TN2U2bWxyS3pFSHYzZHJIUlp6VWJwVFV2MWkxSEdzR25hMHdFa3lVMWZ4UHJvOFFRSHlLelJkWklGRlpkTFN1QlAtTGhTUjVjWVE4Y2RwSVdGa2NJQzhIQmNjZDJHSzd2QWxHekpGb0lackNFeEhyZGk0N2M4bVROSGR1RkotU0g4VTN5ek04bzIzSDlsMUJPbVY4a2c3VTljdHFEN1k3NTBnTjd5TmpKWnE1TWU4ZEFlQ3FQcEVfTTEydw?oc=5)
-
-2026-12-15 <span class="news-indication-tag">تضخم البروستاتا الحميد</span>
-
-<span class="news-basis">الصلة: “تضخم البروستاتا الحميد” → داعي الاستعمال المتوقع «تضخم البروستاتا الحميد (benign prostatic hyperplasia (disease))» (L4)</span>
-
-المصدر: [diwanfm.net](https://news.google.com/rss/articles/CBMi9gVBVV95cUxPUHgtZXJLbVQ5X3AzVHZyVGJSMmNQTS13b191dE9RT2xBUGZHd2xfUmpmN0xFeDI1cGVRY0F0VFZVR0ZOQ3QxU3czaWo0b0lEWW1Ed2xSWmFvMlNxZS1teTNiVWxURlM5U0pKcEhmZHpBNnZLcG1hNzMwVWFzNkQwbUkya2xFelJvRG0ta1djRl9vX1g0Vm8wU3hjTVJDZmtqRHBEU1JWTFVTejdrTjVNM0NmX0pJajV4UHE3SE5BWWNOMDAyOGtUNmxMc0FHQV9nQk14NmFTRlM5UWk1RzVIVkR4VU1oNk1iRTViaEpVekY5dDhfc2cwbUNtV3dIQ0lfQURxSEh2bmV1SnFMRUZnU0NmWG5KLWVuYmJ0M1Y5d3o4STNkSHVybHZmbnhEcUhNS3BROHZWOVZtR0IxblpSYjdZakhnWUJ1WkNVX2NZNDhVWU0wQVVKWjh4QXEtajZCMmlqR2JOYjZOalR2a0tsVXVuRUp3b0RRaEdnR1V0MkVsMmt2YXlHWk15enZDdUNOTmN5X0R1WEtCVm5kbHZwN2p6alFIUDNlYUVpMU9YbzNhSG80TzY5bXA3VHlhVVN6aTdJRHhqUVlyWTJkS0VQdmRtQXViU0R4bFB4UURPTU9Ic2xrTjh5TVJtYzNOLUFhNG1LSzVUWThOSFZCR1FZenFKSWU2MjRkVDRBdXhCb0l0cmJRVUNRUV9PeHV3a01uZW8zODIwZk9ab0UzNDNqTHFKaWt0akZVN05TN2U2bWxyS3pFSHYzZHJIUlp6VWJwVFV2MWkxSEdzR25hMHdFa3lVMWZ4UHJvOFFRSHlLelJkWklGRlpkTFN1QlAtTGhTUjVjWVE4Y2RwSVdGa2NJQzhIQmNjZDJHSzd2QWxHekpGb0lackNFeEhyZGk0N2M4bVROSGR1RkotU0g4VTN5ek04bzIzSDlsMUJPbVY4a2c3VTljdHFEN1k3NTBnTjd5TmpKWnE1TWU4ZEFlQ3FQcEVfTTEydw?oc=5)
 
 ---
 

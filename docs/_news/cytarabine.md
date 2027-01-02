@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Cytarabine. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/cytarabine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Cytarabine
@@ -50,6 +50,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
 
 المصدر: [جو 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBIMF9fRGJ1RkdTMHM5QXNLbS1kbDRfUmlEZU1OY0xwX1V4YURDZXYwcE44bnZqVE9xczJQUGlCeGVPekJDTVE?oc=5)
+
+---
+
+### [من الصداع النصفي إلى أورام الأطفال.. دواء القلب الذي يعالج ما لا تتوقعه](https://news.google.com/rss/articles/CBMipgRBVV95cUxPR014ZXJpNTN2MkdBRDBUT2x0YmVySUdjOTVpWkFXMXI3akYwTktHTVdlQ2hwWkItUXpJaU1mTzZMNnhnTFowTXRmeFFYRDhQM0dJSVlsM0xfUGRDSllfZGVpZ1F4X0luZENzMHlzampWaTR4cTcxUlhERWpVbF92blBKd3RpbVU5eFJuTzE3cEN3N3k5VnVSNkNBMHo4d2V0bmdIU3poMDVabnZDei1YRzNzR3hidmU2T0VqUld6SFBHWk1INVNwcTRuaGpveGNFdThMZDdYSFYzMDhyM0JGYzZPb1pnNEJJMWo4RDcxd3RlbDZubmlVSW5Md1ZvSnBienVYcXF6ZVFMSzlhTlExcmNScEdLa1p5b1VTZXdiVml1cFAwcFEwWWpiU1RjcXlfVzh6SGhlLWUzd1g1c1VrUnVjdWJubm56Sm5vT190QUVENmlnXzNNOGQxZk1nNzZzTFM4MnRma2Q1Nks5Tjc2THFvdjZFbDZaMEgxUWZuUHg0NHp3bURmYkVENVpOeEctc2JqVktBZTdweU4yWUtLaTVuRHdWV1VyM1ZMU1ROYzZaOHFIUkt0SVNZM3lSbFN2XzhBYnBrbTlRcDM5aGQzU2ZfczVONnJFS1owdmZHWjJ1Wi1NR0RmN1NSdW9VdldPNDkzNFhqSWJxTG9qQVZTd3ZMc3ZBbDJ0V1dyeXQweVJNMXVmc2JvNDh3R19VSFJkcmliU0ZB?oc=5)
+
+2027-01-01 <span class="news-indication-tag">أورام</span> <span class="news-indication-tag">الصداع النصفي</span>
+
+<span class="news-basis">الصلة: “أورام” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [خبرني](https://news.google.com/rss/articles/CBMipgRBVV95cUxPR014ZXJpNTN2MkdBRDBUT2x0YmVySUdjOTVpWkFXMXI3akYwTktHTVdlQ2hwWkItUXpJaU1mTzZMNnhnTFowTXRmeFFYRDhQM0dJSVlsM0xfUGRDSllfZGVpZ1F4X0luZENzMHlzampWaTR4cTcxUlhERWpVbF92blBKd3RpbVU5eFJuTzE3cEN3N3k5VnVSNkNBMHo4d2V0bmdIU3poMDVabnZDei1YRzNzR3hidmU2T0VqUld6SFBHWk1INVNwcTRuaGpveGNFdThMZDdYSFYzMDhyM0JGYzZPb1pnNEJJMWo4RDcxd3RlbDZubmlVSW5Md1ZvSnBienVYcXF6ZVFMSzlhTlExcmNScEdLa1p5b1VTZXdiVml1cFAwcFEwWWpiU1RjcXlfVzh6SGhlLWUzd1g1c1VrUnVjdWJubm56Sm5vT190QUVENmlnXzNNOGQxZk1nNzZzTFM4MnRma2Q1Nks5Tjc2THFvdjZFbDZaMEgxUWZuUHg0NHp3bURmYkVENVpOeEctc2JqVktBZTdweU4yWUtLaTVuRHdWV1VyM1ZMU1ROYzZaOHFIUkt0SVNZM3lSbFN2XzhBYnBrbTlRcDM5aGQzU2ZfczVONnJFS1owdmZHWjJ1Wi1NR0RmN1NSdW9VdldPNDkzNFhqSWJxTG9qQVZTd3ZMc3ZBbDJ0V1dyeXQweVJNMXVmc2JvNDh3R19VSFJkcmliU0ZB?oc=5)
 
 ---
 
@@ -250,6 +260,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
 
 المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMi9gJBVV95cUxNbHZRNkl3elVWaWp5QlJUX25pTHlqazlTVldDNVhSRWRTc0c5Rk5uQ1BjQnd4RXlnMVU1WE80YmhzVW5PRUJNVlhzV1ljZ0twX2ZtaHJqejhCMll4VUZaeWp3bnpmQXFqQ2VwVnVMY1BRNW5KMFhJWnl4ZWJqcm5tRVpOQ1RYMmpMeGpzWU9faUl6b2xHZnhGN2NiYUNkRU14RjN5OHp0Ymwzcm9DVkdoUmRjYXZUU2pPRDE4cV9uRTVTdEx5MEE4Mkl4SDdySTA3a3J3Nkl2djhOVjV0ZU13dXBJalAtcXNHWUg4SEpGZFVWUzdLcGlBUkl0bTRzSlNzRnJOaDdMTWh2XzMzVFQzM3NIR0JKSzlTR0FRY0U1RnVRajFCSFFucDlZRlVGY3NKT3FnSmpONHFJeTdsckRSUW9XM2tNWEk5b1NHWURsNXJFYjdySDZhQzZqa2k1eXZOWDN2eUVsMEthZl9VN2s1eUF2eWFBUQ?oc=5)
+
+---
+
+### [اختبار للورم يجنّب نحو ثلثي مريضات سرطان ثدي العلاج الكيميائي - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBscU83c3JIRDlLSGp1WW5BMXVQbm9DaWxzeVZKMXJ6emxRLWgtZFRGUzZpdC1ncnNJaF9vbTVuV2hVQkM4cVFR?oc=5)
+
+2026-12-29 <span class="news-indication-tag">سرطان</span>
+
+<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTFBscU83c3JIRDlLSGp1WW5BMXVQbm9DaWxzeVZKMXJ6emxRLWgtZFRGUzZpdC1ncnNJaF9vbTVuV2hVQkM4cVFR?oc=5)
 
 ---
 
@@ -520,26 +540,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
 
 المصدر: [عرب 48](https://news.google.com/rss/articles/CBMi_gNBVV95cUxQVnhvMERhWjF0Tko0akxZZG1mc3FiQ21sN1BkbDRCNEphTmlQMkdoUTRzNG9sSHhTMGFYVUNkTmFFUUg2alNyM0ZubnJyaTN3Y0xBUzhnS3BMSjlyNTJyRnYzYmg1Unh1MkU2ZmVsSS1JRFVWZDBqM1RyU29jQ3BkZF9wdVJYZkZ4N19JdDRaREFpMGFEVEJiRzUxNl84OXExZFdTV1htZ3l5bUtQQ3ltRm5rTzBaLUh0NnJSZTFhSXRBeHdDeVRIbHpScnVwT083MWNMbXhDQmIydXJ1TkpUanplZHZwdWJfcHhJb1pzaU1oZzVvSnNIYkNVTXRLdDlRQzZxTV9ENmJSZGlDUUh3aGpjcWJIYjh4TnZwSU9mRW5DdFNmUFRKdFF6RE0wZUpDc1VfejE3SGFrVmVOT3ZacUx4aDZxSUtvc0ctNDVlbmU4TEVXMjNWMnh4UjJiS1ZUa3p5LVNCQjRFaFh1dk9iUU82VGp6N2dqV0xEb2J6ODIwcDNncElKVGhoUVlOQjZvbklfM3MzU0FmOWV2elRyVjNBdllpUWJELVdYRldNc09RU1BCUlBZY3F1cWppUG1ZX2R0MjBWTjZrdXU3dHNkWC1VeEJFSFNFSG1SdjlMRGxVMnphd2Z0UzVBZnFWNkxfdGFUNmVtdWNlZ05uZ3fSAYMEQVVfeXFMUDNyOGRNcDZybFg3WHhURTVFZlI3dExoLUcxYm5SVHVhdUktNWFldVU5Q2c1UTAxalF6ejkzbER5SU1BaG5MTjhETUdGeXIxanpPYlBjZFBsY2hxX0k2M0pEWnozdjNULWlCWVRaY2tncnk3R19Qc3h4LU04UlFPLUx6c3lFcVVjRDhERHhmeGtDeFA4ZGV0UWk0bUVZNUtyYnhBT3hGS2xicXdXTnFuLXNjTFU4alBmQ0MwamVseFQyRjAyQWd6NE1MUVUtUHdjYkt5NU9hLXpDNzdjalliWVN1MHpWSFNjUHFhWjI0dE9yWm0yQmo5c19BMzVzdDMzb2U0TTg1S1ZtOGtEZnNIRHZhSmEyWUtLV28zVnhSSS1zMkN5Z3F1amEyX0YxZnBCUVJQSzVJZ3YzVXRLSllwSVNPUlZDYWNDUEZLbC1kY1F2aEFMYl9SNUdkbXFCaHZqMTVnSEttZk5QQTFXN050Zy1lRGE2bmtyUUhLVGV4eWVTeUI1SzdiTWlRcGdqX2daamtDUzdjSlJsQzlqdFQxQWJ4TTNGa3lDMjNQTGh6OVJoU3dMMm84YmJfU25DWHpFaWtnb2Q3dW5sMXY5d3pyenZsVXpZM0kxOHp5RGxKWUtHVnUzeU9ra1ZPUXhnUF9jWXBER3YxX0w1OGl2V00zOHRxenc?oc=5)
-
----
-
-### [فرنسا تبرم اتفاقاً لتسريع إتاحة دواء لعلاج سرطان البنكرياس - الحقيقة الدولية](https://news.google.com/rss/articles/CBMiREFVX3lxTFBXWUlBN3NrZkxrM3Z2UGhJYlFYTXNEak1TTHh4ZVROdURpTGFUVEJQcUxuSWtPRTZPQ2FuejRZblhFSk9Q?oc=5)
-
-2026-12-24 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
-
-المصدر: [الحقيقة الدولية](https://news.google.com/rss/articles/CBMiREFVX3lxTFBXWUlBN3NrZkxrM3Z2UGhJYlFYTXNEak1TTHh4ZVROdURpTGFUVEJQcUxuSWtPRTZPQ2FuejRZblhFSk9Q?oc=5)
-
----
-
-### [تجربة تكشف تزايد فرص البقاء لمرضى سرطان الرئة غير المنتشر مع الوقت](https://news.google.com/rss/articles/CBMiREFVX3lxTE9TYVM0Nm5VaWlfdGhFVkdsVFpVdEFtYWJPXzRtTG4zQjBfeld6MnRNanJNR1BhTG1hdWFYc0psMWQ4YnBq?oc=5)
-
-2026-12-24 <span class="news-indication-tag">سرطان</span>
-
-<span class="news-basis">الصلة: “سرطان” → داعي الاستعمال المتوقع «سرطان الرئة صغير الخلايا (small cell lung carcinoma)» (L4)</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9TYVM0Nm5VaWlfdGhFVkdsVFpVdEFtYWJPXzRtTG4zQjBfeld6MnRNanJNR1BhTG1hdWFYc0psMWQ4YnBq?oc=5)
 
 ---
 

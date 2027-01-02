@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Famciclovir. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/famciclovir/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Famciclovir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-29
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Famciclovir؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Famciclovir</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-29
 <p><a href="{{ '/drugs/famciclovir/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (11)
+
+### [انتشار مرض" العنقز" بين طلبة المدارس في قطاع غزة .. العلاج والوقاية - أمد للإعلام](https://news.google.com/rss/articles/CBMi6gNBVV95cUxOeGNGaUdYcElsdnNhSU9sa05RckltVUdfMFd3OVBtT1ZOdlZCWThoeXJkZHhhN01MeFFybDlZN2RrUHdUNnlpekhZTTc2a3VkblFtMXNMRFBNTF93QkVuS3hEY0l6VjhiWkNGdGFiN3dMVDdIQUZ3N0NIbVRGYzZYbXNkNlRvSnBxTVNXZGo0ZkRqdnowZ2gycXpHVmZIaW51Q01NVktEUGtLWWZlNEYxbHdrZl9fSEdZLW8zc08zb3lkSEMwWHJZSU53d1VkZFhsTEszVjBVN3ZnYzdzbWFHRTAxdy13M0hUU1BYT2FQel8xRGs1N25TMUxTbzh5X0ZESTI2YmlyaFN5ZTVYZElHdkdRbkRreDRIbTRwY2lOZDhUYnhyUmI3TGl6VGpkZFVvYUcxU0FXRmM0eWt0Vml5Q21UTTFjOVE1SVBDY2JyVkhwZDVodTZkV0ZtaXJvUU5PQXJqbk82dXdkNzFDWWtjemNWV092SV9zdlZ3b21WS2lZbnhWaHpVWHR6VzVNNTJfS2FDZ1JMXzdZSnRvM295Si1vRGJxY3BTSURZZ2t6d3pKVkV3QXIxU2tFLXU4QnlzMUZrSm9Ec3RJSkVTOW9wNWZFSUlLdE04TWlfcWJtQlZzTjJub1I2NUd3?oc=5)
+
+2026-12-29 <span class="news-indication-tag">العنقز</span>
+
+<span class="news-basis">الصلة: “العنقز” → داعي الاستعمال المتوقع «جدري الماء (chickenpox)» (L5)</span>
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMi6gNBVV95cUxOeGNGaUdYcElsdnNhSU9sa05RckltVUdfMFd3OVBtT1ZOdlZCWThoeXJkZHhhN01MeFFybDlZN2RrUHdUNnlpekhZTTc2a3VkblFtMXNMRFBNTF93QkVuS3hEY0l6VjhiWkNGdGFiN3dMVDdIQUZ3N0NIbVRGYzZYbXNkNlRvSnBxTVNXZGo0ZkRqdnowZ2gycXpHVmZIaW51Q01NVktEUGtLWWZlNEYxbHdrZl9fSEdZLW8zc08zb3lkSEMwWHJZSU53d1VkZFhsTEszVjBVN3ZnYzdzbWFHRTAxdy13M0hUU1BYT2FQel8xRGs1N25TMUxTbzh5X0ZESTI2YmlyaFN5ZTVYZElHdkdRbkRreDRIbTRwY2lOZDhUYnhyUmI3TGl6VGpkZFVvYUcxU0FXRmM0eWt0Vml5Q21UTTFjOVE1SVBDY2JyVkhwZDVodTZkV0ZtaXJvUU5PQXJqbk82dXdkNzFDWWtjemNWV092SV9zdlZ3b21WS2lZbnhWaHpVWHR6VzVNNTJfS2FDZ1JMXzdZSnRvM295Si1vRGJxY3BTSURZZ2t6d3pKVkV3QXIxU2tFLXU4QnlzMUZrSm9Ec3RJSkVTOW9wNWZFSUlLdE04TWlfcWJtQlZzTjJub1I2NUd3?oc=5)
+
+---
 
 ### [فاكسيرا تحذر البالغين من مخاطر الجديري المائي - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5halNFV3hsNl9oNVM1aHM1MGQtUHAtdHlQaXNuSmNuQ1R3VmNfY2JKLTdPVE56ZjZFNHVUdVI3MXU4V08yOWVyWXFvVTNQOHJJ?oc=5)
 

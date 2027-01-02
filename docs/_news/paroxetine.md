@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Paroxetine. 1 من دواعي الاستعمال المتوقعة."
 permalink: /news/paroxetine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Paroxetine
@@ -34,6 +34,16 @@ last_modified_at: 2027-01-01
 </div>
 
 ## أخبار ذات صلة (50)
+
+### ["هل ترغب في أن أساعدك؟".. عبارة أداة ذكاء اصطناعي داخل نشرة دواء تثير القلق | ما القصة؟ - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sNjNSS3Rna0d4Yl9Ua21JcTVVV0hBQmpQQ1E5b1R2T09ZanJhSVA2Mm5JdHZaS05RODQtbV9Zamw5cjlvbnc?oc=5)
+
+2027-01-01 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sNjNSS3Rna0d4Yl9Ua21JcTVVV0hBQmpQQ1E5b1R2T09ZanJhSVA2Mm5JdHZaS05RODQtbV9Zamw5cjlvbnc?oc=5)
+
+---
 
 ### [العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
 
@@ -522,16 +532,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi4wNBVV95cUxON2tjY2Y2RWZScUZ5eXNPWG9ZSGpMcnd6RzB2djd4RzMwMTNwNlJ6NUJMei1RWkJtQWMyZFhPMUk3WGh0eVp4Q1JacXZLYW9YNktiVjNCTklJU0Jnd1JDVi1fOUg4MUpTT2JJM29PN1lsdVREM3M4MGhINlc5SUtzUmlOaHVZcjc3S0hiLUhyQ2ktNFEtRm1MaG1ibGtXN3pQS0IzQmNDdFBPUkUxcVJqaWI0aDBnS1VhOGdBOVBrcVlCSWVtUWFNWFhiWjBEaWVBVG1paXdvYm5BUEMxLWF6MVFSaGIwNThlMTlFbEh4ZlN1aDcxckF4bE9mZ0lMaWZYN3NXcVNzbms5SGtzeERCYXhKc2Y1c29vSDRyNzZyMmw2OGlwSWtlQTNnTnp1UE1KTlZqS096UWdjQkZUR1Y0cDRNbTQwMVlwZVNaYkZKOGpFNmQ2WFRacGk2cmJpQnh5ZFVpcmFFbDhzdFlnOXNySnp6RkMzaWZsTy1CRlhtRnhUSHQteXRxM25zYjUzLWttUHlyTzBPWHRPM1d1STRDMkxDV0ROVFhiZFpyQU1Oa1NzRGtyajF2WTVaeVByTDZBX08xOF94OWp6c0pGUXBnWE5rNmdfR3F5SS1KeU9WRnptT0k?oc=5)
-
----
-
-### [شرط جزائي يثير القلق في بشكتاش بشأن فلاهوفيتش](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQdFpNQ1hqOTZPbnJoTlBVb3pGT1dYR1VnMnJjQzAtaFdnMFdGYm94bXI4ZDlER0VjTmxaalRzR1diRG5EUzUzSENLVWM4b0JnQVdMbmdDUEJjZ0h0aVItVGtPNjFQSk1rMl9FSm8yNExoaE5nRlZmNGU3d2lBeHFFSEFHNnhMSVc4S3hQUWlUMjFhdHZjVlpoUkpmdnZ5NUFmMnYtaExhYXNzZUV5SzlDVnBTa0RtSzhLdndDSzdNWExIWHlTZ2FhUlloYVJqVXFzTDlUZzAwOFoycHZHbnFnVGptZU5xeTFJNC1DaG1COGZ0ZDZLMVU3c3M3Q19nWHhWeW00UFhpQjg1SVo3blpqeXpyRFh2eWQ3Wk9pUGRIaUhCUDMzUGhnY3oxSE9GQmxCX2ZiaG5ZMW5NWWN3clJSYlRJallqUDY0aHF1RGU5UW83STFCeEtSMTRSTEhaSkRiMmpiQTdOTF9HNHNnNFhWeVdaYUdldw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Elsport](https://news.google.com/rss/articles/CBMi9gJBVV95cUxQdFpNQ1hqOTZPbnJoTlBVb3pGT1dYR1VnMnJjQzAtaFdnMFdGYm94bXI4ZDlER0VjTmxaalRzR1diRG5EUzUzSENLVWM4b0JnQVdMbmdDUEJjZ0h0aVItVGtPNjFQSk1rMl9FSm8yNExoaE5nRlZmNGU3d2lBeHFFSEFHNnhMSVc4S3hQUWlUMjFhdHZjVlpoUkpmdnZ5NUFmMnYtaExhYXNzZUV5SzlDVnBTa0RtSzhLdndDSzdNWExIWHlTZ2FhUlloYVJqVXFzTDlUZzAwOFoycHZHbnFnVGptZU5xeTFJNC1DaG1COGZ0ZDZLMVU3c3M3Q19nWHhWeW00UFhpQjg1SVo3blpqeXpyRFh2eWQ3Wk9pUGRIaUhCUDMzUGhnY3oxSE9GQmxCX2ZiaG5ZMW5NWWN3clJSYlRJallqUDY0aHF1RGU5UW83STFCeEtSMTRSTEhaSkRiMmpiQTdOTF9HNHNnNFhWeVdaYUdldw?oc=5)
 
 ---
 

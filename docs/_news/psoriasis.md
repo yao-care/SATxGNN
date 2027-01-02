@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الصدفية (psoriasis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الصدفية (psoriasis). 13 خبرًا، 6 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الصدفية (psoriasis). 15 خبرًا، 6 من الأدوية ذات الصلة."
 permalink: /news/psoriasis/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن الصدفية (psoriasis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الصدفية (psoriasis)؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>الصدفية (psoriasis)</strong> و6 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>الصدفية (psoriasis)</strong> و6 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (15)
+
+### [دراسة تربط مستقبل GPR35 العصبي بالحكة المزمنة في الصدفية والإكزيما - لحظات نيوز](https://news.google.com/rss/articles/CBMi-gNBVV95cUxPcHUzTnh0OUJkV05fTmhtdTBfZmd5RkljbUdXVVJiNmFTenl1NkRlZ2V0XzRHYU1lS0ZnMEVhQ2NUT1duY2ZwR0RiVEV1RWQzSl9vM3lISlNWbkJXRzY2OTNiUW1BaHpidGZ1STVjNnJXazd6ZDlyTjFyMDlxbVhSZy03bHI1Qm1SNHBiQmNWUlFEazljQkNlTnExT25qZHhLcFhKRFlHOS0wemFjMGJVNXYtSEdzMElwOENfdHFWOGdyYUJsTjZHM2UyU1lEU0FRcWE5REE1dms3aTJJNGI0b0xaTWhyTVFLQVlYNkFnYlctNDJocjRNa1BoZmt5UzZOOXVXU3RhbjFzSUdmUGVnVEdfdUZZVWM0UkFmVTFuM2VEemJhaHRWc0FXSDlJd1ktckkzZXpJTXhCMEs0SEJpREx0TWVxbXo5bDlwZHlTOXFGWjV1YkkyVXBIOFBVZUdtb2FqVXEzWkw1UGw1SF9VblYwalQ1OTN1ZVRIUTVzT2xySUYwcmljaktOSWhtUVlibHVfV04zeEZIV3Z5VjBmTWRlZUJjMndBdl8xY004SkZlRnpwNURHNUp6S3ZmNmNyYlhDNGJ1RXZrUjhHZk1uWEVPR20tXzc0RnB3M05sVS02OEdZaGZibEI0czFNclB0b3hGcFlNTmFrdw?oc=5)
+
+2026-12-31
+
+المصدر: [لحظات نيوز](https://news.google.com/rss/articles/CBMi-gNBVV95cUxPcHUzTnh0OUJkV05fTmhtdTBfZmd5RkljbUdXVVJiNmFTenl1NkRlZ2V0XzRHYU1lS0ZnMEVhQ2NUT1duY2ZwR0RiVEV1RWQzSl9vM3lISlNWbkJXRzY2OTNiUW1BaHpidGZ1STVjNnJXazd6ZDlyTjFyMDlxbVhSZy03bHI1Qm1SNHBiQmNWUlFEazljQkNlTnExT25qZHhLcFhKRFlHOS0wemFjMGJVNXYtSEdzMElwOENfdHFWOGdyYUJsTjZHM2UyU1lEU0FRcWE5REE1dms3aTJJNGI0b0xaTWhyTVFLQVlYNkFnYlctNDJocjRNa1BoZmt5UzZOOXVXU3RhbjFzSUdmUGVnVEdfdUZZVWM0UkFmVTFuM2VEemJhaHRWc0FXSDlJd1ktckkzZXpJTXhCMEs0SEJpREx0TWVxbXo5bDlwZHlTOXFGWjV1YkkyVXBIOFBVZUdtb2FqVXEzWkw1UGw1SF9VblYwalQ1OTN1ZVRIUTVzT2xySUYwcmljaktOSWhtUVlibHVfV04zeEZIV3Z5VjBmTWRlZUJjMndBdl8xY004SkZlRnpwNURHNUp6S3ZmNmNyYlhDNGJ1RXZrUjhHZk1uWEVPR20tXzc0RnB3M05sVS02OEdZaGZibEI0czFNclB0b3hGcFlNTmFrdw?oc=5)
+
+---
+
+### [دراسة: حجب مستشعر عصبي يقلّل حكة الصدفية والأكزيما - صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EeXhqVlUxVk1uZlo4Y1hKbzNwQ0JWSktKYVdwdVNtTUtyQzlmbzZjUkY4ZmR2RC1rN2RMTlYycW1hdmUtQm1F?oc=5)
+
+2026-12-29
+
+المصدر: [صحيفة سبق الإلكترونية](https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EeXhqVlUxVk1uZlo4Y1hKbzNwQ0JWSktKYVdwdVNtTUtyQzlmbzZjUkY4ZmR2RC1rN2RMTlYycW1hdmUtQm1F?oc=5)
+
+---
 
 ### [العراق يطلق للمرة الأولى مستحضراً لعلاج الصدفية والأكزيما](https://news.google.com/rss/articles/CBMixAJBVV95cUxNWW1WYzdSTlZld20wWTJKUXlrX1l0LW9taVk5ZkN1UFgzeGtJdDFXQ3FRejFvQUxJbkY4VGJONmp2S0hqMWJYRFVSeFAxNGYxWUFpSmpPOVYtV2lEZkZ1VnBhallNbzVMRjhfMWFTZ3Z6bDRmb2Z5Mks1dmk1M1haTVRDMTdkcEw3MU0wR1IycVlCNVVSVFJYdG5wdVFvdDEyaUlPOGJad2E2TTRPUEJ6WmcxMFU2VlJxWlJtOXkwU1JHRUZmak9lYlVheFhTeTJqYXpaS2hkTko0anktVUJDc292OXo1NzczSURYSmlURUFyYW9CTE1PLTBKWTF5SDhNNmZYdTBXQWxPXzdfMlJyZTREODBpMk96Z24wdU9DbkdqdWJaSGRqaURfMENmQ2FvMDBmXzJOSWVIVVJJY2tJb0hON1U?oc=5)
 

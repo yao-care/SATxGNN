@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Dobutamine. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/dobutamine/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Dobutamine
@@ -44,6 +44,66 @@ last_modified_at: 2026-12-30
 
 ## أخبار ذات صلة (50)
 
+### [الملك يتبادل التهاني مع قادة دول وحكومات البلدان الشقيقة والصديقة بمناسبة حلول السنة الميلادية الجديدة 2027 - Le 360 Arabe](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uWHJBMjNSYk5DYVFmcjlEYlJ2Z2VOdkNXOEdTd3NpTFRFTW0yTU9nMUFKbGlCS3RuX1pVLVl3eTd3NUlOZ2lmdFBIYS14dEE4Y1dKcWR2R1RLYjUwNm8xS3E5TG5HWUJt?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [Le 360 Arabe](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uWHJBMjNSYk5DYVFmcjlEYlJ2Z2VOdkNXOEdTd3NpTFRFTW0yTU9nMUFKbGlCS3RuX1pVLVl3eTd3NUlOZ2lmdFBIYS14dEE4Y1dKcWR2R1RLYjUwNm8xS3E5TG5HWUJt?oc=5) · [https://inews.ma/](https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBIZnhCLThsdDFpMkt4UlpWZDVrM2w0OXc2MnhjSU95ZHMtd2lVU3BxRmhJaG1hejVDWnBKTzY1Y09tYlE?oc=5) · [https://inews.ma/](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9zQVA4RHRzX05GWDR4cnVlN1RETUhrN0VTSno1eFc2RjRFdE40aDJNV2NGZDVlNTUxVENlQ1ZJS1NlTkk?oc=5) · [برلمان.كوم](https://news.google.com/rss/articles/CBMixgJBVV95cUxNdXJPenVOMVRWR1c3TVlBSkZsVzdOYUZuUUNZWlFTdElLRVIyVHd0UWZGVERSWjNPdmk3WVlzWVR4eFUzc0haeXR6Z291OTE1bE1TWmNTc2JWWGpscVB6RHFJMGJhUG1ablgwb2RrRHA5SkdYMldYRm5Qb1FKSUdVOFFxc0tsNmJzSk1TVWI3cHpFVHZkSHBpZlRpNUVkU3RkeU54UXo5emFGeHZYUFZhWWk1ZFBjdE1keDJrQ0t3S1JZNWR3RkVReVlGcDMxMHcyN1duZDRySUZBTnMtRmx2QjRXZXhsOVFpLVZSeXJPUFN4bmdvaXhzZk1oTW5wUDE1aFA3YUkxeWM4enY1XzctSzRQVXg4WXJseXZRVXlzdi1uTDN3eldQSWJwT0s3LVNpLWF1X0tURnQxaUNCc0JjVTZNQXY1QQ?oc=5)
+
+---
+
+### [رئيس الوزراء يوجه بتكثيف التعاون مع الدول الشقيقة لدعم جهود توفير الإمدادات البترولية - أسواق للمعلومات](https://news.google.com/rss/articles/CBMiUEFVX3lxTE10UF9zWFB5UEFieVIybmI2NkJJUmM3VjhzcVBialh0QmVfa2ZKOTBkeFRMbXBjNnlFU01oZDJHZ0l4NVo2UmE2amhNVlhjaHVG?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [أسواق للمعلومات](https://news.google.com/rss/articles/CBMiUEFVX3lxTE10UF9zWFB5UEFieVIybmI2NkJJUmM3VjhzcVBialh0QmVfa2ZKOTBkeFRMbXBjNnlFU01oZDJHZ0l4NVo2UmE2amhNVlhjaHVG?oc=5)
+
+---
+
+### [سمو الأمير يتبادل برقيات التهاني مع قادة الدول الشقيقة والصديقة بحلول العام الجديد 2027 - جريدة القبس](https://news.google.com/rss/articles/CBMimgVBVV95cUxNbVBadDRMWVNTRU4zc2tHME93WVRhQUpsSzM0U1l2Tk1TR0ZacmtTR3QyQ1ZpclFWSEs3Q1BPcGtuM0VNTDRVYVY4QzVNYXZNTlpaZ2wyY3lrbjRncE42ZFcydm5nNkpXeHpWMEFxa3FJVk1lOWZqVzd2eExSQUR2WXRDckI3QkdIemxzSnNNVGg2OGs4MTA4M0M4bDdNWnN4TjZxcDYxOWgyaUxoWUxaTk9zZ1lzSGtQZUktdk43T2M3RTktbkJIMlZObUQ2V3pqclotdDVDQkJFNkpFNW5GQ1hhajBzYmVyUlc5ZFlLdFIxMkZKeDI2LU54Y2E1RUxLclVMZDh5OFRwUUY4YVI0M2ZEdzU3NG5UemFNdmkzbnRQbWExSDZFTnRIQ3R5Q3pGektibzN2Wjh6MWpTNnpUeTQyWVNxeHVsNDR6dGVQMU1FNTl6aUlOZkltRWp2bkJOZEJqRDVvQlMtTHRRcGRLd25mdVl5VjZqeEJpX1doS25uVUxaY1AzakdSZ211ZnFmX2Y5TVZsWnRBYWlJLTJDSVF1WW85dmRZdzhQeFlLaUZZTmk0eUl2Q3hUd2NPYzRhQlRNZXNWVWVhc0tDcnYzUlBEeHUza0h5RXY3dEdtTF9NX0dBNUJFTVVjaEJsb2pPN0tQczR6V2lTMDZTQjg1MGVpaEZ4M3l5NkVYWG41cUxCQTFQVW55blVHYXVxNXJHdm9RWXBXM01fRC1FRFhBQW5nLVB5aDMxN2d1RTRsbVFBV1JJVnplVU5ZOXA3ZTJ3Z0czeFJBcnlpOHFVdmNBV2txbExIT3M4WmMwaXJjX1ZRbmV1YXFfelJyZnR5RFBKMG50V3lsMlBJLWVHdVZWYzdPaGtUNE1oR1E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [جريدة القبس](https://news.google.com/rss/articles/CBMimgVBVV95cUxNbVBadDRMWVNTRU4zc2tHME93WVRhQUpsSzM0U1l2Tk1TR0ZacmtTR3QyQ1ZpclFWSEs3Q1BPcGtuM0VNTDRVYVY4QzVNYXZNTlpaZ2wyY3lrbjRncE42ZFcydm5nNkpXeHpWMEFxa3FJVk1lOWZqVzd2eExSQUR2WXRDckI3QkdIemxzSnNNVGg2OGs4MTA4M0M4bDdNWnN4TjZxcDYxOWgyaUxoWUxaTk9zZ1lzSGtQZUktdk43T2M3RTktbkJIMlZObUQ2V3pqclotdDVDQkJFNkpFNW5GQ1hhajBzYmVyUlc5ZFlLdFIxMkZKeDI2LU54Y2E1RUxLclVMZDh5OFRwUUY4YVI0M2ZEdzU3NG5UemFNdmkzbnRQbWExSDZFTnRIQ3R5Q3pGektibzN2Wjh6MWpTNnpUeTQyWVNxeHVsNDR6dGVQMU1FNTl6aUlOZkltRWp2bkJOZEJqRDVvQlMtTHRRcGRLd25mdVl5VjZqeEJpX1doS25uVUxaY1AzakdSZ211ZnFmX2Y5TVZsWnRBYWlJLTJDSVF1WW85dmRZdzhQeFlLaUZZTmk0eUl2Q3hUd2NPYzRhQlRNZXNWVWVhc0tDcnYzUlBEeHUza0h5RXY3dEdtTF9NX0dBNUJFTVVjaEJsb2pPN0tQczR6V2lTMDZTQjg1MGVpaEZ4M3l5NkVYWG41cUxCQTFQVW55blVHYXVxNXJHdm9RWXBXM01fRC1FRFhBQW5nLVB5aDMxN2d1RTRsbVFBV1JJVnplVU5ZOXA3ZTJ3Z0czeFJBcnlpOHFVdmNBV2txbExIT3M4WmMwaXJjX1ZRbmV1YXFfelJyZnR5RFBKMG50V3lsMlBJLWVHdVZWYzdPaGtUNE1oR1E?oc=5) · [السياسة](https://news.google.com/rss/articles/CBMilwVBVV95cUxNUjFSVllQRktkSDlSR2pyV2ljRlVUR2xzVmUwVUdwRTQ4SEY1V3dGN3hub01VVkZSRkdHZlhMNVI3ZHQ5LVk0VnhvM0ZzakZ0SERjUkotUVZzcXNxbFlhXzlFand6MXRieldmZmdZOXd5X1oweTJnQ2pITHpZVndNSGNZZS00dVY3cXpXRkVzWHo4aW15VzVlWWtEeTdCTkIzYkVSVlpoNkR2alRWYW1Sdk95Zk0ycWc5ZUJQdk1DLUtRNVBTOHlIOTFyTENIaU81ejB0Sm56Sm9lTlpKdlRsQm1nNXRkMWZJZHdjcGludWVPX2dPYXBFY1lSQUl1TDRNNWhLN1E1RWJvU3E2TThKXzdueUtHQlZBU01WTTBJODUwd00xWmEyX2MzeVBaTGg4akg4RnVpRXBOdmlMWkVVWFg4SEhZVjF5Nm1tTlBuVE5xSnM5cVJpNnM1UFJLNWRuTjlBYmdkN0RBLUFtSnVzUzRUNFJDNU03SVdsWU4wTENMaXlrVHRxRjRDQU9TbVg1UWtfTk5NQ29taGV5d3VMSWNYRW5lR2R2ODFCSkdSYjFIUFRXUHlJcHR0Q0tXeWJMbnY0R3dkRTVycUVVc29CaHRwTGxpU01jSTRjWXdRdXl5NmRzazJtSFZaWndxQ3ZHZVBHZUtHV2N6RVBoVjFEVl9zdDY3UURCeFhQaU10UkNBT3lvTnVBcktpSlhWQXVreHowT2hiZlFCdUNvcnVMcy1CZW9aZWstS1ZHTDVlX21kNjhCUUk0TGx3ZmNtSlZORVdHWXVMa016NWZjYURPdUI4Rl9xMW9EeTQ2U3Fmc2VQelRvOXhhVEVmR1h5bUhPWlNFZm9GNjRUel9CM0JHaDgxRklsZ1U?oc=5) · [Howl.Link](https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Uc3k2ZmhPZEotUWZnS0xKV1VfSURQMFRDSHNpOERYWnYzU3FGVnZBU25EMWdJbUJBOWxB?oc=5)
+
+---
+
+### [تصريحات عباس بعد حكي "أبو الفزعات" في تلفزيون المقاطعة الخاص ضد الشقيقة مصر والإمارات وصمته عن "أفعال" قطر..مش "نخوة عروبية" من عباس لكنها لعبة إستباقية لتمرير مؤامرة مجلس رام الله..والباقي عندكم! - أمد للإعلام](https://news.google.com/rss/articles/CBMi4gVBVV95cUxNUGQ1cGs0SmRoVkFpX1hjZzQ5OTNaU0JoczdnRHlNZjdWQ2RZclc2UENVYUxidXdTY2ZUYnlHSTkwZi1wOFNoZ3Z2RkE3N2tQaHMwMG5CVDQwZ1lHTkl5bjdtZ2N3c3FCelV2eDNMTVFrOWtiY0ZVLUhVUVBoblRHeTdubTV1emF0ZmN2dEc5cFYxcy1OeTJqQVpqZTlMMzNra1ZUR0hHQW9NUUJvUlg3Rm9SVVk3X2JGMUVENkZSdENVbjlFODliNDhHeGxEaW9abG13WW9oZDdnaXY5RDdlNVlvU0txZ0ZLS2FkbTJMQzE5ZWM5eVl4UldjbUpjT1pTNUVjS0FMZ1c0NmVGblFKbGZueXhmOTZCSll6YzBvOGs5ZzZubnM2N2Y1WGh4VWc3Qks2MXBfSmtmelBBU0pibHp6MHZ2SXliMW82Y21fRHNlU3lYUWh0OFRrdzI2MWNSNFBJMjdseFpVd21MLThLVU9aa2RWMXdEMHU3Y3RHb2owNkY0TmtvWWVKdzFISlVNUklFNW9iMWZfek1zSF9zTV9FSUtJX3RHVHFPclVGVTlEczc1eW5EWHJ3OXdZR3BBSWxrRDFRS1NXUGxUVXF3akttSnJwZU9UNllaSEExNlpTZzItYlY4NXBhVU84dkZSQnVLdUpCbG1OWXFrOFpyTzNBZXMzRnllOF93XzdUNW5mUXpydWN1bHBPbEdsUURTNFRpR2x0dzlGOC1UYnVMT3NRS0ZISVdKY1B1NU1hTzFiTGdOWnc3WEpJMjEta1J1ZWdKSlF5RmVBOVBETDl5a255ZkZtWmxweTJ6SXptZmlIVC1KZS05ODNGcUZDOXpPTmVLdlU1X29ReFpXelB2cENNYUg0emVxYXM5UnNIM0Zib0FDR254bm95V1FoaEd1elBMUHNPeFQ5NXRlSEN0ekwzQ1EyRGdySC1yUFJYREU0QjdiaGhMNElSN0lTQ3BwUWc?oc=5)
+
+2026-12-31 <span class="news-indication-tag">الشقيقة</span>
+
+<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMi4gVBVV95cUxNUGQ1cGs0SmRoVkFpX1hjZzQ5OTNaU0JoczdnRHlNZjdWQ2RZclc2UENVYUxidXdTY2ZUYnlHSTkwZi1wOFNoZ3Z2RkE3N2tQaHMwMG5CVDQwZ1lHTkl5bjdtZ2N3c3FCelV2eDNMTVFrOWtiY0ZVLUhVUVBoblRHeTdubTV1emF0ZmN2dEc5cFYxcy1OeTJqQVpqZTlMMzNra1ZUR0hHQW9NUUJvUlg3Rm9SVVk3X2JGMUVENkZSdENVbjlFODliNDhHeGxEaW9abG13WW9oZDdnaXY5RDdlNVlvU0txZ0ZLS2FkbTJMQzE5ZWM5eVl4UldjbUpjT1pTNUVjS0FMZ1c0NmVGblFKbGZueXhmOTZCSll6YzBvOGs5ZzZubnM2N2Y1WGh4VWc3Qks2MXBfSmtmelBBU0pibHp6MHZ2SXliMW82Y21fRHNlU3lYUWh0OFRrdzI2MWNSNFBJMjdseFpVd21MLThLVU9aa2RWMXdEMHU3Y3RHb2owNkY0TmtvWWVKdzFISlVNUklFNW9iMWZfek1zSF9zTV9FSUtJX3RHVHFPclVGVTlEczc1eW5EWHJ3OXdZR3BBSWxrRDFRS1NXUGxUVXF3akttSnJwZU9UNllaSEExNlpTZzItYlY4NXBhVU84dkZSQnVLdUpCbG1OWXFrOFpyTzNBZXMzRnllOF93XzdUNW5mUXpydWN1bHBPbEdsUURTNFRpR2x0dzlGOC1UYnVMT3NRS0ZISVdKY1B1NU1hTzFiTGdOWnc3WEpJMjEta1J1ZWdKSlF5RmVBOVBETDl5a255ZkZtWmxweTJ6SXptZmlIVC1KZS05ODNGcUZDOXpPTmVLdlU1X29ReFpXelB2cENNYUg0emVxYXM5UnNIM0Zib0FDR254bm95V1FoaEd1elBMUHNPeFQ5NXRlSEN0ekwzQ1EyRGdySC1yUFJYREU0QjdiaGhMNElSN0lTQ3BwUWc?oc=5)
+
+---
+
+### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+2026-12-30 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
+
+---
+
+### [حقيقة أم خيال؟..الرجال الصلع وحدهم سيتمكنون من توليد الكهرباء ذاتياً! - أمد للإعلام](https://news.google.com/rss/articles/CBMiiARBVV95cUxNOWY3c2JpM3pOQXdoZmN3a2x5NVE5MGFfVGVEQVA3SERiemRpc1NQNjZXWnludnBkRVpieFZDOVA1RzMyX2NjVC10Q1Z3VVYyR0tHZ1IzVjUtUVNuYzkzdDhCa1FYdFRnaDVqdzRSamJMaElPWmU3M1NzSG9Nb1VWTldMRFVyRW9uWmZERWNRVEZndFpMSThjUUc1aDRNclJmWjRheVNFUkFrcWN5eVJYdkktaHNfZHdIMHBERlN2NlExRW5DNFZlOC1Xekl6djU4RFVUdXdjVjh0VlJXRTkxbHl0S3lVWGFXd3pybW5YS2puTHJkQk56dXZTZGQ4UzRQSEIzbVZLMUxPZjJ5MFJtZF8tSDd1WTZQd3AwbXpfODlrWnRWMXAtWVhWZmlTT3dzY2xDd2JOZUxrUFBBNUN0YjZhZkJVdVc2VVdzZ0ZVOHpaU3lsd05GZnU4bHdpS0VKdDY0TXdycjdBS19aTGEtaGtZd3VXSTZDaTNWMXZxMW5UeFltTXBqLUMyLTA3bFU4SHBXY1ZiOHR0M2VEcG5ueW9qLXNaelV3MDlRMTdQRWI4aG9xREpJd1RSLUhYMEFlU3FXRGFHLTJkX04zbXk4Z3BDdTJLdWZ0SWFYVmJIOWxGYXpOSzM2Y0R5Vy1UZ0dGNGFTVklMMXVOMG1xTWJhamFuS2RjTmdS?oc=5)
+
+2026-12-30 <span class="news-indication-tag">الصلع</span>
+
+<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMiiARBVV95cUxNOWY3c2JpM3pOQXdoZmN3a2x5NVE5MGFfVGVEQVA3SERiemRpc1NQNjZXWnludnBkRVpieFZDOVA1RzMyX2NjVC10Q1Z3VVYyR0tHZ1IzVjUtUVNuYzkzdDhCa1FYdFRnaDVqdzRSamJMaElPWmU3M1NzSG9Nb1VWTldMRFVyRW9uWmZERWNRVEZndFpMSThjUUc1aDRNclJmWjRheVNFUkFrcWN5eVJYdkktaHNfZHdIMHBERlN2NlExRW5DNFZlOC1Xekl6djU4RFVUdXdjVjh0VlJXRTkxbHl0S3lVWGFXd3pybW5YS2puTHJkQk56dXZTZGQ4UzRQSEIzbVZLMUxPZjJ5MFJtZF8tSDd1WTZQd3AwbXpfODlrWnRWMXAtWVhWZmlTT3dzY2xDd2JOZUxrUFBBNUN0YjZhZkJVdVc2VVdzZ0ZVOHpaU3lsd05GZnU4bHdpS0VKdDY0TXdycjdBS19aTGEtaGtZd3VXSTZDaTNWMXZxMW5UeFltTXBqLUMyLTA3bFU4SHBXY1ZiOHR0M2VEcG5ueW9qLXNaelV3MDlRMTdQRWI4aG9xREpJd1RSLUhYMEFlU3FXRGFHLTJkX04zbXk4Z3BDdTJLdWZ0SWFYVmJIOWxGYXpOSzM2Y0R5Vy1UZ0dGNGFTVklMMXVOMG1xTWJhamFuS2RjTmdS?oc=5)
+
+---
+
 ### [يتزايد عدد الشباب الذين يسعون للحصول على رعاية طبية لعلاج تساقط الشعر والصلع.](https://news.google.com/rss/articles/CBMihgFBVV95cUxQYVphM0lBaVZtZnVtN2k3czNvblRYdHcySXZlQS1rbTJzM0xZb2dLZWljZ0I1VE5hbldpZkpBWFVJWnBQNXpWYXNJNEhFZHN0bHl1M3l6UV9iMFVjUTg1SWd2M0g1cWhZOFhHb1ZQaFRmcFVZZ0Fjdk1vaHZuNFNSTHF0WVN5QQ?oc=5)
 
 2026-12-29 <span class="news-indication-tag">تساقط الشعر</span>
@@ -61,16 +121,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [سكاي نيوز عربية](https://news.google.com/rss/articles/CBMivgNBVV95cUxNZ1hSVFhfTnAtZFpuUldUVEVzRmk0eVNTWEo5LWhqbWd5YlRkbXNWMTZQanVFZE5qNmxpT0tXMGRBT1BESWNrdlRral85X2Y0SUlKNC1wOUhjT3Y5WWNuZmhfVWtadTd2UktNZ3hJck16a3cyWUV3ejJ1VG5FUnZ1M1hXYTUtRUxiU0lZczNZMTd6ZXNBZHFlc0hjbEN4QUU1NUJhN2tyZzYzNnRvdGlxalUwdEtodHhaUTMwYkhwSkJtWVlMSEtqVWRMVjJKT0JIci0zdmVkSk9IaFVxeEh2VkwxcjlOODFKdG5wTVdCa1JlX3JlNHJhUXl4c09pNi1uaW5jU3d3MDRUM2pFTUdsa3VwMjN2TlBpYmw3bGo0cno5X1N6SHFwYTdUZFA5VndqaDVpMi0xNW9QS3FhbDJuVU5TbXJqSF9vSVZYWms0ZjFXbi1QbUgwRmtUdkRXNWZ3LVh5MnZxeXVIaVNLU1FOY2g1MmkzNmNzRWNmR0dnd1VhU0x5ZHZlRms3emVLbW52dHZHMk1pbl9CX3VBUEdPeGtTN2otZWo3cDI5QmQxQ0hFTl9sWGJWdkJrNVJvQQ?oc=5)
-
----
-
-### [بعد ثورة أدوية التخسيس.. هل نشهد ثورة جديدة لعلاج الصلع؟ - اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
-
-2026-12-26 <span class="news-indication-tag">الصلع</span>
-
-<span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [اخبار ليبيا](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1KWFVBZDcxSG1XdF9vcFAza09jaUFjdGpBS3RiRHBnLU5DQ0lESjdvM0RJc1E0VWpMOTV4dDlUSlV5REpHNzNKWmw1UHd6bU85WGVXWnNyNFBLZF8yX1U2VTZQODk?oc=5)
 
 ---
 
@@ -491,56 +541,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “الصلع” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
 
 المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE11NVZjVVM1b01RYUFGRS1vbG00dDV2TGlyVnlhTFhlNmZma1N6LXhkOTViM0E2TjJVcENHcFo2dGY0YWFweUE?oc=5)
-
----
-
-### [نتائج واعدة لنمو الشعر لدى 80% من الرجال.. حبوب يومية جديدة لعلاج تساقط الشعر - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5)
-
-2026-12-17 <span class="news-indication-tag">تساقط الشعر</span>
-
-<span class="news-basis">الصلة: “تساقط الشعر” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE9STkRRNnhHdy1pYmlKZHQxUHB2LVdFVl9Ea3F4QTh3QV9Qa0prOXdCdVE5Smduc1ZBM1NIdklrUzFJalpOUmc?oc=5)
-
----
-
-### [الممثلة المصرية نور الغندور تحلق شعرها بالكامل بسبب إصابتها بمرض الثعلبة](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zV19zOUZBcmhETGdKNlhzcmo3cjRNaWVkOFhCbUhPTS12bDFIWnp0MTR4SDFYVWxwQ2FLN2NvZzhHd0d0X2R5QUo1bmcxdGlGeHFHLVlEcTNKRWRlUXfSAWNBVV95cUxORUY0Q214STlaclZNZ0d0TXNzRWpRcWtlTkw4SnBTa0lSc19iMnhRS1B1NjY4WjZiRGxUc3l3cDNVMzJkellIbTlrM3V2ZGtQWFZYS1BEOXBIRjZqU0pnSXY1bkU?oc=5)
-
-2026-12-17 <span class="news-indication-tag">الثعلبة</span>
-
-<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [BBC](https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zV19zOUZBcmhETGdKNlhzcmo3cjRNaWVkOFhCbUhPTS12bDFIWnp0MTR4SDFYVWxwQ2FLN2NvZzhHd0d0X2R5QUo1bmcxdGlGeHFHLVlEcTNKRWRlUXfSAWNBVV95cUxORUY0Q214STlaclZNZ0d0TXNzRWpRcWtlTkw4SnBTa0lSc19iMnhRS1B1NjY4WjZiRGxUc3l3cDNVMzJkellIbTlrM3V2ZGtQWFZYS1BEOXBIRjZqU0pnSXY1bkU?oc=5)
-
----
-
-### [نجمات حلقن رؤوسهن لأسباب طبية ونفسية.. مروة عبد المنعم تواجه السرطان ونور الغندور تكشف معاناتها مع الثعلبة - مجلة سيدتي](https://news.google.com/rss/articles/CBMi0wNBVV95cUxQUG1CdEgtOWR0QnVuMVVBb0JuUXFuTUxTcnFPeTNKTVRQRDdTbnlBbk1JNURYR0dzMEFSLWpwNDN3d2d1dEVjVHpLWXJsU2JRZ0FyYkFKdFJLMG1COFY0eDZqSWxUMG8xQmoxZUp2NGtzcDc4bVVkTFdZSmR4eE01NVVCNEZNdDJQdzdjdjJ5UUVYVlBUQjVlTnZlVDNyWGVMWUo3SEtBUFYtOVBMc0psdmstSzJSLU1XbHlVX1lndTRIbkVmRzZHSWN2TjVHRGxpSGkwOXRWeVY4c3JqeUx1dHo5SDhKcjRjUzBFQTQzOTUzeXJWYnU5UTkyeDFLT09yemlyc3pDdzItb1VJaklhNmU2OGdtU3N1TlpFUFpaRll5RHFvbW83V0FyenNtTFdCMzIzblItWkN6UUdLZDE2Qm1YVmtqMHBLOVZPX19RUFlsdTIwTUI5NnVxd2VQdVk1d3JNM1JhVEF4Nm5kOUltd2VIS3dROFk2Q3ZhREN0WUNwdDFpR0FnRlQwV2p2UXh3dlFJSEN3WjZkNkVTdldiSkFNRGhoTjhJSGo3SE9YV3I5MU1nWkY0TVlndlliQmV0NmdaWi03Q1pBMGNiTVp1bENwOA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">الثعلبة</span>
-
-<span class="news-basis">الصلة: “الثعلبة” → داعي الاستعمال المتوقع «الثعلبة (alopecia)» (L5)</span>
-
-المصدر: [مجلة سيدتي](https://news.google.com/rss/articles/CBMi0wNBVV95cUxQUG1CdEgtOWR0QnVuMVVBb0JuUXFuTUxTcnFPeTNKTVRQRDdTbnlBbk1JNURYR0dzMEFSLWpwNDN3d2d1dEVjVHpLWXJsU2JRZ0FyYkFKdFJLMG1COFY0eDZqSWxUMG8xQmoxZUp2NGtzcDc4bVVkTFdZSmR4eE01NVVCNEZNdDJQdzdjdjJ5UUVYVlBUQjVlTnZlVDNyWGVMWUo3SEtBUFYtOVBMc0psdmstSzJSLU1XbHlVX1lndTRIbkVmRzZHSWN2TjVHRGxpSGkwOXRWeVY4c3JqeUx1dHo5SDhKcjRjUzBFQTQzOTUzeXJWYnU5UTkyeDFLT09yemlyc3pDdzItb1VJaklhNmU2OGdtU3N1TlpFUFpaRll5RHFvbW83V0FyenNtTFdCMzIzblItWkN6UUdLZDE2Qm1YVmtqMHBLOVZPX19RUFlsdTIwTUI5NnVxd2VQdVk1d3JNM1JhVEF4Nm5kOUltd2VIS3dROFk2Q3ZhREN0WUNwdDFpR0FnRlQwV2p2UXh3dlFJSEN3WjZkNkVTdldiSkFNRGhoTjhJSGo3SE9YV3I5MU1nWkY0TVlndlliQmV0NmdaWi03Q1pBMGNiTVp1bENwOA?oc=5)
-
----
-
-### [رئيس مجلس النواب يهنئ رئيسي مجلسي النواب والشورى بمملكة البحرين الشقيقة بمناسبة العيد الوطني للمملكة](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81cWVjbUNseGpiZmVBYmhDSjdBdUFVMDRsNkxRc2Nwc21aMlF1cGVrQVV6U29SWmlZSVNTZTlrWlhyRGhxdWhiMDBPLU1SRk9Y?oc=5)
-
-2026-12-16 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [https://www.sabanew.net/](https://news.google.com/rss/articles/CBMiUEFVX3lxTE81cWVjbUNseGpiZmVBYmhDSjdBdUFVMDRsNkxRc2Nwc21aMlF1cGVrQVV6U29SWmlZSVNTZTlrWlhyRGhxdWhiMDBPLU1SRk9Y?oc=5) · [الخلاصة نت](https://news.google.com/rss/articles/CBMiRkFVX3lxTFBQZXFSa0duQlhfd0VjaTdraTNpdFBneDV0clJ1aURUOWVmNFd4dHI0THRqSWhIbmxqb3pTU1hsYnhwNkpnUWc?oc=5)
-
----
-
-### [الأردن يؤكد تضامنه الكامل مع البحرين الشقيقة - وكالة عمان جو الاخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mYjBIUmRLcjMxbXJoUjZEY3RWdTJoM3JiZmo0Y0ZkSlJaMEV5OV85Vk9wdDhVNUFMbWVhd3JGSVd6THNwT0ZPV2pzNjYwNl82NUpTZg?oc=5)
-
-2026-12-16 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [وكالة عمان جو الاخبارية](https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mYjBIUmRLcjMxbXJoUjZEY3RWdTJoM3JiZmo0Y0ZkSlJaMEV5OV85Vk9wdDhVNUFMbWVhd3JGSVd6THNwT0ZPV2pzNjYwNl82NUpTZg?oc=5)
 
 ---
 
