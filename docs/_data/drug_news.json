@@ -3,7 +3,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/abacavir/",
@@ -256,12 +256,17 @@
     {
       "url": "/news/amikacin/",
       "title": "أخبار عن Amikacin",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/pneumonia/",
       "title": "أخبار عن الالتهاب الرئوي (pneumonia)",
       "count": 13
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "أخبار عن التيفود (typhoid fever)",
+      "count": 1
     }
   ],
   "/drugs/aminophylline/": [
@@ -391,7 +396,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/aprepitant/": [
@@ -434,12 +439,12 @@
     {
       "url": "/news/atorvastatin/",
       "title": "أخبار عن Atorvastatin",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/atosiban/": [
@@ -680,7 +685,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/budesonide/": [
@@ -723,7 +728,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/busulfan/",
@@ -735,7 +740,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/cabazitaxel/",
@@ -846,12 +851,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "أخبار عن Carfilzomib",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -1054,12 +1059,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "أخبار عن Cilastatin",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sinusitis/",
       "title": "أخبار عن التهاب الجيوب الأنفية (sinusitis)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/cimetidine/": [
@@ -1160,12 +1165,12 @@
     {
       "url": "/news/clofazimine/",
       "title": "أخبار عن Clofazimine",
-      "count": 29
+      "count": 28
     },
     {
       "url": "/news/malaria/",
       "title": "أخبار عن الملاريا (malaria)",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/leprosy/",
@@ -1245,12 +1250,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "أخبار عن Cobimetinib",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -1274,12 +1279,12 @@
     {
       "url": "/news/colistin/",
       "title": "أخبار عن Colistin",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sinusitis/",
       "title": "أخبار عن التهاب الجيوب الأنفية (sinusitis)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/cyclopentolate/": [
@@ -1342,7 +1347,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/daclatasvir/",
@@ -1410,7 +1415,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/darolutamide/",
@@ -1468,12 +1473,12 @@
     {
       "url": "/news/deferasirox/",
       "title": "أخبار عن Deferasirox",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/denosumab/": [
@@ -1666,7 +1671,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/dolutegravir/",
@@ -1702,7 +1707,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/doravirine/",
@@ -1813,7 +1818,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/efavirenz/",
@@ -1825,7 +1830,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/elbasvir/",
@@ -1847,7 +1852,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/eltrombopag/",
@@ -1864,7 +1869,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/elvitegravir/",
@@ -1905,7 +1910,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/entecavir/",
@@ -2130,12 +2135,12 @@
     {
       "url": "/news/famciclovir/",
       "title": "أخبار عن Famciclovir",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/chickenpox/",
       "title": "أخبار عن العنقز (chickenpox)",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/sequela-of-covid-19/",
@@ -2236,7 +2241,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/flutamide/",
@@ -2248,7 +2253,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/fluvastatin/",
@@ -2306,7 +2311,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/fulvestrant/",
@@ -2357,12 +2362,12 @@
     {
       "url": "/news/gemfibrozil/",
       "title": "أخبار عن Gemfibrozil",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -2408,7 +2413,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/glecaprevir/",
@@ -2505,12 +2510,12 @@
     {
       "url": "/news/grazoprevir/",
       "title": "أخبار عن Grazoprevir",
-      "count": 13
+      "count": 12
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
@@ -2689,7 +2694,7 @@
     {
       "url": "/news/imipenem/",
       "title": "أخبار عن Imipenem",
-      "count": 17
+      "count": 19
     },
     {
       "url": "/news/salmonellosis/",
@@ -2704,7 +2709,12 @@
     {
       "url": "/news/sinusitis/",
       "title": "أخبار عن التهاب الجيوب الأنفية (sinusitis)",
-      "count": 4
+      "count": 5
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "أخبار عن التيفود (typhoid fever)",
+      "count": 1
     }
   ],
   "/drugs/imipramine/": [
@@ -2835,12 +2845,12 @@
     {
       "url": "/news/ipilimumab/",
       "title": "أخبار عن Ipilimumab",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/ipratropium/": [
@@ -2984,7 +2994,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/ledipasvir/",
@@ -3755,7 +3765,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/oxaliplatin/": [
@@ -3803,12 +3813,12 @@
     {
       "url": "/news/paliperidone/",
       "title": "أخبار عن Paliperidone",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/papaverine/": [
@@ -3907,7 +3917,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/pibrentasvir/",
@@ -3987,7 +3997,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/pitavastatin/",
@@ -4033,7 +4043,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/prasugrel/": [
@@ -4062,12 +4072,12 @@
     {
       "url": "/news/pravastatin/",
       "title": "أخبار عن Pravastatin",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     }
   ],
   "/drugs/prednisolone/": [
@@ -4175,7 +4185,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/prucalopride/",
@@ -4199,12 +4209,12 @@
     {
       "url": "/news/quinidine/",
       "title": "أخبار عن Quinidine",
-      "count": 28
+      "count": 27
     },
     {
       "url": "/news/malaria/",
       "title": "أخبار عن الملاريا (malaria)",
-      "count": 28
+      "count": 27
     }
   ],
   "/drugs/raloxifene/": [
@@ -4223,7 +4233,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/raltegravir/",
@@ -4271,7 +4281,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/remdesivir/",
@@ -4305,7 +4315,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/rifampicin/",
@@ -4351,7 +4361,7 @@
     {
       "url": "/news/risperidone/",
       "title": "أخبار عن Risperidone",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/bipolar-disorder/",
@@ -4361,7 +4371,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/rivaroxaban/": [
@@ -4378,7 +4388,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/rheumatoid-arthritis/",
@@ -4417,7 +4427,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/ropivacaine/": [
@@ -4436,7 +4446,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/rosuvastatin/",
@@ -4458,7 +4468,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/roxadustat/": [
@@ -4528,7 +4538,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/selpercatinib/": [
@@ -4617,7 +4627,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/simeprevir/",
@@ -4639,7 +4649,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/simvastatin/",
@@ -4668,7 +4678,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/sofosbuvir/",
@@ -4726,12 +4736,12 @@
     {
       "url": "/news/sulpiride/",
       "title": "أخبار عن Sulpiride",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/sunitinib/": [
@@ -4779,7 +4789,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/telaprevir/",
@@ -4813,7 +4823,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/telbivudine/",
@@ -5117,7 +5127,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/trihexyphenidyl/": [
@@ -5255,6 +5265,16 @@
       "url": "/news/salmonellosis/",
       "title": "أخبار عن السالمونيلا (salmonellosis)",
       "count": 15
+    },
+    {
+      "url": "/news/vancomycin/",
+      "title": "أخبار عن Vancomycin",
+      "count": 1
+    },
+    {
+      "url": "/news/typhoid-fever/",
+      "title": "أخبار عن التيفود (typhoid fever)",
+      "count": 1
     }
   ],
   "/drugs/vandetanib/": [
@@ -5295,7 +5315,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/velpatasvir/",
@@ -5382,7 +5402,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/voxilaprevir/",
@@ -5428,7 +5448,7 @@
     {
       "url": "/news/hiv-infectious-disease/",
       "title": "أخبار عن فيروس نقص المناعة البشرية (hiv infectious disease)",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/zalcitabine/",
@@ -5457,12 +5477,12 @@
     {
       "url": "/news/zuclopenthixol/",
       "title": "أخبار عن Zuclopenthixol",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/schizophrenia/",
       "title": "أخبار عن الفصام (schizophrenia)",
-      "count": 7
+      "count": 6
     }
   ]
 }

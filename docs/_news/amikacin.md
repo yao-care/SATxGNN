@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Amikacin. 10 من دواعي الاستعمال المتوقعة."
 permalink: /news/amikacin/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Amikacin
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Amikacin؟">
-يوجد حاليًا <strong>13 خبرًا</strong> عن <strong>Amikacin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Amikacin</strong>، مع 10 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ last_modified_at: 2027-01-01
 <li>الحمى نظيرة التيفية (paratyphoid fever)</li>
 <li>تصلب الجلد المنتشر (diffuse scleroderma)</li>
 <li>التهاب القرنية والملتحمة النقطي الظهاري (punctate epithelial keratoconjunctivitis)</li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 التيفود</span></li>
 <li>التهاب لسان المزمار (epiglottitis)</li>
 <li>salmonellosis</li>
 <li>congenital analbuminemia</li>
@@ -42,7 +42,17 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (13)
+## أخبار ذات صلة (14)
+
+### [حمى التيفود – 9 ملايين إصابة و110 آلاف وفاة سنويًا - أقرأ 24](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdmdaaXNselBsbGZ0dlg3V1RWMlluRDBQcnBOX3Jzd1p2YTY0aFJZREk5Qk84aEtUU21KMWVuWk9YdnlyWGV6RjdoZF9ZOFkwVTE2T0E2Z0FvYU1QRjNVVTZjZWR2a2d4MWlhWUJ5ZGtpNnRWWmlhU2gzQ09hUVJmY016dXFqRUdUNHhDX0VDa0x4RFZvVkdDajdYZnBxSUFjRkF2UkQ2QkNsTWhKRnJGQ3owbVdUUnNxd1FyeTlkcW45OHdrdEJEYklCV3lkNXkyYUFvOXhiRDY1M3lZMzZabHJ6a0I0R3doN3IxVGtQVzRabnkyQXpNaEZnanF4a3c?oc=5)
+
+2027-01-02 <span class="news-indication-tag">التيفود</span>
+
+<span class="news-basis">الصلة: “التيفود” → داعي الاستعمال المتوقع «typhoid fever» (L5)</span>
+
+المصدر: [أقرأ 24](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdmdaaXNselBsbGZ0dlg3V1RWMlluRDBQcnBOX3Jzd1p2YTY0aFJZREk5Qk84aEtUU21KMWVuWk9YdnlyWGV6RjdoZF9ZOFkwVTE2T0E2Z0FvYU1QRjNVVTZjZWR2a2d4MWlhWUJ5ZGtpNnRWWmlhU2gzQ09hUVJmY016dXFqRUdUNHhDX0VDa0x4RFZvVkdDajdYZnBxSUFjRkF2UkQ2QkNsTWhKRnJGQ3owbVdUUnNxd1FyeTlkcW45OHdrdEJEYklCV3lkNXkyYUFvOXhiRDY1M3lZMzZabHJ6a0I0R3doN3IxVGtQVzRabnkyQXpNaEZnanF4a3c?oc=5)
+
+---
 
 ### [الفحوصات السريرية وحدها لا تكفي لتشخيص الالتهاب الرئوي لدى الأطفال - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
 

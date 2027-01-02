@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Clofazimine؟">
-يوجد حاليًا <strong>29 خبرًا</strong> عن <strong>Clofazimine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>28 خبرًا</strong> عن <strong>Clofazimine</strong>، مع 3 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/clofazimine/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (29)
+## أخبار ذات صلة (28)
 
 ### [بعد عودته من أنغولا بعد أربع سنوات، أصيب الشاب بمرض الملاريا الحاد، حيث وصلت مستويات الطفيليات إلى ما يقرب من 100000/مم³ من الدم.](https://news.google.com/rss/articles/CBMivgFBVV95cUxQTmRSbkN2ellWcGlpV1BHOTFhd01jQ0sxLW55cmpSN3UyWUVwb1BOYTEyb2Z0UXN4Y0dhcU8wbjlHbzc1MFY2QnNqWDZ0U3EwajZfeUdJOUhndm5ScVJjek5ON213ZEtyWG9BdjhrcjNqanIxYzQxX1dQbDUxUE5lRGw2WFZiTkZLMmZrQUwzV00wOFFEZ0w3UjVIeWRkdktRcTI4QnluaHlfSVdtajhha1ZhdjR6LTdIRFZ3OThn?oc=5)
 
@@ -314,16 +314,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “الملاريا” → داعي الاستعمال المتوقع «malaria» (L5)</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMitgRBVV95cUxNSDFKamctMmNVLUtuSXNTXzY4X21pdDltcng5N0ZYYjV3N3JaQ2VhOW80UkM1U093b1dwcUJRRmlPT25xT1Vwa0JsaGlPM0tjSGVsSExGYmNGV1V6VGhPWlVrRy1CRHhNVzhKUzRwV0g0aGZyOURLdmZUaGd6eUM0NVUyYUVNLTBvZHA5TEtvaUxmSXlabmM3bUMweWMzOURkOEVnamhIWDV2NkJRamRnM1FKVXo0SEV3c1RxUEVPQS1EdUNidkNuZkcySkZodEJkeVdCdzZvcUxFYUhLLTA5dzlOeHR6Nnl3YUdyc0dHZ0tXSC10T3Z0MEJ1bU80TlQ2enpPejFRQmhKR2NBN1YtaHRzQ0wxZGVnQkJHR3RMVTZWbFJYMUYyM0JBTGFIUHpXem1qZDRRd3dOU0RhVlluV2RvZkVJNTJ6eXdFQjRNM0VFQmJHOWhBT1c3NVVIMzN1Y1BfcXZSXzVYemk5V1dRUG1iTjZrVUFZRFhWQmlVaWRqOVlBRHBCLV9LZ2Z6ZWRxMnVmTXlMNjlZX2NIQkVJaDEtTTNaZXBMUGhTby1tMTFQa045S1dBVkNPbzBjNlVHVkFWcTduekpQYkRKc2xrWk9mNlBJZzRRaXhNYWY0bEI2Y3lhbVJBQk1tcEJFbGNzYy1hck1kSVZZeTZkOGRhR2JhamNVbjBMOW43SW5nRU9uQWkzY2VSR0czU0loTTNuZG9tQVhEeWVBTGVUbWRRRFZuaThPQdIBsARBVV95cUxOSGZyR1JDRGthOUY0TC1zX1BFc3VuMTg0ZWNIczE5Y2dJT3FUdENldnBKb3Q0Si0zM1dmZ0t0SVZ0VFZ2OVBvUnc4TUZOR2c0eUFaUWI0N3RpNlN2V0kxWGpQWko0dWFqd1V1UEd0ZzJkZXFBVjdpZXZidVJrV1lQLXRCOHlGbkdzSjljRmdUZk5mX1lXY2ZSVEcyRDR0YW52TEswTTNUYkZsT05ZUVhxSWxKTnExTW52T20zN0dfajVlTmt5ZXh0aXFuQTZYVFNYYVdRSTJtNlEwcHRheElUbGhjajNLcnBIVkUxRmE4TVMxa0dOLVd6MnFwZDlHX09ETjQzSDJIUm5zTDJTY1RhRHZtSGgtRDVoaGwwX0V3UnBKc1VaNGJua0U1V1RYdERUcDVmRXgxU1plZXVENkJVYVUzenRuNFQyc3VJR1hVRWdGcThzX2ZFSkRCOGJFTjZBcmZQMGFSZER6OXhLMnljTm5zaWxUQmJ4cDdhem9yS0t6N1FkZTlDVFJjbHoxMDJHYTdpZnNNTEpTN2c4MDh4emtsRWpoa05jTEhDNzJnOE9PTzVOczhOM3R2dEdzUWtON3d1bVoyWUNPUDU5RDI0MFctRkpSRlpNVlVOT3dTTUpIUEVhdkcxblJ3bWdLLWJxZU15aGNYZnNpVGItdkFYV3F4R2JCSURzR0lOVUZ0eTRtQ0t5T2VoeEdPbkE5WE53azFBTVpQaHFjci1fTFozUw?oc=5)
-
----
-
-### [مخاوف صحية في لحج ومطالبات عاجلة لمواجهة تفشي "الملاريا" - المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMbDBlRXhIaUsxZ1hxcGk0OFJHUkJMckNBTFR5TFFPbkNHdmdvNXdtOE1ZenBFaVI0dlVmZzRWMWM5eWxCU0xQN0hKOWlYMnc?oc=5)
-
-2026-12-03 <span class="news-indication-tag">الملاريا</span>
-
-<span class="news-basis">الصلة: “الملاريا” → داعي الاستعمال المتوقع «malaria» (L5)</span>
-
-المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMbDBlRXhIaUsxZ1hxcGk0OFJHUkJMckNBTFR5TFFPbkNHdmdvNXdtOE1ZenBFaVI0dlVmZzRWMWM5eWxCU0xQN0hKOWlYMnc?oc=5)
 
 ---
 

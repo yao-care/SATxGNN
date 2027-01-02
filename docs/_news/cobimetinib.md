@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Cobimetinib؟">
-يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Cobimetinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>9 خبرًا</strong> عن <strong>Cobimetinib</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/cobimetinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (10)
+## أخبار ذات صلة (9)
 
 ### [الدوري البولندي: مهاجم بولندي شُخّص بمرض التصلب الجانبي الضموري بعد إسقاطه مصباحاً يأمل في بناء منزل جديد](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOZC1uUzg1ZVVGSTRfUFdTcmhEZUdrODZLVTBmancyc1YtN3FCNlhkSTdWM1pja0pNMHQzMmc5aFp6aTlFV3l1WF90V2tNOHVOd29MQ0hrcw?oc=5)
 
@@ -130,16 +130,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “الميلانوما” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [annahar.com](https://news.google.com/rss/articles/CBMiqwNBVV95cUxOYWt6aFFCaGtlT0wzUVlTQk1vMXVscGtsQ1BpNEhUME1mcmFqcVNBNWJGN1BEcXBUaF81RnpMMndzMDU3TV9OdE5pVm9zMVVDN2xYWmZfdFdBTXJDZlVnX2g0cDFOSFV0TnVYZmlCLThvYnVkWUxpamZIQ05iRElRM2xfZ0N1SG9aYTZ1VERJbklET3BGd00tRXlBX2JLYjVCYjRoUHdTa1NUT0dNcVF3eWFHRVlhckVqSEVhdFBTdWN4V2FRUWl6Smx6cXlOVC16U0MxUDY1RXNjckZGSDlsZWg3dWVCRFNlNEVZZ0FGOTNLaEdnT2JjVk43andtcDNUTDdGbzNaT0F5ZHRqbVR4eFRBS2w0bWd1QS12eVJQZkliZ1F3V28zRnROVWtWekEyS1ZtanZrZ3czTjNRZllUVlVRRW83N1ZWT1ZtNVVTNVhINkxDNmEtdWQtb0ZOZ3dybEQyNG1IV0RQOTA0Tk5hdGlGbUVXNnZrZjVVS1ZfbG9RMFE2Z2hQN0hNUEFqLU9qSnc4cWxEbms3ck5MV2RGTDdrc1VKRUV4aUdZ?oc=5)
-
----
-
-### [سرطان الجلد الميلانيني - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMihgJBVV95cUxPR1MtOUY2N09RZXF0OGMwangxWFZjX1pzMHdtX3RNNWVld3VHcjVoX0NwM0hid0ZVZEJqTVZfcllHN29uN1EzaUxwX0Y4d20wWkxGSkR0SDlmT2xrbGJNTjltTGs2TE5YdUdZc3V4eEhEZmJGc1NqanB2QURNUUhGZXZOYnJNXzllTHJSVzRKZWpONUdreUJtbmctQ2p5R2J6dlFtRl9USDRjcnVBSXpQM0Y1VTJ2VG45cHhleTM3WGRGQnVoZGlvQmM1U0c1UjQ4MzVkYVNQWGVvbGZiTFdlTGxWNlJUN09EYzNfMW5vTXptOW55UjMzM3Z5XzZDT1RTSHFEMXp3?oc=5)
-
-2026-12-03 <span class="news-indication-tag">سرطان</span> <span class="news-indication-tag">سرطان الجلد الميلانيني</span>
-
-<span class="news-basis">الصلة: “سرطان الجلد الميلانيني” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMihgJBVV95cUxPR1MtOUY2N09RZXF0OGMwangxWFZjX1pzMHdtX3RNNWVld3VHcjVoX0NwM0hid0ZVZEJqTVZfcllHN29uN1EzaUxwX0Y4d20wWkxGSkR0SDlmT2xrbGJNTjltTGs2TE5YdUdZc3V4eEhEZmJGc1NqanB2QURNUUhGZXZOYnJNXzllTHJSVzRKZWpONUdreUJtbmctQ2p5R2J6dlFtRl9USDRjcnVBSXpQM0Y1VTJ2VG45cHhleTM3WGRGQnVoZGlvQmM1U0c1UjQ4MzVkYVNQWGVvbGZiTFdlTGxWNlJUN09EYzNfMW5vTXptOW55UjMzM3Z5XzZDT1RTSHFEMXp3?oc=5)
 
 ---
 

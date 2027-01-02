@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Sulpiride؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>Sulpiride</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>6 خبرًا</strong> عن <strong>Sulpiride</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/sulpiride/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (6)
 
 ### [باستخدام الحمض النووى ..علاج تجريبي لمرض الفصام يُظهر نتائج واعدة - اليوم السابع](https://news.google.com/rss/articles/CBMilwRBVV95cUxPNWplT091VWp0MTVvX1ZHcHVCZFo0M0w1bmdpaUxlUExXSFdlb09UV1lvRl81ajlKd09Nem1CMGFsSjRkMTlQRmIwdDNyRWI1cUl5WGxMb2YwelZDMmVSb3NPZHpTWGt5cVFTVXBsSmN2R2Z3R0FDbDU0SEZIdGFtdG5Ed0thekFMcW5YVFFNZmI5MmtLNm1NTlNVcldoODItZ2FkNHRzS1BqQ182V0g0T2VpU21icTV2Snd2eTlWam1tWXZtSUlKUFFhWWduT0xzc0hIRlRLU25ObVhhWVdvdWVJaFRzN2VheTBqSUJTM3Frc2NpTmNkR09TeDl6VGJ1aTVXZk00cmdwcW5ucGYxZzRPM2VId2tvbXVnN1RiRllGUGFVOXdaV2xNdFFFU0JBMlZ1cm4tWnJmOXVPQlVMRkZKNGtJSGg1dUFSOGJxZS1fdUh0V2F0V0pMNVpwLTZZSVIwWDljZFAySGNyckRSalhMWllzVjZLZ3VTSUJvOTFfOXpjOG5tWnBzRlQtalBRMU56aVNFd01kamE4Q2tDOWFFZEc4SHhUU1JJNDIydGFFaW84NDN5VHRXLUZDakpNaWlmRlJRSEhhSmgtelJHSFAxcVVLWjJGN0lacllNeVNwM1N5NWlvRDFkTXlkZjFvYzY0TUJzX3pmNTJMRkVxMDdmSDI0bFU2UlFiRzNEdGRWYVlrZFhN0gGSBEFVX3lxTE5nelF3RU9yQ2l2Z21IcHZ1amFmU2hVaTJSMDB3Njl1ekw2TE85U1NuMmFxWWd0dVBFRlowSGJrTnlTTnlLNGRiM0c4Z1ViUzQxTTlGdDdSY0JjQVZucW53V3FEclAtT204VWVDaHNXVXZTeUlaU05LeDJYYnpLMmhzTC02a2lIT3BUaGpYb0puUDFQMEhZaVBseWw4TlRwcjdxVXhxMjBYV2E2bU14ZHNYRGJBTU8tNGxaN09EeFVYOVZrd3BjVVZqbWlnTlZ5dXBlZm44dllqR3dIXzl1UkV6RGIyR1Z5a09fNkhhRk1DR0p4eGtDYlMyVjhTVnctbk1DczdoTlhqWU9lRno4eUpFb2hOMUdWTHRuVGhVVkpXa21GZ2ppdjhkVWZ1TndwTzdqYTVULTZLd3ZQNmE2VEd2U3NTdFY4czNGcTRBMy1OVXZLODNDZ01XZ2dCbkRtR0h3MmVwRmRkVmV0dTM2MUpSZGNET051R2x5TG5MOTB5a28tSjBZYmdaalpzdzZkS2t5dVdHSzB4RjRxZTEwbGl0TEhYS2FGOVZ5MHVrYzM3a1lOaVBqd21vZS1KYVFQOHZxajRtSnV3T29NMlNZeHpUUkdlTHE0a29seEVpNHpXa2FkaV9LRncySktJUXhLZms0WHQ5aUhiY0hpMFBEMGRablp3MnFPeHNZUDN5UUc5X3VB?oc=5)
 
@@ -100,16 +100,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “الفصام” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [alyaum](https://news.google.com/rss/articles/CBMi7ARBVV95cUxPUnRLdzV5NU4tRmthQ2tEV0NQQkttd1RnR09VNVFNQ25RazJxVEpoSFVxYWExWjd1VmJ0N00wNDVUc05iU1FoZVV1YXpIbXNmLUhGdVZYM2trY1AySmxUa0hETDJSdkFyaG9QMzNZS3ZDU2NRWkhXc3NKdXJsZHRRQmpWNGVacXkxYmhueVAwN3pNdVNUeDFUYnU3ZWg1ZDhTUnNEalVtcVg3azdraGFHRXhtaDdTNjF1ZmFJaTlCc01sbFpTeXkwQ2RNbWVuMzZQRTRHUEJJdm5IVE1wV01kM1k1eEpDeXM5aWRqakZjNzAwSGcwYXZFbm9OaHRIWk1OYTc2YnUyejBGcFA0REsxNmFmQ0xBUHlxVGhsOFNDT203dmxCbUF3cW9rc2Z6eVJVejFEVk81OVNxTTBodnRzQ3lOWkpZNUpMWXR3Um5nZ2xQMzRHT0d1UThURVhFQ0VuV1N1T0RRcWpvSjgxQ2dDa1FDREpsS0gtWFdnSWpLY1U1Q25mWG1ReEhrbjFwLVNBc0FVajZmdDJpZkNWTWRuRkVDa0RGdkplRlVocXdyWUpVVlR6Vlo3NUtEUWEwT3RLMElkT0I4d1dvSmRLdEZEb3RlTHpQNFBNNnBsM0xXV2djb1hoT3h6UlRmVDYwdXVaSzVtTHN5M201YUxtZWViM1B0WHliVGN6TkJ6bFdxYVlTc2VEMlVUUTQzWWFZa3FiMDFtT3ljVnRNVTY3ZE5yUGpndkVwbkpMVTZVeXdSYlVNYzVKdTVzUUo0SXBmUlNmSkFSZzBreWNYREFGOF95TUpYcGczeUpMMDdkeNIBU0FVX3lxTE9senVWRVl6MXY2VlA2M0pQMEpNR0J3b1A3Wl9jaENsSjVLMUQ1cXZMWlAtN21jd2toZnBwMGdIUGFKcWNhT2RhWHJmbzNNSnNBWkFr?oc=5)
-
----
-
-### [الفصام بحث مع المبعوث الصيني لشؤون الشرق الأوسط تطورات الأوضاع الإقليمية - جريدة الأنباء الكويتية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNDNGRDIyY1ZZRjh0Wjk2N3VYTTBPWkhsMEdRSEV4ZVBORkJQRWpjYi1NbDFVeXVfR1l1RlFNZjE5SU1jUjlKdQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">الفصام</span>
-
-<span class="news-basis">الصلة: “الفصام” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [جريدة الأنباء الكويتية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNDNGRDIyY1ZZRjh0Wjk2N3VYTTBPWkhsMEdRSEV4ZVBORkJQRWpjYi1NbDFVeXVfR1l1RlFNZjE5SU1jUjlKdQ?oc=5)
 
 ---
 

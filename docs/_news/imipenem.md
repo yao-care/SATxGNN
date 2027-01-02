@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Imipenem. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/imipenem/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Imipenem؟">
-يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>Imipenem</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Imipenem</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,7 @@ last_modified_at: 2027-01-01
 <li>salmonellosis</li>
 <li class="indication-matched">sinusitis<span class="indication-tag">📰 التهاب الجيوب الأنفية</span></li>
 <li>chronic rhinosinusitis</li>
-<li>typhoid fever</li>
+<li class="indication-matched">typhoid fever<span class="indication-tag">📰 التيفود</span></li>
 <li>chronic ethmoidal sinusitis</li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>eosinophilia-myalgia syndrome</li>
@@ -41,7 +41,17 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (17)
+## أخبار ذات صلة (19)
+
+### [حمى التيفود – 9 ملايين إصابة و110 آلاف وفاة سنويًا - أقرأ 24](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdmdaaXNselBsbGZ0dlg3V1RWMlluRDBQcnBOX3Jzd1p2YTY0aFJZREk5Qk84aEtUU21KMWVuWk9YdnlyWGV6RjdoZF9ZOFkwVTE2T0E2Z0FvYU1QRjNVVTZjZWR2a2d4MWlhWUJ5ZGtpNnRWWmlhU2gzQ09hUVJmY016dXFqRUdUNHhDX0VDa0x4RFZvVkdDajdYZnBxSUFjRkF2UkQ2QkNsTWhKRnJGQ3owbVdUUnNxd1FyeTlkcW45OHdrdEJEYklCV3lkNXkyYUFvOXhiRDY1M3lZMzZabHJ6a0I0R3doN3IxVGtQVzRabnkyQXpNaEZnanF4a3c?oc=5)
+
+2027-01-02 <span class="news-indication-tag">التيفود</span>
+
+<span class="news-basis">الصلة: “التيفود” → داعي الاستعمال المتوقع «typhoid fever» (L5)</span>
+
+المصدر: [أقرأ 24](https://news.google.com/rss/articles/CBMi_wFBVV95cUxQdmdaaXNselBsbGZ0dlg3V1RWMlluRDBQcnBOX3Jzd1p2YTY0aFJZREk5Qk84aEtUU21KMWVuWk9YdnlyWGV6RjdoZF9ZOFkwVTE2T0E2Z0FvYU1QRjNVVTZjZWR2a2d4MWlhWUJ5ZGtpNnRWWmlhU2gzQ09hUVJmY016dXFqRUdUNHhDX0VDa0x4RFZvVkdDajdYZnBxSUFjRkF2UkQ2QkNsTWhKRnJGQ3owbVdUUnNxd1FyeTlkcW45OHdrdEJEYklCV3lkNXkyYUFvOXhiRDY1M3lZMzZabHJ6a0I0R3doN3IxVGtQVzRabnkyQXpNaEZnanF4a3c?oc=5)
+
+---
 
 ### [الفحوصات السريرية وحدها لا تكفي لتشخيص الالتهاب الرئوي لدى الأطفال - الشرق الأوسط](https://news.google.com/rss/articles/CBMitgRBVV95cUxOc0hnVkcwaWpwajhiTS1EN2xINHhBZHE5WHowcXhUN0JiRzhaLUg5eDJPa0kyM2ZTRkFENElyNGtkN1YtenZHYXZ4bVBpSWw0T0hrTHBtbFpfZVY4ZzRtTVpGUk02eHNpWGpuaG5UOFVldDVJT2JzMEEzUzRZR0xJcnpUbTZOMF9rZkVGbER6d0pHWTJwV3JJY2tTaUNCajFCNTNBSzNHYWhFYWY1SExzbDY4YkUyV3lPUk8wV2lzVENGaXlrZTlEeVlCMmk0NlBQNFAzUW05eEp3bVV6bWRaQm50SGx5b1dmTm1FZlNuRTJkOHVSVTVjM3RiRDNfMUY5eVhhZk05SjZldTVSdmdfak5oVjBvck5nOW9CVVotdWs0UU1FWTktbDIySjBhU2Zsc0p5VXBQcXpSOVRlZVJMT1RIcVptbUFkNHhzbFJnbktpaE1xX2Ryem10Y1hEdHR4czlZdm1LeTZJU3l0LWV4TGF0Q09WLVRILVBzVEpVcUx1dmYxQlpQdENIWEpTVzlFR0pMcGpaZnFubEZNYXNKRG9hWXpWSVd4MlZkWC1HcFVYNTI1eG5GNi1aZW53M2d1V0hncTdXMVlwLWgxMENaSDZfY0JLOVpOUjFvdndyeEV0WXRoejJTWWxoOV9GLUZYQ0VUaGFkdldZZXlHVTNVc2Q4S3NCVDJ4aTB6Zl9fdUdRVG16ZTBoRnprYThsUFVHRVJ4Q2FSLVREamF5ek5EQWh0NF92Zw?oc=5)
 
@@ -80,6 +90,16 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “التهاب الجيوب الأنفية” → داعي الاستعمال المتوقع «sinusitis» (L5)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVG4tSUIzdUlLZEQ2NEVkUnFZNHVkdjdVY25TNUlCR0ItdDM3UmZweXE1SDFBYi1MTkhRZG45YXhFNktPT24xdE1icU9KcloyNnJzYVctdS15c3lJaWhNYWZWeF9UNUlIcVhDZFpuWGtSdmFhQW5SVkpBVEwybllrUGNieWFUNWsyZE1jTUUzaXFfaTRXeHc?oc=5)
+
+---
+
+### [خراج مداري ناتج عن مضاعفات التهاب الجيوب الأنفية.](https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZcmdYdFJ0Mmk2VVBiQVQ3UURjRERJS0lETkVFNTBrbU0tWEZPWmlvYmN2QTd0SzhmZkU0eDk3YXdmcmxnYUZqNmV5Tnl2YVBiUzBIWjJsWXhkeWZ6Y0xxa05RLWVJOGhwemt1T2w2bw?oc=5)
+
+2026-12-29 <span class="news-indication-tag">التهاب الجيوب الأنفية</span>
+
+<span class="news-basis">الصلة: “التهاب الجيوب الأنفية” → داعي الاستعمال المتوقع «sinusitis» (L5)</span>
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZcmdYdFJ0Mmk2VVBiQVQ3UURjRERJS0lETkVFNTBrbU0tWEZPWmlvYmN2QTd0SzhmZkU0eDk3YXdmcmxnYUZqNmV5Tnl2YVBiUzBIWjJsWXhkeWZ6Y0xxa05RLWVJOGhwemt1T2w2bw?oc=5)
 
 ---
 

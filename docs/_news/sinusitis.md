@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن التهاب الجيوب الأنفية (sinusitis)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن التهاب الجيوب الأنفية (sinusitis). 4 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن التهاب الجيوب الأنفية (sinusitis). 5 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن التهاب الجيوب الأنفية (sinusitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ التهاب الجيوب الأنفية (sinusitis)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>التهاب الجيوب الأنفية (sinusitis)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>التهاب الجيوب الأنفية (sinusitis)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -32,13 +32,21 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
 
 ### [خراج مداري ناتج عن التهاب الجيوب الأنفية: صبي يبلغ من العمر 14 عامًا يخضع لعملية جراحية طارئة.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVG4tSUIzdUlLZEQ2NEVkUnFZNHVkdjdVY25TNUlCR0ItdDM3UmZweXE1SDFBYi1MTkhRZG45YXhFNktPT24xdE1icU9KcloyNnJzYVctdS15c3lJaWhNYWZWeF9UNUlIcVhDZFpuWGtSdmFhQW5SVkpBVEwybllrUGNieWFUNWsyZE1jTUUzaXFfaTRXeHc?oc=5)
 
 2026-12-30
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOVG4tSUIzdUlLZEQ2NEVkUnFZNHVkdjdVY25TNUlCR0ItdDM3UmZweXE1SDFBYi1MTkhRZG45YXhFNktPT24xdE1icU9KcloyNnJzYVctdS15c3lJaWhNYWZWeF9UNUlIcVhDZFpuWGtSdmFhQW5SVkpBVEwybllrUGNieWFUNWsyZE1jTUUzaXFfaTRXeHc?oc=5)
+
+---
+
+### [خراج مداري ناتج عن مضاعفات التهاب الجيوب الأنفية.](https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZcmdYdFJ0Mmk2VVBiQVQ3UURjRERJS0lETkVFNTBrbU0tWEZPWmlvYmN2QTd0SzhmZkU0eDk3YXdmcmxnYUZqNmV5Tnl2YVBiUzBIWjJsWXhkeWZ6Y0xxa05RLWVJOGhwemt1T2w2bw?oc=5)
+
+2026-12-29
+
+المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTE1ZcmdYdFJ0Mmk2VVBiQVQ3UURjRERJS0lETkVFNTBrbU0tWEZPWmlvYmN2QTd0SzhmZkU0eDk3YXdmcmxnYUZqNmV5Tnl2YVBiUzBIWjJsWXhkeWZ6Y0xxa05RLWVJOGhwemt1T2w2bw?oc=5)
 
 ---
 

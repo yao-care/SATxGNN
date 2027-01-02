@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Risperidone؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Risperidone</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Risperidone</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/risperidone/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (14)
 
 ### ["اضطراب ثنائي القطب" دورة تدريبية لمستفيدي جمعية كيان للأيتام - صحيفة الشمال الإلكترونية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ydHR0aFhib0lYbmFESTUyQld6dk5jaXZENld1NFMtTXo5YmpjTUFzWC16cnVjbFpzejdlMkF1YU9BOExVWXotZw?oc=5)
 
@@ -175,16 +175,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “اضطراب ثنائي القطب” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [المشهد اليمني](https://news.google.com/rss/articles/CBMiT0FVX3lxTE5rdXI0a3BxRzJxYlFheWRRdDZrZzg3ZHpCdkJ1WlRwVzlsLWNoOHRCR3lTWG9fR1dGSVBOZGhmaU9ZLU5lS0NtX3VVS01XQUk?oc=5)
-
----
-
-### [الفصام بحث مع المبعوث الصيني لشؤون الشرق الأوسط تطورات الأوضاع الإقليمية - جريدة الأنباء الكويتية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNDNGRDIyY1ZZRjh0Wjk2N3VYTTBPWkhsMEdRSEV4ZVBORkJQRWpjYi1NbDFVeXVfR1l1RlFNZjE5SU1jUjlKdQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">الفصام</span>
-
-<span class="news-basis">الصلة: “الفصام” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [جريدة الأنباء الكويتية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNDNGRDIyY1ZZRjh0Wjk2N3VYTTBPWkhsMEdRSEV4ZVBORkJQRWpjYi1NbDFVeXVfR1l1RlFNZjE5SU1jUjlKdQ?oc=5)
 
 ---
 
