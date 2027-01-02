@@ -74,6 +74,16 @@ last_modified_at: 2027-01-02
 
 ---
 
+### [«داء الملوك» يعود للانتشار... ما أعراضه ومحفزاته؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">داء الملوك</span>
+
+<span class="news-basis">الصلة: “داء الملوك” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
+
+---
+
 ### [حصاد 2026.. هل اقترب الطب من تغيير مستقبل سكري الأطفال؟ - صحيفة مكة](https://news.google.com/rss/articles/CBMiVkFVX3lxTE9QeWZCTXpySC1kQnFySlNMLUhDbnRidnkwZXZlemNaMjM5dGt6aFJhNGplOW00Q0ZuLS0wVmE5OWpGeXFKdmlNNjNIdWtoRGZfR3hCX3ZB0gFaQVVfeXFMUEVkcGQ3YWVXS0RmTGVpUWVWVllTdXQtRE9OYzdhSVMtM0U4VWpiNEpOQjlYV1J2bUs4TlpkYmFVeTNqeEFZQjNrcGVNd1FqMTExcTlxMFEtaDBn?oc=5)
 
 2026-12-31 <span class="news-indication-tag">سكري الأطفال</span>
@@ -321,16 +331,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
 
 المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTFBrMktPYzd2emZtZWtURXJtbm1PVHRpQS15YUl6THU3NGZaaGY2Wmo2bFFXZFhRbzRTYTBURWNkSndJQzdQ?oc=5)
-
----
-
-### [«داء الملوك» يعود للانتشار... ما أعراضه ومحفزاته؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">داء الملوك</span>
-
-<span class="news-basis">الصلة: “داء الملوك” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
 
 ---
 

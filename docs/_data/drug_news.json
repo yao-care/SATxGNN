@@ -231,7 +231,7 @@
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
+      "title": "أخبار عن داء الملوك (gout)",
       "count": 15
     }
   ],
@@ -285,17 +285,17 @@
     {
       "url": "/news/amiodarone/",
       "title": "أخبار عن Amiodarone",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
+      "title": "أخبار عن داء الملوك (gout)",
       "count": 15
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/amlodipine/": [
@@ -426,7 +426,7 @@
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
+      "title": "أخبار عن داء الملوك (gout)",
       "count": 15
     }
   ],
@@ -528,7 +528,7 @@
     {
       "url": "/news/baricitinib/",
       "title": "أخبار عن Baricitinib",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/arthritis/",
@@ -538,7 +538,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/bendamustine/": [
@@ -549,7 +549,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -651,17 +651,17 @@
     {
       "url": "/news/bosentan/",
       "title": "أخبار عن Bosentan",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
+      "title": "أخبار عن داء الملوك (gout)",
       "count": 15
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/bromazepam/": [
@@ -740,12 +740,12 @@
     {
       "url": "/news/cabazitaxel/",
       "title": "أخبار عن Cabazitaxel",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -838,7 +838,7 @@
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
+      "title": "أخبار عن داء الملوك (gout)",
       "count": 15
     }
   ],
@@ -846,12 +846,12 @@
     {
       "url": "/news/carfilzomib/",
       "title": "أخبار عن Carfilzomib",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/plasma-cell-myeloma/",
@@ -887,21 +887,21 @@
     {
       "url": "/news/cefoperazone/",
       "title": "أخبار عن Cefoperazone",
-      "count": 22
+      "count": 21
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
+      "title": "أخبار عن داء الملوك (gout)",
       "count": 15
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
     },
     {
       "url": "/news/meningococcal-infection/",
       "title": "أخبار عن التهاب السحايا بالمكورات السحائية (meningococcal infection)",
+      "count": 3
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 3
     }
   ],
@@ -909,7 +909,7 @@
     {
       "url": "/news/cefpodoxime/",
       "title": "أخبار عن Cefpodoxime",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/osteoarthritis/",
@@ -919,7 +919,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/cefprozil/": [
@@ -959,7 +959,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -979,7 +979,7 @@
     {
       "url": "/news/chloroquine/",
       "title": "أخبار عن Chloroquine",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/arthritis/",
@@ -989,7 +989,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/chlorthalidone/": [
@@ -1013,12 +1013,12 @@
     {
       "url": "/news/chlorzoxazone/",
       "title": "أخبار عن Chlorzoxazone",
-      "count": 42
+      "count": 41
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/ciclesonide/": [
@@ -1199,7 +1199,7 @@
     {
       "url": "/news/clopidogrel/",
       "title": "أخبار عن Clopidogrel",
-      "count": 49
+      "count": 48
     },
     {
       "url": "/news/osteoarthritis/",
@@ -1209,7 +1209,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/clotrimazole/": [
@@ -1245,12 +1245,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "أخبار عن Cobimetinib",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/amyotrophic-lateral-sclerosis/",
@@ -1266,7 +1266,7 @@
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
+      "title": "أخبار عن داء الملوك (gout)",
       "count": 15
     }
   ],
@@ -1298,7 +1298,7 @@
     {
       "url": "/news/cyclosporine/",
       "title": "أخبار عن Cyclosporine",
-      "count": 23
+      "count": 22
     },
     {
       "url": "/news/dry-eye-syndrome/",
@@ -1313,7 +1313,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/brain-aneurysm/",
@@ -1329,7 +1329,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -1388,11 +1388,11 @@
     {
       "url": "/news/daptomycin/",
       "title": "أخبار عن Daptomycin",
-      "count": 26
+      "count": 25
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
+      "title": "أخبار عن داء الملوك (gout)",
       "count": 15
     },
     {
@@ -1403,7 +1403,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/darolutamide/": [
@@ -1443,7 +1443,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -1455,7 +1455,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -1531,12 +1531,12 @@
     {
       "url": "/news/dexketoprofen/",
       "title": "أخبار عن Dexketoprofen",
-      "count": 44
+      "count": 43
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/fibromyalgia/",
@@ -1560,12 +1560,12 @@
     {
       "url": "/news/diatrizoate/",
       "title": "أخبار عن Diatrizoate",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/diazepam/": [
@@ -1584,7 +1584,7 @@
     {
       "url": "/news/diclofenac/",
       "title": "أخبار عن Diclofenac",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/arthritis/",
@@ -1594,7 +1594,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/dienogest/": [
@@ -1658,7 +1658,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -1775,7 +1775,7 @@
     {
       "url": "/news/droperidol/",
       "title": "أخبار عن Droperidol",
-      "count": 18
+      "count": 17
     }
   ],
   "/drugs/duloxetine/": [
@@ -1956,7 +1956,7 @@
     {
       "url": "/news/erdafitinib/",
       "title": "أخبار عن Erdafitinib",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/amenorrhea/",
@@ -1964,13 +1964,13 @@
       "count": 12
     },
     {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
-    },
-    {
       "url": "/news/amyotrophic-lateral-sclerosis/",
       "title": "أخبار عن التصلب الجانبي الضموري (amyotrophic lateral sclerosis)",
+      "count": 3
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 3
     }
   ],
@@ -2100,7 +2100,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -2219,12 +2219,12 @@
     {
       "url": "/news/flucloxacillin/",
       "title": "أخبار عن Flucloxacillin",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/leprosy/",
@@ -2277,12 +2277,12 @@
     {
       "url": "/news/foscarnet/",
       "title": "أخبار عن Foscarnet",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -2311,16 +2311,16 @@
     {
       "url": "/news/fulvestrant/",
       "title": "أخبار عن Fulvestrant",
-      "count": 8
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "أخبار عن حب الشباب (acne)",
+      "count": 3
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 3
     }
   ],
@@ -2328,12 +2328,12 @@
     {
       "url": "/news/gadodiamide/",
       "title": "أخبار عن Gadodiamide",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/galantamine/": [
@@ -2357,7 +2357,7 @@
     {
       "url": "/news/gemfibrozil/",
       "title": "أخبار عن Gemfibrozil",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/hiv-infectious-disease/",
@@ -2367,7 +2367,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/gilteritinib/": [
@@ -2624,13 +2624,13 @@
       "count": 31
     },
     {
-      "url": "/news/type-1-diabetes-mellitus/",
-      "title": "أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)",
+      "url": "/news/gout/",
+      "title": "أخبار عن داء الملوك (gout)",
       "count": 15
     },
     {
-      "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
+      "url": "/news/type-1-diabetes-mellitus/",
+      "title": "أخبار عن السكري من النوع الأول (type 1 diabetes mellitus)",
       "count": 15
     },
     {
@@ -2643,7 +2643,7 @@
     {
       "url": "/news/ibuprofen/",
       "title": "أخبار عن Ibuprofen",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/arthritis/",
@@ -2653,7 +2653,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/iloprost/": [
@@ -2762,7 +2762,7 @@
     {
       "url": "/news/iodixanol/",
       "title": "أخبار عن Iodixanol",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/osteoarthritis/",
@@ -2772,7 +2772,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/iohexol/": [
@@ -2806,7 +2806,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/ioversol/": [
@@ -2828,19 +2828,19 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/ipilimumab/": [
     {
       "url": "/news/ipilimumab/",
       "title": "أخبار عن Ipilimumab",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/melanoma/",
       "title": "أخبار عن الميلانوما (melanoma)",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/ipratropium/": [
@@ -2964,7 +2964,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -3006,7 +3006,7 @@
     {
       "url": "/news/leflunomide/",
       "title": "أخبار عن Leflunomide",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/arthritis/",
@@ -3016,7 +3016,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/lenalidomide/": [
@@ -3027,7 +3027,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -3049,7 +3049,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -3168,7 +3168,7 @@
     {
       "url": "/news/loxoprofen/",
       "title": "أخبار عن Loxoprofen",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/arthritis/",
@@ -3178,7 +3178,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/lynestrenol/": [
@@ -3231,7 +3231,7 @@
     {
       "url": "/news/meclizine/",
       "title": "أخبار عن Meclizine",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/mepolizumab/": [
@@ -3267,7 +3267,7 @@
     {
       "url": "/news/mesalazine/",
       "title": "أخبار عن Mesalazine",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/osteoarthritis/",
@@ -3277,7 +3277,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/metformin/": [
@@ -3301,7 +3301,7 @@
     {
       "url": "/news/methadone/",
       "title": "أخبار عن Methadone",
-      "count": 8
+      "count": 7
     }
   ],
   "/drugs/methenamine/": [
@@ -3336,7 +3336,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -3518,7 +3518,7 @@
     {
       "url": "/news/naproxen/",
       "title": "أخبار عن Naproxen",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/arthritis/",
@@ -3528,7 +3528,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/natalizumab/": [
@@ -3634,17 +3634,17 @@
     {
       "url": "/news/nitrofurantoin/",
       "title": "أخبار عن Nitrofurantoin",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
+      "title": "أخبار عن داء الملوك (gout)",
       "count": 15
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -3766,7 +3766,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -3786,12 +3786,12 @@
     {
       "url": "/news/palbociclib/",
       "title": "أخبار عن Palbociclib",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/hyperthyroidism/",
@@ -3865,7 +3865,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -3958,12 +3958,12 @@
     {
       "url": "/news/piperacillin/",
       "title": "أخبار عن Piperacillin",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -4045,12 +4045,12 @@
     {
       "url": "/news/prasugrel/",
       "title": "أخبار عن Prasugrel",
-      "count": 43
+      "count": 42
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/leprosy/",
@@ -4251,7 +4251,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -4287,7 +4287,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     },
     {
@@ -4310,16 +4310,16 @@
     {
       "url": "/news/rifampicin/",
       "title": "أخبار عن Rifampicin",
-      "count": 8
-    },
-    {
-      "url": "/news/rheumatoid-arthritis/",
-      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 7
     },
     {
       "url": "/news/acne/",
       "title": "أخبار عن حب الشباب (acne)",
+      "count": 3
+    },
+    {
+      "url": "/news/rheumatoid-arthritis/",
+      "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
       "count": 3
     }
   ],
@@ -4368,11 +4368,11 @@
     {
       "url": "/news/rivaroxaban/",
       "title": "أخبار عن Rivaroxaban",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/gout/",
-      "title": "أخبار عن النقرس (gout)",
+      "title": "أخبار عن داء الملوك (gout)",
       "count": 15
     },
     {
@@ -4383,7 +4383,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/rivastigmine/": [
@@ -4489,12 +4489,12 @@
     {
       "url": "/news/sacubitril/",
       "title": "أخبار عن Sacubitril",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/diabetic-nephropathy/",
@@ -4511,7 +4511,7 @@
     {
       "url": "/news/salbutamol/",
       "title": "أخبار عن Salbutamol",
-      "count": 24
+      "count": 23
     },
     {
       "url": "/news/asthma/",
@@ -4605,12 +4605,12 @@
     {
       "url": "/news/silibinin/",
       "title": "أخبار عن Silibinin",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/simeprevir/": [
@@ -4656,12 +4656,12 @@
     {
       "url": "/news/siponimod/",
       "title": "أخبار عن Siponimod",
-      "count": 42
+      "count": 41
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/sofosbuvir/": [
@@ -5008,7 +5008,7 @@
     {
       "url": "/news/tocilizumab/",
       "title": "أخبار عن Tocilizumab",
-      "count": 15
+      "count": 14
     },
     {
       "url": "/news/arthritis/",
@@ -5018,7 +5018,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/vertebral-disease/",
@@ -5196,7 +5196,7 @@
     {
       "url": "/news/upadacitinib/",
       "title": "أخبار عن Upadacitinib",
-      "count": 12
+      "count": 11
     },
     {
       "url": "/news/arthritis/",
@@ -5206,7 +5206,7 @@
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/urofollitropin/": [
@@ -5362,7 +5362,7 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "أخبار عن أورام (cancer)",
+      "title": "أخبار عن سرطان (cancer)",
       "count": 50
     }
   ],
@@ -5404,12 +5404,12 @@
     {
       "url": "/news/warfarin/",
       "title": "أخبار عن Warfarin",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/rheumatoid-arthritis/",
       "title": "أخبار عن الروماتويد (rheumatoid arthritis)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/xylometazoline/": [

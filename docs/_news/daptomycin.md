@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Daptomycin. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/daptomycin/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Daptomycin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Daptomycin؟">
-يوجد حاليًا <strong>26 خبرًا</strong> عن <strong>Daptomycin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>25 خبرًا</strong> عن <strong>Daptomycin</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/daptomycin/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (26)
+## أخبار ذات صلة (25)
+
+### [«داء الملوك» يعود للانتشار... ما أعراضه ومحفزاته؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">داء الملوك</span>
+
+<span class="news-basis">الصلة: “داء الملوك” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
+
+المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
+
+---
 
 ### [ظن الرجل أن مرض النقرس قد عاوده، لكنه صُدم عندما اكتشف أنه مصاب بسرطان الدم (اللوكيميا).](https://news.google.com/rss/articles/CBMinwFBVV95cUxQQmxSU2NTU280bHpnUVFRa2lxQ2o0bnhIWXdBVDUzeC1Xc2E5eDZ2c3VhYldMQWd6NVAzdW80ODliVE8zRHdaS0o1NG9oem0ybHVGT1IxX2pGNmR4SlREY2xBa1VXOHNld3BxYjZRNjVNZGFobjFjeFJUWWZTZW5xYVNLVDhTcU9fS0lXMnN4T19pY0d3T0ZFeDFsN1l5TzQ?oc=5)
 
@@ -263,16 +273,6 @@ last_modified_at: 2026-12-30
 
 ---
 
-### [«داء الملوك» يعود للانتشار... ما أعراضه ومحفزاته؟ - الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">داء الملوك</span>
-
-<span class="news-basis">الصلة: “داء الملوك” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
-
-المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMimgNBVV95cUxQWHFfQVJxOFVuemhDbmVkdkNlTGVTNlpuSlpQMDZLaFladDE1YklZb0ZBZkoyb19DN1hZZFhRR1N6YXZJdWdaUEhxQ0VydzJ5cmtQN09YanNNUzRzVnNFSmxRQl90bWJTcjJzTnpiRjJBdk1ORmg4Y3pQaC05M0dkb3BldUN0MnJDaXM1Z0tCWWlfZ2ZlWFZSWkhBWlJ0TTA2U3NJdmI1dFhmWDJ3ZFlQVnhIZkR1Ri1EdUR5N3ZsbXNHU2VybjZzZ01WaS1VcUhBOFZabW1MVHVvcFdmQ2FVSXpwOTUzQ09yTklza0FkRWxrUkJod3o2TWl6eDhnaXlGdkxkaDZaMzNwRlFYek1Vd09kd1FpeFJVbzZCYmRBYldTTElkQnhPYzA5bjBkOWprWTNGZTZGZDZpOXpvRnRMTE5ZZGlfNWo2d1FRdjlWOHVzMmNVSkFXSmRfVElFMG05RHBzRENFWVBfczEzYnV5NVNYWnZmcVFyRWpQOEFCZ0FLRjhNenFEaGRRNC1qQkRZYnZKLWdXNjVVdw?oc=5)
-
----
-
 ### [تحذير طبي: الفواكه والتمر والعسل قد تحفز النقرس… - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBIUzBpV3ZmNXNvcjBuYmtLQXpPNW5lanJvTkxoS2JoSld4ZmxuRFAxSWZvSkQzUzFfNmJOUVZjN1JCaElPOENJc1QxejRSLWQ3RGxj?oc=5)
 
 2026-12-08 <span class="news-indication-tag">النقرس</span>
@@ -290,16 +290,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “النقرس” → داعي الاستعمال المتوقع «النقرس (gout)» (L5)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQcWZiR1N3ZXVWRWtyVVFJbGhMbG1IcThnX3hVLVhtVDBxblVrVkU0aEc3NDFqcmc1R0xaS1pkSUtCQmlPX1I0Z0hYSHFkZTJLYjBaNnlQalg0UjdZcnY2TjlaclhpeUdsX0JBOGFmekY5YUlMOXFFcjZweDhfLXFVWFJxakxtZjRQY1hYdS1mWTRYQXdI?oc=5)
-
----
-
-### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">الروماتويد</span>
-
-<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
-
-المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Palbociclib. 4 من دواعي الاستعمال المتوقعة."
 permalink: /news/palbociclib/
-last_modified_at: 2026-12-26
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Palbociclib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Palbociclib؟">
-يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>Palbociclib</strong>، مع 4 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>Palbociclib</strong>، مع 4 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ last_modified_at: 2026-12-26
 <p><a href="{{ '/drugs/palbociclib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (5)
+## أخبار ذات صلة (4)
 
 ### [التهاب الروماتويد - بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaTRqQUdWcnU3MGpGQmUwTmVtUDhOX1ZqTnhYd3FxUFEzSGxpQ29zMUdIT3ZmVURFWlBaV1NkS0lNNWZVcURtekI4Mjk3MzJOUExYekdxTVBCdnZWUS1jZjA5ZXJSNG9nNzN4X0RyQ1lxZFZzYnhwb1FPWkJkUXhvM1ZrcHV2Y1FWWnVhZ2R2MnRQZHlfdS1vcnplLTNZRXRocDZrNE5GUFJYMmpnUTdiWm5Yek0zSnRxVTJNcEJ4RTV3djhETWVxT0JfRUZsTldUWF9wM05kUXlFNUJIZGVjV210akM?oc=5)
 
@@ -75,16 +75,6 @@ last_modified_at: 2026-12-26
 <span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
 
 المصدر: [Masrawy](https://news.google.com/rss/articles/CBMi4ANBVV95cUxOMjVsUjhMczloeFBBZWV4dV85UGlOU3JEUEtIOW9FZHpvb2J4dDZocXl2aXI0QmZ0UVRLRllyVk9kNkJGVHZtMDNsU0g0SFphY2FDTDFhQ0M0MktFTG9oeF8tOUdnUG1ucTlnT2Fvcm1JNUtBRlRlYlVjci10ZUd6M18yc2RyLVNCcXNFWTRxaHhHandRS3ZvWWZqYTFIN1FqRmJTX3RRcmVWM0wtenpsN1R6U1h4Q1JNOWlYc213OThZaUlxbTlBeE1EX25BZVJHaDRoc1hCM0VDNWlFdW1GMnFJckNTMW5VYzRyaDRlQnQ5bS1NaFR5Vmw1MEk2Y19sbjJvcVN1YUpNTWlEQ042bkJsNkVNQWU1RVRRWTNEenVmVFRLNllqTndlcEVRb0phV1BJdVBkUnBWbnFjdVR5eXNnYnJiU1J5QTdhZXJFTlppbHFYcEFUOGNRWGE2OTAyNXBXemRPeHFleTlnaUtoQ2sza1NmcU9oQldZMEN1RjdoR1BGbkw1a1lIY2o4UTRrM1JKY0Q4S2Qxb3BCNHcwcW13OEVPR29kRkNNaXA5ZFNUcUxHSlFoR0VIc3Y1MzBzMlNJOGRtWVhMOHRPUVRhZ0tRVGctSmZGb2czZnBaZ0nSAeYDQVVfeXFMT0JoNHg5Wl9mWG0yODNFcVZqcWRQR0toRGI1UUpDRjZoblUwYWlDcDV6NFlkMVZLLU93bFp2X3hCT01DOEExaGJLSjNvNklwV1VobmVqYVhmM1pzNXRIdVpFaDZrWGNkMHVBTUxNX0pyZlA4ZVVYdWhrdEctSzVwNHJLMnc3THdROWMxUE9CTEE3ZFp2d0UxNVRaUFJtdkpodFgyeDd6RU1XVVVXM1lRZkpTZXczenZJd3VTUTd5c1pWTjFaSG1JdlQ5d2ZsN2ZvWlZLcHUza3lXR0RlY3FhYVZndk8zVmpGdzdiNjF0dmxFNTFUUUFLRXpFVnNPTVBuNG9GTWdLM2dpVU9iSlN5aEdQQ1M3TWJwNkM0bmhBRHNFVkkxV3BVeHRDSExpa2lMSHlqOTlrSm9oMHhpZHE1NzRCZ0ZuWUU3QjJsLWRLNGVTSkxuUlYtOUYzdk9zMjk1MVVCbGlnRnk1eDdhTVFURlVkQTRxaFk4NDFUOVFFSFJhOExKaV9NNUpsN2pTZzEwa3NoZC1fUTVkVzlLOXpyN1dYWVhwczZCNGRNRWVCRXRqczRRVDBuRWxDY3o0bzY0Q1BCZmdfYVFpSlh6WTBwT0VoQXdCdThEY1NyMzFZQmxaaGthVlJB?oc=5)
-
----
-
-### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">الروماتويد</span>
-
-<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
-
-المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 
 ---
 

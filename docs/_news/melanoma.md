@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الميلانوما (melanoma)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الميلانوما (melanoma). 8 خبرًا، 3 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الميلانوما (melanoma). 7 خبرًا، 3 من الأدوية ذات الصلة."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن الميلانوما (melanoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الميلانوما (melanoma)؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>الميلانوما (melanoma)</strong> و3 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>الميلانوما (melanoma)</strong> و3 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (7)
 
 ### [سماكة الميلانوما تحدد فرص البقاء على قيد الحياة](https://news.google.com/rss/articles/CBMiREFVX3lxTFB5OEM0UFFRZEY2ZHhUVmpBa0JMSUtYQ3QycXFWd2FVYTYxbExfS3p1dWVhVU9yMm5MWXFybWpYU0w3SlN4?oc=5)
 
@@ -94,14 +94,6 @@ last_modified_at: 2026-12-31
 2026-12-03
 
 المصدر: [بوابة أخبار اليوم الإلكترونية](https://news.google.com/rss/articles/CBMihgJBVV95cUxPR1MtOUY2N09RZXF0OGMwangxWFZjX1pzMHdtX3RNNWVld3VHcjVoX0NwM0hid0ZVZEJqTVZfcllHN29uN1EzaUxwX0Y4d20wWkxGSkR0SDlmT2xrbGJNTjltTGs2TE5YdUdZc3V4eEhEZmJGc1NqanB2QURNUUhGZXZOYnJNXzllTHJSVzRKZWpONUdreUJtbmctQ2p5R2J6dlFtRl9USDRjcnVBSXpQM0Y1VTJ2VG45cHhleTM3WGRGQnVoZGlvQmM1U0c1UjQ4MzVkYVNQWGVvbGZiTFdlTGxWNlJUN09EYzNfMW5vTXptOW55UjMzM3Z5XzZDT1RTSHFEMXp3?oc=5)
-
----
-
-### [اختفاء النقائل السرطانية لدى أول مريض تلقى لقاحا روسيا شخصيا ضد الميلانوما - جفرا نيوز](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vRVNKbFp6SXVIMnRwcnVzeGpvRjNUX0RYWkdUaEN3d2VGdlBqWVBDOHVUc3Y0N001NzdMTUNBV0RTQm5MemdDNmd3N0JxUWs?oc=5)
-
-2026-12-03
-
-المصدر: [جفرا نيوز](https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vRVNKbFp6SXVIMnRwcnVzeGpvRjNUX0RYWkdUaEN3d2VGdlBqWVBDOHVUc3Y0N001NzdMTUNBV0RTQm5MemdDNmd3N0JxUWs?oc=5)
 
 ---
 

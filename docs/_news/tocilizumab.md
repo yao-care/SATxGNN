@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Tocilizumab. 5 من دواعي الاستعمال المتوقعة."
 permalink: /news/tocilizumab/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Tocilizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Tocilizumab؟">
-يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Tocilizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Tocilizumab</strong>، مع 5 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,7 @@ last_modified_at: 2026-12-30
 <p><a href="{{ '/drugs/tocilizumab/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (15)
+## أخبار ذات صلة (14)
 
 ### [التعليم العالي:معمل الذكاء الاصطناعي بقصر العيني يطور نموذجًا للتنبؤ بنتائج علاج أمراض العمود الفقري بدقة بلغت 94.13% - جريدة الأهالي المصرية](https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EZzNVb2hSTzdzdXhhVkRQZTBUTnVrS2paaUVhMXJPS0hlaFZzV0RGMUlTaXNvelJTclNDbFl5azBjajlhYTNQMUNSSXBsWGFM?oc=5)
 
@@ -176,16 +176,6 @@ last_modified_at: 2026-12-30
 <span class="news-basis">الصلة: “التهاب المفاصل” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [إرم نيوز](https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mV0ZBaGpndUwxS2hFVTB5djNLUDNYRk1pVHhmNlJySFpxUzRBQ0lwU3dmYW5TRjZnUHhWWmx4eHhYSFY1cnhyeEtFTTNZMVJM?oc=5)
-
----
-
-### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">الروماتويد</span>
-
-<span class="news-basis">الصلة: “الروماتويد” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 
 ---
 

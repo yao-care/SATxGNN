@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Siponimod؟">
-يوجد حاليًا <strong>42 خبرًا</strong> عن <strong>Siponimod</strong>، مع 7 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>41 خبرًا</strong> عن <strong>Siponimod</strong>، مع 7 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/siponimod/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (42)
+## أخبار ذات صلة (41)
 
 ### [الملك يتبادل التهاني مع قادة دول وحكومات البلدان الشقيقة والصديقة بمناسبة حلول السنة الميلادية الجديدة 2027 - Le 360 Arabe](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uWHJBMjNSYk5DYVFmcjlEYlJ2Z2VOdkNXOEdTd3NpTFRFTW0yTU9nMUFKbGlCS3RuX1pVLVl3eTd3NUlOZ2lmdFBIYS14dEE4Y1dKcWR2R1RLYjUwNm8xS3E5TG5HWUJt?oc=5)
 
@@ -448,16 +448,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMitAZBVV95cUxNUWxHbXVPQzNpeGgyWHlQejdOdVhJMmdVRlNmdEtWNHRDSjI5WGFPNmd5YXpRbVBtVnBxeHg1TkdYVU03Ny1JXzBUS1V0eDRPRGc5dkZWS2s5YldhZzZLZGxjYUV0VGZkc3YyajZ5LWd1UUVZWDc4R2swdW5oaWVvNXJtbUhMR0xQNW5odEdjVGJZMlR5cjhhVXdrZ0xPRVlTdm42RVNCb0pYU081Wm1ncUJCdjdzcVJhSG1WUjlXbGc5ZXBzdi1tLXpQSmRWNmRLNFZmOURlUGhpWjNPWjVJLVVLOXB1Q3JlVFkzLU8zeUhGbGtiYmhLdTBTbUVxVFZVdkN2X1BXOEp6a2tkOEFBQ2NxR2o2bkJsNWRUTWdrdldKZm95dTVlUmNqbmJ3SFlxMEljMUlHb0VES0pPRVpBN0tTUTNkOUlsejNfRVpMOVJhUUhDaGs4MU1ZQ0tKUFdmM0NnTUt3anhDNzNhU3UwNEg1ZUVZRGItTlBQN25PbllUeHJ6aTM4emMtd21RXzAtc1Bza1JqdEZCb1lyb3lJU19HMDZEb1FFZ2hXTnM5NWJNZUh5NGU1WlU4d3ctU1FMYWJiYUU5OURsVkRoLXItcjNHZUNtdm15ckluanQyV0NjU2VHZGhmRVF5YWwwWWN0THZ6WnJ0WV81aTl2NVVIS2NoT0k3cEpITHBxUVczY0tOTWpXN0tLY3BMMVJrUWNZaWFMdkVvZkdTbFFROUhnTmYzUzBjRlhfRkF2aTdqeGs5OEt5ZHVTeWxZYjlJR2kxVFdWcm1rSmJSazBXdUdrNlRfQnplbFZYdmtGNlRfaUh3TmtBdzFFdWpMRHMxcUhxTnQyRDE0V3duOUgxZDJ5dWtNQTVESVpHRGYxa0ozNm9Cd3l2d2k1TG0tdXNndlZ1blBNSU1OOVIwWnFKVEpUTkFUX1AySDlYckR6ZU5ydXc2Z2wzS1ZEZVBLM3JnR2xmU1VQMlpZYm5MWEJ5Z0tPNjhJeWVhaGJlaDh5Q3d5VnVCb3o4R05VcWp1QUhONmZxUndHcGpUV2tPX1FhQzF6Zm1wX1pQVHBBOW5XMzJnZDJMOUlp?oc=5)
-
----
-
-### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">الروماتويد</span>
-
-<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
-
-المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 
 ---
 

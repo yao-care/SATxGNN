@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Prasugrel؟">
-يوجد حاليًا <strong>43 خبرًا</strong> عن <strong>Prasugrel</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>42 خبرًا</strong> عن <strong>Prasugrel</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (43)
+## أخبار ذات صلة (42)
 
 ### [الملك يتبادل التهاني مع قادة دول وحكومات البلدان الشقيقة والصديقة بمناسبة حلول السنة الميلادية الجديدة 2027 - Le 360 Arabe](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uWHJBMjNSYk5DYVFmcjlEYlJ2Z2VOdkNXOEdTd3NpTFRFTW0yTU9nMUFKbGlCS3RuX1pVLVl3eTd3NUlOZ2lmdFBIYS14dEE4Y1dKcWR2R1RLYjUwNm8xS3E5TG5HWUJt?oc=5)
 
@@ -460,16 +460,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “الجذام” → داعي الاستعمال المتوقع «الجذام (leprosy)» (L5)</span>
 
 المصدر: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzNGR1h5ZFB3ZlZfS255OWo0WU1lODZlVmlPcGc2V21ZeDNDWmY2WHNtaGdUcExGc2o5S3otY1NVNlFrQ1ZCTXpiMjhzaFJFMXhKeVhadjhJbkpXblBjR0w0M21kM2pxcW83WWt0NER3cUNUazNZdmZTcFBrRnhvMW1YMW15a1N4akE?oc=5)
-
----
-
-### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">الروماتويد</span>
-
-<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
-
-المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Iodixanol. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/iodixanol/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Iodixanol
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Iodixanol؟">
-يوجد حاليًا <strong>11 خبرًا</strong> عن <strong>Iodixanol</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>10 خبرًا</strong> عن <strong>Iodixanol</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ last_modified_at: 2026-12-27
 <p><a href="{{ '/drugs/iodixanol/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (11)
+## أخبار ذات صلة (10)
 
 ### [اللبان لعلاج خشونة المفاصل؟.. دراسة تكشف مفاجأة عن تخفيف الألم وترميم الغضاريف - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NMnlyUjlDVEJRYTM1M2t4ajI5bi1uOHRZdkJ2a2s2dkFvcEdka3BKcHVFS2YtbzlpUGNxTzBQcTllMjBxZXRUYnB5Zjg1dS1mWnFyV3Q2SWN0RE5CRG1j?oc=5)
 
@@ -133,16 +133,6 @@ last_modified_at: 2026-12-27
 <span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
 
 المصدر: [Masrawy](https://news.google.com/rss/articles/CBMi4ANBVV95cUxOMjVsUjhMczloeFBBZWV4dV85UGlOU3JEUEtIOW9FZHpvb2J4dDZocXl2aXI0QmZ0UVRLRllyVk9kNkJGVHZtMDNsU0g0SFphY2FDTDFhQ0M0MktFTG9oeF8tOUdnUG1ucTlnT2Fvcm1JNUtBRlRlYlVjci10ZUd6M18yc2RyLVNCcXNFWTRxaHhHandRS3ZvWWZqYTFIN1FqRmJTX3RRcmVWM0wtenpsN1R6U1h4Q1JNOWlYc213OThZaUlxbTlBeE1EX25BZVJHaDRoc1hCM0VDNWlFdW1GMnFJckNTMW5VYzRyaDRlQnQ5bS1NaFR5Vmw1MEk2Y19sbjJvcVN1YUpNTWlEQ042bkJsNkVNQWU1RVRRWTNEenVmVFRLNllqTndlcEVRb0phV1BJdVBkUnBWbnFjdVR5eXNnYnJiU1J5QTdhZXJFTlppbHFYcEFUOGNRWGE2OTAyNXBXemRPeHFleTlnaUtoQ2sza1NmcU9oQldZMEN1RjdoR1BGbkw1a1lIY2o4UTRrM1JKY0Q4S2Qxb3BCNHcwcW13OEVPR29kRkNNaXA5ZFNUcUxHSlFoR0VIc3Y1MzBzMlNJOGRtWVhMOHRPUVRhZ0tRVGctSmZGb2czZnBaZ0nSAeYDQVVfeXFMT0JoNHg5Wl9mWG0yODNFcVZqcWRQR0toRGI1UUpDRjZoblUwYWlDcDV6NFlkMVZLLU93bFp2X3hCT01DOEExaGJLSjNvNklwV1VobmVqYVhmM1pzNXRIdVpFaDZrWGNkMHVBTUxNX0pyZlA4ZVVYdWhrdEctSzVwNHJLMnc3THdROWMxUE9CTEE3ZFp2d0UxNVRaUFJtdkpodFgyeDd6RU1XVVVXM1lRZkpTZXczenZJd3VTUTd5c1pWTjFaSG1JdlQ5d2ZsN2ZvWlZLcHUza3lXR0RlY3FhYVZndk8zVmpGdzdiNjF0dmxFNTFUUUFLRXpFVnNPTVBuNG9GTWdLM2dpVU9iSlN5aEdQQ1M3TWJwNkM0bmhBRHNFVkkxV3BVeHRDSExpa2lMSHlqOTlrSm9oMHhpZHE1NzRCZ0ZuWUU3QjJsLWRLNGVTSkxuUlYtOUYzdk9zMjk1MVVCbGlnRnk1eDdhTVFURlVkQTRxaFk4NDFUOVFFSFJhOExKaV9NNUpsN2pTZzEwa3NoZC1fUTVkVzlLOXpyN1dYWVhwczZCNGRNRWVCRXRqczRRVDBuRWxDY3o0bzY0Q1BCZmdfYVFpSlh6WTBwT0VoQXdCdThEY1NyMzFZQmxaaGthVlJB?oc=5)
-
----
-
-### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">الروماتويد</span>
-
-<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
-
-المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 
 ---
 

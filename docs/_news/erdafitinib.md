@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Erdafitinib. 6 من دواعي الاستعمال المتوقعة."
 permalink: /news/erdafitinib/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Erdafitinib
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Erdafitinib؟">
-يوجد حاليًا <strong>19 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>18 خبرًا</strong> عن <strong>Erdafitinib</strong>، مع 6 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/erdafitinib/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (19)
+## أخبار ذات صلة (18)
 
 ### [الدوري البولندي: مهاجم بولندي شُخّص بمرض التصلب الجانبي الضموري بعد إسقاطه مصباحاً يأمل في بناء منزل جديد](https://news.google.com/rss/articles/CBMiV0FVX3lxTFBOZC1uUzg1ZVVGSTRfUFdTcmhEZUdrODZLVTBmancyc1YtN3FCNlhkSTdWM1pja0pNMHQzMmc5aFp6aTlFV3l1WF90V2tNOHVOd29MQ0hrcw?oc=5)
 
@@ -217,16 +217,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “انقطاع الطمث” → داعي الاستعمال المتوقع «انقطاع الطمث (amenorrhea (disease))» (L5)</span>
 
 المصدر: [اليوم السابع](https://news.google.com/rss/articles/CBMi5gNBVV95cUxOZ0NxV25mLTg0TGxMQl95RTlXWXdhbkFRai1zelRraFFFTFZVN2VNTG81eUFPZS1TWXRGdEpRb2ZpdWdaZjAyekVYWExTSXRySnRUSTN4OVVLWDBoaFp3STdrZF95QlkycWRHODk2YlFfQkFRY2Y3V0Yta2lYc1lhM21scGI1bm90SDR3YkJnc0NLMXJQTC01WVhyYkVISFdUSnQwcFItS25Oa1RPc282Q2ZYOVVsbFAtYzVUV1lVdmdfWVFFeGI4T05iQVFkNWRXOG5xRHA1WGRQYW5fa1Jud0dGenpyZGpieXhISV9IQUVSVVRyMUQzRFZDSDMyTnZwb2NZNl9fSDB0ZkVYSk1CZW1fRDhpSTlHTnBVYUVxTjdfUEFNbldFT2g0S2hsbHE5MDdvbUlxQUE5OEZtdUZwV2hjcmY5TVRzZHh1UWswcHNUaHNBWUpDYUhwRmh4U0ZCcF9EMDYtOGlOYlIyY0pHdi0yeGhyYzRZQ1pVbS1vOW4xNGktYmxxQm5aN1NSSjg1aFV0MnJHSDRyb0NOSlNrMHRYVkJSZDVhNTR1SEZla1VIN0NGMVV4QWNpb21aM2t6elI0M2ZQaS1DbTNFRHJZWHR1UVpmVVFGQXFhSE0zaDB4VWwtd2fSAeADQVVfeXFMUEdCR3hhS3loRlRkTjQyMUs0OW9fVktrdEVSMDQ3anFwMXJqWE13Rjk3YXJiQm82SE5sOFBsTHJubWNnd0JZUFRfNHg5anNKT2hoYnEyUk9IWHNOOHVrZ21iS3kxMDl3UXZ3R0tScDhOX1BDcU5IUnVuMDU3aTdRdmo3MFNPeF9sTDlDZkpYTTRsVnNDTnFrQXM4MU9YRk9IaWtsLTNuV2JpOV9ZRjNXbjIyOVBCdjdlVGNOWFBmckZPMmlRQW1mNngwMXd4clJvQ2M2TXlLcTB1Q19rTjBpcHdNQ1dINmtCSWpLTDdsRlBRN3I4VXAwcWhCb21lemFGbXBZZ3JaN2tqREN1dEkxaE5vSzdBdWQtR0hJbDNUSGRqcWJOOURoZndYcnFPVmJDODcwY1BfbkRWRG13YWtkcXJNbjVXQTBCbTUtUXFKWVgtcGYxY2NjOEVOb2NBMGhlY3ZRMG5JR25hcS1lNXZXM2l5VjF3b05XYlp5Q2oyZi1ZckNfV2l3MUxrZFBYRm1uYXJtdVlOYlZ0c0RQZjNhdVNkWW5qTmFFLXk3VW8zczU3ZUdiN2t2bmpSeW52eG84bC1UOXhXc2s4NUJMcGdNREFNWEJDdjdwdU5QS0xZQkxT?oc=5)
-
----
-
-### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">الروماتويد</span>
-
-<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L5)</span>
-
-المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 
 ---
 

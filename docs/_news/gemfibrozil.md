@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Gemfibrozil. 9 من دواعي الاستعمال المتوقعة."
 permalink: /news/gemfibrozil/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Gemfibrozil
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Gemfibrozil؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>Gemfibrozil</strong>، مع 9 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Gemfibrozil</strong>، مع 9 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ last_modified_at: 2027-01-01
 <p><a href="{{ '/drugs/gemfibrozil/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (15)
 
 ### [اكتشاف خلايا جديدة يختبئ فيها فيروس نقص المناعة البشرية - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5ANBVV95cUxQMl9sSXZndlFuaHJQTFpNQ3lYU0FNTG5GamlRMDllb3NlaFhoblhmdVE0VE5IMGNDc2RwNWJoekpfcWdWcFN6dEExV2Z4UWhuOXdpdGEzSVpjQjVxcVZoTGJCQmZiUWJFRWtaZHFOQjYzazRHbTh2R2pCTVgzaEh6d2ZQcWdlc0lqT0hkVkZaMEsxck1mcjBIUUw3akstUXc2ZkhnRl8wbjlIUDBpNi1xZURZQzVGZUdocDZFTXJ0TGhnSmMzOUQ2cGQzcHV6T2p5WjhTWmtuZnpteGtwQjR1MnNVcW5Dc2tzQUtjQ3ZmYUZCRkpESGhnRGo3VlQ4dlJuMGlycllyX1EydG90bE5yRzJJR3ZscnhCSERCOHRTTlVqV3NzUlVzVUczZk1CZnpnMU96d3g4MWpIUTAtY2x2VV9YNHl0M2ludmVXWFktZFI1VWhFSGNiejE5UFM1NGIwaDF5NDllX2VpQTFqdHlab3FtX0tNZ2JEbTQ5SkY5NDI0YlhSZ3NsanRvZkRMZ2NXZ2hicVlKSjFYY1hyUnJIVmpSOU1oOGhyZEpYdHBDWHRkMzNaOVNCWmpyRlJDU211dkRPZDJOaXhKSm9uY1Bzd0VTS2twWWs0WlpuNjV0c0E3aTl6?oc=5)
 
@@ -190,16 +190,6 @@ last_modified_at: 2027-01-01
 <span class="news-basis">الصلة: “فيروس نقص المناعة البشرية” → داعي الاستعمال المتوقع «عدوى فيروس نقص المناعة البشرية (HIV) (HIV infectious disease)» (L2)</span>
 
 المصدر: [برلمان.كوم](https://news.google.com/rss/articles/CBMiwwJBVV95cUxPS0otLVVwUGdndmw5UER2WGJ0UmVaZFluZ0tsUUFpNlZnR3VUQWZyUVRBd19WQUZOTHpHMkcwZWV5aE1xTWRFX1pkS1dQbDhZVHU0QjNXbUZ6MkZneGtQSFpVY2ItTjh5VUJ3emc3QWs2U3RJb2lRUDNaSjdDUDhoY3JXUU5lVXVhNXB1UU5RQ3FVQzczX0JJZ3lDb3FyUVhVYy01VmRLR3BKLXBlUnl3a0N4aEtGcFFpX08zOHNUaU10VHY1X1BMWlRfZkdYVUlyV0luemhQbjlMVVR0el9zdUdTUkdXLU8wdWJ0WWFzM3B5RF9yQjZFMlpWS2x3NGtzUVBKcVU3RDVWZzNjTFoxdmJjWkRnYUlqSXY2N082Q1lodVF2Q08waEJPdGxDRWNtaEN4RWlCTW4yWktPX1dhVHdrWQ?oc=5)
-
----
-
-### [الروماتويد يبدأ قبل الألم بسنوات.. هل يكشف الذكاء الاصطناعي المرض مبكراً؟](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
-
-2026-12-03 <span class="news-indication-tag">الروماتويد</span>
-
-<span class="news-basis">الصلة: “الروماتويد” → داعي الاستعمال المتوقع «التهاب المفاصل الرثياني (rheumatoid arthritis)» (L4)</span>
-
-المصدر: [البيان](https://news.google.com/rss/articles/CBMiakFVX3lxTFBRUGZScHRaMjNpQnBOLW5TVHRQc2ZsczBZWHdNOUI0VWxEUF9ING11cDZXZnZvWTc1VEwxOUFybVFzZnhHZUdfV0RvNm92cHI5dEJremN5MkZKczJLZnBObXM5MW02SndPQlE?oc=5)
 
 ---
 
