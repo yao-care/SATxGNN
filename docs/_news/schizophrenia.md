@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الفصام (schizophrenia)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الفصام (schizophrenia). 8 خبرًا، 12 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الفصام (schizophrenia). 7 خبرًا، 12 من الأدوية ذات الصلة."
 permalink: /news/schizophrenia/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن الفصام (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الفصام (schizophrenia)؟">
-يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>الفصام (schizophrenia)</strong> و12 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>الفصام (schizophrenia)</strong> و12 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -48,7 +48,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## أخبار ذات صلة (8)
+## أخبار ذات صلة (7)
 
 ### [باستخدام الحمض النووى ..علاج تجريبي لمرض الفصام يُظهر نتائج واعدة - اليوم السابع](https://news.google.com/rss/articles/CBMilwRBVV95cUxPNWplT091VWp0MTVvX1ZHcHVCZFo0M0w1bmdpaUxlUExXSFdlb09UV1lvRl81ajlKd09Nem1CMGFsSjRkMTlQRmIwdDNyRWI1cUl5WGxMb2YwelZDMmVSb3NPZHpTWGt5cVFTVXBsSmN2R2Z3R0FDbDU0SEZIdGFtdG5Ed0thekFMcW5YVFFNZmI5MmtLNm1NTlNVcldoODItZ2FkNHRzS1BqQ182V0g0T2VpU21icTV2Snd2eTlWam1tWXZtSUlKUFFhWWduT0xzc0hIRlRLU25ObVhhWVdvdWVJaFRzN2VheTBqSUJTM3Frc2NpTmNkR09TeDl6VGJ1aTVXZk00cmdwcW5ucGYxZzRPM2VId2tvbXVnN1RiRllGUGFVOXdaV2xNdFFFU0JBMlZ1cm4tWnJmOXVPQlVMRkZKNGtJSGg1dUFSOGJxZS1fdUh0V2F0V0pMNVpwLTZZSVIwWDljZFAySGNyckRSalhMWllzVjZLZ3VTSUJvOTFfOXpjOG5tWnBzRlQtalBRMU56aVNFd01kamE4Q2tDOWFFZEc4SHhUU1JJNDIydGFFaW84NDN5VHRXLUZDakpNaWlmRlJRSEhhSmgtelJHSFAxcVVLWjJGN0lacllNeVNwM1N5NWlvRDFkTXlkZjFvYzY0TUJzX3pmNTJMRkVxMDdmSDI0bFU2UlFiRzNEdGRWYVlrZFhN0gGSBEFVX3lxTE5nelF3RU9yQ2l2Z21IcHZ1amFmU2hVaTJSMDB3Njl1ekw2TE85U1NuMmFxWWd0dVBFRlowSGJrTnlTTnlLNGRiM0c4Z1ViUzQxTTlGdDdSY0JjQVZucW53V3FEclAtT204VWVDaHNXVXZTeUlaU05LeDJYYnpLMmhzTC02a2lIT3BUaGpYb0puUDFQMEhZaVBseWw4TlRwcjdxVXhxMjBYV2E2bU14ZHNYRGJBTU8tNGxaN09EeFVYOVZrd3BjVVZqbWlnTlZ5dXBlZm44dllqR3dIXzl1UkV6RGIyR1Z5a09fNkhhRk1DR0p4eGtDYlMyVjhTVnctbk1DczdoTlhqWU9lRno4eUpFb2hOMUdWTHRuVGhVVkpXa21GZ2ppdjhkVWZ1TndwTzdqYTVULTZLd3ZQNmE2VEd2U3NTdFY4czNGcTRBMy1OVXZLODNDZ01XZ2dCbkRtR0h3MmVwRmRkVmV0dTM2MUpSZGNET051R2x5TG5MOTB5a28tSjBZYmdaalpzdzZkS2t5dVdHSzB4RjRxZTEwbGl0TEhYS2FGOVZ5MHVrYzM3a1lOaVBqd21vZS1KYVFQOHZxajRtSnV3T29NMlNZeHpUUkdlTHE0a29seEVpNHpXa2FkaV9LRncySktJUXhLZms0WHQ5aUhiY0hpMFBEMGRablp3MnFPeHNZUDN5UUc5X3VB?oc=5)
 
@@ -103,14 +103,6 @@ last_modified_at: 2027-01-01
 2026-12-03
 
 المصدر: [جريدة الأنباء الكويتية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE8xNDNGRDIyY1ZZRjh0Wjk2N3VYTTBPWkhsMEdRSEV4ZVBORkJQRWpjYi1NbDFVeXVfR1l1RlFNZjE5SU1jUjlKdQ?oc=5)
-
----
-
-### [السفير الفصام يبحث مع مبعوث الصين لشؤون الشرق الأوسط الأوضاع الإقليمية - شبكة سرمد الإعلامية](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5ydVZGLW1Uai1nVVl2Q3RkeFdwSUh6Y0hadHV0bkhUSmptd005NWYwZl9KdkJQUl8yT3h1M09qWQ?oc=5)
-
-2026-12-03
-
-المصدر: [شبكة سرمد الإعلامية](https://news.google.com/rss/articles/CBMiP0FVX3lxTE5ydVZGLW1Uai1nVVl2Q3RkeFdwSUh6Y0hadHV0bkhUSmptd005NWYwZl9KdkJQUl8yT3h1M09qWQ?oc=5)
 
 ---
 

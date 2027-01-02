@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الوسواس القهري (obsessive-compulsive disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الوسواس القهري (obsessive-compulsive disorder). 4 خبرًا، 5 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الوسواس القهري (obsessive-compulsive disorder). 5 خبرًا، 5 من الأدوية ذات الصلة."
 permalink: /news/obsessive-compulsive-disorder/
-last_modified_at: 2026-12-28
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن الوسواس القهري (obsessive-compulsive disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الوسواس القهري (obsessive-compulsive disorder)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>الوسواس القهري (obsessive-compulsive disorder)</strong> و5 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>الوسواس القهري (obsessive-compulsive disorder)</strong> و5 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,15 @@ last_modified_at: 2026-12-28
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [لعلاج الوسواس القهري.. عملية "ثورية" لزرع شريحة إلكترونية داخل دماغ إمرأة](https://news.google.com/rss/articles/CBMi_ARBVV95cUxOLXBRU3Y4VzRiMmZpcG5lRVdzNDNBWFMxTkpRMFY5RlNRU2k0bEVuM3pCTGlPek1EVHZOWC1PNXpqTVVFbjNIWjd2NHlLTzZBOF8wYzB4NDhha2dRdGdqRWVlU1R6UUZ4cmdEWjhDZ0tkQVlJNW9XSlVIdndyZjNWbkd2NXFQUE12aE81QS0wTHhxTG5XY2RqSENxQnZFSHRFR0RSWWZXUnlUNFYtem1mOF82MHp0UmFsT09sQkFaLTFEbVVwR0pqR1Vyby1LYXFvc3Bqblh4bUswSmx6cnhkOVFXY09XRzluRUtjeF9jeGRXQWhhQlc3TVV5ZDNrTF9zcXlvMnpzSXpHU1c4SHYycFRqWEd5a2w0Y0xyZlhUdlBvNXZ0c1B3Nzc2bW1PdFJLaDN3MzNVYzZvd2dSbFhUdGhsOEZlYTgyZ3JyYjl3VDc3MUtkMEJqVTlES0xXZlhuYWEyb1d5RjdZbWdsVW15bXFqVEZSSE5RZXN1Z0JFNFlQTjdyYzNkNEpSX3JsaE5tM1Jndkx6bDI0NmZFc1daVEhWT2REZnlyNk5Vd09HRE1pOEN4ZGExd1dMS1U2NG5xVGJMS0s5Yk8xNUFzaFRXSzYzcmlyTGgtVGVoYUJHR01jZWlNM1JQcThMN04xblZObkNqOUxqSFZvZXdramFNa2RkeVpaUXlnTFkxRndKQmxQcTZ5SDMtUnRncUJuY0U1aDZUSHpwQ083OVp4eVFnV09XUGN0RHhXTW9qQXl4TlRDbjMyUmU2X24zR2ZMaGJQdjJsdnhqTUlBTlVIazNOc2NWcXB2X1FfZHJzZDNLS2kwR25VRUhGWmdKWnI?oc=5)
+
+2026-12-30
+
+المصدر: [aljadeed](https://news.google.com/rss/articles/CBMi_ARBVV95cUxOLXBRU3Y4VzRiMmZpcG5lRVdzNDNBWFMxTkpRMFY5RlNRU2k0bEVuM3pCTGlPek1EVHZOWC1PNXpqTVVFbjNIWjd2NHlLTzZBOF8wYzB4NDhha2dRdGdqRWVlU1R6UUZ4cmdEWjhDZ0tkQVlJNW9XSlVIdndyZjNWbkd2NXFQUE12aE81QS0wTHhxTG5XY2RqSENxQnZFSHRFR0RSWWZXUnlUNFYtem1mOF82MHp0UmFsT09sQkFaLTFEbVVwR0pqR1Vyby1LYXFvc3Bqblh4bUswSmx6cnhkOVFXY09XRzluRUtjeF9jeGRXQWhhQlc3TVV5ZDNrTF9zcXlvMnpzSXpHU1c4SHYycFRqWEd5a2w0Y0xyZlhUdlBvNXZ0c1B3Nzc2bW1PdFJLaDN3MzNVYzZvd2dSbFhUdGhsOEZlYTgyZ3JyYjl3VDc3MUtkMEJqVTlES0xXZlhuYWEyb1d5RjdZbWdsVW15bXFqVEZSSE5RZXN1Z0JFNFlQTjdyYzNkNEpSX3JsaE5tM1Jndkx6bDI0NmZFc1daVEhWT2REZnlyNk5Vd09HRE1pOEN4ZGExd1dMS1U2NG5xVGJMS0s5Yk8xNUFzaFRXSzYzcmlyTGgtVGVoYUJHR01jZWlNM1JQcThMN04xblZObkNqOUxqSFZvZXdramFNa2RkeVpaUXlnTFkxRndKQmxQcTZ5SDMtUnRncUJuY0U1aDZUSHpwQ083OVp4eVFnV09XUGN0RHhXTW9qQXl4TlRDbjMyUmU2X24zR2ZMaGJQdjJsdnhqTUlBTlVIazNOc2NWcXB2X1FfZHJzZDNLS2kwR25VRUhGWmdKWnI?oc=5)
+
+---
 
 ### [استشاري نفسي: 62% من مرضى الوسواس القهري بمصر ذات طابع تعبدي - المصري اليوم](https://news.google.com/rss/articles/CBMiX0FVX3lxTE1meVlpSzJGaTljSHIwWHVEZzZoejc3RHFZN2ZGelI1NnlORXhWVWl3VHJNdlUteHp0RXZIQzBXS09SWTEtNUdmaEpZaEtiemVDLTh2emNLR0pNOTBscDBr?oc=5)
 
@@ -44,11 +52,11 @@ last_modified_at: 2026-12-28
 
 ---
 
-### [بالبلدي : استشاري نفسي يكشف اختلاف أعراض الوسواس القهري باختلاف الثقافة والبيئة الاجتماعية | بالبلدي](https://news.google.com/rss/articles/CBMiW0FVX3lxTE00VzlwaUZ0azRpYkJVUGhOZlNfZWhNX1VWS3lQM3BQUy04Z3NMdERzRWo5ZHI1UWhPbDBjQ1VpUXdfT2h4ckx5Z3pybHNxOEx4NW5EZUJlQjV4RWPSAVtBVV95cUxNNFc5cGlGdGs0aWJCVVBoTmZTX2VoTV9VVkt5UDNwUFMtOGdzTHREc0VqOWRyNVFoT2wwY0NVaVF3X09oeHJMeWd6cmxzcThMeDVuRGVCZUI1eEVj?oc=5)
+### [بالبلدي : استشاري نفسي يكشف اختلاف أعراض الوسواس القهري باختلاف الثقافة والبيئة الاجتماعية | بالبلدي](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE81LWdUcl9LMi1SakdhTWRuTlZPR0pQVWNpS0JsLV9oU3p2UzdVWHpEcDhDMnItVXZBNUl3bDlHLWNLR0HSAVJBVV95cUxOQmFFc0x0S3lqOFdlZEducDY3MS1HckJtVll5NlRXSExScm1FTkZUT3oxVVNCN2FqSXpMelhjOGFuX1NuU1FEcGE2OU5CbERqMnRn?oc=5)
 
 2026-12-26
 
-المصدر: [بالبلدي](https://news.google.com/rss/articles/CBMiW0FVX3lxTE00VzlwaUZ0azRpYkJVUGhOZlNfZWhNX1VWS3lQM3BQUy04Z3NMdERzRWo5ZHI1UWhPbDBjQ1VpUXdfT2h4ckx5Z3pybHNxOEx4NW5EZUJlQjV4RWPSAVtBVV95cUxNNFc5cGlGdGs0aWJCVVBoTmZTX2VoTV9VVkt5UDNwUFMtOGdzTHREc0VqOWRyNVFoT2wwY0NVaVF3X09oeHJMeWd6cmxzcThMeDVuRGVCZUI1eEVj?oc=5) · [بالبلدي](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE81LWdUcl9LMi1SakdhTWRuTlZPR0pQVWNpS0JsLV9oU3p2UzdVWHpEcDhDMnItVXZBNUl3bDlHLWNLR0HSAVJBVV95cUxOQmFFc0x0S3lqOFdlZEducDY3MS1HckJtVll5NlRXSExScm1FTkZUT3oxVVNCN2FqSXpMelhjOGFuX1NuU1FEcGE2OU5CbERqMnRn?oc=5)
+المصدر: [بالبلدي](https://news.google.com/rss/articles/CBMiQ0FVX3lxTE81LWdUcl9LMi1SakdhTWRuTlZPR0pQVWNpS0JsLV9oU3p2UzdVWHpEcDhDMnItVXZBNUl3bDlHLWNLR0HSAVJBVV95cUxOQmFFc0x0S3lqOFdlZEducDY3MS1HckJtVll5NlRXSExScm1FTkZUT3oxVVNCN2FqSXpMelhjOGFuX1NuU1FEcGE2OU5CbERqMnRn?oc=5)
 
 ---
 

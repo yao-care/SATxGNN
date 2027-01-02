@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Mirtazapine. 3 من دواعي الاستعمال المتوقعة."
 permalink: /news/mirtazapine/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Mirtazapine
@@ -39,7 +39,7 @@ last_modified_at: 2027-01-01
 
 ### [العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
 
-2026-12-31 <span class="news-indication-tag">الاكتئاب</span> <span class="news-indication-tag">القلق</span>
+2027-01-01 <span class="news-indication-tag">الاكتئاب</span> <span class="news-indication-tag">القلق</span>
 
 <span class="news-basis">الصلة: “الاكتئاب” → دواعي الاستعمال الأصلية</span>
 

@@ -48,7 +48,7 @@ last_modified_at: 2027-01-02
 
 ### [العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
 
-2026-12-31 <span class="news-indication-tag">الاكتئاب</span> <span class="news-indication-tag">القلق</span>
+2027-01-01 <span class="news-indication-tag">الاكتئاب</span> <span class="news-indication-tag">القلق</span>
 
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
@@ -63,6 +63,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “تشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L2)</span>
 
 المصدر: [بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5kM2M2NFlvUlc1dU90SmxyWTJoZ25wTU1jT21PcWZtZ0xxVEQtcGdBVEE0VkRtaTB0dlVyNm5lUEs?oc=5)
+
+---
+
+### [دراسة جديدة: تناول 5 أطعمة نباتية يقلل من مستويات القلق بشكل طبيعي - أمد للإعلام](https://news.google.com/rss/articles/CBMi9ANBVV95cUxQajdPOE9nZ25LYVA1cjVyWUM3OV81OWd0cmFKX29DakVoQVJSSGd1RGVWSTM3SFJpZUw0OWtqdGZXSEVRVUUzbkppYTcxS0dfWXJTRUZwQTA2dGdrSW5zZHkwNXE0MjJ4SHBxbldMYXk1aFhSZzhjUExaUkF4QW0zaGN1ZlFKakM2NlVNc3h5dzYwcHpHZGN5ZDNjTnU0anRYM2luVFpjZWlOMGxCUnJ4ek1ROTNLM244Mml0UWpqWGNqQkFocXlna2E4MEZBaUFrbVA4SWRSTmFiZW1CRlRtY2VxbWJkVk1BM2pIVDRGTmZ6REl0UXVCSUVUczhkMnk2d3pkekxqNm5MMm5OV1RTRmQxblZVN1JDblFxcV8wSmZyZTRyMjZiODlGQmxuNUpJdDBZLXlabzMyVTlhNEVmaU52Z3ZSNGwzUHhmTkJpQnVvSVMyd2t6LU1IYXdqRFE5cXp6NW5jczFOeUMyclFtSkZpVVZnSXVaUzlzYk1sVHFoY3Bkb0MtcmtKRi1udXhkWDBHd3ZKaXVIa1ozckxJZ21iMjh6X0t5cUNOellsU2VFbEZfcXV2ak5rWTF4TkVPZERLVm12VzhpRGExODVpbTNkb05uU0I4amxUX3VteHF0ZnF5NEJqdThCOG1ZNXFkOEd4Mw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMi9ANBVV95cUxQajdPOE9nZ25LYVA1cjVyWUM3OV81OWd0cmFKX29DakVoQVJSSGd1RGVWSTM3SFJpZUw0OWtqdGZXSEVRVUUzbkppYTcxS0dfWXJTRUZwQTA2dGdrSW5zZHkwNXE0MjJ4SHBxbldMYXk1aFhSZzhjUExaUkF4QW0zaGN1ZlFKakM2NlVNc3h5dzYwcHpHZGN5ZDNjTnU0anRYM2luVFpjZWlOMGxCUnJ4ek1ROTNLM244Mml0UWpqWGNqQkFocXlna2E4MEZBaUFrbVA4SWRSTmFiZW1CRlRtY2VxbWJkVk1BM2pIVDRGTmZ6REl0UXVCSUVUczhkMnk2d3pkekxqNm5MMm5OV1RTRmQxblZVN1JDblFxcV8wSmZyZTRyMjZiODlGQmxuNUpJdDBZLXlabzMyVTlhNEVmaU52Z3ZSNGwzUHhmTkJpQnVvSVMyd2t6LU1IYXdqRFE5cXp6NW5jczFOeUMyclFtSkZpVVZnSXVaUzlzYk1sVHFoY3Bkb0MtcmtKRi1udXhkWDBHd3ZKaXVIa1ozckxJZ21iMjh6X0t5cUNOellsU2VFbEZfcXV2ak5rWTF4TkVPZERLVm12VzhpRGExODVpbTNkb05uU0I4amxUX3VteHF0ZnF5NEJqdThCOG1ZNXFkOEd4Mw?oc=5)
 
 ---
 
@@ -83,6 +93,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “اضطراب فرط الحركة وتشتت الانتباه” → داعي الاستعمال المتوقع «اضطراب فرط الحركة وتشتت الانتباه (attention deficit-hyperactivity disorder)» (L2)</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi_gNBVV95cUxOd19IMk1fd0V0Y0Jsb3dRRWN2SDhvU3VqM1lSWDZ2UE1xZGgyRGdZa0UxdFhMNVllaXVRZUtNaGlvSTVZcDllLWFQU1hqX0M3cDlFbXZ5WnA3TnUtc1pUZTAtdjlIT29kWUYtLW1jRUZRb2JPLTBxYlhGSHVicHBLeGdlZ0pvbGt3ZndJV0N3T0hnZ1Nhb1MwRGFPUmQtbEp1eTR1NEFTUXMtbVV4clRHbEkwRnFXcksxcWh2ZnAyUExZWUlpNDFIRTVVbF96MVRYcVRtT3pZU19iSUhGeXoyb3hVUTFUVXZUR2FncjhrRWVaeXBCQUVjU2NOQi01TUJKZVpZb1lKZF8zYUI2SjdQSXZoY25YSUtxLTlxRkJQMWFWZzRWekxRRnkxUmVPN3EzYjFTSFBZVEJCUlpyUTVSRDVCRFJqR3ktdWhqY1lNc21xX25McjBDTmt0ZUNMZG5LcG9nLXR6NHpRLVBOcEp3dFJfZ1FYUDlyZzFpbmhicFhkVUhKVWw1OXV3N2hxVWExMUJkRklvZ3VqYm5uZGotbko2ZXA0MFdtUUk3bU5xWWZTZjU1Sm5zQktKeEVpcEt3UHY4UXczRXhucVhMdzcyZ0hwQWZhOG5Qbk5HaFBvaTVHZ19NU3Vsb2FMYkpkWko2eDBkeXRTQmlKbXBIWUE?oc=5)
+
+---
+
+### [تقرير : الافراط في تناول السكريات خلال الطفولة قد يزيد خطر الاضطرابات القلق - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfazNyNmJKUkZLNWdrYndISk95dUdSU0p4RG1rVEhablJXZ2hncGx5UkV4Y3EydFlPbXFLcHd5R2wyazBUaUZOaDBMd1N0MXUyRWZtQk1mTHN3LU0xTmc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfazNyNmJKUkZLNWdrYndISk95dUdSU0p4RG1rVEhablJXZ2hncGx5UkV4Y3EydFlPbXFLcHd5R2wyazBUaUZOaDBMd1N0MXUyRWZtQk1mTHN3LU0xTmc?oc=5)
 
 ---
 
@@ -513,26 +533,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [LeSiteinfo.com](https://news.google.com/rss/articles/CBMi4AJBVV95cUxOS3hSTlh4M0djQ2RCQUltaVRVamdWZ0tzX1ItSTBnUlhrTy14QlYxMUVPY1h2ZnlwdXpCQ1BVdnBfUUlsVHdUU0VxQnh5amNwa2F3NjlnM3pqRm5VNk14SjBid3lKTmlqOVdNNGR3YlZCVTRVQjJIV0NyS2dpSkJZWE1sQ2k2Mmw4eW8yUzBuTkZyLXp5cm92azFIN2xuZm1PQUxhSUs2Sm40c3JjQ1c4NmQ2SnVzSnJjU21tQzd0bG5OMDc5UWxWLTdKcUJfRWJSdVdjRWNIN2hJaGJ6U1gxV0tTbHEwUkY2VVRWdjNZLVhseUpuc3BzTC1kUEdaWU5VSXB3TUtVSGwwN3VTMnFnck41MUctczIyTVBZYjZNX2FnX05xMHNIWnZfZ2Y4c2w4MTlFUkdYVXJIcFJVRWFNZnA5UjVMM21ka0pEY0dhMkpZa1RPYm04S05JWXgzZFV0?oc=5)
-
----
-
-### [ليس كورونا ولا الإنفلونزا.. فيروس يثير القلق في بريطانيا - شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BNVlQdDBhY0RLdVZSa2pMenJ2VE0wakFrdEpidWxuUGQ1WlY5ZlZqSFoyZnQ3bFh6RElScmJQUDY4WklvR1RvSWF5ai1CYUdWcHNR?oc=5)
-
-2026-12-13 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BNVlQdDBhY0RLdVZSa2pMenJ2VE0wakFrdEpidWxuUGQ1WlY5ZlZqSFoyZnQ3bFh6RElScmJQUDY4WklvR1RvSWF5ai1CYUdWcHNR?oc=5)
-
----
-
-### [انخفاض الخلايا اللمفاوية: الأسباب، مؤشرات تحليل الدم الشامل، ومتى يجب القلق - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiygJBVV95cUxPRkxUQlBEUjVfaWJ5ZnFGYUEyUXJIZzhKRHI0QUMyYWlZMGhnbU12amZrM19fTVVoeEpVbnhNNFNjcElTRW9hR3o0RzJJTWIxTnRMU1V0bzYyQmEyTFgxRlhBWl9PekNVZXpOWnplTGU4VUgzZlJKSThITzVOMEVhRk1XRWl0dmNDSW1JeW9MbkthM040SExtMElMcUdmVWMyRkc4MG1ZZ2hFX3luV2xWU3EtdDBkN1Y2V21LZXpXdWVnZzlJaTV5a1FiZzc1N1VtQ3FlVWhuVnYwQi0zdnZJQkxZSVFTZXZzQm1MeTFuRTRsVVZEUHhucEZUT19FbXR1TjdWN0U0aUxHaEpZZkc2MGRuV0djcUN6T29FOG54N2xjdDhrTnpCZnBBdzZmZnlEb21jSV9WRGMwRDBTV0RNNlctUU9PbFVhMUE?oc=5)
-
-2026-12-12 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMiygJBVV95cUxPRkxUQlBEUjVfaWJ5ZnFGYUEyUXJIZzhKRHI0QUMyYWlZMGhnbU12amZrM19fTVVoeEpVbnhNNFNjcElTRW9hR3o0RzJJTWIxTnRMU1V0bzYyQmEyTFgxRlhBWl9PekNVZXpOWnplTGU4VUgzZlJKSThITzVOMEVhRk1XRWl0dmNDSW1JeW9MbkthM040SExtMElMcUdmVWMyRkc4MG1ZZ2hFX3luV2xWU3EtdDBkN1Y2V21LZXpXdWVnZzlJaTV5a1FiZzc1N1VtQ3FlVWhuVnYwQi0zdnZJQkxZSVFTZXZzQm1MeTFuRTRsVVZEUHhucEZUT19FbXR1TjdWN0U0aUxHaEpZZkc2MGRuV0djcUN6T29FOG54N2xjdDhrTnpCZnBBdzZmZnlEb21jSV9WRGMwRDBTV0RNNlctUU9PbFVhMUE?oc=5)
 
 ---
 

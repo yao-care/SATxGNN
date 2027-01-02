@@ -42,6 +42,16 @@ last_modified_at: 2027-01-02
 
 ## أخبار ذات صلة (50)
 
+### [عاطل ينهي حياته حرقًا بسبب إدمان المخدرات في أوسيم - موقع الموقع](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPT1pHSlVLTFR2YVplYmg1Ym12dElRMDRLVnpjdDB0cngzSEgxRE1OcktUZ3IyZmQxWC1FR1BLUDRTclRlTnlXNXZDVGJHQTJidEMwakVxZWtyTzJMcm9SenlnOVZ3TzQya0NXeEhlNXNCQ1hyM29meExJb091djhtbDktVVB6SWpiR0RGRVJTczFtZ3dDWGdlRlFaVzRRT044eHRnOG93RTBSb2lkWmRzSm1KaDhBeDd1OHZRQWlyXzNtNW9wMGdKZlpXNTRSYzFvUUhHOTlIQUl5WGJoTy1KZ1lKVWxTSFUzakg0Tzdld2kyY0czVTIzWmNQVFdxd0FDOTVPN0R2NWNVR0JNVVNKcXFicVBHSjBUZFlROWR5azhtX3dRZzhmeEdtTVU5b0E1X0IwOUpwNWR5V3lyTTdOdw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">إدمان المخدرات</span>
+
+<span class="news-basis">الصلة: “إدمان المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
+
+المصدر: [موقع الموقع](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPT1pHSlVLTFR2YVplYmg1Ym12dElRMDRLVnpjdDB0cngzSEgxRE1OcktUZ3IyZmQxWC1FR1BLUDRTclRlTnlXNXZDVGJHQTJidEMwakVxZWtyTzJMcm9SenlnOVZ3TzQya0NXeEhlNXNCQ1hyM29meExJb091djhtbDktVVB6SWpiR0RGRVJTczFtZ3dDWGdlRlFaVzRRT044eHRnOG93RTBSb2lkWmRzSm1KaDhBeDd1OHZRQWlyXzNtNW9wMGdKZlpXNTRSYzFvUUhHOTlIQUl5WGJoTy1KZ1lKVWxTSFUzakg0Tzdld2kyY0czVTIzWmNQVFdxd0FDOTVPN0R2NWNVR0JNVVNKcXFicVBHSjBUZFlROWR5azhtX3dRZzhmeEdtTVU5b0E1X0IwOUpwNWR5V3lyTTdOdw?oc=5)
+
+---
+
 ### [الملك يتبادل التهاني مع قادة دول وحكومات البلدان الشقيقة والصديقة بمناسبة حلول السنة الميلادية الجديدة 2027 - Le 360 Arabe](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uWHJBMjNSYk5DYVFmcjlEYlJ2Z2VOdkNXOEdTd3NpTFRFTW0yTU9nMUFKbGlCS3RuX1pVLVl3eTd3NUlOZ2lmdFBIYS14dEE4Y1dKcWR2R1RLYjUwNm8xS3E5TG5HWUJt?oc=5)
 
 2026-12-31 <span class="news-indication-tag">الشقيقة</span>
@@ -78,7 +88,7 @@ last_modified_at: 2027-01-02
 
 <span class="news-basis">الصلة: “إدمان المخدرات” → داعي الاستعمال المتوقع «substance abuse/dependence» (L5)</span>
 
-المصدر: [www.youlyou.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Ddk03SFFSTWdSMVQtaDc4a1A0QktENXhWX211eXFIXzFZVTR2Z2xJTnRBUzc2YmdHX0Z5clJKcUJuWVRT?oc=5)
+المصدر: [https://www.youlyou.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Ddk03SFFSTWdSMVQtaDc4a1A0QktENXhWX211eXFIXzFZVTR2Z2xJTnRBUzc2YmdHX0Z5clJKcUJuWVRT?oc=5)
 
 ---
 
@@ -529,16 +539,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [شبكة تواصل الإخبارية](https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNdW11TVRaWjRsWnkwQkg4UEtoNDJoWUREYm9PU1l0QmZGLS14cUN1LUYxRzVSZ2JNYUVTb3JoUXQ1c0ZCREh5a2tYdngyMWFGV1A0?oc=5)
-
----
-
-### [مصر تدين الاعتداءات على أراضي الكويت الشقيقة](https://news.google.com/rss/articles/CBMiS0FVX3lxTE12QlpIeFNpc2kzc2dpUUJ5Xy1EMFpDa3FlWnJjT1JXNXQ3ejZwY19IdFVKa0s5NmhfU1F2MXB6MmV1UUdyS1NFSG9hdw?oc=5)
-
-2026-12-08 <span class="news-indication-tag">الشقيقة</span>
-
-<span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
-
-المصدر: [https://ekhbary24.com/](https://news.google.com/rss/articles/CBMiS0FVX3lxTE12QlpIeFNpc2kzc2dpUUJ5Xy1EMFpDa3FlWnJjT1JXNXQ3ejZwY19IdFVKa0s5NmhfU1F2MXB6MmV1UUdyS1NFSG9hdw?oc=5)
 
 ---
 

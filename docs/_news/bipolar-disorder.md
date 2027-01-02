@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن اضطراب ثنائي القطب (bipolar disorder)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن اضطراب ثنائي القطب (bipolar disorder). 7 خبرًا، 5 من الأدوية ذات الصلة."
+description: "أخبار صحية عن اضطراب ثنائي القطب (bipolar disorder). 8 خبرًا، 5 من الأدوية ذات الصلة."
 permalink: /news/bipolar-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن اضطراب ثنائي القطب (bipolar disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ اضطراب ثنائي القطب (bipolar disorder)؟">
-يوجد حاليًا <strong>7 خبرًا</strong> عن <strong>اضطراب ثنائي القطب (bipolar disorder)</strong> و5 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>8 خبرًا</strong> عن <strong>اضطراب ثنائي القطب (bipolar disorder)</strong> و5 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,15 @@ last_modified_at: 2026-12-22
 </ul>
 </div>
 
-## أخبار ذات صلة (7)
+## أخبار ذات صلة (8)
+
+### ["اضطراب ثنائي القطب" دورة تدريبية لمستفيدي جمعية كيان للأيتام - صحيفة الشمال الإلكترونية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ydHR0aFhib0lYbmFESTUyQld6dk5jaXZENld1NFMtTXo5YmpjTUFzWC16cnVjbFpzejdlMkF1YU9BOExVWXotZw?oc=5)
+
+2026-12-26
+
+المصدر: [صحيفة الشمال الإلكترونية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ydHR0aFhib0lYbmFESTUyQld6dk5jaXZENld1NFMtTXo5YmpjTUFzWC16cnVjbFpzejdlMkF1YU9BOExVWXotZw?oc=5)
+
+---
 
 ### [اضطراب ثنائي القطب (la bipolarité)... شنوة هو؟ - Mosaique FM](https://news.google.com/rss/articles/CBMib0FVX3lxTFBNczN2aXRWcXR1Q1QwMjRjc3V4X0R2N1ViTXlwUHBDNUdaQm1Ia3JqUWE3dlQ1MzZQU0NfSXJnZVBHRmdqS0VFNTBkb2tGbmlMei0xcjdwUmtIVnVTLVRVeFRMcVFoejAtd3Y4T0RRaw?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Midazolam؟">
-يوجد حاليًا <strong>49 خبرًا</strong> عن <strong>Midazolam</strong>، مع 1 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>50 خبرًا</strong> عن <strong>Midazolam</strong>، مع 1 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/midazolam/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (49)
+## أخبار ذات صلة (50)
 
 ### ["هل ترغب في أن أساعدك؟".. عبارة أداة ذكاء اصطناعي داخل نشرة دواء تثير القلق | ما القصة؟ - القاهرة 24](https://news.google.com/rss/articles/CBMiRkFVX3lxTE5sNjNSS3Rna0d4Yl9Ua21JcTVVV0hBQmpQQ1E5b1R2T09ZanJhSVA2Mm5JdHZaS05RODQtbV9Zamw5cjlvbnc?oc=5)
 
@@ -47,11 +47,31 @@ last_modified_at: 2027-01-02
 
 ### [العلاج بالكيتامين... أمل جديد لمرضى الاكتئاب المقاوم للعلاج واضطرابات القلق - الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
 
-2026-12-31 <span class="news-indication-tag">الاكتئاب</span> <span class="news-indication-tag">القلق</span>
+2027-01-01 <span class="news-indication-tag">الاكتئاب</span> <span class="news-indication-tag">القلق</span>
 
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [الشرق الأوسط](https://news.google.com/rss/articles/CBMi5gRBVV95cUxOTWMxNmdRb0xGZk1UMnoxeTBqRTg3M21TUXA1aFMxSXRQcVJZQzNWWHRQWDRBOWdMdGlDQXhNQ2ZyRUQtX01YaFcwY2lwQWZXUXI1UE5IMk0yZFBoZ015cHViZlo3R1Uxdnc5Ni00TDN3S0Z5dUNFTUVoN3MwWlRuR2J2MVpxa1RELTFvME0zR3lhaWExSUdncUtKZERoS0ZIaG8zdTlzX0dPbk1lTlhXOUtsN0taMEw2eTZUTk93VVN1cWFiMWFRNlViRTlwT29hckw0aFpNdEowYzRDWkIwaDVWNEo5LW43NHhPekhJazFIN0lzNTZveS1YUjFUYnVreTc0Z0FPTHNENXA2S0JPNHVHV0dDczYyejh2aEJzelFDYVNFNGhJTnNWUktwc1lCZDA4U1dPNWtjUE1TdGdsR1g4NnpIYm1GekhvQmVuVVpKU2I5bm5IcTBOa3I0cDBPZlUtTlJKWDdCZ1VDYlhabDJiRjZzaW4xU3FkeERZemVDb21HRnEtcW5EYU4tMkZvSnlaS1hwRU04YWsxX1BuTFF5V2ZSRVVBN01RV3BSYnFLUXhfWDBGaF9ZSGxDWkRiN09aaC11bjlBaWNDS1E1bi1GdEQ1SjlzX21TVlVUR0tSNFdja2EzTUkya1dmX3BJdEs5SURLT1hRZzR0dExZVWpOWUx2RG5VU1BORnRnUDZmZUdxLWY5RVlncDQwLUJEblNzR0Y5QzFTaTZnNGRpX0N0MGM5OHRsRHNwandjc2dMZUZ5YkkyNi0wSE1ZSXBJZllsclRLbDdmZklRb1JZczRBUWhrUQ?oc=5)
+
+---
+
+### [دراسة جديدة: تناول 5 أطعمة نباتية يقلل من مستويات القلق بشكل طبيعي - أمد للإعلام](https://news.google.com/rss/articles/CBMi9ANBVV95cUxQajdPOE9nZ25LYVA1cjVyWUM3OV81OWd0cmFKX29DakVoQVJSSGd1RGVWSTM3SFJpZUw0OWtqdGZXSEVRVUUzbkppYTcxS0dfWXJTRUZwQTA2dGdrSW5zZHkwNXE0MjJ4SHBxbldMYXk1aFhSZzhjUExaUkF4QW0zaGN1ZlFKakM2NlVNc3h5dzYwcHpHZGN5ZDNjTnU0anRYM2luVFpjZWlOMGxCUnJ4ek1ROTNLM244Mml0UWpqWGNqQkFocXlna2E4MEZBaUFrbVA4SWRSTmFiZW1CRlRtY2VxbWJkVk1BM2pIVDRGTmZ6REl0UXVCSUVUczhkMnk2d3pkekxqNm5MMm5OV1RTRmQxblZVN1JDblFxcV8wSmZyZTRyMjZiODlGQmxuNUpJdDBZLXlabzMyVTlhNEVmaU52Z3ZSNGwzUHhmTkJpQnVvSVMyd2t6LU1IYXdqRFE5cXp6NW5jczFOeUMyclFtSkZpVVZnSXVaUzlzYk1sVHFoY3Bkb0MtcmtKRi1udXhkWDBHd3ZKaXVIa1ozckxJZ21iMjh6X0t5cUNOellsU2VFbEZfcXV2ak5rWTF4TkVPZERLVm12VzhpRGExODVpbTNkb05uU0I4amxUX3VteHF0ZnF5NEJqdThCOG1ZNXFkOEd4Mw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMi9ANBVV95cUxQajdPOE9nZ25LYVA1cjVyWUM3OV81OWd0cmFKX29DakVoQVJSSGd1RGVWSTM3SFJpZUw0OWtqdGZXSEVRVUUzbkppYTcxS0dfWXJTRUZwQTA2dGdrSW5zZHkwNXE0MjJ4SHBxbldMYXk1aFhSZzhjUExaUkF4QW0zaGN1ZlFKakM2NlVNc3h5dzYwcHpHZGN5ZDNjTnU0anRYM2luVFpjZWlOMGxCUnJ4ek1ROTNLM244Mml0UWpqWGNqQkFocXlna2E4MEZBaUFrbVA4SWRSTmFiZW1CRlRtY2VxbWJkVk1BM2pIVDRGTmZ6REl0UXVCSUVUczhkMnk2d3pkekxqNm5MMm5OV1RTRmQxblZVN1JDblFxcV8wSmZyZTRyMjZiODlGQmxuNUpJdDBZLXlabzMyVTlhNEVmaU52Z3ZSNGwzUHhmTkJpQnVvSVMyd2t6LU1IYXdqRFE5cXp6NW5jczFOeUMyclFtSkZpVVZnSXVaUzlzYk1sVHFoY3Bkb0MtcmtKRi1udXhkWDBHd3ZKaXVIa1ozckxJZ21iMjh6X0t5cUNOellsU2VFbEZfcXV2ak5rWTF4TkVPZERLVm12VzhpRGExODVpbTNkb05uU0I4amxUX3VteHF0ZnF5NEJqdThCOG1ZNXFkOEd4Mw?oc=5)
+
+---
+
+### [تقرير : الافراط في تناول السكريات خلال الطفولة قد يزيد خطر الاضطرابات القلق - وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfazNyNmJKUkZLNWdrYndISk95dUdSU0p4RG1rVEhablJXZ2hncGx5UkV4Y3EydFlPbXFLcHd5R2wyazBUaUZOaDBMd1N0MXUyRWZtQk1mTHN3LU0xTmc?oc=5)
+
+2026-12-27 <span class="news-indication-tag">القلق</span>
+
+<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
+
+المصدر: [وكالة الأنباء العمانية (العمانية)](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfazNyNmJKUkZLNWdrYndISk95dUdSU0p4RG1rVEhablJXZ2hncGx5UkV4Y3EydFlPbXFLcHd5R2wyazBUaUZOaDBMd1N0MXUyRWZtQk1mTHN3LU0xTmc?oc=5)
 
 ---
 
@@ -512,16 +532,6 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
 
 المصدر: [اخبار السودان](https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SeHYxN04wQy1PbC1Gal84N1FiU1lVZUlHX3JjMnpCcmo3VXEzVDEyUThPVXg5T1NWNkstQnVSQ0xLQXNua1Y3TzNRZw?oc=5)
-
----
-
-### [تقرير من هارفارد يبرز الفرق بين القلق العابر والاضطرابات النفسية](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zbFZia0tWenBxb3ZtX3d0YmxuQk10QmhkSHN3X3R3MmJXTXZmaWs5MFVvU3dMR0IxUklfYTBuV0VTTWds?oc=5)
-
-2026-12-03 <span class="news-indication-tag">القلق</span>
-
-<span class="news-basis">الصلة: “القلق” → دواعي الاستعمال الأصلية</span>
-
-المصدر: [https://capsulah.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE4zbFZia0tWenBxb3ZtX3d0YmxuQk10QmhkSHN3X3R3MmJXTXZmaWs5MFVvU3dMR0IxUklfYTBuV0VTTWds?oc=5)
 
 ---
 

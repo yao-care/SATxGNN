@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "أخبار عن تعاطي المخدرات (substance abuse/dependence)"
+title: "أخبار عن إدمان المخدرات (substance abuse/dependence)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن تعاطي المخدرات (substance abuse/dependence). 16 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن إدمان المخدرات (substance abuse/dependence). 17 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/substance-abusedependence/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
-# أخبار عن تعاطي المخدرات (substance abuse/dependence)
+# أخبار عن إدمان المخدرات (substance abuse/dependence)
 
 [← العودة إلى نظرة عامة على الأخبار]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="ما الأخبار المتعلقة بـ تعاطي المخدرات (substance abuse/dependence)؟">
-يوجد حاليًا <strong>16 خبرًا</strong> عن <strong>تعاطي المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
+<p class="key-answer" data-question="ما الأخبار المتعلقة بـ إدمان المخدرات (substance abuse/dependence)؟">
+يوجد حاليًا <strong>17 خبرًا</strong> عن <strong>إدمان المخدرات (substance abuse/dependence)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
-تجمع هذه الصفحة أحدث الأخبار الصحية عن «تعاطي المخدرات» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
+تجمع هذه الصفحة أحدث الأخبار الصحية عن «إدمان المخدرات» وتعرض بشكل منفصل أدوية قاعدة بيانات SATxGNN التي تشمل دواعي استعمالها المتوقعة هذا المرض، والأدوية التي تذكره دواعي استعمالها الأصلية.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-31
 </ul>
 </div>
 
-## أخبار ذات صلة (16)
+## أخبار ذات صلة (17)
+
+### [عاطل ينهي حياته حرقًا بسبب إدمان المخدرات في أوسيم - موقع الموقع](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPT1pHSlVLTFR2YVplYmg1Ym12dElRMDRLVnpjdDB0cngzSEgxRE1OcktUZ3IyZmQxWC1FR1BLUDRTclRlTnlXNXZDVGJHQTJidEMwakVxZWtyTzJMcm9SenlnOVZ3TzQya0NXeEhlNXNCQ1hyM29meExJb091djhtbDktVVB6SWpiR0RGRVJTczFtZ3dDWGdlRlFaVzRRT044eHRnOG93RTBSb2lkWmRzSm1KaDhBeDd1OHZRQWlyXzNtNW9wMGdKZlpXNTRSYzFvUUhHOTlIQUl5WGJoTy1KZ1lKVWxTSFUzakg0Tzdld2kyY0czVTIzWmNQVFdxd0FDOTVPN0R2NWNVR0JNVVNKcXFicVBHSjBUZFlROWR5azhtX3dRZzhmeEdtTVU5b0E1X0IwOUpwNWR5V3lyTTdOdw?oc=5)
+
+2027-01-01
+
+المصدر: [موقع الموقع](https://news.google.com/rss/articles/CBMiwAJBVV95cUxPT1pHSlVLTFR2YVplYmg1Ym12dElRMDRLVnpjdDB0cngzSEgxRE1OcktUZ3IyZmQxWC1FR1BLUDRTclRlTnlXNXZDVGJHQTJidEMwakVxZWtyTzJMcm9SenlnOVZ3TzQya0NXeEhlNXNCQ1hyM29meExJb091djhtbDktVVB6SWpiR0RGRVJTczFtZ3dDWGdlRlFaVzRRT044eHRnOG93RTBSb2lkWmRzSm1KaDhBeDd1OHZRQWlyXzNtNW9wMGdKZlpXNTRSYzFvUUhHOTlIQUl5WGJoTy1KZ1lKVWxTSFUzakg0Tzdld2kyY0czVTIzWmNQVFdxd0FDOTVPN0R2NWNVR0JNVVNKcXFicVBHSjBUZFlROWR5azhtX3dRZzhmeEdtTVU5b0E1X0IwOUpwNWR5V3lyTTdOdw?oc=5)
+
+---
 
 ### [منع الانتكاس في تعاطي المخدرات: نهجان، مساران بعد العودة إلى المنزل.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNRzlVaEVHUWdyYkdud0xtdDJzM1ljOHZSRzJLNkU1VWd5T2JxSzVmSDczRGRsS2hCTTcwVVBldWVPQUg5ZXBBR2tXdnhuWTRaX3p1SE5mblpTcWk1MjV3ZFFsV2pzYmxDamtWQ1ZSa1hQM2FKampjXy1Jb3VHbnVleXBLRmNVWlEwN2l4VkpzQXpobjg2SzR2UFVR?oc=5)
 
@@ -44,7 +52,7 @@ last_modified_at: 2026-12-31
 
 2026-12-31
 
-المصدر: [www.youlyou.com](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Ddk03SFFSTWdSMVQtaDc4a1A0QktENXhWX211eXFIXzFZVTR2Z2xJTnRBUzc2YmdHX0Z5clJKcUJuWVRT?oc=5)
+المصدر: [https://www.youlyou.com/](https://news.google.com/rss/articles/CBMiREFVX3lxTE9Ddk03SFFSTWdSMVQtaDc4a1A0QktENXhWX211eXFIXzFZVTR2Z2xJTnRBUzc2YmdHX0Z5clJKcUJuWVRT?oc=5)
 
 ---
 

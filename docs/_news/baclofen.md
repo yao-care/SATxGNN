@@ -5,7 +5,7 @@ parent: أخبار صحية
 nav_exclude: true
 description: "أخبار صحية متعلقة بـ Baclofen. 2 من دواعي الاستعمال المتوقعة."
 permalink: /news/baclofen/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن Baclofen
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Baclofen؟">
-يوجد حاليًا <strong>14 خبرًا</strong> عن <strong>Baclofen</strong>، مع 2 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>15 خبرًا</strong> عن <strong>Baclofen</strong>، مع 2 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ last_modified_at: 2026-12-31
 <p><a href="{{ '/drugs/baclofen/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (14)
+## أخبار ذات صلة (15)
+
+### [لمواجهة إدمان النيكوتين.. بريطانيا تحظر بيع التبغ لمواليد 2009 مدى الحياة](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZaC1rZ3JHcXZiZEllSmJnM2Q2dmRtWl9lRXhRU0wwRVV1M3R5cC0xNnVwZ1dLUnVKQnBtRXkwbnpVTzc4a1JrY1FjZWkyRm8yTFc1YjNRTGw4NVE?oc=5)
+
+2027-01-01 <span class="news-indication-tag">إدمان النيكوتين</span>
+
+<span class="news-basis">الصلة: “إدمان النيكوتين” → داعي الاستعمال المتوقع «nicotine dependence» (L5)</span>
+
+المصدر: [Elaph](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZaC1rZ3JHcXZiZEllSmJnM2Q2dmRtWl9lRXhRU0wwRVV1M3R5cC0xNnVwZ1dLUnVKQnBtRXkwbnpVTzc4a1JrY1FjZWkyRm8yTFc1YjNRTGw4NVE?oc=5)
+
+---
 
 ### [تشتت الانتباه ليس تهمة.. وفرط الحركة ليس سوء تربية.. اقتراح برلماني لنائبة إسكندرية - بوابة الغد](https://news.google.com/rss/articles/CBMiQEFVX3lxTE5kM2M2NFlvUlc1dU90SmxyWTJoZ25wTU1jT21PcWZtZ0xxVEQtcGdBVEE0VkRtaTB0dlVyNm5lUEs?oc=5)
 

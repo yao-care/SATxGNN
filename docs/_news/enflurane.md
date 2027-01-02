@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ Enflurane؟">
-يوجد حاليًا <strong>45 خبرًا</strong> عن <strong>Enflurane</strong>، مع 8 من دواعي الاستعمال المتوقعة.
+يوجد حاليًا <strong>46 خبرًا</strong> عن <strong>Enflurane</strong>، مع 8 من دواعي الاستعمال المتوقعة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-02
 <p><a href="{{ '/drugs/enflurane/' | relative_url }}">عرض تقرير الدواء الكامل ←</a></p>
 </div>
 
-## أخبار ذات صلة (45)
+## أخبار ذات صلة (46)
 
 ### [الملك يتبادل التهاني مع قادة دول وحكومات البلدان الشقيقة والصديقة بمناسبة حلول السنة الميلادية الجديدة 2027 - Le 360 Arabe](https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uWHJBMjNSYk5DYVFmcjlEYlJ2Z2VOdkNXOEdTd3NpTFRFTW0yTU9nMUFKbGlCS3RuX1pVLVl3eTd3NUlOZ2lmdFBIYS14dEE4Y1dKcWR2R1RLYjUwNm8xS3E5TG5HWUJt?oc=5)
 
@@ -79,6 +79,16 @@ last_modified_at: 2027-01-02
 <span class="news-basis">الصلة: “الشقيقة” → داعي الاستعمال المتوقع «الشقيقة (migraine disorder)» (L5)</span>
 
 المصدر: [أمد للإعلام](https://news.google.com/rss/articles/CBMi4gVBVV95cUxNUGQ1cGs0SmRoVkFpX1hjZzQ5OTNaU0JoczdnRHlNZjdWQ2RZclc2UENVYUxidXdTY2ZUYnlHSTkwZi1wOFNoZ3Z2RkE3N2tQaHMwMG5CVDQwZ1lHTkl5bjdtZ2N3c3FCelV2eDNMTVFrOWtiY0ZVLUhVUVBoblRHeTdubTV1emF0ZmN2dEc5cFYxcy1OeTJqQVpqZTlMMzNra1ZUR0hHQW9NUUJvUlg3Rm9SVVk3X2JGMUVENkZSdENVbjlFODliNDhHeGxEaW9abG13WW9oZDdnaXY5RDdlNVlvU0txZ0ZLS2FkbTJMQzE5ZWM5eVl4UldjbUpjT1pTNUVjS0FMZ1c0NmVGblFKbGZueXhmOTZCSll6YzBvOGs5ZzZubnM2N2Y1WGh4VWc3Qks2MXBfSmtmelBBU0pibHp6MHZ2SXliMW82Y21fRHNlU3lYUWh0OFRrdzI2MWNSNFBJMjdseFpVd21MLThLVU9aa2RWMXdEMHU3Y3RHb2owNkY0TmtvWWVKdzFISlVNUklFNW9iMWZfek1zSF9zTV9FSUtJX3RHVHFPclVGVTlEczc1eW5EWHJ3OXdZR3BBSWxrRDFRS1NXUGxUVXF3akttSnJwZU9UNllaSEExNlpTZzItYlY4NXBhVU84dkZSQnVLdUpCbG1OWXFrOFpyTzNBZXMzRnllOF93XzdUNW5mUXpydWN1bHBPbEdsUURTNFRpR2x0dzlGOC1UYnVMT3NRS0ZISVdKY1B1NU1hTzFiTGdOWnc3WEpJMjEta1J1ZWdKSlF5RmVBOVBETDl5a255ZkZtWmxweTJ6SXptZmlIVC1KZS05ODNGcUZDOXpPTmVLdlU1X29ReFpXelB2cENNYUg0emVxYXM5UnNIM0Zib0FDR254bm95V1FoaEd1elBMUHNPeFQ5NXRlSEN0ekwzQ1EyRGdySC1yUFJYREU0QjdiaGhMNElSN0lTQ3BwUWc?oc=5)
+
+---
+
+### ["اضطراب ثنائي القطب" دورة تدريبية لمستفيدي جمعية كيان للأيتام - صحيفة الشمال الإلكترونية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ydHR0aFhib0lYbmFESTUyQld6dk5jaXZENld1NFMtTXo5YmpjTUFzWC16cnVjbFpzejdlMkF1YU9BOExVWXotZw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">اضطراب ثنائي القطب</span>
+
+<span class="news-basis">الصلة: “اضطراب ثنائي القطب” → داعي الاستعمال المتوقع «bipolar disorder» (L5)</span>
+
+المصدر: [صحيفة الشمال الإلكترونية](https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ydHR0aFhib0lYbmFESTUyQld6dk5jaXZENld1NFMtTXo5YmpjTUFzWC16cnVjbFpzejdlMkF1YU9BOExVWXotZw?oc=5)
 
 ---
 

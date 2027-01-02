@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن إدمان النيكوتين (nicotine dependence)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن إدمان النيكوتين (nicotine dependence). 4 خبرًا، 1 من الأدوية ذات الصلة."
+description: "أخبار صحية عن إدمان النيكوتين (nicotine dependence). 5 خبرًا، 1 من الأدوية ذات الصلة."
 permalink: /news/nicotine-dependence/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن إدمان النيكوتين (nicotine dependence)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ إدمان النيكوتين (nicotine dependence)؟">
-يوجد حاليًا <strong>4 خبرًا</strong> عن <strong>إدمان النيكوتين (nicotine dependence)</strong> و1 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>5 خبرًا</strong> عن <strong>إدمان النيكوتين (nicotine dependence)</strong> و1 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ last_modified_at: 2026-12-27
 </ul>
 </div>
 
-## أخبار ذات صلة (4)
+## أخبار ذات صلة (5)
+
+### [لمواجهة إدمان النيكوتين.. بريطانيا تحظر بيع التبغ لمواليد 2009 مدى الحياة](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZaC1rZ3JHcXZiZEllSmJnM2Q2dmRtWl9lRXhRU0wwRVV1M3R5cC0xNnVwZ1dLUnVKQnBtRXkwbnpVTzc4a1JrY1FjZWkyRm8yTFc1YjNRTGw4NVE?oc=5)
+
+2027-01-01
+
+المصدر: [Elaph](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZaC1rZ3JHcXZiZEllSmJnM2Q2dmRtWl9lRXhRU0wwRVV1M3R5cC0xNnVwZ1dLUnVKQnBtRXkwbnpVTzc4a1JrY1FjZWkyRm8yTFc1YjNRTGw4NVE?oc=5)
+
+---
 
 ### [الصحة تحذر من السجائر الإلكترونية: الفيب مش مجرد بخار ويسبب إدمان النيكوتين](https://news.google.com/rss/articles/CBMiREFVX3lxTE84c2xTV0RjczRaTFVuWURsVHVtQ3RYd013ODlBNlR3TTRqLVRvQXdiTWFVRklJR2lmN0pMdVBTdFdxZG1U?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "أخبار عن الانسداد الرئوي (obstructive lung disease)"
 parent: أخبار صحية
 nav_exclude: true
-description: "أخبار صحية عن الانسداد الرئوي (obstructive lung disease). 22 خبرًا، 4 من الأدوية ذات الصلة."
+description: "أخبار صحية عن الانسداد الرئوي (obstructive lung disease). 20 خبرًا، 4 من الأدوية ذات الصلة."
 permalink: /news/obstructive-lung-disease/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # أخبار عن الانسداد الرئوي (obstructive lung disease)
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="ما الأخبار المتعلقة بـ الانسداد الرئوي (obstructive lung disease)؟">
-يوجد حاليًا <strong>22 خبرًا</strong> عن <strong>الانسداد الرئوي (obstructive lung disease)</strong> و4 من الأدوية ذات الصلة.
+يوجد حاليًا <strong>20 خبرًا</strong> عن <strong>الانسداد الرئوي (obstructive lung disease)</strong> و4 من الأدوية ذات الصلة.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ last_modified_at: 2027-01-01
 </ul>
 </div>
 
-## أخبار ذات صلة (22)
+## أخبار ذات صلة (20)
 
 ### [تمارين تُحسّن تدفق الهواء لدى مرضى الانسداد الرئوي - الشرق الأوسط](https://news.google.com/rss/articles/CBMi_ANBVV95cUxNTFEtUkJJTjd6dmUzU3FvaGlSUzdiQ0V2MVRaX3JCTVJReHRjOFZldlpRSFg3d2FlNmNwWjVjYkFMNzU5RUdOVW9FbkszLUdycERPbzNSRm1qS0luNV9wdGJRbklZWTJ1X0JPdEMyR0VrY1FtbGtCdkFOcjNud0xBYnRXdWxXVlAwU0hrblRDMDFDUm9ibmxaczg3S0hqTS1sd0hNczdJS0I0bW5ZajdoMy1XdDlVLUlleVlhM0ZNaXNMQmdPNmVvT2lfVElZQS1mNlFkVjdNSldyeUNoNUZXZTBqWXQyaEhLa3hfaWVZeWw3R3VWZThzQzBJZFBZX3A3akFoWDNHeVV6WjVtUklGbVhoU3loY1d2VW00VENmQzZkM2JzczdWR01walhjLTRyUkEwbFZXUWRhNWNNNkwxdzFkUHNGMTBRc1gxUkhFc004dzVZNHg0bWdNbUNXZFVzd29MY2NpczZNRXpleEdlUkNYaG1saEtaX21XcFdqVHBtNlQ4allOX0dzRUs4UHk3dTdmN0d2TGpMaHZFbVdNbnhDNkJsWWF6VlhNNXRhNlVWQnczT1VKUklEaVNoQ01hdG1pRGhnTnczQmFQTk1SME1LWFJqbU9QZVBFZTVsY1ZKMWZCdmk0UnFSYWdkcUN4YTVqS25QeGlmbm1F?oc=5)
 
@@ -199,22 +199,6 @@ last_modified_at: 2027-01-01
 2026-12-08
 
 المصدر: [شبكة سرمد الإعلامية](https://news.google.com/rss/articles/CBMiP0FVX3lxTE1LeWoyQkgwWmRUUnZqa1NHU0RmbkE4elQ5dFJUaHBKT2xvSTdjeF9TUFpMcGpTRG9rYlJpWVRKUQ?oc=5)
-
----
-
-### ["العلوم والتكنولوجيا" تنظم فعالية توعوية حول الانسداد الرئوي المزمن - وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMipwRBVV95cUxNQVVTeXU3SFdzUU5QOU90N2NWWlNOVWxxam1wSURma2t4MWpDdldZNDkzVG9SdG1oREMzcUstQkkyaW9UQ2MwV0J1Snl3X1lSdUFTOFFXM29VdkFNSzJxZExTYmp0SUdqaGRER2M3R3Q2YkNkdEx4TWhER01KUERKRnFSQjEwVnNHZkNGSnJ1cndCMUYwSk9US2lZenU0NTJSTEZ6T1UydGZzcWZ1WFJMLWhfb3RVX01naDlVQlJmSURqZmN4MjRsdlBZTDNIck8xSXV5cWtlMTFqcWNVNzRiY2djdWhKaFhrOE16RG1aQklneTlSeFJHamY0aGdaVlB5RGw4R0dadDdhVU80LVhOcnY3d1p6ekh4dnFnSXFvRmw5QmV0VzZyaDJTMEFFWkRHVVFmLTE4UHNPRjRGMWhtd2pIVS1FSEUwek5KT0tVN244ZjBJOWpDdUV1T3dWS0kzeXdpSWRGODdZTXdidnFRb2RmSTdFRE10OEdfdEd5QTNCR01qZ1RYVWY5OXQ3eDNTZ3V4NmU1RmhRZkE1bS1wZndhekhtdUN2dTI5OUV3WmtEa2k3eHpjUGlIXzZVS2tYLXVoUzZIdlMya3ZFX2JXYjNhbWw3U0N3M0dkQzVXQ3IySDQ3Z1VvTEVXb1U1NjU3MkxxcjR6MC1Pb0MyVXlQYnNmN3FGZDk1S1hmeWhXY0tpbl9yLTRtaml2ODlncUVZM011cHp6dw?oc=5)
-
-2026-12-03
-
-المصدر: [وكالة الانباء الاردنية](https://news.google.com/rss/articles/CBMipwRBVV95cUxNQVVTeXU3SFdzUU5QOU90N2NWWlNOVWxxam1wSURma2t4MWpDdldZNDkzVG9SdG1oREMzcUstQkkyaW9UQ2MwV0J1Snl3X1lSdUFTOFFXM29VdkFNSzJxZExTYmp0SUdqaGRER2M3R3Q2YkNkdEx4TWhER01KUERKRnFSQjEwVnNHZkNGSnJ1cndCMUYwSk9US2lZenU0NTJSTEZ6T1UydGZzcWZ1WFJMLWhfb3RVX01naDlVQlJmSURqZmN4MjRsdlBZTDNIck8xSXV5cWtlMTFqcWNVNzRiY2djdWhKaFhrOE16RG1aQklneTlSeFJHamY0aGdaVlB5RGw4R0dadDdhVU80LVhOcnY3d1p6ekh4dnFnSXFvRmw5QmV0VzZyaDJTMEFFWkRHVVFmLTE4UHNPRjRGMWhtd2pIVS1FSEUwek5KT0tVN244ZjBJOWpDdUV1T3dWS0kzeXdpSWRGODdZTXdidnFRb2RmSTdFRE10OEdfdEd5QTNCR01qZ1RYVWY5OXQ3eDNTZ3V4NmU1RmhRZkE1bS1wZndhekhtdUN2dTI5OUV3WmtEa2k3eHpjUGlIXzZVS2tYLXVoUzZIdlMya3ZFX2JXYjNhbWw3U0N3M0dkQzVXQ3IySDQ3Z1VvTEVXb1U1NjU3MkxxcjR6MC1Pb0MyVXlQYnNmN3FGZDk1S1hmeWhXY0tpbl9yLTRtaml2ODlncUVZM011cHp6dw?oc=5) · [menafn](https://news.google.com/rss/articles/CBMiqARBVV95cUxOSlBIVkRQalR4WUktOE5ydFdKQjVHbXVna09sLWFXUjBGeEhTcWxrbE5Zb1BrQ3ZRSDl2aDQzVEFrdXJyWVRXOGp2bGlvQ1NtU3VCZnM2cDFFSHJMSUE3ZW5xNmFTdEVjeWxhS25ZZWZMeXZnTkIwR3daeHhpSWdCLWc5X2JDc2YyVEc5RFhPb080WGFhYXJpdFlJYmNwOEZjTll1RW1zOF9abVdTbmlCbktXcEoyZ2pZeHFacEtjMjVFRmZ2RG9qdTJaS1FNdTRnTmhFTDhodERJY29VSW1GVVF4eHBoOFFycVZ3dmtMRmwyYks4el9WRnVNUDNZV3M2V3NnWXBndkFwNFltMnhMeTJzSEJsQUxNb2NfdFduLTdpX2RSdUJTdlBHYU80OE1RMHlfS1huUDJCUjZrY1plcGtIc3g3VC03dHlheHI1cGxsV01sOE1fTDV4QW51ZFRJT3pPVl9fTGMwbU9LOGg5eFIyRFBIXzZlaHN3WGV1bTlFQ1VtcHRkMDJsNnVYNklIM1hNQWdLTDRsalp2Q0ZoZmYyeV9venl6ME5ZRG5iT1RNSzZiSEZaY0FDcmQyaHgyU1BQS2Fidm9EUkVqNXpZZE9malBRenpGYTdiLWkxLVZ6ZEFheGU4dU1GU0NGV1ZRMU5KMmVBUjgtSnVnNWNoUnFiUFRzaTFnWmFvUjNTWi1jaFRvZWtsNmVlZVJXTXBpdVpocmlvVS0?oc=5)
-
----
-
-### [العلوم والتكنولوجيا تسلط الضوء على مرض الانسداد الرئوي المزمن - صحيفة السوسنة الأردنية](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvVC10RmJlWGhFN0FEZ0RLWU5BdmhSdzFtQnpkNHJMdmdrazc4Y3BueXdJVmdKcnJTd0NNdE5HZWtJRXFiWFJmdXVvN0pEdVR1UVE?oc=5)
-
-2026-12-03
-
-المصدر: [صحيفة السوسنة الأردنية](https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvVC10RmJlWGhFN0FEZ0RLWU5BdmhSdzFtQnpkNHJMdmdrazc4Y3BueXdJVmdKcnJTd0NNdE5HZWtJRXFiWFJmdXVvN0pEdVR1UVE?oc=5)
 
 ---
 
